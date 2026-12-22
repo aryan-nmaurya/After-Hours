@@ -1,0 +1,62 @@
+{
+ "all": {
+  "pairs": 90,
+  "old": {
+   "mean_fun": 4.22,
+   "accept": 0,
+   "judged_plain": 5,
+   "screen_plain": 16,
+   "mean_words": 21.6
+  },
+  "new": {
+   "mean_fun": 6.22,
+   "accept": 50,
+   "judged_plain": 80,
+   "screen_plain": 81,
+   "mean_words": 13.4
+  },
+  "better": 76,
+  "same": 12,
+  "worse": 2
+ },
+ "weak": {
+  "pairs": 60,
+  "old": {
+   "mean_fun": 4.03,
+   "accept": 0,
+   "judged_plain": 5,
+   "screen_plain": 16,
+   "mean_words": 19.5
+  },
+  "new": {
+   "mean_fun": 6.37,
+   "accept": 38,
+   "judged_plain": 55,
+   "screen_plain": 56,
+   "mean_words": 13.0
+  },
+  "better": 53,
+  "same": 6,
+  "worse": 1
+ },
+ "hard_but_strong": {
+  "pairs": 30,
+  "old": {
+   "mean_fun": 4.6,
+   "accept": 0,
+   "judged_plain": 0,
+   "screen_plain": 0,
+   "mean_words": 25.8
+  },
+  "new": {
+   "mean_fun": 5.93,
+   "accept": 12,
+   "judged_plain": 25,
+   "screen_plain": 25,
+   "mean_words": 14.3
+  },
+  "better": 23,
+  "same": 6,
+  "worse": 1
+ }
+}

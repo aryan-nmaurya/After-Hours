@@ -1,0 +1,76 @@
+{
+  "stage": "stage5_25000",
+  "status": "complete_awaiting_human_review",
+  "generation_mode": "native_agent",
+  "active_locales": [
+    "en"
+  ],
+  "external_llm_calls": 0,
+  "external_llm_cost_usd": 0,
+  "starting_drafts": 10000,
+  "target_total": 15000,
+  "remaining_total": 0,
+  "baseline_by_allocation": {
+    "core_20k:normal": 1600,
+    "core_20k:teen": 3200,
+    "core_20k:adult": 3200,
+    "adult_relationship_5k:adult": 2000
+  },
+  "target_by_allocation": {
+    "core_20k:normal": 2400,
+    "core_20k:teen": 4800,
+    "core_20k:adult": 4800,
+    "adult_relationship_5k:adult": 3000
+  },
+  "remaining_by_allocation": {
+    "core_20k:normal": 0,
+    "core_20k:teen": 0,
+    "core_20k:adult": 0,
+    "adult_relationship_5k:adult": 0
+  },
+  "per_specialist_per_1000_wave": {
+    "core_20k:normal": 32,
+    "core_20k:teen": 64,
+    "core_20k:adult": 64,
+    "adult_relationship_5k:adult": 40
+  },
+  "milestones": {
+    "15000": {
+      "waves": [
+        "w01",
+        "w02",
+        "w03",
+        "w04",
+        "w05"
+      ],
+      "state": "complete",
+      "verified_reports": [
+        "checkpoint_s5_w03_13000.json",
+        "checkpoint_s5_w04_14000.json"
+      ]
+    },
+    "20000": {
+      "state": "cancelled"
+    },
+    "25000": {
+      "state": "cancelled"
+    }
+  },
+  "quota_interruptions": [],
+  "auto_approved": 0,
+  "verified_cumulative": 15000,
+  "live_by_allocation": {
+    "core_20k:normal": 2400,
+    "core_20k:teen": 4800,
+    "core_20k:adult": 4800,
+    "adult_relationship_5k:adult": 3000
+  },
+  "latest_verified_report": "reports/checkpoint_s5_w05_15000.json",
+  "target_revised": "2026-12-22: 25,000 -> 15,000 by owner; bulk authoring stopped",
+  "replacement_candidates": {
+    "files": "batches/stage5_25000/w06_*.jsonl",
+    "count": 1000,
+    "imported": false,
+    "use": "only to replace rejected or repetitive cards, after review"
+  }
+}

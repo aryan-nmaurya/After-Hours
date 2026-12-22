@@ -1,0 +1,390 @@
+M001|X|2|contrived|Nobody has lived this; no recognisable moment
+M002|W|4|contrived|Narrow couple scenario few have done
+M003|K|7|strong|Family weddings give real, guessable blunders
+M004|X|3|contrived|Presumes a booth karaoke disaster happened
+M005|W|5|flat|Relatable glitch, thin room for invention
+M006|W|6|nobody-else-acts|One blank; let others guess first
+M007|K|7|strong|Acted excuse plus a room verdict
+M008|W|5|flat|Familiar voicemail gag, answers run dry
+M009|K|7|strong|Home fails invite grilling and follow-ups
+M010|K|8|strong|Shared scroll panic; confessions and stories follow
+M011|X|3|wrong-mood|Villa browsing is not social discomfort
+M012|W|6|wordy|Good flop story, overwritten setup and tail
+M013|W|5|flat|One obvious emoji answer ends it
+M014|K|7|strong|Fast, relatable; invites reenacting the haircut
+M015|W|6|wordy|Relatable IOU buried under needless detail
+M016|W|5|wrong-mood|Dating dealbreaker, not awkward recognition
+M017|X|3|unclear|Button-pressing premise is not recognisable behaviour
+M018|W|5|flat|Lopsided choice; search history invites discomfort
+M019|W|5|unclear|Rehearsed and accidentally contradict each other
+M020|W|5|flat|Invented options; guessing reveals little
+M021|K|7|strong|Universal flake line invites absurd destinations
+M022|W|6|nobody-else-acts|Decent story; everyone else only listens
+M023|W|5|flat|Generic judge lines repeat across groups
+M024|K|7|strong|Recognisable blurt; vote starts stories
+M025|W|5|flat|Mild wrapping habits, little surprise
+M026|X|3|unclear|Convoluted premise; hard to recall anything
+M027|X|3|contrived|Random hypothetical with no couple payoff
+M028|K|7|strong|Shared exam dread, easy comic escalation
+M029|K|7|strong|Couples bluff together, others cross-examine
+M030|W|5|contrived|Needing two staff mix-ups stalls players
+M031|W|6|nobody-else-acts|Listing scares is weaker than performing them
+M032|W|4|unclear|Muddled premise, barely chaotic
+M033|W|4|flat|Quick picks produce no reaction
+M034|X|3|flat|Smoothie making is not chaos
+M035|X|2|unclear|Abstract word pairs mean nothing
+M036|K|7|strong|Two couples build and perform a bit
+M037|X|2|flat|Random animals, no stakes or reveal
+M038|W|5|wrong-mood|Mild trade-off with no chaos
+M039|W|6|nobody-else-acts|Performable rescue line; add audience heckling
+M040|K|7|strong|Partner hears it and protests
+M041|W|5|flat|Generic list, answers blur together
+M042|W|6|wordy|Lively game buried in confusing instructions
+M043|K|7|strong|Wild night stories invite challenge
+M044|W|6|nobody-else-acts|Hypothetical only; make loser actually perform
+M045|W|4|contrived|Convoluted setup leads to weak blank
+M046|K|7|strong|Instantly fingers someone; friendly pile-on
+M047|X|1|flat|No chaos, debate or meaningful choice
+M048|W|5|contrived|Overspecific act gives vote thin hook
+M049|K|7|strong|Clear instigator type; vote sparks evidence
+M050|X|3|contrived|Random sound gimmicks, little to discuss
+M051|W|6|stock|Works, but repeats other truth-lie themes
+M052|W|4|flat|Obvious pick; car racing is unwise
+M053|K|8|strong|Couple performs their real week together
+M054|W|5|wordy|Unlikely premise plus fussy scoring
+M055|W|5|stock|Familiar pick, thin reaction
+M056|K|7|strong|Couples defend themselves with real detours
+M057|K|7|strong|Table knows the culprit; instant accusations
+M058|W|4|wrong-mood|Stock alarm preference, not chaotic
+M059|K|7|strong|Open absurd premise partners can escalate
+M060|W|5|flat|Promising blackout setup, generic answers
+M061|W|6|flat|Funny list but no winning condition
+M062|W|6|flat|Sync fun but no score or winner
+M063|X|2|unclear|Backwards negative prompt, nothing at stake
+M064|W|6|wrong-mood|Great vote but nothing to win
+M065|W|5|contrived|Excuses clash with posting; no contest
+M066|W|4|wrong-mood|Dating preference with no contest
+M067|W|4|flat|Title preference, nobody contests anything
+M068|X|3|wrong-mood|Earnest list with no competition
+M069|X|2|wrong-mood|Holiday preference in competitive slot
+M070|W|5|flat|Couple pointing without any winner
+M071|X|3|wrong-mood|Date preference, nothing to win
+M072|K|8|strong|Clear duel with elimination and tension
+M073|W|5|wrong-mood|Good exit vote, nothing competitive
+M074|X|2|contrived|Nonsense premise, no contest
+M075|W|4|flat|Trivially easy, hardly anyone ever loses
+M076|W|4|stock|Easy snack list, no rival
+M077|K|7|strong|Scored couple sync with clear reveal
+M078|X|2|stock|Near-duplicate trivial snack list
+M079|K|7|strong|Names the overcompetitive friend; teasing follows
+M080|W|5|unclear|Convoluted behaviour few will picture
+M081|W|5|wrong-mood|Good money roast, not a contest
+M082|X|2|unclear|Re-gifted boxes cannot really be named
+M083|K|7|strong|Vivid culprit; instant protest and memories
+M084|W|5|unclear|Upgrades is vague; no end condition
+M085|X|3|contrived|Tortured premise; any topic fits
+M086|W|4|unclear|All answer at once, no winner
+M087|X|3|flat|Nothing to argue or win
+M088|X|2|wrong-mood|Investment opinion, no contest
+M089|W|6|flat|Instant pointing fun, no scoring
+M090|X|3|contrived|Niche premise with no competitive payoff
+M091|W|5|wordy|Real theme, awkward first-major framing
+M092|K|8|strong|Gentle framing opens real partner connection
+M093|K|7|strong|Easy entry into honest life stories
+M094|K|8|strong|Vivid examples unlock tender family memories
+M095|K|8|strong|Concrete gratitude the partner gets to hear
+M096|W|5|wordy|Overwritten; nearly all agree, no story
+M097|K|7|strong|Honest growth story with real weight
+M098|X|3|wrong-mood|Study tricks are not deep
+M099|K|8|strong|Quiet universal honesty, gentle follow-ups
+M100|K|7|strong|Partner learns a real comfort need
+M101|K|7|strong|Real trade-off reveals values and friendships
+M102|W|6|contrived|Sweet wishes, but the lie dilutes sincerity
+M103|W|6|wrong-mood|Pleasant family trivia more than depth
+M104|W|5|flat|Reflective framing but little tension
+M105|K|7|strong|Direct appreciation with real substance
+M106|K|7|strong|Warm, answerable, invites others to share
+M107|W|6|flat|Nice idea, often trivial tech answers
+M108|K|7|strong|Values split the table, reasons emerge
+M109|W|5|contrived|Scene too exact for most to claim
+M110|W|5|flat|A song title ends the conversation
+M111|K|8|strong|Gentle, concrete belonging story, safe opening
+M112|K|7|strong|Teaches the listener how to help
+M113|W|4|wrong-mood|Scenery preference, not depth
+M114|W|6|stock|Repeats the unvoiced-worry card
+M115|W|5|wordy|Abstract wording invites a shrug
+M116|W|5|contrived|Small niche habit, little follows
+M117|K|7|strong|Most have a blessing-in-disguise story
+M118|W|6|wordy|Warm memories, long repetitive options
+M119|K|7|strong|Specific money-and-family stories surprise
+M120|W|5|contrived|Scene too specific for yes-or-no
+M121|W|4|flat|Activity preference with no joke
+M122|W|6|flat|Mild shopping gag, predictable options
+M123|W|4|stock|Practical dinner choice, little comedy
+M124|K|8|strong|Clear bit, instant recognition, anyone performs
+M125|W|5|contrived|Odd habit; vote barely pays off
+M126|W|5|flat|Vague setup with weak payoff
+M127|W|4|stock|Everyone has; no surprise
+M128|K|7|strong|Relatable giggle fit prompts retelling
+M129|X|2|unclear|Broken duplicated instruction, not funny
+M130|W|5|wrong-mood|Sweet family choice, little comedy
+M131|K|8|strong|Couples perform and the room judges
+M132|X|3|flat|Budget preference without a joke
+M133|X|3|flat|Literal supply list, no twist
+M134|W|5|unclear|Genre choice hides the funny story
+M135|K|7|strong|Specific impulse shopper everyone can name
+M136|K|7|strong|Invites a defence and table pushback
+M137|K|7|strong|Splits table and points at friends
+M138|W|4|unclear|Convoluted wording leads to dull answer
+M139|K|7|strong|Easy physical bit, quick laughter
+M140|W|5|stock|Old weighs-more-than joke, predictable
+M141|W|5|contrived|Random whimsy, no basis for voting
+M142|W|5|unclear|Muddled roles are hard to follow
+M143|W|4|flat|Answer is obvious and then done
+M144|W|6|stock|Mildly debatable, familiar relatives joke
+M145|K|7|strong|Specific school disasters make good bluffs
+M146|X|1|flat|No comedy or recognisable moment
+M147|X|3|wrong-mood|Comfort preference, not funny
+M148|W|4|contrived|Thin pen premise, little comic room
+M149|W|4|unclear|Odd dessert premise, weak target
+M150|W|5|flat|Mismatched pairing without a comic angle
+M151|W|4|stock|Repeated comfort pick, no discovery
+M152|W|6|nobody-else-acts|Odd mix, small discoveries, no interaction
+M153|K|7|strong|Playful; table starts assigning nicknames
+M154|K|7|strong|Easy proud answer invites requests
+M155|W|4|flat|Generic outing preference
+M156|K|7|strong|Shared nerves reassure a new group
+M157|K|7|strong|Reveals social style without pressure
+M158|K|8|strong|Abandoned hobbies give surprises and bluffs
+M159|W|5|stock|Another sleep and sunlight variant
+M160|W|5|contrived|Acquaintances cannot know; blind guessing
+M161|K|7|strong|Small quirks make easy light bluffing
+M162|K|7|strong|Familiar roles; group argues the casting
+M163|W|5|contrived|Nice discovery buried in odd conceit
+M164|W|6|stock|Repeats the exam-ritual theme
+M165|K|7|strong|Funny hoarding secret many will admit
+M166|W|5|stock|Standard either-ors with expected answers
+M167|K|8|strong|Real surprise; table asks for more
+M168|K|7|strong|Opens stranger stories and follow-ups
+M169|K|8|strong|Very relatable confession gets laughs
+M170|W|5|contrived|Blank-page invention pressures new acquaintances
+M171|K|7|strong|Scored discovery with acted tiebreak
+M172|W|5|flat|Generic options, little discovery
+M173|W|4|unclear|Sync rule missing; random trio
+M174|W|5|wrong-mood|Needs deep history, not an icebreaker
+M175|K|7|strong|Quick, personal, invites humming along
+M176|W|5|flat|Easy but dull answers
+M177|K|7|strong|Surprising stories with hard-to-spot lies
+M178|W|5|flat|Acquaintances guess trivial behaviour
+M179|K|8|strong|Provable talents lead to demonstrations
+M180|W|5|stock|Overused window-or-aisle debate
+M181|W|5|wrong-mood|Slight intrigue, no puzzle or reveal
+M182|K|8|strong|Interrogation builds real suspense
+M183|W|5|wrong-mood|Romance anecdote with nothing to deduce
+M184|W|6|flat|Exposing tells, but no guessing
+M185|X|1|wrong-mood|No mystery whatsoever
+M186|W|4|flat|Vote has no suspense or evidence
+M187|W|6|flat|Intriguing accusation but no reveal
+M188|K|7|strong|Cover story plus deduction, reusable
+M189|X|3|unclear|Self-cancelling premise confuses the table
+M190|W|5|unclear|Confusing rules, clue content undefined
+M191|W|5|contrived|Mystery left unwritten; defendant stalls
+M192|W|5|wrong-mood|Names the quiet one, no puzzle
+M193|X|2|flat|Trivial act with no suspense
+M194|K|8|strong|Secrets plus vote give real reveal
+M195|K|7|strong|Deduction puzzle with a satisfying reveal
+M196|W|6|wrong-mood|Teasable confession, little deduction
+M197|W|5|contrived|Atmospheric hook with no payoff
+M198|W|5|contrived|Invents partner secrets, nothing gets revealed
+M199|X|3|wrong-mood|Whimsy vote, no mystery
+M200|K|7|strong|Past alibis make good lie detection
+M201|X|3|contrived|Very rare act, table stays silent
+M202|W|5|wrong-mood|Relatable receipt trick, not suspense
+M203|W|5|wrong-mood|Most couples have; nothing to solve
+M204|W|6|stock|Good bluffing, duplicates talent card
+M205|K|8|strong|Tight clue-and-guess, different every time
+M206|X|3|contrived|Wordy hypothetical that invites friction
+M207|W|5|contrived|Rarely true, and cannot be discussed
+M208|W|4|wrong-mood|Sincere reflection, nothing mysterious
+M209|W|5|wrong-mood|Secret-keeper vote without suspense
+M210|W|5|nobody-else-acts|Self-report; others should spot the tell
+M211|W|5|flat|Weak contrast teens barely remember
+M212|K|7|strong|Confident past mistakes make lively bluffs
+M213|K|7|strong|Specific snacks reveal childhood memories
+M214|W|5|flat|Format preference, no memory requested
+M215|W|6|wordy|Evocative, but overprescribes the scene
+M216|W|6|flat|Tiffin memories never actually invited
+M217|W|4|contrived|Both finds rare; choice means little
+M218|W|5|flat|Aesthetic preference yields few stories
+M219|K|7|strong|Triggers humming and shared memories
+M220|K|8|strong|Siblings argue who dodged the job
+M221|K|7|strong|Instant shared images, funny family answers
+M222|W|5|contrived|Assumes a specific remembered wrong turn
+M223|K|8|strong|Kid secrets and parent version collide
+M224|W|4|wrong-mood|Present-day thrift, not nostalgia
+M225|W|5|contrived|Oddly specific options nobody would know
+M226|W|5|flat|Single blank with little payoff
+M227|K|7|strong|Couples swap looks and doorstep stories
+M228|X|3|stock|Duplicate tech preference, teens lack CDs
+M229|K|7|strong|Charming surprises and good bluff material
+M230|K|7|strong|Specific shared evening partner gets hear
+M231|K|8|strong|Shared disaster both partners love retelling
+M232|K|8|strong|Sensory detail makes partner feel cherished
+M233|K|7|strong|Easy childhood comparisons lead to stories
+M234|X|1|wrong-mood|No nostalgia; bizarre premise
+M235|W|4|wrong-mood|Present arcade choice, no memory
+M236|W|5|wrong-mood|Fantasy pick, no real memory
+M237|W|6|nobody-else-acts|Good milestone, many lack solo trips
+M238|K|8|strong|Siblings co-perform their shared history
+M239|K|7|strong|Everyone recalls a temperamental machine
+M240|W|5|flat|Nods of agreement, little story
+M241|W|4|flat|Similar hypotheticals, nobody does anything
+M242|W|5|contrived|Narrow act, mild boldness
+M243|W|5|flat|Generic prank list, nothing performed
+M244|W|6|unclear|Frantic fun, but the dare is undefined
+M245|K|7|strong|Bold honest nudge sparks real debate
+M246|W|5|nobody-else-acts|Should be acted, not merely listed
+M247|K|7|strong|Real impulsive adventures invite follow-ups
+M248|K|7|strong|Universal send-and-hide panic
+M249|X|3|unclear|Convoluted instructions, no boldness
+M250|W|6|stock|Recognisable, but repeats detour votes
+M251|K|7|strong|Vivid swagger; table cites evidence
+M252|W|6|stock|Strong topic, overlaps other impulse stories
+M253|X|3|unclear|Vague flirty pairs, nothing bold
+M254|W|4|unsafe|Reading private drafts risks real exposure
+M255|K|7|strong|Cheeky scenario invites acted answers
+M256|K|8|strong|Couples duel until someone cracks up
+M257|K|7|strong|Casting teammates sparks protest and laughter
+M258|W|4|unclear|Jumbled trio with no boldness
+M259|K|8|strong|Whole room works to break them
+M260|W|4|unsafe|Frames private data exposure as boldness
+M261|W|6|stock|Good story, repeats first-move card
+M262|K|7|strong|Low-risk performance with a real reveal
+M263|W|5|unsafe|Can reopen real conflicts at table
+M264|X|3|flat|Generic quick picks, no boldness
+M265|W|4|unsafe|Rewards stirring trouble between friends
+M266|W|4|contrived|Convoluted setup, hard to answer
+M267|W|5|flat|Self-referential and mild admission
+M268|W|5|contrived|Recovery from loud voice note unclear
+M269|W|5|flat|Expect skydiving and bungee every time
+M270|X|4|stock|Duplicates the surprise booking card
+M271|W|4|flat|Pretty images, no chemistry or debate
+M272|K|7|strong|Reveals a real affection cue
+M273|W|5|flat|Matching pick with no reveal
+M274|W|4|contrived|Staged meet-cute ending in a kiss
+M275|W|4|contrived|Tiny bowling premise, weak romance
+M276|K|8|strong|Friends confirm and tease the tell
+M277|W|5|flat|Abstract prompt invites generic lines
+M278|K|7|strong|Nicknames, performance and real shared history
+M279|K|8|strong|Couples co-create their origin for others
+M280|K|8|strong|Intimate noticing with mutual guessing
+M281|W|6|wordy|Nice appreciation, overlong instructions
+M282|W|5|flat|Generic picks not aimed at anyone
+M283|W|6|contrived|Sweet, but festival-prep limit stalls
+M284|W|5|flat|General type talk, not relationship
+M285|K|8|strong|Secret crush signal draws blushes, questions
+M286|K|7|strong|Partner team habit invites agreement
+M287|X|3|flat|Outing preference with no romance
+M288|K|8|strong|Partner reacts and protests the signal
+M289|X|2|contrived|Detached fictional premise nobody cares about
+M290|K|7|strong|Playful pick invites teasing and acting
+M291|K|7|strong|Partner relives a chosen memory
+M292|W|6|stock|Near-duplicate of the story-song card
+M293|W|6|nobody-else-acts|May recall an ex beside partner
+M294|K|7|strong|Reveals what each values together
+M295|W|6|stock|Countdown works, options are cliche
+M296|W|5|contrived|Sleeve trigger forces the answer
+M297|W|5|flat|Two safe options, little surprise
+M298|K|7|strong|Vote teases crushes, playful blushing
+M299|W|5|flat|Too open; flowers ends it
+M300|K|8|strong|Concrete promise partner actually benefits from
+M301|W|4|wrong-mood|No roast or comeback here
+M302|K|7|strong|Invites friends to roast your spending
+M303|X|3|unclear|Nonsensical exchange with nothing to roast
+M304|W|5|flat|Mild photo moment, barely a roast
+M305|K|7|strong|Sharp accusation sparks denials and comebacks
+M306|K|8|strong|Vivid roast; accused couple must defend
+M307|K|7|strong|Options roast the friend's follow-through
+M308|K|7|strong|Specific escape artist, easy pile-on
+M309|X|2|wrong-mood|Laundry ranking, no roast
+M310|W|5|wrong-mood|Opinions without a target
+M311|W|6|unclear|Good target, muddled classic-roles wording
+M312|K|8|strong|Performed excuse the room can prosecute
+M313|W|4|wrong-mood|Fridge inventory with no sting
+M314|W|4|wordy|Mean-spirited, long, few will admit
+M315|W|6|contrived|Assumes blurry photos; make it vote
+M316|K|7|strong|Roasts the sore loser, table argues
+M317|W|6|wrong-mood|Nice guessing game with no bite
+M318|W|5|wrong-mood|Cute confession that spoils hiding place
+M319|W|5|flat|Mild housemate gripe, little bite
+M320|W|5|flat|Narrow self-mockery, no comeback
+M321|X|3|wrong-mood|Work gripe, nobody gets roasted
+M322|W|5|flat|Third-person list with no target
+M323|K|8|strong|Roasts planner and oblivious friend together
+M324|W|6|nobody-else-acts|Friends should invent your exposed genres
+M325|W|4|flat|Harmless habit with no sting
+M326|W|4|unclear|Muddled parcel wording, weak jab
+M327|W|6|wordy|Fun accusation, overcomplicated follow-up
+M328|K|7|strong|Hypocrisy confession; friends demand the song
+M329|W|6|flat|Needs a named target to bite
+M330|W|5|flat|Targets a friend, little roasting room
+M331|W|4|unclear|Florid vibe choice without flirtation
+M332|K|7|strong|Partner knows which text; flirty looks
+M333|W|4|stock|Scripted kiss interchangeable with others
+M334|X|3|stock|Near-duplicate of scripted chin kiss
+M335|W|6|flat|Nice compliment, little flirtatious tension
+M336|K|8|strong|Live flirtation with a visible reaction
+M337|W|5|flat|Wordy options, little disagreement
+M338|W|4|wrong-mood|Party energy, not spicy
+M339|W|5|wrong-mood|Shy-crush gag with little heat
+M340|W|6|stock|Standard flirt triple, answers expected
+M341|W|5|flat|Both pleasant, little to reveal
+M342|K|8|strong|Disputed history sparks playful argument
+M343|W|6|stock|Mood breaker helps, rest is familiar
+M344|W|4|wordy|Mundane wink padded with placeholders
+M345|W|5|flat|Flattery vote with predictable winner
+M346|K|6|strong|Performed hype gets easy laughs
+M347|K|7|strong|Couples exposed, phone-checking jokes follow
+M348|K|7|strong|Flirting mishaps make funny stories
+M349|W|6|wordy|Charming image, soft and overlong
+M350|W|5|unclear|Who asks and answers is muddled
+M351|K|8|strong|Wrong-chat flirt story gets big reactions
+M352|X|3|stock|Another scripted kiss, no table play
+M353|K|7|strong|Teases target while others chime in
+M354|K|9|strong|Impressions, partner ratings, personal every time
+M355|W|5|flat|No check step, bland categories
+M356|K|7|strong|Absurd pickup lines everyone can try
+M357|W|5|flat|Near-identical options
+M358|W|5|stock|Another optional-kiss routine
+M359|K|8|strong|Partner tries lines while table reacts
+M360|W|5|contrived|Crude vote with little beyond it
+M361|K|8|strong|Honours the caretaker with warm recognition
+M362|W|4|wrong-mood|Activity preference, no appreciation
+M363|W|4|flat|Obvious answer, nobody appreciated
+M364|K|7|strong|Shows attentive care for a friend
+M365|W|5|flat|Object pick, no warmth exchanged
+M366|K|8|strong|Honours real loyalty with touching stories
+M367|K|8|strong|Specific thanks partner rarely hears
+M368|K|7|strong|Friendship values surface with reasons
+M369|K|8|strong|Appreciation wrapped in playful naming
+M370|W|4|flat|Afternoon preference, no appreciation
+M371|W|5|wrong-mood|Game-night blank, nobody is appreciated
+M372|K|9|strong|Vivid devotion, both funny and moving
+M373|W|5|unclear|Tangled phrasing and hard recall
+M374|K|8|strong|Affectionate teasing of the feeder friend
+M375|K|8|strong|Generous offer can start real plans
+M376|W|6|contrived|Moving, but ranks parents and assumes both
+M377|K|7|strong|Shows how people like being celebrated
+M378|W|6|wordy|Care styles matter, options overwritten
+M379|K|7|strong|Teaches how to comfort a friend
+M380|X|3|wrong-mood|Snack pick, no appreciation
+M381|W|5|flat|Drive preference with little affection
+M382|W|6|wordy|Kind idea, overcomplicated wording
+M383|W|4|wrong-mood|Food guess, nothing appreciative
+M384|X|3|wrong-mood|Mini-golf style is not wholesome
+M385|W|6|wordy|Tender trade-off, long-winded
+M386|X|3|wrong-mood|Activity choice with no appreciation
+M387|K|8|strong|Real sibling gratitude with kind fallback
+M388|K|7|strong|Credits the generous classmate
+M389|K|8|strong|Direct thanks that surprises the friend
+M390|X|2|stock|Duplicate comfort pick, no warmth

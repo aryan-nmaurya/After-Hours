@@ -1,0 +1,129 @@
+sheet,number,card_id,mood,model_verdict,model_score
+1-adult-friends,1,ag5_w03_mec_049,competitive,K,7
+1-adult-friends,2,ag4_w04_soc_148,icebreaker,W,6
+1-adult-friends,3,ag_w2d3_064,romantic,K,7
+1-adult-friends,4,ag_w2a2_065,nostalgic,W,5
+1-adult-friends,5,ag4_w05_com_071,awkward,W,5
+1-adult-friends,6,ag5_w01_thr_055,reckless,K,7
+1-adult-friends,7,ag_w3d2_025,reckless,K,7
+1-adult-friends,8,ag5_w02_thr_113,reckless,W,5
+1-adult-friends,9,ag_w2d1_040,wholesome,X,3
+1-adult-friends,10,ag_w3d4_058,nostalgic,K,7
+1-adult-friends,11,ag5_w02_mec_043,savage,W,5
+1-adult-friends,12,ag_b130_ice_05,icebreaker,K,7
+1-adult-friends,13,ag5_w01_mec_021,chaotic,X,3
+1-adult-friends,14,ag5_w05_rel_104,romantic,W,5
+1-adult-friends,15,ag5_w02_soc_021,nostalgic,K,7
+1-adult-friends,16,ag5_w01_mec_119,competitive,W,4
+1-adult-friends,17,ag_w3e2_135,romantic,K,7
+1-adult-friends,18,ag4_w03_com_005,funny,K,8
+1-adult-friends,19,ag4_w04_com_095,awkward,W,5
+1-adult-friends,20,ag5_w01_rel_114,spicy,K,7
+1-adult-friends,21,ag4_w03_thr_060,reckless,W,4
+1-adult-friends,22,ag_s3c4_007,deep,K,7
+1-adult-friends,23,ag4_w02_soc_115,wholesome,W,6
+1-adult-friends,24,ag_w3a4_001,deep,K,8
+1-adult-friends,25,ag_w2d3_070,awkward,W,6
+1-adult-friends,26,ag5_w01_com_137,savage,X,3
+1-adult-friends,27,ag_w3e3_115,wholesome,K,8
+1-adult-friends,28,ag5_w03_soc_120,wholesome,K,7
+1-adult-friends,29,ag5_w01_soc_121,icebreaker,W,5
+1-adult-friends,30,ag5_w02_mec_154,spicy,K,6
+1-adult-friends,31,ag5_w02_thr_099,mysterious,K,8
+1-adult-friends,32,ag5_w02_soc_058,wholesome,W,4
+2-couples,1,ag4_w05_rel_097,romantic,W,5
+2-couples,2,ag4_w05_com_100,awkward,X,3
+2-couples,3,ag_w2a6_034,romantic,K,8
+2-couples,4,ag5_w02_soc_178,wholesome,K,8
+2-couples,5,ag_w2c5_052,spicy,K,7
+2-couples,6,ag5_w01_mec_129,savage,K,7
+2-couples,7,ag4_w05_thr_171,mysterious,W,6
+2-couples,8,ag5_w04_thr_181,chaotic,K,7
+2-couples,9,ag5_w05_thr_192,chaotic,K,7
+2-couples,10,ag_w3c3_089,spicy,W,5
+2-couples,11,ag4_w04_thr_184,reckless,W,6
+2-couples,12,ag5_w03_rel_107,spicy,K,8
+2-couples,13,ag5_w02_mec_114,competitive,X,3
+2-couples,14,ag_w2a7_038,chaotic,W,5
+2-couples,15,ag5_w05_soc_166,deep,W,6
+2-couples,16,ag4_w02_rel_184,spicy,K,8
+2-couples,17,ag4_w02_soc_187,nostalgic,K,7
+2-couples,18,ag_w2d7_032,icebreaker,K,7
+2-couples,19,ag4_w01_rel_196,spicy,K,8
+2-couples,20,ag5_w04_mec_173,savage,W,4
+2-couples,21,ag_w3e2_149,awkward,W,4
+2-couples,22,ag5_w04_soc_175,wholesome,W,4
+2-couples,23,ag4_w01_rel_164,chaotic,K,7
+2-couples,24,ag5_w01_mec_134,spicy,K,7
+2-couples,25,ag5_w01_rel_130,spicy,W,6
+2-couples,26,ag5_w04_soc_164,deep,K,8
+2-couples,27,ag_w3d3_058,spicy,W,6
+2-couples,28,ag_s3c3_039,spicy,W,5
+2-couples,29,ag_w2b7_057,competitive,K,7
+2-couples,30,ag4_w04_rel_175,romantic,K,7
+2-couples,31,ag5_w05_soc_196,icebreaker,W,5
+2-couples,32,ag5_w03_thr_191,reckless,X,3
+3-teens,1,ag_s3c4_035,icebreaker,K,7
+3-teens,2,ag4_w05_soc_021,nostalgic,K,7
+3-teens,3,ag5_w02_rel_024,deep,K,7
+3-teens,4,ag5_w05_rel_037,romantic,W,4
+3-teens,5,ag5_w04_com_054,savage,W,6
+3-teens,6,ag_w3e2_002,nostalgic,K,8
+3-teens,7,ag_s3c2_014,reckless,K,7
+3-teens,8,ag_w3d4_009,deep,K,7
+3-teens,9,ag_w2d1_047,chaotic,X,1
+3-teens,10,ag4_w05_mec_016,competitive,X,2
+3-teens,11,ag_w2a2_067,chaotic,W,4
+3-teens,12,ag_s1c_002,competitive,K,8
+3-teens,13,ag4_w05_mec_040,competitive,X,3
+3-teens,14,ag5_w04_com_038,awkward,W,5
+3-teens,15,ag_w2b1_049,funny,X,3
+3-teens,16,ag4_w02_mec_074,competitive,X,3
+3-teens,17,ag_w2a3_012,icebreaker,K,7
+3-teens,18,ag5_w04_com_052,awkward,K,7
+3-teens,19,ag5_w04_rel_093,romantic,K,7
+3-teens,20,ag5_w02_rel_023,nostalgic,W,4
+3-teens,21,ag5_w03_com_086,savage,X,2
+3-teens,22,ag_w2d2_079,icebreaker,K,7
+3-teens,23,ag_w2c2_057,savage,W,5
+3-teens,24,ag4_w02_thr_093,mysterious,K,8
+3-teens,25,ag4_w05_rel_001,wholesome,K,8
+3-teens,26,ag5_w02_mec_045,reckless,W,4
+3-teens,27,ag4_w02_com_077,funny,K,7
+3-teens,28,ag_w2b3_016,chaotic,W,6
+3-teens,29,ag4_w02_com_059,awkward,W,5
+3-teens,30,ag4_w02_soc_093,icebreaker,K,7
+3-teens,31,ag_s1b_045,nostalgic,X,3
+3-teens,32,ag5_r12_mec_014,deep,K,8
+4-family,1,ag4_w05_rel_002,wholesome,K,7
+4-family,2,ag4_w05_mec_014,chaotic,not rated,
+4-family,3,ag_w3c4_006,deep,W,6
+4-family,4,ag5_w04_thr_025,chaotic,not rated,
+4-family,5,ag_s3c1_010,awkward,not rated,
+4-family,6,ag_w2c1_016,chaotic,W,5
+4-family,7,ag_w3d4_083,icebreaker,K,7
+4-family,8,ag5_w04_thr_019,chaotic,not rated,
+4-family,9,ag5_w03_com_013,funny,not rated,
+4-family,10,ag4_w03_soc_002,deep,W,5
+4-family,11,ag_w2d1_002,funny,not rated,
+4-family,12,ag_w3a1_004,savage,not rated,
+4-family,13,ag_w2c1_051,nostalgic,K,7
+4-family,14,ag_w3e1_022,wholesome,K,8
+4-family,15,ag_w2b1_023,icebreaker,not rated,
+4-family,16,ag_w3b4_003,deep,not rated,
+4-family,17,ag_w2c1_032,funny,not rated,
+4-family,18,ag_w3a4_017,wholesome,not rated,
+4-family,19,ag5_w04_com_017,awkward,not rated,
+4-family,20,ag5_w01_thr_015,mysterious,not rated,
+4-family,21,ag4_w05_rel_008,wholesome,W,4
+4-family,22,ag5_w03_thr_028,chaotic,not rated,
+4-family,23,ag5_w02_com_030,funny,not rated,
+4-family,24,ag_w3b1_016,savage,not rated,
+4-family,25,ag4_w02_mec_011,nostalgic,K,8
+4-family,26,ag4_w01_rel_005,chaotic,not rated,
+4-family,27,ag5_w05_mec_002,competitive,X,2
+4-family,28,ag_w2a1_009,chaotic,not rated,
+4-family,29,ag_w2c1_053,chaotic,not rated,
+4-family,30,ag_w3d1_015,funny,not rated,
+4-family,31,ag_w3c2_078,mysterious,not rated,
+4-family,32,ag5_w03_thr_022,chaotic,not rated,

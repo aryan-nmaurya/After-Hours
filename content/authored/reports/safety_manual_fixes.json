@@ -1,0 +1,370 @@
+{
+ "ag_s1f_047": {
+  "text": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each have 20 seconds to craft a dramatic movie-poster pose ending in a warm hug with their own partner. Room picks the winner!"
+ },
+ "ag_w2a7_002": {
+  "text": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pause for a quiet freeze-frame, whisper one teasing weekend wish to their own partner only, and offer a soft cheek kiss if both want."
+ },
+ "ag_w2a7_003": {
+  "text": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} may each share a sweet lip kiss with their own partner only — completely optional, only if both want."
+ },
+ "ag_w2b7_042": {
+  "text": "Optional within each couple — skip anytime: If mutual, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each strike an album-cover hug pose with their own partner only — bonus fun if the room invents a title!"
+ },
+ "ag_w2b7_043": {
+  "text": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each tell their own partner one thank-you from this week, then offer a gentle forehead kiss if both want."
+ },
+ "ag_s3c3_027": {
+  "text": "Optional within each couple — skip anytime: if both want with their own partner only, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} hold eye contact, whisper one playful weekend plan, and share a soft cheek kiss."
+ },
+ "ag_w3a3_035": {
+  "text": "Optional within each couple — skip anytime: forget the room for a beat — if mutual, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} wrap up their own partner in a cozy hug and murmur one thing they adore tonight."
+ },
+ "ag_w3a3_038": {
+  "text": "Optional within each couple — skip anytime: turn up the spark right here — if mutual, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} trade one flirty line with their own partner and share a lingering cheek kiss."
+ },
+ "ag_w3b3_063": {
+  "text": "Optional within each couple — skip anytime: give the room a little warmth — if both want, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} trade one sweet gratitude line with their own partner and share a forehead kiss."
+ },
+ "ag_w3c3_062": {
+  "text": "Optional within each couple — skip anytime: cozy pause — if both want, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} share a warm side-hug with their own partner and name their favorite trip memory together."
+ },
+ "ag_w3c3_065": {
+  "text": "Optional within each couple — skip anytime: sweet checkpoint — if mutual, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pick their partner's best smile memory and seal it with a soft forehead kiss."
+ },
+ "ag_w3c3_067": {
+  "text": "Optional within each couple — skip anytime: flirty interlude — if both want, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} trade one cheeky compliment about their own partner's outfit and share a cheek kiss."
+ },
+ "ag_w3d3_065": {
+  "text": "Optional within each couple — skip anytime: soft spotlight — if mutual, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each whisper one small gratitude to their own partner and seal it with a tender forehead kiss."
+ },
+ "ag_b130_spi_03": {
+  "text": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, share a kiss with your own partner only, and only if you both want to."
+ },
+ "ag_w2a5_038": {
+  "options": [
+   "Slow eye-contact tension",
+   "Unapologetic direct flirting"
+  ]
+ },
+ "ag_w3e2_010": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_rel_032": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_002": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_008": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_012": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_017": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_023": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_025": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w01_thr_027": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w02_rel_032": {
+  "primary_mood": "funny",
+  "mood_tags": [
+   "funny"
+  ]
+ },
+ "ag4_w02_com_059": {
+  "text": "Would you rather sing your shower song at dinner or call your teacher 'Mom'?",
+  "options": [
+   "Sing at dinner",
+   "Call the teacher Mom"
+  ]
+ },
+ "ag4_w02_com_127": {
+  "text": "Would you rather have this table rank your cooking or your dance moves?",
+  "options": [
+   "Rank my cooking",
+   "Rank my dancing"
+  ]
+ },
+ "ag4_w02_soc_073": {
+  "text": "Which is funnier to bring back: your old haircut or your old catchphrase?",
+  "options": [
+   "Old haircut",
+   "Old catchphrase"
+  ]
+ },
+ "ag4_w02_thr_035": {
+  "text": "Give one clue about an old nickname. The group gets three guesses."
+ },
+ "ag4_w02_thr_063": {
+  "text": "Would you rather let the group pick your next haircut or your next outfit?",
+  "options": [
+   "My next haircut",
+   "My next outfit"
+  ]
+ },
+ "ag4_w02_thr_104": {
+  "text": "Name the strangest thing you ever bought late at night. Others guess why."
+ },
+ "ag4_w02_thr_127": {
+  "text": "Would you rather say your boldest opinion now or let the group guess it?",
+  "options": [
+   "Say it now",
+   "Let them guess"
+  ]
+ },
+ "ag4_w03_mec_038": {
+  "text": "Would you rather redo your worst photo pose or your old favorite dance?",
+  "options": [
+   "Worst photo pose",
+   "Old favorite dance"
+  ]
+ },
+ "ag4_w03_thr_060": {
+  "text": "Would you rather sing your answers or rap them for two rounds?",
+  "options": [
+   "Sing my answers",
+   "Rap my answers"
+  ]
+ },
+ "ag4_w03_thr_099": {
+  "text": "Tell us one message you almost sent. The group guesses who it was for."
+ },
+ "ag4_w04_mec_065": {
+  "text": "Would you rather let the group hear you practice a compliment or an apology?",
+  "options": [
+   "A compliment",
+   "An apology"
+  ]
+ },
+ "ag4_w04_mec_128": {
+  "text": "Would you rather have your crush watch you dance or hear you sing?",
+  "options": [
+   "Watch me dance",
+   "Hear me sing"
+  ]
+ },
+ "ag4_w04_mec_181": {
+  "text": "Couples, would your partner pick your outfits or your meals for a week? Matching answers score.",
+  "options": [
+   "Outfits",
+   "Meals"
+  ]
+ },
+ "ag4_w06_sf_018": {
+  "text": "Would you rather flirt badly for a minute or give one very serious compliment?",
+  "options": [
+   "Flirt badly",
+   "Serious compliment"
+  ]
+ },
+ "ag5_w01_com_084": {
+  "text": "Would you rather have your old school essays read out or your childhood drawings shown?",
+  "options": [
+   "Old essays",
+   "Childhood drawings"
+  ]
+ },
+ "ag5_w01_mec_126": {
+  "text": "Would you rather learn who talks about you most, or what they say?",
+  "options": [
+   "Who talks",
+   "What they say"
+  ]
+ },
+ "ag5_w01_thr_042": {
+  "text": "Act out your last weekend with no words. Others guess what you did."
+ },
+ "ag5_w01_thr_097": {
+  "text": "Show us the boldest way you could imagine quitting a job."
+ },
+ "ag5_w01_thr_127": {
+  "text": "Would you rather admit one white lie or let a friend guess three?",
+  "options": [
+   "Admit one",
+   "Let them guess"
+  ]
+ },
+ "ag5_w02_mec_055": {
+  "text": "Would you rather bow to everyone you meet or miss every high five?",
+  "options": [
+   "Bow to everyone",
+   "Miss every high five"
+  ]
+ },
+ "ag5_w03_mec_130": {
+  "text": "Would you rather be famous here for bad advice or bad jokes?",
+  "options": [
+   "Bad advice",
+   "Bad jokes"
+  ]
+ },
+ "ag5_w04_com_077": {
+  "text": "Would you rather be known for always being late or always saying 'I told you so'?",
+  "options": [
+   "Always late",
+   "I told you so"
+  ]
+ },
+ "ag5_w04_mec_064": {
+  "text": "Would you rather get roasted for your handwriting or your laugh?",
+  "options": [
+   "My handwriting",
+   "My laugh"
+  ]
+ },
+ "ag5_w05_thr_066": {
+  "text": "Would you rather learn everyone's secret skill or keep yours hidden forever?",
+  "options": [
+   "Learn theirs",
+   "Keep mine secret"
+  ]
+ },
+ "ag_s1b_008": {
+  "text": "Would you rather sing your guilty-pleasure song or dance to it?",
+  "options": [
+   "Sing it",
+   "Dance to it"
+  ]
+ },
+ "ag_s1b_018": {
+  "text": "Would you rather tell your crush one honest thought or hear one of theirs?",
+  "options": [
+   "Tell mine",
+   "Hear theirs"
+  ]
+ },
+ "ag_s1b_022": {
+  "text": "{player_name}, would you rather roast {target_name}'s cooking or their driving?",
+  "options": [
+   "Their cooking",
+   "Their driving"
+  ]
+ },
+ "ag_s3c1_020": {
+  "text": "Would you rather defend your music taste or your worst haircut on stage?",
+  "options": [
+   "Music taste",
+   "Worst haircut"
+  ]
+ },
+ "ag_s3c2_001": {
+  "text": "{player_name}, {target_name} gets 15 seconds to guess three things about your day."
+ },
+ "ag_s3c2_003": {
+  "text": "Everyone points at once. The most-picked player has 20 seconds to tell a bold story."
+ },
+ "ag_s3c2_009": {
+  "text": "Would you rather answer one yes-or-no question honestly or do a dare they pick?",
+  "options": [
+   "Honest answer",
+   "Their dare"
+  ]
+ },
+ "ag_w2b2_055": {
+  "text": "Would you rather have your eye-rolls counted out loud or your excuses ranked?",
+  "options": [
+   "Count my eye-rolls",
+   "Rank my excuses"
+  ]
+ },
+ "ag_w2d4_063": {
+  "text": "Would you rather hold eye contact for ten seconds or give a bold compliment?",
+  "options": [
+   "Eye contact",
+   "Bold compliment"
+  ]
+ },
+ "ag_w3a2_001": {
+  "text": "{player_name}, {target_name} picks a topic. Tell a bold story about it in 20 seconds."
+ },
+ "ag_w3a2_004": {
+  "text": "{player_name}, take 15 seconds to announce your weekend plan like a movie hero."
+ },
+ "ag_w3a2_013": {
+  "text": "Would you rather be questioned by the whole group or by the nosiest person?",
+  "options": [
+   "The whole group",
+   "The nosiest person"
+  ]
+ },
+ "ag_w3a5_032": {
+  "text": "Teams, would you rather say your best flirting line or act out your worst?",
+  "options": [
+   "Say the best",
+   "Act the worst"
+  ]
+ },
+ "ag_w3b2_001": {
+  "text": "{player_name}, {target_name} names a food. Argue it is the worst food in 20 seconds."
+ },
+ "ag_w3b5_047": {
+  "text": "Would you rather share your worst flirting fail or rate everyone's flirting?",
+  "options": [
+   "My worst fail",
+   "Rate everyone"
+  ]
+ },
+ "ag_w3b5_059": {
+  "text": "{player_name}, would you rather defend your worst opinion or attack {target_name}'s?",
+  "options": [
+   "Defend mine",
+   "Attack theirs"
+  ]
+ },
+ "ag_w3c2_023": {
+  "text": "Would you rather confess a small rule you broke or act it out?",
+  "options": [
+   "Confess it",
+   "Act it out"
+  ]
+ },
+ "ag_w3d2_008": {
+  "text": "{player_name}, you have 15 seconds to explain why you never reply on time."
+ },
+ "ag_w3b1_040": {
+  "text": "Would you rather let the group pick your nickname or your entrance song?",
+  "options": [
+   "My nickname",
+   "My entrance song"
+  ]
+ },
+ "ag_w3c2_038": {
+  "text": "{player_name}, describe your shirt as if it were a famous painting."
+ }
+}

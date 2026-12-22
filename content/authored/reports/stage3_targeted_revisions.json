@@ -1,0 +1,1110 @@
+{
+  "ag_w3c2_002": {
+    "source": "batches/stage3_5000/w3c_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c2_002",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "adult",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "chaotic",
+        "competitive"
+      ],
+      "intensity": 5,
+      "topic_tags": [
+        "press_conference",
+        "alibi"
+      ],
+      "concept_family": "improvisation",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 30,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "FAKE ALIBI PRESS CONFERENCE: {player_name} and {target_name}, stand back-to-back as co-suspects explaining why a mysterious trophy vanished from a gala. Take 3 rapid room questions — if your facts clash, both take the next truth."
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c2_002",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "adult",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "chaotic",
+        "competitive"
+      ],
+      "intensity": 5,
+      "topic_tags": [
+        "press_conference",
+        "alibi"
+      ],
+      "concept_family": "improvisation",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 30,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name} and {target_name}, you both claim you had nothing to do with the missing gala trophy. Take three questions from the room without checking each other's answers. The room votes for your funniest contradiction. Both players can pass."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c2_004": {
+    "source": "batches/stage3_5000/w3c_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c2_004",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "adult",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "savage",
+        "funny"
+      ],
+      "intensity": 4,
+      "topic_tags": [
+        "alarm_list",
+        "phone_dare"
+      ],
+      "concept_family": "creative_confessions",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 20,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, nerve check: read out the labels of your first 3 phone alarms in a dramatic movie-trailer voice. If any alarm has a weird label, explain the real backstory in 15 seconds. Skip anytime."
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c2_004",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "adult",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "savage",
+        "funny"
+      ],
+      "intensity": 4,
+      "topic_tags": [
+        "alarm_list",
+        "phone_dare"
+      ],
+      "concept_family": "creative_confessions",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 20,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, make up three alarm labels for a villain who's trying to look normal. Read them in your best movie-trailer voice. The room picks the one they'd hate to wake up to."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c2_072": {
+    "source": "batches/stage3_5000/w3c_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c2_072",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "teen",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "competitive",
+        "chaotic"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "detective_exam",
+        "alibi"
+      ],
+      "concept_family": "guessing",
+      "entertainment_style": "mystery_bluff",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 20,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, act as detective for 20 seconds: ask {target_name} exactly two yes-or-no questions about their favorite midnight snack spot, then guess which exact detail they invented."
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c2_072",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "dare",
+      "maturity_bucket": "teen",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": true,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "competitive",
+        "chaotic"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "detective_exam",
+        "alibi"
+      ],
+      "concept_family": "guessing",
+      "entertainment_style": "mystery_bluff",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 20,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{target_name}, describe your ideal midnight snack spot with one real detail and one made-up detail. {player_name}, ask two yes-or-no questions, then call the fake. Reveal it after the guess."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c2_075": {
+    "source": "batches/stage3_5000/w3c_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c2_075",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "teen",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "competitive",
+        "funny"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "tell_sign",
+        "bluff"
+      ],
+      "concept_family": "bluffing",
+      "entertainment_style": "mystery_bluff",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, if someone were trying to tell whether you are bluffing right now, what tiny giveaway would betray you first?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c2_075",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "teen",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "competitive",
+        "funny"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "tell_sign",
+        "bluff"
+      ],
+      "concept_family": "bluffing",
+      "entertainment_style": "mystery_bluff",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, tell the room two harmless things you did this week, one true and one made up. Can they spot your bluff? Once they've voted, tell them what you thought would give you away."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c2_076": {
+    "source": "batches/stage3_5000/w3c_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c2_076",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "adult",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "deep",
+        "reckless"
+      ],
+      "intensity": 5,
+      "topic_tags": [
+        "secret_chapter",
+        "confession"
+      ],
+      "concept_family": "hidden_information",
+      "entertainment_style": "bold_confession",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, what is a silent clue you noticed about someone in your circle weeks before the whole story came out — and kept entirely to yourself?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c2_076",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "adult",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "mysterious",
+      "mood_tags": [
+        "mysterious",
+        "deep",
+        "reckless"
+      ],
+      "intensity": 5,
+      "topic_tags": [
+        "secret_chapter",
+        "confession"
+      ],
+      "concept_family": "hidden_information",
+      "entertainment_style": "bold_confession",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, when did you confidently misread a harmless clue and realize you were wrong? Leave names out. Tell the room the clue first and let them guess what you thought it meant."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c3_046": {
+    "source": "batches/stage3_5000/w3c_03_relationships.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c3_046",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "bold_relationship_questions",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "adult",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 1,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "spicy",
+      "mood_tags": [
+        "spicy",
+        "romantic"
+      ],
+      "intensity": 4,
+      "topic_tags": [
+        "attraction",
+        "voice",
+        "flirting"
+      ],
+      "concept_family": "relationship_chemistry",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_03",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, which exact tone of {partner_name}'s voice immediately grabs your full attention from clear across the room?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c3_046",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "bold_relationship_questions",
+      "game_id": "truth_or_dare",
+      "prompt_kind": "truth",
+      "maturity_bucket": "adult",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 1,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "spicy",
+      "mood_tags": [
+        "spicy",
+        "romantic"
+      ],
+      "intensity": 4,
+      "topic_tags": [
+        "attraction",
+        "voice",
+        "flirting"
+      ],
+      "concept_family": "relationship_chemistry",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_03",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, which would make it harder to keep a straight face across a crowded room: {partner_name} saying your name like it's an inside joke or dropping it into a ridiculously formal toast? Pick one. If they feel like it, they can give you a sample."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c4_005": {
+    "source": "batches/stage3_5000/w3c_04_social.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c4_005",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "hot_seat",
+      "prompt_kind": "hot_seat",
+      "maturity_bucket": "normal",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "deep",
+      "mood_tags": [
+        "deep",
+        "wholesome"
+      ],
+      "intensity": 2,
+      "topic_tags": [
+        "first_salary",
+        "family_pride"
+      ],
+      "concept_family": "real_life_social_situations",
+      "entertainment_style": "social_spark",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_04",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, if you earned a surprise first paycheck tomorrow, who is the very first person you would treat and what would you buy them?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c4_005",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "hot_seat",
+      "prompt_kind": "hot_seat",
+      "maturity_bucket": "normal",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "deep",
+      "mood_tags": [
+        "deep",
+        "wholesome"
+      ],
+      "intensity": 2,
+      "topic_tags": [
+        "first_salary",
+        "family_pride"
+      ],
+      "concept_family": "real_life_social_situations",
+      "entertainment_style": "social_spark",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_04",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, what small kindness made a bigger difference than anyone realized? Tell us what happened, then pick one part of it you'd like to pass on."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3c4_057": {
+    "source": "batches/stage3_5000/w3c_04_social.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3c4_057",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "friendship_test",
+      "prompt_kind": "preference",
+      "maturity_bucket": "normal",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 1,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "siblings",
+        "relatives"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "nostalgic",
+      "mood_tags": [
+        "nostalgic"
+      ],
+      "intensity": 1,
+      "topic_tags": [
+        "exam_notes",
+        "stationery"
+      ],
+      "concept_family": "memory_activities",
+      "entertainment_style": "social_spark",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_04",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, during school exams, what stationery item did {friend_name} guard like treasure?"
+      },
+      "options": {
+        "en": [
+          "A favorite smooth gel pen",
+          "The geometry box compass",
+          "Colourful highlighters"
+        ]
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3c4_057",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "friendship_test",
+      "prompt_kind": "preference",
+      "maturity_bucket": "normal",
+      "targeting_type": "PAIR",
+      "min_eligible_pairs": 1,
+      "allowed_relationships": [
+        "friends",
+        "best_friends",
+        "siblings",
+        "relatives"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 2,
+      "group_size_max": 20,
+      "primary_mood": "nostalgic",
+      "mood_tags": [
+        "nostalgic"
+      ],
+      "intensity": 1,
+      "topic_tags": [
+        "exam_notes",
+        "stationery"
+      ],
+      "concept_family": "memory_activities",
+      "entertainment_style": "social_spark",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3c_04",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{friend_name}, guess which school supply {player_name} would have guarded like treasure. Lock in your pick, then let them reveal their answer."
+      },
+      "options": {
+        "en": [
+          "A smooth gel pen",
+          "A geometry compass",
+          "A pack of highlighters",
+          "A fresh block eraser"
+        ]
+      }
+    }
+  },
+  "ag_w3d2_034": {
+    "source": "batches/stage3_5000/w3d_02_thrill.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3d2_034",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "rapid_fire",
+      "prompt_kind": "rapid",
+      "maturity_bucket": "teen",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "funny",
+        "competitive"
+      ],
+      "intensity": 2,
+      "topic_tags": [
+        "speed_round",
+        "phone_habit"
+      ],
+      "concept_family": "quick_thinking",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 15,
+      "coordination_mode": "engine_tracked",
+      "batch_id": "stage3_w3d_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, 15 seconds: low battery panic, endless alarms, or unopened tabs?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3d2_034",
+      "content_pack": "core_20k",
+      "adult_category": "",
+      "game_id": "rapid_fire",
+      "prompt_kind": "rapid",
+      "maturity_bucket": "teen",
+      "targeting_type": "INDIVIDUAL",
+      "min_eligible_pairs": 0,
+      "allowed_relationships": [
+        "any"
+      ],
+      "prohibited_relationships": [],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 3,
+      "group_size_max": 20,
+      "primary_mood": "reckless",
+      "mood_tags": [
+        "reckless",
+        "funny",
+        "competitive"
+      ],
+      "intensity": 2,
+      "topic_tags": [
+        "speed_round",
+        "phone_habit"
+      ],
+      "concept_family": "quick_thinking",
+      "entertainment_style": "live_chaos",
+      "surprise_eligible": true,
+      "timer_hint_seconds": 15,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3d_02",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{player_name}, you have 15 seconds to pitch one terrible phone feature for each problem: low battery, too many alarms, and fifty open tabs. The room picks the feature it would uninstall first."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3d5_087": {
+    "source": "batches/stage3_5000/w3d_05_mechanics.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3d5_087",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "couple_vs_couple_competitions",
+      "game_id": "wrong_answers_only",
+      "prompt_kind": "wrong_answer",
+      "maturity_bucket": "adult",
+      "targeting_type": "COUPLE_VS_COUPLE",
+      "min_eligible_pairs": 2,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 4,
+      "group_size_max": 20,
+      "primary_mood": "funny",
+      "mood_tags": [
+        "funny",
+        "savage"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "couple_sync",
+        "fridge",
+        "milk"
+      ],
+      "concept_family": "couple_competition",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "table_coordinated",
+      "cvc_meta": {
+        "scoring_rule": "Funniest couple pitch earns 1 point",
+        "tie_breaker": "Name who bought groceries last"
+      },
+      "batch_id": "stage3_w3d_05",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "Wrong answers only: why does one partner leave exactly two sips of juice inside the carton?"
+      },
+      "options": {
+        "en": []
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3d5_087",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "couple_vs_couple_competitions",
+      "game_id": "wrong_answers_only",
+      "prompt_kind": "wrong_answer",
+      "maturity_bucket": "adult",
+      "targeting_type": "COUPLE_VS_COUPLE",
+      "min_eligible_pairs": 2,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 4,
+      "group_size_max": 20,
+      "primary_mood": "funny",
+      "mood_tags": [
+        "funny",
+        "savage"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "couple_sync",
+        "fridge",
+        "milk"
+      ],
+      "concept_family": "couple_competition",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "table_coordinated",
+      "cvc_meta": {
+        "scoring_rule": "The room votes. The funnier excuse earns one point.",
+        "tie_breaker": "Each couple gives the juice carton a ridiculous warning label. The room votes again."
+      },
+      "batch_id": "stage3_w3d_05",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "Wrong answers only: each couple gives one excuse for leaving two sips of juice in the carton. The room votes for the funnier excuse."
+      },
+      "options": {
+        "en": []
+      }
+    }
+  },
+  "ag_w3d5_095": {
+    "source": "batches/stage3_5000/w3d_05_mechanics.jsonl",
+    "previous": {
+      "canonical_key": "ag_w3d5_095",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "multi_couple_challenges",
+      "game_id": "this_or_that",
+      "prompt_kind": "binary",
+      "maturity_bucket": "adult",
+      "targeting_type": "MULTI_PAIR",
+      "min_eligible_pairs": 2,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 4,
+      "group_size_max": 20,
+      "primary_mood": "competitive",
+      "mood_tags": [
+        "competitive",
+        "funny"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "multi_couple",
+        "hotel",
+        "breakfast"
+      ],
+      "concept_family": "couple_competition",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3d_05",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: room-service tray or live buffet race with own partner?"
+      },
+      "options": {
+        "en": [
+          "Room-service tray in bed",
+          "Live buffet breakfast"
+        ]
+      }
+    },
+    "revised": {
+      "canonical_key": "ag_w3d5_095",
+      "content_pack": "adult_relationship_5k",
+      "adult_category": "multi_couple_challenges",
+      "game_id": "this_or_that",
+      "prompt_kind": "binary",
+      "maturity_bucket": "adult",
+      "targeting_type": "MULTI_PAIR",
+      "min_eligible_pairs": 2,
+      "allowed_relationships": [
+        "partners",
+        "spouses"
+      ],
+      "prohibited_relationships": [
+        "siblings",
+        "parent_child",
+        "child_parent",
+        "relatives"
+      ],
+      "physical_contact_type": "none",
+      "romantic_contact": false,
+      "requires_mutual_willingness": false,
+      "privacy_level": "public",
+      "group_size_min": 4,
+      "group_size_max": 20,
+      "primary_mood": "competitive",
+      "mood_tags": [
+        "competitive",
+        "funny"
+      ],
+      "intensity": 3,
+      "topic_tags": [
+        "multi_couple",
+        "hotel",
+        "breakfast"
+      ],
+      "concept_family": "couple_competition",
+      "entertainment_style": "couple_chemistry",
+      "surprise_eligible": true,
+      "timer_hint_seconds": null,
+      "coordination_mode": "table_coordinated",
+      "batch_id": "stage3_w3d_05",
+      "pack_version": "agent-s3",
+      "localizations": {
+        "en": "{couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: room-service tray or live buffet? Each person predicts their own partner's pick, then everyone reveals their actual pick. One point per correct prediction. Highest score wins; a tie is a draw."
+      },
+      "options": {
+        "en": [
+          "Room-service tray",
+          "Live buffet"
+        ]
+      }
+    }
+  }
+}

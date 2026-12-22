@@ -1,0 +1,177 @@
+Q001 [would_you_rather, teen, ALL_PLAYERS, deep 2] Would you rather hear gentle encouragement after a rough performance or direct notes so you nail the next one? (Gentle encouragement first; Direct notes right away)
+Q002 [rapid_fire, adult, COUPLE_VS_COUPLE, competitive 2] Couple against couple: in 30 seconds, plan your partner's perfect ten-minute fuel stop. They score each detail they truly want; higher total wins, tie goes to best snack.
+Q003 [would_you_rather, teen, ALL_PLAYERS, reckless 3] Would you rather attempt a dramatic half-court blindfolded toss during halftime or MC the entire school pep rally unscripted? (Blindfolded halftime toss; Unscripted pep rally MC)
+Q004 [most_likely_to, adult, MULTI_PAIR, wholesome 4] Which couple is most likely to cheerfully adopt a friend's houseplant or dog with zero hesitation?
+Q005 [two_truths_and_a_lie, adult, ALL_PLAYERS, nostalgic 2] Theme: the school coach trip. Tell two true incidents and one invented. The others play the exhausted teacher, ask one question each, then rule.
+Q006 [rapid_fire, adult, PAIR, spicy 3] {player_name}, flirt the queue away with {partner_name}: one compliment, one promise for later and one thing worth losing your place for.
+Q007 [hot_seat, teen, INDIVIDUAL, deep 2] {player_name}, it's dawn in the bakery and you're the rare creature being filmed. Narrate, documentary style, what you do when a morning feels too heavy, and what helps.
+Q008 [would_you_rather, teen, ALL_PLAYERS, romantic 2] Would you rather spend a sunny afternoon painting tote bags at a park picnic or trying every single pastry at a tiny corner bakery? (Park picnic tote painting; Tiny corner bakery tour)
+Q009 [rapid_fire, adult, INDIVIDUAL, reckless 5] 15s: Irish exit or grand finale, dare first or bluff first, mystery trip or home turf?
+Q010 [finish_the_sentence, normal, PAIR, funny 2] {player_name}, {friend_name} wants the station bench and the keys too. Settle your terms: "I'll clap like your biggest superfan if you ___."
+Q011 [two_truths_and_a_lie, teen, ALL_PLAYERS, awkward 2] Theme: lunchtime mishaps. Offer two real ones and a fake, or three inventions if you prefer. Listeners get one follow-up each before pointing to the lie.
+Q012 [never_have_i_ever, adult, ALL_PLAYERS, nostalgic 1] Never have I ever swapped something good for something rubbish just to get out of walking first on a night ghost tour.
+Q013 [never_have_i_ever, adult, ALL_PLAYERS, awkward 2] Never have I ever chatted away in someone's home and only later noticed their pet camera.
+Q014 [truth_or_dare, adult, PAIR, funny 2] {player_name}, choose a charity shop hat for {partner_name} and offer one clue about the character it suits; improvise a scene together once they guess.
+Q015 [this_or_that, teen, ALL_PLAYERS, funny 1] Clean laundry personality: fold it warm like a shop display, or live out of the heap until it's all worn? (Shop-display folder; Heap dweller)
+Q016 [never_have_i_ever, normal, ALL_PLAYERS, mysterious 2] Never have I ever leaped cleanly across hallway floor tiles pretending every beige square triggered a silent cartoon trapdoor.
+Q017 [truth_or_dare, adult, PAIR, funny 3] Which hoodie or cozy shirt of {target_name}'s has officially graduated from borrowed to permanently yours?
+Q018 [friendship_test, teen, INDIVIDUAL, funny 1] {player_name} watched your pet all weekend. What do you come home to? Guess, then let them confess their likely style. (A forty-photo report; A new unapproved trick; A noticeably rounder pet; Them asleep in the pet bed)
+Q019 [this_or_that, normal, ALL_PLAYERS, icebreaker 1] Stuck in a festival queue with a new acquaintance: trade childhood snacks or trade worst haircuts? (Childhood snacks; Worst haircuts)
+Q020 [two_truths_and_a_lie, adult, ALL_PLAYERS, deep 2] From your pedal boat, narrate yourself like a wildlife film: give two true behaviours and one invented one about how this creature acts when it misses someone.
+Q021 [truth_or_dare, adult, INDIVIDUAL, icebreaker 3] {player_name}, what ridiculously tiny win — like finding a matching lid — makes you feel unstoppable?
+Q022 [hot_seat, adult, PAIR, reckless 3] {player_name}, what adventure do you wish {partner_name} would talk you into, and what argument would actually work? Passing is fine.
+Q023 [truth_or_dare, teen, INDIVIDUAL, mysterious 3] What wild rumor about your grade or club turned out to be sparked by one totally innocent misunderstanding?
+Q024 [five_second_rule, normal, INDIVIDUAL, funny 2] Five seconds, {player_name}: name 3 things your family can turn into a debate while the car is still filling up.
+Q025 [most_likely_to, adult, MULTI_PAIR, mysterious 5] Which couple is most likely to orchestrate a flawless mystery vanish mid-evening and drop zero clues until brunch?
+Q026 [never_have_i_ever, adult, ALL_PLAYERS, reckless 2] Never have I ever talked someone into buying or trying a thing they never asked about, with the confidence of a golfer who keeps missing the ball.
+Q027 [truth_or_dare, adult, PAIR, reckless 3] {player_name}, approach {partner_name} at a masked ball under a false name and try your smoothest line. They may play along or unmask you.
+Q028 [finish_the_sentence, teen, ALL_PLAYERS, deep 2] A coach, mentor or older friend spotted something in me before I did, and it was...
+Q029 [wrong_answers_only, adult, ALL_PLAYERS, spicy 4] Wrong answers only: what opening line at a candlelit lounge guarantees zero second dates and maximum stunned silence?
+Q030 [truth_or_dare, adult, INDIVIDUAL, reckless 2] The bakery isn't open yet, so you're in charge. Invent one ridiculous rule for the first customer, then act out enforcing it with a completely straight face.
+Q031 [finish_the_sentence, teen, INDIVIDUAL, nostalgic 2] The undisputed peak of any childhood sleepover happened right when we ___.
+Q032 [hot_seat, teen, INDIVIDUAL, savage 2] Hot seat, {player_name}: the print shop's jammed printer demands an apology. Deliver it, then take one question from the table on its behalf.
+Q033 [truth_or_dare, adult, PAIR, romantic 2] What would you hide in a moving box for {partner_name} to find on the first rough evening in a new place?
+Q034 [truth_or_dare, adult, MULTI_PAIR, spicy 3] {couple_1_player_1} and {couple_2_player_1}, name a household job your partner looks unfairly attractive doing. They may demonstrate or deny everything.
+Q035 [never_have_i_ever, adult, ALL_PLAYERS, spicy 4] Never have I ever gotten caught blatantly staring at someone attractive and had to pretend I was deeply fascinated by the exit sign behind them.
+Q036 [would_you_rather, teen, ALL_PLAYERS, savage 3] Would you rather blast your most embarrassing shower song in a packed hallway or read your 2019 diary aloud? (Blast shower song; Read 2019 diary)
+Q037 [hot_seat, teen, INDIVIDUAL, deep 3] {player_name}, what song, film, or book changed how you viewed a classmate or sibling?
+Q038 [never_have_i_ever, adult, ALL_PLAYERS, romantic 3] Never have I ever fallen harder for someone because of how deeply they listened than because of any smooth line they said.
+Q039 [never_have_i_ever, normal, ALL_PLAYERS, funny 1] Never have I ever stuffed fifty plastic bags inside one slightly bigger plastic bag and called it organization.
+Q040 [truth_or_dare, teen, PAIR, funny 2] At the optician's frame wall, {player_name} tries on imaginary glasses and complains to the manager that {target_name} still looks too fabulous through every single pair.
+Q041 [this_or_that, adult, ALL_PLAYERS, spicy 3] At the optician's frame wall your date wants to negotiate. Would you rather pick their frames for one compliment, or let them pick yours for a slow dance? (I pick theirs; They pick mine)
+Q042 [five_second_rule, teen, INDIVIDUAL, icebreaker 1] Name 3 things you could teach anyone here in ten minutes, {player_name}. Five seconds, then someone books a lesson.
+Q043 [rapid_fire, adult, COUPLE_VS_COUPLE, competitive 2] Tailor's trade-off: {couple_1_player_1} and {couple_1_player_2} face {couple_2_player_1} and {couple_2_player_2}. Alternate offering terrible swaps, like one sleeve for a button; first pair to stall loses, six rounds is a tie.
+Q044 [truth_or_dare, adult, INDIVIDUAL, reckless 4] Deliver a fearless twenty-second acceptance speech winning 'Most Unpredictable Friend of the Decade'—thank two people here for enabling pure chaos.
+Q045 [never_have_i_ever, teen, ALL_PLAYERS, awkward 2] Never have I ever belted out a whole chorus in an automatic car wash, sure that nobody could possibly hear.
+Q046 [five_second_rule, adult, INDIVIDUAL, chaotic 4] In 5s, name 3 chaotic disasters on every adult group trip.
+Q047 [finish_the_sentence, teen, INDIVIDUAL, wholesome 2] Nothing turns around a dreary Monday hallway faster than ___.
+Q048 [this_or_that, teen, ALL_PLAYERS, romantic 2] Better subtle crush signal: remembering your weirdly specific coffee order or saving you the exact window seat every time? (Remembering coffee order; Saving the window seat)
+Q049 [finish_the_sentence, adult, PAIR, deep 3] At cricket net practice, {player_name} tells {partner_name} about a tiny mix-up of ours that grew out of all proportion: it started when ___.
+Q050 [would_you_rather, teen, ALL_PLAYERS, mysterious 3] Would you rather read a hidden chat thread your friends started planning your birthday or uncover an old secret diary from fifth grade? (Birthday planning chat; Fifth-grade secret diary)
+Q051 [never_have_i_ever, teen, ALL_PLAYERS, deep 2] Never have I ever quietly said sorry to a plant or garden tool after treating it badly.
+Q052 [truth_or_dare, adult, ALL_PLAYERS, deep 2] Before choir rehearsal, what private little ritual or superstition do you lean on when something truly matters to you, and when did you start it?
+Q053 [hot_seat, adult, INDIVIDUAL, savage 4] What hilarious tiny habit made you immediately upgrade someone's date score even though it was completely random?
+Q054 [this_or_that, adult, ALL_PLAYERS, competitive 2] To beat a rival cake stall: free samples or a brass band? Each side plans it in two sentences and scores the other out of ten; level scores mean both hum their pitch, longest straight face wins. (Free samples; Brass band)
+Q055 [hot_seat, adult, INDIVIDUAL, reckless 2] You're now the plumber and the rooftop tank expert is your nervous assistant. Which risk you once took would you order them never to copy?
+Q056 [would_you_rather, teen, ALL_PLAYERS, wholesome 1] Would you rather get one long handwritten letter a year or a rambling voice note every week from the same favourite person? (The yearly letter; The weekly ramble)
+Q057 [truth_or_dare, teen, INDIVIDUAL, chaotic 2] Narrate a 2 a.m. trek from your tent to the washroom block like an explorer's final diary. Include one wildlife encounter.
+Q058 [never_have_i_ever, normal, ALL_PLAYERS, mysterious 2] Never have I ever pressed an ear flat against a closed gift box and sworn I could solve the entire birthday surprise by sound.
+Q059 [truth_or_dare, adult, PAIR, spicy 5] Optional kiss: {player_name}, pitch {partner_name} the deluxe cable car ride, kiss included, like a pushy salesperson. If they happily accept, share a kiss on the lips; otherwise blow one.
+Q060 [five_second_rule, teen, SUBGROUP, competitive 2] {selected_subgroup}, name three things a quiz host says to stall. Five seconds each; the audience picks the most convincing host, and a tie goes to a silent eyebrow-off.
+Q061 [truth_or_dare, adult, PAIR, spicy 5] {player_name}, name the exact tone of voice {partner_name} uses when they know they already have you completely wrapped around their finger.
+Q062 [most_likely_to, adult, ALL_PLAYERS, awkward 4] Who is most likely to survive an entire two-hour coffee date using hey and you because they blanked on the name?
+Q063 [hot_seat, teen, INDIVIDUAL, savage 2] A very blunt grandmother reviews your signature dish. What three words does she use? Listeners vote on whether you're being honest, then you get a rebuttal.
+Q064 [two_truths_and_a_lie, normal, INDIVIDUAL, chaotic 2] Share two true and one made-up story of an animal gatecrashing your picnic, campsite or kitchen.
+Q065 [five_second_rule, teen, INDIVIDUAL, chaotic 1] In 5 seconds, show off a hidden gift: name 3 things you could guess the weight of with suspicious accuracy.
+Q066 [finish_the_sentence, teen, INDIVIDUAL, funny 2] My face before the ghost tour said "fearless investigator"; my face after the guide merely sneezed said ___.
+Q067 [never_have_i_ever, adult, ALL_PLAYERS, reckless 4] Never have I ever accepted an unscripted karaoke spotlight knowing maybe two words of the bridge.
+Q068 [finish_the_sentence, adult, PAIR, romantic 2] {player_name}, {partner_name} thinks it was just practical, but I found it very romantic when they...
+Q069 [five_second_rule, adult, INDIVIDUAL, savage 4] In 5s, name 3 overused lines found on every dating profile.
+Q070 [two_truths_and_a_lie, adult, PAIR, funny 2] {partner_name}, listen as {player_name} describes your honey-tasting face for three sweet moments between you: two happened, one is invented. Which is fake?
+Q071 [truth_or_dare, teen, PAIR, wholesome 2] {player_name}, if {target_name} grew in a garden, what would they be, and what kind of looking-after brings out their best?
+Q072 [most_likely_to, adult, MULTI_PAIR, savage 3] Which couple would still be arguing about napkin folds as the guests walk in? Vote; if tied, each pair gets ten seconds to blame the other.
+Q073 [truth_or_dare, adult, INDIVIDUAL, chaotic 2] Strike your "before" pose as a confident customer, then your "after" pose as someone discovering the trousers have only one finished leg.
+Q074 [most_likely_to, adult, ALL_PLAYERS, funny 2] Who is most likely to be flirted with for ten minutes and think they were getting excellent customer service?
+Q075 [friendship_test, teen, ALL_PLAYERS, wholesome 1] The lights go out mid-snack and someone proposes swapping their mystery packet for {player_name}'s crisps. How does {player_name} answer? (Deal, no peeking; Shake it first; Demand two packets; Guard the crisps forever)
+Q076 [wrong_answers_only, adult, ALL_PLAYERS, reckless 3] Wrong answers only: the most memorable way to tell your boss you're taking Friday off.
+Q077 [this_or_that, teen, ALL_PLAYERS, funny 1] Your ferry job: lookout who announces every seagull, or navigator holding the map upside down? Show it with one gesture; anyone outnumbered gets a pep talk from the rival crew. (Seagull lookout; Upside-down navigator)
+Q078 [truth_or_dare, normal, INDIVIDUAL, deep 2] What did someone once cook for you that mattered far more than it tasted? Share it if you like, or design the dish you'd enter to thank them.
+Q079 [truth_or_dare, adult, PAIR, romantic 3] Optional — skip anytime: when both of you nod yes, {player_name} pulls {partner_name} close for a warm, unhurried hug right by your seats.
+Q080 [truth_or_dare, adult, MULTI_PAIR, funny 4] {couple_1_player_1} commentates like a sports announcer while {couple_1_player_2} pretends to cook pasta; then {couple_2_player_1} and {couple_2_player_2} outdo them.
+Q081 [two_truths_and_a_lie, adult, INDIVIDUAL, chaotic 3] Two truths and a lie: evenings that began as 'just one errand' and ended somewhere absurd at sunrise.
+Q082 [five_second_rule, normal, INDIVIDUAL, icebreaker 1] {player_name}, an antique scale offers unfair trades. In 5 seconds, name 3 things you'd happily swap for one bag of gold.
+Q083 [rapid_fire, adult, PAIR, reckless 2] {player_name}, you're stuck in the post office queue. Give {partner_name} one word as a clue to a favourite memory of yours together, and let them guess which it is.
+Q084 [would_you_rather, normal, ALL_PLAYERS, awkward 2] Village well guru, zero qualifications, says you must choose to keep the water sweet: serenade it or apologise to it? (Serenade it every dawn; Apologise for each splash)
+Q085 [most_likely_to, adult, ALL_PLAYERS, wholesome 1] Who is most likely to give first-time petting farm visitors a serious safety briefing about one very judgmental goat?
+Q086 [never_have_i_ever, teen, ALL_PLAYERS, nostalgic 3] Never have I ever turned the back page of a math notebook into an elaborate comic book during class.
+Q087 [rapid_fire, adult, INDIVIDUAL, reckless 2] {player_name}, yes or no with zero explaining: hypnotist's front row, blind tasting menu, leading a conga, wearing the mascot head.
+Q088 [finish_the_sentence, adult, ALL_PLAYERS, awkward 4] I realized the first date was doomed the exact second they ordered for both of us and said ...
+Q089 [most_likely_to, normal, ALL_PLAYERS, mysterious 1] Who is most likely to notice a museum statue has shifted its feet since lunch, and then start a diary about it?
+Q090 [friendship_test, normal, ALL_PLAYERS, funny 1] The board game is open on the cafe table. Which job does {player_name} grab first? Lock it in, then everyone else guesses before the reveal. (Reading the rules aloud; Running the bank; Claiming a colour; Ordering snacks)
+Q091 [most_likely_to, adult, ALL_PLAYERS, reckless 5] Who is most likely to accept a surprise airport upgrade to an unknown city with only a toothbrush in their jacket?
+Q092 [most_likely_to, adult, ALL_PLAYERS, spicy 4] Who is most likely to walk into a crowded evening event effortlessly understated and somehow leave with everyone curious about them?
+Q093 [finish_the_sentence, normal, INDIVIDUAL, deep 1] One habit I stuck with this year that surprised even me is ___.
+Q094 [most_likely_to, teen, ALL_PLAYERS, wholesome 1] Who is most likely to tap the car bonnet for luck at the tyre garage and genuinely believe it helped?
+Q095 [truth_or_dare, adult, INDIVIDUAL, wholesome 2] Silent reading hour: invent one strange library rule on the spot, then act out a kind message to the person on your left while obeying it.
+Q096 [rapid_fire, normal, TEAM, competitive 2] Team, you have 40 seconds at the vintage record fair to draft a complaint to management. Name as many silly things wrong with one mystery record as you can.
+Q097 [would_you_rather, teen, ALL_PLAYERS, funny 2] Would you rather use your wildest rollercoaster scream face as your profile pic or ringtone for a whole year? (Profile pic; Ringtone)
+Q098 [hot_seat, normal, INDIVIDUAL, mysterious 2] Hot seat, {player_name}: narrate your own struggle with a kite that refuses to fly, as a hushed wildlife presenter, then answer one question in that voice.
+Q099 [five_second_rule, adult, INDIVIDUAL, reckless 2] In 5 seconds, narrator voice: name 3 things you've confidently done that a wildlife documentary would call "a risky move for this species".
+Q100 [finish_the_sentence, teen, ALL_PLAYERS, funny 2] My phone stayed frozen at one percent battery just long enough for me to ...
+Q101 [never_have_i_ever, adult, ALL_PLAYERS, icebreaker 4] Never have I ever smiled with pure relief when a rainy forecast cancelled Friday plans I already agreed to.
+Q102 [truth_or_dare, normal, INDIVIDUAL, chaotic 2] Hold up the nearest napkin or coaster and give a breathless twenty-second museum tour explaining why it caused a medieval sock riot.
+Q103 [hot_seat, adult, INDIVIDUAL, awkward 2] How could a first date at a pottery wheel go most awkwardly wrong for you? Tell a true one or invent it; the table votes on whether you'd get a second.
+Q104 [most_likely_to, normal, ALL_PLAYERS, funny 1] Who is most likely to pause a walk mid-block to introduce themselves to a neighbor's dog using a completely different voice?
+Q105 [wrong_answers_only, teen, ALL_PLAYERS, awkward 2] Wrong answers only: what do you say when the judge lifts your hair clip out of the trifle? Deliver it deadpan; the first judge who can't keep a straight face picks the winner.
+Q106 [friendship_test, teen, INDIVIDUAL, icebreaker 1] {player_name}, your kite finally soars at the festival after ten failed tries. Which reaction is most you? (Victory dance; Act totally unsurprised; Yell for everyone to look; Immediately tangle it)
+Q107 [truth_or_dare, adult, INDIVIDUAL, nostalgic 2] Dare: narrate a bored rainy afternoon from your childhood as a nature documentary about the creature you were.
+Q108 [wrong_answers_only, adult, ALL_PLAYERS, spicy 3] Wrong answers only: why does someone suddenly become irresistible while reversing into a narrow parking space?
+Q109 [truth_or_dare, adult, PAIR, reckless 4] {player_name}, be a lighthouse keeper greeting {partner_name} after a year at sea. An optional cheek kiss can end the scene if both want it; either may decline.
+Q110 [friendship_test, normal, ALL_PLAYERS, icebreaker 1] Stuck below the dead escalator, {player_name} picks one teammate to get all the shopping upstairs. Who gets the call? (The list maker; The cheerful complainer; The snack holder; The one already sitting)
+Q111 [five_second_rule, normal, INDIVIDUAL, icebreaker 1] {player_name}, superstition says charity shop treasures choose their owners. In 5 seconds, name 3 odd items that would follow you home.
+Q112 [would_you_rather, teen, ALL_PLAYERS, wholesome 2] Would you rather learn an elder's signature dish by watching beside them all day, or from their note saying 'cook until right'? (A whole day beside them; The mysterious note)
+Q113 [this_or_that, adult, ALL_PLAYERS, icebreaker 1] The paint-your-own cafe is holding a solemn ceremony for your first finished mug. Do you give a speech or demand a drumroll? (Give a speech; Demand a drumroll)
+Q114 [rapid_fire, adult, ALL_PLAYERS, savage 3] Go round fast: each player brags about their worst habit as if it were a premium feature. Dawdlers get booed.
+Q115 [this_or_that, teen, ALL_PLAYERS, romantic 2] What sparks faster butterflies for you: effortless teasing banter back and forth or unexpectedly deep two-hour conversation? (Effortless teasing banter; Deep two-hour talk)
+Q116 [two_truths_and_a_lie, teen, INDIVIDUAL, awkward 1] Complaint to the choir management: tell two truths and one bluff about things that have annoyed you while singing or humming in a group.
+Q117 [most_likely_to, adult, ALL_PLAYERS, chaotic 4] Who is most likely to step out for ten minutes and return with a wild new friend group?
+Q118 [most_likely_to, normal, ALL_PLAYERS, competitive 2] Swap jobs at the aquarium: who is most likely to turn feeding time into a competition if handed the fish bucket?
+Q119 [truth_or_dare, adult, ALL_PLAYERS, nostalgic 1] Picture a fishing contest on the pier: which person here would you have picked as your teammate back in school days, and which memory of them says why?
+Q120 [would_you_rather, normal, ALL_PLAYERS, deep 2] Would you rather read what a teacher honestly thought of you at nine, or what a mentor expects of you in ten years? (Teacher's view of little me; Mentor's ten-year forecast)
+Q121 [most_likely_to, normal, ALL_PLAYERS, funny 1] Who is most likely to start the birthday song so high that everyone has to give up halfway?
+Q122 [never_have_i_ever, normal, ALL_PLAYERS, awkward 2] Never have I ever typed a dramatic rant about a harmless errand and accidentally sent it into the family group chat.
+Q123 [never_have_i_ever, adult, ALL_PLAYERS, nostalgic 3] Never have I ever confidently worn an outrageous outfit trend back then that makes me laugh out loud in photos today.
+Q124 [most_likely_to, adult, COUPLE_VS_COUPLE, competitive 2] Which couple is most likely to win at crazy golf and hold an inquest all the way home? Vote for another couple; tied couples settle the title with rock-paper-scissors.
+Q125 [rapid_fire, teen, INDIVIDUAL, chaotic 2] {player_name}, rapid fixes only: the curtain's stuck, the dragon has hiccups and the prince went to buy chips. Go!
+Q126 [two_truths_and_a_lie, teen, INDIVIDUAL, nostalgic 1] {player_name}, you're back at the rowing boat hire: tell two true stories and one bluff about times you said "Easy, watch this" on your very first try.
+Q127 [would_you_rather, teen, ALL_PLAYERS, wholesome 1] On a late drive, would you rather keep the driver going with old stories or build them a forecourt picnic at the next stop? (Tell the stories; Build the picnic)
+Q128 [truth_or_dare, adult, PAIR, reckless 3] {player_name}, at the printing shop, pose as a world expert in couple posters. Design one for you and {partner_name} aloud, defending every bad choice with total confidence.
+Q129 [truth_or_dare, teen, PAIR, wholesome 2] {player_name}, it's feeding time at the aquarium. What is one small kind thing you've noticed {target_name} do that they might think went unseen?
+Q130 [never_have_i_ever, adult, PAIR, icebreaker 4] Never have I ever caught {partner_name} inventing an entire soap-opera monologue while talking to a pet.
+Q131 [finish_the_sentence, teen, ALL_PLAYERS, nostalgic 2] The first thing I was trusted to make on my own came out... Tell it or invent a child chef; everyone else gives a one-word judge's verdict.
+Q132 [most_likely_to, adult, ALL_PLAYERS, savage 2] Who is most likely to claim all the edge pieces before anyone sits down, then act generous for sharing one corner?
+Q133 [finish_the_sentence, adult, ALL_PLAYERS, savage 2] {player_name} would manage people exactly like a broken office... Friendly roasts only; {player_name} keeps one and assigns an object to its author.
+Q134 [truth_or_dare, teen, INDIVIDUAL, chaotic 2] The vending machine ate your coin. Perform your furious complaint to its "manager", which is the snack stuck on the top row.
+Q135 [hot_seat, adult, PAIR, funny 2] {player_name}, you and {partner_name} are out on a pedal boat and may make one binding rule. What is it, and who breaks it first?
+Q136 [truth_or_dare, adult, PAIR, romantic 4] Optional — skip anytime: {player_name}, murmur one reason you still adore {partner_name}, then place a gentle forehead kiss if you are both grinning yes.
+Q137 [would_you_rather, adult, PAIR, deep 2] {player_name} and {partner_name}: one of you is offered a dream job by the sea. Would you rather move at once or try weekends first? Answer without hearing the other. (Move at once; Weekends first)
+Q138 [most_likely_to, normal, ALL_PLAYERS, mysterious 2] Who is most likely to narrate the final jigsaw piece like a wildlife documentary, whispering as the human approaches its prey?
+Q139 [would_you_rather, teen, ALL_PLAYERS, deep 2] A stranger at the paint-your-own cafe quietly fixed your wobbly mug handle. Would you rather paint them a thank-you tile or name your mug after them? (Paint them a tile; Name the mug after them)
+Q140 [truth_or_dare, adult, PAIR, spicy 3] {player_name}, in pretend yoga class, lead {partner_name} into a "partner pose" that you clearly made up. When they misread you, commit to the new pose and name it something flirty.
+Q141 [rapid_fire, adult, PAIR, romantic 2] {player_name} and {partner_name}, pretend an antique scale weighs memories: take turns saying which of two shared moments is heavier and why, until you agree.
+Q142 [truth_or_dare, adult, PAIR, reckless 4] Optional — skip anytime: {player_name}, pitch {target_name} a bold forty-eight-hour surprise escape in twenty seconds like a luxury travel heist trailer.
+Q143 [finish_the_sentence, teen, ALL_PLAYERS, wholesome 2] At the sari or suit alteration, someone who has never sewn announces, "Trust me, what this outfit really needs is ___."
+Q144 [finish_the_sentence, adult, ALL_PLAYERS, awkward 4] Sending my partner to the store with a clear written list still somehow ends with ...
+Q145 [two_truths_and_a_lie, adult, INDIVIDUAL, awkward 2] Two truths and a lie: meals you served to guests that went badly wrong. Listeners may request the recipe.
+Q146 [truth_or_dare, adult, MULTI_PAIR, spicy 3] {couple_1_player_1} and {couple_2_player_1}, file a complaint at the lost-property counter: what has your partner borrowed forever besides your heart, and what do they owe you? Table picks the winner; a tie approves both claims.
+Q147 [wrong_answers_only, adult, ALL_PLAYERS, reckless 2] Wrong answers only: the first thing you should yell after winning a sealed crate from a circus liquidation sale.
+Q148 [wrong_answers_only, teen, ALL_PLAYERS, chaotic 2] Wrong answers only: the ferry captain comes on the speaker to say, 'First, I'd like to apologise.' For what?
+Q149 [would_you_rather, adult, ALL_PLAYERS, funny 2] The farmers' auction is selling one lucky charm. Would you rather bid on a horseshoe that only works on Tuesdays or a goose that judges your decisions? (Tuesday horseshoe; Judgemental goose)
+Q150 [two_truths_and_a_lie, teen, ALL_PLAYERS, icebreaker 1] Photo booth challenge: pose as a self-declared selfie professor, then give the table two true facts about yourself and one bluff while holding that face.
+Q151 [truth_or_dare, adult, PAIR, reckless 5] Optional — skip anytime: {player_name}, tell {target_name} the exact moment your heart raced hardest around them, and if both want, share a fearless lip kiss.
+Q152 [wrong_answers_only, adult, ALL_PLAYERS, reckless 2] Wrong answers only: after a heated debate, the recycling centre has ruled that one very odd item goes in "glass". What is it, and why?
+Q153 [hot_seat, teen, INDIVIDUAL, awkward 2] You're now the veteran of the automatic car wash. What should a first-timer brace for, and which moment made you grip the seat?
+Q154 [truth_or_dare, adult, INDIVIDUAL, mysterious 3] A sealed envelope holds the real reason behind one turn your life took. Which turn do you hope it explains, and would you open it?
+Q155 [five_second_rule, teen, INDIVIDUAL, reckless 2] Someone has handed you a clipboard. In five seconds, claim three important job titles with a straight face.
+Q156 [most_likely_to, adult, ALL_PLAYERS, chaotic 4] Who is most likely to turn a quiet house dinner into a full living-room dance showdown before 10 PM?
+Q157 [most_likely_to, normal, ALL_PLAYERS, savage 2] Who is most likely to give a lost visitor confident directions to a shop that closed years ago?
+Q158 [five_second_rule, adult, ALL_PLAYERS, reckless 2] Your relative is on the phone shouting a new rule: no measuring. In 5 seconds, name 3 bold things you'd throw into the pot anyway.
+Q159 [never_have_i_ever, adult, ALL_PLAYERS, spicy 3] Never have I ever tried to look effortlessly attractive and walked straight into something.
+Q160 [two_truths_and_a_lie, teen, INDIVIDUAL, icebreaker 2] Theme: Strange habits you swear help you focus during homework. Give two true habits and one bluff.
+Q161 [most_likely_to, adult, ALL_PLAYERS, savage 2] Who is most likely to give their own wedding speech nine out of ten before anyone has reacted? Point, then the nominee explains the missing point.
+Q162 [wrong_answers_only, adult, MULTI_PAIR, chaotic 2] Wrong answers only: each couple reveals the 'secret' to their lasting harmony. Loudest laugh from the others wins; a tie gets a rematch.
+Q163 [truth_or_dare, normal, INDIVIDUAL, wholesome 2] {player_name}, what sound in your home instantly signals that the whole gang is finally together?
+Q164 [hot_seat, adult, PAIR, deep 5] {player_name}, describe one ordinary Tuesday when {partner_name} proved how deeply you can lean on them.
+Q165 [hot_seat, teen, INDIVIDUAL, romantic 3] {player_name}, what harmless quality—like being super kind to waiters or cracking terrible puns—immediately makes someone way more charming?
+Q166 [never_have_i_ever, teen, ALL_PLAYERS, awkward 2] Never have I ever cheered my heart out for the wrong team. If you have, replay the cheer and the exact second you realised.
+Q167 [truth_or_dare, adult, COUPLE_VS_COUPLE, nostalgic 2] Blood donation chair debate: {couple_1_player_1} with {couple_1_player_2}, then {couple_2_player_1} with {couple_2_player_2}, each act out your first brave moment together. The rest vote after ten seconds of debate; a tie means both win.
+Q168 [rapid_fire, teen, INDIVIDUAL, icebreaker 2] {player_name}, quick check: what battery percentage makes you actually reach for a charger?
+Q169 [finish_the_sentence, normal, ALL_PLAYERS, chaotic 2] The neighborhood bike parade started calmly until a polka-dot duck trotted onto the path holding...
+Q170 [never_have_i_ever, teen, ALL_PLAYERS, deep 3] Never have I ever completely misjudged a quiet-looking classmate only to realize later they were hilarious.
+Q171 [never_have_i_ever, adult, ALL_PLAYERS, spicy 3] Never have I ever boldly announced I'd nail a romantic surprise on my first try, then watched it drift off course like a balloon.
+Q172 [truth_or_dare, adult, INDIVIDUAL, funny 3] What suspiciously boring household item made you beam with pride like you just bought a sports car?
+Q173 [hot_seat, teen, INDIVIDUAL, romantic 3] {player_name}, if you were pretending not to like someone in a movie, what tiny tell would give your character away? Keep the person fictional. The table guesses before you answer.
+Q174 [truth_or_dare, teen, INDIVIDUAL, reckless 2] Karting pit lane rivalry: pick someone and boast for ten seconds about why your imaginary pit crew would fold towels far better than theirs.
+Q175 [truth_or_dare, adult, PAIR, mysterious 3] {player_name}, what did you suspect about {partner_name} early on that turned out to be wildly wrong?
+Q176 [rapid_fire, adult, MULTI_PAIR, savage 3] Couples, hidden talent showdown under the planetarium dome: one of you invents a constellation about your partner's oddest skill, the other acts it out. Table votes the winning pair; tie means a second constellation.
+Q177 [five_second_rule, adult, COUPLE_VS_COUPLE, icebreaker 2] {couple_1_player_1} and {couple_1_player_2} versus {couple_2_player_1} and {couple_2_player_2}: name 3 things you've made together, five seconds per couple. Most wins; tie, funniest item.

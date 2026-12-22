@@ -1,0 +1,549 @@
+{
+  "dry_run": false,
+  "files_processed": 5,
+  "total_rows": 1000,
+  "valid_ready_or_imported": 971,
+  "duplicates": 3,
+  "rejected": 26,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage4_10000/w02_comedy.jsonl",
+      "sha256": "2fc929a00139589305541a2efc7b367096bdfac795231fe017d815b0a4efa840",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T14:16:50.212405+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 43,
+          "never_have_i_ever": 20,
+          "most_likely_to": 22,
+          "would_you_rather": 19,
+          "this_or_that": 17,
+          "wrong_answers_only": 16,
+          "hot_seat": 15,
+          "finish_the_sentence": 13,
+          "friendship_test": 6,
+          "two_truths_and_a_lie": 12,
+          "five_second_rule": 17
+        },
+        "moods": {
+          "awkward": 54,
+          "funny": 87,
+          "savage": 59
+        },
+        "targeting": {
+          "INDIVIDUAL": 69,
+          "ALL_PLAYERS": 97,
+          "PAIR": 23,
+          "MULTI_PAIR": 6,
+          "COUPLE_VS_COUPLE": 5
+        },
+        "intensity": {
+          "1": 20,
+          "2": 55,
+          "3": 63,
+          "4": 49,
+          "5": 13
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage4_10000/w02_mechanics.jsonl",
+      "sha256": "c6343c24eca439bedae64140f5741915a199f9f5256e8727031606d0ff5b7ec4",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T14:18:28.325802+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 35,
+          "wrong_answers_only": 17,
+          "most_likely_to": 20,
+          "five_second_rule": 17,
+          "would_you_rather": 17,
+          "finish_the_sentence": 14,
+          "this_or_that": 16,
+          "rapid_fire": 18,
+          "friendship_test": 7,
+          "two_truths_and_a_lie": 14,
+          "never_have_i_ever": 11,
+          "hot_seat": 14
+        },
+        "moods": {
+          "funny": 33,
+          "wholesome": 10,
+          "awkward": 19,
+          "mysterious": 19,
+          "nostalgic": 8,
+          "icebreaker": 8,
+          "deep": 13,
+          "chaotic": 20,
+          "competitive": 22,
+          "savage": 17,
+          "reckless": 12,
+          "romantic": 11,
+          "spicy": 8
+        },
+        "targeting": {
+          "ALL_PLAYERS": 74,
+          "INDIVIDUAL": 52,
+          "PAIR": 17,
+          "TEAM": 13,
+          "SUBGROUP": 4,
+          "COUPLE_VS_COUPLE": 25,
+          "MULTI_PAIR": 15
+        },
+        "intensity": {
+          "1": 21,
+          "2": 62,
+          "3": 82,
+          "4": 34,
+          "5": 1
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage4_10000/w02_relationships.jsonl",
+      "sha256": "268b8f4d76b6b14f62ce3bba3a2c593b9e747d4cafb617a29848f951a056e90b",
+      "rows": 200,
+      "valid": 198,
+      "duplicates": 2,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T14:20:22.105266+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 63,
+          "adult_relationship_5k:adult": 39
+        },
+        "games": {
+          "truth_or_dare": 63,
+          "friendship_test": 6,
+          "finish_the_sentence": 15,
+          "most_likely_to": 17,
+          "five_second_rule": 4,
+          "would_you_rather": 17,
+          "this_or_that": 17,
+          "hot_seat": 18,
+          "two_truths_and_a_lie": 4,
+          "wrong_answers_only": 8,
+          "never_have_i_ever": 17,
+          "rapid_fire": 12
+        },
+        "moods": {
+          "funny": 12,
+          "icebreaker": 7,
+          "wholesome": 7,
+          "nostalgic": 6,
+          "chaotic": 7,
+          "awkward": 6,
+          "mysterious": 7,
+          "savage": 5,
+          "reckless": 3,
+          "competitive": 2,
+          "deep": 2,
+          "romantic": 78,
+          "spicy": 56
+        },
+        "targeting": {
+          "PAIR": 69,
+          "ALL_PLAYERS": 71,
+          "INDIVIDUAL": 46,
+          "MULTI_PAIR": 12
+        },
+        "intensity": {
+          "2": 62,
+          "1": 14,
+          "3": 52,
+          "4": 47,
+          "5": 23
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage4_10000/w02_social.jsonl",
+      "sha256": "d3c815c1c842bb18ef8a4ceca7f0fe49bee9f929c96897b4b3dea8dbec2fcbd3",
+      "rows": 200,
+      "valid": 199,
+      "duplicates": 1,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T14:22:20.536113+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 63,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 47,
+          "never_have_i_ever": 26,
+          "would_you_rather": 15,
+          "hot_seat": 9,
+          "finish_the_sentence": 24,
+          "two_truths_and_a_lie": 17,
+          "most_likely_to": 10,
+          "this_or_that": 27,
+          "friendship_test": 9,
+          "rapid_fire": 8,
+          "five_second_rule": 7
+        },
+        "moods": {
+          "deep": 49,
+          "wholesome": 50,
+          "nostalgic": 50,
+          "icebreaker": 50
+        },
+        "targeting": {
+          "INDIVIDUAL": 66,
+          "ALL_PLAYERS": 66,
+          "PAIR": 67
+        },
+        "intensity": {
+          "2": 64,
+          "1": 21,
+          "3": 83,
+          "4": 25,
+          "5": 6
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage4_10000/w02_thrill.jsonl",
+      "sha256": "c12790a262a87892810a182d5ccbf07707e06dd73d5f082344cb1b7163b637a9",
+      "rows": 200,
+      "valid": 174,
+      "duplicates": 0,
+      "rejected": 26,
+      "dry_run": false,
+      "processed_at": "2026-12-20T14:24:20.869562+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 29,
+          "core_20k:teen": 54,
+          "core_20k:adult": 54,
+          "adult_relationship_5k:adult": 37
+        },
+        "games": {
+          "truth_or_dare": 53,
+          "never_have_i_ever": 14,
+          "most_likely_to": 21,
+          "would_you_rather": 15,
+          "this_or_that": 3,
+          "rapid_fire": 14,
+          "five_second_rule": 14,
+          "hot_seat": 9,
+          "wrong_answers_only": 13,
+          "finish_the_sentence": 7,
+          "two_truths_and_a_lie": 11
+        },
+        "moods": {
+          "chaotic": 68,
+          "mysterious": 53,
+          "reckless": 53
+        },
+        "targeting": {
+          "INDIVIDUAL": 68,
+          "ALL_PLAYERS": 73,
+          "TEAM": 1,
+          "PAIR": 17,
+          "MULTI_PAIR": 7,
+          "COUPLE_VS_COUPLE": 8
+        },
+        "intensity": {
+          "2": 34,
+          "1": 9,
+          "3": 47,
+          "5": 34,
+          "4": 50
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "w02_relationships.jsonl",
+      "line": 112,
+      "key": "ag4_w02_rel_112",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Never have I ever stretched a five-minute goodbye in a quiet hallway into an hou"
+      ]
+    },
+    {
+      "file": "w02_relationships.jsonl",
+      "line": 186,
+      "key": "ag4_w02_rel_186",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Which couple is most likely to turn a quick milk run into a two-hour cafe stop?"
+      ]
+    },
+    {
+      "file": "w02_social.jsonl",
+      "line": 38,
+      "key": "ag4_w02_soc_038",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Theme: Moments that genuinely changed how you see yourself. {player_name}, share"
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 9,
+      "key": "ag4_w02_thr_009",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'never_have_i_ever'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 18,
+      "key": "ag4_w02_thr_018",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 26,
+      "key": "ag4_w02_thr_026",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'hot_seat'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 50,
+      "key": "ag4_w02_thr_050",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'never_have_i_ever'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 53,
+      "key": "ag4_w02_thr_053",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'never_have_i_ever'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 68,
+      "key": "ag4_w02_thr_068",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 69,
+      "key": "ag4_w02_thr_069",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 71,
+      "key": "ag4_w02_thr_071",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 72,
+      "key": "ag4_w02_thr_072",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 83,
+      "key": "ag4_w02_thr_083",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'hot_seat'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 90,
+      "key": "ag4_w02_thr_090",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 92,
+      "key": "ag4_w02_thr_092",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 94,
+      "key": "ag4_w02_thr_094",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 115,
+      "key": "ag4_w02_thr_115",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'never_have_i_ever'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 118,
+      "key": "ag4_w02_thr_118",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'never_have_i_ever'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 132,
+      "key": "ag4_w02_thr_132",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 133,
+      "key": "ag4_w02_thr_133",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 135,
+      "key": "ag4_w02_thr_135",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 136,
+      "key": "ag4_w02_thr_136",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 147,
+      "key": "ag4_w02_thr_147",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'chaotic' is incompatible with game 'hot_seat'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 153,
+      "key": "ag4_w02_thr_153",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 155,
+      "key": "ag4_w02_thr_155",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 158,
+      "key": "ag4_w02_thr_158",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 166,
+      "key": "ag4_w02_thr_166",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'mysterious' is incompatible with game 'this_or_that'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 175,
+      "key": "ag4_w02_thr_175",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w02_thrill.jsonl",
+      "line": 188,
+      "key": "ag4_w02_thr_188",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'reckless' is incompatible with game 'this_or_that'."
+      ]
+    }
+  ],
+  "manifest_path": "../content/authored/manifest.json"
+}

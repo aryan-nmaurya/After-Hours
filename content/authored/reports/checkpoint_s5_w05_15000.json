@@ -1,0 +1,285 @@
+{
+  "dry_run": false,
+  "files_processed": 5,
+  "total_rows": 1000,
+  "valid_ready_or_imported": 1000,
+  "duplicates": 0,
+  "rejected": 0,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_comedy.jsonl",
+      "sha256": "961382f5a11cc6ad0012995441b773ceab7f6f287d620c1d6e0ada6d4d00f2fb",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-22T08:07:33.000087+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "friendship_test": 14,
+          "wrong_answers_only": 15,
+          "two_truths_and_a_lie": 15,
+          "five_second_rule": 16,
+          "truth_or_dare": 22,
+          "never_have_i_ever": 17,
+          "most_likely_to": 19,
+          "would_you_rather": 17,
+          "this_or_that": 17,
+          "rapid_fire": 16,
+          "hot_seat": 16,
+          "finish_the_sentence": 16
+        },
+        "moods": {
+          "funny": 97,
+          "savage": 52,
+          "awkward": 51
+        },
+        "targeting": {
+          "PAIR": 25,
+          "ALL_PLAYERS": 86,
+          "INDIVIDUAL": 68,
+          "COUPLE_VS_COUPLE": 11,
+          "MULTI_PAIR": 10
+        },
+        "intensity": {
+          "1": 15,
+          "2": 53,
+          "3": 86,
+          "4": 45,
+          "5": 1
+        }
+      }
+    },
+    {
+      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_thrill.jsonl",
+      "sha256": "473de2504a89a7316de452654ba70786deb37220b07fbf644bcc90b26649540c",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-22T08:07:46.614413+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 62,
+          "never_have_i_ever": 21,
+          "most_likely_to": 20,
+          "would_you_rather": 18,
+          "this_or_that": 10,
+          "rapid_fire": 14,
+          "five_second_rule": 13,
+          "hot_seat": 13,
+          "wrong_answers_only": 11,
+          "finish_the_sentence": 8,
+          "two_truths_and_a_lie": 10
+        },
+        "moods": {
+          "chaotic": 84,
+          "mysterious": 52,
+          "funny": 1,
+          "reckless": 62,
+          "nostalgic": 1
+        },
+        "targeting": {
+          "INDIVIDUAL": 77,
+          "TEAM": 5,
+          "SUBGROUP": 5,
+          "ALL_PLAYERS": 73,
+          "PAIR": 24,
+          "MULTI_PAIR": 10,
+          "COUPLE_VS_COUPLE": 6
+        },
+        "intensity": {
+          "2": 42,
+          "1": 11,
+          "3": 52,
+          "4": 60,
+          "5": 35
+        }
+      }
+    },
+    {
+      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_relationships.jsonl",
+      "sha256": "3d5623c7b27d3efe450372e9ecccc481cb2ee78561580042960f4d4b9ecf40ff",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-22T08:08:01.058252+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 53,
+          "friendship_test": 3,
+          "most_likely_to": 20,
+          "would_you_rather": 20,
+          "this_or_that": 21,
+          "finish_the_sentence": 18,
+          "never_have_i_ever": 18,
+          "five_second_rule": 2,
+          "rapid_fire": 19,
+          "hot_seat": 19,
+          "wrong_answers_only": 5,
+          "two_truths_and_a_lie": 2
+        },
+        "moods": {
+          "nostalgic": 4,
+          "funny": 10,
+          "wholesome": 9,
+          "awkward": 2,
+          "competitive": 2,
+          "icebreaker": 3,
+          "chaotic": 2,
+          "romantic": 126,
+          "spicy": 42
+        },
+        "targeting": {
+          "PAIR": 48,
+          "INDIVIDUAL": 68,
+          "ALL_PLAYERS": 72,
+          "MULTI_PAIR": 12
+        },
+        "intensity": {
+          "1": 22,
+          "2": 61,
+          "3": 62,
+          "4": 44,
+          "5": 11
+        }
+      }
+    },
+    {
+      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_social.jsonl",
+      "sha256": "3357214b209ee84ee0d1b7f6fb20dfb736bf69d1e1711ef325d853470d641f91",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-22T08:08:15.131967+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 36,
+          "finish_the_sentence": 28,
+          "hot_seat": 8,
+          "would_you_rather": 16,
+          "never_have_i_ever": 25,
+          "two_truths_and_a_lie": 20,
+          "most_likely_to": 10,
+          "friendship_test": 9,
+          "this_or_that": 28,
+          "five_second_rule": 10,
+          "rapid_fire": 10
+        },
+        "moods": {
+          "deep": 51,
+          "wholesome": 50,
+          "nostalgic": 49,
+          "icebreaker": 50
+        },
+        "targeting": {
+          "INDIVIDUAL": 72,
+          "ALL_PLAYERS": 71,
+          "PAIR": 57
+        },
+        "intensity": {
+          "1": 17,
+          "2": 72,
+          "3": 89,
+          "4": 19,
+          "5": 3
+        }
+      }
+    },
+    {
+      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_mechanics.jsonl",
+      "sha256": "b646d0a3a8ed56d7fda3fd4b4fe95fbf110850ac74fa13ad2b21b14060389939",
+      "rows": 200,
+      "valid": 200,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-22T08:08:29.054983+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "five_second_rule": 25,
+          "rapid_fire": 26,
+          "friendship_test": 11,
+          "this_or_that": 23,
+          "most_likely_to": 28,
+          "would_you_rather": 19,
+          "wrong_answers_only": 17,
+          "two_truths_and_a_lie": 13,
+          "finish_the_sentence": 10,
+          "hot_seat": 11,
+          "never_have_i_ever": 8,
+          "truth_or_dare": 9
+        },
+        "moods": {
+          "chaotic": 27,
+          "competitive": 26,
+          "funny": 48,
+          "icebreaker": 8,
+          "wholesome": 6,
+          "nostalgic": 6,
+          "mysterious": 9,
+          "savage": 21,
+          "awkward": 19,
+          "reckless": 8,
+          "spicy": 10,
+          "romantic": 11,
+          "deep": 1
+        },
+        "targeting": {
+          "INDIVIDUAL": 59,
+          "TEAM": 3,
+          "PAIR": 11,
+          "ALL_PLAYERS": 87,
+          "COUPLE_VS_COUPLE": 25,
+          "MULTI_PAIR": 15
+        },
+        "intensity": {
+          "2": 47,
+          "1": 17,
+          "3": 62,
+          "4": 67,
+          "5": 7
+        }
+      }
+    }
+  ],
+  "failures": []
+}

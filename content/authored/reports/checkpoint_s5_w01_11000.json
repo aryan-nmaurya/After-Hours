@@ -1,0 +1,509 @@
+{
+  "dry_run": false,
+  "files_processed": 5,
+  "total_rows": 1000,
+  "valid_ready_or_imported": 976,
+  "duplicates": 24,
+  "rejected": 0,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage5_25000/w01_comedy.jsonl",
+      "sha256": "ad1df0b6ed284d3c380865da6c8d257be05b4eba4a399e959a01c182557e5c8e",
+      "rows": 200,
+      "valid": 195,
+      "duplicates": 5,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T18:20:14.439517+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 61,
+          "core_20k:adult": 62,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "friendship_test": 19,
+          "wrong_answers_only": 23,
+          "two_truths_and_a_lie": 20,
+          "five_second_rule": 23,
+          "truth_or_dare": 23,
+          "never_have_i_ever": 14,
+          "most_likely_to": 15,
+          "would_you_rather": 13,
+          "this_or_that": 11,
+          "rapid_fire": 12,
+          "hot_seat": 11,
+          "finish_the_sentence": 11
+        },
+        "moods": {
+          "funny": 80,
+          "awkward": 57,
+          "savage": 58
+        },
+        "targeting": {
+          "PAIR": 39,
+          "ALL_PLAYERS": 71,
+          "INDIVIDUAL": 67,
+          "COUPLE_VS_COUPLE": 10,
+          "MULTI_PAIR": 8
+        },
+        "intensity": {
+          "1": 17,
+          "2": 55,
+          "3": 58,
+          "4": 49,
+          "5": 16
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage5_25000/w01_mechanics.jsonl",
+      "sha256": "852cd83287d7b024679e368219ea1fd76a31e858db4cbf48f7fdf62192dff18e",
+      "rows": 200,
+      "valid": 193,
+      "duplicates": 7,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T18:22:28.516906+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 31,
+          "core_20k:teen": 63,
+          "core_20k:adult": 61,
+          "adult_relationship_5k:adult": 38
+        },
+        "games": {
+          "five_second_rule": 22,
+          "rapid_fire": 26,
+          "this_or_that": 23,
+          "would_you_rather": 18,
+          "most_likely_to": 24,
+          "wrong_answers_only": 17,
+          "two_truths_and_a_lie": 11,
+          "finish_the_sentence": 9,
+          "friendship_test": 7,
+          "truth_or_dare": 18,
+          "hot_seat": 12,
+          "never_have_i_ever": 6
+        },
+        "moods": {
+          "chaotic": 28,
+          "funny": 33,
+          "icebreaker": 6,
+          "competitive": 30,
+          "wholesome": 3,
+          "mysterious": 9,
+          "nostalgic": 4,
+          "awkward": 18,
+          "savage": 19,
+          "reckless": 15,
+          "deep": 5,
+          "spicy": 14,
+          "romantic": 9
+        },
+        "targeting": {
+          "INDIVIDUAL": 64,
+          "TEAM": 5,
+          "ALL_PLAYERS": 72,
+          "PAIR": 11,
+          "SUBGROUP": 3,
+          "COUPLE_VS_COUPLE": 25,
+          "MULTI_PAIR": 13
+        },
+        "intensity": {
+          "2": 49,
+          "1": 14,
+          "3": 62,
+          "4": 58,
+          "5": 10
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage5_25000/w01_relationships.jsonl",
+      "sha256": "f5476efc3c0f227fc9275af0289e41d2a66da28b790bc63e19d8fcae6aa85366",
+      "rows": 200,
+      "valid": 199,
+      "duplicates": 1,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T18:24:46.761571+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 31,
+          "core_20k:teen": 64,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 51,
+          "friendship_test": 3,
+          "most_likely_to": 19,
+          "would_you_rather": 19,
+          "this_or_that": 19,
+          "finish_the_sentence": 19,
+          "never_have_i_ever": 19,
+          "five_second_rule": 2,
+          "rapid_fire": 19,
+          "hot_seat": 18,
+          "wrong_answers_only": 9,
+          "two_truths_and_a_lie": 2
+        },
+        "moods": {
+          "nostalgic": 3,
+          "funny": 8,
+          "wholesome": 8,
+          "awkward": 2,
+          "icebreaker": 3,
+          "chaotic": 3,
+          "mysterious": 1,
+          "savage": 1,
+          "competitive": 1,
+          "deep": 1,
+          "romantic": 108,
+          "spicy": 60
+        },
+        "targeting": {
+          "PAIR": 68,
+          "INDIVIDUAL": 37,
+          "ALL_PLAYERS": 80,
+          "MULTI_PAIR": 14
+        },
+        "intensity": {
+          "1": 20,
+          "2": 55,
+          "3": 57,
+          "4": 57,
+          "5": 10
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage5_25000/w01_social.jsonl",
+      "sha256": "f99572e77acb40f2818cad9675c026408bbaca1ebcd3effe749bd9ed9d154b0a",
+      "rows": 200,
+      "valid": 190,
+      "duplicates": 10,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T18:27:25.498389+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 30,
+          "core_20k:teen": 61,
+          "core_20k:adult": 61,
+          "adult_relationship_5k:adult": 38
+        },
+        "games": {
+          "truth_or_dare": 45,
+          "finish_the_sentence": 21,
+          "hot_seat": 9,
+          "would_you_rather": 13,
+          "never_have_i_ever": 21,
+          "two_truths_and_a_lie": 16,
+          "most_likely_to": 12,
+          "friendship_test": 9,
+          "this_or_that": 25,
+          "five_second_rule": 10,
+          "rapid_fire": 9
+        },
+        "moods": {
+          "deep": 49,
+          "wholesome": 49,
+          "nostalgic": 47,
+          "icebreaker": 45
+        },
+        "targeting": {
+          "INDIVIDUAL": 56,
+          "ALL_PLAYERS": 73,
+          "PAIR": 49,
+          "SUBGROUP": 3,
+          "TEAM": 2,
+          "MULTI_PAIR": 4,
+          "COUPLE_VS_COUPLE": 3
+        },
+        "intensity": {
+          "1": 20,
+          "2": 56,
+          "3": 72,
+          "4": 34,
+          "5": 8
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage5_25000/w01_thrill.jsonl",
+      "sha256": "c02c23ee35232dc5e5db83b1669123e0872ec1740b56e648b585334e5c084406",
+      "rows": 200,
+      "valid": 199,
+      "duplicates": 1,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T18:29:48.892995+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 32,
+          "core_20k:teen": 63,
+          "core_20k:adult": 64,
+          "adult_relationship_5k:adult": 40
+        },
+        "games": {
+          "truth_or_dare": 59,
+          "never_have_i_ever": 19,
+          "most_likely_to": 18,
+          "would_you_rather": 18,
+          "this_or_that": 12,
+          "rapid_fire": 14,
+          "five_second_rule": 13,
+          "hot_seat": 15,
+          "wrong_answers_only": 12,
+          "finish_the_sentence": 8,
+          "two_truths_and_a_lie": 11
+        },
+        "moods": {
+          "chaotic": 82,
+          "mysterious": 56,
+          "reckless": 61
+        },
+        "targeting": {
+          "INDIVIDUAL": 102,
+          "TEAM": 3,
+          "SUBGROUP": 3,
+          "ALL_PLAYERS": 47,
+          "PAIR": 28,
+          "MULTI_PAIR": 10,
+          "COUPLE_VS_COUPLE": 6
+        },
+        "intensity": {
+          "2": 40,
+          "1": 11,
+          "3": 51,
+          "4": 62,
+          "5": 35
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "w01_comedy.jsonl",
+      "line": 33,
+      "key": "ag5_w01_com_033",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, in 5s, name 3 people found in every chaotic group project ever."
+      ]
+    },
+    {
+      "file": "w01_comedy.jsonl",
+      "line": 61,
+      "key": "ag5_w01_com_061",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, in 5 seconds, name 3 excuses people drop to skip the gym."
+      ]
+    },
+    {
+      "file": "w01_comedy.jsonl",
+      "line": 77,
+      "key": "ag5_w01_com_077",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Never have I ever sent a screenshot of a conversation straight back to the exact"
+      ]
+    },
+    {
+      "file": "w01_comedy.jsonl",
+      "line": 131,
+      "key": "ag5_w01_com_131",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Who is most likely to show up to the airport gate four hours early and still spr"
+      ]
+    },
+    {
+      "file": "w01_comedy.jsonl",
+      "line": 158,
+      "key": "ag5_w01_com_158",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: You officially reach peak adulthood the morning you get unreasonably excited abo"
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 2,
+      "key": "ag5_w01_mec_002",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, in 5s, name 3 crunchy snacks that ruin quiet movie nights instant"
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 34,
+      "key": "ag5_w01_mec_034",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, in 5 seconds, name 3 excuses people drop to skip the gym."
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 98,
+      "key": "ag5_w01_mec_098",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: In 5s, name 3 instant red flags on a first dinner date."
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 145,
+      "key": "ag5_w01_mec_145",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: If {target_name} had a brutally honest warning label stuck to their forehead, it"
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 160,
+      "key": "ag5_w01_mec_160",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Who is most likely to pull a legendary silent exit from a party and text 'home s"
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 192,
+      "key": "ag5_w01_mec_192",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {cou"
+      ]
+    },
+    {
+      "file": "w01_mechanics.jsonl",
+      "line": 193,
+      "key": "ag5_w01_mec_193",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Which couple is most likely to show up to a double date 40 minutes late holding "
+      ]
+    },
+    {
+      "file": "w01_relationships.jsonl",
+      "line": 29,
+      "key": "ag5_w01_rel_029",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Who is most likely to turn down the car radio just to see the street sign better"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 29,
+      "key": "ag5_w01_soc_029",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Never have I ever waved back at someone who was waving at the person behind me."
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 32,
+      "key": "ag5_w01_soc_032",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, name 3 snacks that instantly disappear on any road trip with {par"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 78,
+      "key": "ag5_w01_soc_078",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: One thing the people in this very room do better than almost anyone else I know "
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 93,
+      "key": "ag5_w01_soc_093",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Theme: Unusual snack combinations you actually enjoy eating. Share two real comb"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 96,
+      "key": "ag5_w01_soc_096",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: 5 seconds: name 3 things couples always forget packing for weekend trips."
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 115,
+      "key": "ag5_w01_soc_115",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: With my very first real paycheck, the first unnecessary thing I bought with mass"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 125,
+      "key": "ag5_w01_soc_125",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Theme: Travel & Food — share two real stories and one believable bluff."
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 129,
+      "key": "ag5_w01_soc_129",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {player_name}, what personal boundary felt scary to set the first time, yet imme"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 182,
+      "key": "ag5_w01_soc_182",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Never have I ever scrolled all the way back to the first week of texts with {par"
+      ]
+    },
+    {
+      "file": "w01_social.jsonl",
+      "line": 190,
+      "key": "ag5_w01_soc_190",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: The most baffling inside joke {partner_name} and I still repeat years later star"
+      ]
+    },
+    {
+      "file": "w01_thrill.jsonl",
+      "line": 48,
+      "key": "ag5_w01_thr_048",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: Who is most likely to accidentally send a screenshot to the exact person it was "
+      ]
+    }
+  ],
+  "manifest_path": "../content/authored/manifest.json"
+}

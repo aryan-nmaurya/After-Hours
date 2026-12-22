@@ -1,0 +1,473 @@
+{
+  "dry_run": false,
+  "files_processed": 5,
+  "total_rows": 200,
+  "valid_ready_or_imported": 173,
+  "duplicates": 2,
+  "rejected": 25,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/s3c_01_comedy.jsonl",
+      "sha256": "06a1920c812f213522a43560e06d65a33be524f711d3fbd25af306d731da5c90",
+      "rows": 40,
+      "valid": 34,
+      "duplicates": 0,
+      "rejected": 6,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:40:36.398167+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 7,
+          "core_20k:teen": 13,
+          "core_20k:adult": 14
+        },
+        "games": {
+          "wrong_answers_only": 4,
+          "this_or_that": 3,
+          "most_likely_to": 4,
+          "never_have_i_ever": 5,
+          "truth_or_dare": 7,
+          "hot_seat": 3,
+          "would_you_rather": 4,
+          "friendship_test": 2,
+          "finish_the_sentence": 2
+        },
+        "moods": {
+          "funny": 10,
+          "savage": 12,
+          "awkward": 12
+        },
+        "targeting": {
+          "ALL_PLAYERS": 20,
+          "INDIVIDUAL": 12,
+          "PAIR": 2
+        },
+        "intensity": {
+          "1": 3,
+          "2": 9,
+          "3": 9,
+          "4": 8,
+          "5": 5
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/s3c_02_thrill.jsonl",
+      "sha256": "5af15bd007b30236c457c54b91c49197446a64b19c1c10c4f4f64bcebc08b11c",
+      "rows": 40,
+      "valid": 40,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:40:49.078920+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:adult": 20,
+          "core_20k:teen": 15,
+          "core_20k:normal": 5
+        },
+        "games": {
+          "truth_or_dare": 11,
+          "never_have_i_ever": 4,
+          "most_likely_to": 6,
+          "would_you_rather": 5,
+          "rapid_fire": 2,
+          "five_second_rule": 2,
+          "hot_seat": 2,
+          "wrong_answers_only": 2,
+          "this_or_that": 1,
+          "finish_the_sentence": 2,
+          "two_truths_and_a_lie": 3
+        },
+        "moods": {
+          "reckless": 14,
+          "chaotic": 14,
+          "mysterious": 12
+        },
+        "targeting": {
+          "PAIR": 3,
+          "INDIVIDUAL": 10,
+          "ALL_PLAYERS": 24,
+          "SUBGROUP": 3
+        },
+        "intensity": {
+          "5": 10,
+          "4": 10,
+          "3": 12,
+          "2": 6,
+          "1": 2
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/s3c_03_relationships.jsonl",
+      "sha256": "be45e32b94c1f787050c2eb66624637f3a84a9f34d4ca606a59772449cec1d58",
+      "rows": 40,
+      "valid": 36,
+      "duplicates": 2,
+      "rejected": 2,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:41:06.988206+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:teen": 10,
+          "adult_relationship_5k:adult": 26
+        },
+        "games": {
+          "truth_or_dare": 14,
+          "never_have_i_ever": 2,
+          "most_likely_to": 2,
+          "would_you_rather": 4,
+          "this_or_that": 3,
+          "rapid_fire": 3,
+          "hot_seat": 4,
+          "finish_the_sentence": 3,
+          "wrong_answers_only": 1
+        },
+        "moods": {
+          "romantic": 23,
+          "spicy": 13
+        },
+        "targeting": {
+          "INDIVIDUAL": 7,
+          "ALL_PLAYERS": 3,
+          "PAIR": 21,
+          "MULTI_PAIR": 5
+        },
+        "intensity": {
+          "2": 5,
+          "3": 16,
+          "4": 11,
+          "5": 4
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/s3c_04_social.jsonl",
+      "sha256": "785136df4072c7c0ff82c8e3a5db3d7bfe69f2985ac07cbd6300d83949f3506f",
+      "rows": 40,
+      "valid": 27,
+      "duplicates": 0,
+      "rejected": 13,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:41:24.824998+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 13,
+          "core_20k:adult": 9,
+          "adult_relationship_5k:adult": 5
+        },
+        "games": {
+          "truth_or_dare": 8,
+          "finish_the_sentence": 5,
+          "hot_seat": 1,
+          "would_you_rather": 2,
+          "most_likely_to": 1,
+          "this_or_that": 4,
+          "never_have_i_ever": 1,
+          "rapid_fire": 1,
+          "five_second_rule": 2,
+          "two_truths_and_a_lie": 2
+        },
+        "moods": {
+          "deep": 7,
+          "wholesome": 6,
+          "nostalgic": 6,
+          "icebreaker": 8
+        },
+        "targeting": {
+          "ALL_PLAYERS": 8,
+          "INDIVIDUAL": 13,
+          "PAIR": 6
+        },
+        "intensity": {
+          "2": 3,
+          "5": 3,
+          "4": 7,
+          "1": 10,
+          "3": 4
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/s3c_05_mechanics.jsonl",
+      "sha256": "b6ee72dc64d6edca30aeb2dc8bcfcefd6e71d1285187ff75a675ccc3797dfe45",
+      "rows": 40,
+      "valid": 36,
+      "duplicates": 0,
+      "rejected": 4,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:41:36.664418+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 5,
+          "core_20k:teen": 9,
+          "core_20k:adult": 9,
+          "adult_relationship_5k:adult": 13
+        },
+        "games": {
+          "five_second_rule": 6,
+          "rapid_fire": 9,
+          "this_or_that": 5,
+          "most_likely_to": 7,
+          "wrong_answers_only": 4,
+          "would_you_rather": 4,
+          "two_truths_and_a_lie": 1
+        },
+        "moods": {
+          "competitive": 25,
+          "funny": 5,
+          "savage": 2,
+          "chaotic": 2,
+          "reckless": 1,
+          "spicy": 1
+        },
+        "targeting": {
+          "INDIVIDUAL": 4,
+          "TEAM": 5,
+          "ALL_PLAYERS": 10,
+          "SUBGROUP": 3,
+          "PAIR": 1,
+          "COUPLE_VS_COUPLE": 11,
+          "MULTI_PAIR": 2
+        },
+        "intensity": {
+          "1": 3,
+          "2": 7,
+          "3": 18,
+          "4": 8
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 1,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 4,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...'Cup dhone se inkaar']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 6,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 15,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 17,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_01_comedy.jsonl",
+      "line": 29,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid mood_tags: ['playful']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_03_relationships.jsonl",
+      "line": 22,
+      "key": "ag_s3c3_022",
+      "kind": "validation",
+      "reasons": [
+        "never_have_i_ever prompt must begin with 'Never have I ever'."
+      ]
+    },
+    {
+      "file": "s3c_03_relationships.jsonl",
+      "line": 26,
+      "key": "ag_s3c3_026",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic Hinglish near-duplicate of: Optional — kabhi bhi skip kar sakte hain, koi pressure nahi: Red-carpet moment! "
+      ]
+    },
+    {
+      "file": "s3c_03_relationships.jsonl",
+      "line": 29,
+      "key": "ag_s3c3_029",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic Hinglish near-duplicate of: Optional — kabhi bhi skip kar sakte hain, koi pressure nahi: Haath thaam ke {pla"
+      ]
+    },
+    {
+      "file": "s3c_03_relationships.jsonl",
+      "line": 32,
+      "key": "ag_s3c3_032",
+      "kind": "validation",
+      "reasons": [
+        "never_have_i_ever prompt must begin with 'Never have I ever'."
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 3,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c... koi tareef na sunna']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 4,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 5,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 13,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...aar voice note milna']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 16,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 17,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...rant unka saath dena']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 19,
+      "key": "ag_s3c4_019",
+      "kind": "validation",
+      "reasons": [
+        "Reckless prompts must be socially daring, never physically dangerous.",
+        "[hinglish] Reckless prompts must be socially daring, never physically dangerous."
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 24,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c... aam ke tukde khaana']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 25,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 26,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 27,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 35,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_04_social.jsonl",
+      "line": 36,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['cousins']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_05_mechanics.jsonl",
+      "line": 6,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\n  Value error, Invalid allowed_relationships: ['classmates']. [type=value_error, input_value={'canonical_key': 'ag_s3c...n': [], 'hinglish': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+      ]
+    },
+    {
+      "file": "s3c_05_mechanics.jsonl",
+      "line": 23,
+      "key": "ag_s3c5_023",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'spicy' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "s3c_05_mechanics.jsonl",
+      "line": 36,
+      "key": "ag_s3c5_036",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'spicy' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "s3c_05_mechanics.jsonl",
+      "line": 39,
+      "key": "ag_s3c5_039",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'romantic' is incompatible with game 'five_second_rule'."
+      ]
+    }
+  ],
+  "manifest_path": "../content/authored/manifest.json"
+}

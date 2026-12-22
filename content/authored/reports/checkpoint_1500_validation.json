@@ -1,0 +1,428 @@
+{
+  "dry_run": false,
+  "files_processed": 7,
+  "total_rows": 501,
+  "valid_ready_or_imported": 490,
+  "duplicates": 2,
+  "rejected": 9,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_01_normal_games.jsonl",
+      "sha256": "2dd25d77b4f6d37ef606ea70fcaa0ed96bda66c70e1fa6ca666f655e402b1a42",
+      "rows": 71,
+      "valid": 71,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:53:31.880306+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 71
+        },
+        "games": {
+          "friendship_test": 14,
+          "this_or_that": 12,
+          "would_you_rather": 10,
+          "two_truths_and_a_lie": 10,
+          "five_second_rule": 10,
+          "wrong_answers_only": 8,
+          "finish_the_sentence": 7
+        },
+        "moods": {
+          "icebreaker": 11,
+          "nostalgic": 11,
+          "funny": 12,
+          "wholesome": 9,
+          "awkward": 7,
+          "savage": 3,
+          "competitive": 6,
+          "chaotic": 8,
+          "deep": 2,
+          "mysterious": 2
+        },
+        "targeting": {
+          "PAIR": 17,
+          "ALL_PLAYERS": 38,
+          "SUBGROUP": 3,
+          "INDIVIDUAL": 11,
+          "TEAM": 2
+        },
+        "intensity": {
+          "1": 49,
+          "2": 22
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_02_teen_ft_tot_wyr.jsonl",
+      "sha256": "70605ddc930e469182c69ec241c365e087d1d3f0388b13553c573e8a747a66b3",
+      "rows": 72,
+      "valid": 72,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:53:43.636236+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:teen": 72
+        },
+        "games": {
+          "friendship_test": 24,
+          "this_or_that": 24,
+          "would_you_rather": 24
+        },
+        "moods": {
+          "funny": 11,
+          "wholesome": 9,
+          "nostalgic": 7,
+          "icebreaker": 7,
+          "savage": 7,
+          "awkward": 7,
+          "chaotic": 7,
+          "romantic": 6,
+          "competitive": 4,
+          "reckless": 3,
+          "deep": 2,
+          "mysterious": 2
+        },
+        "targeting": {
+          "PAIR": 27,
+          "ALL_PLAYERS": 45
+        },
+        "intensity": {
+          "2": 48,
+          "3": 24
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_03_teen_fast_games.jsonl",
+      "sha256": "710a5b4a3179c8bf0d7efb3f438e163f5830b45b770273368e21283a0a845c4b",
+      "rows": 72,
+      "valid": 71,
+      "duplicates": 0,
+      "rejected": 1,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:53:56.402484+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:teen": 71
+        },
+        "games": {
+          "rapid_fire": 20,
+          "five_second_rule": 19,
+          "two_truths_and_a_lie": 16,
+          "wrong_answers_only": 16
+        },
+        "moods": {
+          "funny": 15,
+          "chaotic": 11,
+          "competitive": 5,
+          "savage": 9,
+          "reckless": 8,
+          "romantic": 2,
+          "icebreaker": 6,
+          "awkward": 8,
+          "mysterious": 3,
+          "nostalgic": 2,
+          "deep": 2
+        },
+        "targeting": {
+          "INDIVIDUAL": 30,
+          "TEAM": 6,
+          "PAIR": 11,
+          "SUBGROUP": 10,
+          "ALL_PLAYERS": 14
+        },
+        "intensity": {
+          "2": 36,
+          "3": 35
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_04_adult_tod_nhie_mlt.jsonl",
+      "sha256": "1915af69406edd76c7aaa8b1a69e05c55dd3ac1ed3a6946702b6884c251ebbd5",
+      "rows": 72,
+      "valid": 72,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:54:08.938127+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:adult": 72
+        },
+        "games": {
+          "truth_or_dare": 26,
+          "never_have_i_ever": 23,
+          "most_likely_to": 23
+        },
+        "moods": {
+          "savage": 18,
+          "spicy": 16,
+          "reckless": 18,
+          "mysterious": 12,
+          "awkward": 8
+        },
+        "targeting": {
+          "ALL_PLAYERS": 49,
+          "INDIVIDUAL": 14,
+          "PAIR": 6,
+          "SUBGROUP": 3
+        },
+        "intensity": {
+          "5": 25,
+          "4": 40,
+          "3": 7
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_05_adult_hs_fts_2t1l_wao.jsonl",
+      "sha256": "2c2cf0462e5579eda757da64e4c64c7d2010d74296b4092a61c9e01dc9d33df8",
+      "rows": 72,
+      "valid": 72,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:54:22.848597+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:adult": 72
+        },
+        "games": {
+          "hot_seat": 20,
+          "finish_the_sentence": 20,
+          "two_truths_and_a_lie": 16,
+          "wrong_answers_only": 16
+        },
+        "moods": {
+          "funny": 12,
+          "savage": 9,
+          "reckless": 4,
+          "deep": 7,
+          "mysterious": 4,
+          "awkward": 12,
+          "romantic": 4,
+          "spicy": 4,
+          "chaotic": 8,
+          "wholesome": 2,
+          "nostalgic": 4,
+          "icebreaker": 2
+        },
+        "targeting": {
+          "INDIVIDUAL": 30,
+          "PAIR": 15,
+          "SUBGROUP": 5,
+          "ALL_PLAYERS": 22
+        },
+        "intensity": {
+          "3": 29,
+          "4": 34,
+          "5": 9
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_06_adult_fast_choices.jsonl",
+      "sha256": "9ff46ede593b0d79423b0f7d2b197e3b0e88c9e1d926787f9fa5c03bc7e2b92d",
+      "rows": 71,
+      "valid": 71,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:54:37.392855+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:adult": 71
+        },
+        "games": {
+          "would_you_rather": 18,
+          "this_or_that": 17,
+          "rapid_fire": 18,
+          "five_second_rule": 18
+        },
+        "moods": {
+          "deep": 3,
+          "mysterious": 5,
+          "reckless": 7,
+          "savage": 10,
+          "spicy": 6,
+          "funny": 7,
+          "chaotic": 7,
+          "competitive": 18,
+          "icebreaker": 4,
+          "nostalgic": 1,
+          "awkward": 3
+        },
+        "targeting": {
+          "ALL_PLAYERS": 31,
+          "INDIVIDUAL": 29,
+          "PAIR": 8,
+          "SUBGROUP": 3
+        },
+        "intensity": {
+          "4": 44,
+          "5": 3,
+          "3": 24
+        }
+      }
+    },
+    {
+      "batch_file": "content/authored/batches/stage2_2500/w2b_07_rel5k_expansion.jsonl",
+      "sha256": "72e83f642f94d7a215cdf98db4dd2788b22a4c563389d514e96b40e6481dc541",
+      "rows": 71,
+      "valid": 61,
+      "duplicates": 2,
+      "rejected": 8,
+      "dry_run": false,
+      "processed_at": "2026-12-19T14:54:50.865009+00:00",
+      "coverage": {
+        "allocations": {
+          "adult_relationship_5k:adult": 61
+        },
+        "games": {
+          "would_you_rather": 7,
+          "this_or_that": 12,
+          "wrong_answers_only": 5,
+          "two_truths_and_a_lie": 2,
+          "truth_or_dare": 15,
+          "finish_the_sentence": 5,
+          "hot_seat": 5,
+          "rapid_fire": 7,
+          "five_second_rule": 3
+        },
+        "moods": {
+          "romantic": 10,
+          "wholesome": 7,
+          "funny": 11,
+          "spicy": 12,
+          "nostalgic": 3,
+          "chaotic": 5,
+          "awkward": 1,
+          "mysterious": 3,
+          "deep": 3,
+          "icebreaker": 1,
+          "competitive": 3,
+          "savage": 2
+        },
+        "targeting": {
+          "PAIR": 35,
+          "MULTI_PAIR": 15,
+          "COUPLE_VS_COUPLE": 11
+        },
+        "intensity": {
+          "3": 24,
+          "2": 23,
+          "4": 12,
+          "5": 2
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "w2b_03_teen_fast_games.jsonl",
+      "line": 23,
+      "key": "ag_w2b3_023",
+      "kind": "validation",
+      "reasons": [
+        "Savage prompts must remain playful roasts, never abusive or humiliating."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 7,
+      "key": "ag_w2b7_007",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'nostalgic' is incompatible with game 'would_you_rather'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 8,
+      "key": "ag_w2b7_008",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'nostalgic' is incompatible with game 'would_you_rather'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 21,
+      "key": "ag_w2b7_021",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'romantic' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 22,
+      "key": "ag_w2b7_022",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'wholesome' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 23,
+      "key": "ag_w2b7_023",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'spicy' is incompatible with game 'two_truths_and_a_lie'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 37,
+      "key": "ag_w2b7_037",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'spicy' is incompatible with game 'finish_the_sentence'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 64,
+      "key": "ag_w2b7_064",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic Hinglish near-duplicate of: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_pla"
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 66,
+      "key": "ag_w2b7_066",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'romantic' is incompatible with game 'five_second_rule'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 69,
+      "key": "ag_w2b7_069",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'competitive' is incompatible with game 'would_you_rather'."
+      ]
+    },
+    {
+      "file": "w2b_07_rel5k_expansion.jsonl",
+      "line": 70,
+      "key": "ag_w2b7_070",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic EN near-duplicate of: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_pla"
+      ]
+    }
+  ],
+  "manifest_path": "content/authored/manifest.json"
+}

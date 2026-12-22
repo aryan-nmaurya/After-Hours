@@ -1,0 +1,257 @@
+{
+  "dry_run": false,
+  "files_processed": 3,
+  "total_rows": 513,
+  "valid_ready_or_imported": 513,
+  "duplicates": 0,
+  "rejected": 0,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/w3e_01_comedy_thrill.jsonl",
+      "sha256": "9613c957b093a92fc48fd15d731f338bb330c8d207f0992af23a07bb92cc43ea",
+      "rows": 171,
+      "valid": 171,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T06:23:26.899307+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 26,
+          "core_20k:teen": 54,
+          "core_20k:adult": 55,
+          "adult_relationship_5k:adult": 36
+        },
+        "games": {
+          "truth_or_dare": 56,
+          "never_have_i_ever": 15,
+          "most_likely_to": 17,
+          "would_you_rather": 11,
+          "this_or_that": 9,
+          "rapid_fire": 14,
+          "five_second_rule": 12,
+          "hot_seat": 10,
+          "wrong_answers_only": 8,
+          "finish_the_sentence": 8,
+          "two_truths_and_a_lie": 7,
+          "friendship_test": 4
+        },
+        "moods": {
+          "funny": 26,
+          "chaotic": 24,
+          "icebreaker": 6,
+          "nostalgic": 9,
+          "awkward": 22,
+          "competitive": 14,
+          "mysterious": 17,
+          "wholesome": 5,
+          "reckless": 13,
+          "savage": 18,
+          "spicy": 8,
+          "romantic": 8,
+          "deep": 1
+        },
+        "targeting": {
+          "INDIVIDUAL": 61,
+          "TEAM": 3,
+          "ALL_PLAYERS": 57,
+          "PAIR": 31,
+          "MULTI_PAIR": 10,
+          "COUPLE_VS_COUPLE": 9
+        },
+        "intensity": {
+          "1": 17,
+          "2": 44,
+          "3": 91,
+          "4": 19
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/w3e_02_relationships.jsonl",
+      "sha256": "98ebc9c11d643c44059ed29910e578f3415f03461b27402059ab7c5c2e65e605",
+      "rows": 171,
+      "valid": 171,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T06:23:31.520079+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 26,
+          "core_20k:teen": 54,
+          "core_20k:adult": 55,
+          "adult_relationship_5k:adult": 36
+        },
+        "games": {
+          "truth_or_dare": 76,
+          "friendship_test": 7,
+          "finish_the_sentence": 10,
+          "wrong_answers_only": 10,
+          "most_likely_to": 11,
+          "five_second_rule": 5,
+          "two_truths_and_a_lie": 8,
+          "this_or_that": 9,
+          "would_you_rather": 8,
+          "rapid_fire": 7,
+          "hot_seat": 12,
+          "never_have_i_ever": 8
+        },
+        "moods": {
+          "chaotic": 16,
+          "nostalgic": 14,
+          "funny": 26,
+          "wholesome": 16,
+          "icebreaker": 9,
+          "reckless": 8,
+          "competitive": 7,
+          "awkward": 15,
+          "mysterious": 13,
+          "savage": 14,
+          "deep": 8,
+          "romantic": 15,
+          "spicy": 10
+        },
+        "targeting": {
+          "PAIR": 99,
+          "ALL_PLAYERS": 39,
+          "INDIVIDUAL": 24,
+          "COUPLE_VS_COUPLE": 4,
+          "MULTI_PAIR": 5
+        },
+        "intensity": {
+          "2": 121,
+          "1": 25,
+          "3": 20,
+          "4": 5
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage3_5000/w3e_03_social_mechanics.jsonl",
+      "sha256": "fae6f87d31306c16ad75bbd6c5706201b380f14dc2e39e6fe1a3b5f9f804a432",
+      "rows": 171,
+      "valid": 171,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T06:23:36.158257+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 26,
+          "core_20k:teen": 53,
+          "core_20k:adult": 56,
+          "adult_relationship_5k:adult": 36
+        },
+        "games": {
+          "truth_or_dare": 60,
+          "friendship_test": 4,
+          "finish_the_sentence": 12,
+          "most_likely_to": 9,
+          "wrong_answers_only": 11,
+          "five_second_rule": 9,
+          "never_have_i_ever": 12,
+          "this_or_that": 14,
+          "two_truths_and_a_lie": 11,
+          "rapid_fire": 10,
+          "would_you_rather": 9,
+          "hot_seat": 10
+        },
+        "moods": {
+          "funny": 26,
+          "wholesome": 17,
+          "nostalgic": 15,
+          "deep": 16,
+          "chaotic": 19,
+          "awkward": 16,
+          "icebreaker": 7,
+          "mysterious": 9,
+          "competitive": 11,
+          "savage": 7,
+          "reckless": 7,
+          "romantic": 16,
+          "spicy": 5
+        },
+        "targeting": {
+          "PAIR": 56,
+          "INDIVIDUAL": 42,
+          "ALL_PLAYERS": 51,
+          "TEAM": 6,
+          "SUBGROUP": 7,
+          "COUPLE_VS_COUPLE": 5,
+          "MULTI_PAIR": 4
+        },
+        "intensity": {
+          "2": 104,
+          "1": 31,
+          "3": 36
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "verified_on_live_sqlite": true,
+  "stage_3_snapshot": {
+    "total": 5000,
+    "by_allocation": {
+      "core_20k:normal": 800,
+      "core_20k:teen": 1600,
+      "core_20k:adult": 1600,
+      "adult_relationship_5k:adult": 1000
+    },
+    "by_game": {
+      "truth_or_dare": 876,
+      "wrong_answers_only": 337,
+      "most_likely_to": 467,
+      "five_second_rule": 358,
+      "finish_the_sentence": 363,
+      "never_have_i_ever": 401,
+      "rapid_fire": 394,
+      "friendship_test": 246,
+      "hot_seat": 360,
+      "would_you_rather": 437,
+      "two_truths_and_a_lie": 338,
+      "this_or_that": 423
+    },
+    "by_mood": {
+      "funny": 658,
+      "reckless": 372,
+      "savage": 490,
+      "romantic": 482,
+      "spicy": 420,
+      "awkward": 403,
+      "deep": 257,
+      "chaotic": 464,
+      "competitive": 359,
+      "wholesome": 267,
+      "nostalgic": 264,
+      "icebreaker": 238,
+      "mysterious": 326
+    },
+    "by_targeting": {
+      "INDIVIDUAL": 1396,
+      "PAIR": 1223,
+      "ALL_PLAYERS": 1766,
+      "SUBGROUP": 156,
+      "COUPLE_VS_COUPLE": 180,
+      "MULTI_PAIR": 188,
+      "TEAM": 91
+    },
+    "by_intensity": {
+      "2": 1487,
+      "3": 1533,
+      "4": 1069,
+      "5": 398,
+      "1": 513
+    },
+    "human_approved": 0,
+    "scored": 0,
+    "active_english": 5474,
+    "archived_by_locale": {
+      "hi": 474,
+      "hinglish": 4961
+    }
+  }
+}

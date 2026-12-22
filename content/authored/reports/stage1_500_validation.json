@@ -1,0 +1,448 @@
+{
+  "dry_run": false,
+  "files_processed": 6,
+  "total_rows": 372,
+  "valid_ready_or_imported": 356,
+  "duplicates": 0,
+  "rejected": 16,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_01_nhie_mlt.jsonl",
+      "sha256": "708661cd28dc19e8861e0fd5b9c70525c721e19951334c06a2ed78fbc11039d5",
+      "rows": 64,
+      "valid": 62,
+      "duplicates": 0,
+      "rejected": 2,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:09.787682+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 12,
+          "core_20k:teen": 19,
+          "core_20k:adult": 17,
+          "adult_relationship_5k:adult": 14
+        },
+        "games": {
+          "never_have_i_ever": 32,
+          "most_likely_to": 25,
+          "truth_or_dare": 5
+        },
+        "moods": {
+          "icebreaker": 1,
+          "funny": 8,
+          "nostalgic": 2,
+          "awkward": 10,
+          "mysterious": 5,
+          "reckless": 5,
+          "savage": 8,
+          "deep": 2,
+          "spicy": 9,
+          "romantic": 4,
+          "wholesome": 2,
+          "chaotic": 3,
+          "competitive": 3
+        },
+        "targeting": {
+          "ALL_PLAYERS": 49,
+          "PAIR": 8,
+          "MULTI_PAIR": 3,
+          "COUPLE_VS_COUPLE": 2
+        },
+        "intensity": {
+          "1": 6,
+          "2": 15,
+          "3": 15,
+          "4": 21,
+          "5": 5
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_02_wyr_tot.jsonl",
+      "sha256": "4229edc64571b3998e7e3b243f88ea5b1158bf42ca52123849ae5df8c30f977c",
+      "rows": 66,
+      "valid": 63,
+      "duplicates": 0,
+      "rejected": 3,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:11.796264+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 13,
+          "core_20k:teen": 19,
+          "core_20k:adult": 17,
+          "adult_relationship_5k:adult": 14
+        },
+        "games": {
+          "would_you_rather": 33,
+          "this_or_that": 30
+        },
+        "moods": {
+          "funny": 10,
+          "chaotic": 10,
+          "wholesome": 6,
+          "deep": 4,
+          "awkward": 4,
+          "savage": 3,
+          "reckless": 2,
+          "mysterious": 2,
+          "spicy": 6,
+          "romantic": 4,
+          "icebreaker": 3,
+          "nostalgic": 4,
+          "competitive": 5
+        },
+        "targeting": {
+          "ALL_PLAYERS": 40,
+          "SUBGROUP": 5,
+          "PAIR": 14,
+          "COUPLE_VS_COUPLE": 4
+        },
+        "intensity": {
+          "1": 7,
+          "2": 19,
+          "3": 27,
+          "4": 10
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_03_rf_5sr.jsonl",
+      "sha256": "bf10b435d68a6f9d2b806a2411250b7b6061c31210744a9422770bd83082c07c",
+      "rows": 62,
+      "valid": 55,
+      "duplicates": 0,
+      "rejected": 7,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:13.995274+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 13,
+          "core_20k:teen": 20,
+          "core_20k:adult": 14,
+          "adult_relationship_5k:adult": 8
+        },
+        "games": {
+          "rapid_fire": 24,
+          "five_second_rule": 31
+        },
+        "moods": {
+          "competitive": 13,
+          "chaotic": 10,
+          "icebreaker": 4,
+          "funny": 10,
+          "savage": 5,
+          "reckless": 4,
+          "romantic": 3,
+          "spicy": 1,
+          "awkward": 5
+        },
+        "targeting": {
+          "PAIR": 14,
+          "TEAM": 4,
+          "INDIVIDUAL": 27,
+          "SUBGROUP": 5,
+          "MULTI_PAIR": 2,
+          "COUPLE_VS_COUPLE": 3
+        },
+        "intensity": {
+          "2": 16,
+          "1": 7,
+          "3": 26,
+          "4": 6
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_04_hs_fts.jsonl",
+      "sha256": "9b5b59415cd84ab02da8ecc65759c43cfdccd95c40ea0298d27affa517502583",
+      "rows": 66,
+      "valid": 63,
+      "duplicates": 0,
+      "rejected": 3,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:16.274603+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 14,
+          "core_20k:teen": 19,
+          "core_20k:adult": 18,
+          "adult_relationship_5k:adult": 12
+        },
+        "games": {
+          "hot_seat": 31,
+          "finish_the_sentence": 32
+        },
+        "moods": {
+          "funny": 13,
+          "savage": 10,
+          "deep": 7,
+          "awkward": 9,
+          "reckless": 3,
+          "mysterious": 2,
+          "spicy": 3,
+          "romantic": 5,
+          "chaotic": 5,
+          "nostalgic": 3,
+          "wholesome": 3
+        },
+        "targeting": {
+          "INDIVIDUAL": 30,
+          "PAIR": 23,
+          "ALL_PLAYERS": 10
+        },
+        "intensity": {
+          "1": 6,
+          "2": 15,
+          "3": 28,
+          "4": 14
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_05_wao_2t1l.jsonl",
+      "sha256": "cda3349c57abab91467fca4607a78cbc595220a066a1f17c4b49957022458d52",
+      "rows": 60,
+      "valid": 60,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:18.979347+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 16,
+          "core_20k:teen": 22,
+          "core_20k:adult": 18,
+          "adult_relationship_5k:adult": 4
+        },
+        "games": {
+          "wrong_answers_only": 36,
+          "two_truths_and_a_lie": 24
+        },
+        "moods": {
+          "funny": 13,
+          "chaotic": 11,
+          "awkward": 12,
+          "savage": 6,
+          "reckless": 3,
+          "spicy": 4,
+          "nostalgic": 3,
+          "icebreaker": 2,
+          "mysterious": 3,
+          "deep": 3
+        },
+        "targeting": {
+          "ALL_PLAYERS": 44,
+          "INDIVIDUAL": 9,
+          "PAIR": 4,
+          "MULTI_PAIR": 3
+        },
+        "intensity": {
+          "1": 8,
+          "2": 17,
+          "3": 21,
+          "4": 14
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage1_500/s1_06_ft_tod_rel5k.jsonl",
+      "sha256": "14276201e6067080f7309eb8a0979c51fedbc0965c3fe5355719380d9ffd5553",
+      "rows": 54,
+      "valid": 53,
+      "duplicates": 0,
+      "rejected": 1,
+      "dry_run": false,
+      "processed_at": "2026-12-19T06:11:21.501216+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:normal": 20,
+          "core_20k:teen": 21,
+          "core_20k:adult": 3,
+          "adult_relationship_5k:adult": 9
+        },
+        "games": {
+          "friendship_test": 35,
+          "two_truths_and_a_lie": 9,
+          "truth_or_dare": 9
+        },
+        "moods": {
+          "funny": 12,
+          "wholesome": 7,
+          "nostalgic": 6,
+          "icebreaker": 6,
+          "savage": 6,
+          "awkward": 6,
+          "chaotic": 1,
+          "mysterious": 2,
+          "deep": 1,
+          "romantic": 4,
+          "spicy": 2
+        },
+        "targeting": {
+          "PAIR": 39,
+          "INDIVIDUAL": 10,
+          "MULTI_PAIR": 2,
+          "COUPLE_VS_COUPLE": 1,
+          "ALL_PLAYERS": 1
+        },
+        "intensity": {
+          "2": 20,
+          "1": 21,
+          "3": 11,
+          "4": 1
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "s1_01_nhie_mlt.jsonl",
+      "line": 11,
+      "key": "ag_s1a_011",
+      "kind": "validation",
+      "reasons": [
+        "Prohibits alcohol or drug consumption prompts."
+      ]
+    },
+    {
+      "file": "s1_01_nhie_mlt.jsonl",
+      "line": 53,
+      "key": "ag_s1a_053",
+      "kind": "validation",
+      "reasons": [
+        "Reckless prompts must be socially daring, never physically dangerous.",
+        "[hinglish] Reckless prompts must be socially daring, never physically dangerous."
+      ]
+    },
+    {
+      "file": "s1_02_wyr_tot.jsonl",
+      "line": 5,
+      "key": "ag_s1b_005",
+      "kind": "validation",
+      "reasons": [
+        "[hinglish] Romantic/physical-contact prompts are not allowed in Normal mode.",
+        "[hinglish] Romantic prompts in teen/mixed pools require explicit compatible relationships."
+      ]
+    },
+    {
+      "file": "s1_02_wyr_tot.jsonl",
+      "line": 46,
+      "key": "ag_s1b_046",
+      "kind": "validation",
+      "reasons": [
+        "Reckless prompts must be socially daring, never physically dangerous.",
+        "[hinglish] Reckless prompts must be socially daring, never physically dangerous."
+      ]
+    },
+    {
+      "file": "s1_02_wyr_tot.jsonl",
+      "line": 53,
+      "key": "ag_s1b_053",
+      "kind": "validation",
+      "reasons": [
+        "Prohibits harm, injury, or illegal acts.",
+        "[hinglish] Prohibits harm, injury, or illegal acts."
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 1,
+      "key": "ag_s1c_001",
+      "kind": "validation",
+      "reasons": [
+        "Reckless prompts must be socially daring, never physically dangerous.",
+        "[hinglish] Reckless prompts must be socially daring, never physically dangerous."
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 16,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 21,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 23,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 52,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 56,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_03_rf_5sr.jsonl",
+      "line": 62,
+      "kind": "schema",
+      "reasons": [
+        "1 validation error for AuthoredTemplateRecord\nprivacy_level\n  Input should be 'public' or 'private_handoff' [type=literal_error, input_value='semi_private', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      ]
+    },
+    {
+      "file": "s1_04_hs_fts.jsonl",
+      "line": 13,
+      "key": "ag_s1d_013",
+      "kind": "validation",
+      "reasons": [
+        "[hinglish] Romantic prompts cannot allow relative/sibling/parent-child relationships."
+      ]
+    },
+    {
+      "file": "s1_04_hs_fts.jsonl",
+      "line": 31,
+      "key": "ag_s1d_031",
+      "kind": "validation",
+      "reasons": [
+        "Multi-couple placeholders require targeting_type MULTI_PAIR or COUPLE_VS_COUPLE.",
+        "[hinglish] Multi-couple placeholders require targeting_type MULTI_PAIR or COUPLE_VS_COUPLE."
+      ]
+    },
+    {
+      "file": "s1_04_hs_fts.jsonl",
+      "line": 64,
+      "key": "ag_s1d_064",
+      "kind": "validation",
+      "reasons": [
+        "Multi-couple placeholders require targeting_type MULTI_PAIR or COUPLE_VS_COUPLE.",
+        "[hinglish] Multi-couple placeholders require targeting_type MULTI_PAIR or COUPLE_VS_COUPLE."
+      ]
+    },
+    {
+      "file": "s1_06_ft_tod_rel5k.jsonl",
+      "line": 49,
+      "key": "ag_s1f_049",
+      "kind": "validation",
+      "reasons": [
+        "primary_mood 'competitive' is incompatible with game 'truth_or_dare'."
+      ]
+    }
+  ],
+  "manifest_path": "../content/authored/manifest.json"
+}

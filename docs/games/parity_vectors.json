@@ -1,0 +1,203 @@
+{
+  "vectors": [
+    {
+      "name": "truth_or_dare_choose_and_complete",
+      "game_slug": "truth_or_dare",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "choose_kind", "actor_id": "p1", "payload": {"kind": "dare"}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p1": 1},
+      "expected_can_switch": true
+    },
+    {
+      "name": "truth_or_dare_penalty_free_skip",
+      "game_slug": "truth_or_dare",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "choose_kind", "actor_id": "p1", "payload": {"kind": "truth"}},
+        {"type": "skip", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "SKIPPED",
+      "expected_score_deltas": {},
+      "expected_can_switch": true
+    },
+    {
+      "name": "most_likely_to_requires_3_players",
+      "game_slug": "most_likely_to",
+      "players": ["p1", "p2"],
+      "expected_eligible": false
+    },
+    {
+      "name": "most_likely_to_vote_and_reveal",
+      "game_slug": "most_likely_to",
+      "players": ["p1", "p2", "p3"],
+      "active_player_id": null,
+      "actions": [
+        {"type": "submit_vote", "actor_id": "p1", "payload": {"target_player_id": "p2"}},
+        {"type": "submit_vote", "actor_id": "p2", "payload": {"target_player_id": "p2"}},
+        {"type": "submit_vote", "actor_id": "p3", "payload": {"target_player_id": "p1"}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p2": 1},
+      "expected_public_keys": ["tally", "winner_ids"]
+    },
+    {
+      "name": "never_have_i_ever_aggregate_reveal",
+      "game_slug": "never_have_i_ever",
+      "players": ["p1", "p2", "p3"],
+      "active_player_id": null,
+      "actions": [
+        {"type": "submit_response", "actor_id": "p1", "payload": {"choice": "have"}},
+        {"type": "submit_response", "actor_id": "p2", "payload": {"choice": "never"}},
+        {"type": "submit_response", "actor_id": "p3", "payload": {"choice": "pass"}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {},
+      "expected_public_keys": ["have_count", "never_count", "pass_count"]
+    },
+    {
+      "name": "would_you_rather_split_percentage",
+      "game_slug": "would_you_rather",
+      "players": ["p1", "p2"],
+      "active_player_id": null,
+      "actions": [
+        {"type": "cast_choice", "actor_id": "p1", "payload": {"option": "A"}},
+        {"type": "cast_choice", "actor_id": "p2", "payload": {"option": "B"}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {},
+      "expected_public_keys": ["count_a", "count_b", "pct_a", "pct_b"]
+    },
+    {
+      "name": "this_or_that_fast_pick",
+      "game_slug": "this_or_that",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "pick_option", "actor_id": "p1", "payload": {"option": "A"}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {},
+      "expected_public_keys": ["chosen_option"]
+    },
+    {
+      "name": "rapid_fire_burst_scoring",
+      "game_slug": "rapid_fire",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "start_timer", "actor_id": "p1", "payload": {}},
+        {"type": "answer_item", "actor_id": "p1", "payload": {}},
+        {"type": "pass_item", "actor_id": "p1", "payload": {}},
+        {"type": "answer_item", "actor_id": "p1", "payload": {}},
+        {"type": "finish_burst", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p1": 2},
+      "expected_can_switch": true
+    },
+    {
+      "name": "five_second_rule_success",
+      "game_slug": "five_second_rule",
+      "players": ["p1", "p2"],
+      "active_player_id": "p2",
+      "actions": [
+        {"type": "start_timer", "actor_id": "p2", "payload": {}},
+        {"type": "judge", "actor_id": "p1", "payload": {"outcome": "success"}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p2": 1}
+    },
+    {
+      "name": "hot_seat_three_prompt_streak",
+      "game_slug": "hot_seat",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "answer_prompt", "actor_id": "p1", "payload": {}},
+        {"type": "skip_prompt", "actor_id": "p1", "payload": {}},
+        {"type": "answer_prompt", "actor_id": "p1", "payload": {}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p1": 2},
+      "expected_can_switch": true
+    },
+    {
+      "name": "wrong_answers_only_submit_and_vote",
+      "game_slug": "wrong_answers_only",
+      "players": ["p1", "p2", "p3"],
+      "active_player_id": null,
+      "actions": [
+        {"type": "submit_answer", "actor_id": "p1", "payload": {"text": "A pineapple"}},
+        {"type": "submit_answer", "actor_id": "p2", "payload": {"text": "My WiFi router"}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "pick_winner", "actor_id": "p1", "payload": {"winner_id": "p2"}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p2": 1}
+    },
+    {
+      "name": "finish_the_sentence_complete",
+      "game_slug": "finish_the_sentence",
+      "players": ["p1", "p2"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "complete", "actor_id": "p1", "payload": {"text": "ordered midnight tacos."}}
+      ],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {}
+    },
+    {
+      "name": "two_truths_and_a_lie_privacy_and_scoring",
+      "game_slug": "two_truths_and_a_lie",
+      "players": ["p1", "p2", "p3"],
+      "active_player_id": "p1",
+      "actions": [
+        {
+          "type": "submit_statements",
+          "actor_id": "p1",
+          "payload": {
+            "statements": ["I speak 3 languages", "I met a shark", "I broke 4 bones"],
+            "lie_index": 2
+          }
+        },
+        {"type": "submit_guess", "actor_id": "p2", "payload": {"guess_index": 2}},
+        {"type": "submit_guess", "actor_id": "p3", "payload": {"guess_index": 0}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "assert_hidden_before_reveal": ["lie_index"],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p2": 1}
+    },
+    {
+      "name": "friendship_test_secret_answer_redaction_and_match",
+      "game_slug": "friendship_test",
+      "players": ["p1", "p2", "p3"],
+      "active_player_id": "p1",
+      "actions": [
+        {"type": "submit_secret_answer", "actor_id": "p1", "payload": {"answer": "Cold Brew"}},
+        {"type": "submit_guess", "actor_id": "p2", "payload": {"guess": "cold brew"}},
+        {"type": "submit_guess", "actor_id": "p3", "payload": {"guess": "Matcha"}},
+        {"type": "reveal", "actor_id": "p1", "payload": {}},
+        {"type": "complete", "actor_id": "p1", "payload": {}}
+      ],
+      "assert_hidden_before_reveal": ["secret_answer"],
+      "expected_final_status": "COMPLETED",
+      "expected_score_deltas": {"p2": 1}
+    }
+  ]
+}

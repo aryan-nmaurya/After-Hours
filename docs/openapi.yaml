@@ -1,0 +1,2084 @@
+openapi: 3.0.3
+info:
+  title: After Hours API
+  version: 1.0.0
+  description: Relationship-aware social party gaming platform API
+paths:
+  /api/schema/:
+    get:
+      operationId: schema_retrieve
+      description: |-
+        OpenApi3 schema for this API. Format can be selected via content negotiation.
+
+        - YAML: application/vnd.oai.openapi
+        - JSON: application/vnd.oai.openapi+json
+      parameters:
+      - in: query
+        name: format
+        schema:
+          type: string
+          enum:
+          - json
+          - yaml
+      - in: query
+        name: lang
+        schema:
+          type: string
+          enum:
+          - af
+          - ar
+          - ar-dz
+          - ast
+          - az
+          - be
+          - bg
+          - bn
+          - br
+          - bs
+          - ca
+          - ckb
+          - cs
+          - cy
+          - da
+          - de
+          - dsb
+          - el
+          - en
+          - en-au
+          - en-gb
+          - eo
+          - es
+          - es-ar
+          - es-co
+          - es-mx
+          - es-ni
+          - es-ve
+          - et
+          - eu
+          - fa
+          - fi
+          - fr
+          - fy
+          - ga
+          - gd
+          - gl
+          - he
+          - hi
+          - hr
+          - hsb
+          - hu
+          - hy
+          - ia
+          - id
+          - ig
+          - io
+          - is
+          - it
+          - ja
+          - ka
+          - kab
+          - kk
+          - km
+          - kn
+          - ko
+          - ky
+          - lb
+          - lt
+          - lv
+          - mk
+          - ml
+          - mn
+          - mr
+          - ms
+          - my
+          - nb
+          - ne
+          - nl
+          - nn
+          - os
+          - pa
+          - pl
+          - pt
+          - pt-br
+          - ro
+          - ru
+          - sk
+          - sl
+          - sq
+          - sr
+          - sr-latn
+          - sv
+          - sw
+          - ta
+          - te
+          - tg
+          - th
+          - tk
+          - tr
+          - tt
+          - udm
+          - ug
+          - uk
+          - ur
+          - uz
+          - vi
+          - zh-hans
+          - zh-hant
+      tags:
+      - schema
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/vnd.oai.openapi:
+              schema:
+                type: object
+                additionalProperties: {}
+            application/yaml:
+              schema:
+                type: object
+                additionalProperties: {}
+            application/vnd.oai.openapi+json:
+              schema:
+                type: object
+                additionalProperties: {}
+            application/json:
+              schema:
+                type: object
+                additionalProperties: {}
+          description: ''
+  /api/v1/admin/clusters/resolve/:
+    post:
+      operationId: v1_admin_clusters_resolve_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/coverage-matrix/:
+    get:
+      operationId: v1_admin_coverage_matrix_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/generation-estimate/:
+    get:
+      operationId: v1_admin_generation_estimate_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/generation-jobs/:
+    get:
+      operationId: v1_admin_generation_jobs_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+    post:
+      operationId: v1_admin_generation_jobs_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/quality-overview/:
+    get:
+      operationId: v1_admin_quality_overview_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/reports/:
+    get:
+      operationId: v1_admin_reports_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+    post:
+      operationId: v1_admin_reports_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/reports/{report_id}/resolve/:
+    get:
+      operationId: v1_admin_reports_resolve_retrieve
+      parameters:
+      - in: path
+        name: report_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+    post:
+      operationId: v1_admin_reports_resolve_create
+      parameters:
+      - in: path
+        name: report_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/retrieval-metrics/:
+    get:
+      operationId: v1_admin_retrieval_metrics_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/templates/:
+    get:
+      operationId: v1_admin_templates_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/admin/templates/{template_id}/review/:
+    post:
+      operationId: v1_admin_templates_review_create
+      parameters:
+      - in: path
+        name: template_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/account/:
+    delete:
+      operationId: v1_auth_account_destroy
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/auth/export/:
+    get:
+      operationId: v1_auth_export_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/login/:
+    post:
+      operationId: v1_auth_login_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/logout/:
+    post:
+      operationId: v1_auth_logout_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/me/:
+    get:
+      operationId: v1_auth_me_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/register/:
+    post:
+      operationId: v1_auth_register_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/token/:
+    post:
+      operationId: v1_auth_token_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/token/refresh/:
+    post:
+      operationId: v1_auth_token_refresh_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/auth/token/revoke/:
+    post:
+      operationId: v1_auth_token_revoke_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/games/:
+    get:
+      operationId: v1_games_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/groups/:
+    get:
+      operationId: v1_groups_list
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/SavedGroup'
+          description: ''
+    post:
+      operationId: v1_groups_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedGroup'
+          description: ''
+  /api/v1/groups/{id}/:
+    get:
+      operationId: v1_groups_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedGroup'
+          description: ''
+    put:
+      operationId: v1_groups_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/SavedGroup'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedGroup'
+          description: ''
+    patch:
+      operationId: v1_groups_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedSavedGroup'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedSavedGroup'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedSavedGroup'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedGroup'
+          description: ''
+    delete:
+      operationId: v1_groups_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/health/:
+    get:
+      operationId: v1_health_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/history/:
+    get:
+      operationId: v1_history_retrieve
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/players/:
+    get:
+      operationId: v1_players_list
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/PlayerProfile'
+          description: ''
+    post:
+      operationId: v1_players_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerProfile'
+          description: ''
+  /api/v1/players/{id}/:
+    get:
+      operationId: v1_players_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerProfile'
+          description: ''
+    put:
+      operationId: v1_players_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PlayerProfile'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerProfile'
+          description: ''
+    patch:
+      operationId: v1_players_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerProfile'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerProfile'
+          description: ''
+    delete:
+      operationId: v1_players_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/playtesting/feedback/:
+    post:
+      operationId: v1_playtesting_feedback_create
+      description: Collect anonymous entertainment & naturalness feedback without
+        storing private answers.
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/relationships/:
+    get:
+      operationId: v1_relationships_list
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+    post:
+      operationId: v1_relationships_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+  /api/v1/relationships/{id}/:
+    get:
+      operationId: v1_relationships_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+    put:
+      operationId: v1_relationships_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+    patch:
+      operationId: v1_relationships_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerRelationship'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerRelationship'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedPlayerRelationship'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+    delete:
+      operationId: v1_relationships_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/relationships/bulk/:
+    post:
+      operationId: v1_relationships_bulk_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PlayerRelationship'
+        required: true
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlayerRelationship'
+          description: ''
+  /api/v1/reports/:
+    post:
+      operationId: v1_reports_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/rooms/:
+    post:
+      operationId: v1_rooms_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: No response body
+  /api/v1/rooms/{code}/:
+    get:
+      operationId: v1_rooms_retrieve
+      parameters:
+      - in: path
+        name: code
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/rooms/{code}/actions/:
+    post:
+      operationId: v1_rooms_actions_create
+      parameters:
+      - in: path
+        name: code
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/rooms/{code}/ready/:
+    post:
+      operationId: v1_rooms_ready_create
+      parameters:
+      - in: path
+        name: code
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/rooms/join/:
+    post:
+      operationId: v1_rooms_join_create
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/sessions/:
+    get:
+      operationId: v1_sessions_list
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+    post:
+      operationId: v1_sessions_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/:
+    get:
+      operationId: v1_sessions_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+    put:
+      operationId: v1_sessions_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+    patch:
+      operationId: v1_sessions_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedGameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedGameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedGameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+    delete:
+      operationId: v1_sessions_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/sessions/{id}/actions/:
+    post:
+      operationId: v1_sessions_actions_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/add-player/:
+    post:
+      operationId: v1_sessions_add_player_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/decline/:
+    post:
+      operationId: v1_sessions_decline_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/finish/:
+    post:
+      operationId: v1_sessions_finish_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/moods/:
+    post:
+      operationId: v1_sessions_moods_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/pause/:
+    post:
+      operationId: v1_sessions_pause_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/replay/:
+    post:
+      operationId: v1_sessions_replay_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/resume/:
+    post:
+      operationId: v1_sessions_resume_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/skip/:
+    post:
+      operationId: v1_sessions_skip_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/start/:
+    post:
+      operationId: v1_sessions_start_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/{id}/validate-eligibility/:
+    post:
+      operationId: v1_sessions_validate_eligibility_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+  /api/v1/sessions/sync-offline/:
+    post:
+      operationId: v1_sessions_sync_offline_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/GameSessionSnapshot'
+      security:
+      - BearerJWT: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GameSessionSnapshot'
+          description: ''
+components:
+  schemas:
+    AgeBandEnum:
+      enum:
+      - child
+      - teen
+      - adult
+      - unknown
+      type: string
+      description: |-
+        * `child` - Child (<13)
+        * `teen` - Teen (13-17)
+        * `adult` - Adult (18+)
+        * `unknown` - Unknown
+    ConfirmationStateEnum:
+      enum:
+      - unconfirmed
+      - confirmed
+      - declined
+      type: string
+      description: |-
+        * `unconfirmed` - Unconfirmed
+        * `confirmed` - Confirmed
+        * `declined` - Declined
+    GameSessionSnapshot:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        status:
+          $ref: '#/components/schemas/StatusEnum'
+        device_mode:
+          type: string
+          maxLength: 24
+        maturity_mode:
+          type: string
+          maxLength: 16
+        locale:
+          type: string
+          maxLength: 16
+        rotation_mode:
+          type: string
+          maxLength: 16
+        mood_mode:
+          type: string
+          maxLength: 16
+        selected_moods: {}
+        round_limit:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+          nullable: true
+        current_round_number:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        current_game_slug:
+          nullable: true
+          oneOf:
+          - type: string
+            maxLength: 48
+            pattern: ^[-a-zA-Z0-9_]+$
+          - type: string
+            maxLength: 0
+        state_revision:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        configuration: {}
+        players:
+          type: array
+          items:
+            $ref: '#/components/schemas/SessionPlayer'
+          readOnly: true
+        current_round:
+          type: string
+          readOnly: true
+        results:
+          type: string
+          readOnly: true
+        started_at:
+          type: string
+          format: date-time
+          nullable: true
+        completed_at:
+          type: string
+          format: date-time
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - current_round
+      - id
+      - players
+      - results
+      - updated_at
+    LabelAToBEnum:
+      enum:
+      - friends
+      - best_friends
+      - partners
+      - spouses
+      - siblings
+      - parent_child
+      - child_parent
+      - relatives
+      - colleagues
+      - acquaintances
+      - unspecified
+      type: string
+      description: |-
+        * `friends` - Friends
+        * `best_friends` - Best Friends
+        * `partners` - Partners
+        * `spouses` - Spouses
+        * `siblings` - Siblings
+        * `parent_child` - Parent -> Child
+        * `child_parent` - Child -> Parent
+        * `relatives` - Relatives
+        * `colleagues` - Colleagues
+        * `acquaintances` - Acquaintances
+        * `unspecified` - Unspecified
+    LabelBToAEnum:
+      enum:
+      - friends
+      - best_friends
+      - partners
+      - spouses
+      - siblings
+      - parent_child
+      - child_parent
+      - relatives
+      - colleagues
+      - acquaintances
+      - unspecified
+      type: string
+      description: |-
+        * `friends` - Friends
+        * `best_friends` - Best Friends
+        * `partners` - Partners
+        * `spouses` - Spouses
+        * `siblings` - Siblings
+        * `parent_child` - Parent -> Child
+        * `child_parent` - Child -> Parent
+        * `relatives` - Relatives
+        * `colleagues` - Colleagues
+        * `acquaintances` - Acquaintances
+        * `unspecified` - Unspecified
+    PatchedGameSessionSnapshot:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        status:
+          $ref: '#/components/schemas/StatusEnum'
+        device_mode:
+          type: string
+          maxLength: 24
+        maturity_mode:
+          type: string
+          maxLength: 16
+        locale:
+          type: string
+          maxLength: 16
+        rotation_mode:
+          type: string
+          maxLength: 16
+        mood_mode:
+          type: string
+          maxLength: 16
+        selected_moods: {}
+        round_limit:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+          nullable: true
+        current_round_number:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        current_game_slug:
+          nullable: true
+          oneOf:
+          - type: string
+            maxLength: 48
+            pattern: ^[-a-zA-Z0-9_]+$
+          - type: string
+            maxLength: 0
+        state_revision:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        configuration: {}
+        players:
+          type: array
+          items:
+            $ref: '#/components/schemas/SessionPlayer'
+          readOnly: true
+        current_round:
+          type: string
+          readOnly: true
+        results:
+          type: string
+          readOnly: true
+        started_at:
+          type: string
+          format: date-time
+          nullable: true
+        completed_at:
+          type: string
+          format: date-time
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedPlayerProfile:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        display_name:
+          type: string
+          maxLength: 60
+        age:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+          nullable: true
+        age_band:
+          $ref: '#/components/schemas/AgeBandEnum'
+        adult_verified:
+          type: boolean
+        avatar_token:
+          type: string
+          maxLength: 32
+        preferred_locale:
+          $ref: '#/components/schemas/PreferredLocaleEnum'
+        interests: {}
+        comfort_boundaries: {}
+        is_guest_profile:
+          type: boolean
+        is_archived:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedPlayerRelationship:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        player_a:
+          type: string
+          format: uuid
+        player_b:
+          type: string
+          format: uuid
+        label_a_to_b:
+          $ref: '#/components/schemas/LabelAToBEnum'
+        label_b_to_a:
+          $ref: '#/components/schemas/LabelBToAEnum'
+        additional_labels: {}
+        confirmation_state:
+          $ref: '#/components/schemas/ConfirmationStateEnum'
+        visibility:
+          $ref: '#/components/schemas/VisibilityEnum'
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedSavedGroup:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        name:
+          type: string
+          maxLength: 80
+        default_config: {}
+        players:
+          type: string
+          readOnly: true
+        player_ids:
+          type: array
+          items:
+            type: string
+            format: uuid
+          writeOnly: true
+        last_used_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        is_archived:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PlayerProfile:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        display_name:
+          type: string
+          maxLength: 60
+        age:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+          nullable: true
+        age_band:
+          $ref: '#/components/schemas/AgeBandEnum'
+        adult_verified:
+          type: boolean
+        avatar_token:
+          type: string
+          maxLength: 32
+        preferred_locale:
+          $ref: '#/components/schemas/PreferredLocaleEnum'
+        interests: {}
+        comfort_boundaries: {}
+        is_guest_profile:
+          type: boolean
+        is_archived:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - display_name
+      - id
+      - updated_at
+    PlayerRelationship:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        player_a:
+          type: string
+          format: uuid
+        player_b:
+          type: string
+          format: uuid
+        label_a_to_b:
+          $ref: '#/components/schemas/LabelAToBEnum'
+        label_b_to_a:
+          $ref: '#/components/schemas/LabelBToAEnum'
+        additional_labels: {}
+        confirmation_state:
+          $ref: '#/components/schemas/ConfirmationStateEnum'
+        visibility:
+          $ref: '#/components/schemas/VisibilityEnum'
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - player_a
+      - player_b
+      - updated_at
+    PreferredLocaleEnum:
+      enum:
+      - en
+      type: string
+      description: |-
+        * `en` - English
+    SavedGroup:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        name:
+          type: string
+          maxLength: 80
+        default_config: {}
+        players:
+          type: string
+          readOnly: true
+        player_ids:
+          type: array
+          items:
+            type: string
+            format: uuid
+          writeOnly: true
+        last_used_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        is_archived:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+        updated_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - last_used_at
+      - name
+      - players
+      - updated_at
+    SessionPlayer:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+          readOnly: true
+        source_profile_id:
+          type: string
+          format: uuid
+          nullable: true
+          readOnly: true
+        display_name:
+          type: string
+          maxLength: 60
+        age_snapshot:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+          nullable: true
+        age_band_snapshot:
+          type: string
+          maxLength: 16
+        adult_confirmed:
+          type: boolean
+        turn_count:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        targeted_count:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        score:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: -9223372036854775808
+          format: int64
+        seat_order:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        is_active:
+          type: boolean
+      required:
+      - display_name
+      - id
+      - source_profile_id
+    StatusEnum:
+      enum:
+      - DRAFT
+      - READY
+      - ACTIVE
+      - PAUSED
+      - COMPLETED
+      - ABANDONED
+      type: string
+      description: |-
+        * `DRAFT` - Draft
+        * `READY` - Ready
+        * `ACTIVE` - Active
+        * `PAUSED` - Paused
+        * `COMPLETED` - Completed
+        * `ABANDONED` - Abandoned
+    VisibilityEnum:
+      enum:
+      - private
+      - group
+      type: string
+      description: |-
+        * `private` - Private
+        * `group` - Group
+  securitySchemes:
+    BearerJWT:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: ah_session

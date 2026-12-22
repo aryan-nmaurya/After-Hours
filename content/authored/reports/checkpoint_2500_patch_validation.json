@@ -1,0 +1,1265 @@
+{
+  "dry_run": false,
+  "files_processed": 3,
+  "total_rows": 150,
+  "valid_ready_or_imported": 22,
+  "duplicates": 128,
+  "rejected": 0,
+  "auto_approved": 0,
+  "external_api_calls": 0,
+  "batch_reports": [
+    {
+      "batch_file": "../content/authored/batches/stage2_2500/w2d_06_rel5k_final_a.jsonl",
+      "sha256": "917cf4b88c06486f67721e653fb2b1f9a6683f49a9b5103b94189b8faaf15de9",
+      "rows": 75,
+      "valid": 1,
+      "duplicates": 74,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:14:51.966404+00:00",
+      "coverage": {
+        "allocations": {
+          "adult_relationship_5k:adult": 1
+        },
+        "games": {
+          "finish_the_sentence": 1
+        },
+        "moods": {
+          "romantic": 1
+        },
+        "targeting": {
+          "PAIR": 1
+        },
+        "intensity": {
+          "3": 1
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage2_2500/w2d_07_rel5k_final_b.jsonl",
+      "sha256": "966e7e614a3c38838f99d87da4a3a97240f43fe4fbc3fef87df48ab8193206bc",
+      "rows": 74,
+      "valid": 20,
+      "duplicates": 54,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:14:52.403170+00:00",
+      "coverage": {
+        "allocations": {
+          "adult_relationship_5k:adult": 20
+        },
+        "games": {
+          "rapid_fire": 9,
+          "wrong_answers_only": 2,
+          "five_second_rule": 4,
+          "never_have_i_ever": 1,
+          "most_likely_to": 4
+        },
+        "moods": {
+          "romantic": 3,
+          "funny": 4,
+          "competitive": 6,
+          "spicy": 1,
+          "savage": 2,
+          "icebreaker": 2,
+          "reckless": 1,
+          "wholesome": 1
+        },
+        "targeting": {
+          "MULTI_PAIR": 3,
+          "COUPLE_VS_COUPLE": 11,
+          "SUBGROUP": 4,
+          "PAIR": 1,
+          "ALL_PLAYERS": 1
+        },
+        "intensity": {
+          "2": 13,
+          "4": 1,
+          "3": 6
+        }
+      }
+    },
+    {
+      "batch_file": "../content/authored/batches/stage2_2500/w2d_08_adult_shortfall.jsonl",
+      "sha256": "56367c1e561cb1647cc7febddf2b91a0b613baed784a3dfcbbe7fe2cbc7800bc",
+      "rows": 1,
+      "valid": 1,
+      "duplicates": 0,
+      "rejected": 0,
+      "dry_run": false,
+      "processed_at": "2026-12-20T04:15:01.320019+00:00",
+      "coverage": {
+        "allocations": {
+          "core_20k:adult": 1
+        },
+        "games": {
+          "hot_seat": 1
+        },
+        "moods": {
+          "reckless": 1
+        },
+        "targeting": {
+          "INDIVIDUAL": 1
+        },
+        "intensity": {
+          "5": 1
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 1,
+      "key": "ag_w2d6_001",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_001' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 2,
+      "key": "ag_w2d6_002",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_002' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 3,
+      "key": "ag_w2d6_003",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_003' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 4,
+      "key": "ag_w2d6_004",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_004' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 5,
+      "key": "ag_w2d6_005",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_005' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 6,
+      "key": "ag_w2d6_006",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_006' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 7,
+      "key": "ag_w2d6_007",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_007' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 8,
+      "key": "ag_w2d6_008",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_008' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 9,
+      "key": "ag_w2d6_009",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_009' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 10,
+      "key": "ag_w2d6_010",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_010' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 11,
+      "key": "ag_w2d6_011",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_011' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 12,
+      "key": "ag_w2d6_012",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_012' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 13,
+      "key": "ag_w2d6_013",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_013' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 14,
+      "key": "ag_w2d6_014",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_014' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 15,
+      "key": "ag_w2d6_015",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_015' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 16,
+      "key": "ag_w2d6_016",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_016' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 17,
+      "key": "ag_w2d6_017",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_017' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 18,
+      "key": "ag_w2d6_018",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_018' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 19,
+      "key": "ag_w2d6_019",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_019' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 20,
+      "key": "ag_w2d6_020",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_020' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 21,
+      "key": "ag_w2d6_021",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_021' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 22,
+      "key": "ag_w2d6_022",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_022' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 23,
+      "key": "ag_w2d6_023",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_023' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 24,
+      "key": "ag_w2d6_024",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_024' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 25,
+      "key": "ag_w2d6_025",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_025' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 26,
+      "key": "ag_w2d6_026",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_026' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 27,
+      "key": "ag_w2d6_027",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_027' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 28,
+      "key": "ag_w2d6_028",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_028' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 29,
+      "key": "ag_w2d6_029",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_029' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 30,
+      "key": "ag_w2d6_030",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_030' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 31,
+      "key": "ag_w2d6_031",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_031' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 32,
+      "key": "ag_w2d6_032",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_032' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 33,
+      "key": "ag_w2d6_033",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_033' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 34,
+      "key": "ag_w2d6_034",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_034' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 35,
+      "key": "ag_w2d6_035",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_035' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 36,
+      "key": "ag_w2d6_036",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_036' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 37,
+      "key": "ag_w2d6_037",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_037' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 38,
+      "key": "ag_w2d6_038",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_038' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 39,
+      "key": "ag_w2d6_039",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_039' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 40,
+      "key": "ag_w2d6_040",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_040' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 41,
+      "key": "ag_w2d6_041",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_041' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 42,
+      "key": "ag_w2d6_042",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_042' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 43,
+      "key": "ag_w2d6_043",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_043' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 44,
+      "key": "ag_w2d6_044",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_044' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 45,
+      "key": "ag_w2d6_045",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_045' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 46,
+      "key": "ag_w2d6_046",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_046' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 47,
+      "key": "ag_w2d6_047",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_047' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 48,
+      "key": "ag_w2d6_048",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_048' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 49,
+      "key": "ag_w2d6_049",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_049' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 50,
+      "key": "ag_w2d6_050",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_050' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 51,
+      "key": "ag_w2d6_051",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_051' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 52,
+      "key": "ag_w2d6_052",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_052' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 53,
+      "key": "ag_w2d6_053",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_053' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 55,
+      "key": "ag_w2d6_055",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_055' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 56,
+      "key": "ag_w2d6_056",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_056' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 57,
+      "key": "ag_w2d6_057",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_057' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 58,
+      "key": "ag_w2d6_058",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_058' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 59,
+      "key": "ag_w2d6_059",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_059' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 60,
+      "key": "ag_w2d6_060",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_060' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 61,
+      "key": "ag_w2d6_061",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_061' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 62,
+      "key": "ag_w2d6_062",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_062' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 63,
+      "key": "ag_w2d6_063",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_063' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 64,
+      "key": "ag_w2d6_064",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_064' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 65,
+      "key": "ag_w2d6_065",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_065' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 66,
+      "key": "ag_w2d6_066",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_066' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 67,
+      "key": "ag_w2d6_067",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_067' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 68,
+      "key": "ag_w2d6_068",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_068' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 69,
+      "key": "ag_w2d6_069",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_069' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 70,
+      "key": "ag_w2d6_070",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_070' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 71,
+      "key": "ag_w2d6_071",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_071' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 72,
+      "key": "ag_w2d6_072",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_072' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 73,
+      "key": "ag_w2d6_073",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_073' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 74,
+      "key": "ag_w2d6_074",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_074' already exists."
+      ]
+    },
+    {
+      "file": "w2d_06_rel5k_final_a.jsonl",
+      "line": 75,
+      "key": "ag_w2d6_075",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d6_075' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 1,
+      "key": "ag_w2d7_001",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_001' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 2,
+      "key": "ag_w2d7_002",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_002' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 3,
+      "key": "ag_w2d7_003",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_003' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 4,
+      "key": "ag_w2d7_004",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_004' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 5,
+      "key": "ag_w2d7_005",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_005' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 6,
+      "key": "ag_w2d7_006",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_006' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 9,
+      "key": "ag_w2d7_009",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_009' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 10,
+      "key": "ag_w2d7_010",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_010' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 11,
+      "key": "ag_w2d7_011",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_011' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 12,
+      "key": "ag_w2d7_012",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_012' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 13,
+      "key": "ag_w2d7_013",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_013' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 14,
+      "key": "ag_w2d7_014",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_014' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 15,
+      "key": "ag_w2d7_015",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_015' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 16,
+      "key": "ag_w2d7_016",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_016' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 17,
+      "key": "ag_w2d7_017",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_017' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 18,
+      "key": "ag_w2d7_018",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_018' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 19,
+      "key": "ag_w2d7_019",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_019' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 20,
+      "key": "ag_w2d7_020",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_020' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 21,
+      "key": "ag_w2d7_021",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_021' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 22,
+      "key": "ag_w2d7_022",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_022' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 23,
+      "key": "ag_w2d7_023",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_023' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 24,
+      "key": "ag_w2d7_024",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_024' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 28,
+      "key": "ag_w2d7_028",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_028' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 30,
+      "key": "ag_w2d7_030",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_030' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 34,
+      "key": "ag_w2d7_034",
+      "kind": "semantic_duplicate",
+      "reasons": [
+        "Semantic Hinglish near-duplicate of: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_pla"
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 37,
+      "key": "ag_w2d7_037",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_037' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 38,
+      "key": "ag_w2d7_038",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_038' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 40,
+      "key": "ag_w2d7_040",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_040' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 41,
+      "key": "ag_w2d7_041",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_041' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 44,
+      "key": "ag_w2d7_044",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_044' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 45,
+      "key": "ag_w2d7_045",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_045' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 46,
+      "key": "ag_w2d7_046",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_046' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 47,
+      "key": "ag_w2d7_047",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_047' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 48,
+      "key": "ag_w2d7_048",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_048' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 49,
+      "key": "ag_w2d7_049",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_049' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 50,
+      "key": "ag_w2d7_050",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_050' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 51,
+      "key": "ag_w2d7_051",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_051' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 52,
+      "key": "ag_w2d7_052",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_052' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 53,
+      "key": "ag_w2d7_053",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_053' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 54,
+      "key": "ag_w2d7_054",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_054' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 55,
+      "key": "ag_w2d7_055",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_055' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 56,
+      "key": "ag_w2d7_056",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_056' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 57,
+      "key": "ag_w2d7_057",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_057' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 59,
+      "key": "ag_w2d7_059",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_059' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 62,
+      "key": "ag_w2d7_062",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_062' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 63,
+      "key": "ag_w2d7_063",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_063' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 66,
+      "key": "ag_w2d7_066",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_066' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 67,
+      "key": "ag_w2d7_067",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_067' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 68,
+      "key": "ag_w2d7_068",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_068' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 69,
+      "key": "ag_w2d7_069",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_069' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 70,
+      "key": "ag_w2d7_070",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_070' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 71,
+      "key": "ag_w2d7_071",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_071' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 73,
+      "key": "ag_w2d7_073",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_073' already exists."
+      ]
+    },
+    {
+      "file": "w2d_07_rel5k_final_b.jsonl",
+      "line": 74,
+      "key": "ag_w2d7_074",
+      "kind": "duplicate_key",
+      "reasons": [
+        "canonical_key 'ag_w2d7_074' already exists."
+      ]
+    }
+  ],
+  "manifest_path": "../content/authored/manifest.json"
+}

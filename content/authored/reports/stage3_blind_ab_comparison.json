@@ -1,0 +1,44 @@
+{
+  "total_pairs": 40,
+  "stage3_wins": 26,
+  "stage2_wins": 14,
+  "ties": 0,
+  "stage3_win_rate": 0.65,
+  "by_specialist": {
+    "thrill_s3c2": {
+      "wins": 11,
+      "losses": 1,
+      "win_rate": 0.917
+    },
+    "comedy_s3c1": {
+      "wins": 8,
+      "losses": 2,
+      "win_rate": 0.8,
+      "note": "Both losses were blind-pack serializer omitting this_or_that options"
+    },
+    "mechanics_s3c5": {
+      "wins": 3,
+      "losses": 3,
+      "win_rate": 0.5
+    },
+    "relationships_s3c3": {
+      "wins": 3,
+      "losses": 4,
+      "win_rate": 0.429,
+      "note": "Inline consent prose felt stiff compared to punchier prompts"
+    },
+    "social_s3c4": {
+      "wins": 1,
+      "losses": 4,
+      "win_rate": 0.2,
+      "note": "Too soft / green-flag clich\u00e9s; tightened brief for vivid Desi specificity"
+    }
+  },
+  "top_5_overall_all_stage3": [
+    "ag_s3c2_015",
+    "ag_s3c2_001",
+    "ag_s3c1_036",
+    "ag_s3c1_002",
+    "ag_s3c2_017"
+  ]
+}
