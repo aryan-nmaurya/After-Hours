@@ -1,0 +1,1029 @@
+R0001 [would_you_rather teen deep] Would you rather have dinner with no talking or with no music ever? (No talking; No music)
+R0002 [would_you_rather normal funny] Would you rather your drawing hang in the hallway forever or your singing ringtone? (The drawing; The singing)
+R0003 [would_you_rather normal wholesome] Would you rather be taught your family's old language or its old songs? (The language; The songs)
+R0004 [would_you_rather teen deep] Would you rather forget your favourite taste or your favourite song? (Favourite taste; Favourite song)
+R0005 [would_you_rather adult romantic] Would you rather have a song written about your love or a street named after it? (Song; Street)
+R0006 [would_you_rather normal mysterious] Would you rather understand what every song secretly means or how it was made? (Meaning; Making)
+R0007 [would_you_rather teen deep] Would you rather lose the ability to sing or the ability to whistle? (Lose singing; Lose whistling)
+R0008 [would_you_rather normal awkward] Would you rather sing a solo at dinner or dance alone in the lounge? (Solo; Dance)
+R0009 [would_you_rather teen reckless] Would you rather announce your weirdest food habit or demonstrate your worst dance? (Announce the habit; Demonstrate the dance)
+R0010 [would_you_rather teen awkward] Would you rather wear an apron all day or your old dance costume? (Apron all day; Dance costume)
+R0011 [would_you_rather adult awkward] Would you rather be caught practising dance moves or rehearsing an argument? (Dance moves; Argument)
+R0012 [would_you_rather adult savage] Would you rather dance as badly as your partner or navigate as badly? (Dance; Navigate)
+R0013 [would_you_rather adult romantic] Would you rather slow dance on an empty pier or in a packed ballroom? (Empty pier; Packed ballroom)
+R0014 [would_you_rather normal funny] Would you rather only play games with no batteries or only sing songs before 1970? (No battery games; Old songs only)
+R0015 [would_you_rather teen chaotic] Would you rather your lunch box sing when opened or bounce when dropped? (Singing lunch box; Bouncing lunch box)
+R0016 [would_you_rather adult romantic] Would you rather have a dance every evening or breakfast kisses every morning? (Evening dance; Morning kisses)
+R0017 [would_you_rather adult spicy] Would you rather your partner be your dance partner or your cheering crowd? (Dance partner; Cheering crowd)
+R0018 [would_you_rather adult spicy] Would you rather have perfect chemistry on the dance floor or in conversation? (Dance floor; Conversation)
+R0019 [would_you_rather normal funny] Would you rather receive pocket money in one coin or sing for every coin? (One coin only; Sing for coins)
+R0020 [would_you_rather adult funny] Would you rather lose a dance contest to rivals or a geography quiz? (Dance; Geography)
+R0021 [would_you_rather normal awkward] Would you rather wave a paint-covered hand at the headteacher or sing to them? (Painty wave; Sing)
+R0022 [would_you_rather adult spicy] Would you rather get a slow dance in the kitchen or a long cuddle that delays dinner? (Kitchen dance; Delaying cuddle)
+R0023 [would_you_rather teen chaotic] Would you rather a kitchen where drawers sing or cupboards heckle you? (Singing drawers; Heckling cupboards)
+R0024 [would_you_rather teen savage] Would you rather be nicknamed after your worst dish or your worst dance move? (Named for dish; Named for move)
+R0025 [would_you_rather normal funny] Would you rather be the only one doing the old dance or refuse in front of everyone? (Dance alone; Refuse publicly)
+R0026 [would_you_rather teen funny] Would you rather your shoes tap dance by themselves or your hands drum nonstop? (Tapping shoes; Drumming hands)
+R0027 [would_you_rather adult funny] Would you rather dance your way everywhere or do lunges up every staircase? (Dance; Lunges)
+R0028 [would_you_rather adult awkward] Would you rather explain your partner's dance moves or their holiday outfit? (Dance moves; Holiday outfit)
+R0029 [would_you_rather teen wholesome] Would you rather be taught a folk dance or an old family song? (Folk dance; Family song)
+R0030 [would_you_rather teen funny] Would you rather your parents learn your favourite rap or your newest dance? (Learn the rap; Learn the dance)
+R0031 [would_you_rather adult awkward] Would you rather rehear your first flirty line or rewatch your first dance? (First line; First dance)
+R0032 [would_you_rather teen funny] Would you rather dance like a robot or like an inflatable tube man forever? (Robot; Tube man)
+R0033 [would_you_rather teen savage] Would you rather your friends remember your worst solo or your worst dance? (Worst solo; Worst dance)
+R0034 [would_you_rather adult spicy] Would you rather get a slow dance in socks or a head resting in your lap? (Sock dance; Lap pillow)
+R0035 [would_you_rather normal awkward] Would you rather tell {player_name} their dance is odd or join in with it? (Tell them; Join in)
+R0036 [would_you_rather teen chaotic] Would you rather all shops take only jokes or only dance moves? (Jokes; Dance moves)
+R0037 [would_you_rather adult romantic] Would you rather kiss in every new room or dance in every new room you ever have? (Kiss in each; Dance in each)
+R0038 [would_you_rather teen reckless] Would you rather sing in a lift or dance in a supermarket queue? (Sing in lift; Dance in queue)
+R0039 [would_you_rather teen awkward] Would you rather sing to your teacher or dance for your neighbours? (Sing to teacher; Dance for neighbours)
+R0040 [would_you_rather teen awkward] Would you rather someone see your dance practice or your secret snack recipe? (Dance practice; Snack recipe)
+R0041 [would_you_rather teen wholesome] Would you rather sit out with a shy friend or pull them up to dance? (Sit out with them; Pull them up)
+R0042 [would_you_rather teen awkward] Would you rather sing to get a discount or pay double in silence? (Sing; Pay double)
+R0043 [would_you_rather teen wholesome] Would you rather sing with your family or watch them perform for you? (Sing together; Watch them perform)
+R0044 [would_you_rather normal funny] Would you rather have theme music everyone hears or a narrator only you hear? (Theme music; Narrator)
+R0045 [would_you_rather teen funny] Would you rather sing lower than a whale or higher than a kettle? (Whale low; Kettle high)
+R0046 [would_you_rather teen deep] Would you rather write one song people love or perform a hundred by others? (Write one; Perform hundred)
+R0047 [would_you_rather teen awkward] Would you rather sing your lunch order or whisper it three times? (Sing it; Whisper three times)
+R0048 [would_you_rather teen mysterious] Would you rather a song reveal your mood or your plate reveal your secrets? (Song shows mood; Plate shows secrets)
+R0049 [would_you_rather normal chaotic] Would you rather chase the neighbour's goat for them or mind their noisy grandchildren? (Chase the goat; Mind the children)
+R0050 [would_you_rather adult mysterious] Would you rather discover you sleepwalk to the fridge or to the neighbours' door? (Fridge; Neighbours)
+R0051 [would_you_rather teen reckless] Would you rather pitch your idea on stage or ask neighbours to buy it first? (Stage pitch; Ask neighbours)
+R0052 [would_you_rather adult deep] Would you rather have endless energy or be able to switch your worries off at night? (Endless energy; Quiet mind)
+R0053 [would_you_rather adult spicy] Would you rather get caught admiring them stretching or sleeping? (Stretching; Sleeping)
+R0054 [would_you_rather adult funny] Would you rather sleep on a slowly sinking air mattress or a sofa with one spring? (Sinking mattress; One spring)
+R0055 [would_you_rather teen funny] Would you rather hear your alarm as opera or as a goat choir? (Opera alarm; Goat choir)
+R0056 [would_you_rather normal funny] Would you rather have a rooster for an alarm or a grandmother with a ladle? (The rooster; Grandma and ladle)
+R0057 [would_you_rather adult chaotic] Would you rather the alarm wakes only you, or wakes both and nobody gets up? (Only me; Both, nobody moves)
+R0058 [would_you_rather adult deep] Would you rather sleep perfectly alone or badly beside someone you love? (Perfectly alone; Badly beside them)
+R0059 [would_you_rather adult funny] Would you rather sleep on a tiny sofa alone or a huge bed with three friends? (Tiny sofa; Crowded bed)
+R0060 [would_you_rather adult awkward] Would you rather use a squeaky bed at their parents' or sleep on the floor? (Squeaky bed; Floor)
+R0061 [would_you_rather teen funny] Would you rather eat breakfast at midnight or dinner at sunrise? (Midnight breakfast; Sunrise dinner)
+R0062 [would_you_rather adult reckless] Would you rather skip sleep for a brilliant night or miss it and feel wonderful? (Brilliant night; Feel wonderful)
+R0063 [would_you_rather normal funny] Would you rather sleep in a fort you built or one {player_name} built? (Mine; Theirs)
+R0064 [would_you_rather adult funny] Would you rather be cheerful at five in the morning or clever at midnight? (Cheerful early; Clever late)
+R0065 [would_you_rather adult chaotic] Would you rather your home clean itself loudly at night or stay messy and silent? (Loud cleaning; Silent mess)
+R0066 [would_you_rather adult mysterious] Would you rather have one day a week nobody can contact you or an extra night? (Secret day; Extra night)
+R0067 [would_you_rather adult spicy] Would you rather have a free house with your crush or a fancy night out? (Free house; Night out)
+R0068 [would_you_rather adult spicy] Would you rather lose an hour of sleep to cuddling or to long kissing? (Cuddling; Long kissing)
+R0069 [would_you_rather adult funny] Would you rather your partner need total darkness or a television playing all night? (Total darkness; TV all night)
+R0070 [would_you_rather adult romantic] Would you rather have different sleep times or different ideas of a warm room? (Sleep times; Room warmth)
+R0071 [would_you_rather normal deep] Would you rather see Earth from space once or the night sky perfectly forever? (Earth once; Night sky)
+R0072 [would_you_rather teen mysterious] Would you rather know the recipe for happiness food or the song for sleep? (Happiness food; Sleep song)
+R0073 [would_you_rather adult romantic] Would you rather have your partner fuss over you when ill or leave you to sleep? (Fuss over me; Let me sleep)
+R0074 [would_you_rather adult awkward] Would you rather sleep over and wake before your hosts or long after them? (Before; After)
+R0075 [would_you_rather adult romantic] Would you rather have long slow mornings together or long late nights? (Slow mornings; Late nights)
+R0076 [would_you_rather adult romantic] Would you rather be someone's first thought on waking or last before sleep? (First thought; Last thought)
+R0077 [would_you_rather normal wholesome] Would you rather be sung to sleep or be told a made-up story? (Sung to; Story)
+R0078 [would_you_rather adult spicy] Would you rather have your partner's full attention for a night or their wildest dance? (Full attention; Wildest dance)
+R0079 [would_you_rather adult romantic] Would you rather each couple kiss at midnight or slow dance at dawn? (Midnight kiss; Dawn dance)
+R0080 [would_you_rather adult funny] Would you rather be unable to whisper at night or unable to close doors quietly? (No whispering; Loud doors)
+R0081 [would_you_rather adult spicy] Would you rather your partner cooks in your old T-shirt or meets you at the door with a hug? (Old T-shirt; Door hug)
+R0082 [would_you_rather adult funny] Would you rather have your alarm be your mum shouting, or your boss whispering? (Mum shouting; Boss whispering)
+R0083 [would_you_rather adult awkward] Would you rather meet your crush before brushing your teeth or before brushing your hair? (Teeth; Hair)
+R0084 [would_you_rather adult awkward] Would you rather talk in your sleep about your crush or about your boss? (Crush; Boss)
+R0085 [would_you_rather teen savage] Would you rather be your sibling's employee or their unpaid manager? (Employee; Unpaid manager)
+R0086 [would_you_rather adult chaotic] Would you rather get hiccups through every apology or yawn through every compliment? (Hiccup apologies; Yawn at compliments)
+R0087 [would_you_rather adult spicy] Would you rather be surprised with a kiss or asked for one very sweetly? (Surprise kiss; Sweet asking)
+R0088 [would_you_rather adult spicy] Would you rather be tempted back to bed or surprised with a kiss at the door? (Back to bed; Door kiss)
+R0089 [would_you_rather adult romantic] Would you rather receive a neck hug from behind or a face-to-face squeeze? (From behind; Face to face)
+R0090 [would_you_rather adult spicy] Would you rather your partner kiss like it's a first date or a reunion? (First date; Reunion)
+R0091 [would_you_rather adult wholesome] Would you rather be greeted each morning by a hug or a hot drink? (Hug; Hot drink)
+R0092 [would_you_rather adult funny] Would you rather kiss while laughing or laugh right after kissing? (While laughing; Right after)
+R0093 [would_you_rather normal funny] Would you rather inherit Grandpa's jokes or Grandma's ability to spot lies? (Grandpa's jokes; Grandma's lie spotting)
+R0094 [would_you_rather teen awkward] Would you rather wear an obvious fake brand or admit you cannot afford the real? (Wear the fake; Admit it)
+R0095 [would_you_rather normal chaotic] Would you rather have stickers appear when you lie or a drumroll before you speak? (Stickers; Drumroll)
+R0096 [would_you_rather normal funny] Would you rather perform real magic badly or fake magic brilliantly? (Real badly; Fake brilliantly)
+R0097 [would_you_rather adult funny] Would you rather need three naps daily or never enjoy a lie-in again? (Three naps; No lie-ins)
+R0098 [would_you_rather adult reckless] Would you rather quit everything to travel together or build one dream at home? (Travel; Build at home)
+R0099 [would_you_rather adult deep] Would you rather lose the ability to nap or the ability to stay up late? (No naps; No late nights)
+R0100 [would_you_rather teen deep] Would you rather never be in debt or never be able to say no to lending? (Never owe; Always lend)
+R0101 [would_you_rather adult funny] Would you rather have your step count shown above your head or your hours of sitting? (Step count; Sitting hours)
+R0102 [would_you_rather adult spicy] Would you rather one passionate evening abroad or a whole flirty year at home? (Passionate evening; Flirty year)
+R0103 [would_you_rather adult awkward] Would you rather accidentally accept two invitations or forget your own gathering? (Two invitations; Forget mine)
+R0104 [would_you_rather teen reckless] Would you rather negotiate your allowance weekly or accept one fixed amount until adulthood? (Negotiate weekly; Fixed forever)
+R0105 [would_you_rather teen chaotic] Would you rather accidentally order fifty of something or receive one wrong thing? (Fifty of them; Wrong thing)
+R0106 [would_you_rather teen awkward] Would you rather serve a raw middle or an accidentally salty icing? (Raw middle; Salty icing)
+R0107 [would_you_rather teen awkward] Would you rather accidentally short a friend or have them think you did? (Actually short; Wrongly blamed)
+R0108 [would_you_rather adult spicy] Would you rather be chased around the room or lured across it? (Chased; Lured)
+R0109 [would_you_rather adult deep] Would you rather follow your partner's career across the world or have them follow yours? (Follow theirs; They follow mine)
+R0110 [would_you_rather adult savage] Would you rather your partner be better than you at everything active or lazier than you? (Better; Lazier)
+R0111 [would_you_rather normal funny] Would you rather always celebrate like a footballer or lose like a soap actor? (Celebrate; Lose dramatically)
+R0112 [would_you_rather adult savage] Would you rather your partner admit they hate your art or hang it in the toilet? (Admit it; Hang it there)
+R0113 [would_you_rather adult savage] Would you rather your partner admit they cannot read maps or cannot flirt? (Maps; Flirting)
+R0114 [would_you_rather normal awkward] Would you rather praise a terrible gift sculpture daily or admit you hid it? (Praise it; Admit it)
+R0115 [would_you_rather adult reckless] Would you rather admit your worst home habit now or let your partner list them? (Admit it; Let them list)
+R0116 [would_you_rather normal awkward] Would you rather admit you lost the ring or say you never liked it? (Admit I lost it; Say I disliked it)
+R0117 [would_you_rather normal funny] Would you rather be stuck repeating one old proverb or one old advert jingle? (The proverb; The jingle)
+R0118 [would_you_rather teen funny] Would you rather advertise with a huge banana suit or a marching band? (Banana suit; Marching band)
+R0119 [would_you_rather normal funny] Would you rather have every elder's advice follow you around or never hear any again? (Advice follows me; No advice ever)
+R0120 [would_you_rather teen funny] Would you rather sell advice for one coin or silence for ten? (Advice; Silence)
+R0121 [would_you_rather adult reckless] Would you rather win a snowball fight or a water fight against your family? (Snowball; Water)
+R0122 [would_you_rather adult romantic] Would you rather repeat your first date or skip ahead to a golden anniversary? (First date; Golden anniversary)
+R0123 [would_you_rather normal deep] Would you rather relive your best summer or skip ahead to a brand new one? (Relive; New)
+R0124 [would_you_rather adult deep] Would you rather argue often and clear the air or rarely and let things pile up? (Argue often; Let it pile)
+R0125 [would_you_rather normal funny] Would you rather explain the internet to an alien or football to an owl? (Internet; Football)
+R0126 [would_you_rather normal mysterious] Would you rather learn there are aliens or that they're not interested in us? (There are aliens; Not interested)
+R0127 [would_you_rather adult deep] Would you rather slow your life down alone or bring someone with you at their pace? (Alone; Their pace)
+R0128 [would_you_rather teen reckless] Would you rather change the order for the whole table or choose the dessert alone? (Change everyone's order; Choose dessert alone)
+R0129 [would_you_rather teen awkward] Would you rather clap alone for too long or cheer at the wrong moment? (Clap too long; Cheer too early)
+R0130 [would_you_rather adult reckless] Would you rather let your partner redecorate alone or throw out your old clothes? (Redecorate; Bin my clothes)
+R0131 [would_you_rather adult deep] Would you rather have grey weather with great company or sunshine alone? (Grey together; Sunny alone)
+R0132 [would_you_rather teen reckless] Would you rather start a risky venture with friends or a safe one alone? (Risky together; Safe alone)
+R0133 [would_you_rather teen funny] Would you rather have a shopping cart that steers itself or one that judges aloud? (Self-steering; Judging aloud)
+R0134 [would_you_rather teen savage] Would you rather your shopping history be read aloud or your savings total? (Purchases; Savings total)
+R0135 [would_you_rather adult funny] Would you rather your partner read manuals aloud or never read them? (Read aloud; Never read)
+R0136 [would_you_rather teen funny] Would you rather every fruit be seedless or every bread come already buttered? (Seedless fruit; Buttered bread)
+R0137 [would_you_rather teen mysterious] Would you rather always know who ate it or always get away with it? (Know who ate it; Get away with it)
+R0138 [would_you_rather teen funny] Would you rather your sandwiches always be damp or your biscuits always soft? (Damp sandwiches; Soft biscuits)
+R0139 [would_you_rather adult romantic] Would you rather your partner always saves you the last bite or always warms your side? (Last bite; Warm side)
+R0140 [would_you_rather adult deep] Would you rather be fit but always tired or unfit and always cheerful? (Fit and tired; Unfit and cheerful)
+R0141 [would_you_rather adult chaotic] Would you rather have socks always slightly damp or a duvet always slightly short? (Damp socks; Short duvet)
+R0142 [would_you_rather adult savage] Would you rather be the friend who always leaves early or always stays too late? (Leaves early; Stays late)
+R0143 [would_you_rather teen deep] Would you rather your friend always pay, or never offer at all? (Always pays; Never offers)
+R0144 [would_you_rather teen savage] Would you rather a friend always outbid you or always undersell you? (Outbid; Undersell)
+R0145 [would_you_rather teen funny] Would you rather your invention work perfectly but look silly, or look amazing and fail? (Works, looks silly; Pretty failure)
+R0146 [would_you_rather adult romantic] Would you rather do nothing with your favourite person or something amazing without them? (Nothing together; Amazing apart)
+R0147 [would_you_rather normal mysterious] Would you rather know how every trick works or keep being amazed forever? (Know how; Stay amazed)
+R0148 [would_you_rather adult romantic] Would you rather wake up beside your partner by the sea or among mountains? (Sea; Mountains)
+R0149 [would_you_rather normal mysterious] Would you rather be haunted by a polite ancestor or a very chatty one? (A polite ancestor; A chatty ancestor)
+R0150 [would_you_rather normal awkward] Would you rather mispronounce an ancestor's name at a gathering or cry during the toast? (Wrong name; Cry at the toast)
+R0151 [would_you_rather normal mysterious] Would you rather discover your ancestor was a jester or a secret keeper for royals? (A jester; A royal secret keeper)
+R0152 [would_you_rather adult mysterious] Would you rather, as a pair, find ancient treasure or an unknown island? (Treasure; Island)
+R0153 [would_you_rather normal funny] Would you rather shrink to explore an anthill or grow to climb clouds? (Anthill; Clouds)
+R0154 [would_you_rather adult deep] Would you rather your home look perfect or feel relaxed enough to nap anywhere? (Looks perfect; Nap anywhere)
+R0155 [would_you_rather teen awkward] Would you rather bite a wax apple in public or salt a fancy dessert? (Bite wax apple; Salt the dessert)
+R0156 [would_you_rather teen savage] Would you rather have your food photographed by nobody or applauded sarcastically? (Ignored completely; Sarcastic applause)
+R0157 [would_you_rather teen chaotic] Would you rather every purchase arrive in giant packaging or in tiny pieces? (Giant box; Tiny pieces)
+R0158 [would_you_rather normal savage] Would you rather be told your art is boring or merely "very nice"? (Boring; Very nice)
+R0159 [would_you_rather teen awkward] Would you rather be seen putting things back or ask for a payment plan? (Put back; Payment plan)
+R0160 [would_you_rather adult reckless] Would you rather ask your host for a blanket or secretly use their towel? (Ask; Use the towel)
+R0161 [would_you_rather teen deep] Would you rather quietly struggle or ask a friend to cover you? (Struggle quietly; Ask them)
+R0162 [would_you_rather teen savage] Would you rather be the slowest eater or the one who asks everyone "finished?" (Slowest eater; The asker)
+R0163 [would_you_rather teen awkward] Would you rather ask for thirds or secretly be still hungry all evening? (Ask for thirds; Stay hungry)
+R0164 [would_you_rather adult wholesome] Would you rather have grandchildren ask how you met or why you still laugh? (How you met; Why you laugh)
+R0165 [would_you_rather normal awkward] Would you rather ask for a hint or stay stuck for an hour? (Hint; Stay stuck)
+R0166 [would_you_rather teen funny] Would you rather get paid per step you take or per question you ask? (Per step; Per question)
+R0167 [would_you_rather adult romantic] Would you rather fall asleep to their audiobook or their endless chatting? (Audiobook; Chatting)
+R0168 [would_you_rather adult romantic] Would you rather fall asleep mid-conversation or stay up until you both talk nonsense? (Fall asleep; Talk nonsense)
+R0169 [would_you_rather adult reckless] Would you rather turn up late looking great or on time looking half asleep? (Late and great; On time and asleep)
+R0170 [would_you_rather normal funny] Would you rather live in endless autumn or a spring that never stops sneezing? (Autumn; Sneezy spring)
+R0171 [would_you_rather normal funny] Would you rather be great at kazoo or merely average at piano? (Great kazoo; Average piano)
+R0172 [would_you_rather teen funny] Would you rather every banana be green or every avocado be brown? (Green bananas; Brown avocados)
+R0173 [would_you_rather adult romantic] Would you rather have one perfect weekend away or a cosy one every month? (One perfect; Monthly cosy)
+R0174 [would_you_rather adult reckless] Would you rather be whisked away with no warning or dare your partner to follow? (Be whisked away; Dare them)
+R0175 [would_you_rather normal deep] Would you rather start your family's story somewhere new or go back to where it began? (Somewhere new; Back to the beginning)
+R0176 [would_you_rather normal mysterious] Would you rather have a talking portrait or a diary that writes back? (Talking portrait; Replying diary)
+R0177 [would_you_rather adult spicy] Would you rather have a partner who gives great back rubs or great head scratches? (Back rubs; Head scratches)
+R0178 [would_you_rather normal savage] Would you rather be Grandma's taste tester on a bad day or Grandpa's barber? (Grandma's tester; Grandpa's barber)
+R0179 [would_you_rather adult romantic] Would you rather paint a wall together badly or watch a professional do it beautifully? (Paint it together; Hire it out)
+R0180 [would_you_rather teen funny] Would you rather play one instrument brilliantly or every instrument very badly? (One brilliantly; All badly)
+R0181 [would_you_rather teen chaotic] Would you rather your laptop bag smell of fish or your coat of curry? (Fishy bag; Curry coat)
+R0182 [would_you_rather teen chaotic] Would you rather have coins pour from your bag daily, or lose one note weekly? (Coin shower; Lost note)
+R0183 [would_you_rather teen mysterious] Would you rather open an unlabelled tin or a mystery freezer bag? (Unlabelled tin; Freezer bag)
+R0184 [would_you_rather normal chaotic] Would you rather have slugs in your slippers or a frog in your bag? (Slugs; Frog)
+R0185 [would_you_rather adult funny] Would you rather your couple host a yearly ball or a yearly treasure hunt? (Ball; Treasure hunt)
+R0186 [would_you_rather adult funny] Would you rather beat your rivals at ballroom or at reaching retirement first? (Ballroom; Retiring first)
+R0187 [would_you_rather teen chaotic] Would you rather a marching band follows you or a single dramatic violinist? (Marching band; Sad violinist)
+R0188 [would_you_rather adult savage] Would you rather be banned from the remote or from choosing the takeaway? (Remote; Takeaway)
+R0189 [would_you_rather adult deep] Would you rather have a beautiful home you barely see or a plain one you love? (Beautiful; Plain and loved)
+R0190 [would_you_rather teen awkward] Would you rather be thanked too much for a cheap gift or barely for expensive? (Over-thanked; Barely thanked)
+R0191 [would_you_rather adult romantic] Would you rather get a surprise picnic on the floor or a bath run for you? (Floor picnic; Run bath)
+R0192 [would_you_rather adult wholesome] Would you rather get a love note in your lunchbox or your towel warmed before your bath? (Lunchbox note; Warm towel)
+R0193 [would_you_rather adult romantic] Would you rather have a window seat for two or a huge bathtub for one each? (Window seat; Two bathtubs)
+R0194 [would_you_rather teen funny] Would you rather have knees that beatbox or elbows that clap? (Beatbox knees; Clapping elbows)
+R0195 [would_you_rather adult savage] Would you rather your partner leave towels on the bed or crumbs in it? (Towels; Crumbs)
+R0196 [would_you_rather adult savage] Would you rather lose your say on decor or lose your side of the bed? (Decor say; Bed side)
+R0197 [would_you_rather adult romantic] Would you rather dry each other's hair forever or make each other's beds forever? (Dry hair; Make beds)
+R0198 [would_you_rather adult funny] Would you rather wear wellies to every event or a woolly hat to bed? (Wellies; Woolly hat)
+R0199 [would_you_rather adult spicy] Would you rather bedtime starts early with cuddles or late with flirting? (Early cuddles; Late flirting)
+R0200 [would_you_rather teen savage] Would you rather beg your rival for a swap or go without forever? (Beg rival; Go without)
+R0201 [would_you_rather normal funny] Would you rather be the clay or the confused beginner shaping it? (Clay; Beginner)
+R0202 [would_you_rather normal chaotic] Would you rather have a drummer next door or a beginner violinist upstairs? (Drummer; Violinist)
+R0203 [would_you_rather normal awkward] Would you rather sit at a reunion beside the endless talker or the silent stare? (Endless talker; Silent starer)
+R0204 [would_you_rather adult reckless] Would you rather cancel on your boss's invitation or your best friend's? (Boss; Best friend)
+R0205 [would_you_rather normal awkward] Would you rather break the best teacup or forget to serve the guest? (Break the teacup; Forget the guest)
+R0206 [would_you_rather teen savage] Would you rather your best friend copy every purchase or criticise every purchase? (Copy me; Criticise me)
+R0207 [would_you_rather teen reckless] Would you rather freestyle about your best friend or your own morning? (About my friend; About my morning)
+R0208 [would_you_rather adult reckless] Would you rather swap your routines for island life or big-city chaos together? (Island life; City chaos)
+R0209 [would_you_rather normal wholesome] Would you rather grow up with a huge family in one room or few in a big house? (Big family, small room; Small family, big house)
+R0210 [would_you_rather teen mysterious] Would you rather be given an envelope now or a bigger secret one later? (Now; Bigger later)
+R0211 [would_you_rather adult spicy] Would you rather be your partner's muse or their biggest weakness? (Muse; Weakness)
+R0212 [would_you_rather adult funny] Would you rather have biscuits that never go soft or tea that never goes cold? (Crisp biscuits; Hot tea)
+R0213 [would_you_rather teen mysterious] Would you rather own one unsellable treasure or many sellable bits? (Unsellable treasure; Sellable bits)
+R0214 [would_you_rather teen funny] Would you rather have to clap after every bite or hum before every sip? (Clap after bites; Hum before sips)
+R0215 [would_you_rather adult wholesome] Would you rather have soup delivered by a friend or a blanket fort built for you? (Soup; Blanket fort)
+R0216 [would_you_rather normal funny] Would you rather have a summer with no ice lollies or a winter without blankets? (No lollies; No blankets)
+R0217 [would_you_rather teen chaotic] Would you rather a blender that never stops or a toaster that launches bread? (Endless blender; Launching toaster)
+R0218 [would_you_rather teen chaotic] Would you rather your footsteps squeak in rhythm or your blinks go "ting"? (Rhythm squeaks; Blink tings)
+R0219 [would_you_rather adult deep] Would you rather your partner support your boldest dream or protect you from it? (Support it; Protect me)
+R0220 [would_you_rather normal funny] Would you rather have vines that wave at guests or roses that boo them? (Waving vines; Booing roses)
+R0221 [would_you_rather adult chaotic] Would you rather your partner book everything late or cancel half of it? (Book late; Cancel half)
+R0222 [would_you_rather normal funny] Would you rather have someone finish your puzzle or spoil your book's ending? (Finish puzzle; Spoil ending)
+R0223 [would_you_rather normal funny] Would you rather your yo-yo never return or your boomerang return too hard? (Yo-yo; Boomerang)
+R0224 [would_you_rather adult chaotic] Would you rather have plans chosen by your most boring or most chaotic friend? (Boring friend; Chaotic friend)
+R0225 [would_you_rather teen savage] Would you rather lend to someone forgetful or borrow from someone who reminds daily? (Lend to forgetful; Borrow from nagger)
+R0226 [would_you_rather teen funny] Would you rather have pockets with no bottom or a purse that only opens Fridays? (Bottomless pockets; Friday purse)
+R0227 [would_you_rather teen savage] Would you rather your invention be stolen by a friend or bought cheaply by one? (Stolen; Bought cheaply)
+R0228 [would_you_rather adult funny] Would you rather bounce on a trampoline to work or roller skate indoors forever? (Trampoline; Skates)
+R0229 [would_you_rather adult savage] Would you rather lose at table tennis to a child or at bowling to your partner? (Child; Partner)
+R0230 [would_you_rather normal chaotic] Would you rather every staircase be a slide or every hallway a bowling lane? (Slide; Bowling lane)
+R0231 [would_you_rather teen deep] Would you rather be remembered as joyful dancer or a brave singer? (Joyful dancer; Brave singer)
+R0232 [would_you_rather adult romantic] Would you rather be woken with breakfast or with ten more quiet minutes together? (Breakfast; Ten quiet minutes)
+R0233 [would_you_rather normal funny] Would you rather be a famous whistler or an unknown inventor of something brilliant? (Famous whistler; Unknown inventor)
+R0234 [would_you_rather teen funny] Would you rather be given only the crusts or only the broccoli stalks? (Only crusts; Only stalks)
+R0235 [would_you_rather teen mysterious] Would you rather know which friend will be rich, or which will stay broke? (Future rich; Future broke)
+R0236 [would_you_rather teen funny] Would you rather drink every drink from a teapot or eat from a bucket? (Teapot drinking; Bucket eating)
+R0237 [would_you_rather adult deep] Would you rather be the couple who saw everything or built something lasting? (Saw everything; Built something)
+R0238 [would_you_rather teen funny] Would you rather have every meal slightly burnt or slightly frozen? (Slightly burnt; Slightly frozen)
+R0239 [would_you_rather adult awkward] Would you rather sneeze on your date's food or burp during their confession? (Sneeze; Burp)
+R0240 [would_you_rather teen funny] Would you rather your burps play a tune or your hiccups say words? (Musical burps; Talking hiccups)
+R0241 [would_you_rather normal mysterious] Would you rather open a time capsule from 1900 or bury one for 2150? (Open the old one; Bury a new one)
+R0242 [would_you_rather teen mysterious] Would you rather have a silent business partner or one who knows your secrets? (Silent; Knows secrets)
+R0243 [would_you_rather teen funny] Would you rather have a business partner who naps or one who spends the profits? (Napper; Spender)
+R0244 [would_you_rather adult deep] Would you rather be praised for being busy or envied for being rested? (Praised busy; Envied rested)
+R0245 [would_you_rather normal funny] Would you rather learn why socks vanish or why toast lands butter side down? (Vanishing socks; Buttered toast)
+R0246 [would_you_rather teen chaotic] Would you rather own one hundred cheap gadgets or one mysterious expensive button? (Gadgets; Button)
+R0247 [would_you_rather normal mysterious] Would you rather learn how your family got its name or where one heirloom came from? (The family name; The heirloom)
+R0248 [would_you_rather teen funny] Would you rather be chased by a tune you cannot name or a smell you cannot find? (Mystery tune; Mystery smell)
+R0249 [would_you_rather normal funny] Would you rather wear a cape made of family quilts or a crown of old keys? (Quilt cape; Key crown)
+R0250 [would_you_rather adult romantic] Would you rather be married by a sea captain or by your funniest friend? (Sea captain; Funny friend)
+R0251 [would_you_rather normal chaotic] Would you rather live in a cardboard castle or a very leaky treehouse? (Cardboard castle; Leaky treehouse)
+R0252 [would_you_rather normal wholesome] Would you rather give your heirloom to the careful child or the curious one? (The careful child; The curious child)
+R0253 [would_you_rather normal funny] Would you rather carry a giant old television upstairs or retune a fussy radio all day? (Carry the television; Retune the radio)
+R0254 [would_you_rather normal funny] Would you rather carve pumpkins with a perfectionist or wrap presents with a chatterbox? (Perfectionist; Chatterbox)
+R0255 [would_you_rather teen awkward] Would you rather regift and get caught or give nothing at all? (Caught regifting; Give nothing)
+R0256 [would_you_rather adult chaotic] Would you rather every cushion squeak or every chair slowly deflate? (Squeaking; Deflating)
+R0257 [would_you_rather normal chaotic] Would you rather a magician make your left shoe or your favourite chair disappear? (Shoe; Chair)
+R0258 [would_you_rather adult funny] Would you rather have one perfect chair others keep taking or a dull one all yours? (Perfect shared; Dull mine)
+R0259 [would_you_rather adult chaotic] Would you rather challenge the other couple to a sandcastle contest or a karaoke duel? (Sandcastle; Karaoke)
+R0260 [would_you_rather teen funny] Would you rather receive change only in tiny coins or only in vouchers? (Tiny coins; Vouchers)
+R0261 [would_you_rather teen chaotic] Would you rather have prices change whenever you look or items move shelves? (Prices change; Items move)
+R0262 [would_you_rather normal chaotic] Would you rather play charades where you can only use your feet or eyebrows? (Feet; Eyebrows)
+R0263 [would_you_rather normal funny] Would you rather be unbeatable at hide and seek or unbeatable at charades? (Hide and seek; Charades)
+R0264 [would_you_rather adult chaotic] Would you rather plan a day trip with no map or with four people in charge? (No map; Four leaders)
+R0265 [would_you_rather normal funny] Would you rather be your family's official letter reader or official fly chaser? (Letter reader; Fly chaser)
+R0266 [would_you_rather adult romantic] Would you rather have the same dream or cheer for very different ones? (Same dream; Different ones)
+R0267 [would_you_rather adult savage] Would you rather be woken by your most cheerful friend or your most dramatic one? (Cheerful; Dramatic)
+R0268 [would_you_rather teen funny] Would you rather peel a hundred garlic cloves or grate a mountain of cheese? (Peel garlic; Grate cheese)
+R0269 [would_you_rather teen chaotic] Would you rather sell your invention to one huge company or thousands of children? (Huge company; Thousands of children)
+R0270 [would_you_rather teen funny] Would you rather sneeze flour forever or cry chocolate sauce? (Sneeze flour; Cry chocolate sauce)
+R0271 [would_you_rather teen funny] Would you rather have every sneeze smell of popcorn or every yawn of cinnamon? (Popcorn sneezes; Cinnamon yawns)
+R0272 [would_you_rather adult chaotic] Would you rather run a hostel together or a travelling circus? (Hostel; Circus)
+R0273 [would_you_rather normal funny] Would you rather wind every clock in town daily or light every street lamp? (Wind the clocks; Light the lamps)
+R0274 [would_you_rather adult chaotic] Would you rather clocks jumped forward randomly or every weekend started on Wednesday? (Random jumps; Wednesday weekend)
+R0275 [would_you_rather teen deep] Would you rather be rich and watched closely, or modest and free? (Rich and watched; Modest and free)
+R0276 [would_you_rather normal funny] Would you rather make all your own clothes or grow all your own vegetables? (Make my clothes; Grow my vegetables)
+R0277 [would_you_rather adult funny] Would you rather each couple wear their honeymoon clothes or their oldest outfit tonight? (Honeymoon clothes; Oldest outfit)
+R0278 [would_you_rather normal funny] Would you rather iron with a coal iron or wash sheets in a river? (Coal iron; River washing)
+R0279 [would_you_rather teen mysterious] Would you rather find an old coin collection or a map to a forgotten savings tin? (Coins; Map)
+R0280 [would_you_rather adult savage] Would you rather be stuck in heat with a complainer or cold with a know-all? (Complainer; Know-all)
+R0281 [would_you_rather adult funny] Would you rather have cold feet forever or a partner who has them forever? (My cold feet; Their cold feet)
+R0282 [would_you_rather adult wholesome] Would you rather be nursed through a cold by your partner or nurse them? (Be nursed; Do the nursing)
+R0283 [would_you_rather adult funny] Would you rather your partner pick all paint colours or all cushions? (All paint; All cushions)
+R0284 [would_you_rather normal funny] Would you rather let a toddler choose your outfit colours or decorate your room? (Outfit; Room)
+R0285 [would_you_rather adult mysterious] Would you rather your weekend secrets come out or your partner keep theirs forever? (Mine come out; Theirs stay hidden)
+R0286 [would_you_rather teen funny] Would you rather every meal come with a surprise side or a surprise soundtrack? (Surprise side; Surprise soundtrack)
+R0287 [would_you_rather normal funny] Would you rather your family history be told as a comedy or a legend? (A comedy; A legend)
+R0288 [would_you_rather adult funny] Would you rather give up hot showers for a month or comfortable shoes? (Hot showers; Comfy shoes)
+R0289 [would_you_rather teen savage] Would you rather sell to people who complain or people who never pay? (Complainers; Non-payers)
+R0290 [would_you_rather teen funny] Would you rather be followed by a salesperson or completely ignored by all of them? (Followed; Ignored)
+R0291 [would_you_rather teen chaotic] Would you rather conduct the washing machine or duet with the kettle daily? (Washing machine; Kettle duet)
+R0292 [would_you_rather teen awkward] Would you rather be dragged into a conga or onto a solo spotlight? (Conga line; Solo spotlight)
+R0293 [would_you_rather adult savage] Would you rather your partner labels everything or keeps mystery containers? (Labels all; Mystery tubs)
+R0294 [would_you_rather adult funny] Would you rather control everything with your toes or fetch things only by crawling? (Toes; Crawling)
+R0295 [would_you_rather normal funny] Would you rather be a puppet controlled by {player_name} or their sidekick? (Puppet; Sidekick)
+R0296 [would_you_rather teen funny] Would you rather have fries that never cool or ice cream that never melts? (Hot fries; Solid ice cream)
+R0297 [would_you_rather adult spicy] Would you rather keep warm by huddling together or cool down by sharing ice cream? (Huddle; Ice cream)
+R0298 [would_you_rather normal savage] Would you rather your invention be copied by {player_name} or laughed at by everyone? (Copied; Laughed at)
+R0299 [would_you_rather adult funny] Would you rather every staircase be a slide or every corridor be a gentle escalator? (Slide; Escalator)
+R0300 [would_you_rather teen mysterious] Would you rather know what every gift cost or never know any price? (Know all; Know none)
+R0301 [would_you_rather normal chaotic] Would you rather be covered in glitter for a week or paint for a day? (Glitter week; Paint day)
+R0302 [would_you_rather normal funny] Would you rather have a craft table that tidies itself or endless supplies? (Tidies itself; Endless supplies)
+R0303 [would_you_rather normal chaotic] Would you rather have a robot that gossips or one that cries easily? (Gossip robot; Crying robot)
+R0304 [would_you_rather teen funny] Would you rather every vegetable taste like crisps or every crisp like vegetables? (Vegetables as crisps; Crisps as vegetables)
+R0305 [would_you_rather teen savage] Would you rather get one honest food critic friend or ten polite ones? (One honest critic; Ten polite friends)
+R0306 [would_you_rather normal funny] Would you rather lay one golden egg a year or crow every sunrise? (Golden egg; Crow)
+R0307 [would_you_rather teen funny] Would you rather never have crunchy food or never have melty food again? (Lose crunchy; Lose melty)
+R0308 [would_you_rather adult awkward] Would you rather split your shorts while squatting or land in your crush's lap? (Split shorts; Crush's lap)
+R0309 [would_you_rather adult reckless] Would you rather let a friend cut your fringe or plan your exercise? (Fringe; Exercise)
+R0310 [would_you_rather normal wholesome] Would you rather spend a rainy day making things or playing daft games? (Making; Playing)
+R0311 [would_you_rather adult romantic] Would you rather have one long home date a month or ten minutes of hugs daily? (Monthly home date; Daily hugs)
+R0312 [would_you_rather normal funny] Would you rather have to darn every sock or sharpen every pencil with a knife? (Darn the socks; Sharpen the pencils)
+R0313 [would_you_rather adult deep] Would you rather get an extra free day weekly or double pay on the usual ones? (Free day; Double pay)
+R0314 [would_you_rather teen funny] Would you rather only hear drums or only hear flutes all day? (Only drums; Only flutes)
+R0315 [would_you_rather normal chaotic] Would you rather be followed all day by ducks or by one judgmental swan? (Ducks; Swan)
+R0316 [would_you_rather adult chaotic] Would you rather start every day sprinting late or waking two hours too early? (Sprinting late; Too early)
+R0317 [would_you_rather adult deep] Would you rather live in endless summer or keep the joy of the first warm day? (Endless summer; First warm day)
+R0318 [would_you_rather adult funny] Would you rather sound sick on every good day or look healthy on every sick day? (Sound sick; Look healthy)
+R0319 [would_you_rather teen wholesome] Would you rather get a handmade gift from a friend, or a day out? (Handmade gift; Day out)
+R0320 [would_you_rather adult reckless] Would you rather let your partner plan a mystery day or a mystery outfit? (Mystery day; Mystery outfit)
+R0321 [would_you_rather normal funny] Would you rather have a gadget that finds lost things or ends family debates? (Finds things; Ends debates)
+R0322 [would_you_rather adult mysterious] Would you rather keep one delicious secret or be told all of theirs? (Keep one; Hear all)
+R0323 [would_you_rather normal funny] Would you rather answer letters by hand for a year or walk to deliver news? (Write by hand; Walk the news)
+R0324 [would_you_rather adult savage] Would you rather have your swimming described as a splash or a rescue? (A splash; A rescue)
+R0325 [would_you_rather adult funny] Would you rather have your partner plan every meal or pick every destination? (Every meal; Every destination)
+R0326 [would_you_rather normal mysterious] Would you rather find a locked diary or a map in the old trunk? (A locked diary; A map)
+R0327 [would_you_rather teen funny] Would you rather lose all dipping sauces or all toppings? (Lose sauces; Lose toppings)
+R0328 [would_you_rather teen deep] Would you rather earn a lot doing something dull or little doing what you love? (Dull and rich; Loved and modest)
+R0329 [would_you_rather normal mysterious] Would you rather find a treasure map you can't read or a key without a door? (Map; Key)
+R0330 [would_you_rather adult deep] Would you rather hear your partner's wildest dream or their most honest doubt? (Wildest dream; Honest doubt)
+R0331 [would_you_rather adult awkward] Would you rather pretend to jog past someone or pretend to read while dozing? (Pretend jog; Pretend read)
+R0332 [would_you_rather adult savage] Would you rather nurse a very dramatic friend or a very silent, suffering one? (Dramatic; Silent)
+R0333 [would_you_rather adult savage] Would you rather inherit your partner's snack shelf rules or their sock drawer logic? (Snack rules; Sock logic)
+R0334 [would_you_rather teen wholesome] Would you rather fund a friend's dream or your own tiny wish? (Friend's dream; My wish)
+R0335 [would_you_rather teen funny] Would you rather every drink taste like milk or everything taste like lemon? (Milky drinks; Lemon everything)
+R0336 [would_you_rather teen funny] Would you rather open every packet perfectly or never spill a drink again? (Perfect packets; No spills)
+R0337 [would_you_rather adult reckless] Would you rather insist on a picnic in drizzle or a long walk in heat? (Drizzle picnic; Hot walk)
+R0338 [would_you_rather adult chaotic] Would you rather pair with your rival in a three-legged sprint or a duet? (Sprint; Duet)
+R0339 [would_you_rather adult savage] Would you rather have flaky friends who are fun or reliable friends who are dull? (Flaky and fun; Reliable and dull)
+R0340 [would_you_rather adult wholesome] Would you rather host family for holidays or be hosted and go home early? (Host; Be hosted)
+R0341 [would_you_rather adult deep] Would you rather retire early with little or late with plenty, together? (Early with little; Late with plenty)
+R0342 [would_you_rather teen deep] Would you rather get what you earned or what you need? (Earned; Need)
+R0343 [would_you_rather normal chaotic] Would you rather knit everything you wear or grow everything you eat? (Knit; Grow)
+R0344 [would_you_rather adult savage] Would you rather have a flatmate who labels food or one who eats it? (Labels; Eats it)
+R0345 [would_you_rather normal funny] Would you rather eat every meal on the floor together or at a table in silence? (Floor together; Silent table)
+R0346 [would_you_rather teen funny] Would you rather only eat round food or only eat square food? (Round food; Square food)
+R0347 [would_you_rather teen funny] Would you rather eat soup with a fork or salad with a straw? (Soup with a fork; Salad with a straw)
+R0348 [would_you_rather adult funny] Would you rather be too lazy to eat or too lazy to choose? (Too lazy to eat; Too lazy to choose)
+R0349 [would_you_rather teen savage] Would you rather be praised for effort or honestly told you are off key? (Praised for effort; Told the truth)
+R0350 [would_you_rather normal deep] Would you rather spend a week as yourself at ten or yourself at eighty? (Age ten; Age eighty)
+R0351 [would_you_rather normal chaotic] Would you rather paint with your nose or play piano with your elbows? (Nose painting; Elbow piano)
+R0352 [would_you_rather normal savage] Would you rather have elders or your siblings choose your name again? (The elders; My siblings)
+R0353 [would_you_rather adult deep] Would you rather know where you two end up, or enjoy the surprise? (Know it; Surprise)
+R0354 [would_you_rather teen funny] Would you rather have spaghetti that never ends or a sandwich that keeps reassembling? (Endless spaghetti; Rebuilding sandwich)
+R0355 [would_you_rather teen funny] Would you rather only use tiny spoons or one enormous fork? (Tiny spoons; Enormous fork)
+R0356 [would_you_rather adult deep] Would you rather split the home exactly equal or by who minds what less? (Exactly equal; By who minds)
+R0357 [would_you_rather normal funny] Would you rather be locked in an escape room with a know-it-all or a panicker? (Know-it-all; Panicker)
+R0358 [would_you_rather adult chaotic] Would you rather travel with a partner who overpacks or forgets essentials? (Overpacks; Forgets things)
+R0359 [would_you_rather adult deep] Would you rather your couple could pause one evening or preview one future year? (Pause; Preview)
+R0360 [would_you_rather adult mysterious] Would you rather know everyone's first waking thought or have them know yours? (Know theirs; They know mine)
+R0361 [would_you_rather normal deep] Would you rather be the one who remembers everything or the one who is remembered? (Remember everything; Be remembered)
+R0362 [would_you_rather teen funny] Would you rather moonwalk everywhere or spin before sitting down every time? (Moonwalk; Spin first)
+R0363 [would_you_rather adult mysterious] Would you rather know exactly how healthy you are or happily never find out? (Know everything; Never know)
+R0364 [would_you_rather teen chaotic] Would you rather wash up after a flour fight or after a slime experiment? (Flour fight; Slime experiment)
+R0365 [would_you_rather adult romantic] Would you rather live one extra summer together or one extra winter? (Summer; Winter)
+R0366 [would_you_rather normal funny] Would you rather have your grandfather's eyebrows or your grandmother's sneeze? (Grandpa's eyebrows; Grandma's sneeze)
+R0367 [would_you_rather adult chaotic] Would you rather wake up in a random room of your home or facing the wrong way? (Random room; Wrong way)
+R0368 [would_you_rather normal awkward] Would you rather be the magician whose trick fails or the volunteer who ruins it? (Failing magician; Ruining volunteer)
+R0369 [would_you_rather teen funny] Would you rather smell faintly of onions or loudly of strawberries? (Faint onions; Loud strawberries)
+R0370 [would_you_rather teen funny] Would you rather sweat maple syrup or have popcorn fall from your hair? (Maple syrup; Popcorn hair)
+R0371 [would_you_rather normal savage] Would you rather be the family's favourite storyteller or its favourite helper? (Favourite storyteller; Favourite helper)
+R0372 [would_you_rather normal deep] Would you rather your family keep every memory or be free to forget the sad ones? (Keep everything; Forget the sad ones)
+R0373 [would_you_rather adult wholesome] Would you rather retire to a noisy family house or a quiet hut for two? (Noisy family house; Quiet hut)
+R0374 [would_you_rather normal mysterious] Would you rather inherit an unfinished family quarrel or an unfinished family painting? (The quarrel; The painting)
+R0375 [would_you_rather normal funny] Would you rather be the youngest in a joint family or the one running it? (The youngest; The one in charge)
+R0376 [would_you_rather adult awkward] Would you rather yawn during a toast or nod off during a family story? (Toast; Story)
+R0377 [would_you_rather adult spicy] Would you rather your partner wear your hoodie or their fanciest outfit at home? (My hoodie; Fancy outfit)
+R0378 [would_you_rather adult romantic] Would you rather be irresistible to your partner or fascinating to them forever? (Irresistible; Fascinating)
+R0379 [would_you_rather teen deep] Would you rather be known for feeding people or for making them laugh? (Feeding people; Making them laugh)
+R0380 [would_you_rather adult funny] Would you rather forecast the weather by sneezing or feel it in your hair? (Sneeze; Hair)
+R0381 [would_you_rather normal mysterious] Would you rather find letters you were never meant to read or return them unopened? (Read them; Return them unopened)
+R0382 [would_you_rather normal deep] Would you rather be great at starting projects or great at finishing them? (Starting; Finishing)
+R0383 [would_you_rather normal wholesome] Would you rather learn Grandma's stitching or Grandpa's way of fixing anything? (Grandma's stitching; Grandpa's fixing)
+R0384 [would_you_rather normal deep] Would you rather be remembered for one thing you made or many you fixed? (Made; Fixed)
+R0385 [would_you_rather adult spicy] Would you rather be known as the flirtiest couple or the most mysterious? (Flirtiest; Most mysterious)
+R0386 [would_you_rather normal wholesome] Would you rather have a star named after you or a flower? (Star; Flower)
+R0387 [would_you_rather normal funny] Would you rather follow instructions written by {sibling_name} or none at all? (Sibling's; None)
+R0388 [would_you_rather teen awkward] Would you rather spit out food politely or pretend to love it forever? (Spit it out; Pretend forever)
+R0389 [would_you_rather teen funny] Would you rather be rich in stickers or rich in free snacks forever? (Stickers; Snacks)
+R0390 [would_you_rather adult deep] Would you rather your weekends be memorable and tiring or forgettable and restful? (Memorable; Restful)
+R0391 [would_you_rather teen wholesome] Would you rather pay a friend's ticket or go somewhere free together? (Pay ticket; Free together)
+R0392 [would_you_rather teen wholesome] Would you rather teach a skill for free or sell it to strict learners? (Teach free; Sell it)
+R0393 [would_you_rather adult deep] Would you rather have a home full of friends often or mostly just you two? (Often full; Mostly us)
+R0394 [would_you_rather teen wholesome] Would you rather get one thing you want or give three friends something small? (One for me; Three for them)
+R0395 [would_you_rather adult chaotic] Would you rather have static hair all winter or a sweaty fringe all summer? (Static; Sweaty fringe)
+R0396 [would_you_rather teen awkward] Would you rather unwrap something you hate in front of the giver, or twice over? (Once with giver; Two copies)
+R0397 [would_you_rather adult awkward] Would you rather slip on leaves in front of an ex or a job interviewer? (Ex; Interviewer)
+R0398 [would_you_rather adult deep] Would you rather have a home full of visitors or a silent one to recover in? (Full home; Silent home)
+R0399 [would_you_rather adult funny] Would you rather your partner snore like a truck or talk in full speeches? (Snoring; Speeches)
+R0400 [would_you_rather adult romantic] Would you rather win "most in love" or "most fun on holiday" tonight? (Most in love; Most fun)
+R0401 [would_you_rather teen mysterious] Would you rather trade one item with your future self or past self? (Future self; Past self)
+R0402 [would_you_rather adult deep] Would you rather your partner say every worry or every wish about the future? (Every worry; Every wish)
+R0403 [would_you_rather teen wholesome] Would you rather get a yearly giant present or small surprises all year? (One giant; Many small)
+R0404 [would_you_rather teen savage] Would you rather have your friend rate your gifts or return them politely? (Rate them; Return them)
+R0405 [would_you_rather adult funny] Would you rather sunburn on just one side or keep your glasses lines all summer? (One side; Glasses lines)
+R0406 [would_you_rather normal chaotic] Would you rather a pigeon steals your glasses or your sandwich? (Glasses; Sandwich)
+R0407 [would_you_rather adult deep] Would you rather have one huge shared goal or many small ones? (One huge; Many small)
+R0408 [would_you_rather normal deep] Would you rather inherit a small thing with a great story or something valuable with none? (Great story; Great value)
+R0409 [would_you_rather adult awkward] Would you rather host guests in a messy home or greet them in your oldest pyjamas? (Messy home; Old pyjamas)
+R0410 [would_you_rather normal savage] Would you rather be laughed at for your old shoes or your old haircut? (Old shoes; Old haircut)
+R0411 [would_you_rather normal funny] Would you rather have a sandcastle mansion or an igloo with heating? (Sandcastle; Igloo)
+R0412 [would_you_rather teen mysterious] Would you rather see every item's history or its true value? (History; True value)
+R0413 [would_you_rather adult chaotic] Would you rather a home with one tiny television or none at all? (Tiny TV; No TV)
+R0414 [would_you_rather adult deep] Would you rather have an honest partner about mess or a patient silent one? (Honest; Patient)
+R0415 [would_you_rather adult chaotic] Would you rather every couple here joined your honeymoon or your retirement? (Honeymoon; Retirement)
+R0416 [would_you_rather normal awkward] Would you rather sit through a three-hour speech or give a five-minute one unprepared? (Three hours listening; Five minutes speaking)
+R0417 [would_you_rather adult mysterious] Would you rather know your partner's five-year plan or their hundred-year wish? (Five-year plan; Hundred-year wish)
+R0418 [would_you_rather adult savage] Would you rather be trapped indoors with a restless friend or a moaning one? (Restless; Moaning)
+R0419 [would_you_rather adult reckless] Would you rather say yes to every invitation or no to all but one? (Yes to all; Only one)
+R0420 [would_you_rather adult chaotic] Would you rather have a kettle that screams or a toaster that launches? (Screaming kettle; Flying toast)
+R0421 [would_you_rather normal funny] Would you rather have a kite that steers you or skates with their own opinions? (Kite; Skates)
+R0422 [would_you_rather teen deep] Would you rather learn to make things or learn to sell them well? (Make; Sell)
+R0423 [would_you_rather adult mysterious] Would you rather read your partner's secret wish list or let them read yours? (Read theirs; Show mine)
+R0424 [would_you_rather adult savage] Would you rather live with a morning singer or a morning sigher? (Singer; Sigher)
+R0425 [would_you_rather teen chaotic] Would you rather spend all your savings today or lock them for five years? (Spend today; Lock them)
+R0426 [would_you_rather adult wholesome] Would you rather splash in puddles with a friend or make a lopsided snowman? (Puddles; Snowman)
+R0427 [would_you_rather teen funny] Would you rather lose the sense of sweet or the sense of salty? (Lose sweet; Lose salty)
+R0428 [would_you_rather adult spicy] Would you rather have a partner who loves stretching together or wrestling for the remote? (Stretching; Wrestling)
+R0429 [would_you_rather normal chaotic] Would you rather your magic wand only made soup or only made squirrels? (Soup; Squirrels)
+R0430 [would_you_rather normal funny] Would you rather be first on Mars or the one who names it all? (First there; Name everything)
+R0431 [would_you_rather adult savage] Would you rather move in with your tidiest friend or your messiest ex? (Tidy friend; Messy ex)
+R0432 [would_you_rather adult funny] Would you rather a tidy partner with strict rules or a messy one who's relaxed? (Strict tidy; Relaxed messy)
+R0433 [would_you_rather normal mysterious] Would you rather watch a thunderstorm from a window or a meteor shower in pyjamas? (Thunderstorm; Meteors)
+R0434 [would_you_rather adult funny] Would you rather your partner rearrange monthly or never move anything, ever? (Monthly changes; Never move)
+R0435 [would_you_rather adult reckless] Would you rather propose again on a mountain peak or in a packed stadium? (Mountain peak; Packed stadium)
+R0436 [would_you_rather teen funny] Would you rather your products smell weird or make strange noises? (Weird smell; Strange noises)
+R0437 [would_you_rather adult reckless] Would you rather take a sabbatical together now or save it for sixty? (Now; At sixty)
+R0438 [would_you_rather adult romantic] Would you rather your partner remembers your tea order or your every work story? (Tea order; Work stories)
+R0439 [would_you_rather adult spicy] Would you rather outflirt the other couple or outdance them? (Outflirt; Outdance)
+R0440 [would_you_rather teen savage] Would you rather be the friend who owes everyone or whom everyone owes? (I owe everyone; Everyone owes me)
+R0441 [would_you_rather teen chaotic] Would you rather your pantry be sorted by a toddler or a raccoon? (Toddler; Raccoon)
+R0442 [would_you_rather teen chaotic] Would you rather pay for every yawn or every time you say "like"? (Every yawn; Every "like")
+R0443 [would_you_rather adult romantic] Would you rather be someone's safe pillow or their reason to get up? (Safe pillow; Reason to get up)
+R0444 [would_you_rather adult deep] Would you rather wake with a purpose or wake with someone to talk to? (Purpose; Someone)
+R0445 [would_you_rather adult deep] Would you rather have a partner who steadies you or one who pushes you? (Steadies me; Pushes me)
+R0446 [would_you_rather normal funny] Would you rather own a bed that makes itself or shoes that tie themselves? (Bed; Shoes)
+R0447 [would_you_rather adult funny] Couples vote jointly: would you rather never wash a pan or never fold a shirt again? (No pans; No folding)
+R0448 [would_you_rather adult funny] Would you rather lose your left slipper daily or your hair tie hourly? (Slipper; Hair tie)
+R0449 [would_you_rather teen funny] Would you rather your gravy move by itself or your noodles tie knots? (Moving gravy; Knotting noodles)
+R0450 [would_you_rather adult reckless] Would you rather reveal your laziest habit or let the group guess it aloud? (Reveal; Let them guess)
+R0451 [would_you_rather teen savage] Would you rather hear "it's okay, I guess" or nothing after your meal? (It is okay, I guess; Total silence)
+R0452 [would_you_rather teen deep] Would you rather start with nothing and learn or start rich and guess? (Start empty; Start rich)
+R0453 [would_you_rather teen funny] Would you rather invent a self-making bed or a bag that finds things? (Bed; Bag)
+R0454 [would_you_rather teen chaotic] Would you rather invent a sauce that stains forever or a cereal that shouts? (Forever stain; Shouting cereal)
+R0455 [would_you_rather teen reckless] Would you rather wear your own failed design or give a speech about it? (Wear it; Speech)
+R0456 [would_you_rather teen funny] Would you rather invent a pencil that never ends or an eraser for spoken words? (Endless pencil; Word eraser)
+R0457 [would_you_rather normal funny] Would you rather invent something useful nobody thanks you for, or famous nonsense? (Useful; Famous nonsense)
+R0458 [would_you_rather adult reckless] Would you rather tell friends you skipped their plan for a nap or invent something? (Admit the nap; Invent)
+R0459 [would_you_rather normal wholesome] Would you rather keep one tradition perfectly or invent five new ones? (Keep one; Invent five)
+R0460 [would_you_rather adult savage] Would you rather your partner narrate their aches or their dreams every morning? (Aches; Dreams)
+R0461 [would_you_rather teen funny] Would you rather be the face on every package or the voice in ads? (Face; Voice)
+R0462 [would_you_rather adult awkward] Would you rather your stomach narrate your hunger or your knees announce every movement? (Loud stomach; Loud knees)
+R0463 [would_you_rather teen savage] Would you rather be cut from the choir or be asked to mime? (Cut from choir; Asked to mime)
+R0464 [would_you_rather teen awkward] Would you rather sit beside a noisy slurper or a constant food narrator? (Noisy slurper; Food narrator)
+R0465 [would_you_rather adult funny] Would you rather grow old with a partner who naps constantly or narrates everything? (Constant naps; Narrates everything)
+R0466 [would_you_rather teen funny] Would you rather have a kazoo voice for a day or squeaky shoes for a month? (Kazoo voice; Squeaky shoes)
+R0467 [would_you_rather teen savage] Would you rather perform your old routine or hear your first recorder lesson? (Old routine; Recorder lesson)
+R0468 [would_you_rather adult mysterious] Would you rather remember every dream or have others able to watch them? (Remember all; Others watch)
+R0469 [would_you_rather adult romantic] Would you rather share every hobby or keep one adventure each to tell about? (Share all; Keep one each)
+R0470 [would_you_rather teen deep] Would you rather eat alone with your favourite food or share a bad meal? (Alone with favourite; Share a bad meal)
+R0471 [would_you_rather normal deep] Would you rather tell the truth about an ancestor or protect their heroic legend? (Tell the truth; Protect the legend)
+R0472 [would_you_rather adult wholesome] Would you rather share a tiny cosy home or a big one with far-apart rooms? (Tiny and cosy; Big and spread out)
+R0473 [would_you_rather adult romantic] Would you rather share one tiny blanket forever or get two and sit apart? (One tiny; Two apart)
+R0474 [would_you_rather teen wholesome] Would you rather share one great thing or each own an average one? (Share the great; Own average)
+R0475 [would_you_rather normal wholesome] Would you rather grow food to share or flowers to give away? (Food; Flowers)
+R0476 [would_you_rather adult savage] Would you rather share a bed with a kicker or a friend who never stops talking? (Kicker; Talker)
+R0477 [would_you_rather adult funny] Would you rather share a tiny caravan for a year or separate giant houses? (Tiny caravan; Giant houses)
+R0478 [would_you_rather adult funny] Would you rather share your toothbrush holder space or your favourite chair? (Holder space; Chair)
+R0479 [would_you_rather teen savage] Would you rather get the smallest share openly or suspect you got cheated secretly? (Openly less; Secret cheat)
+R0480 [would_you_rather adult awkward] Would you rather confess a secret purchase or a secret disposal? (Purchase; Disposal)
+R0481 [would_you_rather adult reckless] Would you rather confess a household secret to your flatmate or to your partner's mother? (Flatmate; Their mother)
+R0482 [would_you_rather normal awkward] Would you rather share a tiny spaceship with a snorer or a constant hummer? (Snorer; Hummer)
+R0483 [would_you_rather adult romantic] Would you rather, as couples, share one group villa or separate secret hideaways? (Group villa; Secret hideaways)
+R0484 [would_you_rather teen wholesome] Would you rather share every snack fairly or give one friend the last one? (Share fairly; Give the last one)
+R0485 [would_you_rather adult romantic] Would you rather warm your hands in someone's pocket or share their scarf? (Pocket; Scarf)
+R0486 [would_you_rather adult funny] Would you rather share one hobby at seventy that they love or you love? (They love it; I love it)
+R0487 [would_you_rather adult funny] Would you rather share a holiday with the planners here or the improvisers? (Planners; Improvisers)
+R0488 [would_you_rather adult deep] Would you rather your partner remember every trip or every kind thing you did? (Every trip; Every kindness)
+R0489 [would_you_rather normal funny] Would you rather share one television with the whole lane or own none at all? (Share with the lane; No television)
+R0490 [would_you_rather adult funny] Would you rather kiss wearing giant ski goggles or two enormous party hats? (Ski goggles; Party hats)
+R0491 [would_you_rather teen awkward] Would you rather ask for a refund on your own birthday cake or eat it? (Ask refund; Just eat it)
+R0492 [would_you_rather teen chaotic] Would you rather bake a cake blindfolded or decorate it with your feet? (Bake blindfolded; Decorate with feet)
+R0493 [would_you_rather normal funny] Would you rather deliver milk at dawn or sell balloons at a crowded fair? (Dawn milk rounds; Balloons at the fair)
+R0494 [would_you_rather normal chaotic] Would you rather play indoor football with a balloon or a rolled-up cushion? (Balloon; Cushion)
+R0495 [would_you_rather adult funny] Would you rather your couple win best dancers or best dressed at every party? (Best dancers; Best dressed)
+R0496 [would_you_rather teen wholesome] Would you rather plan a party with no budget or a huge budget and strict rules? (No budget; Big but strict)
+R0497 [would_you_rather normal savage] Would you rather your shelf collapse in front of guests or your cake sag? (Shelf; Cake)
+R0498 [would_you_rather normal chaotic] Would you rather have a volcano cake that erupts early or a kite that never lands? (Early volcano; Endless kite)
+R0499 [would_you_rather adult reckless] Would you rather wear your winter coat in July or sandals to a snowy party? (July coat; Snowy sandals)
+R0500 [would_you_rather teen wholesome] Would you rather pack a friend's lunch or plan their party playlist? (Pack their lunch; Plan their playlist)
+R0501 [would_you_rather adult romantic] Would you rather your couple be remembered for great trips or great parties? (Trips; Parties)
+R0502 [would_you_rather normal funny] Would you rather build the family furniture or name all the family pets? (Furniture; Pet names)
+R0503 [would_you_rather adult wholesome] Would you rather adopt an old sleepy dog or a kitten that wrecks your curtains together? (Sleepy dog; Wild kitten)
+R0504 [would_you_rather adult chaotic] Would you rather adopt a dog who snores or a cat who judges both of you? (Snoring dog; Judging cat)
+R0505 [would_you_rather normal funny] Would you rather keep a pet hen like your ancestors or a very old parrot? (Pet hen; Old parrot)
+R0506 [would_you_rather normal mysterious] Would you rather understand what birds say about you or what your dog thinks? (Birds; Dog)
+R0507 [would_you_rather adult wholesome] Would you rather have a purring cat on your chest or a dog on your feet? (Cat on chest; Dog on feet)
+R0508 [would_you_rather normal funny] Would you rather be stuck teaching a cat origami or a goldfish drums? (Cat; Goldfish)
+R0509 [would_you_rather normal savage] Would you rather your prize flower be trampled by a dog or a cousin? (Dog; Cousin)
+R0510 [would_you_rather adult wholesome] Would you rather grow herbs together or raise one very spoiled goldfish? (Herbs; Spoiled goldfish)
+R0511 [would_you_rather normal awkward] Would you rather forget an elder's birthday or call them by their childhood nickname? (Forget the birthday; Use the nickname)
+R0512 [would_you_rather teen savage] Would you rather your cooking be called boring or your music be called childish? (Boring cooking; Childish music)
+R0513 [would_you_rather adult savage] Would you rather be called lazy by your mother or boring by your friends? (Lazy; Boring)
+R0514 [would_you_rather teen savage] Would you rather be called stingy or be the one everyone borrows from? (Called stingy; Human bank)
+R0515 [would_you_rather normal funny] Would you rather have the moon follow you indoors or the sun text the weather? (Moon; Sun)
+R0516 [would_you_rather normal awkward] Would you rather read your childhood diary aloud or watch your school play again? (Read the diary; Watch the play)
+R0517 [would_you_rather adult chaotic] Would you rather arrive from a long flight to a party or to an exam? (Party; Exam)
+R0518 [would_you_rather teen awkward] Would you rather your stomach roar in exams or squeak in assembly? (Roar in exams; Squeak in assembly)
+R0519 [would_you_rather normal funny] Would you rather attend school in a single room with your parents or your children? (With my parents; With my children)
+R0520 [would_you_rather normal funny] Would you rather be in a band with your parents or your teachers? (Parents; Teachers)
+R0521 [would_you_rather teen awkward] Would you rather sell crafts beside your parents or beside your teacher? (Parents; Teacher)
+R0522 [would_you_rather adult awkward] Would you rather jog beside your boss or your old PE teacher? (Boss; PE teacher)
+R0523 [would_you_rather normal funny] Would you rather make homework vanish or make vegetables taste like cake? (Homework; Vegetables)
+R0524 [would_you_rather normal funny] Would you rather do homework on a slate or carry a heavy satchel everywhere? (Homework on a slate; Heavy satchel)
+R0525 [would_you_rather normal mysterious] Would you rather hear the walls of your old school talk or your family's old chair? (School walls; Family chair)
+R0526 [would_you_rather teen wholesome] Would you rather run a repair club or a swap club at school? (Repair club; Swap club)
+R0527 [would_you_rather teen funny] Would you rather wear your shop's costume to school or shout its jingle? (Costume; Jingle)
+R0528 [would_you_rather teen funny] Would you rather sell your creation to strict teachers or picky cousins? (Teachers; Cousins)
+R0529 [would_you_rather normal wholesome] Would you rather relive your very first school day or your very last? (First day; Last day)
+R0530 [would_you_rather teen awkward] Would you rather eat messy food on a school trip or hum through a silent test? (Messy food; Humming in test)
+R0531 [would_you_rather normal savage] Would you rather be scolded by your grandparent's teacher or their father? (Their teacher; Their father)
+R0532 [would_you_rather normal wholesome] Would you rather host the old neighbours for tea or gather your old school friends? (Old neighbours; School friends)
+R0533 [would_you_rather teen awkward] Would you rather be short at the till with friends or with your whole class? (Friends; Whole class)
+R0534 [would_you_rather adult chaotic] Would you rather couples swap holiday itineraries or swap dance teachers? (Itineraries; Dance teachers)
+R0535 [would_you_rather adult chaotic] Would you rather do a surprise dance class now or a surprise hike at dawn? (Dance class; Dawn hike)
+R0536 [would_you_rather normal funny] Would you rather sew your own school bag or share one pencil with your whole bench? (Sew the bag; Share the pencil)
+R0537 [would_you_rather teen funny] Would you rather know every film theme or every advert jingle? (Film themes; Advert jingles)
+R0538 [would_you_rather teen savage] Would you rather be seen as the cheap one or the show-off? (Cheap one; Show-off)
+R0539 [would_you_rather normal awkward] Would you rather sing at the reunion or show your baby pictures on a big wall? (Sing at the reunion; Baby pictures)
+R0540 [would_you_rather normal funny] Would you rather have a gramophone voice or move like an old silent film? (Gramophone voice; Silent film moves)
+R0541 [would_you_rather adult funny] Would you rather your partner narrate every film or every view? (Every film; Every view)
+R0542 [would_you_rather adult spicy] Would you rather your partner tell you they want you or show it silently? (Tell me; Show me)
+R0543 [would_you_rather adult romantic] Would you rather match your partner's sleep hours or their sense of adventure? (Sleep hours; Adventure)
+R0544 [would_you_rather adult wholesome] Would you rather coach your partner to a small win or win big alone? (Coach them; Win alone)
+R0545 [would_you_rather adult savage] Would you rather have a gym buddy who is always late or always boasting about their progress? (Always late; Always bragging)
+R0546 [would_you_rather adult funny] Would you rather your dentist or your gym instructor follow you around for a week? (Dentist; Instructor)
+R0547 [would_you_rather adult funny] Would you rather be great at one silly sport or average at every serious one? (Silly champion; Serious average)
+R0548 [would_you_rather adult funny] Would you rather wash up right away forever or never use a matching set again? (Wash up now; Never match)
+R0549 [would_you_rather normal wholesome] Would you rather win as a team or lose beautifully with a clever idea? (Win together; Lose beautifully)
+R0550 [would_you_rather teen chaotic] Would you rather be boss of a chaotic team or worker under a strict kid? (Chaotic boss; Strict kid boss)
+R0551 [would_you_rather teen chaotic] Would you rather have a chicken as sous chef or a parrot as singing coach? (Chicken chef; Parrot coach)
+R0552 [would_you_rather normal funny] Would you rather have {player_name} as your coach or your loudest fan? (Coach; Loudest fan)
+R0553 [would_you_rather adult reckless] Would you rather let your friends choose your new sport or your new haircut? (New sport; New haircut)
+R0554 [would_you_rather adult funny] Would you rather never iron again or never search for a matching sock again? (No ironing; No sock hunts)
+R0555 [would_you_rather normal savage] Would you rather be picked last for the team or picked first by mistake? (Picked last; By mistake)
+R0556 [would_you_rather adult chaotic] Would you rather be on a team with someone who never passes or never stops shouting? (Never passes; Never quiet)
+R0557 [would_you_rather adult reckless] Would you rather beat your partner at every race or every arm wrestle? (Every race; Every arm wrestle)
+R0558 [would_you_rather adult reckless] Would you rather race the other couple around the world or through ten parties? (Around the world; Ten parties)
+R0559 [would_you_rather adult awkward] Would you rather trip at the start of a race or cry at the finish? (Trip; Cry)
+R0560 [would_you_rather adult reckless] Would you rather race the fittest person here or dance-battle the boldest? (Race; Dance battle)
+R0561 [would_you_rather adult awkward] Would you rather get stuck in a yoga pose or locked in the gym toilet? (Stuck pose; Locked in)
+R0562 [would_you_rather adult romantic] Would you rather grocery shop hand in hand or split the list and race? (Hand in hand; Split and race)
+R0563 [would_you_rather normal chaotic] Would you rather travel on a packed old bus or a very slow bullock cart? (Packed old bus; Slow bullock cart)
+R0564 [would_you_rather adult wholesome] Would you rather the group buys one holiday home or one tour bus? (Holiday home; Tour bus)
+R0565 [would_you_rather teen awkward] Would you rather your headphones leak a lullaby or a cartoon theme on the bus? (Lullaby; Cartoon theme)
+R0566 [would_you_rather adult awkward] Would you rather doze off at the cinema and snort, or drool on the bus? (Cinema snort; Bus drool)
+R0567 [would_you_rather adult awkward] Would you rather snore loudly on a train or wake yourself shouting at work? (Snore on train; Shout at work)
+R0568 [would_you_rather adult romantic] Would you rather learn to dance with your partner or train for a race together? (Dance; Race)
+R0569 [would_you_rather adult romantic] Would you rather kiss in warm summer rain or under falling snow? (Summer rain; Falling snow)
+R0570 [would_you_rather normal chaotic] Would you rather your umbrella flip inside out or your hat sail away? (Umbrella; Hat)
+R0571 [would_you_rather adult wholesome] Would you rather get your childhood snow day back or your childhood nap time? (Snow day; Nap time)
+R0572 [would_you_rather normal funny] Would you rather it rain only on you or snow only in your bedroom? (Rain on me; Bedroom snow)
+R0573 [would_you_rather adult mysterious] Would you rather sit through a storm in candlelight or watch fog swallow the street? (Candlelit storm; Fog)
+R0574 [would_you_rather adult romantic] Would you rather be caught in a warm downpour or snowed in with someone? (Downpour; Snowed in)
+R0575 [would_you_rather normal wholesome] Would you rather have one perfect snow day or a whole week of sunshine? (Snow day; Sunny week)
+R0576 [would_you_rather teen funny] Would you rather sell umbrellas in dry weather or ice pops in winter? (Umbrellas; Ice pops)
+R0577 [would_you_rather adult chaotic] Would you rather hold a flying umbrella in wind or wear sandals in snow? (Flying umbrella; Sandals)
+R0578 [would_you_rather adult funny] Would you rather have rain follow you or your own private heatwave? (Rain cloud; Heatwave)
+R0579 [would_you_rather normal chaotic] Would you rather organise the wedding seating or settle the argument over the music? (Seating plan; Music argument)
+R0580 [would_you_rather adult funny] Would you rather wear a dressing gown to a wedding or a suit to bed? (Gown to wedding; Suit to bed)
+R0581 [would_you_rather normal awkward] Would you rather be caught trying on the wedding veil or Grandpa's old wig? (The wedding veil; Grandpa's wig)
+R0582 [wrong_answers_only teen chaotic] Wrong answers only: how did a perfectly square rock end up on a beach?
+R0583 [wrong_answers_only adult funny] Wrong answers only: what is coffee actually made of?
+R0584 [wrong_answers_only teen savage] Wrong answers only: what is the real reason {player_name} never goes camping?
+R0585 [wrong_answers_only adult awkward] Wrong answers only: excuse yourself from a hike halfway up.
+R0586 [wrong_answers_only teen chaotic] Wrong answers only: what does a self-driving car do on its day off?
+R0587 [wrong_answers_only adult funny] Wrong answers only: what is your bicycle's biggest complaint about you?
+R0588 [wrong_answers_only adult savage] Wrong answers only: give {sibling_name}'s official excuse for skipping chores.
+R0589 [wrong_answers_only adult savage] Wrong answers only: what does {player_name} do during a "deep clean"?
+R0590 [wrong_answers_only adult chaotic] Wrong answers only: what did the vacuum cleaner swallow this week?
+R0591 [wrong_answers_only adult savage] Wrong answers only: what does {player_name}'s laundry pile say about them?
+R0592 [wrong_answers_only adult chaotic] Wrong answers only: rival couples invent the meaning of the laundry label triangle.
+R0593 [wrong_answers_only adult funny] Wrong answers only: couples describe what happens to single socks after laundry.
+R0594 [wrong_answers_only teen awkward] Wrong answers only: explain the food chain to someone's worried grandparent.
+R0595 [wrong_answers_only teen awkward] Wrong answers only: what did the robot say at its first parent evening?
+R0596 [wrong_answers_only teen chaotic] Wrong answers only: what went wrong at the science fair?
+R0597 [wrong_answers_only adult chaotic] Wrong answers only: explain the rules of a board game nobody finishes.
+R0598 [wrong_answers_only adult funny] Wrong answers only: why has the ironing board been standing there since spring?
+R0599 [wrong_answers_only normal funny] Wrong answers only: why did the chess horse learn to move sideways?
+R0600 [wrong_answers_only normal savage] Wrong answers only: explain why {player_name} never wins at cards.
+R0601 [wrong_answers_only normal funny] Wrong answers only: how do you attract butterflies to your garden?
+R0602 [wrong_answers_only normal funny] Wrong answers only: what is the worm doing under all that soil?
+R0603 [wrong_answers_only teen funny] Wrong answers only: how does a plant eat sunlight?
+R0604 [wrong_answers_only adult funny] Wrong answers only: partners explain why the plant looks so sad.
+R0605 [wrong_answers_only normal funny] Wrong answers only: how does a seed know which way is up?
+R0606 [wrong_answers_only normal chaotic] Wrong answers only: how should you water a very shy plant?
+R0607 [wrong_answers_only adult chaotic] Wrong answers only: how does a doctor know you are fine?
+R0608 [wrong_answers_only teen funny] Wrong answers only: what is moss waiting for?
+R0609 [wrong_answers_only adult funny] Wrong answers only: why is the bathroom always taken?
+R0610 [wrong_answers_only adult savage] Wrong answers only: what award would {target_name} win for lifting cushions and finding nothing?
+R0611 [wrong_answers_only adult chaotic] Wrong answers only: how do you catch a spider without leaving the sofa?
+R0612 [wrong_answers_only adult chaotic] Wrong answers only: how do you win a marathon from the sofa?
+R0613 [wrong_answers_only adult funny] Wrong answers only: what is the sofa's real name?
+R0614 [wrong_answers_only adult chaotic] Wrong answers only: each couple advises newlyweds on how to share a bathroom.
+R0615 [wrong_answers_only adult reckless] Wrong answers only: reveal the secret to living to one hundred and ten.
+R0616 [wrong_answers_only adult chaotic] Wrong answers only: give the recipe for a truly heroic breakfast.
+R0617 [wrong_answers_only adult savage] Wrong answers only: each duo says why the other couple's kitchen would fail inspection.
+R0618 [wrong_answers_only adult savage] Wrong answers only: each pair gives the other's secret recipe for rice.
+R0619 [wrong_answers_only teen chaotic] Wrong answers only: what is the recipe for a proper rainbow?
+R0620 [wrong_answers_only adult chaotic] Wrong answers only: couples explain what a smart shopper should buy first.
+R0621 [wrong_answers_only adult funny] Wrong answers only: give the worst slogan for a mattress shop.
+R0622 [wrong_answers_only adult funny] Wrong answers only: both sides describe how your couple decides who drives to the shop.
+R0623 [wrong_answers_only normal funny] Wrong answers only: why is a jack-in-the-box always so startled?
+R0624 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, explain what the fuse box is for.
+R0625 [wrong_answers_only adult funny] Wrong answers only: each couple's reason for being banned from a museum.
+R0626 [wrong_answers_only teen savage] Wrong answers only: what would a future museum say about {player_name}'s bedroom?
+R0627 [wrong_answers_only normal funny] Wrong answers only: name a use for the recorder besides music.
+R0628 [wrong_answers_only normal funny] Wrong answers only: what are birds singing about so early?
+R0629 [wrong_answers_only teen reckless] Wrong answers only: give a tip for dancing with a cactus.
+R0630 [wrong_answers_only normal funny] Wrong answers only: why do people clap at the end of a song?
+R0631 [wrong_answers_only adult savage] Wrong answers only: what is the secret to your partner's dancing?
+R0632 [wrong_answers_only teen funny] Wrong answers only: what are whales singing about?
+R0633 [wrong_answers_only adult awkward] Wrong answers only: what did your partner say during your first slow dance?
+R0634 [wrong_answers_only teen awkward] Wrong answers only: what are your neighbours in the space colony complaining about?
+R0635 [wrong_answers_only adult awkward] Wrong answers only: what do you tell the neighbours who heard your workout?
+R0636 [wrong_answers_only teen awkward] Wrong answers only: what should you say after accidentally stepping on a moon rock?
+R0637 [wrong_answers_only adult reckless] Wrong answers only: advise a friend who wants to cut their own fringe at midnight.
+R0638 [wrong_answers_only adult funny] Wrong answers only: how do you pack light for one night away?
+R0639 [wrong_answers_only adult awkward] Wrong answers only: how do you greet someone while stuck in a sleeping bag?
+R0640 [wrong_answers_only teen funny] Wrong answers only: why do bats sleep upside down?
+R0641 [wrong_answers_only adult reckless] Wrong answers only: convince a sleeping person that they promised you breakfast.
+R0642 [wrong_answers_only teen funny] Wrong answers only: where do camels keep their humps at night?
+R0643 [wrong_answers_only normal chaotic] Wrong answers only: how does the moon change its shape?
+R0644 [wrong_answers_only adult spicy] Wrong answers only: what should you never say during a cosy night in?
+R0645 [wrong_answers_only adult funny] Wrong answers only: each pair says why your partner sleeps diagonally.
+R0646 [wrong_answers_only teen funny] Wrong answers only: how do fish know when to sleep?
+R0647 [wrong_answers_only normal funny] Wrong answers only: what do garden gnomes get up to at night?
+R0648 [wrong_answers_only adult funny] Wrong answers only: what happens to snacks at midnight?
+R0649 [wrong_answers_only normal funny] Wrong answers only: what is an owl really thinking at midnight?
+R0650 [wrong_answers_only teen awkward] Wrong answers only: what was the first word ever said on the Moon?
+R0651 [wrong_answers_only teen funny] Wrong answers only: what do mushrooms do at night?
+R0652 [wrong_answers_only adult spicy] Wrong answers only: why did nobody get any sleep last night?
+R0653 [wrong_answers_only teen funny] Wrong answers only: where does the sun go at night?
+R0654 [wrong_answers_only teen reckless] Wrong answers only: what is your pitch for moving the Moon closer?
+R0655 [wrong_answers_only adult funny] Wrong answers only: invent a new sleeping position and name it.
+R0656 [wrong_answers_only adult savage] Wrong answers only: describe {player_name}'s ideal Friday night.
+R0657 [wrong_answers_only adult funny] Wrong answers only: how did the couple on your right meet abroad?
+R0658 [wrong_answers_only teen reckless] Wrong answers only: how would you take charge of a beehive meeting?
+R0659 [wrong_answers_only adult awkward] Wrong answers only: how do you greet your boss at brunch in pyjamas?
+R0660 [wrong_answers_only teen funny] Wrong answers only: what is the job of a woodpecker's boss?
+R0661 [wrong_answers_only adult reckless] Wrong answers only: how would you tell your boss you are still in bed?
+R0662 [wrong_answers_only adult chaotic] Wrong answers only: each couple names the best thing to hang above the bed.
+R0663 [wrong_answers_only teen reckless] Wrong answers only: accept a huge award for washing one plate.
+R0664 [wrong_answers_only adult awkward] Wrong answers only: how do you explain spooning your friend by accident?
+R0665 [wrong_answers_only normal funny] Wrong answers only: what are clouds made of, according to experts?
+R0666 [wrong_answers_only normal funny] Wrong answers only: why do accordions breathe like that?
+R0667 [wrong_answers_only adult savage] Wrong answers only: give {player_name} a title for their achievements in napping.
+R0668 [wrong_answers_only adult funny] Wrong answers only: complete the advert for extra-lazy slippers.
+R0669 [wrong_answers_only teen reckless] Wrong answers only: give your top advice for surviving in the Arctic.
+R0670 [wrong_answers_only adult funny] Wrong answers only: give the worst possible advice for a sore throat.
+R0671 [wrong_answers_only teen funny] Wrong answers only: what did the fossil do when it was alive?
+R0672 [wrong_answers_only adult awkward] Wrong answers only: how do you hide from visitors who have already seen you?
+R0673 [wrong_answers_only adult savage] Wrong answers only: why does {player_name} always forget a coat?
+R0674 [wrong_answers_only teen funny] Wrong answers only: why does your echo always copy you?
+R0675 [wrong_answers_only adult savage] Wrong answers only: explain why {player_name} always needs a nap.
+R0676 [wrong_answers_only teen funny] Wrong answers only: how do anglerfish pay for their lamp?
+R0677 [wrong_answers_only teen awkward] Wrong answers only: why is the old globe in the corner angry?
+R0678 [wrong_answers_only teen savage] Wrong answers only: what would an animal expert say after watching {player_name} eat?
+R0679 [wrong_answers_only teen savage] Wrong answers only: what animal would {player_name} be reincarnated as, and why?
+R0680 [wrong_answers_only teen funny] Wrong answers only: what is hiding under Antarctica?
+R0681 [wrong_answers_only teen chaotic] Wrong answers only: why did the continents drift apart?
+R0682 [wrong_answers_only adult funny] Wrong answers only: every pair names the purpose of the extra flat-pack screws.
+R0683 [wrong_answers_only adult awkward] Wrong answers only: how do you apologise for shrinking a beloved jumper?
+R0684 [wrong_answers_only teen awkward] Wrong answers only: what would you say on behalf of humans at a galactic apology?
+R0685 [wrong_answers_only adult funny] Wrong answers only: what makes fog appear?
+R0686 [wrong_answers_only teen funny] Wrong answers only: what do astronauts argue about most?
+R0687 [wrong_answers_only adult savage] Wrong answers only: every couple explains how to win an argument about the fan.
+R0688 [wrong_answers_only teen reckless] Wrong answers only: how can you win an argument with a parrot?
+R0689 [wrong_answers_only normal funny] Wrong answers only: why did the sculptor leave the arms off?
+R0690 [wrong_answers_only adult funny] Wrong answers only: what should a morning person be arrested for? Make up the charge.
+R0691 [wrong_answers_only adult reckless] Wrong answers only: what will you two get arrested-proof excited about next?
+R0692 [wrong_answers_only adult funny] Wrong answers only: what should a candle never be asked to smell like?
+R0693 [wrong_answers_only adult savage] Wrong answers only: what is {player_name}'s medical condition when asked to help?
+R0694 [wrong_answers_only teen chaotic] Wrong answers only: what do you shout when a tornado asks for directions?
+R0695 [wrong_answers_only teen funny] Wrong answers only: what do sheep count to fall asleep?
+R0696 [wrong_answers_only adult savage] Wrong answers only: what is {player_name} dreaming about when they smile asleep?
+R0697 [wrong_answers_only adult chaotic] Wrong answers only: give a tip for falling asleep in under a minute.
+R0698 [wrong_answers_only normal chaotic] Wrong answers only: give instructions for assembling a wardrobe with no patience.
+R0699 [wrong_answers_only adult chaotic] Wrong answers only: how do you assemble a wardrobe in five steps?
+R0700 [wrong_answers_only teen awkward] Wrong answers only: what did the astronaut forget at home?
+R0701 [wrong_answers_only normal funny] Wrong answers only: what do astronauts do when their nose itches?
+R0702 [wrong_answers_only adult funny] Wrong answers only: couples, how will you stay attractive at one hundred?
+R0703 [wrong_answers_only adult spicy] Wrong answers only: what makes your partner so dangerously attractive?
+R0704 [wrong_answers_only normal funny] Wrong answers only: why do leaves change colour in autumn?
+R0705 [wrong_answers_only adult funny] Wrong answers only: how should you greet the first leaf of autumn?
+R0706 [wrong_answers_only adult spicy] Wrong answers only: why did someone need a very long back massage?
+R0707 [wrong_answers_only teen chaotic] Wrong answers only: how does a submarine get back to the top?
+R0708 [wrong_answers_only adult awkward] Wrong answers only: explain why you wore your top backwards all day.
+R0709 [wrong_answers_only teen chaotic] Wrong answers only: what will the robots ban first?
+R0710 [wrong_answers_only teen chaotic] Wrong answers only: what caused the Big Bang?
+R0711 [wrong_answers_only normal funny] Wrong answers only: why is a bat so keen on hanging upside down?
+R0712 [wrong_answers_only adult awkward] Wrong answers only: explain to your date why the bath is full of washing.
+R0713 [wrong_answers_only teen reckless] Wrong answers only: how should you respond when a bear waves?
+R0714 [wrong_answers_only normal funny] Wrong answers only: how do you become a world champion at marbles?
+R0715 [wrong_answers_only adult funny] Wrong answers only: how does someone become a professional house guest?
+R0716 [wrong_answers_only adult savage] Wrong answers only: what would {player_name}'s bed charge for overtime?
+R0717 [wrong_answers_only adult spicy] Wrong answers only: what does "come to bed" actually mean?
+R0718 [wrong_answers_only adult funny] Wrong answers only: what is the correct way to make a bed?
+R0719 [wrong_answers_only adult funny] Wrong answers only: why is there a sandwich in your bed?
+R0720 [wrong_answers_only adult chaotic] Wrong answers only: how do you stop a partner stealing your side of the bed?
+R0721 [wrong_answers_only teen savage] Wrong answers only: how would {sibling_name} behave in zero gravity?
+R0722 [wrong_answers_only adult savage] Wrong answers only: how does {player_name} behave with a tiny splinter?
+R0723 [wrong_answers_only adult funny] Wrong answers only: what is the health benefit of lying face down?
+R0724 [wrong_answers_only adult awkward] Wrong answers only: what should you shout when you wake up beside a surprise?
+R0725 [wrong_answers_only adult spicy] Wrong answers only: what is the best cure for a lovesick partner?
+R0726 [wrong_answers_only teen reckless] Wrong answers only: what is the best thing to feed a volcano?
+R0727 [wrong_answers_only normal funny] Wrong answers only: what's the best way to hang a painting?
+R0728 [wrong_answers_only teen chaotic] Wrong answers only: what is the best use for a time machine on a Tuesday?
+R0729 [wrong_answers_only teen funny] Wrong answers only: which planet smells the best, and of what?
+R0730 [wrong_answers_only adult funny] Wrong answers only: what is the best use for a treadmill?
+R0731 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_1}, why is your couple better at holidays?
+R0732 [wrong_answers_only normal funny] Wrong answers only: how do caterpillars prepare for their big transformation?
+R0733 [wrong_answers_only normal funny] Wrong answers only: what is a scarecrow's biggest workplace complaint?
+R0734 [wrong_answers_only adult awkward] Wrong answers only: what do you yell after falling off the exercise bike?
+R0735 [wrong_answers_only adult funny] Wrong answers only: each couple explains why the bin is never emptied.
+R0736 [wrong_answers_only adult savage] Wrong answers only: why does {target_name} never empty the bin?
+R0737 [wrong_answers_only normal funny] Wrong answers only: what's inside a bird's nest that nobody expects?
+R0738 [wrong_answers_only teen funny] Wrong answers only: why can't kiwi birds fly?
+R0739 [wrong_answers_only adult chaotic] Wrong answers only: what is the emergency plan when the biscuits run out?
+R0740 [wrong_answers_only adult funny] Wrong answers only: translate "I have a bit of a headache."
+R0741 [wrong_answers_only teen chaotic] Wrong answers only: what is inside a black hole?
+R0742 [wrong_answers_only adult chaotic] Wrong answers only: sell us a blanket with completely impossible features.
+R0743 [wrong_answers_only adult funny] Wrong answers only: what is the kettle saying while it boils?
+R0744 [wrong_answers_only normal funny] Wrong answers only: what does a woodpecker do when it gets bored?
+R0745 [wrong_answers_only normal funny] Wrong answers only: why do spiders bother with such fancy webs?
+R0746 [wrong_answers_only adult funny] Wrong answers only: what did the hot water bottle witness?
+R0747 [wrong_answers_only teen savage] Wrong answers only: what would {player_name} name a brand new planet?
+R0748 [wrong_answers_only teen awkward] Wrong answers only: how do you break up a fight between two clouds?
+R0749 [wrong_answers_only adult spicy] Wrong answers only: how do you stay warm when the heating breaks?
+R0750 [wrong_answers_only normal funny] Wrong answers only: how do bricks feel about being built into houses?
+R0751 [wrong_answers_only teen awkward] Wrong answers only: why did the scientist bring a spoon to the lab?
+R0752 [wrong_answers_only adult funny] Wrong answers only: give a tragic speech for a mug that broke.
+R0753 [wrong_answers_only normal funny] Wrong answers only: how do you make bubbles stay forever?
+R0754 [wrong_answers_only normal chaotic] Wrong answers only: what's the first rule of building a treehouse?
+R0755 [wrong_answers_only normal funny] Wrong answers only: how did the bumblebee get its stripes?
+R0756 [wrong_answers_only normal chaotic] Wrong answers only: how do you calm down an overexcited tambourine?
+R0757 [wrong_answers_only adult savage] Wrong answers only: why did {player_name} really cancel on Saturday?
+R0758 [wrong_answers_only teen chaotic] Wrong answers only: what was in the very first time capsule?
+R0759 [wrong_answers_only adult savage] Wrong answers only: each couple describes the other's houseplant care method.
+R0760 [wrong_answers_only normal funny] Wrong answers only: why do people carve faces into pumpkins?
+R0761 [wrong_answers_only teen funny] Wrong answers only: what is the hardest part of being a caterpillar?
+R0762 [wrong_answers_only adult chaotic] Wrong answers only: what really causes thunder?
+R0763 [wrong_answers_only teen funny] Wrong answers only: what causes the tides?
+R0764 [wrong_answers_only teen funny] Wrong answers only: what are chameleons hiding from?
+R0765 [wrong_answers_only adult chaotic] Wrong answers only: how would you spend an extra hour when clocks change?
+R0766 [wrong_answers_only adult spicy] Wrong answers only: each couple reveals what first sparked the chemistry.
+R0767 [wrong_answers_only normal funny] Wrong answers only: why can't chickens fly very far?
+R0768 [wrong_answers_only normal funny] Wrong answers only: how was the first joke about a chicken received?
+R0769 [wrong_answers_only normal funny] Wrong answers only: how is chocolate coin magic performed?
+R0770 [wrong_answers_only adult funny] Wrong answers only: each couple explains why they chose their honeymoon spot.
+R0771 [wrong_answers_only teen chaotic] Wrong answers only: how is a snowflake's pattern chosen?
+R0772 [wrong_answers_only adult chaotic] Wrong answers only: how do you settle where to eat in a new city?
+R0773 [wrong_answers_only normal funny] Wrong answers only: what's the secret ingredient in modelling clay?
+R0774 [wrong_answers_only adult funny] Wrong answers only: what is hiding in the shed you promised to clear?
+R0775 [wrong_answers_only teen funny] Wrong answers only: what are clouds actually made of?
+R0776 [wrong_answers_only adult funny] Wrong answers only: how do clouds decide when to ruin plans?
+R0777 [wrong_answers_only normal funny] Wrong answers only: why do crossword writers use such odd clues?
+R0778 [wrong_answers_only normal funny] Wrong answers only: how do trees survive winter with no coats?
+R0779 [wrong_answers_only adult funny] Wrong answers only: what cures a cold in exactly four seconds?
+R0780 [wrong_answers_only normal funny] Wrong answers only: how do you mix the colour of jealousy?
+R0781 [wrong_answers_only normal funny] Wrong answers only: how did someone come up with the yo-yo?
+R0782 [wrong_answers_only normal funny] Wrong answers only: why do conkers come in such spiky packaging?
+R0783 [wrong_answers_only normal funny] Wrong answers only: where does the wind come from?
+R0784 [wrong_answers_only teen savage] Wrong answers only: what would a comet say about our planet?
+R0785 [wrong_answers_only teen awkward] Wrong answers only: how would you comfort an embarrassed skunk?
+R0786 [wrong_answers_only normal chaotic] Wrong answers only: commentate the final seconds of a paper plane contest.
+R0787 [wrong_answers_only adult chaotic] Wrong answers only: commentate on two people fighting over the last cushion.
+R0788 [wrong_answers_only teen chaotic] Wrong answers only: how does a compass know where north is?
+R0789 [wrong_answers_only teen funny] Wrong answers only: what did the first robot complain about?
+R0790 [wrong_answers_only adult awkward] Wrong answers only: explain why your trainers are still completely spotless.
+R0791 [wrong_answers_only normal funny] Wrong answers only: how does a compost heap spend its day?
+R0792 [wrong_answers_only normal funny] Wrong answers only: what does a conductor's stick actually do?
+R0793 [wrong_answers_only adult chaotic] Wrong answers only: deliver tomorrow's forecast with total confidence and no facts.
+R0794 [wrong_answers_only teen savage] Wrong answers only: review {target_name}'s plan to conquer Jupiter.
+R0795 [wrong_answers_only adult savage] Wrong answers only: what would {partner_name} say {player_name} contributes to mornings?
+R0796 [wrong_answers_only adult chaotic] Wrong answers only: every pair describes the correct way to load a dishwasher.
+R0797 [wrong_answers_only adult funny] Wrong answers only: what is the fitness watch secretly counting?
+R0798 [wrong_answers_only teen savage] Wrong answers only: give the headline when {player_name} discovers a new country.
+R0799 [wrong_answers_only adult funny] Wrong answers only: explain the other couple's secret honeymoon technique.
+R0800 [wrong_answers_only adult funny] Wrong answers only: couples say what "I'm nearly ready" means in your home.
+R0801 [wrong_answers_only teen chaotic] Wrong answers only: how does the internet of the future reach a hermit crab?
+R0802 [wrong_answers_only normal chaotic] Wrong answers only: what made the dinosaurs stop doing crafts?
+R0803 [wrong_answers_only adult funny] Wrong answers only: name your new exercise craze and teach one move.
+R0804 [wrong_answers_only teen reckless] Wrong answers only: how do you cross a swamp without getting wet?
+R0805 [wrong_answers_only normal funny] Wrong answers only: why do violins have such a curvy shape?
+R0806 [wrong_answers_only adult funny] Wrong answers only: where does the time go on a day off?
+R0807 [wrong_answers_only teen funny] Wrong answers only: what do lighthouse keepers do on sunny days?
+R0808 [wrong_answers_only adult funny] Wrong answers only: what does "rest day" mean?
+R0809 [wrong_answers_only adult funny] Wrong answers only: give a survival tip for one mildly warm day.
+R0810 [wrong_answers_only teen awkward] Wrong answers only: what do snails think about all day?
+R0811 [wrong_answers_only normal funny] Wrong answers only: where do stars go during the day?
+R0812 [wrong_answers_only normal funny] Wrong answers only: what's the real reason for daylight saving time?
+R0813 [wrong_answers_only normal funny] Wrong answers only: why does every maze have so many dead ends?
+R0814 [wrong_answers_only normal funny] Wrong answers only: how do snails decide where to go on holiday?
+R0815 [wrong_answers_only teen reckless] Wrong answers only: how can a mouse defeat an elephant?
+R0816 [wrong_answers_only teen savage] Wrong answers only: what did the dinosaurs do to deserve that?
+R0817 [wrong_answers_only normal funny] Wrong answers only: what did Mars do to deserve being so red?
+R0818 [wrong_answers_only normal funny] Wrong answers only: what are squirrels writing in their diaries?
+R0819 [wrong_answers_only teen savage] Wrong answers only: what did {player_name} do to make the dinosaurs leave?
+R0820 [wrong_answers_only teen savage] Wrong answers only: what did {target_name} discover on their great expedition?
+R0821 [wrong_answers_only normal funny] Wrong answers only: how did someone discover you could whistle?
+R0822 [wrong_answers_only adult chaotic] Wrong answers only: how should you load a dishwasher?
+R0823 [wrong_answers_only teen funny] Wrong answers only: what is the dodo's secret hiding place?
+R0824 [wrong_answers_only adult spicy] Wrong answers only: what are those two really doing on the yoga mat?
+R0825 [wrong_answers_only teen savage] Wrong answers only: how did {target_name} get lost in a room with one door?
+R0826 [wrong_answers_only normal funny] Wrong answers only: what's the trick to drawing hands well?
+R0827 [wrong_answers_only teen chaotic] Wrong answers only: how did the first map get drawn?
+R0828 [wrong_answers_only teen funny] Wrong answers only: what is a koala dreaming about?
+R0829 [wrong_answers_only adult savage] Wrong answers only: why is {sibling_name} still not dressed?
+R0830 [wrong_answers_only normal funny] Wrong answers only: what's the meaning of this squiggle I just drew?
+R0831 [wrong_answers_only adult funny] Wrong answers only: why should everybody drink more water?
+R0832 [wrong_answers_only normal funny] Wrong answers only: why do drummers have two sticks?
+R0833 [wrong_answers_only normal funny] Wrong answers only: how do ducks stay dry, professionally speaking?
+R0834 [wrong_answers_only adult chaotic] Wrong answers only: what happens to socks that vanish inside the duvet?
+R0835 [wrong_answers_only teen chaotic] Wrong answers only: what happens if everyone on Earth jumps at once?
+R0836 [wrong_answers_only teen chaotic] Wrong answers only: what is in the official emergency kit for a meteor?
+R0837 [wrong_answers_only normal funny] Wrong answers only: how did a hedgehog end up so prickly?
+R0838 [wrong_answers_only teen funny] Wrong answers only: what is the equator for?
+R0839 [wrong_answers_only normal funny] Wrong answers only: what do penguins do with their evenings off?
+R0840 [wrong_answers_only adult chaotic] Wrong answers only: what will everyone's partner be like at a hundred?
+R0841 [wrong_answers_only adult savage] Wrong answers only: explain {player_name}'s sunburn to their family.
+R0842 [wrong_answers_only teen chaotic] Wrong answers only: explain how to grow a mountain at home.
+R0843 [wrong_answers_only adult spicy] Wrong answers only: explain why only one side of the mattress is ever tidy.
+R0844 [wrong_answers_only normal funny] Wrong answers only: explain the offside rule of thumb wrestling.
+R0845 [wrong_answers_only normal chaotic] Wrong answers only: explain how a piano works to a visitor.
+R0846 [wrong_answers_only adult chaotic] Wrong answers only: what really happens during a face mask?
+R0847 [wrong_answers_only adult reckless] Wrong answers only: what would you say to skip your partner's family walk?
+R0848 [wrong_answers_only teen savage] Wrong answers only: what survival skill is {player_name} secretly famous for?
+R0849 [wrong_answers_only normal savage] Wrong answers only: give {player_name} some feedback on their latest masterpiece.
+R0850 [wrong_answers_only teen awkward] Wrong answers only: how do hippos feel about their morning routine?
+R0851 [wrong_answers_only normal funny] Wrong answers only: why do flamingos stand on one leg?
+R0852 [wrong_answers_only teen funny] Wrong answers only: why do flies keep hitting the window?
+R0853 [wrong_answers_only teen chaotic] Wrong answers only: why does ice float?
+R0854 [wrong_answers_only teen funny] Wrong answers only: why do geese fly in a V?
+R0855 [wrong_answers_only normal chaotic] Wrong answers only: instruct us on flying a homemade rocket.
+R0856 [wrong_answers_only teen chaotic] Wrong answers only: give a safety rule for flying a hoverboard.
+R0857 [wrong_answers_only teen funny] Wrong answers only: why is fog so shy?
+R0858 [wrong_answers_only normal chaotic] Wrong answers only: name the steps for folding a paper swan.
+R0859 [wrong_answers_only normal funny] Wrong answers only: what is a mushroom's job in the forest?
+R0860 [wrong_answers_only normal funny] Wrong answers only: how should you greet a toad formally?
+R0861 [wrong_answers_only adult funny] Wrong answers only: why is the remote in the freezer?
+R0862 [wrong_answers_only teen funny] Wrong answers only: why do frogs say ribbit?
+R0863 [wrong_answers_only teen awkward] Wrong answers only: what does a scarecrow do for fun?
+R0864 [wrong_answers_only teen reckless] Wrong answers only: plan the perfect holiday inside a geyser.
+R0865 [wrong_answers_only teen awkward] Wrong answers only: how do you politely refuse an invitation from a giant squid?
+R0866 [wrong_answers_only teen funny] Wrong answers only: how do you stop a glacier that is in a hurry?
+R0867 [wrong_answers_only normal funny] Wrong answers only: how does glue know when to stick?
+R0868 [wrong_answers_only teen funny] Wrong answers only: what is a puddle's life goal?
+R0869 [wrong_answers_only normal funny] Wrong answers only: what goes into a really good snowman?
+R0870 [wrong_answers_only normal funny] Wrong answers only: why were stilts ever a good idea?
+R0871 [wrong_answers_only adult savage] Wrong answers only: why is the couple opposite you so good looking?
+R0872 [wrong_answers_only teen funny] Wrong answers only: how do trees gossip with each other?
+R0873 [wrong_answers_only adult reckless] Wrong answers only: how will your couple spend the grandchildren's inheritance?
+R0874 [wrong_answers_only normal awkward] Wrong answers only: say something helpful about grandpa's homemade wooden stool.
+R0875 [wrong_answers_only teen awkward] Wrong answers only: how do you greet royalty from Mars?
+R0876 [wrong_answers_only teen funny] Wrong answers only: what did the pinecone want to be when it grew up?
+R0877 [wrong_answers_only normal chaotic] Wrong answers only: how would you tune a guitar in a hurry?
+R0878 [wrong_answers_only adult funny] Wrong answers only: where do all the hair ties go?
+R0879 [wrong_answers_only adult savage] Wrong answers only: why did your partner pursue you so hard?
+R0880 [wrong_answers_only adult funny] Wrong answers only: what is the worst thing to hear from a swimming instructor?
+R0881 [wrong_answers_only adult chaotic] Wrong answers only: how does one prepare for a heatwave?
+R0882 [wrong_answers_only teen funny] Wrong answers only: how do hedgehogs give each other hugs?
+R0883 [wrong_answers_only adult reckless] Wrong answers only: how do you get out of helping someone move?
+R0884 [wrong_answers_only normal funny] Wrong answers only: what is a kaleidoscope hiding from us?
+R0885 [wrong_answers_only adult spicy] Wrong answers only: what is the hidden meaning of lending someone your slippers?
+R0886 [wrong_answers_only adult savage] Wrong answers only: what hidden talent does {player_name} practise during work naps?
+R0887 [wrong_answers_only normal funny] Wrong answers only: how do you win at hide and seek?
+R0888 [wrong_answers_only normal chaotic] Wrong answers only: what is the proper way to hold a triangle?
+R0889 [wrong_answers_only normal chaotic] Wrong answers only: teach us the rules of indoor hopscotch.
+R0890 [wrong_answers_only teen funny] Wrong answers only: what is a narwhal's horn for?
+R0891 [wrong_answers_only adult savage] Wrong answers only: each pair reviews the other's ironing as a hotel inspector.
+R0892 [wrong_answers_only adult savage] Wrong answers only: which skill would {player_name} list under "housework"?
+R0893 [wrong_answers_only teen chaotic] Wrong answers only: how would you stop a hurricane?
+R0894 [wrong_answers_only normal funny] Wrong answers only: what is a shooting star really in a hurry for?
+R0895 [wrong_answers_only normal funny] Wrong answers only: why did the inventor of the wheel look nervous?
+R0896 [wrong_answers_only normal funny] Wrong answers only: what makes a peacock think it's so special?
+R0897 [wrong_answers_only teen savage] Wrong answers only: which job would nature give {player_name} and why?
+R0898 [wrong_answers_only teen reckless] Wrong answers only: what should you never pack for a jungle trip?
+R0899 [wrong_answers_only teen funny] Wrong answers only: why do kangaroos need pockets?
+R0900 [wrong_answers_only normal funny] Wrong answers only: where does the magician keep the rabbit overnight?
+R0901 [wrong_answers_only teen funny] Wrong answers only: what is Saturn keeping its rings for?
+R0902 [wrong_answers_only normal funny] Wrong answers only: how does a kite stay up there?
+R0903 [wrong_answers_only normal funny] Wrong answers only: how did knitting get started?
+R0904 [wrong_answers_only teen funny] Wrong answers only: how does a shadow know when to leave?
+R0905 [wrong_answers_only normal funny] Wrong answers only: how do sunflowers know where to look?
+R0906 [wrong_answers_only normal funny] Wrong answers only: how does the orchestra know when to stop?
+R0907 [wrong_answers_only normal funny] Wrong answers only: why do ladybirds need so many spots?
+R0908 [wrong_answers_only normal funny] Wrong answers only: what does a moth want with that lamp?
+R0909 [wrong_answers_only teen funny] Wrong answers only: what does a sloth do when it is late?
+R0910 [wrong_answers_only adult awkward] Wrong answers only: what does your partner do when you want to leave?
+R0911 [wrong_answers_only adult awkward] Wrong answers only: what do you say after snoring through someone's life story?
+R0912 [wrong_answers_only teen reckless] Wrong answers only: what is the quickest way to tame lightning?
+R0913 [wrong_answers_only normal funny] Wrong answers only: what was the Mona Lisa smiling about?
+R0914 [wrong_answers_only normal funny] Wrong answers only: what's an ostrich looking for down there?
+R0915 [wrong_answers_only adult savage] Wrong answers only: why does {player_name} look so tired today?
+R0916 [wrong_answers_only normal funny] Wrong answers only: how do magicians really read your mind?
+R0917 [wrong_answers_only teen funny] Wrong answers only: how do magnets actually work?
+R0918 [wrong_answers_only teen reckless] Wrong answers only: how would you teach a shark table manners?
+R0919 [wrong_answers_only adult savage] Wrong answers only: what does {player_name} see in the morning mirror?
+R0920 [wrong_answers_only adult spicy] Wrong answers only: why did the couple miss the whole weekend?
+R0921 [wrong_answers_only teen awkward] Wrong answers only: what should a robot say when it has made a mistake?
+R0922 [wrong_answers_only teen funny] Wrong answers only: how would a pirate use a modern sat nav?
+R0923 [wrong_answers_only teen funny] Wrong answers only: what is the purpose of a mosquito?
+R0924 [wrong_answers_only adult savage] Wrong answers only: how did {player_name} get those muscles?
+R0925 [wrong_answers_only adult spicy] Wrong answers only: why is the spare room suddenly not needed?
+R0926 [wrong_answers_only adult funny] Wrong answers only: what is the pillow thinking right now?
+R0927 [wrong_answers_only normal funny] Wrong answers only: what's the official purpose of a weathervane?
+R0928 [wrong_answers_only teen funny] Wrong answers only: what are pearls before oysters finish them?
+R0929 [wrong_answers_only normal funny] Wrong answers only: what did the first ever parrot say?
+R0930 [wrong_answers_only teen savage] Wrong answers only: what did the tree say when {player_name} walked past?
+R0931 [wrong_answers_only teen funny] Wrong answers only: what is the real purpose of a peacock's tail?
+R0932 [wrong_answers_only adult funny] Wrong answers only: why do people actually go running?
+R0933 [wrong_answers_only normal funny] Wrong answers only: why do seagulls stare at people like that?
+R0934 [wrong_answers_only adult funny] Wrong answers only: what is the snowman planning?
+R0935 [wrong_answers_only normal funny] Wrong answers only: how do you play the spoons properly?
+R0936 [wrong_answers_only teen funny] Wrong answers only: what makes popcorn pop?
+R0937 [wrong_answers_only teen savage] Wrong answers only: why would {player_name} be rejected by a space programme?
+R0938 [wrong_answers_only adult funny] Wrong answers only: give the worst reason to get up on a Sunday.
+R0939 [wrong_answers_only teen funny] Wrong answers only: how do seahorses ride each other to work?
+R0940 [wrong_answers_only adult savage] Wrong answers only: {couple_2_player_1}, what will the rivals name their yacht?
+R0941 [wrong_answers_only normal funny] Wrong answers only: why did the robot take up watercolours?
+R0942 [wrong_answers_only normal funny] Wrong answers only: what is the sun's skincare routine?
+R0943 [wrong_answers_only teen funny] Wrong answers only: why is the sea so salty?
+R0944 [wrong_answers_only adult funny] Wrong answers only: why do slippers wander off separately?
+R0945 [wrong_answers_only teen funny] Wrong answers only: why do stars twinkle?
+R0946 [wrong_answers_only adult funny] Wrong answers only: how do you wake someone without starting a war?
+R0947 [wrong_answers_only teen funny] Wrong answers only: why do zebras have stripes?
+R0948 [wrong_answers_only normal funny] Wrong answers only: what's the wizard's wand stuffed with?
+R0949 [wrong_answers_only normal funny] Wrong answers only: what's a telescope actually for?
+R0950 [wrong_answers_only teen funny] Wrong answers only: what does thunder actually want?
+R0951 [wrong_answers_only normal funny] Wrong answers only: what does a tortoise do with all that time?
+R0952 [wrong_answers_only adult funny] Wrong answers only: what are weekends for?
+R0953 [wrong_answers_only normal awkward] Wrong answers only: thank someone for a very strange handmade hat.
+R0954 [wrong_answers_only adult awkward] Wrong answers only: what were you thinking during your first kiss?
+R0955 [wrong_answers_only normal funny] Wrong answers only: how were crayons first invented?
+R0956 [wrong_answers_only normal funny] Wrong answers only: what did the person who invented the zip want?
+R0957 [wrong_answers_only teen funny] Wrong answers only: how do you fold a treasure map back up?
+R0958 [wrong_answers_only teen chaotic] Wrong answers only: describe how to build a bridge to the Sun.
+R0959 [wrong_answers_only adult chaotic] Wrong answers only: couples battle to name the best ingredient for breakfast in bed.
+R0960 [wrong_answers_only normal funny] Wrong answers only: how do bees vote for their queen?
+R0961 [wrong_answers_only adult chaotic] Wrong answers only: couples compete to describe how a dishwasher thinks; best nonsense wins.
+R0962 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_2} and {couple_2_player_2} explain their partner's decorating taste; fiercest wins.
+R0963 [wrong_answers_only adult chaotic] Wrong answers only: announce your extremely productive Sunday.
+R0964 [wrong_answers_only adult spicy] Wrong answers only: announce your house rules for overnight visitors you fancy.
+R0965 [wrong_answers_only teen chaotic] Wrong answers only: invent the reason behind earthquakes.
+R0966 [wrong_answers_only adult funny] Wrong answers only: pitch an invention for people too tired to chew.
+R0967 [wrong_answers_only adult funny] Wrong answers only: invent a public holiday for extremely tired people.
+R0968 [wrong_answers_only adult chaotic] Wrong answers only: demonstrate an exercise that achieves absolutely nothing.
+R0969 [wrong_answers_only adult chaotic] Wrong answers only: demonstrate how to enter a freezing bed.
+R0970 [wrong_answers_only adult spicy] Wrong answers only: whisper the worst thing to say on waking beside your crush.
+R0971 [wrong_answers_only normal funny] Wrong answers only: what do dandelions whisper to each other?
+R0972 [wrong_answers_only adult chaotic] Wrong answers only: describe the ancient ritual of the snooze button.
+R0973 [wrong_answers_only adult spicy] Wrong answers only: tell us the real purpose of a king-sized bed.
+R0974 [wrong_answers_only teen reckless] Wrong answers only: tell us how to safely befriend a crocodile.
+R0975 [wrong_answers_only adult funny] Wrong answers only: all pairs tell guests where the spare blankets are.
+R0976 [wrong_answers_only teen funny] Wrong answers only: what is the wind chime trying to tell us?
+R0977 [wrong_answers_only adult chaotic] Wrong answers only: couples, describe your plan if stranded in a desert.
+R0978 [wrong_answers_only adult funny] Wrong answers only: couples describe the meaning of "I'll fix it this weekend".
+R0979 [wrong_answers_only teen savage] Wrong answers only: describe {target_name}'s natural habitat.
+R0980 [wrong_answers_only adult savage] Wrong answers only: describe {player_name}'s swimming style to a lifeguard.
+R0981 [wrong_answers_only adult reckless] Wrong answers only: how would you tell a guest their visit expired yesterday?
+R0982 [wrong_answers_only adult reckless] Wrong answers only: how should you tell your gran her soup needs help?
+R0983 [wrong_answers_only normal funny] Wrong answers only: what do tree rings actually tell you?
+R0984 [wrong_answers_only adult funny] Wrong answers only: what is the sunrise trying to tell you?
+R0985 [wrong_answers_only teen funny] Wrong answers only: how do trees count their birthdays?
+R0986 [wrong_answers_only normal funny] Wrong answers only: how do you know a cake sculpture is finished?
+R0987 [wrong_answers_only adult awkward] Wrong answers only: what do you say when your sneeze lands on the cake?
+R0988 [wrong_answers_only normal funny] Wrong answers only: why do cats knock down block towers?
+R0989 [wrong_answers_only normal funny] Wrong answers only: how do you care for a pet rock?
+R0990 [wrong_answers_only teen awkward] Wrong answers only: why do dogs spin before lying down?
+R0991 [wrong_answers_only adult funny] Wrong answers only: what does your cat think of your lie-ins?
+R0992 [wrong_answers_only adult funny] Wrong answers only: both pairs give reasons the dog sleeps on the bed; sillier side wins.
+R0993 [wrong_answers_only adult spicy] Wrong answers only: give a chat-up line for someone on the next treadmill.
+R0994 [wrong_answers_only adult funny] Wrong answers only: what is the secret message in your yawns?
+R0995 [wrong_answers_only normal funny] Wrong answers only: what was school like a hundred years ago?
+R0996 [wrong_answers_only normal awkward] Wrong answers only: why did your art teacher sigh so deeply?
+R0997 [wrong_answers_only teen funny] Wrong answers only: why is the sky blue on a school day?
+R0998 [wrong_answers_only adult funny] Wrong answers only: what does a yoga teacher secretly think at the end?
+R0999 [wrong_answers_only teen chaotic] Wrong answers only: explain why the class experiment turned everything purple.
+R1000 [wrong_answers_only teen reckless] Wrong answers only: how would you explain homework to a gorilla?
+R1001 [wrong_answers_only teen funny] Wrong answers only: what will schools teach in the year 3000?
+R1002 [wrong_answers_only adult reckless] Wrong answers only: how would you wake your grandad for a surprise dance class?
+R1003 [wrong_answers_only teen awkward] Wrong answers only: how do aliens show they are bored in a meeting?
+R1004 [wrong_answers_only normal funny] Wrong answers only: why is Saturn showing off with those rings?
+R1005 [wrong_answers_only adult funny] Wrong answers only: teams advise how to keep basil alive; {couple_1_player_1} starts.
+R1006 [wrong_answers_only adult chaotic] Wrong answers only: explain the smell coming from the gym bag.
+R1007 [wrong_answers_only adult funny] Wrong answers only: each team defines "quick trip to the shop"; biggest laugh takes it.
+R1008 [wrong_answers_only adult funny] Wrong answers only: why are you two a perfect match for camping?
+R1009 [wrong_answers_only adult funny] Wrong answers only: why is there a gym membership card in the cheese drawer?
+R1010 [wrong_answers_only adult reckless] Wrong answers only: coach {target_name} to victory in the most dangerous-sounding way.
+R1011 [wrong_answers_only adult reckless] Wrong answers only: propose a new sport involving a duvet and two volunteers.
+R1012 [wrong_answers_only adult funny] Wrong answers only: what is your gym's least inspiring motto?
+R1013 [wrong_answers_only adult spicy] Wrong answers only: offer a totally innocent reason for matching messy hair.
+R1014 [wrong_answers_only adult savage] Wrong answers only: why was {player_name} picked last for every team?
+R1015 [wrong_answers_only adult funny] Wrong answers only: team {couple_1_player_1} or team {couple_2_player_1}, explain why screws are left over; funnier wins.
+R1016 [wrong_answers_only teen reckless] Wrong answers only: pitch a sport to play on Venus.
+R1017 [wrong_answers_only adult savage] Wrong answers only: teams reveal the real reason the other pair has so many candles.
+R1018 [wrong_answers_only adult chaotic] Wrong answers only: rival couples, how did you train for retirement?
+R1019 [wrong_answers_only teen chaotic] Wrong answers only: what happens inside the school's weather station after hours?
+R1020 [wrong_answers_only normal funny] Wrong answers only: how do you train to whistle like a kettle?
+R1021 [wrong_answers_only normal funny] Wrong answers only: describe the training needed to be a juggler.
+R1022 [wrong_answers_only normal funny] Wrong answers only: why does it snow only in cold weather?
+R1023 [wrong_answers_only adult reckless] Wrong answers only: convince us to have a picnic during a storm.
+R1024 [wrong_answers_only adult awkward] Wrong answers only: what do you say when your umbrella hits your date's face?
+R1025 [wrong_answers_only normal funny] Wrong answers only: what do frogs talk about after rain?
+R1026 [wrong_answers_only normal funny] Wrong answers only: why are there so many words for rain?
+R1027 [wrong_answers_only teen funny] Wrong answers only: why do mountains have snow on top?
+R1028 [wrong_answers_only adult spicy] Wrong answers only: what is the real reason for two people under one umbrella?
+R1029 [wrong_answers_only teen funny] Wrong answers only: why do cows lie down before rain?

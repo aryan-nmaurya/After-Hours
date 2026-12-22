@@ -1,0 +1,1400 @@
+R0001 [truth_or_dare adult awkward] What is the most awkward thing a doctor or dentist has said to you?
+R0002 [truth_or_dare teen awkward] When did you last count coins at the counter while people waited?
+R0003 [truth_or_dare teen funny] Howl like a lone wolf and wait to see who in the pack answers.
+R0004 [truth_or_dare adult romantic] {player_name}, what part of {partner_name}'s laugh do you wait for?
+R0005 [truth_or_dare teen icebreaker] What did you last queue for, and was the wait worth it?
+R0006 [truth_or_dare adult savage] Announce over the speaker why {target_name} is the reason the plane is waiting.
+R0007 [truth_or_dare adult romantic] {player_name}, act the moment you hear {partner_name}'s keys and pretend you were not waiting.
+R0008 [truth_or_dare adult funny] Every couple, share the longest a broken thing has waited for repair.
+R0009 [truth_or_dare adult romantic] Optional: kiss as if you are saying goodnight in your very first shared bedroom.
+R0010 [truth_or_dare adult romantic] Optional: one cheek kiss as payment for the best seat on the sofa.
+R0011 [truth_or_dare adult savage] Which of your friends would become insufferable after one month living abroad?
+R0012 [truth_or_dare adult funny] Each couple: one of you draws your sofa in the air, the other adds what is under it.
+R0013 [truth_or_dare normal deep] What do you know about where your family lived three generations ago?
+R0014 [truth_or_dare adult chaotic] Be a hotel lift that stops at every floor and apologises each time.
+R0015 [truth_or_dare adult chaotic] {couple_1_player_2}, {couple_2_player_2}: whose partner takes longer to leave the bathroom? Argue it.
+R0016 [truth_or_dare adult funny] Flirt with {partner_name} while pretending to argue over where the sofa goes.
+R0017 [truth_or_dare adult chaotic] Win the round by naming your partner's last complaint about the bathroom; {couple_1_player_1} goes first.
+R0018 [truth_or_dare adult savage] Which person here is secretly the worst at sharing a hotel bathroom?
+R0019 [truth_or_dare adult chaotic] Each pair, name every colour in your bedroom from memory; most colours beats the other.
+R0020 [truth_or_dare normal funny] Lift a teaspoon as if it weighs as much as a small car.
+R0021 [truth_or_dare adult funny] Pretend the sofa is a throne and crown {partner_name} with a cushion.
+R0022 [truth_or_dare normal funny] Give a grand opening speech for a palace made of sofa cushions.
+R0023 [truth_or_dare adult awkward] What was the worst silence you have shared with someone inside a lift?
+R0024 [truth_or_dare adult romantic] What would you want someone to notice about you in one short lift ride?
+R0025 [truth_or_dare adult deep] What worry about living together would you like your partner to talk you out of?
+R0026 [truth_or_dare adult awkward] Hold a fake lift silence with three people for as long as you can.
+R0027 [truth_or_dare normal nostalgic] Draw the house every child draws, then tell us who lives there.
+R0028 [truth_or_dare normal funny] Draw {player_name} without lifting your pen, then unveil the portrait proudly.
+R0029 [truth_or_dare adult chaotic] Guess the price: each couple names a sofa price; {couple_2_player_2} judges which pair sounds smarter.
+R0030 [truth_or_dare adult funny] {player_name}, act out your sulk when {partner_name} takes your sofa spot, then surrender sweetly.
+R0031 [truth_or_dare adult chaotic] Mime using a tiny aeroplane bathroom during the bumpiest moment possible.
+R0032 [truth_or_dare adult chaotic] Impersonate three animals boarding a lift and getting on each other's nerves.
+R0033 [truth_or_dare adult romantic] Tell {partner_name} the weather forecast for your bedroom tonight in a flirty voice.
+R0034 [truth_or_dare adult romantic] Skip if you like, otherwise hug from behind as though {partner_name} is at the stove.
+R0035 [truth_or_dare adult romantic] If happy to, give a cheek kiss each time you name something you'd cook together; skip after three.
+R0036 [truth_or_dare adult romantic] Optional: a long-weekend-at-home kiss, then name the first thing you would cook.
+R0037 [truth_or_dare adult romantic] Optional: kiss {partner_name} as though the oven timer just gave you one spare minute.
+R0038 [truth_or_dare adult chaotic] Each couple acts out who finds a lizard in the kitchen and who suddenly becomes busy.
+R0039 [truth_or_dare adult romantic] {player_name}, rank three parts of {partner_name}'s cooking from adorable to irresistible.
+R0040 [truth_or_dare adult funny] Imitate your partner reading a recipe aloud; {couple_1_player_2} versus {couple_2_player_2}.
+R0041 [truth_or_dare adult wholesome] {player_name}, which of your partner's recipes would you ask for after a terrible week?
+R0042 [truth_or_dare normal chaotic] What did you try to cook as a child that went badly wrong?
+R0043 [truth_or_dare adult romantic] {player_name}, give your best "come help me in the kitchen" look until {partner_name} melts.
+R0044 [truth_or_dare adult funny] What did your partner cook that you quietly gave a second chance in the bin?
+R0045 [truth_or_dare adult romantic] Pick {partner_name} a bouquet of imaginary kitchen herbs and explain each leaf.
+R0046 [truth_or_dare adult deep] Do you calm down by cleaning, cooking or lying still, and what does your partner do?
+R0047 [truth_or_dare adult chaotic] Two couples, one category: kitchen verbs. Take turns until a pair freezes.
+R0048 [truth_or_dare adult romantic] What did someone cook for you that changed how you saw them?
+R0049 [truth_or_dare adult romantic] Optional: two cheek kisses, one for their cooking and one for their courage to try.
+R0050 [truth_or_dare adult romantic] Which part of cooking together is your favourite, even if the food fails?
+R0051 [truth_or_dare adult romantic] What would you cook or fetch for someone you wanted to stay longer?
+R0052 [truth_or_dare adult wholesome] Are we a house that cooks or a house that orders, honestly?
+R0053 [truth_or_dare adult romantic] {player_name}, what would you cook to say sorry to {partner_name}?
+R0054 [truth_or_dare adult savage] Which of your partner's family recipes do you politely survive?
+R0055 [truth_or_dare adult romantic] What would you write on the fridge for your partner to find on a hard morning?
+R0056 [truth_or_dare adult romantic] Teach {partner_name} a recipe using only gestures and one very fond wink.
+R0057 [truth_or_dare adult reckless] Who would you honestly pick to organise the kitchen: yourself, your partner, or their mum?
+R0058 [truth_or_dare adult romantic] {player_name}, propose to {partner_name} with a kitchen item and a serious speech.
+R0059 [truth_or_dare teen funny] What would your invention do if you could only build it from kitchen things?
+R0060 [truth_or_dare adult funny] Imitate your partner's sneeze-while-cooking: {couple_1_player_1} against {couple_2_player_1}; most accurate wins.
+R0061 [truth_or_dare adult romantic] Couple duel: {couple_1_player_1} and {couple_2_player_1} praise their partner's cooking; sweetest wins.
+R0062 [truth_or_dare adult chaotic] Couples act out a cooking disaster where only one of you is allowed to panic.
+R0063 [truth_or_dare adult funny] Partners, act out who opens the fridge and stares hopefully for no reason.
+R0064 [truth_or_dare adult funny] Pairs, demonstrate how you each squeeze past in a narrow kitchen.
+R0065 [truth_or_dare adult romantic] {player_name}, whisper to {partner_name} what you would cook them tonight, very seductively.
+R0066 [truth_or_dare adult awkward] Each pair confess: whose cooking has been quietly avoided by ordering food?
+R0067 [truth_or_dare adult funny] Which pair has the pettiest ongoing kitchen dispute? Tell it and let others judge.
+R0068 [truth_or_dare teen funny] What library fine, late fee or penalty are you still annoyed about?
+R0069 [truth_or_dare teen savage] Who here haggles so badly that the seller should thank them?
+R0070 [truth_or_dare adult chaotic] {couple_1_player_1} or {couple_2_player_1}: who would haggle better abroad? Partners must defend them.
+R0071 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_1_player_2} name landmarks in turns against {couple_2_player_1} and {couple_2_player_2}. Stall and lose.
+R0072 [truth_or_dare teen awkward] Have you ever haggled so hard that someone got annoyed with you?
+R0073 [truth_or_dare adult funny] What is the worst haggling defeat you have walked away from smiling?
+R0074 [truth_or_dare teen wholesome] What is the best bargain you ever found for someone else?
+R0075 [truth_or_dare normal funny] Bargain with {player_name} over the price of your own sock.
+R0076 [truth_or_dare adult romantic] {player_name}, which market stall gift would make {partner_name} think of you?
+R0077 [truth_or_dare adult savage] Impersonate {target_name} haggling for a souvenir and losing badly.
+R0078 [truth_or_dare normal funny] Demonstrate the secret method for choosing the best mango at market.
+R0079 [truth_or_dare adult romantic] Optional: cheek kiss your partner for remembering to buy the thing you forgot.
+R0080 [truth_or_dare teen funny] What did you buy to look sporty, studious or artistic, then abandon?
+R0081 [truth_or_dare teen awkward] Did you ever accept a treat and then hide that you had money?
+R0082 [truth_or_dare adult funny] {player_name}, win {partner_name} back after "accidentally" buying a giant plant.
+R0083 [truth_or_dare teen wholesome] Which adult gave you money in the sweetest or sneakiest way?
+R0084 [truth_or_dare teen deep] What have you learned from losing money, even a small amount?
+R0085 [truth_or_dare teen awkward] When did a friend buy the same thing as you, and it annoyed you?
+R0086 [truth_or_dare teen mysterious] Is anyone's money hidden in your room without them knowing?
+R0087 [truth_or_dare adult funny] Pretend-shop the flat-pack maze: the pair that "escapes" with fewer arguments takes the round.
+R0088 [truth_or_dare teen mysterious] Have you ever found money and built a whole plan around it?
+R0089 [truth_or_dare teen awkward] Who here still owes you money, and why have you never asked?
+R0090 [truth_or_dare teen chaotic] What did you buy during a bad mood that you cannot explain now?
+R0091 [truth_or_dare normal funny] Which hobby did you buy everything for and then barely try?
+R0092 [truth_or_dare adult funny] Both couples: whose partner would become lost in a gift shop longest?
+R0093 [truth_or_dare teen mysterious] Where does your money actually go? Give your best theory.
+R0094 [truth_or_dare teen wholesome] What would you buy each person here if you won big?
+R0095 [truth_or_dare teen savage] Which friend would go broke first if they ran their own shop?
+R0096 [truth_or_dare teen mysterious] What do you check the price of again and again but never buy?
+R0097 [truth_or_dare normal nostalgic] Which shop from your childhood do you miss, and what did you buy there?
+R0098 [truth_or_dare teen awkward] What did you buy a friend that they clearly did not like?
+R0099 [truth_or_dare teen funny] What item would you buy in every colour if nobody stopped you?
+R0100 [truth_or_dare adult funny] In pairs, stage the "did you buy milk?" conversation as a tragic opera.
+R0101 [truth_or_dare teen chaotic] What have you tried to make yourself that cost far more than buying it?
+R0102 [truth_or_dare teen awkward] What present did you buy too late, and how did you cover it up?
+R0103 [truth_or_dare teen wholesome] What would you happily give up buying to help your family?
+R0104 [truth_or_dare teen funny] Which gadget did you buy that made the job slower?
+R0105 [truth_or_dare teen wholesome] What did you make by hand because you could not buy it?
+R0106 [truth_or_dare teen icebreaker] What did you buy most recently that made you weirdly happy?
+R0107 [truth_or_dare adult funny] What ridiculous thing did you buy on holiday and immediately regret?
+R0108 [truth_or_dare teen chaotic] What did you buy as a joke that now runs your life?
+R0109 [truth_or_dare adult funny] What does your partner buy on every trip that neither of you needs?
+R0110 [truth_or_dare teen savage] What would {target_name} never buy, even if it saved their life socially?
+R0111 [truth_or_dare normal funny] What did you save your pocket money for and then regret buying?
+R0112 [truth_or_dare adult deep] How does your partner help the house feel calm when money feels tight?
+R0113 [truth_or_dare adult deep] Which money habit about home stuff should we discuss before it causes trouble?
+R0114 [truth_or_dare teen reckless] Whose money habit here would you change first if you could?
+R0115 [truth_or_dare normal funny] Pretend you are sending a child to the shop with far too many instructions.
+R0116 [truth_or_dare normal funny] Hand out pretend pocket money and give a lecture with each coin.
+R0117 [truth_or_dare teen nostalgic] What did your tooth money or first coins usually go on?
+R0118 [truth_or_dare teen deep] What do you wish your family talked about more openly when it comes to money?
+R0119 [truth_or_dare teen reckless] Which family money rule do you think is completely unfair?
+R0120 [truth_or_dare teen funny] What was your most desperate idea for earning money fast?
+R0121 [truth_or_dare normal icebreaker] What was your first ever job or task that earned you money?
+R0122 [truth_or_dare teen savage] Which friend would open a shop and eat all the stock?
+R0123 [truth_or_dare teen funny] Which excuse got you extra money this year?
+R0124 [truth_or_dare adult funny] Each couple presents a souvenir shop item featuring their faces.
+R0125 [truth_or_dare teen deep] What did your family teach you about money without ever saying it?
+R0126 [truth_or_dare teen deep] When did money first make you feel left out of something?
+R0127 [truth_or_dare teen wholesome] When did a friend refuse your money, and how did it feel?
+R0128 [truth_or_dare teen funny] What would you rent out to friends by the hour?
+R0129 [truth_or_dare teen funny] Which talent would your friends pay pretend money to never see again?
+R0130 [truth_or_dare teen deep] What is the unfairest thing about money between you and your friends?
+R0131 [truth_or_dare teen nostalgic] Which game money did you treat like it was real?
+R0132 [truth_or_dare teen funny] What shop can you not walk past without going in?
+R0133 [truth_or_dare adult awkward] Who did you once hide from in a shop rather than say hello?
+R0134 [truth_or_dare teen mysterious] Where is your secret hiding place for money, roughly speaking?
+R0135 [truth_or_dare teen funny] What would your shop sell if only your strangest hobby paid?
+R0136 [truth_or_dare teen savage] What did a friend spend money on that you judged silently?
+R0137 [truth_or_dare teen icebreaker] What is your smartest trick for making money last until next time?
+R0138 [truth_or_dare adult romantic] {player_name}, where would you take {partner_name} if money stopped mattering for a month?
+R0139 [truth_or_dare teen awkward] What did you return to a shop with a slightly invented reason?
+R0140 [truth_or_dare normal wholesome] What would you build for this group if money and skill didn't matter?
+R0141 [truth_or_dare adult chaotic] Draw on a partner's back the thing you'd buy first; couple with the correct guess wins.
+R0142 [truth_or_dare adult savage] Act out {target_name} "just having a quick look" in the airport shops.
+R0143 [truth_or_dare teen deep] Do you act differently around friends who have more money than you?
+R0144 [truth_or_dare teen funny] If your pocket money had a voice, what would it complain about?
+R0145 [truth_or_dare adult wholesome] {player_name}, what does {partner_name} always remember at the shop because you love it?
+R0146 [truth_or_dare adult romantic] Optional: kiss like your landlord just approved your plan to paint the walls.
+R0147 [truth_or_dare adult funny] Every pair, what was the silliest argument you had inside a furniture shop?
+R0148 [truth_or_dare adult awkward] Ask {target_name} for directions and pretend their answer deeply moves you.
+R0149 [truth_or_dare normal funny] Read out furniture assembly instructions, sounding more hopeless with every step.
+R0150 [truth_or_dare normal deep] What did your family leave behind when it moved somewhere new?
+R0151 [truth_or_dare adult funny] Make the face you make when the queue beside you moves faster.
+R0152 [truth_or_dare teen funny] What did you buy only because the box looked important?
+R0153 [truth_or_dare normal nostalgic] What did you make from a cardboard box that felt completely real?
+R0154 [truth_or_dare adult mysterious] Is there a box of yours your partner has never been curious enough to open?
+R0155 [truth_or_dare adult awkward] Pairs, what did one of you claim to have cleaned but had only moved?
+R0156 [truth_or_dare adult wholesome] Who gets you moving when you have completely given up on yourself?
+R0157 [truth_or_dare adult funny] Make your partner laugh by describing your love as a piece of furniture.
+R0158 [truth_or_dare adult funny] Both halves of each pair: what item do you keep moving so the other stops using it?
+R0159 [truth_or_dare normal funny] Do the limbo under a ruler {player_name} holds, moving only your head.
+R0160 [truth_or_dare adult reckless] Who would say yes first to moving somewhere neither of you speaks the language?
+R0161 [truth_or_dare adult deep] If a parent moved in for a while, what would you need from your partner?
+R0162 [truth_or_dare adult chaotic] Each pair performs a slow-motion rescue of a toppling stack of boxes.
+R0163 [truth_or_dare normal chaotic] Build a chain reaction machine where every player is one moving part.
+R0164 [truth_or_dare adult funny] Each couple recreates the move-in day argument over the heaviest box; most theatrical wins.
+R0165 [truth_or_dare teen funny] What would you put in a museum of your own bad purchases?
+R0166 [truth_or_dare normal funny] Praise {player_name}'s handwriting like it belongs in a world famous gallery.
+R0167 [truth_or_dare normal funny] What did you once make that you were sure belonged in a museum?
+R0168 [truth_or_dare normal funny] Deliver a museum tour of the three nearest ordinary objects.
+R0169 [truth_or_dare normal wholesome] Give {target_name} a title they deserve in the family museum.
+R0170 [truth_or_dare adult funny] Each couple translates your partner's holiday face into a museum exhibit label.
+R0171 [truth_or_dare teen chaotic] Freeze like a statue lizard and only move when nobody is looking.
+R0172 [truth_or_dare adult funny] Each couple poses as their own statue in a future town square.
+R0173 [truth_or_dare adult romantic] {player_name}, give {partner_name} a tour of your heart like a museum guide.
+R0174 [truth_or_dare adult romantic] Praise {partner_name}'s packing skills as though they are moving a museum.
+R0175 [truth_or_dare adult funny] Couples give a museum tour of their own relationship. Longer queue imagined, wins.
+R0176 [truth_or_dare teen funny] Turn a napkin or sleeve into explorer gear and pose for a statue.
+R0177 [truth_or_dare normal funny] Strike a statue pose and let the others give the sculpture a title.
+R0178 [truth_or_dare adult spicy] {player_name}, trace {partner_name}'s jawline and tell them it deserves a statue, optional.
+R0179 [truth_or_dare adult romantic] Which song should be playing for your best kiss this year?
+R0180 [truth_or_dare adult romantic] {player_name}, which song would {partner_name} say belongs to you both?
+R0181 [truth_or_dare adult spicy] Which of you gets bolder once the music starts?
+R0182 [truth_or_dare adult romantic] What song should play while the two of you unpack the very last box?
+R0183 [truth_or_dare normal nostalgic] Whose singing from your childhood can you still hear in your head?
+R0184 [truth_or_dare adult spicy] Each couple: who started dancing closer first? Settle it now.
+R0185 [truth_or_dare normal wholesome] Compose a two-line song thanking whoever set up this gathering.
+R0186 [truth_or_dare normal funny] What's a sound or song that makes you instantly lose concentration?
+R0187 [truth_or_dare normal funny] Which song do you secretly love but pretend to be too cool for?
+R0188 [truth_or_dare adult romantic] {partner_name}, hum your couple holiday theme tune while {player_name} dances to it.
+R0189 [truth_or_dare adult chaotic] What is the worst thing you have knocked over while dancing at home?
+R0190 [truth_or_dare adult romantic] Serenade {partner_name} with a made-up song about your dream destination.
+R0191 [truth_or_dare adult romantic] {player_name}, pick {partner_name} a theme song and give it one dramatic verse.
+R0192 [truth_or_dare normal wholesome] What is a recipe, song or trick you hope never leaves your family?
+R0193 [truth_or_dare adult chaotic] Salsa with {partner_name} to music only the two of you can hear.
+R0194 [truth_or_dare normal nostalgic] Which song can you not hear without picturing a particular person?
+R0195 [truth_or_dare normal awkward] Have you ever joined in a song without knowing what language it was?
+R0196 [truth_or_dare normal funny] Which dance move do you believe you invented, and who disagrees?
+R0197 [truth_or_dare adult funny] Couple karaoke of an invented washing-up song; {couple_1_player_2}'s team and rivals each sing two lines.
+R0198 [truth_or_dare adult funny] Couples, confess who overestimates their ability on the dance floor.
+R0199 [truth_or_dare adult savage] What dance does your partner believe they can do but absolutely cannot?
+R0200 [truth_or_dare normal wholesome] Perform a bird's fancy dance to win the admiration of {target_name}.
+R0201 [truth_or_dare adult romantic] Sing "happy moving day" to {partner_name}, even if nobody is moving anywhere.
+R0202 [truth_or_dare adult romantic] Ask {partner_name} to dance using only a spoon as your microphone and courage.
+R0203 [truth_or_dare adult romantic] Hum the tune of your washing machine and ask {partner_name} to dance to it.
+R0204 [truth_or_dare adult funny] {player_name}, do your smoothest dance move and ask {partner_name} for a score.
+R0205 [truth_or_dare adult chaotic] Run a ten-second dance audition; every couple judges except your own.
+R0206 [truth_or_dare adult chaotic] Lead all couples in a dance where partners must stay back to back.
+R0207 [truth_or_dare normal chaotic] Dance in your seat while {player_name} switches the style between ballet and disco.
+R0208 [truth_or_dare teen funny] Waggle a bee dance to tell the others where the best snacks are.
+R0209 [truth_or_dare adult chaotic] Mirror dance: {couple_2_player_2} copies {couple_2_player_1}, rival pair likewise. Best sync wins.
+R0210 [truth_or_dare adult spicy] Both couples: who initiated the first dance? The better story wins.
+R0211 [truth_or_dare teen chaotic] Do the very dramatic dance of a bird that just found a shiny button.
+R0212 [truth_or_dare normal funny] Sing the most boring sentence you can think of as a festive carol.
+R0213 [truth_or_dare adult wholesome] Make up a lullaby about {partner_name}'s favourite breakfast and sing one verse.
+R0214 [truth_or_dare adult chaotic] Dance-off with a mop you don't have: each couple, one routine, loudest cheer wins.
+R0215 [truth_or_dare teen nostalgic] Sing a song from primary school as though you are a choir of frogs.
+R0216 [truth_or_dare teen reckless] Sing the chorus of any song as if you were a lonely whale.
+R0217 [truth_or_dare normal savage] Recreate {sibling_name}'s shower singing with total commitment.
+R0218 [truth_or_dare adult romantic] Each couple, take turns completing a dance move your partner starts, optional hold.
+R0219 [truth_or_dare adult savage] {couple_2_player_2}, which of the other couple's dance moves deserves retirement?
+R0220 [truth_or_dare normal funny] Crank an imaginary gramophone and sing as it slows down.
+R0221 [truth_or_dare adult chaotic] Each couple, invent a dance craze and name it after your dream island.
+R0222 [truth_or_dare adult romantic] Each couple creates a tiny welcome dance for guests; the rivals must learn the winner.
+R0223 [truth_or_dare adult romantic] Each couple recreates a famous dance lift, very safely and only halfway, optional.
+R0224 [truth_or_dare adult spicy] Which dance with your partner felt like it was saying far more than dancing?
+R0225 [truth_or_dare adult chaotic] Each couple invents a festival, including the food, the hats and the dance.
+R0226 [truth_or_dare normal funny] Invent a traditional dance for the festival of lost socks.
+R0227 [truth_or_dare adult spicy] Each couple strikes their most smouldering dance pose and holds it, optional touch.
+R0228 [truth_or_dare adult romantic] Slow dance with {partner_name} for twenty seconds while one of you hums a vacuum tune, or skip.
+R0229 [truth_or_dare adult funny] Who would insist on learning the local dance, and who would insist on watching?
+R0230 [truth_or_dare adult romantic] Which song would you make {partner_name} dance to in your kitchen tonight?
+R0231 [truth_or_dare teen chaotic] Do the victory dance of a raccoon who just opened a tricky lid.
+R0232 [truth_or_dare adult spicy] {couple_1_player_1} and {couple_2_player_1}, win your partner with one dance move. Partners score privately.
+R0233 [truth_or_dare adult chaotic] Name-that-dance: {couple_1_player_1}'s pair performs, rivals guess, then swap.
+R0234 [truth_or_dare adult chaotic] Slowest slow dance wins: {couple_1_player_1} with {couple_1_player_2}, {couple_2_player_1} with {couple_2_player_2}.
+R0235 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1}, sing a welcome-home line. Partners rate the rival.
+R0236 [truth_or_dare adult romantic] Each couple, sing one line that would welcome you both to paradise.
+R0237 [truth_or_dare adult spicy] What would you whisper to your partner during the last slow song?
+R0238 [truth_or_dare adult romantic] Which song turns any car journey into a moment you want to share with someone?
+R0239 [truth_or_dare adult icebreaker] Pick an animal for your neighbour based only on how they are sitting.
+R0240 [truth_or_dare adult funny] Neighbour wants to borrow a ladder: each couple improvises the polite no.
+R0241 [truth_or_dare adult chaotic] Couples, you have one breath each to sell the group your neighbour-proof doorbell idea.
+R0242 [truth_or_dare teen chaotic] Do a kangaroo delivery, hopping an object from one person to another.
+R0243 [truth_or_dare adult chaotic] Each couple performs the sprint to tidy up when the doorbell rings unexpectedly.
+R0244 [truth_or_dare adult icebreaker] Introduce yourself the way you would to a seat neighbour you hoped to impress.
+R0245 [truth_or_dare adult awkward] What name have you invented for yourself to escape a chatty seat neighbour?
+R0246 [truth_or_dare adult funny] Perform {partner_name}'s happy dance when a parcel of new homeware arrives.
+R0247 [truth_or_dare adult chaotic] Phantom doorbell drill: both couples spring to look presentable, fastest tidy pose wins.
+R0248 [truth_or_dare adult awkward] Recreate your expression when a seat neighbour takes off their shoes.
+R0249 [truth_or_dare adult romantic] Optional: kiss {partner_name} like the alarm is off and nothing is due.
+R0250 [truth_or_dare adult romantic] Optional: kiss the way you would on the night the last box is finally unpacked.
+R0251 [truth_or_dare adult romantic] Optional kiss: seal a deal that neither of you goes to sleep cross.
+R0252 [truth_or_dare adult romantic] Optional: give a slow kiss after promising one morning where they sleep in.
+R0253 [truth_or_dare adult romantic] {player_name}, explain to {partner_name} why even their alarm clock habits are loveable.
+R0254 [truth_or_dare normal chaotic] Be an alarm clock that gets ruder each time nobody switches you off.
+R0255 [truth_or_dare adult funny] Interview {partner_name}'s pillow about what really happens at night, with them answering.
+R0256 [truth_or_dare adult spicy] What has kept you awake that you would gladly lose sleep over again?
+R0257 [truth_or_dare adult mysterious] What strange noise on a night away did you never manage to explain?
+R0258 [truth_or_dare adult funny] What would your partner pack for the moon that you would sneak back out?
+R0259 [truth_or_dare adult funny] Which bed, chair or floor gave you the best sleep of your life?
+R0260 [truth_or_dare normal nostalgic] What did your bedroom or sleeping corner look like when you were eight?
+R0261 [truth_or_dare adult spicy] Which part of your partner's bedtime routine makes you want to skip sleeping?
+R0262 [truth_or_dare normal funny] What did you honestly believe about the moon when you were little?
+R0263 [truth_or_dare adult romantic] {player_name}, what makes cuddling on your sofa better than any night out?
+R0264 [truth_or_dare adult icebreaker] Are you a night owl or an early bird who is lying to yourself?
+R0265 [truth_or_dare adult romantic] Give a late-night radio dedication to {partner_name} and your wonky bookshelf.
+R0266 [truth_or_dare adult spicy] Which piece of someone's clothing do you most like borrowing for sleep, and why?
+R0267 [truth_or_dare teen chaotic] Do a moon bounce walk to the other side of the room and plant a flag.
+R0268 [truth_or_dare adult reckless] What plan did you make at midnight and somehow actually carry out?
+R0269 [truth_or_dare adult chaotic] What is the most chaotic thing you have done after no sleep at all?
+R0270 [truth_or_dare normal wholesome] Say "good night" the way someone said it to you as a child.
+R0271 [truth_or_dare adult romantic] Stare into {partner_name}'s eyes and list what you would cuddle under on a cold night.
+R0272 [truth_or_dare normal funny] Speak as the moon, complaining that the sun gets all the credit.
+R0273 [truth_or_dare adult funny] What lengths have you gone to just to stay cool at night?
+R0274 [truth_or_dare normal mysterious] What did you once see in the night sky that you couldn't explain?
+R0275 [truth_or_dare adult reckless] Which of you would talk the other into a midnight detour?
+R0276 [truth_or_dare teen funny] Be a tour guide on the Moon and point out three very dull things with huge excitement.
+R0277 [truth_or_dare adult savage] Whose sleeping habits here do you think would end a friendship fastest?
+R0278 [truth_or_dare adult funny] Each couple poses as explorers planting a flag on your own private moon.
+R0279 [truth_or_dare adult spicy] What would turn an ordinary laundry night into your favourite memory?
+R0280 [truth_or_dare adult mysterious] What did you once do during a sleepless night that nobody has heard about?
+R0281 [truth_or_dare adult wholesome] {player_name}, what does {partner_name} say at night that helps you sleep?
+R0282 [truth_or_dare adult mysterious] What is the real reason you stayed up so late on your last long night?
+R0283 [truth_or_dare adult reckless] What is the latest you have ever stayed out on a work night?
+R0284 [truth_or_dare teen deep] Finish the night's science report by saying what you learned about {player_name}.
+R0285 [truth_or_dare adult romantic] {player_name}, what tradition would you start with {partner_name} on the first night in a new place?
+R0286 [truth_or_dare adult romantic] Who did you last wish was there when you could not sleep?
+R0287 [truth_or_dare adult romantic] Contest of closeness: each couple plans a two-minute rainy-night ritual; better one wins.
+R0288 [truth_or_dare adult wholesome] What rule would you invent for our home so nobody goes to sleep annoyed?
+R0289 [truth_or_dare adult wholesome] Invent a nickname for {partner_name} based on how they sleep and use it tonight.
+R0290 [truth_or_dare adult chaotic] Couples, act out a midnight noise investigation: who goes first, who hides behind.
+R0291 [truth_or_dare adult funny] Couples perform how you wake someone who has slept through three alarms.
+R0292 [truth_or_dare adult chaotic] Mime finding a spider in your sleeping bag without saying a single word.
+R0293 [truth_or_dare teen savage] Impersonate {player_name} trying to survive one night in a forest.
+R0294 [truth_or_dare adult romantic] Back to back with {partner_name}, describe each other's perfect night in, skip if shy.
+R0295 [truth_or_dare adult spicy] Tell your reflection it looks suspiciously good for someone off a night flight.
+R0296 [truth_or_dare adult spicy] What would your partner wear on the night you'd remember forever?
+R0297 [truth_or_dare adult romantic] Optional: meet halfway across the table for a kiss, as if it were your tiny first kitchen.
+R0298 [truth_or_dare adult funny] Walk across the room like a penguin who is late for a meeting.
+R0299 [truth_or_dare adult romantic] What would make you agree to meet a fellow ferry passenger again?
+R0300 [truth_or_dare teen awkward] Hold a press conference as the first person to meet an alien, taking two questions.
+R0301 [truth_or_dare adult funny] When did you last talk to an animal as if it were your manager?
+R0302 [truth_or_dare adult savage] Deliver {target_name}'s farewell speech to the office before two weeks away.
+R0303 [truth_or_dare adult romantic] What did you first brag about after meeting your partner?
+R0304 [truth_or_dare adult romantic] Which chance meeting do you still replay and wish had ended differently?
+R0305 [truth_or_dare adult deep] When have you felt more like a manager than a partner at home?
+R0306 [truth_or_dare normal funny] Be a football manager giving a half-time talk about finishing this meal.
+R0307 [truth_or_dare normal funny] Waddle your shoulders like a penguin who is late for a meeting.
+R0308 [truth_or_dare adult chaotic] Act out meeting {partner_name} again at a masked ball, both pretending not to know.
+R0309 [truth_or_dare adult romantic] Optional midnight-snack kiss: act sneaky, meet in an imaginary kitchen, then kiss.
+R0310 [truth_or_dare adult funny] Each couple, demonstrate meeting local royalty with your best manners.
+R0311 [truth_or_dare normal wholesome] Tell the table one story about someone they never got to meet.
+R0312 [truth_or_dare teen wholesome] Thank {sibling_name} for something as if accepting a huge award together.
+R0313 [truth_or_dare adult wholesome] {player_name}, give {partner_name} a victory hug for a dream not yet achieved, optional.
+R0314 [truth_or_dare adult chaotic] Carry {partner_name}'s name across an imaginary finish line, arms raised, then hug optional.
+R0315 [truth_or_dare adult romantic] Optional for each couple, one cheek kiss before admitting who ate the last dessert.
+R0316 [truth_or_dare adult romantic] {player_name}, thank {partner_name} for an adventure with a cheek kiss, optional.
+R0317 [truth_or_dare adult romantic] If both agree, share one kiss worthy of a brand new front door; skip anytime.
+R0318 [truth_or_dare adult romantic] Optional, each couple shares a cheek kiss like you finally agreed on a rug.
+R0319 [truth_or_dare adult romantic] Kiss {partner_name}'s cheek once for luck on their wildest ambition, optional.
+R0320 [truth_or_dare adult spicy] Couples, who takes the compliment worse, and who keeps giving them anyway?
+R0321 [truth_or_dare adult romantic] Give {partner_name} a tight hug the way you would after three days apart, optional.
+R0322 [truth_or_dare adult romantic] Optional: a cheek kiss that apologises for stealing the duvet all week.
+R0323 [truth_or_dare adult funny] Squawk out your complaints as a rooster who has not been appreciated.
+R0324 [truth_or_dare adult romantic] Optional: a proper kiss for the winner of your last silly house argument.
+R0325 [truth_or_dare adult romantic] Optional: cheek kiss {partner_name} like they just arrived with your favourite dessert.
+R0326 [truth_or_dare adult romantic] Optional cheek kiss for whoever last refilled the water jug without being asked.
+R0327 [truth_or_dare adult romantic] Kiss {partner_name}'s hand, then ask politely for the whole evening. Optional.
+R0328 [truth_or_dare adult romantic] Optional: kiss {partner_name} as if the two of you survived assembling a wardrobe.
+R0329 [truth_or_dare adult romantic] Give {partner_name} a side hug each time they name a repair they will attempt, optional.
+R0330 [truth_or_dare adult spicy] What compliment from someone you met while away still makes you glow?
+R0331 [truth_or_dare adult romantic] Optional: kiss the back of {partner_name}'s hand like a chef's table host, then their cheek.
+R0332 [truth_or_dare adult romantic] Give {partner_name} a kiss that says "pack your bags", optional.
+R0333 [truth_or_dare adult wholesome] Thank {target_name} like they just returned your lost bag.
+R0334 [truth_or_dare adult romantic] {couple_1_player_2} versus {couple_2_player_2}: best compliment about a partner's bed-making takes the round.
+R0335 [truth_or_dare adult wholesome] Each couple, say thank you for one dream your partner believed in.
+R0336 [truth_or_dare adult spicy] What is the best spot at home for stealing a kiss, and have you tested it?
+R0337 [truth_or_dare adult romantic] Optional: kiss {partner_name}'s cheek in a way that says "you chose the good biscuits".
+R0338 [truth_or_dare adult romantic] {player_name}, hug {partner_name} like you are the last warm blanket in the house, or skip.
+R0339 [truth_or_dare adult wholesome] Blow {partner_name} a kiss they must catch and save for retirement.
+R0340 [truth_or_dare adult romantic] Each couple may seal their boldest plan with a kiss, or skip.
+R0341 [truth_or_dare normal wholesome] Bow or curtsy to the oldest person here and thank them for something.
+R0342 [truth_or_dare adult romantic] Optional: a cheek kiss for the person who braved the spider last time.
+R0343 [truth_or_dare normal funny] Be a cactus explaining why it really does want a hug.
+R0344 [truth_or_dare adult romantic] {player_name}, spin {partner_name} twice and catch them with a compliment, optional.
+R0345 [truth_or_dare adult romantic] Sneak a kiss to {partner_name} while everyone else looks at the ceiling, optional.
+R0346 [truth_or_dare adult romantic] Optional: cheek kiss your partner for every pan they washed that you claimed.
+R0347 [truth_or_dare adult romantic] Optional: kiss {partner_name} on the cheek and confess you love their mismatched cups.
+R0348 [truth_or_dare adult romantic] Optional: a cheek kiss that means "you can choose the curtains, I trust you".
+R0349 [truth_or_dare adult romantic] Optional: kiss {partner_name} on the cheek as if they just fixed the dripping tap.
+R0350 [truth_or_dare adult romantic] Optional: greet {partner_name} with a cheek kiss like a host welcoming a favourite guest.
+R0351 [truth_or_dare adult romantic] Optional: cheek kiss like your partner just found your missing keys.
+R0352 [truth_or_dare adult romantic] Kiss {partner_name}'s cheek and name the future moment it's for. Optional.
+R0353 [truth_or_dare adult romantic] Recite three promises to {partner_name} for your next trip; seal with an optional cheek kiss.
+R0354 [truth_or_dare adult romantic] Optional cheek kiss: {player_name}, thank {partner_name} for every meal they ever rescued.
+R0355 [truth_or_dare adult romantic] Each couple, optional cheek kiss, then say where you'd wake up tomorrow.
+R0356 [truth_or_dare normal awkward] Give the speech of a child forced to thank every single guest.
+R0357 [truth_or_dare adult wholesome] Give {partner_name} a hug that lasts one whole chorus, or skip.
+R0358 [truth_or_dare adult spicy] Give {partner_name} a slow "I chose you" kiss, or skip.
+R0359 [truth_or_dare normal awkward] Which compliment about your creativity did you not know how to take?
+R0360 [truth_or_dare adult romantic] Compliment {partner_name} as though you are a very impressed interior designer.
+R0361 [truth_or_dare adult awkward] What compliment from your partner do you fish for most obviously?
+R0362 [truth_or_dare adult spicy] {player_name}, which compliment about your looks do you want to hear more?
+R0363 [truth_or_dare teen awkward] Give a robot-style compliment to the person on your left.
+R0364 [truth_or_dare adult romantic] Each couple, share one slow spin and a compliment, or skip.
+R0365 [truth_or_dare adult spicy] Smoothest compliment wins: {couple_1_player_1} to {couple_1_player_2}, then {couple_2_player_1} to {couple_2_player_2}.
+R0366 [truth_or_dare adult romantic] Each pair, share an optional hug and then confess one household habit you will reform.
+R0367 [truth_or_dare adult romantic] One kiss for every continent {partner_name} names, up to three. Optional.
+R0368 [truth_or_dare adult romantic] Optional: a kiss that would convince you both to skip the washing up.
+R0369 [truth_or_dare adult funny] Copy {partner_name}'s exact "I'll do it later" face, then kiss your own fingertips at them.
+R0370 [truth_or_dare adult romantic] Give {partner_name} a squeeze-hug long enough to count three things you love about home, optional.
+R0371 [truth_or_dare adult spicy] Count down from five, then kiss {partner_name} like you're both famous. Optional.
+R0372 [truth_or_dare adult romantic] Optional, couples each give one hug and name the repair you are proud of.
+R0373 [truth_or_dare adult romantic] Hold hands and shake on a new house rule that involves extra cuddles, skip if not.
+R0374 [truth_or_dare adult spicy] What is the most daring kiss spot you have managed on a trip?
+R0375 [truth_or_dare adult spicy] Which kiss from your partner do you replay when you're daydreaming?
+R0376 [truth_or_dare adult romantic] Optional: share a kiss, then decide who gets the warm side tonight.
+R0377 [truth_or_dare adult romantic] What makes a hug from your partner different from anyone else's?
+R0378 [truth_or_dare adult romantic] Hug {partner_name} like a doorstop that refuses to let them go to work, optional.
+R0379 [truth_or_dare adult romantic] Who can hold hands and tell a shared dream without interrupting? Longest wins.
+R0380 [truth_or_dare adult romantic] Optional: share a soft kiss after each of you names your favourite spot at home.
+R0381 [truth_or_dare adult romantic] Optional: {player_name}, give {partner_name} the kiss that says "the guests finally left".
+R0382 [truth_or_dare adult awkward] Who interrupted your most promising kiss, and have you forgiven them?
+R0383 [truth_or_dare adult romantic] {player_name}, stop mid-sentence and kiss {partner_name} like you forgot it. Optional.
+R0384 [truth_or_dare normal funny] Melt like an ice sculpture while still giving your thank-you speech.
+R0385 [truth_or_dare teen wholesome] Thank each person for one thing, as though you were a very grateful tree.
+R0386 [truth_or_dare adult romantic] Skip if unsure; otherwise give a sleepy koala hug and hold it through one yawn.
+R0387 [truth_or_dare adult romantic] Optional: give {partner_name} one kiss for the home you have now and skip the next if shy.
+R0388 [truth_or_dare adult romantic] Where at home would you most like your partner to surprise you with a kiss?
+R0389 [truth_or_dare adult romantic] Each couple, hug as if reunited after a year at sea, optional.
+R0390 [truth_or_dare normal wholesome] Thank someone here for a memory they may not know you kept.
+R0391 [truth_or_dare adult spicy] {player_name}, leave one slow kiss on {partner_name}'s lips as a souvenir. Optional.
+R0392 [truth_or_dare adult spicy] Each couple may share one quick kiss like a ship is leaving, optional.
+R0393 [truth_or_dare adult romantic] Optional kiss on the lips: make it as slow as a Sunday morning.
+R0394 [truth_or_dare adult romantic] Where in the world would you most love to kiss your partner?
+R0395 [truth_or_dare adult deep] Each couple, which dream did you almost abandon and then rescue together?
+R0396 [truth_or_dare adult funny] What is the most you have ever spent on a fitness thing you abandoned?
+R0397 [truth_or_dare normal deep] If you could restart one abandoned project today, which would you pick?
+R0398 [truth_or_dare normal awkward] What's something everyone seems able to do that you still can't manage?
+R0399 [truth_or_dare adult spicy] What do you find unreasonably attractive about someone who can handle a crisis abroad?
+R0400 [truth_or_dare adult funny] Have you ever rehearsed ordering something abroad and still panicked completely?
+R0401 [truth_or_dare adult wholesome] What would your partner say makes you a good teammate abroad?
+R0402 [truth_or_dare adult awkward] Who has seen your absolute worst bed hair, and did they recover?
+R0403 [truth_or_dare adult awkward] When did someone drop round and find you at your absolute laziest?
+R0404 [truth_or_dare normal funny] Advertise an old-fashioned tonic that cures absolutely everything, including boredom.
+R0405 [truth_or_dare adult funny] What were you absolutely sure you left behind, only to find it on you?
+R0406 [truth_or_dare teen funny] What do you do to look busy when you have absolutely nothing to do?
+R0407 [truth_or_dare normal deep] When do you feel so absorbed that you completely lose track of time?
+R0408 [truth_or_dare adult funny] Each couple re-enacts their last disagreement about directions, with accents.
+R0409 [truth_or_dare adult spicy] Which accent heard while travelling has made you forget what you were saying?
+R0410 [truth_or_dare adult deep] Is it harder for you to ask for help, or to accept the way help comes?
+R0411 [truth_or_dare adult reckless] Which physical challenge would you still accept right now to protect your pride?
+R0412 [truth_or_dare adult reckless] Which dare from your partner would you accept without reading the details?
+R0413 [truth_or_dare normal mysterious] Predict which habit of yours will become a family tradition by accident.
+R0414 [truth_or_dare adult funny] Which of your aches do you secretly enjoy complaining about?
+R0415 [truth_or_dare adult icebreaker] What is the one morning habit that would surprise your new acquaintances?
+R0416 [truth_or_dare adult spicy] {player_name}, catch {partner_name}'s eye as if across a crowded departure lounge.
+R0417 [truth_or_dare normal chaotic] Puff a scrap of paper across the table while cheering yourself on.
+R0418 [truth_or_dare teen funny] Let {target_name} steer you across the room using only compass directions.
+R0419 [truth_or_dare normal funny] Be a crane and move a spoon across the table using your elbows.
+R0420 [truth_or_dare adult deep] If your partner got a dream offer across the world, what would you say?
+R0421 [truth_or_dare normal funny] Waddle a family of ducks across the table using your fingers.
+R0422 [truth_or_dare normal funny] Yodel your own name across an enormous imaginary valley.
+R0423 [truth_or_dare teen funny] Ooze across your seat like a slug while politely excusing yourself.
+R0424 [truth_or_dare adult spicy] {player_name}, walk across the room as your most irresistible self for {partner_name}.
+R0425 [truth_or_dare teen savage] Who here acts richer than they are, and what gives it away?
+R0426 [truth_or_dare adult chaotic] Each couple acts out riding a camel badly, one as the camel.
+R0427 [truth_or_dare teen awkward] Keep a totally straight face while {target_name} acts as a confused goose.
+R0428 [truth_or_dare adult funny] Each partner acts out "holiday mode" at once; spot the differences.
+R0429 [truth_or_dare adult funny] Each couple acts out the two of you discovering a new planet.
+R0430 [truth_or_dare normal awkward] Recite the first poem or rhyme you ever learned, with full actions.
+R0431 [truth_or_dare adult awkward] Who fibs about being fine with the other's choice of activity?
+R0432 [truth_or_dare adult awkward] What was the longest you pretended to enjoy an outdoor activity?
+R0433 [truth_or_dare teen funny] What do you always add to the basket at the very last second?
+R0434 [truth_or_dare adult spicy] {player_name}, ask {partner_name} to adjust your outfit, and enjoy it loudly. Optional.
+R0435 [truth_or_dare adult wholesome] Which friend couple's future do you admire, and what would you borrow?
+R0436 [truth_or_dare adult awkward] When did your partner catch you admiring them, and what did you claim?
+R0437 [truth_or_dare normal funny] Do a slow, royal wave from a pretend horse cart to your admirers.
+R0438 [truth_or_dare teen mysterious] What thing do you own two of, and only admit to one?
+R0439 [truth_or_dare adult funny] Each couple, admit which of you would last longest without home comforts.
+R0440 [truth_or_dare adult spicy] Which holiday crush did you never admit to the people you travelled with?
+R0441 [truth_or_dare adult romantic] What lazy thing do you love doing together that you never admit is romantic?
+R0442 [truth_or_dare normal funny] What trick did you fall for far longer than you'd like to admit?
+R0443 [truth_or_dare adult savage] Who in your life snores loudest, and have they ever admitted it?
+R0444 [truth_or_dare adult funny] Couples, which of you would get adopted by a troupe of street performers?
+R0445 [truth_or_dare adult deep] Which of your partner's opinions about the future have you secretly adopted?
+R0446 [truth_or_dare normal funny] Take a victory lap around your own chair waving to adoring fans.
+R0447 [truth_or_dare adult romantic] {player_name}, what tiny thing does {partner_name} do on journeys that you adore?
+R0448 [truth_or_dare adult romantic] {player_name}, what does {partner_name} look like first thing in the morning that you adore?
+R0449 [truth_or_dare normal mysterious] What did adults always stop talking about when you walked into the room?
+R0450 [truth_or_dare normal funny] What made you sure as a child that adults had no idea about fun?
+R0451 [truth_or_dare normal savage] Which adult was the easiest to fool when you were small?
+R0452 [truth_or_dare adult funny] Which part of being an adult traveller are you secretly still faking?
+R0453 [truth_or_dare adult romantic] Kneel and ask {partner_name} to be your partner for one more adventure.
+R0454 [truth_or_dare adult wholesome] Each couple, one partner tells a future bedtime story about your adventures.
+R0455 [truth_or_dare adult deep] What does adventure mean to you, compared with what it means to them?
+R0456 [truth_or_dare adult reckless] Rival couples: who would swap jobs for adventure sooner? Prove it with a plan.
+R0457 [truth_or_dare adult wholesome] Give each couple here a one-line wish for their next adventure.
+R0458 [truth_or_dare adult wholesome] Make a two-line advert for why {partner_name} is the best flatmate anyone could marry.
+R0459 [truth_or_dare teen funny] Which advert got you completely, and what did you end up owning?
+R0460 [truth_or_dare adult romantic] Each couple reveals a two-line advert for honeymooning with them.
+R0461 [truth_or_dare normal funny] Advertise your chair as the most exciting invention of the century.
+R0462 [truth_or_dare teen funny] Imitate a hamster stuffing its cheeks while trying to give serious advice.
+R0463 [truth_or_dare teen deep] Is there something you stopped wanting once you could afford it?
+R0464 [truth_or_dare teen funny] What business did you start as a kid that lasted one afternoon?
+R0465 [truth_or_dare adult nostalgic] Which friend from your past do you connect with long lazy afternoons?
+R0466 [truth_or_dare normal nostalgic] What did you do on rainy afternoons before there were endless things to watch?
+R0467 [truth_or_dare normal wholesome] Who would you most love to make something with for an afternoon?
+R0468 [truth_or_dare adult chaotic] Fifteen-second island escape play: {couple_1_player_1}'s pair against {couple_2_player_1}'s. Applause decides.
+R0469 [truth_or_dare normal awkward] Stand like you are being measured against a doorframe and argue the result.
+R0470 [truth_or_dare adult chaotic] Best red-carpet walk: {couple_1_player_1} and {couple_1_player_2} against {couple_2_player_1} and {couple_2_player_2}.
+R0471 [truth_or_dare adult deep] Couple against couple, who has compromised better on a dream? Make your case.
+R0472 [truth_or_dare adult romantic] Rest your forehead against {partner_name}'s and pick tomorrow's breakfast without speaking, optional.
+R0473 [truth_or_dare adult spicy] Sultry weather report about your partner: {couple_1_player_1} against {couple_2_player_1}.
+R0474 [truth_or_dare adult chaotic] Write an age in the air together for retiring; compare.
+R0475 [truth_or_dare adult awkward] What did you break at home and quietly let age take the blame for?
+R0476 [truth_or_dare adult funny] {player_name}, what would {partner_name} insist on bringing into old age?
+R0477 [truth_or_dare adult funny] Old-age impressions: {couple_1_player_1} and {couple_2_player_1} copy their partners at eighty. Room picks.
+R0478 [truth_or_dare adult wholesome] Take {partner_name}'s hands and promise one silly thing for old age. Optional squeeze.
+R0479 [truth_or_dare adult wholesome] What would your shared rule for a happy old age be?
+R0480 [truth_or_dare adult romantic] What promise about your old age would you like to make tonight?
+R0481 [truth_or_dare adult reckless] What is the wildest promise you're willing to make for old age?
+R0482 [truth_or_dare adult nostalgic] Which place do you still give directions by, although it closed years ago?
+R0483 [truth_or_dare normal funny] Explain the internet to an ancestor from two hundred years ago.
+R0484 [truth_or_dare teen awkward] What did you borrow so long ago that it now feels like yours?
+R0485 [truth_or_dare adult chaotic] Each couple has ten seconds to agree on a continent. Quickest gets applause.
+R0486 [truth_or_dare adult deep] Which compromise did you agree to that still bothers you a little?
+R0487 [truth_or_dare adult chaotic] Every couple has ten seconds to agree where a brand new lamp goes.
+R0488 [truth_or_dare adult romantic] Cuddle for one slow breath and agree who turns off the light tonight, optional.
+R0489 [truth_or_dare normal mysterious] Make a coin vanish, or loudly pretend you did until people agree.
+R0490 [truth_or_dare adult romantic] What does your partner consider a perfect holiday, and do you agree?
+R0491 [truth_or_dare adult chaotic] Two couples, one question: agree on a destination first and the round is yours.
+R0492 [truth_or_dare adult chaotic] What did you agree to on holiday that future you had to deal with?
+R0493 [truth_or_dare adult funny] {player_name}, flutter your eyelashes until {partner_name} agrees to your dream trip.
+R0494 [truth_or_dare adult deep] What is something about our home you agreed to because you did not want a fight?
+R0495 [truth_or_dare adult romantic] Every couple, optional hand squeeze, then agree on a sweet lazy rule for Sundays.
+R0496 [truth_or_dare adult wholesome] What does your partner need before agreeing to something new?
+R0497 [truth_or_dare adult awkward] Which seat request have you agreed to and silently resented the whole way?
+R0498 [truth_or_dare teen funny] What is the worst trade you agreed to and still think about?
+R0499 [truth_or_dare teen deep] Ask one person a question you would want to ask someone from 500 years ahead.
+R0500 [truth_or_dare adult savage] Read the group's holiday rules aloud, including one aimed squarely at {target_name}.
+R0501 [truth_or_dare adult spicy] Purr the name of your dream destination into the room, aimed at {partner_name}.
+R0502 [truth_or_dare adult chaotic] Pillow fight, air edition: couples attack in slow motion; {couple_1_player_2} or {couple_2_player_2} picks the best fall.
+R0503 [truth_or_dare normal funny] Become a paintbrush and paint the air in front of {player_name}'s chair.
+R0504 [truth_or_dare adult romantic] Spell your partner's name in the air with a paintbrush you do not have, then bow.
+R0505 [truth_or_dare adult chaotic] Each couple builds a shoe rack from thin air, one gives orders, one pretends to obey.
+R0506 [truth_or_dare normal funny] Play a tiny air violin for the worst thing that happened today.
+R0507 [truth_or_dare adult deep] What would you give up to keep your shared dream alive?
+R0508 [truth_or_dare normal mysterious] Which place in nature feels almost magical to you, and why?
+R0509 [truth_or_dare adult deep] How much alone time do you need at home, and how would you ask for it?
+R0510 [truth_or_dare adult romantic] Praise {partner_name}'s hands as if they built the entire house alone.
+R0511 [truth_or_dare normal nostalgic] Where did you go to hide when you wanted to be alone as a child?
+R0512 [truth_or_dare adult romantic] What would you do if you had your partner alone on a private island?
+R0513 [truth_or_dare adult funny] Chase an imaginary runaway hat along a windy seafront.
+R0514 [truth_or_dare adult funny] Have you ever nodded along to a long story until you both missed something?
+R0515 [truth_or_dare adult romantic] Rub {partner_name}'s back in small circles while they dream aloud about curtains, optional.
+R0516 [truth_or_dare adult romantic] Offer {partner_name} a voucher for one evening of being spoiled and read the terms aloud.
+R0517 [truth_or_dare adult romantic] Write the last line of a holiday love letter and read it aloud.
+R0518 [truth_or_dare adult wholesome] Write an imaginary postcard aloud from your old selves to {partner_name}.
+R0519 [truth_or_dare adult icebreaker] Trade an imaginary postcard with {target_name} and read yours aloud.
+R0520 [truth_or_dare adult funny] Which future argument can you already hear word for word?
+R0521 [truth_or_dare teen awkward] Ask the group for directions to somewhere you are clearly already standing.
+R0522 [truth_or_dare teen awkward] Have you ever thanked someone for a gift you already owned?
+R0523 [truth_or_dare adult chaotic] Count to twenty alternating with your partner; rivals try to derail you.
+R0524 [truth_or_dare adult chaotic] Every couple races to recite five shared pantry items, alternating, no repeats.
+R0525 [truth_or_dare adult mysterious] Which place gave you the creeps although nothing at all happened there?
+R0526 [truth_or_dare adult nostalgic] What did your family always argue about just before leaving for a holiday?
+R0527 [truth_or_dare adult wholesome] Who do you always think of when the first cold day arrives?
+R0528 [truth_or_dare normal wholesome] Who always saved you the best part of the meal?
+R0529 [truth_or_dare adult wholesome] Give a grand speech honouring the person who always carries the tickets.
+R0530 [truth_or_dare adult funny] What do you always pack just in case and have never once used?
+R0531 [truth_or_dare adult nostalgic] What did you always get to eat or watch when you were poorly?
+R0532 [truth_or_dare teen icebreaker] What small thing is always worth paying extra for, in your opinion?
+R0533 [truth_or_dare normal wholesome] What is something you do today only because your family always did it?
+R0534 [truth_or_dare adult icebreaker] What do you always do first when you finally get home?
+R0535 [truth_or_dare adult romantic] Which scented thing at home always makes you think of your partner's hugs?
+R0536 [truth_or_dare normal awkward] React like your amazing block castle has just been sneezed down.
+R0537 [truth_or_dare adult mysterious] Each couple reveals a secret ambition; the most unexpected one scores.
+R0538 [truth_or_dare normal awkward] Give a sincere apology to an imaginary ancestor for your handwriting.
+R0539 [truth_or_dare normal deep] Which ancestor's courage do you think you might not have had?
+R0540 [truth_or_dare normal deep] What kind of ancestor do you want to be?
+R0541 [truth_or_dare teen funny] Sell the group a plain spoon as a priceless ancient artefact.
+R0542 [truth_or_dare normal funny] Pretend to type an angry letter on a typewriter with a sticky key.
+R0543 [truth_or_dare normal chaotic] Make shadow animals with your hands and have them argue with each other.
+R0544 [truth_or_dare teen funny] Commentate on someone picking up a pen as if it were a rare animal behaviour.
+R0545 [truth_or_dare adult deep] Which animal's life looks better than yours right now, and why?
+R0546 [truth_or_dare adult chaotic] What has an animal stolen from you in broad daylight?
+R0547 [truth_or_dare adult deep] Which animal would make the fairest judge of your character, and what would it say?
+R0548 [truth_or_dare teen icebreaker] Pick the animal each person reminds you of and defend one choice.
+R0549 [truth_or_dare teen chaotic] Lead the whole table in a jungle chorus, giving each person a different animal.
+R0550 [truth_or_dare adult funny] When did an animal completely ruin a moment you wanted to look cool in?
+R0551 [truth_or_dare adult funny] What did you once mistake for a wild animal in the dark?
+R0552 [truth_or_dare adult funny] Which harmless animal terrifies you for no reason you can defend?
+R0553 [truth_or_dare teen funny] Sneeze like three different animals and have the others rank them.
+R0554 [truth_or_dare normal awkward] Which animal has embarrassed you most, and what did it do?
+R0555 [truth_or_dare adult deep] When did an animal seem to understand exactly how you were feeling?
+R0556 [truth_or_dare adult funny] Which animal sound can you do that you are far too proud of?
+R0557 [truth_or_dare adult funny] Which animal do you feel has been personally following you all your life?
+R0558 [truth_or_dare adult spicy] {player_name}, which outfit should {partner_name} wear on every single anniversary?
+R0559 [truth_or_dare adult funny] Captain's announcement contest between {couple_1_player_1} and {couple_2_player_1}; partners grade calmness.
+R0560 [truth_or_dare adult funny] {player_name}, what annoying thing does {partner_name} do that is secretly very cute?
+R0561 [truth_or_dare adult savage] Who here is most annoying when they discover something fascinating out of the window?
+R0562 [truth_or_dare adult spicy] {player_name}, what move makes {partner_name} forget they were annoyed?
+R0563 [truth_or_dare adult savage] Who is the most annoying person you have ever had to wake up?
+R0564 [truth_or_dare adult awkward] Have you ever answered a greeting meant for someone behind you, then kept chatting?
+R0565 [truth_or_dare normal funny] Lead an ant march around the table and keep everyone in line.
+R0566 [truth_or_dare teen chaotic] Play an ant who has just found a crumb bigger than its own house.
+R0567 [truth_or_dare teen funny] Be an anteater trying to use a straw for the first time.
+R0568 [truth_or_dare normal funny] Pretend your shoe is an antique and explain its long history.
+R0569 [truth_or_dare adult funny] Couples, what did one of you hide from guests that they found anyway?
+R0570 [truth_or_dare adult reckless] Where would you go tonight if nobody expected you anywhere tomorrow?
+R0571 [truth_or_dare adult romantic] What makes a place feel romantic to you, apart from the company?
+R0572 [truth_or_dare adult romantic] Couples, what little routine would your home fall apart without?
+R0573 [truth_or_dare adult savage] Whose flat or room gives away the most about their true character?
+R0574 [truth_or_dare adult chaotic] Sell a tiny flat as a palace: {couple_1_player_1} versus {couple_2_player_1}, partners as silent props.
+R0575 [truth_or_dare adult awkward] Apologise to a chair as if you just stepped on its foot on a packed tram.
+R0576 [truth_or_dare adult funny] {player_name}, apologise to {partner_name}'s favourite mug as if you chipped it, then to them.
+R0577 [truth_or_dare teen awkward] Deliver a very serious apology to a chair on behalf of all explorers.
+R0578 [truth_or_dare adult funny] Compete to deliver the most sincere apology to a burnt pan.
+R0579 [truth_or_dare adult funny] Deliver a heartfelt apology from a driver who has missed the same turning repeatedly.
+R0580 [truth_or_dare adult romantic] Both couples, give a ten second ode to your partner's cosiest habit; applause decides.
+R0581 [truth_or_dare adult funny] Couples, which appliance has one of you never actually learned to use?
+R0582 [truth_or_dare adult savage] What does your partner think they're great at around the house, but aren't?
+R0583 [truth_or_dare adult deep] Which home argument was never really about the thing you argued over?
+R0584 [truth_or_dare adult chaotic] Every couple, shout the last country you'd ever skip; partners argue back.
+R0585 [truth_or_dare adult deep] What do you hope the two of you still argue about at eighty?
+R0586 [truth_or_dare adult funny] Waltz with {partner_name} while arguing sweetly about where to retire, optional hold.
+R0587 [truth_or_dare normal funny] Predict the next thing {player_name} will say, then argue you were right.
+R0588 [truth_or_dare teen funny] What argument did you once win to get something bought for you?
+R0589 [truth_or_dare adult funny] What argument about home comforts have you never been willing to lose?
+R0590 [truth_or_dare adult deep] How would you two split a sudden fortune without one argument?
+R0591 [truth_or_dare adult spicy] Who have you let win an argument on holiday only because they looked good?
+R0592 [truth_or_dare adult romantic] Make a two-person blanket burrito gesture with your arms around {partner_name}, optional.
+R0593 [truth_or_dare adult chaotic] Partners form a bridge with their arms; rival couple judges the engineering.
+R0594 [truth_or_dare adult romantic] Tap a heartbeat on {partner_name}'s arm and name what at home calms you, optional.
+R0595 [truth_or_dare teen funny] Do an elephant trumpet using your arm as the trunk, with full confidence.
+R0596 [truth_or_dare normal chaotic] Tangle arms with {target_name} into a human knot, then slowly escape.
+R0597 [truth_or_dare teen chaotic] Turn your sleeves into octopus arms and try to shake two hands at once.
+R0598 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_1_player_2} link arms and skip a lap; rivals improve it.
+R0599 [truth_or_dare adult mysterious] Look around the table and solve who ate the last travel snack.
+R0600 [truth_or_dare normal chaotic] Buzz around the table as a bee choosing the best-smelling person.
+R0601 [truth_or_dare teen funny] Waddle once around the table without bending your knees.
+R0602 [truth_or_dare adult chaotic] Each couple, one blindly follows the other's spoken directions around a chair.
+R0603 [truth_or_dare adult awkward] What was the last thing you broke while trying to be helpful around the house?
+R0604 [truth_or_dare adult chaotic] Lead {partner_name} in a two-person conga line around one chair, optional.
+R0605 [truth_or_dare teen funny] What would you charge people for, if they kept doing it around you?
+R0606 [truth_or_dare normal funny] What creature are you irrationally nervous around, despite its tiny size?
+R0607 [truth_or_dare adult deep] Which fear about the future feels smaller because your partner is around?
+R0608 [truth_or_dare normal funny] Spin and orbit your glass around {player_name}'s plate like a lonely planet.
+R0609 [truth_or_dare adult spicy] What do you wear around the house hoping your partner will notice?
+R0610 [truth_or_dare teen chaotic] Be a solar system with two volunteers, keeping them in orbit around you.
+R0611 [truth_or_dare teen funny] Make a beaver building noise while arranging cups into a dam.
+R0612 [truth_or_dare adult mysterious] Which person met by chance seemed to arrive exactly when you needed them?
+R0613 [truth_or_dare teen funny] What do you hoard "for a special day" that never arrives?
+R0614 [truth_or_dare adult funny] What is your most unfair opinion about people who arrive hours early to fly?
+R0615 [truth_or_dare normal funny] Be a snowman slowly realising that spring has arrived.
+R0616 [truth_or_dare normal awkward] Have you ever claimed someone else's artwork or idea as your own?
+R0617 [truth_or_dare teen deep] Have you ever felt ashamed of something because it was second-hand?
+R0618 [truth_or_dare adult funny] {player_name}, imitate how {partner_name} asks "are you still awake?" then answer lovingly.
+R0619 [truth_or_dare adult romantic] Ask {partner_name} to run away with you, offering three tempting reasons.
+R0620 [truth_or_dare teen deep] When is it okay to ask a friend to pay you back?
+R0621 [truth_or_dare adult wholesome] Who makes the best drink for you without needing to ask how?
+R0622 [truth_or_dare adult reckless] What is the biggest yes you'd give if your partner asked tonight?
+R0623 [truth_or_dare adult funny] Do the robot and ask {partner_name} to marry your circuits.
+R0624 [truth_or_dare adult spicy] Ask {partner_name} one daring question about your next trip; they must answer.
+R0625 [truth_or_dare adult romantic] Re-enact asking {partner_name} to move in, but make it far more dramatic.
+R0626 [truth_or_dare normal mysterious] What did you find while snooping that you never asked anyone about?
+R0627 [truth_or_dare normal awkward] Ask {player_name} to inspect your fingernails like a strict old headteacher.
+R0628 [truth_or_dare adult funny] Which one of you would the tour guide ask to keep up?
+R0629 [truth_or_dare adult spicy] What happens to your willpower when someone asks you to stay five more minutes?
+R0630 [truth_or_dare normal awkward] Ask someone here for permission to leave the table in royal language.
+R0631 [truth_or_dare adult savage] What is the laziest thing a friend has asked you to do for them?
+R0632 [truth_or_dare teen funny] Meow your way through asking someone to pass something.
+R0633 [truth_or_dare normal funny] Move like a sloth while asking {player_name} to pass something urgently.
+R0634 [truth_or_dare teen awkward] Have you asked a friend to repay something tiny? How did it go?
+R0635 [truth_or_dare adult wholesome] What would you want your partner to never stop asking you?
+R0636 [truth_or_dare adult nostalgic] What was the best place you ever fell asleep as a child?
+R0637 [truth_or_dare adult nostalgic] What was the best thing about being driven home half asleep as a child?
+R0638 [truth_or_dare adult romantic] What is the best thing about falling asleep next to your partner?
+R0639 [truth_or_dare adult awkward] What have you been caught doing when everyone thought you were asleep?
+R0640 [truth_or_dare adult deep] Who makes you feel safe enough to fall asleep without trying?
+R0641 [truth_or_dare normal wholesome] Hum a lullaby so soothing that {player_name} pretends to fall asleep.
+R0642 [truth_or_dare normal mysterious] What did you imagine happened at home after you fell asleep?
+R0643 [truth_or_dare adult chaotic] Each couple: one is a mosquito, the other is half asleep and furious.
+R0644 [truth_or_dare adult romantic] What is the first thing you notice about someone who is half asleep?
+R0645 [truth_or_dare adult mysterious] What do you do at home only when you are sure your partner is asleep?
+R0646 [truth_or_dare adult chaotic] What is the oddest meal you have assembled rather than go shopping?
+R0647 [truth_or_dare normal funny] Present an ordinary cup the way a sparkly magician's assistant would.
+R0648 [truth_or_dare normal funny] Be an astronaut trying to eat soup where nothing stays in the bowl.
+R0649 [truth_or_dare normal wholesome] Which object would you want handed down with your name attached?
+R0650 [truth_or_dare adult chaotic] What did you attempt during a power cut that went badly?
+R0651 [truth_or_dare adult chaotic] What is your most disastrous attempt at a sunny day out?
+R0652 [truth_or_dare adult reckless] What have you attempted purely because someone said you were too unfit?
+R0653 [truth_or_dare adult awkward] What was your worst attempt at being seductive with your partner?
+R0654 [truth_or_dare adult awkward] Attempt smooth small talk about the weather with {target_name} for thirty seconds.
+R0655 [truth_or_dare adult spicy] What do you wear at home when you hope someone will pay attention?
+R0656 [truth_or_dare adult spicy] Give your best lost-tourist look to an imaginary, very attractive local.
+R0657 [truth_or_dare adult romantic] What is the most attractive thing someone can do before breakfast?
+R0658 [truth_or_dare adult spicy] What small thing from a travel companion instantly makes them more attractive to you?
+R0659 [truth_or_dare adult spicy] What makes someone instantly attractive when everyone else is stressed about a delay?
+R0660 [truth_or_dare adult chaotic] Which holiday injury to your dignity happened in front of the biggest audience?
+R0661 [truth_or_dare normal funny] Rattle like autumn leaves, then get swept up into a neat pile.
+R0662 [truth_or_dare adult funny] What basic self-care task do you avoid for no sensible reason?
+R0663 [truth_or_dare adult funny] What is the most dramatic thing you have done to avoid washing up?
+R0664 [truth_or_dare adult deep] Which place do you avoid returning to because it might not feel the same?
+R0665 [truth_or_dare adult deep] What is one thing about your health you keep avoiding thinking about?
+R0666 [truth_or_dare normal funny] Skate a figure skating routine with two fingers and await the judges.
+R0667 [truth_or_dare teen funny] Imitate a sleepy bat trying to stay awake during a lesson.
+R0668 [truth_or_dare adult romantic] Host a tiny awards ceremony for the group's most glamorous couple.
+R0669 [truth_or_dare teen wholesome] Give {sibling_name} a nature award and explain exactly why they earned it.
+R0670 [truth_or_dare teen nostalgic] What did you sell or give away that you would love back?
+R0671 [truth_or_dare adult awkward] Try to casually walk away from {target_name} after you both choose the same direction.
+R0672 [truth_or_dare adult funny] Deliver a heartbreaking farewell to the old chair {partner_name} made you give away.
+R0673 [truth_or_dare normal funny] What did you do when the grown-ups sent the children away to talk?
+R0674 [truth_or_dare normal chaotic] Scare the others away from your crops like an enthusiastic scarecrow.
+R0675 [truth_or_dare adult spicy] What is your partner doing when you find it hardest to look away?
+R0676 [truth_or_dare normal funny] Stir an enormous imaginary pot and shoo away everyone who wants a taste.
+R0677 [truth_or_dare normal savage] Which sibling got away with everything, and how did they manage it?
+R0678 [truth_or_dare adult spicy] {player_name}, sell {partner_name} a weekend away in exactly three sentences.
+R0679 [truth_or_dare teen wholesome] What would you make and give away free if you could?
+R0680 [truth_or_dare adult awkward] When did you realise the person you were gossiping about was two seats away?
+R0681 [truth_or_dare adult wholesome] {player_name}, what would you miss most if {partner_name} were away from home for a month?
+R0682 [truth_or_dare adult awkward] What have you secretly thrown away that your partner still looks for?
+R0683 [truth_or_dare normal wholesome] Make a tiny gift from something on the table and give it away.
+R0684 [truth_or_dare adult romantic] What is the kindest thing someone has done when you felt awful?
+R0685 [truth_or_dare teen deep] Give a short speech welcoming the first human baby born on Mars.
+R0686 [truth_or_dare adult chaotic] Lip-sync a power ballad directly at {partner_name}, holding nothing back.
+R0687 [truth_or_dare adult funny] Become a monkey that has just discovered sunglasses and refuses to give them back.
+R0688 [truth_or_dare teen mysterious] Have you ever quietly bought something back from the person you gave it?
+R0689 [truth_or_dare adult icebreaker] Name the holiday everyone here looks like they just came back from.
+R0690 [truth_or_dare adult chaotic] Longest back-to-back sit without laughing: both couples, optional lean.
+R0691 [truth_or_dare adult romantic] Pretend you are hanging a frame together; let {partner_name} direct you while flirting back.
+R0692 [truth_or_dare adult wholesome] Back to back, both say your dream retirement spot at once, optional lean.
+R0693 [truth_or_dare normal nostalgic] Which smell outdoors takes you straight back to being eight years old?
+R0694 [truth_or_dare adult funny] Sell {partner_name}'s most useless gadget back to them using only flirting.
+R0695 [truth_or_dare adult romantic] What is it about the back of your partner's head that you know by heart?
+R0696 [truth_or_dare normal funny] Shuffle to the nearest wall and back like you are a hundred years old.
+R0697 [truth_or_dare adult funny] {player_name}, are you a "put it back" person or a "leave it for later" person?
+R0698 [truth_or_dare teen savage] Whose "I will pay you back" means the least in this room?
+R0699 [truth_or_dare normal chaotic] Start a story with "Back in the village" and pass it left.
+R0700 [truth_or_dare teen savage] Who at this table is the slowest to pay anything back, {player_name}?
+R0701 [truth_or_dare adult romantic] What view would you most want as the backdrop to someone confessing their feelings?
+R0702 [truth_or_dare adult chaotic] Each couple, explain your most ridiculous backup plan if work disappeared.
+R0703 [truth_or_dare adult romantic] Have you ever hoped bad weather would cancel someone's journey home?
+R0704 [truth_or_dare adult funny] Who is the designated complainer about bad service, and is it working?
+R0705 [truth_or_dare adult wholesome] What do you want your home to feel like after a bad week?
+R0706 [truth_or_dare teen funny] Which mascot would your business have, and what would it sell badly?
+R0707 [truth_or_dare normal funny] Make something disappear by covering it and distracting everyone very badly.
+R0708 [truth_or_dare adult romantic] What is the sweetest thing someone did when your journey went badly wrong?
+R0709 [truth_or_dare adult awkward] What do you do badly on purpose so your partner takes over?
+R0710 [truth_or_dare adult funny] Speak as the last lonely bag going round and round on the carousel.
+R0711 [truth_or_dare adult funny] Plead with an invisible check-in worker to forgive your extra heavy bag.
+R0712 [truth_or_dare adult funny] Which couple here would survive longest with only one tiny bag between them?
+R0713 [truth_or_dare teen savage] Who would be the toughest customer if you opened a bakery tomorrow?
+R0714 [truth_or_dare adult chaotic] Balance contest: {couple_1_player_2} and {couple_2_player_1} hold a pretend tray while partners insult it.
+R0715 [truth_or_dare teen funny] Balance something light on your head and cross the room like a royal llama.
+R0716 [truth_or_dare normal wholesome] Balance three objects into a sculpture and dedicate it to {player_name}.
+R0717 [truth_or_dare adult chaotic] Balance-off: each couple walks a pretend plank hand in hand. Judges prefer grace.
+R0718 [truth_or_dare normal funny] Walk as though you are balancing three water pots on your head.
+R0719 [truth_or_dare normal chaotic] Bowl an invisible ball and make the others fall like pins.
+R0720 [truth_or_dare normal chaotic] Become a whole marching band, switching instruments until you run out of breath.
+R0721 [truth_or_dare normal chaotic] Play a one-person family band with table sounds for ten seconds.
+R0722 [truth_or_dare teen funny] Which container in your house secretly works as a bank?
+R0723 [truth_or_dare adult deep] What did a friend do when you could barely get through the day?
+R0724 [truth_or_dare normal nostalgic] What was the grandest den, hideout or secret base you ever had?
+R0725 [truth_or_dare normal chaotic] Be a robot butler whose battery is slowly running out.
+R0726 [truth_or_dare teen funny] Speak like a robot with a low battery until someone "recharges" you with a high five.
+R0727 [truth_or_dare adult funny] What is the most childish thing you still do to make mornings bearable?
+R0728 [truth_or_dare adult deep] What small kindness from a passer-by made a terrible day bearable?
+R0729 [truth_or_dare normal funny] What's your honest reaction when someone beats your best effort effortlessly?
+R0730 [truth_or_dare normal funny] What did you do during power cuts that no screen could beat?
+R0731 [truth_or_dare normal chaotic] Spin an object and beat {player_name} at guessing where it stops.
+R0732 [truth_or_dare normal chaotic] Beatbox while {player_name} raps all about what they had for breakfast.
+R0733 [truth_or_dare normal funny] What word or phrase did you mispronounce so long it became family language?
+R0734 [truth_or_dare teen chaotic] Become a popcorn-like geyser and burst up at surprising moments.
+R0735 [truth_or_dare teen chaotic] Become a T. rex and try to clap for every answer until your next turn.
+R0736 [truth_or_dare normal funny] Become a portrait on the wall and react to everything until your next turn.
+R0737 [truth_or_dare teen funny] Become a sunflower and follow one person round the room like they are the sun.
+R0738 [truth_or_dare adult funny] What would your partner become mayor of, if your town let them?
+R0739 [truth_or_dare adult reckless] Have you ever skipped something important because your bed made a better offer?
+R0740 [truth_or_dare adult romantic] What breakfast would you bring your partner in bed to celebrate nothing at all?
+R0741 [truth_or_dare adult romantic] Say "stay in bed" to {partner_name} in three different tempting ways.
+R0742 [truth_or_dare adult spicy] What is the most tempting way someone could stop you getting out of bed?
+R0743 [truth_or_dare adult funny] What is the longest you have ever stayed in bed without a good reason?
+R0744 [truth_or_dare adult wholesome] {player_name}, what do you do to look after {partner_name} when they are ill in bed?
+R0745 [truth_or_dare adult mysterious] What have you kept by your bed for years without telling anyone why?
+R0746 [truth_or_dare adult wholesome] Which side of the bed did you give up, or win, and was it worth it?
+R0747 [truth_or_dare adult funny] All couples answer separately: who really picked your current bedsheets?
+R0748 [truth_or_dare normal nostalgic] What bedtime story did you demand again and again?
+R0749 [truth_or_dare adult nostalgic] What did bedtime sound like in the house where you grew up?
+R0750 [truth_or_dare normal funny] Beg {player_name} for a chip like a fearless seaside gull.
+R0751 [truth_or_dare adult funny] Give a dramatic speech begging {partner_name} to stop refolding your towels, ending with love.
+R0752 [truth_or_dare normal icebreaker] What is the story behind your name, or the one you were told?
+R0753 [truth_or_dare normal awkward] Present your invention while it keeps breaking behind you, and stay cheerful.
+R0754 [truth_or_dare normal mysterious] What would you most like to find behind a loose brick in an old house?
+R0755 [truth_or_dare adult romantic] Tuck an imaginary flower behind {partner_name}'s ear and say which pot it came from, optional.
+R0756 [truth_or_dare adult savage] Which family member turns into a different person behind the wheel?
+R0757 [truth_or_dare normal deep] What piece of the past are you glad your family left behind?
+R0758 [truth_or_dare adult savage] Who here would leave the group behind to get the good sunbed?
+R0759 [truth_or_dare normal funny] Bob your head like a pigeon who believes it owns the pavement.
+R0760 [truth_or_dare normal funny] What did you believe about grown-ups as a child that now sounds ridiculous?
+R0761 [truth_or_dare teen funny] Which invention did you imagine as a child and still believe would sell?
+R0762 [truth_or_dare adult mysterious] What coincidence has happened to you that nobody ever fully believes?
+R0763 [truth_or_dare adult awkward] What have you let your partner believe you fixed?
+R0764 [truth_or_dare teen funny] Which of your belongings do you think is secretly worth a fortune?
+R0765 [truth_or_dare normal mysterious] Which old belonging would you love to hear speak about what it saw?
+R0766 [truth_or_dare adult mysterious] Where do your dreams quietly differ, and who would bend first?
+R0767 [truth_or_dare adult spicy] Have you ever chosen a longer route just to keep someone beside you?
+R0768 [truth_or_dare adult deep] Who would you want beside you if your plane were circling for hours?
+R0769 [truth_or_dare adult spicy] What is the sneakiest thing you did to end up seated beside a crush?
+R0770 [truth_or_dare adult awkward] What did you do when the person you sat beside started crying?
+R0771 [truth_or_dare adult awkward] Say a long, emotional goodbye to {target_name}, then sit down beside them again.
+R0772 [truth_or_dare adult funny] What have you done to stop someone taking the empty seat beside you?
+R0773 [truth_or_dare adult awkward] What did you do when someone sang loudly and terribly right beside you?
+R0774 [truth_or_dare teen wholesome] What is the best thing someone bought you with their own small savings?
+R0775 [truth_or_dare adult spicy] {couple_1_player_2} and {couple_2_player_2}, give your partner the best "come here" without words.
+R0776 [truth_or_dare adult deep] When did being completely lost turn out to be the best thing that happened?
+R0777 [truth_or_dare adult wholesome] Each pair shares its best compromise; the other couple rates which is fairer.
+R0778 [truth_or_dare adult spicy] Best "hello, gorgeous" contest: every partner tries once, group picks the winning couple.
+R0779 [truth_or_dare teen reckless] Declare the best explorer in the room, then explain why it is obviously you.
+R0780 [truth_or_dare adult nostalgic] Each couple, what was your best unplanned detour and who suggested it?
+R0781 [truth_or_dare adult chaotic] Which duo can hum the best kettle-to-toast morning symphony? Other couple judges honestly.
+R0782 [truth_or_dare adult icebreaker] What was the best thing you did last weekend that involved no effort?
+R0783 [truth_or_dare adult wholesome] Give {target_name} the best imaginary seat on the journey and explain why.
+R0784 [truth_or_dare adult wholesome] What meal makes you feel looked after, and who makes it best?
+R0785 [truth_or_dare teen funny] Do your best sloth high five, taking at least fifteen seconds.
+R0786 [truth_or_dare adult nostalgic] Who was your holiday best friend that you promised to never forget?
+R0787 [truth_or_dare adult romantic] Give a toast with a water glass to {partner_name}'s best home habit.
+R0788 [truth_or_dare adult spicy] {player_name}, try your best "is this seat taken" line on {partner_name}.
+R0789 [truth_or_dare adult spicy] {player_name}, try your best pick-up line about time travel on {partner_name}.
+R0790 [truth_or_dare adult romantic] Give the best-man speech you'd want at your own vow renewal with {partner_name}.
+R0791 [truth_or_dare teen wholesome] Which friend is best at sharing, and what proves it?
+R0792 [truth_or_dare normal nostalgic] What is the best thing you ever received secondhand?
+R0793 [truth_or_dare adult romantic] Who here tells the best story about how they got together?
+R0794 [truth_or_dare adult funny] Who sells a broken toaster better, {couple_1_player_1} or {couple_2_player_1}? Partners may heckle.
+R0795 [truth_or_dare adult wholesome] Who knows their partner's bucket list better? Each couple names items in turn.
+R0796 [truth_or_dare adult wholesome] Each couple presents a plan for a shared elderly commune. Better rules win.
+R0797 [truth_or_dare adult deep] What compromise at home turned out better than your own first idea?
+R0798 [truth_or_dare teen wholesome] What old thing of yours found a better life with someone else?
+R0799 [truth_or_dare adult funny] Who makes a better guilty face after shrinking a jumper, {couple_1_player_2} or {couple_2_player_2}?
+R0800 [truth_or_dare adult wholesome] {player_name}, what makes {partner_name} the better guest greeter or the better snack maker?
+R0801 [truth_or_dare adult wholesome] What tiny thing would make tomorrow morning better for you?
+R0802 [truth_or_dare adult wholesome] How do you want to celebrate when a big shared dream comes true?
+R0803 [truth_or_dare adult deep] What big dream do you think this group of couples should chase together?
+R0804 [truth_or_dare adult deep] What big decision would you two disagree about most: where to live or when?
+R0805 [truth_or_dare normal funny] Model an invisible hand-me-down outfit that is three sizes too big.
+R0806 [truth_or_dare adult reckless] What big leap would you take tomorrow if your partner said yes?
+R0807 [truth_or_dare adult savage] Which of your partner's big plans is mostly talk?
+R0808 [truth_or_dare adult savage] Who is the bigger hoarder, and what item proves the case?
+R0809 [truth_or_dare teen funny] What made up "rule" have you used to claim the bigger half?
+R0810 [truth_or_dare adult spicy] Which of you is the bigger flirt once you're both dressed up?
+R0811 [truth_or_dare normal funny] What's the biggest fib you've told about finishing a book or puzzle?
+R0812 [truth_or_dare adult wholesome] Each couple invents a toast-free cheer for their biggest shared goal.
+R0813 [truth_or_dare teen funny] What did you pay for with the biggest pile of tiny coins?
+R0814 [truth_or_dare teen savage] Who here has the biggest gap between shopping confidence and shopping results?
+R0815 [truth_or_dare normal chaotic] What's the biggest mess you ever made and tried to hide?
+R0816 [truth_or_dare adult awkward] Which language mistake of yours got the biggest reaction from a local?
+R0817 [truth_or_dare teen savage] Which of your {sibling_name}'s purchases was the biggest waste?
+R0818 [truth_or_dare adult romantic] Make {partner_name} an offer they cannot refuse in exchange for doing the bins.
+R0819 [truth_or_dare teen chaotic] What is the most things you have carried home from a clearance bin?
+R0820 [truth_or_dare adult spicy] Who have you secretly watched exercising a bit longer than necessary?
+R0821 [truth_or_dare normal funny] What did you break as a child and blame on someone else?
+R0822 [truth_or_dare normal funny] Have you ever blamed a broken creation on someone who wasn't there?
+R0823 [truth_or_dare adult funny] What do you blame your partner or friend for that was completely your fault?
+R0824 [truth_or_dare adult deep] How do you want us to say "I need help tonight" without it sounding like blame?
+R0825 [truth_or_dare adult nostalgic] Which old blanket, jumper or cushion has followed you through your life?
+R0826 [truth_or_dare adult wholesome] Each couple, give the couple on your left one blessing for their travels.
+R0827 [truth_or_dare normal funny] Catch falling blossom with great elegance, then sneeze and ruin everything.
+R0828 [truth_or_dare normal funny] Blow a referee's whistle and book {player_name} for a ridiculous foul.
+R0829 [truth_or_dare adult chaotic] {couple_2_player_1} and {couple_2_player_2} spell a city with their bodies; rivals reply.
+R0830 [truth_or_dare adult reckless] Each couple names a bold dream; whoever would start tomorrow earns the point.
+R0831 [truth_or_dare adult spicy] {player_name}, what would you like {partner_name} to be bolder about?
+R0832 [truth_or_dare adult chaotic] Each couple shares how they first flirted. The bolder story takes the point.
+R0833 [truth_or_dare adult spicy] Each couple, say the boldest thing you'd do if the lights dimmed.
+R0834 [truth_or_dare adult spicy] What is the boldest thing you have done because nobody there knew you?
+R0835 [truth_or_dare adult reckless] What is the boldest thing you have done in pyjamas?
+R0836 [truth_or_dare adult spicy] What is the boldest thought you've had while your partner was just talking?
+R0837 [truth_or_dare adult awkward] Have you ever double booked yourself and been caught in the middle?
+R0838 [truth_or_dare adult chaotic] Couples, freeze as "the moment we realised we booked the wrong dates".
+R0839 [truth_or_dare normal funny] Which hairstyle from your past should be kept out of the history books?
+R0840 [truth_or_dare teen chaotic] Do the walk of someone crossing deep, thick mud in giant boots.
+R0841 [truth_or_dare adult funny] Plead your case to a border officer about a very suspicious hat.
+R0842 [truth_or_dare adult romantic] What is the one thing you'd cross a border just to see them do?
+R0843 [truth_or_dare teen icebreaker] Find someone who was born in the same season as you and make a season salute.
+R0844 [truth_or_dare normal funny] What did you honestly think old people were born like?
+R0845 [truth_or_dare teen awkward] Have you ever lost something borrowed and replaced it in secret?
+R0846 [truth_or_dare teen awkward] Did a friend ever stop talking to you over something borrowed?
+R0847 [truth_or_dare teen icebreaker] Are you a saver, a spender or a secret borrower? Explain.
+R0848 [truth_or_dare adult deep] Where is the one spot where you feel nobody can bother you?
+R0849 [truth_or_dare teen funny] What have you bought to copy someone, then felt silly about?
+R0850 [truth_or_dare teen wholesome] What is something you bought that made another person's whole day?
+R0851 [truth_or_dare teen mysterious] Is there something you bought, never used, and still defend?
+R0852 [truth_or_dare teen funny] What item have you bought twice because you forgot you owned it?
+R0853 [truth_or_dare teen deep] What is something free that you value more than anything you bought?
+R0854 [truth_or_dare adult awkward] What have you bought for the home without mentioning the price?
+R0855 [truth_or_dare adult romantic] Toss {partner_name} an imaginary bouquet and explain why they must catch it.
+R0856 [truth_or_dare adult funny] Couples improvise a king and queen greeting subjects. Rivals bow to winners.
+R0857 [truth_or_dare normal funny] Whistle any tune, or try very hard, and take a deep bow.
+R0858 [truth_or_dare teen awkward] Bow to the group as the Emperor Penguin and demand loyalty.
+R0859 [truth_or_dare adult wholesome] Write an imaginary doormat greeting just for {partner_name} and read it with a bow.
+R0860 [truth_or_dare adult funny] Each couple performs a home tour where one of you brags and the other corrects.
+R0861 [truth_or_dare teen awkward] Did you ever pretend something cheap was the expensive brand?
+R0862 [truth_or_dare teen funny] What would you name your own brand of socks, and why?
+R0863 [truth_or_dare adult romantic] Each couple, optional forehead touch while promising one brave future thing.
+R0864 [truth_or_dare adult deep] Which of your partner's brave moments do you still think about?
+R0865 [truth_or_dare adult deep] {player_name}, what has {partner_name} made you braver about?
+R0866 [truth_or_dare adult deep] Which couple has the braver five-year plan? Each explains, group decides.
+R0867 [truth_or_dare teen wholesome] Give {player_name} a pretend medal for bravery in the face of insects.
+R0868 [truth_or_dare normal nostalgic] What is the bravest thing you did as a child without telling anyone?
+R0869 [truth_or_dare adult reckless] What rule of politeness do you break the moment you feel comfortable somewhere?
+R0870 [truth_or_dare normal savage] {sibling_name}, which of {player_name}'s creations did you secretly want to break?
+R0871 [truth_or_dare normal funny] Deliver breaking news about a runaway wheelbarrow with total seriousness.
+R0872 [truth_or_dare adult reckless] Which sensible health rule do you break with real enjoyment?
+R0873 [truth_or_dare adult reckless] Which rule of your life together would you happily break this summer?
+R0874 [truth_or_dare adult chaotic] Each couple, what's the one rule your round-the-world trip would break?
+R0875 [truth_or_dare teen nostalgic] What did you break open your savings for, and was it worth it?
+R0876 [truth_or_dare adult chaotic] What is the most disastrous breakfast you have served to another person?
+R0877 [truth_or_dare adult funny] Each couple, say your favourite breakfast on three; a mismatch means a pouty face.
+R0878 [truth_or_dare adult romantic] Lean your head on {partner_name}'s shoulder while you both plan breakfast, skip if you prefer.
+R0879 [truth_or_dare adult spicy] Each couple, one partner struts, the other provides breathless commentary.
+R0880 [truth_or_dare normal chaotic] Bridge two cups with a sheet of paper and load it with coins.
+R0881 [truth_or_dare normal wholesome] Which natural sight made you stop and go quiet, even briefly?
+R0882 [truth_or_dare adult funny] Compare: which couple owns more mugs, and who keeps bringing them home?
+R0883 [truth_or_dare adult wholesome] Every couple names one person they'd bring on a family dream trip.
+R0884 [truth_or_dare adult deep] Which family rule would you want to bring, and which would your partner refuse?
+R0885 [truth_or_dare adult savage] {sibling_name}, which holiday meltdown of {player_name} do you still bring up?
+R0886 [truth_or_dare adult romantic] Warm {partner_name}'s hands between yours as if the heater just broke, optional.
+R0887 [truth_or_dare teen awkward] What did someone sell you that broke before you reached home?
+R0888 [truth_or_dare adult wholesome] What would the two of you do with one whole day and a broken television?
+R0889 [truth_or_dare adult funny] Each pair, what is the most dramatic thing either of you said over a broken mug?
+R0890 [truth_or_dare teen savage] Give a star rating to everyone's survival skills, with one brutal review.
+R0891 [truth_or_dare teen savage] Deliver a robot's brutally honest report on {player_name}'s organisation skills.
+R0892 [truth_or_dare adult wholesome] Link little fingers with {partner_name} and swear to one bucket-list item, optional.
+R0893 [truth_or_dare adult deep] Are you two building toward calm or toward excitement, and who decided?
+R0894 [truth_or_dare normal chaotic] What's your most chaotic memory of building something with other people?
+R0895 [truth_or_dare adult funny] In pairs, play "the manual is wrong": one reads nonsense, one builds with full faith.
+R0896 [truth_or_dare normal funny] Sell {player_name} a dream home you just built out of napkins.
+R0897 [truth_or_dare adult awkward] Who lasted longer without a working bulb, your pair or theirs? Explain yourselves.
+R0898 [truth_or_dare adult mysterious] Who do you keep bumping into in places that make no sense?
+R0899 [truth_or_dare adult chaotic] Ride an invisible camel over a very bumpy desert while giving a tour.
+R0900 [truth_or_dare teen savage] Who would be the worst business partner for you in this room?
+R0901 [truth_or_dare adult funny] What is your most shameless trick for looking busy while being lazy?
+R0902 [truth_or_dare adult wholesome] Would your ideal home have a family room full of noise or calm corners?
+R0903 [truth_or_dare adult deep] Which of your partner's homely habits calms you more than you expected?
+R0904 [truth_or_dare teen awkward] Keep speaking like a calm wildlife expert until someone laughs.
+R0905 [truth_or_dare normal deep] What's something in nature that helps you feel calm when life is noisy?
+R0906 [truth_or_dare adult funny] Stand like a flamingo and calmly justify your lifestyle choices.
+R0907 [truth_or_dare adult reckless] What daring thing have you done just because the sun finally came out?
+R0908 [truth_or_dare normal mysterious] What object at home makes you wonder where it really came from?
+R0909 [truth_or_dare teen wholesome] Say which person here you would trust to guard the campsite and why.
+R0910 [truth_or_dare teen chaotic] What deal did you regret so much you tried to cancel it?
+R0911 [truth_or_dare normal awkward] What have you told people you can do but really cannot?
+R0912 [truth_or_dare teen funny] Read the next sentence anyone says as an echo from a deep canyon.
+R0913 [truth_or_dare adult mysterious] Each couple, what would your time capsule say that nobody expects?
+R0914 [truth_or_dare adult funny] Each couple, who would be voted captain if your couple got marooned?
+R0915 [truth_or_dare normal funny] Unwrap an imaginary present with the care of someone saving the paper.
+R0916 [truth_or_dare adult spicy] Each couple, take turns giving your partner a red-carpet entrance and review.
+R0917 [truth_or_dare adult romantic] {player_name}, carry an imaginary suitcase for {partner_name} like the perfect porter.
+R0918 [truth_or_dare adult savage] Which of your partner's "I'm a neat person" claims deserves a court case?
+R0919 [truth_or_dare adult mysterious] Where would your secret kissing hideout be in a grand old castle?
+R0920 [truth_or_dare adult awkward] What is the worst moment to have been caught checking yourself out while travelling?
+R0921 [truth_or_dare adult romantic] What did you hope would happen the last time you caught someone's eye in passing?
+R0922 [truth_or_dare adult funny] Whose idea of "a short walk" has caused the most suffering?
+R0923 [truth_or_dare teen icebreaker] Say your name as it would sound echoing round a huge cave.
+R0924 [truth_or_dare adult funny] Howl at the ceiling light and persuade one other player to join you.
+R0925 [truth_or_dare normal awkward] Celebrate a tiny win the way an overexcited footballer would.
+R0926 [truth_or_dare adult romantic] What makes each of you feel chosen at a crowded celebration?
+R0927 [truth_or_dare normal funny] Make up a proverb and explain it as though it is centuries old.
+R0928 [truth_or_dare normal funny] Hold a full medal ceremony for whoever last did the washing up.
+R0929 [truth_or_dare adult wholesome] Each couple performs a tiny ceremony giving your partner a new honorary title.
+R0930 [truth_or_dare normal chaotic] Play two spoons like a world champion and demand an encore.
+R0931 [truth_or_dare normal funny] Commentate on {player_name} drinking water as if it's a world championship.
+R0932 [truth_or_dare teen savage] Rank everyone's chances of taming a dragon and explain the last place.
+R0933 [truth_or_dare teen savage] Forecast, very formally, the chance of {target_name} being late tomorrow.
+R0934 [truth_or_dare teen funny] Hum a spaceship engine and change gear whenever {target_name} claps.
+R0935 [truth_or_dare adult deep] What would you change about how you treat yourself when exhausted?
+R0936 [truth_or_dare adult mysterious] Have you ever had a strong feeling about a journey and changed your plans?
+R0937 [truth_or_dare adult deep] What part of your own routine did you happily change to fit theirs?
+R0938 [truth_or_dare adult deep] Which journey changed what you wanted from life, and how?
+R0939 [truth_or_dare adult chaotic] What was the most reckless change of plan you made at the last minute?
+R0940 [truth_or_dare adult deep] Each couple, what would you want to change about the world together?
+R0941 [truth_or_dare normal nostalgic] Chant a counting-out rhyme to pick who goes next.
+R0942 [truth_or_dare teen chaotic] What is the most chaotic way you have decided who pays?
+R0943 [truth_or_dare adult funny] Whistle like a pressure cooker until {partner_name} comes to check, then charm them.
+R0944 [truth_or_dare adult spicy] Which of your charms only really works when you are on holiday?
+R0945 [truth_or_dare adult funny] Plead with {partner_name} to keep a terrible souvenir, using every ounce of your charm.
+R0946 [truth_or_dare adult spicy] Which of you chases, and which enjoys being chased?
+R0947 [truth_or_dare normal funny] Spin an imaginary hula hoop and keep chatting as if nothing's happening.
+R0948 [truth_or_dare teen savage] What is the cheapest thing {player_name} has done that you witnessed?
+R0949 [truth_or_dare adult romantic] Optional: cheek kisses, one per room you would decorate together, stop at four.
+R0950 [truth_or_dare normal funny] Pinch your own cheeks and say how much you have grown.
+R0951 [truth_or_dare adult romantic] Read a pretend instruction manual on how to cheer up {partner_name} at home.
+R0952 [truth_or_dare adult funny] Be a hotel receptionist delivering terrible news with enormous cheerfulness.
+R0953 [truth_or_dare adult spicy] Where is the most unexpected place you have felt serious chemistry with someone?
+R0954 [truth_or_dare normal mysterious] Open an invisible wooden chest and take out three surprising things.
+R0955 [truth_or_dare adult awkward] When has a child said something mortifying about you in a crowded place?
+R0956 [truth_or_dare normal funny] What was your silliest reason for crying as a child?
+R0957 [truth_or_dare normal awkward] Play a shy child being pushed forward to greet an important guest.
+R0958 [truth_or_dare normal funny] Give a stern speech about how children these days hold their spoons.
+R0959 [truth_or_dare adult funny] What is your most embarrassing comfort television choice for an ill day?
+R0960 [truth_or_dare normal deep] Which elder's opinion still pops into your head when you make a choice?
+R0961 [truth_or_dare adult awkward] Which of your partner's storage choices do you secretly think is wrong?
+R0962 [truth_or_dare normal funny] Freeze as a family group portrait, choosing where everyone must stand.
+R0963 [truth_or_dare adult funny] Be a mosquito explaining why you chose {target_name} out of everyone.
+R0964 [truth_or_dare adult romantic] Which quiet moment at home made you think, "yes, I chose well"?
+R0965 [truth_or_dare adult awkward] What is the worst moment your nose has ever chosen to run?
+R0966 [truth_or_dare adult romantic] {player_name}, plan a date for {partner_name} in a city neither of you knows.
+R0967 [truth_or_dare adult romantic] {player_name}, which city would suit {partner_name} so well it might keep them?
+R0968 [truth_or_dare teen reckless] Claim you can speak to pigeons and hold a short conversation as proof.
+R0969 [truth_or_dare teen awkward] Have you ever claimed a gift was from you when someone else paid?
+R0970 [truth_or_dare adult funny] What do you claim to do on weekends when making small talk?
+R0971 [truth_or_dare normal chaotic] Clap a rhythm and keep going until the whole table copies it.
+R0972 [truth_or_dare adult chaotic] Disco freeze: a neutral player claps, the couple still wobbling loses.
+R0973 [truth_or_dare adult chaotic] Every couple has three tries to clap in sync like a smart kettle, then judge.
+R0974 [truth_or_dare adult awkward] When did you last eat something your partner was clearly saving?
+R0975 [truth_or_dare adult funny] Roar like a lion who is clearly just tired and wants to go home.
+R0976 [truth_or_dare normal chaotic] Conduct the table as an orchestra of taps, squeaks and tongue clicks.
+R0977 [truth_or_dare adult romantic] Which morning with your partner made you wish the clock would stop?
+R0978 [truth_or_dare adult chaotic] Sprint in slow motion for a closing gate, dropping everything you own.
+R0979 [truth_or_dare adult funny] Both close your eyes and point where north is; laugh at the gap.
+R0980 [truth_or_dare adult romantic] Waltz-off with eyes closed: whichever couple laughs last takes it, optional hold.
+R0981 [truth_or_dare adult chaotic] Pack an invisible suitcase that will not close and fight it for twenty seconds.
+R0982 [truth_or_dare normal funny] Do the pulled-off thumb trick and let the youngest inspect it closely.
+R0983 [truth_or_dare normal deep] Which hard time made your family closer than before?
+R0984 [truth_or_dare normal mysterious] What's the closest you've come to feeling like real magic happened?
+R0985 [truth_or_dare adult deep] What tells the people closest to you that you are not coping?
+R0986 [truth_or_dare adult romantic] What is the closest you have felt to someone without saying anything?
+R0987 [truth_or_dare adult awkward] What clothing disaster has happened to you while exercising in front of people?
+R0988 [truth_or_dare adult funny] What item of clothing do you wear at home that must never be seen?
+R0989 [truth_or_dare adult romantic] {player_name}, which of {partner_name}'s house clothes do you secretly love most?
+R0990 [truth_or_dare teen icebreaker] Swap your name for a cloud name and make everyone use it for one round.
+R0991 [truth_or_dare normal mysterious] Give three spooky clues about an object in the room until someone solves it.
+R0992 [truth_or_dare normal funny] Complain as the planet that got kicked out of the club.
+R0993 [truth_or_dare normal chaotic] Report live from Mars as your family's spaceship clumsily lands.
+R0994 [truth_or_dare adult chaotic] Each pair performs hiding all clutter into one cupboard in fifteen seconds.
+R0995 [truth_or_dare adult funny] Make the sound of your own suitcase wheels on cobbles with full commitment.
+R0996 [truth_or_dare normal funny] Peck at the table like a woodpecker tapping out a secret code.
+R0997 [truth_or_dare normal mysterious] Hide a coin in the room's imagination and guide {player_name} with warmer or colder.
+R0998 [truth_or_dare teen mysterious] Which foreign coin or odd token do you keep, and where did it come from?
+R0999 [truth_or_dare normal mysterious] What coincidence in your family history still gives you goosebumps?
+R1000 [truth_or_dare adult awkward] What did you once mistake for romantic interest when they were only cold or tired?
+R1001 [truth_or_dare normal funny] What did you collect with total devotion and no good reason?
+R1002 [truth_or_dare teen funny] Which free thing do you collect even though you never need it?
+R1003 [truth_or_dare normal funny] What did you collect with total seriousness that now makes you laugh?
+R1004 [truth_or_dare adult nostalgic] What did you collect from trips as if it were priceless treasure?
+R1005 [truth_or_dare teen nostalgic] What did you collect so seriously that you had rules about it?
+R1006 [truth_or_dare teen nostalgic] What did you once think your collection would be worth one day?
+R1007 [truth_or_dare teen savage] Whose collection here would you be least excited to inherit?
+R1008 [truth_or_dare normal funny] Give everyone at the table a crayon colour name that suits them perfectly.
+R1009 [truth_or_dare normal deep] When you look at the stars, what question usually comes to mind?
+R1010 [truth_or_dare adult romantic] {player_name}, give {partner_name} your most persuasive reason to come home early tomorrow.
+R1011 [truth_or_dare adult deep] When you come home upset, what do you wish your partner would do first?
+R1012 [truth_or_dare adult wholesome] What comforting thing from your family do you now do for others?
+R1013 [truth_or_dare adult icebreaker] What is your most comforting habit that others might find odd?
+R1014 [truth_or_dare adult savage] Which person at this table would survive worst without their comforts?
+R1015 [truth_or_dare adult funny] Each couple: imitate each other loading the dishwasher, with full commentary.
+R1016 [truth_or_dare adult funny] Commentate on someone standing up as if you were filming rare wildlife.
+R1017 [truth_or_dare normal chaotic] Turn {player_name} into a frog with your spoon wand; they must commit.
+R1018 [truth_or_dare adult spicy] What is your favourite thing to happen on a day with no plans and good company?
+R1019 [truth_or_dare teen funny] What name did you give your dream company, and what did it make?
+R1020 [truth_or_dare adult awkward] What is the worst thing the wind has done to you in company?
+R1021 [truth_or_dare adult awkward] Couples compare: whose home had the longest-running unreturned item, and what is it?
+R1022 [truth_or_dare adult romantic] Each couple, finish together "our dream home must have one huge..." and compare.
+R1023 [truth_or_dare adult nostalgic] Which holiday morning do you still compare all other mornings to?
+R1024 [truth_or_dare normal deep] What does winning mean to you now compared with when you were small?
+R1025 [truth_or_dare normal funny] What's the silliest thing you've been truly competitive about?
+R1026 [truth_or_dare adult savage] Which friend here complains the most once the walk goes uphill?
+R1027 [truth_or_dare adult savage] Who do you know that complains about every single kind of weather?
+R1028 [truth_or_dare adult awkward] When did you loudly complain about someone who turned out to understand every word?
+R1029 [truth_or_dare adult awkward] What did you once complain about to a friend that your partner did with the towels?
+R1030 [truth_or_dare adult savage] If your partner were a flatmate, what would the complaint be?
+R1031 [truth_or_dare adult funny] If your couple ran a hotel, who handles complaints and who hides?
+R1032 [truth_or_dare adult funny] Where have you confidently led everyone that turned out to be completely wrong?
+R1033 [truth_or_dare normal chaotic] Which family gathering ended completely differently from how it was planned?
+R1034 [truth_or_dare adult deep] When did you last let someone else look after you completely?
+R1035 [truth_or_dare adult funny] Which travel rule of yours would sound completely mad to anyone else?
+R1036 [truth_or_dare normal deep] Which family saying turned out to be completely right?
+R1037 [truth_or_dare adult awkward] Greet {target_name} like someone whose name you have completely forgotten.
+R1038 [truth_or_dare adult funny] When did a nap completely ruin something you were looking forward to?
+R1039 [truth_or_dare adult awkward] When has your friendliness on a journey been completely and painfully unreturned?
+R1040 [truth_or_dare adult awkward] When did you misread a romantic signal completely?
+R1041 [truth_or_dare normal funny] When were you most sure you'd won, only to be completely wrong?
+R1042 [truth_or_dare adult spicy] Keep a straight face while {target_name} tries to fluster you with compliments.
+R1043 [truth_or_dare adult romantic] Offer {partner_name} your lap as a pillow for one minute of compliments, optional.
+R1044 [truth_or_dare adult deep] What would a good compromise between your dream and theirs look like?
+R1045 [truth_or_dare adult wholesome] Each partner names one thing you'd never compromise, then find one you happily would.
+R1046 [truth_or_dare normal awkward] When has your confidence about doing something far exceeded your skill?
+R1047 [truth_or_dare normal awkward] Which family custom did you have to explain to a confused guest?
+R1048 [truth_or_dare adult awkward] What did you do the last time you woke up in an unfamiliar room confused?
+R1049 [truth_or_dare adult funny] What does your ideal weekend contain that you would be embarrassed to list?
+R1050 [truth_or_dare adult funny] Which side has the longest-surviving takeaway container, and whose is it?
+R1051 [truth_or_dare adult awkward] What is the earliest you have had to make polite conversation with someone's family?
+R1052 [truth_or_dare adult nostalgic] Which journey together felt short only because of the conversation?
+R1053 [truth_or_dare adult awkward] Stare out an imaginary window while {target_name} tries to start a conversation.
+R1054 [truth_or_dare adult savage] Who do you know that turns every conversation into their workout?
+R1055 [truth_or_dare adult funny] What is your partner's least convincing "I'm not jealous of your holiday" face?
+R1056 [truth_or_dare teen awkward] Try to convince the group you are a real scarecrow for thirty seconds.
+R1057 [truth_or_dare adult romantic] Offer {partner_name} half of your imaginary last biscuit with a heartfelt speech.
+R1058 [truth_or_dare adult chaotic] Who would cope worse with a week of no fixed plans?
+R1059 [truth_or_dare teen chaotic] Get the whole table to copy your weirdest creature walk while seated.
+R1060 [truth_or_dare normal awkward] What did you once do to copy an elder that got you laughed at?
+R1061 [truth_or_dare normal funny] Copy {sibling_name} exactly as they were when they were little.
+R1062 [truth_or_dare normal funny] Copy the face of a famous painting and hold it until someone names it.
+R1063 [truth_or_dare normal nostalgic] Who did you copy when you played at being a grown-up?
+R1064 [truth_or_dare normal wholesome] Name one habit you want to copy from someone at this table.
+R1065 [truth_or_dare adult wholesome] {player_name}, how would you decorate one surprise corner just for {partner_name}?
+R1066 [truth_or_dare teen deep] What is one unfair thing you got and never corrected?
+R1067 [truth_or_dare adult deep] If one of you earned less for a while, how should home costs be shared?
+R1068 [truth_or_dare normal funny] Sign an invisible painting and explain why it costs nine million.
+R1069 [truth_or_dare adult romantic] What is your idea of being spoiled that costs nothing at all?
+R1070 [truth_or_dare teen awkward] When did you pretend you did not want something because it cost too much?
+R1071 [truth_or_dare normal funny] What's the worst costume or prop you ever made and wore proudly?
+R1072 [truth_or_dare adult deep] Do you feel your opinion on our home really counts? Give an example.
+R1073 [truth_or_dare normal nostalgic] Count to ten the way you did when you were the seeker.
+R1074 [truth_or_dare teen chaotic] Re-enact a rocket launch from countdown to wobble using a cup as the rocket.
+R1075 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1} flamingo-stand while naming countries; wobblers lose.
+R1076 [truth_or_dare adult mysterious] Couples, which unexplained place on earth would you investigate as detectives?
+R1077 [truth_or_dare adult wholesome] Couples take turns naming shared wishes; first to run dry hands over victory.
+R1078 [truth_or_dare adult romantic] Couples, one by one: where would you elope if you did it tonight?
+R1079 [truth_or_dare adult deep] Couples, what does your partner do to make hosting feel less stressful?
+R1080 [truth_or_dare adult wholesome] Couples, which home job did you swap because one of you was hopeless at it?
+R1081 [truth_or_dare adult chaotic] All couples limbo under an invisible stick; partners judge each other's style.
+R1082 [truth_or_dare normal funny] Have you ever hummed loudly to cover up a mistake you made?
+R1083 [truth_or_dare adult reckless] Each couple says the craziest thing they'd actually do together this year.
+R1084 [truth_or_dare adult romantic] Each couple creates a ten-second proposal scene with a different twist.
+R1085 [truth_or_dare adult wholesome] Each couple creates a family motto for wherever life takes you.
+R1086 [truth_or_dare normal savage] Which of your own creations would you now quietly disown?
+R1087 [truth_or_dare normal icebreaker] Which creative thing would you try first if you had a free week?
+R1088 [truth_or_dare teen awkward] Say hello to your own hand as if it were a new creature you just found.
+R1089 [truth_or_dare adult chaotic] What is the most unlikely creature you have found somewhere indoors?
+R1090 [truth_or_dare normal wholesome] Trace your hand, turn it into a creature, and introduce your new friend.
+R1091 [truth_or_dare teen funny] Which part of a group gift have you skipped while taking equal credit?
+R1092 [truth_or_dare normal funny] Turn a scribble made by {player_name} into a masterpiece and take all the credit.
+R1093 [truth_or_dare adult chaotic] Which journey of yours would a documentary crew have been thrilled to follow?
+R1094 [truth_or_dare normal funny] Unveil an invention that nobody needs and refuse to hear criticism.
+R1095 [truth_or_dare normal funny] Croak a love of rainy days as the happiest frog in town.
+R1096 [truth_or_dare normal funny] Croon to your imaginary vegetables to encourage them to grow faster.
+R1097 [truth_or_dare normal chaotic] Flap, strut and crow as a rooster who overslept and is panicking.
+R1098 [truth_or_dare normal chaotic] What was the most crowded you have ever seen your home, and why?
+R1099 [truth_or_dare adult romantic] Make {partner_name} a crown from anything nearby and name their kingdom.
+R1100 [truth_or_dare normal wholesome] Let the youngest person crown the oldest with a napkin and a speech.
+R1101 [truth_or_dare teen funny] Deliver the last words of an ice cube slowly melting in the sun.
+R1102 [truth_or_dare adult romantic] Read {partner_name} their fortune from an imaginary tea cup, all about your next home.
+R1103 [truth_or_dare adult mysterious] What did you find in a hotel room drawer or cupboard that raised questions?
+R1104 [truth_or_dare adult awkward] Which gift for the house from your partner did you hide in a cupboard?
+R1105 [truth_or_dare teen reckless] Declare yourself ruler of an unexplored cushion and give your first speech.
+R1106 [truth_or_dare adult awkward] Flirt with a cushion using only facts about motorways.
+R1107 [truth_or_dare normal funny] Be a vending machine with very strong opinions about your customers.
+R1108 [truth_or_dare teen awkward] Explain the water cycle using only gestures until somebody gets it.
+R1109 [truth_or_dare adult romantic] {player_name}, give a ten-second documentary on why {partner_name}'s laugh is dangerous.
+R1110 [truth_or_dare adult spicy] {player_name}, say "you look dangerous tonight" to {partner_name} and explain why.
+R1111 [truth_or_dare adult savage] Which of your partner's "decorations" would vanish first if you dared?
+R1112 [truth_or_dare adult mysterious] What have you imagined doing together that you've never dared suggest?
+R1113 [truth_or_dare teen wholesome] Make up a lullaby for a tiny robot that is scared of the dark.
+R1114 [truth_or_dare adult reckless] {player_name}, invite {partner_name} on an outrageous date and demand an answer now.
+R1115 [truth_or_dare adult romantic] {player_name}, invite {partner_name} to a date at your own dining table with full drama.
+R1116 [truth_or_dare adult romantic] Would you have gone on that energetic date if you had liked them less?
+R1117 [truth_or_dare adult romantic] Each couple reveals a date idea using only three objects in reach.
+R1118 [truth_or_dare adult chaotic] When did one wrong decision send your whole day spinning in another direction?
+R1119 [truth_or_dare adult nostalgic] Which plan from your early days together still deserves to happen?
+R1120 [truth_or_dare adult deep] What did you once enjoy on slow days that you have quietly lost?
+R1121 [truth_or_dare normal wholesome] What simple thing about rainy days do you actually enjoy?
+R1122 [truth_or_dare adult romantic] What rhythm do you two fall into on the third day of a holiday?
+R1123 [truth_or_dare adult icebreaker] What makes you instantly friends with someone on a tired day?
+R1124 [truth_or_dare adult mysterious] Is there somewhere you go on days off that your friends do not know?
+R1125 [truth_or_dare adult romantic] Give {partner_name} a gentle head scratch as a reward for surviving shopping day, optional.
+R1126 [truth_or_dare adult chaotic] What went horribly wrong the last time you tried to have a relaxing day?
+R1127 [truth_or_dare adult romantic] What is your idea of a perfect rainy day stuck somewhere together?
+R1128 [truth_or_dare adult romantic] {player_name}, what small thing could {partner_name} leave on your pillow to make your day?
+R1129 [truth_or_dare adult wholesome] {player_name}, list three ways you would welcome {partner_name} on their worst day.
+R1130 [truth_or_dare adult deep] What time of day do you miss someone the most?
+R1131 [truth_or_dare adult romantic] Which rainy day would you relive just for the person you were with?
+R1132 [truth_or_dare adult funny] Who delivers the saddest funeral speech for a dead succulent, {couple_1_player_2} or {couple_2_player_1}?
+R1133 [truth_or_dare adult funny] What do you pretend not to notice so that someone else deals with it?
+R1134 [truth_or_dare teen funny] What deal did you make with {sibling_name} that still has not been honoured?
+R1135 [truth_or_dare adult deep] Where would each of you choose to spend your final decades?
+R1136 [truth_or_dare adult deep] What has watching the sea ever helped you decide?
+R1137 [truth_or_dare normal mysterious] Hoot twice and let the table decide what the secret warning means.
+R1138 [truth_or_dare adult romantic] Optional, each couple does a thumb-wrestle to decide who makes tomorrow's tea.
+R1139 [truth_or_dare adult funny] Turn yourself into a tortoise defending its decision to take the slow route.
+R1140 [truth_or_dare adult funny] Translate {partner_name}'s next yawn into a passionate declaration of love.
+R1141 [truth_or_dare adult awkward] What would you pretend to like so your partner could keep their decor?
+R1142 [truth_or_dare adult romantic] Dedicate an imaginary star to someone here and name it for a reason.
+R1143 [truth_or_dare teen wholesome] Name a star after someone here and give the dedication speech.
+R1144 [truth_or_dare normal funny] Defend your new invention, the spoon with a hole, to nervous investors.
+R1145 [truth_or_dare teen funny] What is your weakest point: sales, snacks, stationery or shoes? Defend it.
+R1146 [truth_or_dare adult romantic] When did a delay turn into a few hours you never wanted to end?
+R1147 [truth_or_dare adult awkward] When did you stand up to get off far too early and pretend it was deliberate?
+R1148 [truth_or_dare teen savage] Deliver an honest nature documentary about the group's worst snack habit.
+R1149 [truth_or_dare adult savage] Deliver a nature documentary on {target_name}'s habits when hungry on a trip.
+R1150 [truth_or_dare normal funny] Deliver a weather report the way a village elder would, using your knees.
+R1151 [truth_or_dare teen awkward] Deliver a solemn speech for a melted snowman.
+R1152 [truth_or_dare adult spicy] Each couple: one partner describes the other like a luxury travel destination.
+R1153 [truth_or_dare adult spicy] Which of your partner's kisses deserves an encore tonight?
+R1154 [truth_or_dare teen wholesome] Who at this table deserves a refund on all their kindness?
+R1155 [truth_or_dare adult romantic] Each couple designs a keepsake for this very evening using words only.
+R1156 [truth_or_dare adult funny] React to unexpected turbulence while trying desperately to look like a frequent flyer.
+R1157 [truth_or_dare teen funny] Pretend a fork is a metal detector and search {player_name} for treasure-level secrets.
+R1158 [truth_or_dare adult romantic] What did you fear would scare your partner off, but didn't?
+R1159 [truth_or_dare normal funny] Direct {player_name} as a puppet on strings who has just woken up.
+R1160 [truth_or_dare adult savage] Whose sense of direction here would get an entire village lost?
+R1161 [truth_or_dare adult wholesome] Give the group directions to your happiest place using only landmarks.
+R1162 [truth_or_dare teen mysterious] Give directions to a hidden treasure in this room using riddles only.
+R1163 [truth_or_dare adult funny] When have you pretended to understand directions and then ignored every word?
+R1164 [truth_or_dare adult funny] Which landmark disappointed you so much that you took it personally?
+R1165 [truth_or_dare adult funny] Which of you thinks the home is "fine" when the other sees a disaster?
+R1166 [truth_or_dare normal awkward] Which family nickname do you hope your friends never discover?
+R1167 [truth_or_dare teen reckless] Put on a full opera about a worm discovering sunlight.
+R1168 [truth_or_dare adult awkward] What did a partner discover about you within a week of staying over?
+R1169 [truth_or_dare teen awkward] When did you overhear your present being discussed before you got it?
+R1170 [truth_or_dare adult romantic] {player_name}, serenade {partner_name} about their excellent dishwashing, four lines only.
+R1171 [truth_or_dare adult romantic] {player_name}, what habit of {partner_name} did you dislike at first and now would miss?
+R1172 [truth_or_dare normal deep] What would your eight-year-old self be most surprised that you kept doing?
+R1173 [truth_or_dare adult spicy] What have you noticed someone doing while stretching that made you lose focus?
+R1174 [truth_or_dare adult funny] What do you hum, say or mutter while doing something tedious at home?
+R1175 [truth_or_dare adult wholesome] What do you think each couple here will be doing when they retire?
+R1176 [truth_or_dare adult funny] Imitate a dolphin trying to explain a very serious problem.
+R1177 [truth_or_dare adult romantic] What small domestic thing has made you fancy someone much more?
+R1178 [truth_or_dare normal funny] Set up three things as dominoes and topple them like it's a huge event.
+R1179 [truth_or_dare adult romantic] Which goodbye-at-the-door habit would you like the two of you to keep forever?
+R1180 [truth_or_dare adult wholesome] {player_name}, hand {partner_name} an invisible key and say what the door opens to.
+R1181 [truth_or_dare normal mysterious] Is there a family heirloom whose real story you secretly doubt?
+R1182 [truth_or_dare adult deep] What kind of noise at home drains you, and does your partner know?
+R1183 [truth_or_dare adult funny] {player_name}, propose a holiday to {partner_name} with full opera drama.
+R1184 [truth_or_dare teen funny] Do a dramatic reading of an imaginary shampoo label as a star weather reporter.
+R1185 [truth_or_dare adult spicy] Fan yourself dramatically while {partner_name} simply stands there looking good.
+R1186 [truth_or_dare teen savage] Which friend's latest obsession will end up in a drawer first?
+R1187 [truth_or_dare adult romantic] {player_name}, what would your partner find in your drawer that proves you are sentimental?
+R1188 [truth_or_dare adult awkward] Which drawer would you hate your partner to open in front of guests?
+R1189 [truth_or_dare adult deep] Which season do you dread, and what are you really dreading?
+R1190 [truth_or_dare normal mysterious] Which dream about flying, forests or oceans has stayed with you?
+R1191 [truth_or_dare adult romantic] Hold {partner_name}'s hand and give a house tour of your dream place; skip if shy.
+R1192 [truth_or_dare adult mysterious] Do you have a dream that keeps returning, and what happens in it?
+R1193 [truth_or_dare adult deep] Each couple, name a sacrifice you'd make so your partner's dream happens.
+R1194 [truth_or_dare adult romantic] What would you put in our dream home purely to make your partner happy?
+R1195 [truth_or_dare adult deep] Which dream place do you keep putting off, and what is really stopping you?
+R1196 [truth_or_dare adult mysterious] What dream for the two of you have you never said out loud?
+R1197 [truth_or_dare adult spicy] {player_name}, where do your eyes go when {partner_name} is dressed up?
+R1198 [truth_or_dare adult spicy] Each couple answers: who flirts harder when you two are all dressed up?
+R1199 [truth_or_dare teen chaotic] Lead a ten-second emergency drill for a sudden invasion of very polite ducks.
+R1200 [truth_or_dare adult awkward] What is the most personal thing a taxi driver has got out of you?
+R1201 [truth_or_dare adult spicy] Drop an imaginary ticket and react as if a gorgeous passenger returned it.
+R1202 [truth_or_dare normal chaotic] Do a slow-motion replay of a family member dropping the sweets.
+R1203 [truth_or_dare teen funny] Be a penguin who has dropped its only important pebble.
+R1204 [truth_or_dare normal funny] Drum a famous tune on the table until someone finally guesses it.
+R1205 [truth_or_dare adult chaotic] Spoon-and-pot drum off: {couple_1_player_1}'s side versus {couple_2_player_1}'s, using only hands on knees.
+R1206 [truth_or_dare adult funny] Waddle, quack and lead the two nearest players in a duckling line.
+R1207 [truth_or_dare normal funny] Glide like an eagle, then spot something embarrassing on the ground.
+R1208 [truth_or_dare adult spicy] Which holiday memory would make your ears go red if told in full?
+R1209 [truth_or_dare normal mysterious] Hold any object to your ear and report what it remembers.
+R1210 [truth_or_dare adult nostalgic] Which early mismatch between you has turned into a favourite joke?
+R1211 [truth_or_dare normal wholesome] Name a star after {player_name} and explain why they earned it.
+R1212 [truth_or_dare adult funny] What is the most unnecessary thing you have done to earn a treat?
+R1213 [truth_or_dare teen chaotic] Make a sound for tornado, earthquake and snowfall, one after another.
+R1214 [truth_or_dare adult wholesome] What tiny ritual would make your mornings together easier?
+R1215 [truth_or_dare adult romantic] {player_name}, what would you grow on a windowsill because {partner_name} loves eating it?
+R1216 [truth_or_dare teen savage] Which of us would be fooled first by "limited edition"?
+R1217 [truth_or_dare adult deep] Where do you feel your effort at home goes unseen, and who should see it?
+R1218 [truth_or_dare teen deep] What matters more to you in a present, price or effort, honestly?
+R1219 [truth_or_dare adult awkward] What thing of yours does your partner tolerate with visible effort?
+R1220 [truth_or_dare normal funny] Give {player_name} a nickname in the style of your family elders.
+R1221 [truth_or_dare normal wholesome] Which elder has forgiven you for something without making a fuss?
+R1222 [truth_or_dare normal wholesome] Which elder's laugh can you hear in your head right now?
+R1223 [truth_or_dare normal savage] Which elder would be the toughest judge of how you live now?
+R1224 [truth_or_dare normal funny] Lecture a spoon about respecting its elders.
+R1225 [truth_or_dare adult funny] When did you realise far too late you were in somebody else's seat?
+R1226 [truth_or_dare adult savage] Which of your own travel habits would you hate in someone else?
+R1227 [truth_or_dare normal funny] What have you kept from a project that everyone else would throw out?
+R1228 [truth_or_dare teen nostalgic] What did you outgrow but still refuse to let anyone else have?
+R1229 [truth_or_dare adult spicy] What do you secretly hope happens when the house is finally empty?
+R1230 [truth_or_dare normal deep] Is there a talent you wish someone had encouraged when you were young?
+R1231 [truth_or_dare normal deep] What quarrel in your family's past do you wish had ended sooner?
+R1232 [truth_or_dare adult mysterious] Where did you end up once without knowing how you had got there?
+R1233 [truth_or_dare adult wholesome] Each couple promises one small outing before the month ends.
+R1234 [truth_or_dare adult deep] What are you most tired of pretending you have the energy for?
+R1235 [truth_or_dare adult mysterious] What habit do you hide from your partner because you enjoy it too much?
+R1236 [truth_or_dare teen awkward] When could you not join friends because you did not have enough?
+R1237 [truth_or_dare adult deep] Each couple, what does "enough" look like for your life together?
+R1238 [truth_or_dare adult funny] Which couple here would you trust to plan your entire holiday, and why?
+R1239 [truth_or_dare adult deep] What do you envy about how your friends spend their free time?
+R1240 [truth_or_dare adult deep] What makes you want to escape to another room, honestly?
+R1241 [truth_or_dare adult romantic] What makes you feel most wanted on an ordinary evening at home?
+R1242 [truth_or_dare adult chaotic] What is the fastest you have ever had to repack everything, and why?
+R1243 [truth_or_dare normal funny] Repeat everything {player_name} says, parrot style, until they giggle.
+R1244 [truth_or_dare adult chaotic] Which couple here would win a flirting olympics, and on what evidence?
+R1245 [truth_or_dare normal wholesome] Give {player_name} a flower name and explain exactly why it fits.
+R1246 [truth_or_dare adult savage] Whose partner here is most likely exaggerating their mountain stories?
+R1247 [truth_or_dare normal funny] Play a snail giving an exciting speech about your top speed.
+R1248 [truth_or_dare adult deep] Which part of sharing a home with someone excites you more than it scares you?
+R1249 [truth_or_dare adult romantic] {player_name}, what is your favourite excuse to be near {partner_name} while they work?
+R1250 [truth_or_dare adult awkward] What is the worst excuse you gave for leaving a gathering to go home?
+R1251 [truth_or_dare teen funny] What excuse do you use when you really do not want to lend something?
+R1252 [truth_or_dare adult spicy] Which is harder to resist in someone, their sleepy smile or their post-exercise glow?
+R1253 [truth_or_dare normal icebreaker] What is one job someone in your family had that no longer exists?
+R1254 [truth_or_dare adult romantic] Flirt with {partner_name} using a measuring tape that does not exist.
+R1255 [truth_or_dare adult romantic] Which gift for the home from your partner did you not expect to treasure?
+R1256 [truth_or_dare adult deep] What did you expect your partner to know without being told?
+R1257 [truth_or_dare teen reckless] Lead a short expedition under the table and report one major finding.
+R1258 [truth_or_dare teen nostalgic] What did you think was very expensive when you were six?
+R1259 [truth_or_dare normal chaotic] Which of your experiments went spectacularly, explosively wrong?
+R1260 [truth_or_dare normal mysterious] Has anything ever happened at an old family home that nobody could explain?
+R1261 [truth_or_dare teen funny] Move like a jellyfish for twenty seconds while explaining your plans for the weekend.
+R1262 [truth_or_dare teen savage] Give {player_name} a scientific Latin-sounding name and explain what it means.
+R1263 [truth_or_dare adult awkward] How often do you nod while your partner explains how to load something?
+R1264 [truth_or_dare adult wholesome] Give {target_name} a souvenir made from something on the table and explain it.
+R1265 [truth_or_dare adult reckless] Each couple, what would you do with a free month and no explanations?
+R1266 [truth_or_dare adult nostalgic] What was your proudest moment of exploring somewhere with no grown-up watching?
+R1267 [truth_or_dare teen icebreaker] Teach the group a secret explorer handshake and test them on it.
+R1268 [truth_or_dare normal funny] Sway like a tree in a gale while keeping a straight face.
+R1269 [truth_or_dare teen funny] Make the face of a pufferfish who has just heard shocking news.
+R1270 [truth_or_dare adult funny] Have you ever faked being ill so well that you fooled yourself?
+R1271 [truth_or_dare adult romantic] {player_name}, what did {partner_name} do on a trip that made you fall harder?
+R1272 [truth_or_dare adult funny] What did you last fall over, and who reacted worst?
+R1273 [truth_or_dare normal mysterious] What family story do you suspect has been polished far too much?
+R1274 [truth_or_dare normal wholesome] What is one thing your family does that feels like pure home?
+R1275 [truth_or_dare normal wholesome] Welcome {player_name} into your home with your family's full hosting routine.
+R1276 [truth_or_dare normal chaotic] What is the funniest thing that happened during a family prayer or speech?
+R1277 [truth_or_dare normal funny] Pretend to read the future from tea leaves, using only family gossip from 1950.
+R1278 [truth_or_dare normal deep] Which family trait do you hope stops with your generation?
+R1279 [truth_or_dare normal mysterious] What is a family talent or quirk that skips generations in strange ways?
+R1280 [truth_or_dare normal wholesome] Offer everyone a seat like the most generous host your family knows.
+R1281 [truth_or_dare normal funny] What did you insist on wearing until your family had to hide it?
+R1282 [truth_or_dare normal mysterious] Is there a person in your family history you wish you knew more about?
+R1283 [truth_or_dare normal deep] If your family had a motto from its past, what would it honestly be?
+R1284 [truth_or_dare teen mysterious] What purchase do you still not want your family to know the price of?
+R1285 [truth_or_dare normal funny] Sneeze the way the loudest person in your family sneezes.
+R1286 [truth_or_dare normal savage] Which family member turns every memory into a story about themselves?
+R1287 [truth_or_dare teen chaotic] What is the wildest thing you tried to sell to a family member?
+R1288 [truth_or_dare normal deep] When did you first notice your family had less or more than others?
+R1289 [truth_or_dare normal nostalgic] What did your family win once and never stop talking about?
+R1290 [truth_or_dare normal funny] Sell us a wooden spoon as a priceless family treasure.
+R1291 [truth_or_dare normal funny] What is the most useless skill someone in your family proudly taught you?
+R1292 [truth_or_dare normal nostalgic] Teach {player_name} one word from your family's way of talking.
+R1293 [truth_or_dare normal icebreaker] Which tradition from another family did you wish yours had?
+R1294 [truth_or_dare adult spicy] What is the most tempting offer you have had from someone while far from home?
+R1295 [truth_or_dare adult mysterious] What small sign from nature have you taken far too seriously?
+R1296 [truth_or_dare teen funny] Order a meal using only the noises of a farm at sunrise.
+R1297 [truth_or_dare teen savage] If friendship had prices, whose would rise the fastest, and why?
+R1298 [truth_or_dare teen savage] Who here would sell your secret the fastest, and for what price?
+R1299 [truth_or_dare teen savage] Which person here would invoice you for a favour if they could?
+R1300 [truth_or_dare teen icebreaker] What did you last trade with someone, even just a favour?
+R1301 [truth_or_dare normal funny] Spread a "rumour" about which spoon is Grandma's secret favourite.
+R1302 [truth_or_dare adult romantic] What is your favourite place to rest your head on another person?
+R1303 [truth_or_dare adult spicy] Where is your favourite spot to be kissed, keeping it polite?
+R1304 [truth_or_dare teen reckless] Which person here would you not lend your favourite thing to?
+R1305 [truth_or_dare teen wholesome] Give a standing ovation to your favourite thing in nature.
+R1306 [truth_or_dare adult romantic] {player_name}, what would {partner_name} have to do to win your favourite seat tonight?
+R1307 [truth_or_dare adult romantic] Which of your partner's features would you choose to paint?
+R1308 [truth_or_dare adult romantic] Which of your own features did you only like after your partner praised it?
+R1309 [truth_or_dare teen funny] What fee would you introduce in your house if you made the rules?
+R1310 [truth_or_dare teen icebreaker] What could you teach someone for a fee tomorrow?
+R1311 [truth_or_dare adult deep] When do you feel your partner is most fully themselves?
+R1312 [truth_or_dare normal wholesome] Who at this table first made you feel you were good at something?
+R1313 [truth_or_dare adult deep] What would make you feel like a guest in your own home?
+R1314 [truth_or_dare adult romantic] What would you want guests to feel about the two of you when they leave?
+R1315 [truth_or_dare adult icebreaker] What one thing instantly makes you feel healthy, even if it does nothing?
+R1316 [truth_or_dare teen deep] Do you ever feel jealous of what a friend gets at home?
+R1317 [truth_or_dare adult wholesome] What does a friend do that makes you feel immediately rested?
+R1318 [truth_or_dare teen deep] What do you spend on that is really about feeling included?
+R1319 [truth_or_dare adult spicy] What small touch from someone instantly stops you feeling sleepy?
+R1320 [truth_or_dare adult deep] What are you ready to risk for a life that feels less ordinary?
+R1321 [truth_or_dare adult deep] When did you last feel lonely even with your partner in the next room?
+R1322 [truth_or_dare adult deep] When do you feel most looked after without your partner saying a word?
+R1323 [truth_or_dare adult deep] Which place in nature makes your problems feel small, and why?
+R1324 [truth_or_dare normal wholesome] Which person made an ordinary season feel special for you?
+R1325 [truth_or_dare adult romantic] {player_name}, which season feels most like {partner_name}, and why?
+R1326 [truth_or_dare adult spicy] Do you prefer being the one who sweeps or the one swept off their feet?
+R1327 [truth_or_dare adult wholesome] Every couple, what was the first item you both fell in love with for home?
+R1328 [truth_or_dare adult spicy] What would make you miss your stop on purpose for a fellow passenger?
+R1329 [truth_or_dare normal nostalgic] Which friend's house felt like a second home, and why?
+R1330 [truth_or_dare adult nostalgic] What was the first trip where you felt like a real grown-up?
+R1331 [truth_or_dare normal icebreaker] What is the first thing you made by hand and felt proud of?
+R1332 [truth_or_dare adult romantic] What is the most hopeful you have felt on the way to see somebody?
+R1333 [truth_or_dare adult romantic] {player_name}, which trip with {partner_name} felt like a turning point for you both?
+R1334 [truth_or_dare adult savage] Which friend would you trust least to look after you with a fever?
+R1335 [truth_or_dare normal funny] How long would you last without humming, tapping or fiddling with something?
+R1336 [truth_or_dare adult deep] What fight about the house would you like to never have, and why?
+R1337 [truth_or_dare adult romantic] Flirt with {partner_name} using only words you would find on a soup packet.
+R1338 [truth_or_dare adult savage] Whose holiday rest habits do you secretly find ridiculous?
+R1339 [truth_or_dare adult romantic] What habit of yours on holiday would a new partner find unexpectedly sweet?
+R1340 [truth_or_dare teen mysterious] What did you once find inside something second-hand?
+R1341 [truth_or_dare adult mysterious] Which of your partner's moods do you find strangely irresistible?
+R1342 [truth_or_dare adult spicy] Each couple: what did you both first find irresistible? Answer in turns.
+R1343 [truth_or_dare adult deep] Who taught you it was fine to do nothing sometimes?
+R1344 [truth_or_dare teen chaotic] Start a slow rainstorm with finger taps and get everyone to join until it pours.
+R1345 [truth_or_dare normal funny] What did you insist was finished when everyone could see it wasn't?
+R1346 [truth_or_dare adult funny] What will your partner still be promising to fix in forty years?
+R1347 [truth_or_dare adult romantic] Fix {partner_name}'s hair gently as though you are both late for a house warming, optional.
+R1348 [truth_or_dare normal chaotic] Saw {player_name} in half with an invisible saw, then fix your mistake.
+R1349 [truth_or_dare adult chaotic] What happened the last time you tried to fix something at home yourself?
+R1350 [truth_or_dare teen chaotic] What happened when you tried to fix something instead of paying for repairs?
+R1351 [truth_or_dare adult deep] What are you still running from that no holiday has managed to fix?
+R1352 [truth_or_dare adult romantic] What is the loveliest way your partner has fixed something that was not a thing?
+R1353 [truth_or_dare adult funny] {player_name}, which of your own habits would make you a hard flatmate?
+R1354 [truth_or_dare adult spicy] {couple_1_player_1} and {couple_2_player_2}, flirt with partners using only geography words.
+R1355 [truth_or_dare adult spicy] What tiny thing at home gets your partner flirting, without them knowing you use it?
+R1356 [truth_or_dare adult spicy] Stare-down with flirting: {couple_1_player_1} and {couple_1_player_2} versus the other pair. First laugh loses.
+R1357 [truth_or_dare adult spicy] What is the flirtiest thing that has ever been said to you while queuing?
+R1358 [truth_or_dare adult funny] {player_name}, moonwalk toward {partner_name} and hand them an invisible flower.
+R1359 [truth_or_dare adult romantic] Fluff an imaginary pillow and tuck {partner_name} in, with an optional forehead touch.
+R1360 [truth_or_dare adult funny] What is the longest you have followed the wrong group on a guided tour?
+R1361 [truth_or_dare normal funny] Name your time machine and give one rule every passenger must follow.
+R1362 [truth_or_dare adult wholesome] {player_name}, what thing of {partner_name}'s did you make room for, and are now fond of?
+R1363 [truth_or_dare normal funny] Have you ever pretended to solve something by quietly forcing the pieces?
+R1364 [truth_or_dare adult funny] Each couple gives a weather forecast for their next year together.
+R1365 [truth_or_dare adult wholesome] Which small habit of your partner's do you want to keep forever?
+R1366 [truth_or_dare adult wholesome] {player_name}, which job would you take over forever as a present to {partner_name}?
+R1367 [truth_or_dare adult deep] What is something you want to be forgiven for before you both grow old?
+R1368 [truth_or_dare teen awkward] Have you let someone pay twice because you forgot to mention it?
+R1369 [truth_or_dare normal wholesome] What did someone older once do for you that they probably forgot?
+R1370 [truth_or_dare adult chaotic] Be a squirrel who has forgotten every hiding place and is losing it.
+R1371 [truth_or_dare normal awkward] Shake hands with everyone as a very formal guest from 1920.
+R1372 [truth_or_dare teen savage] Who here would lose a fortune by trusting a very friendly seller?
+R1373 [truth_or_dare adult deep] What matters more to you in a home: order, warmth, or freedom?
+R1374 [truth_or_dare teen savage] What would your friends put on a warning label about your shopping?
+R1375 [truth_or_dare adult funny] Hop to the other side of the table like a suspicious frog.
+R1376 [truth_or_dare adult funny] What do you secretly hope the person in front does in a queue?
+R1377 [truth_or_dare normal chaotic] Make a full thunderstorm together using only hands, voices and the table.
+R1378 [truth_or_dare adult deep] What do you need from your partner when the house is noisy and your head is full?
+R1379 [truth_or_dare adult romantic] What did your partner say that made the future sound like fun?
+R1380 [truth_or_dare normal wholesome] What is something {player_name} does that makes playing more fun?
+R1381 [truth_or_dare normal funny] Play an invisible piano and get furious at one very stubborn key.
+R1382 [truth_or_dare adult deep] Which value of your partner's would you want guiding your whole future?
+R1383 [truth_or_dare adult wholesome] Hold {partner_name}'s hand and walk them through your perfect future morning, optional.
+R1384 [truth_or_dare adult mysterious] Read {player_name}'s holiday future in the lines of an imaginary map.
+R1385 [truth_or_dare adult spicy] What is the most obvious hint you gave someone on a trip that they missed?
+R1386 [truth_or_dare adult deep] Partners, who gave up more during the last room makeover, and are they over it?
+R1387 [truth_or_dare teen wholesome] Give the quietest person a gentle tour of your imaginary treehouse.
+R1388 [truth_or_dare adult wholesome] {player_name}, gently massage {partner_name}'s shoulders while planning next summer, optional.
+R1389 [truth_or_dare adult wholesome] Rock gently with {partner_name} as if on a porch at sunset, optional.
+R1390 [truth_or_dare adult funny] {player_name}, model your honeymoon outfit for {partner_name} using only gestures.
+R1391 [truth_or_dare adult spicy] Which part of packing for a romantic getaway do you overthink the most?
+R1392 [truth_or_dare adult romantic] Which couple can stay nose to nose longest without giggling? Optional.
+R1393 [truth_or_dare teen funny] Stretch like a giraffe reaching for the last leaf on the tallest tree.
+R1394 [truth_or_dare adult spicy] When were you last gladly late because of someone?
+R1395 [truth_or_dare normal funny] Stamp and seal an imaginary letter, then look for your lost glasses.
+R1396 [truth_or_dare normal icebreaker] Are you the neat maker or the glorious mess, and who proves it?
+R1397 [truth_or_dare teen mysterious] What secret savings goal have you never said out loud?
+R1398 [truth_or_dare adult spicy] What would you wear if the only goal was stunning your partner?
+R1399 [truth_or_dare adult deep] If you could send one warning to the couple you'll be, what goes in it?
+R1400 [truth_or_dare adult chaotic] {player_name}, you both win a year off. What goes wrong first?

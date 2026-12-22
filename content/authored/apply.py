@@ -107,6 +107,75 @@ def main(commit: bool) -> None:
               "| foreign key violations:", len(cursor.execute("pragma foreign_key_check").fetchall()))
 
 
+def report() -> None:
+    """Coverage, safety and duplicate figures for the cards now in the database, written to docs."""
+    library.setup_django()
+    from apps.content.eligibility import FAMILY_RELATIONSHIPS, is_family_sensitive
+    from apps.content.models import QuestionTemplate, ReviewStatus
+    from apps.content.readability import reading_report
+    from apps.content.validators import screen_template_content
+
+    cards = list(QuestionTemplate.objects.filter(
+        review_status__in=[ReviewStatus.DRAFT, ReviewStatus.APPROVED], is_synthetic=False,
+    ).exclude(provenance="gemini").prefetch_related("localizations"))
+    tables: dict[str, Counter] = {name: Counter() for name in (
+        "Category", "Game", "Mood", "Intensity", "Who plays", "Relationship allowed", "Physical contact",
+        "Plain English", "Status")}
+    unsafe, leaks, age, wording = [], [], [], Counter()
+    for card in cards:
+        loc = next(x for x in card.localizations.all() if x.locale == "en")
+        options = loc.options_localized or []
+        couples = "5k" in str(card.content_pack)
+        tables["Category"]["adult couples" if couples else card.maturity_bucket] += 1
+        tables["Game"][card.game_id] += 1
+        tables["Mood"][card.primary_mood] += 1
+        tables["Intensity"][f"I{card.intensity}"] += 1
+        tables["Who plays"][card.targeting_type] += 1
+        tables["Relationship allowed"].update(card.allowed_relationships or ["any"])
+        tables["Physical contact"][card.physical_contact_type] += 1
+        tables["Plain English"][reading_report(loc.prompt_text, options).level] += 1
+        tables["Status"][card.review_status] += 1
+        wording[" ".join([loc.prompt_text, *options]).lower()] += 1
+        if not screen_template_content(
+                loc.prompt_text, maturity_bucket=card.maturity_bucket, mood_tags=card.mood_tags,
+                game_id=card.game_id, prompt_kind=card.prompt_kind,
+                allowed_relationships=card.allowed_relationships, physical_contact_type=card.physical_contact_type,
+                targeting_type=card.targeting_type, options=options).passed:
+            unsafe.append(card.canonical_key)
+        sensitive = is_family_sensitive(
+            content_pack=card.content_pack, primary_mood=card.primary_mood, mood_tags=card.mood_tags,
+            adult_category=card.adult_category, romantic_contact=card.romantic_contact,
+            physical_contact_type=card.physical_contact_type, texts=[loc.prompt_text, *options])
+        if sensitive and not FAMILY_RELATIONSHIPS <= set(card.prohibited_relationships or []):
+            leaks.append(card.canonical_key)
+        if card.maturity_bucket != "adult" and (card.romantic_contact or card.primary_mood == "spicy"
+                                                or card.physical_contact_type != "none"):
+            age.append(card.canonical_key)
+
+    lines = ["# Content report", "",
+             f"Cards in the database (drafts and approved): {len(cards):,}. Generated "
+             f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC.",
+             "", "Review was done by an AI reviewer. **No human playtest has been run.** Only approved cards can be "
+             "played.", "", "## Safety and duplicates", "",
+             "| Check | Cards flagged |", "|---|---:|",
+             f"| Fails the content safety screen | {len(unsafe)} |",
+             f"| Romantic or contact card that family members could receive | {len(leaks)} |",
+             f"| Spicy or contact card outside adults | {len(age)} |",
+             f"| Exact same wording as another card | {sum(n - 1 for n in wording.values() if n > 1)} |",
+             f"| Removed during staging as repeats of an idea | {len(library.dropped()):,} |", ""]
+    for title, counter in tables.items():
+        lines += [f"## {title}", "", f"| {title} | Cards |", "|---|---:|"]
+        lines += [f"| {name} | {number:,} |" for name, number in counter.most_common()]
+        lines.append("")
+    target = library.BACKEND.parent / "docs" / "CONTENT_REPORT.md"
+    target.write_text("\n".join(lines), encoding="utf-8")
+    print(f"{len(cards):,} cards; unsafe {len(unsafe)}, family leaks {len(leaks)}, age {len(age)}")
+    print(f"written to {target.name}")
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    main("--commit" in sys.argv[1:])
+    if "--report" in sys.argv[1:]:
+        report()
+    else:
+        main("--commit" in sys.argv[1:])

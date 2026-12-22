@@ -1,0 +1,1563 @@
+## truth cat=couple_romantic_questions
+romantic|1|{player_name}, what does {partner_name} do at home that quietly makes you fall for them again?||couple
+wholesome|1|{player_name}, which sound tells you {partner_name} is home, and how do you feel?||couple
+romantic|2|{player_name}, when did a place first feel like home because {partner_name} was in it?||couple
+wholesome|1|What is one tiny chore your partner does that you secretly count as love?||couple
+romantic|2|{player_name}, describe your perfect slow Sunday at home with {partner_name}, hour by hour.||couple
+romantic|1|Which dish would you learn properly just to see your partner's face?||couple
+deep|2|What did your childhood home get right that you want to copy together?||couple
+deep|3|What did you grow up seeing at home that you never want us to do?||couple
+romantic|2|{player_name}, what habit of {partner_name} did you dislike at first and now would miss?||couple
+romantic|2|Which corner of a home feels most like "ours" to you, and why?||couple
+wholesome|1|{player_name}, what do you do to look after {partner_name} when they are ill in bed?||couple
+romantic|2|What would you put in our dream home purely to make your partner happy?||couple
+wholesome|1|{player_name}, which of your partner's recipes would you ask for after a terrible week?||couple
+deep|3|When you come home upset, what do you wish your partner would do first?||couple
+romantic|3|{player_name}, what does {partner_name} look like first thing in the morning that you adore?||couple
+romantic|2|What ordinary weeknight with your partner would you happily live again?||couple
+wholesome|1|Which object in your home would you save because it reminds you of your partner?||couple
+romantic|2|{player_name}, what small thing could {partner_name} leave on your pillow to make your day?||couple
+nostalgic|2|What was the first thing your partner ever cooked for you, and how honest were you?||couple
+romantic|3|{player_name}, which room holds your sweetest memory of {partner_name}?||couple
+wholesome|2|What rule would you invent for our home so nobody goes to sleep annoyed?||couple
+romantic|1|{player_name}, what would you name your home with {partner_name} if it had a sign?||couple
+deep|2|Which part of sharing a home with someone excites you more than it scares you?||couple
+romantic|2|What song should play while the two of you unpack the very last box?||couple
+wholesome|1|{player_name}, what does {partner_name} say at night that helps you sleep?||couple
+deep|3|What kind of help from your partner at home means more than any gift?||couple
+romantic|2|If tonight's power went out, how would you make it romantic for your partner?||couple
+funny|2|{player_name}, what annoying thing does {partner_name} do that is secretly very cute?||couple
+romantic|3|What does your partner do in the kitchen that makes you want to hug them?||couple
+wholesome|2|{player_name}, how can you tell {partner_name} had a bad day before they say anything?||couple
+romantic|1|Which plant would you give your partner to stand for your relationship, and why?||couple
+wholesome|1|What would a pet say is the sweetest thing about the two of you?||couple
+romantic|2|{player_name}, what would you cook to say sorry to {partner_name}?||couple
+deep|2|What does "coming home to someone" mean to you now compared with before?||couple
+romantic|2|Which goodbye-at-the-door habit would you like the two of you to keep forever?||couple
+nostalgic|2|{player_name}, what did you first notice about how {partner_name} keeps their own space?||couple
+romantic|3|What is the best thing about falling asleep next to your partner?||couple
+wholesome|1|{player_name}, which job would you take over forever as a present to {partner_name}?||couple
+deep|3|What worry about living together would you like your partner to talk you out of?||couple
+romantic|2|What smell would you want our home to have when your partner walks in?||couple
+wholesome|2|{player_name}, when has {partner_name} turned a boring errand into a nice time?||couple
+romantic|1|What would you want guests to feel about the two of you when they leave?||couple
+romantic|2|{player_name}, what tradition would you start with {partner_name} on the first night in a new place?||couple
+funny|2|What did your partner do while half asleep that you still think about?||couple
+romantic|3|Which morning with your partner made you wish the clock would stop?||couple
+wholesome|1|{player_name}, what would you hang on the wall that only {partner_name} would understand?||couple
+deep|3|What do you need from your partner when the house is noisy and your head is full?||couple
+romantic|2|Which part of cooking together is your favourite, even if the food fails?||couple
+wholesome|1|{player_name}, what does {partner_name} always remember at the shop because you love it?||couple
+romantic|2|What would your partner's perfect welcome home look like, if you planned it?||couple
+nostalgic|2|{player_name}, what did {partner_name} say the first time they saw your room?||couple
+romantic|2|When you picture us old, what are we doing in the kitchen?||couple
+deep|3|What is one promise about home you want to make your partner tonight?||couple
+wholesome|2|{player_name}, what would you miss most if {partner_name} were away from home for a month?||couple
+romantic|3|What lazy thing do you love doing together that you never admit is romantic?||couple
+romantic|2|{player_name}, which of {partner_name}'s house clothes do you secretly love most?||couple
+funny|1|What would you like your partner to stop apologising for at home, because you love it?||couple
+romantic|2|Which quiet moment at home made you think, "yes, I chose well"?||couple
+wholesome|1|{player_name}, how would you decorate one surprise corner just for {partner_name}?||couple
+deep|2|What compromise at home turned out better than your own first idea?||couple
+romantic|1|What bedtime story about your future home would you tell your partner?||couple
+wholesome|2|{player_name}, what thing of {partner_name}'s did you make room for, and are now fond of?||couple
+romantic|4|Where at home would you most like your partner to surprise you with a kiss?||couple
+romantic|3|{player_name}, what does {partner_name} do that instantly turns a dull evening into a date?||couple
+deep|2|What are you learning about patience from sharing space with each other?||couple
+romantic|2|What breakfast would you bring your partner in bed to celebrate nothing at all?||couple
+wholesome|1|{player_name}, which of your own family recipes must {partner_name} learn one day?||couple
+romantic|2|What is the loveliest way your partner has fixed something that was not a thing?||couple
+romantic|3|{player_name}, what makes cuddling on your sofa better than any night out?||couple
+wholesome|2|Which home skill of your partner's makes you oddly proud when others see it?||couple
+deep|3|What fight about the house would you like to never have, and why?||couple
+romantic|2|{player_name}, what would {partner_name} have to do to win your favourite seat tonight?||couple
+
+## finish cat=couple_romantic_questions
+romantic|1|I know I am truly home when my partner ___||couple
+romantic|2|The most romantic thing you can do in our kitchen is ___||couple
+wholesome|1|Our home will always have enough room for ___||couple
+romantic|2|When the alarm rings, the only thing that keeps me in bed is ___||couple
+wholesome|1|My partner makes even washing up feel nicer because ___||couple
+deep|2|A house only becomes ours once we have ___||couple
+romantic|3|On a rainy evening indoors, I want my partner to ___||couple
+funny|1|I pretend it bothers me, but I love it when you leave ___||couple
+romantic|2|If our bedroom walls could talk, the sweetest thing they would say is ___||couple
+wholesome|2|The chore that feels like a date with you is ___||couple
+romantic|1|In our future garden of pots, I will grow you ___||couple
+deep|3|I feel safest at home with you when ___||couple
+romantic|2|The first thing I want to buy for our place together is ___||couple
+wholesome|1|You had me the day you made me a snack and ___||couple
+romantic|3|The best kind of "come to bed" from you sounds like ___||couple
+funny|2|I would forgive any mess you make if you just ___||couple
+deep|2|Living with you has taught me that love looks a lot like ___||couple
+romantic|2|My dream anniversary at home starts with you ___||couple
+wholesome|1|Guests may not notice, but I love how we ___||couple
+nostalgic|2|The meal that will always remind me of our early days is ___||couple
+romantic|2|When you fall asleep before the film ends, I ___||couple
+wholesome|1|Our pet would say the two of us are happiest when ___||couple
+romantic|1|If I could bottle one smell from our home, it would be ___||couple
+deep|3|Someday, I hope our front door opens onto ___||couple
+
+## wyr cat=couple_romantic_questions
+romantic|2|Would you rather be woken with breakfast or with ten more quiet minutes together?|Breakfast;Ten quiet minutes|couple
+wholesome|1|Would you rather share a tiny cosy home or a big one with far-apart rooms?|Tiny and cosy;Big and spread out|couple
+romantic|2|Would you rather your partner cooks with love and fails, or orders your favourite perfectly?|Cooks and fails;Orders perfectly|couple
+romantic|3|Would you rather slow dance in the kitchen or cuddle under a blanket fort?|Kitchen dance;Blanket fort|couple
+wholesome|1|Would you rather get a love note in your lunchbox or your towel warmed before your bath?|Lunchbox note;Warm towel|couple
+romantic|2|Would you rather have one long home date a month or ten minutes of hugs daily?|Monthly home date;Daily hugs|couple
+wholesome|1|Would you rather grow herbs together or raise one very spoiled goldfish?|Herbs;Spoiled goldfish|couple
+romantic|2|Would you rather your partner always saves you the last bite or always warms your side?|Last bite;Warm side|couple
+deep|2|Would you rather have a home full of friends often or mostly just you two?|Often full;Mostly us|couple
+romantic|1|Would you rather paint a wall together badly or watch a professional do it beautifully?|Paint it together;Hire it out|couple
+romantic|3|Would you rather get a back rub after cleaning or a foot rub after shopping?|Back rub;Foot rub|couple
+wholesome|1|Would you rather build a bookshelf together or a puzzle that covers the dining table?|Bookshelf;Giant puzzle|couple
+romantic|2|Would you rather your partner remembers your tea order or your every work story?|Tea order;Work stories|couple
+romantic|2|Would you rather have a window seat for two or a huge bathtub for one each?|Window seat;Two bathtubs|couple
+wholesome|2|Would you rather be nursed through a cold by your partner or nurse them?|Be nursed;Do the nursing|couple
+romantic|3|Would you rather lose a whole Saturday in bed talking or at home cooking a feast?|Talking in bed;Cooking a feast|couple
+deep|2|Would you rather your home look perfect or feel relaxed enough to nap anywhere?|Looks perfect;Nap anywhere|couple
+romantic|2|Would you rather have candlelit dinners on the floor or plain dinners at a fancy table?|Candles on floor;Fancy table|couple
+wholesome|1|Would you rather adopt an old sleepy dog or a kitten that wrecks your curtains together?|Sleepy dog;Wild kitten|couple
+romantic|2|Would you rather get a handmade shelf from your partner or a handwritten recipe book?|Handmade shelf;Recipe book|couple
+
+## tot cat=couple_romantic_questions
+romantic|2|Most romantic: washing up side by side, or one washes while one reads aloud?|Side by side;One reads aloud|couple
+romantic|1|Fairy lights in the bedroom or a warm lamp by your partner?|Fairy lights;Warm lamp|couple
+wholesome|1|Is love more "I made you soup" or "I cleaned the bathroom"?|Made you soup;Cleaned the bathroom|couple
+romantic|3|Better ending to a long day: a hair wash or a shoulder rub from your partner?|Hair wash;Shoulder rub|couple
+romantic|2|Which wins your heart faster, fresh bedsheets or fresh baking?|Fresh sheets;Fresh baking|couple
+wholesome|2|Should a couple's first purchase be a great bed or a great sofa?|Great bed;Great sofa|couple
+romantic|2|Sweeter from your partner: flowers in a jar or a fridge stocked with favourites?|Flowers in a jar;Stocked fridge|couple
+romantic|1|Morning kitchen radio with chatter, or silent tea side by side?|Radio and chatter;Silent tea|couple
+romantic|3|Would your partner pick the big spoon or the little spoon for you tonight?|Big spoon;Little spoon|couple
+wholesome|1|Cosier: matching slippers or one shared giant blanket?|Matching slippers;Giant blanket|couple
+
+## hot cat=couple_romantic_questions
+romantic|2|{player_name}, sell us on why {partner_name} is the best person to share a kitchen with.||couple
+romantic|3|{player_name}, what was running through your mind the first night you stayed in together?||couple
+deep|2|{player_name}, how has {partner_name} changed the way you think about home?||couple
+romantic|3|{player_name}, when do you stare at {partner_name} while they are busy and not looking?||couple
+romantic|2|{player_name}, which thing in your home would feel wrong without {partner_name} using it?||couple
+deep|3|{player_name}, what do you hope never changes about your evenings with {partner_name}?||couple
+romantic|2|{player_name}, give us the real reason you like {partner_name}'s company while doing nothing.||couple
+romantic|3|{player_name}, what outfit for staying in makes {partner_name} hardest to resist?||couple
+funny|2|{player_name}, which strange bedtime habit of {partner_name} would you defend in court?||couple
+romantic|2|{player_name}, what gesture from {partner_name} at home did you brag about to a friend?||couple
+
+## rapid cat=couple_romantic_questions
+romantic|2|3 quick ones, no thinking: our best room, our best meal, our best lazy habit.||couple
+romantic|2|Quick, {player_name}: three words for how {partner_name} looks while cooking.||couple
+romantic|1|Fast: name the paint colour, pet and front door you want with your partner.||couple
+romantic|2|No pausing: what you want for dinner, who cooks, and where you sit close.||couple
+romantic|3|{player_name}, quick: the comfiest part of {partner_name}, and when you use it.||couple
+romantic|2|Say it fast: one plant, one snack and one film for our next night in.||couple
+romantic|1|Quick fire: finish "you make our home" with three different words.||couple
+romantic|2|{player_name}, answer instantly: your partner's comfort food, comfort seat and comfort song.||couple
+
+## five cat=couple_romantic_questions
+funny|1|{player_name}, name 3 ways {partner_name} makes your home feel warmer.||couple
+funny|2|Name 3 things to do with your partner during a power cut.||couple
+funny|2|{player_name}, name 3 cute noises {partner_name} makes around the house.||couple
+funny|2|Name 3 foods that taste better when your partner feeds you a bite.||couple
+funny|1|{player_name}, name 3 things {partner_name} has made look nicer just by touching them.||couple
+funny|2|Name 3 excuses to stay in bed with your partner on a Monday.||couple
+icebreaker|1|Name 3 small surprises you could set up before your partner gets home.||couple
+funny|3|{player_name}, name 3 rooms and one romantic thing you would do in each.||couple
+
+## nhie cat=couple_romantic_questions
+romantic|2|Never have I ever cooked something only because my partner once mentioned craving it.||couple
+romantic|1|Never have I ever hidden a sweet treat for my partner to find later.||couple
+romantic|2|Never have I ever stayed awake just to watch my partner sleep for a while.||couple
+romantic|2|Never have I ever rearranged a room as a surprise for someone I love.||couple
+funny|2|Never have I ever pretended to love a meal because my partner looked so hopeful.||couple
+romantic|3|Never have I ever kept a jumper around because it smells like my partner.||couple
+romantic|1|Never have I ever talked to a pet about how much I like my partner.||couple
+romantic|2|Never have I ever daydreamed about furniture for a home with the person beside me.||couple
+awkward|2|Never have I ever practised a romantic dinner once before serving it to my date.||couple
+romantic|2|Never have I ever got up in the night to tuck the blanket back over my partner.||couple
+
+## ttl cat=couple_romantic_questions
+nostalgic|2|{player_name}, tell two truths and one lie about your first meals with {partner_name}.||couple
+icebreaker|1|{player_name}, give two truths and a lie about your dream home with {partner_name}.||couple
+funny|2|Tell two truths and one lie about sweet things your partner does before bed.||couple
+mysterious|2|{player_name}, share two truths and one lie about surprises you have planned at home.||couple
+nostalgic|2|Two truths and a lie: your earliest memories of spending a whole day indoors together.||couple
+
+## mlt cat=couple_romantic_questions
+romantic|2|Who is most likely to light candles for a dinner of plain toast?||couple
+wholesome|1|Who is most likely to give up the comfy chair without being asked?||couple
+romantic|2|Who is most likely to cry over a housewarming gift from their partner?||couple
+wholesome|1|Who is most likely to save the crispiest potato for the other one?||couple
+romantic|2|Who is most likely to blow a kiss from the window as the other leaves?||couple
+
+## truth cat=couple_romantic_questions
+romantic|2|{player_name}, what did {partner_name} do with the thermostat or fan that was pure love?||couple
+wholesome|2|Which side of the bed did you give up, or win, and was it worth it?||couple
+romantic|2|{player_name}, what would your partner find in your drawer that proves you are sentimental?||couple
+deep|3|How does your partner help the house feel calm when money feels tight?||couple
+romantic|2|What would you write on the fridge for your partner to find on a hard morning?||couple
+wholesome|1|{player_name}, what makes {partner_name} the better guest greeter or the better snack maker?||couple
+romantic|3|Which late-night kitchen chat with your partner do you still replay?||couple
+deep|2|What part of your own routine did you happily change to fit theirs?||couple
+romantic|2|{player_name}, how would you turn your dining table into a restaurant for {partner_name}?||couple
+wholesome|1|What would your partner do differently if they decorated for your birthday at home?||couple
+romantic|2|Which scented thing at home always makes you think of your partner's hugs?||couple
+romantic|1|{player_name}, what would you grow on a windowsill because {partner_name} loves eating it?||couple
+deep|3|When do you feel most looked after without your partner saying a word?||couple
+funny|2|What silly voice do you both use only inside your own walls?||couple
+romantic|3|{player_name}, what is your favourite excuse to be near {partner_name} while they work?||couple
+wholesome|2|What would the two of you do with one whole day and a broken television?||couple
+romantic|2|Which gift for the home from your partner did you not expect to treasure?||couple
+romantic|2|{player_name}, what does {partner_name} do with their feet on the sofa that you secretly enjoy?||couple
+
+## finish cat=couple_romantic_questions
+romantic|2|The mop can wait whenever my partner ___||couple
+wholesome|1|You make our mornings softer by ___||couple
+romantic|2|If I had to fill our home with one thing you love, I would pick ___||couple
+romantic|3|The moment the guests leave, I really want us to ___||couple
+deep|2|Our place will never feel empty as long as ___||couple
+romantic|2|A shopping trip turns into a date when you ___||couple
+wholesome|1|I would happily eat your experiment dinners for a year if ___||couple
+
+## wyr cat=couple_romantic_questions
+romantic|2|Would you rather your partner water your plants lovingly or warm your car seat cushion daily?|Water my plants;Warm my cushion|couple
+wholesome|1|Would you rather have a swing chair for two or a tiny library corner for two?|Swing chair;Library corner|couple
+romantic|3|Would you rather dry each other's hair forever or make each other's beds forever?|Dry hair;Make beds|couple
+romantic|2|Would you rather decorate for every festival together or host one huge yearly dinner?|Every festival;One big dinner|couple
+wholesome|1|Would you rather have your partner fold your clothes or pack your lunch?|Fold clothes;Pack lunch|couple
+romantic|2|Would you rather kiss in every new room or dance in every new room you ever have?|Kiss in each;Dance in each|couple
+
+## tot cat=couple_romantic_questions
+romantic|2|Kinder wake-up: curtains opened slowly or a cup of something set beside you?|Slow curtains;Cup beside me|couple
+wholesome|1|Is home better with your partner's humming or their endless commentary?|Humming;Commentary|couple
+romantic|2|The sweeter repair: your partner sews your button or fixes your chair?|Sews my button;Fixes my chair|couple
+romantic|2|Dinner date at home: cook one dish together or cook one each as surprises?|One together;Surprise each other|couple
+
+## rapid cat=couple_romantic_questions
+romantic|2|Rapid: who made your last home meal, how was it, and what thanks did they get?||couple
+romantic|1|{player_name}, quick: one thing to hang, one to plant, one to cook for {partner_name}.||couple
+
+## nhie cat=couple_romantic_questions
+romantic|2|Never have I ever cleaned the whole place in a panic to impress my sweetheart.||couple
+romantic|2|Never have I ever burned dinner because we got busy being cuddly.||couple
+funny|2|Never have I ever called my partner from the next room just to see them.||couple
+
+## hot cat=couple_romantic_questions
+romantic|2|{player_name}, rate {partner_name}'s hugs during chores and explain your score.||couple
+deep|3|{player_name}, what would you thank {partner_name} for doing at home every single week?||couple
+romantic|2|{player_name}, how did {partner_name} win you over with something as dull as groceries?||couple
+
+## mlt cat=couple_romantic_questions
+romantic|2|Who is most likely to turn folding laundry into a flirting session?||couple
+wholesome|1|Who is most likely to keep the other's first drawing on the fridge for years?||couple
+romantic|2|Who is most likely to sneak a love note into the spice cupboard?||couple
+romantic|2|Who is most likely to say "five more minutes" and pull the other back under?||couple
+wholesome|1|Who is most likely to wait up with a plate kept warm?||couple
+
+## dare cat=romantic_dares_kissing
+romantic|4|Optional: kiss {partner_name} on the cheek as if they just fixed the dripping tap.||couple cheek
+romantic|5|Optional: {player_name}, give {partner_name} the kiss that says "the guests finally left".||couple lip
+romantic|1|{player_name}, hug {partner_name} like you are the last warm blanket in the house, or skip.||couple hug
+romantic|1|Hold {partner_name}'s hand and give a house tour of your dream place; skip if shy.||couple light
+romantic|2|{player_name}, serenade {partner_name} about their excellent dishwashing, four lines only.||couple
+romantic|4|Optional cheek kiss: {player_name}, thank {partner_name} for every meal they ever rescued.||couple cheek
+romantic|1|Fluff an imaginary pillow and tuck {partner_name} in, with an optional forehead touch.||couple light
+romantic|2|{player_name}, propose to {partner_name} with a kitchen item and a serious speech.||couple
+funny|2|Act out how {partner_name} looks when they discover you bought another cushion.||couple
+romantic|5|Optional kiss on the lips: make it as slow as a Sunday morning.||couple lip
+romantic|2|Narrate {partner_name} making tea as if it is the most romantic film ever.||couple
+romantic|1|{player_name}, give {partner_name} a ten second shoulder squeeze for carrying the shopping, optional.||couple light
+romantic|3|{player_name}, whisper to {partner_name} what you would cook them tonight, very seductively.||couple
+romantic|1|Skip if you like, otherwise hug from behind as though {partner_name} is at the stove.||couple hug
+wholesome|1|{player_name}, design {partner_name}'s perfect reading chair out loud, down to the cushion.||couple
+romantic|4|Kiss {partner_name} on the cheek for each pet you two would adopt, optional, max three.||couple cheek
+romantic|2|Read your imaginary grocery list to {partner_name} like a love poem.||couple
+romantic|5|Optional: recreate the doorway goodbye kiss you would give before a long work day.||couple lip
+funny|2|Sell {partner_name}'s most useless gadget back to them using only flirting.||couple
+romantic|1|Touch noses with {partner_name} and promise one chore you will take off them, optional.||couple light
+romantic|2|Slow dance with {partner_name} for twenty seconds while one of you hums a vacuum tune, or skip.||couple light
+wholesome|1|{player_name}, hand {partner_name} an invisible key and say what the door opens to.||couple
+romantic|4|Optional: a cheek kiss that apologises for stealing the duvet all week.||couple cheek
+romantic|2|Give {partner_name} a dramatic movie welcome home, arms open, optional hug.||couple hug
+romantic|2|Describe {partner_name}'s sleepy face to the group as if it were fine art.||couple
+funny|2|{player_name}, imitate how {partner_name} asks "are you still awake?" then answer lovingly.||couple
+romantic|5|If both agree, share one kiss worthy of a brand new front door; skip anytime.||couple lip
+romantic|1|Draw a heart on {partner_name}'s palm with one finger for your favourite room, optional.||couple light
+romantic|3|{player_name}, give your best "come help me in the kitchen" look until {partner_name} melts.||couple
+wholesome|1|Invent a nickname for {partner_name} based on how they sleep and use it tonight.||couple
+romantic|2|Recite a wedding-style vow about never leaving wet towels on {partner_name}'s side.||couple
+romantic|4|Optional: kiss {partner_name}'s cheek and name the dinner you owe them.||couple cheek
+romantic|1|Lean your head on {partner_name}'s shoulder while you both plan breakfast, skip if you prefer.||couple light
+romantic|2|{player_name}, rank three parts of {partner_name}'s cooking from adorable to irresistible.||couple
+romantic|5|Optional: kiss like you just agreed on a paint colour after three weeks.||couple lip
+funny|2|Pretend to be {partner_name}'s plant and beg lovingly for water and attention.||couple
+romantic|2|Serve {partner_name} an imaginary three-course dinner with a waiter's bow and a compliment.||couple
+romantic|1|{player_name}, pull {partner_name} into a cosy sideways hug and name your shared film, optional.||couple hug
+romantic|3|Say "stay in bed" to {partner_name} in three different tempting ways.||couple
+romantic|4|Optional cheek kiss for whoever last refilled the water jug without being asked.||couple cheek
+wholesome|1|Make a two-line advert for why {partner_name} is the best flatmate anyone could marry.||couple
+romantic|2|Pretend you are hanging a frame together; let {partner_name} direct you while flirting back.||couple
+romantic|5|Optional: give {partner_name} one kiss for the home you have now and skip the next if shy.||couple lip
+romantic|1|Warm {partner_name}'s hands between yours as if the heater just broke, optional.||couple light
+funny|2|Perform {partner_name}'s happy dance when a parcel of new homeware arrives.||couple
+romantic|2|{player_name}, tell {partner_name} which lamp light suits them and why, like a poet.||couple
+romantic|4|Optional: kiss the back of {partner_name}'s hand like a chef's table host, then their cheek.||couple cheek
+romantic|1|Back to back with {partner_name}, describe each other's perfect night in, skip if shy.||couple light
+romantic|2|Read a pretend instruction manual on how to cheer up {partner_name} at home.||couple
+romantic|5|Optional midnight-snack kiss: act sneaky, meet in an imaginary kitchen, then kiss.||couple lip
+funny|2|{player_name}, win {partner_name} back after "accidentally" buying a giant plant.||couple
+romantic|3|Stare into {partner_name}'s eyes and list what you would cuddle under on a cold night.||couple
+romantic|1|Give {partner_name} a squeeze-hug long enough to count three things you love about home, optional.||couple hug
+wholesome|1|Write an imaginary doormat greeting just for {partner_name} and read it with a bow.||couple
+romantic|4|Optional: cheek kiss like your partner just found your missing keys.||couple cheek
+romantic|2|Tell {partner_name} the weather forecast for your bedroom tonight in a flirty voice.||couple
+romantic|2|Offer {partner_name} half of your imaginary last biscuit with a heartfelt speech.||couple
+romantic|5|Optional: a lip kiss that could make a burnt cake totally forgivable.||couple lip
+funny|1|Copy {partner_name}'s exact "I'll do it later" face, then kiss your own fingertips at them.||couple
+romantic|1|Brush a pretend crumb from {partner_name}'s face like it is a slow film scene, optional.||couple light
+romantic|2|Praise {partner_name}'s packing skills as though they are moving a museum.||couple
+romantic|4|If happy to, give a cheek kiss each time you name something you'd cook together; skip after three.||couple cheek
+romantic|3|{player_name}, invite {partner_name} to a date at your own dining table with full drama.||couple
+romantic|1|Wrap one arm round {partner_name} and pick names for your future goldfish, optional.||couple hug
+wholesome|2|Act as {partner_name}'s personal chef and take their order with a loving compliment.||couple
+romantic|5|Optional: kiss {partner_name} as if the two of you survived assembling a wardrobe.||couple lip
+funny|2|Make your partner laugh by describing your love as a piece of furniture.||couple
+romantic|2|Give a toast with a water glass to {partner_name}'s best home habit.||couple
+romantic|4|Optional: plant a cheek kiss and whisper which shelf space you will happily surrender.||couple cheek
+romantic|1|Fix {partner_name}'s hair gently as though you are both late for a house warming, optional.||couple light
+romantic|2|Do your cutest "please make the coffee" face until {partner_name} gives in.||couple
+romantic|3|{player_name}, tell {partner_name} which of their chores is secretly attractive, with full detail.||couple
+romantic|5|Optional kiss: seal a deal that neither of you goes to sleep cross.||couple lip
+funny|2|Pretend the sofa is a throne and crown {partner_name} with a cushion.||couple
+romantic|1|Skip if shy; otherwise sit so close to {partner_name} you could share one bowl of popcorn.||couple light
+romantic|2|Invent a secret knock that means "I miss you" and teach it to {partner_name}.||couple
+wholesome|1|{player_name}, give {partner_name} an award for the most heroic household act this month.||couple
+romantic|4|Optional: cheek kisses, one per room you would decorate together, stop at four.||couple cheek
+romantic|2|Flirt with {partner_name} using only words you would find on a soup packet.||couple
+romantic|1|Do a slow cinematic hug as the rain "starts" and you both stay in, optional.||couple hug
+funny|2|Beg {partner_name} to adopt a ridiculous pet using your most loving voice.||couple
+romantic|5|Optional: a long-weekend-at-home kiss, then name the first thing you would cook.||couple lip
+romantic|2|Recreate how you would carry {partner_name} over a new doorway, using only your arms in the air.||couple
+romantic|3|Offer {partner_name} a voucher for one evening of being spoiled and read the terms aloud.||couple
+romantic|4|Optional: kiss {partner_name}'s forehead or cheek like they have a cold and you have soup.||couple cheek
+romantic|1|Trace the shape of your future kitchen on {partner_name}'s back, optional, while they guess it.||couple light
+romantic|2|Compliment {partner_name} as though you are a very impressed interior designer.||couple
+funny|1|Give a dramatic speech begging {partner_name} to stop refolding your towels, ending with love.||couple
+romantic|5|Optional: kiss {partner_name} like the alarm is off and nothing is due.||couple lip
+romantic|2|{player_name}, act the moment you hear {partner_name}'s keys and pretend you were not waiting.||couple
+romantic|2|Show the group your "welcome back, I cooked" face, then {partner_name} judges it.||couple
+wholesome|1|Make up a lullaby about {partner_name}'s favourite breakfast and sing one verse.||couple
+romantic|4|Optional: a cheek kiss that means "you can choose the curtains, I trust you".||couple cheek
+romantic|1|Hold hands and shake on a new house rule that involves extra cuddles, skip if not.||couple light
+romantic|3|Look at {partner_name} and describe how you would distract them from tidying.||couple
+romantic|2|Thank {partner_name} for something tiny they do at home in the voice of an award winner.||couple
+romantic|5|Optional lip kiss to celebrate finding two matching socks in one go.||couple lip
+funny|2|Interview {partner_name}'s pillow about what really happens at night, with them answering.||couple
+romantic|1|Give {partner_name} a tight hug the way you would after three days apart, optional.||couple hug
+romantic|4|Optional: two cheek kisses, one for their cooking and one for their courage to try.||couple cheek
+romantic|2|{player_name}, design a candle scent named after {partner_name} and pitch it warmly.||couple
+romantic|2|Mime feeding the goldfish together and end with a lovely look at {partner_name}.||couple
+romantic|5|Optional: kiss {partner_name} as though the oven timer just gave you one spare minute.||couple lip
+romantic|1|Offer {partner_name} your lap as a pillow for one minute of compliments, optional.||couple light
+wholesome|1|Tell {partner_name} which of their things may stay forever, even the odd one.||couple
+romantic|3|Re-enact asking {partner_name} to move in, but make it far more dramatic.||couple
+funny|2|Act as {partner_name}'s snooze button and gently argue for five more minutes together.||couple
+romantic|4|Optional: greet {partner_name} with a cheek kiss like a host welcoming a favourite guest.||couple cheek
+romantic|2|Guide {partner_name} with eyes closed to an imaginary surprise room and describe it.||couple
+romantic|1|Rest your forehead against {partner_name}'s and pick tomorrow's breakfast without speaking, optional.||couple light
+romantic|5|Optional: share a soft kiss after each of you names your favourite spot at home.||couple lip
+romantic|2|Write an air-poem about {partner_name}'s bed-making and let them guess each line.||couple
+funny|2|Flirt with {partner_name} while pretending to argue over where the sofa goes.||couple
+romantic|1|Skip if unsure; otherwise give a sleepy koala hug and hold it through one yawn.||couple hug
+romantic|2|{player_name}, give {partner_name} the best chef's kiss review of their signature dish.||couple
+romantic|4|Optional: kiss {partner_name}'s cheek to "claim" the last clean mug.||couple cheek
+romantic|3|Tell {partner_name} what you'd do first on a child-free, chore-free evening at home.||couple
+romantic|5|Optional: a proper kiss for the winner of your last silly house argument.||couple lip
+wholesome|1|Recite what you would tell guests about how {partner_name} looks after you.||couple
+romantic|2|Pretend to measure {partner_name} for a custom chair, narrating each sweet detail.||couple
+romantic|1|Loop pinkies with {partner_name} and swear to save them the good pillow, optional.||couple light
+funny|2|Whistle like a pressure cooker until {partner_name} comes to check, then charm them.||couple
+romantic|4|Optional: cheek kiss your partner for every pan they washed that you claimed.||couple cheek
+romantic|2|Stage a tiny candlelit "dinner" using anything on this table and seat {partner_name}.||couple
+romantic|5|Optional: kiss as if you are saying goodnight in your very first shared bedroom.||couple lip
+romantic|1|Give {partner_name} a gentle head scratch as a reward for surviving shopping day, optional.||couple light
+romantic|2|{player_name}, explain to {partner_name} why even their alarm clock habits are loveable.||couple
+romantic|3|Make {partner_name} an offer they cannot refuse in exchange for doing the bins.||couple
+romantic|2|Ask {partner_name} to dance using only a spoon as your microphone and courage.||couple
+wholesome|1|Invent a two-person cheer for finishing any household job and perform it together.||couple
+romantic|4|Optional: a cheek kiss to mark an imaginary spot where your wedding portrait will hang.||couple cheek
+romantic|2|Introduce {partner_name} to your future houseplants as the other parent, with pride.||couple
+romantic|1|Hug {partner_name} like a doorstop that refuses to let them go to work, optional.||couple hug
+funny|2|{player_name}, act out your sulk when {partner_name} takes your sofa spot, then surrender sweetly.||couple
+romantic|5|Optional: a kiss that would convince you both to skip the washing up.||couple lip
+romantic|2|Flirt with {partner_name} using a measuring tape that does not exist.||couple
+romantic|2|Give a late-night radio dedication to {partner_name} and your wonky bookshelf.||couple
+romantic|4|Optional: kiss {partner_name}'s cheek in a way that says "you chose the good biscuits".||couple cheek
+romantic|1|Massage {partner_name}'s hands as thanks for every jar they ever opened, optional.||couple light
+romantic|3|Describe in a velvet voice the bubble bath you would run for {partner_name}.||couple
+romantic|2|Pick {partner_name} a bouquet of imaginary kitchen herbs and explain each leaf.||couple
+romantic|1|Cuddle for one slow breath and agree who turns off the light tonight, optional.||couple hug
+funny|2|Deliver a heartbreaking farewell to the old chair {partner_name} made you give away.||couple
+romantic|5|Optional: kiss like the internet just came back after a very long evening.||couple lip
+romantic|2|Teach {partner_name} a recipe using only gestures and one very fond wink.||couple
+wholesome|2|{player_name}, list three ways you would welcome {partner_name} on their worst day.||couple
+romantic|4|Optional: cheek kiss your partner for remembering to buy the thing you forgot.||couple cheek
+romantic|1|Boop {partner_name}'s nose once for every plant they have kept alive, optional.||couple light
+romantic|2|Act as a radio host announcing {partner_name} has finally finished the laundry.||couple
+romantic|5|Optional: share a kiss, then decide who gets the warm side tonight.||couple lip
+romantic|3|{player_name}, give {partner_name} your most persuasive reason to come home early tomorrow.||couple
+romantic|1|Sit knee to knee and tell {partner_name} your favourite lazy morning with them, optional.||couple light
+## dare cat=romantic_dares_kissing
+romantic|2|Carve imaginary words into your dream front step for {partner_name} and read it.||couple
+romantic|1|Give {partner_name} a side hug each time they name a repair they will attempt, optional.||couple hug
+funny|2|Play {partner_name}'s favourite cooking show host, flirting with them as your special guest.||couple
+romantic|4|Optional: a cheek kiss for the person who braved the spider last time.||couple cheek
+romantic|2|Spell your partner's name in the air with a paintbrush you do not have, then bow.||couple
+romantic|5|Optional: kiss the way you would on the night the last box is finally unpacked.||couple lip
+romantic|1|Offer {partner_name} an arm and escort them to their favourite seat like royalty, optional.||couple light
+romantic|3|{player_name}, tell {partner_name} what you would wear for a staying-in date and why it wins.||couple
+romantic|2|Hum the tune of your washing machine and ask {partner_name} to dance to it.||couple
+funny|2|Plead with {partner_name} to keep a terrible souvenir, using every ounce of your charm.||couple
+romantic|1|Tap a heartbeat on {partner_name}'s arm and name what at home calms you, optional.||couple light
+romantic|4|Optional: kiss {partner_name} on the cheek and confess you love their mismatched cups.||couple cheek
+wholesome|1|Draw an imaginary floor plan and give {partner_name} the best room with a reason.||couple
+romantic|2|Read {partner_name} their fortune from an imaginary tea cup, all about your next home.||couple
+romantic|5|Optional: give a slow kiss after promising one morning where they sleep in.||couple lip
+romantic|1|Make a two-person blanket burrito gesture with your arms around {partner_name}, optional.||couple hug
+romantic|2|Praise {partner_name}'s hands as if they built the entire house alone.||couple
+funny|2|{player_name}, apologise to {partner_name}'s favourite mug as if you chipped it, then to them.||couple
+romantic|3|Look {partner_name} in the eye and describe the perfect temperature for staying close.||couple
+romantic|4|Optional: one cheek kiss as payment for the best seat on the sofa.||couple cheek
+romantic|2|Sing "happy moving day" to {partner_name}, even if nobody is moving anywhere.||couple
+romantic|1|Tuck an imaginary flower behind {partner_name}'s ear and say which pot it came from, optional.||couple light
+wholesome|2|Tell {partner_name} a ten second story about your future dog greeting them at the door.||couple
+romantic|5|Optional: meet halfway across the table for a kiss, as if it were your tiny first kitchen.||couple lip
+funny|1|Demonstrate how you would distract {partner_name} from noticing the dent you made.||couple
+romantic|2|Whisper to {partner_name} the one household job you would do forever if asked nicely.||couple
+romantic|1|Rub {partner_name}'s back in small circles while they dream aloud about curtains, optional.||couple light
+romantic|4|Optional: cheek kiss {partner_name} like they just arrived with your favourite dessert.||couple cheek
+
+## dare cat=multi_couple_challenges
+funny|2|Each couple has thirty seconds to mime assembling one chair together while others judge the marriage.||couple multi
+funny|1|Each couple, say your favourite breakfast on three; a mismatch means a pouty face.||couple multi
+chaotic|2|Each couple acts out who finds a lizard in the kitchen and who suddenly becomes busy.||couple multi
+funny|2|Each couple: one of you draws your sofa in the air, the other adds what is under it.||couple multi
+romantic|2|Each couple invents a household secret handshake and performs it before the next round.||couple multi
+funny|1|Each couple points to who waters the plants; if you disagree, argue it in ten seconds.||couple multi
+romantic|4|Optional, each couple shares a cheek kiss like you finally agreed on a rug.||couple multi cheek
+funny|2|Each couple stages a two-line argument about the air conditioner, then makes up dramatically.||couple multi
+wholesome|1|Each couple names a pet they would share, saying it together without planning.||couple multi
+chaotic|2|Each couple performs the sprint to tidy up when the doorbell rings unexpectedly.||couple multi
+romantic|1|Optional for each couple: hold hands while agreeing on one dish only you two love.||couple multi light
+funny|2|Each couple shows with hands how much toothpaste gets wasted and who is guilty.||couple multi
+funny|2|Each couple must whisper one ingredient each until they invent a dinner; best dinner wins.||couple multi
+funny|2|Each couple: imitate each other loading the dishwasher, with full commentary.||couple multi
+romantic|2|Each couple, finish together "our dream home must have one huge..." and compare.||couple multi
+## dare cat=multi_couple_challenges
+funny|2|Couples, on three both point to whoever loses the house keys, then defend yourselves.||couple multi
+funny|2|In your pairs, reenact the hunt for the remote, including the innocent face.||couple multi
+chaotic|2|Every pair, pack an imaginary car boot with a new mattress; the calmest pair wins.||couple multi
+funny|2|Each couple builds a shoe rack from thin air, one gives orders, one pretends to obey.||couple multi
+funny|2|All couples, show your faces when the in-laws announce they are ten minutes away.||couple multi
+chaotic|2|Each pair performs hiding all clutter into one cupboard in fifteen seconds.||couple multi
+funny|1|Partners, act out who opens the fridge and stares hopefully for no reason.||couple multi
+romantic|1|Optional, each couple does a thumb-wrestle to decide who makes tomorrow's tea.||couple multi light
+funny|2|Couples, mime the moment one of you salts the soup right after the other.||couple multi
+chaotic|2|Each couple has twenty seconds to agree a name for a goldfish with a job title.||couple multi
+funny|2|Both people in each pair show the other's "I'm not lost" face in a home store.||couple multi
+funny|2|Take turns, couple by couple, miming a home repair; others guess it in ten seconds.||couple multi
+funny|2|Each pair recreates the slow negotiation over who gets up to switch off the light.||couple multi
+wholesome|1|Pairs, draw your future front door together using one finger, then describe the colour.||couple multi
+funny|2|Each couple demonstrates the difference between how you each hang a wet towel.||couple multi
+chaotic|2|Couples act out a cooking disaster where only one of you is allowed to panic.||couple multi
+romantic|4|Optional for each couple, one cheek kiss before admitting who ate the last dessert.||couple multi cheek
+funny|1|In pairs, stage the "did you buy milk?" conversation as a tragic opera.||couple multi
+funny|2|Every couple races to recite five shared pantry items, alternating, no repeats.||couple multi
+romantic|1|Each couple, share an optional hug and then confess one household habit you will reform.||couple multi hug
+funny|2|Couples, show who reads the instructions and who just starts twisting screws.||couple multi
+chaotic|2|Each couple: one is a mosquito, the other is half asleep and furious.||couple multi
+funny|1|Pairs, mime choosing curtains until one of you gives up and says "whatever you like".||couple multi
+funny|2|All pairs, balance your imaginary grocery bags in one trip; judges score the drama.||couple multi
+wholesome|1|Each couple invents a motto for your home and says it in matching voices.||couple multi
+funny|2|Couples perform how you wake someone who has slept through three alarms.||couple multi
+chaotic|2|Each pair demonstrates the chase when a pet steals something from the kitchen.||couple multi
+funny|2|In your couple, one plays the overcooked dinner, the other delivers the kind lie.||couple multi
+romantic|2|Every couple, show your best two-person way to fold a huge sheet without arguing.||couple multi
+funny|2|Pairs, both show how you sleep; the group decides who is the starfish.||couple multi
+
+## five cat=multi_couple_challenges
+competitive|1|Each couple, name 3 things currently living in your junk drawer, one of you each turn.||couple multi
+funny|2|Every pair: name 3 sentences either of you says about the thermostat.||couple multi
+competitive|1|Couples take turns: name 3 foods in your freezer nobody can identify.||couple multi
+funny|2|Each couple, name 3 items the other bought that still have tags on.||couple multi
+chaotic|2|Pairs: name 3 things you would grab to tidy before a surprise visitor.||couple multi
+competitive|1|All couples name 3 jobs you have been "about to do" since last month.||couple multi
+funny|2|Each pair, name 3 ways to tell the other left the kitchen last.||couple multi
+competitive|1|In pairs, name 3 meals you both can cook with almost nothing.||couple multi
+funny|2|Couples: name 3 excuses either of you gives for skipping the washing up.||couple multi
+funny|1|Each couple, name 3 chores that are secretly nicer done together.||couple multi
+funny|2|Every couple name 3 things you own two of because one forgot the first.||couple multi
+chaotic|2|Pairs, name 3 noises your home makes that only one of you hears.||couple multi
+competitive|1|Each pair name 3 pets you once promised each other you would get.||couple multi
+funny|2|Couples, name 3 things the other keeps "just in case" that never happens.||couple multi
+icebreaker|1|Both of you, name 3 rooms you would repaint and the colour, no veto allowed.||couple multi
+
+## wrong cat=multi_couple_challenges
+funny|2|Wrong answers only: each couple explains why the bin is never emptied.||couple multi
+chaotic|2|Wrong answers only: every pair describes the correct way to load a dishwasher.||couple multi
+funny|2|Wrong answers only: couples say what "I'm nearly ready" means in your home.||couple multi
+savage|2|Wrong answers only: each pair gives the other's secret recipe for rice.||couple multi
+chaotic|2|Wrong answers only: each couple advises newlyweds on how to share a bathroom.||couple multi
+funny|2|Wrong answers only: partners explain why the plant looks so sad.||couple multi
+savage|2|Wrong answers only: each pair reviews the other's ironing as a hotel inspector.||couple multi
+funny|2|Wrong answers only: couples describe what happens to single socks after laundry.||couple multi
+chaotic|2|Wrong answers only: each couple names the best thing to hang above the bed.||couple multi
+funny|2|Wrong answers only: all pairs tell guests where the spare blankets are.||couple multi
+savage|2|Wrong answers only: every couple explains how to win an argument about the fan.||couple multi
+funny|2|Wrong answers only: couples describe the meaning of "I'll fix it this weekend".||couple multi
+
+## ft cat=multi_couple_challenges
+funny|2|Each couple: one secretly picks, one guesses. Which would they rescue from a messy flat first?|The kettle;The rug;The cushions|couple multi
+wholesome|1|Couples guess: which job would your partner hand to a robot?|Dishes;Laundry;Cooking;Bathroom|couple multi
+funny|1|Pairs guess each other's ideal Sunday breakfast before revealing.|Pancakes;Eggs;Leftovers;Just coffee|couple multi
+funny|2|Each pair: guess how your partner reacts to a broken plate.|Laughs;Mourns it;Blames the shelf|couple multi
+wholesome|1|Couples guess: where would your partner put a surprise armchair?|By the window;In the bedroom;Near the TV|couple multi
+nostalgic|1|Each couple, guess which room your partner loved most as a child.|Kitchen;Bedroom;Living room;Garden corner|couple multi
+funny|2|In pairs, guess your partner's reaction to a second dog appearing.|Instant love;Speech of objections;Silent surrender|couple multi
+savage|2|Couples, guess what your partner would say is your worst kitchen crime.|Burning things;Too much salt;Leaving mess|couple multi
+funny|2|Every pair guesses who the other thinks would cave first during a chore strike.|Me;You;Both at once|couple multi
+wholesome|1|Each pair, guess the plant your partner would choose to keep alive.|Cactus;Basil;Money plant;Fern|couple multi
+funny|2|Couples guess what your partner hunts for first when tired at night.|A charger;Water glass;Soft socks;Snacks|couple multi
+icebreaker|1|Partners guess your preferred way to spend a delivery-day wait.|Watch the window;Nap;Deep clean|couple multi
+
+## finish cat=multi_couple_challenges
+funny|2|Each of you in your couple finishes: My partner's shopping style is ___||couple multi
+wholesome|1|Couples, take turns: Our kitchen would be calmer if ___||couple multi
+funny|2|Both of you finish and compare: The one object we will never agree on is ___||couple multi
+romantic|2|Every couple complete this together: Our perfect night in ends with ___||couple multi
+savage|2|Each pair finishes for each other: When it comes to cleaning, you are basically ___||couple multi
+deep|2|In your couple, finish separately then compare: At home I need more ___||couple multi
+funny|2|Couples race to complete: We would be rich if we stopped buying ___||couple multi
+wholesome|1|Pairs, finish with one voice: Guests always leave our place feeling ___||couple multi
+
+## truth cat=multi_couple_challenges
+funny|2|All couples answer separately: who really picked your current bedsheets?||couple multi
+awkward|2|Each couple: which shared purchase do you both pretend was a good idea?||couple multi
+wholesome|1|Couples, which home job did you swap because one of you was hopeless at it?||couple multi
+funny|2|Every pair, what was the silliest argument you had inside a furniture shop?||couple multi
+deep|2|Partners, who gave up more during the last room makeover, and are they over it?||couple multi
+funny|2|In each couple, who says "leave it, I'll do it" and then never does?||couple multi
+awkward|2|Each pair confess: whose cooking has been quietly avoided by ordering food?||couple multi
+romantic|2|Couples, what little routine would your home fall apart without?||couple multi
+funny|2|Both halves of each pair: what item do you keep moving so the other stops using it?||couple multi
+wholesome|2|Each couple, describe the best thing you ever cooked as a team.||couple multi
+
+## rapid cat=multi_couple_challenges
+competitive|2|Couple by couple, quick: who cooks, who tastes, who complains, who cleans?||couple multi
+funny|2|Fast round for pairs: say your partner's snack, bedtime and worst chore.||couple multi
+chaotic|2|Each couple, rapidly trade names of vegetables that rot in your fridge.||couple multi
+romantic|1|Pairs, no pausing: the meal, the music and the corner for date night.||couple multi
+funny|2|Couples, five seconds each: defend your most pointless kitchen gadget.||couple multi
+competitive|2|Every pair, lightning round: list things that need batteries at yours.||couple multi
+
+## ttl cat=multi_couple_challenges
+funny|2|Each couple tells two truths and one lie about their first shopping trip for home.||couple multi
+awkward|2|Couples take turns: two truths, one lie about things you have broken together.||couple multi
+nostalgic|2|Every pair shares two truths and a lie about your worst shared meal.||couple multi
+mysterious|2|Pairs, two truths and one lie about what hides under your bed.||couple multi
+chaotic|2|In couples, offer two truths and one lie about surprise visitors you have hidden from.||couple multi
+
+## wyr cat=multi_couple_challenges
+funny|2|Would you rather host every festival or never host again? Each couple must agree.|Host every one;Never host|couple multi
+chaotic|2|Would you rather live with a singing fridge or a gossiping mirror? Agree as couples.|Singing fridge;Gossiping mirror|couple multi
+funny|2|Would you rather have one tiny bathroom or one tiny kitchen? Pairs decide together.|Tiny bathroom;Tiny kitchen|couple multi
+wholesome|1|Would you rather get a surprise cleaner or cook for a week? Both must agree.|Cleaner;Cook|couple multi
+funny|2|Would you rather never wash a pan or never fold a shirt again? Vote jointly.|No pans;No folding|couple multi
+
+## tot cat=multi_couple_challenges
+competitive|2|Each pair shows fingers together: shoes off at the door, or shoes anywhere?|Off at door;Anywhere|couple multi
+funny|1|Couples, answer on three: window open at night, or sealed shut?|Open;Shut|couple multi
+chaotic|2|Pairs, no peeking: squeeze toothpaste from the middle or neatly from the end?|Middle;End|couple multi
+funny|2|Every couple votes: dishes soaking overnight is wise or a crime?|Wise;A crime|couple multi
+funny|1|Say it together: toilet roll over or under, and who changes it?|Over;Under|couple multi
+
+## dare cat=multi_couple_challenges
+funny|2|Each couple performs a home tour where one of you brags and the other corrects.||couple multi
+chaotic|2|Couples stage the silent standoff over the last clean towel.||couple multi
+funny|2|Pairs, one of you narrates, one acts: a very serious search for the matching lid.||couple multi
+funny|2|Every couple has ten seconds to agree where a brand new lamp goes.||couple multi
+funny|1|Each pair does impressions of each other talking to a houseplant.||couple multi
+chaotic|2|Couples, act out a midnight noise investigation: who goes first, who hides behind.||couple multi
+romantic|1|Optional, each couple gives one hug and names a repair they are proud of.||couple multi hug
+funny|2|Pairs, demonstrate how you each squeeze past in a narrow kitchen.||couple multi
+wholesome|1|Every couple shows the face you make at each other over a perfect cup of chai.||couple multi
+funny|2|Couples, reenact the debate at the checkout about one unplanned item.||couple multi
+chaotic|2|Each pair performs waking up to the dog demanding breakfast at dawn.||couple multi
+funny|2|In pairs, play "the manual is wrong": one reads nonsense, one builds with full faith.||couple multi
+funny|2|Couples invent a fifteen second jingle for your imaginary cleaning company.||couple multi
+romantic|4|Optional: each couple seals a new chore deal with a cheek kiss.||couple multi cheek
+funny|2|Pairs mime opening a stubborn pickle jar as a team, then bow.||couple multi
+chaotic|2|Couples, act the scramble when you both remember the washing is still wet.||couple multi
+funny|2|Each couple enacts the last five minutes before guests, with one person vacuuming under feet.||couple multi
+wholesome|1|Every pair acts out your coziest evening in complete silence while others guess.||couple multi
+funny|2|Partners, swap roles and perform each other coming home from work.||couple multi
+funny|2|Couples mime a paint job; judges pick who would leave the most drips.||couple multi
+
+## five cat=multi_couple_challenges
+funny|2|Couples, name 3 things your partner calls "decor" that you call clutter.||couple multi
+competitive|1|Each pair name 3 spices you truly own, taking turns.||couple multi
+funny|2|Pairs: name 3 places your partner leaves their glasses.||couple multi
+icebreaker|1|Every couple name 3 comforting things to cook when one of you is sick.||couple multi
+chaotic|2|Each couple name 3 things that have ended up on your dining table besides food.||couple multi
+funny|2|Couples name 3 sales that fooled one of you completely.||couple multi
+
+## truth cat=multi_couple_challenges
+funny|2|Couples, what did one of you hide from guests that they found anyway?||couple multi
+awkward|2|Which of you two has "fixed" something and made it much worse? Both testify.||couple multi
+romantic|1|Each pair, what do you two do the moment the last visitor leaves?||couple multi
+funny|2|Pairs, whose side of the wardrobe has quietly invaded the other, and by how much?||couple multi
+wholesome|1|Couples, what would your pet or plant complain about first if it could?||couple multi
+funny|2|Every couple, share the longest a broken thing has waited for repair.||couple multi
+## dare cat=multi_couple_challenges
+funny|2|Both of each couple, show how you react when the Wi-Fi box starts blinking red.||couple multi
+chaotic|2|Each pair performs a slow-motion rescue of a toppling stack of boxes.||couple multi
+funny|2|Couples, you have one breath each to sell the group your neighbour-proof doorbell idea.||couple multi
+funny|2|Pairs act the moment one discovers the other "tidied" something important away.||couple multi
+romantic|1|Each couple, optional hand squeeze, then agree on a sweet lazy rule for Sundays.||couple multi light
+funny|2|Couples, show how each of you tastes the sauce and pretends it is perfect.||couple multi
+chaotic|2|Each couple stages the frantic hunt for scissors, tape and patience.||couple multi
+wholesome|1|Pairs sketch an imaginary pet bed, then each defends one silly feature.||couple multi
+funny|2|Both partners in each couple demonstrate your "asleep, do not ask me" face.||couple multi
+funny|2|Every couple has three tries to clap in sync like a smart kettle, then judge.||couple multi
+
+## truth cat=multi_couple_challenges
+funny|2|Couples, which appliance has one of you never actually learned to use?||couple multi
+awkward|2|Pairs, what did one of you claim to have cleaned but had only moved?||couple multi
+wholesome|1|Every couple, what was the first item you both fell in love with for home?||couple multi
+funny|2|Each pair, what is the most dramatic thing either of you said over a broken mug?||couple multi
+deep|2|Couples, what does your partner do to make hosting feel less stressful?||couple multi
+romantic|2|Both of you: who first said "our place", and did the other notice?||couple multi
+
+## finish cat=multi_couple_challenges
+funny|2|Pairs finish together: Our fridge would expose us by ___||couple multi
+romantic|2|Each couple fills in: We are never more in love than while ___||couple multi
+savage|2|Couples complete about each other: Your idea of a repair is ___||couple multi
+chaotic|2|Every pair ends this: The day we both cook at once, ___||couple multi
+wholesome|1|Each of you: The tiny thing you do that keeps our home running is ___||couple multi
+
+## five cat=multi_couple_challenges
+funny|2|Pairs, name 3 things your partner would put on a "do not touch" shelf.||couple multi
+competitive|1|Couples race: name 3 bathroom items you share, without saying soap.||couple multi
+funny|2|Each couple name 3 ways you have rescued a disappointing dinner.||couple multi
+funny|1|Pairs name 3 things you would do if the alarm never rang.||couple multi
+chaotic|2|Every couple name 3 places you have found the missing spoon.||couple multi
+icebreaker|1|Couples, name 3 traditions you want your home to be known for.||couple multi
+
+## wrong cat=multi_couple_challenges
+funny|2|Wrong answers only: each pair says why your partner sleeps diagonally.||couple multi
+chaotic|2|Wrong answers only: couples explain what a smart shopper should buy first.||couple multi
+funny|2|Wrong answers only: every pair names the purpose of the extra flat-pack screws.||couple multi
+savage|2|Wrong answers only: each couple describes the other's houseplant care method.||couple multi
+
+## ft cat=multi_couple_challenges
+funny|2|Couples guess which one your partner would choose to never do again.|Grocery run;Cooking;Mopping;Bill paying|couple multi
+wholesome|1|Each pair guesses your partner's favourite spot to sit with tea.|Windowsill;Sofa arm;Floor cushion;Bed|couple multi
+funny|2|In pairs, guess what your partner would do with an empty spare room.|Gym;Library;Game den;Laundry kingdom|couple multi
+savage|2|Couples guess who your partner believes is louder at night.|Me, obviously;Them, secretly|couple multi
+icebreaker|1|Guess each other's dream kitchen feature, then reveal together.|Huge island;Big window;Double oven;Snack drawer|couple multi
+
+## tot cat=multi_couple_challenges
+funny|2|Couples flash answers: fold laundry right away, or live from the basket?|Fold now;Basket life|couple multi
+chaotic|1|Pairs, point: plan the week's meals or decide hungry at seven?|Plan ahead;Decide hungry|couple multi
+funny|2|Each couple: big light on, or lamps only after sunset?|Big light;Lamps only|couple multi
+competitive|2|Couples, at once: fix it yourself first, or call someone immediately?|Try first;Call them|couple multi
+
+## dare cat=multi_couple_challenges
+funny|2|Every pair performs the dramatic sigh each of you does while emptying the dishwasher.||couple multi
+chaotic|2|Couples act out an argument in gibberish about where the new plant goes.||couple multi
+romantic|2|Each couple, describe one another's cooking style as a film title in turns.||couple multi
+funny|2|Pairs, show how you each fight for the last bit of charger cable or remote.||couple multi
+wholesome|1|Couples mime the thing you each do for the other on sleepy mornings.||couple multi
+
+## dare cat=couple_vs_couple_competitions
+funny|2|{couple_1_player_1}'s team versus {couple_2_player_1}'s: mime "moving a sofa upstairs"; best groans win.||couple team
+funny|2|Imitate your partner's sneeze-while-cooking: {couple_1_player_1} against {couple_2_player_1}; most accurate wins.||couple team
+funny|2|Duel of decorators: {couple_1_player_2} and {couple_2_player_2} pitch one lamp; other couple picks winner.||couple team
+chaotic|2|Ten seconds: {couple_1_player_1} with {couple_1_player_2} fold an air duvet faster than the rivals.||couple team
+funny|2|Who sells a broken toaster better, {couple_1_player_1} or {couple_2_player_1}? Partners may heckle.||couple team
+funny|2|Each team builds a pretend bunk bed in mime; {couple_1_player_1} and {couple_2_player_1} lead; group judges.||couple team
+romantic|1|Couple duel: {couple_1_player_1} and {couple_2_player_1} praise their partner's cooking; sweetest wins.||couple team
+funny|2|Stare-off between {couple_1_player_2} and {couple_2_player_2}: first to laugh does the pretend dishes.||couple team
+funny|2|Alternate items you'd find under a sink until one couple stalls: team {couple_1_player_1} starts.||couple team
+chaotic|2|Speed tidy: {couple_1_player_1} and {couple_2_player_1} mime cleaning, partners shout instructions, calmest wins.||couple team
+funny|2|Which partner can act "I did not eat that" better: {couple_1_player_1} or {couple_2_player_2}?||couple team
+funny|2|Team {couple_1_player_1} and team {couple_2_player_1} each draw a dream house in air; guessers vote.||couple team
+romantic|2|{couple_1_player_2} versus {couple_2_player_2}: best compliment about a partner's bed-making takes the round.||couple team
+funny|2|Best angry whisper about the thermostat: {couple_1_player_1} faces {couple_2_player_1}; group crowns champion.||couple team
+chaotic|2|Couple against couple, narrate a pet stealing a sandwich; liveliest commentary wins.||couple team
+## five cat=couple_vs_couple_competitions
+competitive|2|Name 3 things that need descaling or washing: {couple_1_player_1}'s pair then {couple_2_player_1}'s; fewer pauses wins.||couple team
+competitive|1|{couple_1_player_2} must name 3 green vegetables before {couple_2_player_2} does; quicker wins.||couple team
+funny|2|Quickest to name 3 excuses for unwashed mugs, {couple_1_player_1} or {couple_2_player_1}, takes it.||couple team
+competitive|1|Battle of the toolbox: {couple_1_player_1} and {couple_2_player_2}, name 3 tools; most precise wins.||couple team
+chaotic|2|Can {couple_2_player_1} name 3 things in a partner's bedside drawer before {couple_1_player_1} does?||couple team
+competitive|1|Name 3 herbs fastest to win, {couple_1_player_2} against {couple_2_player_1}, partners counting.||couple team
+funny|2|Who can name 3 reasons to buy more cushions, team {couple_1_player_1} or {couple_2_player_1}? Winner claps.||couple team
+competitive|2|Speed round: {couple_1_player_1} and {couple_2_player_1} name 3 things that squeak at home; faster wins.||couple team
+competitive|1|Partner trivia race: name 3 of your beloved's favourite meals, first couple finished wins.||couple team
+funny|2|Name 3 home jobs nobody wants; {couple_1_player_2}'s side goes first, grimmest list wins.||couple team
+competitive|1|Kitchen duel, name 3 things you use a spoon for: {couple_1_player_1} then {couple_2_player_2}; no repeats.||couple team
+chaotic|2|Which side can name 3 room smells first, {couple_1_player_1}'s pair or {couple_2_player_1}'s?||couple team
+competitive|2|Name 3 appliances that beep, without saying microwave: fastest couple wins bragging rights.||couple team
+funny|2|Race: {couple_1_player_2} or {couple_2_player_2} to name 3 things a guest should never open.||couple team
+competitive|1|To win, name 3 breeds of dog you'd want at home: team {couple_2_player_1} starts.||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Silent contest: {couple_1_player_1} and {couple_2_player_1} mime a leaking tap; partners guess quickest wins.||couple team
+funny|2|Pillow fight, air edition: couples attack in slow motion; {couple_1_player_2} or {couple_2_player_2} picks the best fall.||couple team
+chaotic|2|Imaginary supermarket race: each couple mimes a full trolley; most convincing wheel problem wins.||couple team
+funny|1|Which duo can hum the best kettle-to-toast morning symphony? Other couple judges honestly.||couple team
+funny|2|Best sales pitch for your worst household ornament wins: {couple_1_player_1} versus {couple_2_player_2}.||couple team
+romantic|1|Couple challenge: both teams write an air-love-note about chores; group picks the sweeter one.||couple team
+chaotic|2|Act the washing machine on spin: {couple_1_player_1}'s pair versus {couple_2_player_1}'s; most realistic wins.||couple team
+funny|2|Balance contest: {couple_1_player_2} and {couple_2_player_1} hold a pretend tray while partners insult it.||couple team
+funny|2|Couple face-off: dramatise finding your partner's laundry on your pillow; bigger meltdown wins.||couple team
+funny|2|Win the round by naming your partner's last complaint about the bathroom; {couple_1_player_1} goes first.||couple team
+romantic|2|Both couples, give a ten second ode to your partner's cosiest habit; applause decides.||couple team
+chaotic|2|Simon says for households: {couple_1_player_1} instructs, rivals mime dusting, ironing, sweeping; first mistake loses the round.||couple team
+funny|2|{couple_1_player_1} and {couple_2_player_1}, out-fuss each other over a coaster; most fussy wins.||couple team
+funny|2|Puzzle race in mime: teams fit an imaginary last piece; partners of {couple_2_player_1} may distract.||couple team
+funny|2|Perform your best "who left this here?" line: {couple_1_player_2} against {couple_2_player_2}.||couple team
+chaotic|2|Dance-off with a mop you don't have: each couple, one routine, loudest cheer wins.||couple team
+funny|2|Guess the appliance: {couple_1_player_1} makes a noise, rivals get one guess, then swap.||couple team
+funny|2|Who can yawn guests out of the house more politely, {couple_1_player_2} or {couple_2_player_1}?||couple team
+funny|2|Couple versus couple, describe how to make tea without using the words water or cup.||couple team
+chaotic|2|Speed charades of household disasters: {couple_1_player_1}'s team gets thirty seconds, then the others.||couple team
+funny|2|Contest of innocence: {couple_1_player_1} and {couple_2_player_2} deny finishing the milk; partners vote.||couple team
+romantic|1|Which team gives a sweeter morning greeting in character as sleepy newlyweds? Winners choose next card.||couple team
+funny|2|Build the tallest imaginary stack of plates: {couple_2_player_1} and {couple_1_player_1} narrate; group judges tension.||couple team
+funny|2|Each couple recreates the move-in day argument over the heaviest box; most theatrical wins.||couple team
+chaotic|2|Chair race without moving: both pairs mime rearranging the whole living room in ten seconds.||couple team
+
+## rapid cat=couple_vs_couple_competitions
+competitive|2|Rapid duel: say where your tape, batteries and bandages live; first confident couple wins.||couple team
+funny|2|Quick! {couple_1_player_1} and {couple_2_player_1} name their partner's bedtime; closer one wins.||couple team
+competitive|2|Fast facts contest: partner's shoe size, tea strength and least liked vegetable, couple by couple.||couple team
+chaotic|2|Volley household words between teams, starting with "drawer", until {couple_1_player_2}'s side stumbles.||couple team
+competitive|2|Both pairs, shout your house rules; whoever has more that agree takes the point.||couple team
+romantic|2|Quick question contest: who remembers the first meal eaten in their own place? Pairs race.||couple team
+funny|2|Lightning: which partner switches off more lights? Couples answer together; matching answers score.||couple team
+competitive|2|Name your partner's one unbeatable dish; {couple_1_player_1} and {couple_2_player_2} go head to head.||couple team
+
+## wrong cat=couple_vs_couple_competitions
+funny|2|Wrong answers only: team {couple_1_player_1} or team {couple_2_player_1}, explain why screws are left over; funnier wins.||couple team
+chaotic|2|Wrong answers only: couples compete to describe how a dishwasher thinks; best nonsense wins.||couple team
+funny|2|Wrong answers only: both pairs give reasons the dog sleeps on the bed; sillier side wins.||couple team
+savage|2|Wrong answers only: {couple_1_player_2} and {couple_2_player_2} explain their partner's decorating taste; fiercest wins.||couple team
+funny|2|Wrong answers only: each team defines "quick trip to the shop"; biggest laugh takes it.||couple team
+chaotic|2|Wrong answers only: rival couples invent the meaning of the laundry label triangle.||couple team
+funny|2|Wrong answers only: teams advise how to keep basil alive; {couple_1_player_1} starts.||couple team
+savage|2|Wrong answers only: each duo says why the other couple's kitchen would fail inspection.||couple team
+
+## truth cat=couple_vs_couple_competitions
+funny|2|Which couple can tell the funniest true story about a failed repair? Listeners choose.||couple team
+awkward|2|Couples compare: whose home had the longest-running unreturned item, and what is it?||couple team
+wholesome|2|Each pair shares its best compromise; the other couple rates which is fairer.||couple team
+funny|2|Who bought the weirdest thing on impulse, {couple_1_player_1} or {couple_2_player_1}? Show of hands.||couple team
+funny|2|{couple_1_player_2}, {couple_2_player_2}: whose partner takes longer to leave the bathroom? Argue it.||couple team
+romantic|2|Which team has the sweeter bedtime habit? Each tells it, then the group picks.||couple team
+awkward|2|Both couples, admit the messiest spot at home; winner is whoever confesses the most.||couple team
+funny|2|Which pair has the pettiest ongoing kitchen dispute? Tell it and let others judge.||couple team
+
+## mlt cat=couple_vs_couple_competitions
+competitive|2|Which couple is most likely to turn furniture assembly into a race against each other?||couple team
+funny|2|Which couple is most likely to keep score of who emptied the bin?||couple team
+chaotic|2|Which couple is most likely to flood the floor while "fixing" something small?||couple team
+competitive|2|Which couple is most likely to win a cooking contest without reading any recipe?||couple team
+funny|2|Which couple is most likely to leave decorations up until the next year?||couple team
+chaotic|2|Which couple is most likely to own a plant bigger than their sofa?||couple team
+competitive|2|Which couple is most likely to haggle for ten minutes over a small basket?||couple team
+funny|2|Which couple is most likely to greet guests while still hiding laundry?||couple team
+wholesome|1|Which couple is most likely to end a cleaning day with a dance?||couple team
+funny|2|Which couple is most likely to argue about a spare key nobody can find?||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Sell a tiny flat as a palace: {couple_1_player_1} versus {couple_2_player_1}, partners as silent props.||couple team
+funny|2|Couple karaoke of an invented washing-up song; {couple_1_player_2}'s team and rivals each sing two lines.||couple team
+chaotic|2|Each pair mimes a moth invasion; best teamwork, or worst betrayal, wins.||couple team
+funny|2|Guess the price: each couple names a sofa price; {couple_2_player_2} judges which pair sounds smarter.||couple team
+funny|2|Mime war over the window: {couple_1_player_1} opens it, {couple_2_player_1}'s team must slam yours shut.||couple team
+romantic|2|Teams compete to describe a perfect anniversary dinner at home in one breath each.||couple team
+chaotic|2|Hide-the-mess relay: {couple_1_player_1} then partner mime stuffing things into places, rivals time it.||couple team
+funny|2|Optional: trace on your partner's back what you'd buy first; a correct guess wins.||couple team light
+funny|2|Who makes a better guilty face after shrinking a jumper, {couple_1_player_2} or {couple_2_player_2}?||couple team
+funny|2|Two couples, one category: kitchen verbs. Take turns until a pair freezes.||couple team
+funny|2|Bravest spider rescuer performance wins: {couple_1_player_1} and {couple_2_player_1} act, partners scream.||couple team
+chaotic|2|Recreate a cat knocking a mug off a table; the more dramatic team wins.||couple team
+romantic|4|Optional: both couples show their best "thanks for cooking" cheek kiss; rivals score the sweetness.||couple team cheek
+funny|2|Pair up and invent a product that ends sock loss; {couple_1_player_1}'s pitch versus the rivals.||couple team
+funny|2|Hot-water standoff: act who showers first, {couple_2_player_1}'s team against {couple_1_player_1}'s.||couple team
+## dare cat=couple_vs_couple_competitions
+funny|2|Argue for your partner's chilli level: {couple_1_player_1} against {couple_2_player_1}, best case wins.||couple team
+funny|2|Pretend-shop the flat-pack maze: the pair that "escapes" with fewer arguments takes the round.||couple team
+chaotic|2|Each team performs a leaking bag of frozen peas rescue; judge the panic.||couple team
+funny|2|Invent a meal from three items the rivals name; better menu wins.||couple team
+funny|2|{couple_2_player_2} and {couple_1_player_2}, act like a proud new plant parent; prouder one scores.||couple team
+romantic|2|Compete to welcome your partner home as if they were a celebrity; loudest awww wins.||couple team
+chaotic|2|Phantom doorbell drill: both couples spring to look presentable, fastest tidy pose wins.||couple team
+funny|2|Memory test: {couple_1_player_1} lists their partner's breakfast, then rivals try theirs; most detail wins.||couple team
+funny|2|Who delivers the saddest funeral speech for a dead succulent, {couple_1_player_2} or {couple_2_player_1}?||couple team
+
+## five cat=couple_vs_couple_competitions
+funny|2|Couple race to name 3 things you've assembled wrong; {couple_2_player_2} may challenge any answer.||couple team
+competitive|1|Name 3 ways to cook potatoes: winner is {couple_1_player_1}'s pair or the other, whoever is quicker.||couple team
+chaotic|2|Countdown battle, name 3 sounds a sleepy partner makes: {couple_2_player_1} then {couple_1_player_2}.||couple team
+competitive|1|Both teams must name 3 cleaning tools; slower couple does an imaginary chore.||couple team
+funny|2|Name 3 objects currently doubling as a chair for clothes; fastest side wins.||couple team
+competitive|2|First duo to name 3 things worth queueing for in a home shop wins.||couple team
+
+## wrong cat=couple_vs_couple_competitions
+funny|2|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, explain what the fuse box is for.||couple team
+chaotic|2|Wrong answers only: couples battle to name the best ingredient for breakfast in bed.||couple team
+funny|2|Wrong answers only: both sides describe how your couple decides who drives to the shop.||couple team
+savage|2|Wrong answers only: teams reveal the real reason the other pair has so many candles.||couple team
+
+## rapid cat=couple_vs_couple_competitions
+competitive|2|No thinking: name your partner's preferred pillow count, couple by couple, and check.||couple team
+funny|2|Buzzer style: things you'd never let your partner buy again; most answers beats rivals.||couple team
+chaotic|2|Ping-pong words for things that go in a fridge door; the pair that repeats loses the rally.||couple team
+romantic|2|Quickfire: {couple_2_player_1} and {couple_1_player_1} say one reason home beats a holiday; best wins.||couple team
+competitive|2|Fast swap: one says a room, partner says the chore there; quickest couple wins.||couple team
+
+## mlt cat=couple_vs_couple_competitions
+funny|2|Which couple is most likely to name their robot vacuum and apologise to it?||couple team
+competitive|2|Which couple is most likely to own a labelled box for every cable?||couple team
+chaotic|2|Which couple is most likely to start repainting at midnight because it felt right?||couple team
+wholesome|1|Which couple is most likely to have a guest drawer already stocked?||couple team
+
+## truth cat=couple_vs_couple_competitions
+funny|2|Compare: which couple owns more mugs, and who keeps bringing them home?||couple team
+awkward|2|Who lasted longer without a working bulb, your pair or theirs? Explain yourselves.||couple team
+romantic|1|Each couple tells how they celebrate a tiny home victory; rivals vote for cuter.||couple team
+funny|2|Which side has the longest-surviving takeaway container, and whose is it?||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Design a secret hiding spot for biscuits; each couple pitches, rivals try to "find" it.||couple team
+funny|2|Mimic your partner sorting recycling; {couple_1_player_1}'s team against {couple_2_player_1}'s for accuracy.||couple team
+chaotic|2|Wobbly-table challenge: teams mime fixing it with anything nearby; laughter picks the engineer.||couple team
+romantic|2|Contest of closeness: each couple plans a two-minute rainy-night ritual; better one wins.||couple team
+funny|2|Each pair, name every colour in your bedroom from memory; most colours beats the other.||couple team
+funny|2|Imitate your partner reading a recipe aloud; {couple_1_player_2} versus {couple_2_player_2}.||couple team
+chaotic|2|Teams stage a surprise inspection by an imaginary very strict auntie; calmest home wins.||couple team
+funny|2|"I can carry it all in one trip": {couple_1_player_1} and {couple_2_player_1} mime it, biggest drop loses.||couple team
+funny|2|Act your reaction to the electricity bill; {couple_2_player_2}'s drama competes with {couple_1_player_2}'s.||couple team
+romantic|2|Each team describes their lazy Sunday as a travel brochure; other side books one.||couple team
+chaotic|2|Two teams, mime adopting three kittens at once; better chaos management wins.||couple team
+funny|2|Spoon-and-pot drum off: {couple_1_player_1}'s side versus {couple_2_player_1}'s, using only hands on knees.||couple team
+funny|2|Give your partner's snoring a name and imitate it; partners pick which pair was harsher.||couple team
+romantic|2|Couple relay: one starts a lovely sentence about home, partner finishes; smoother pair wins.||couple team
+funny|2|Mime decorating a tree with no talking; rivals guess your theme, most guessed wins.||couple team
+
+## five cat=couple_vs_couple_competitions
+funny|2|Quick, name 3 things your couple owns that no visitor understands; rivals judge oddness.||couple team
+competitive|1|Name 3 smoothie ingredients your partner would accept: {couple_1_player_2} races {couple_2_player_2}.||couple team
+chaotic|2|Under pressure, name 3 bedtime delays your partner invents; fastest partner wins.||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Each couple re-enacts choosing paint samples that look identical; more passionate debate wins.||couple team
+funny|2|Predict it: each partner writes the other's ideal mattress firmness with a finger; matches score.||couple team
+chaotic|2|Mime a power cut: which couple finds "candles" first without bumping the other?||couple team
+romantic|4|Optional: rival couples show their sleepiest goodnight cheek kiss, judged for cosiness.||couple team cheek
+funny|2|Which partner can fake excitement best about a new vacuum, {couple_1_player_1} or {couple_2_player_1}?||couple team
+funny|2|Imaginary stain emergency: teams shout remedies in turn until one runs dry.||couple team
+chaotic|2|Couples act a parrot repeating your household arguments; most revealing bird wins.||couple team
+romantic|2|Both pairs compete to name a plant after their love story; the better reason wins.||couple team
+funny|2|Act the exact moment you realise the milk was in the cupboard; {couple_1_player_1} or rivals.||couple team
+funny|2|Arrange your imaginary spice rack by any rule; rivals have one minute to guess it.||couple team
+funny|2|Neighbour wants to borrow a ladder: each couple improvises the polite no.||couple team
+chaotic|2|Flat-pack speed dating: each couple pitches a wardrobe to the other; most tempting wins.||couple team
+funny|2|Teams mime the longest possible queue at a sale; {couple_2_player_1} picks best impatient face.||couple team
+funny|2|Compete to deliver the most sincere apology to a burnt pan.||couple team
+romantic|2|Each couple creates a tiny welcome dance for guests; the rivals must learn the winner.||couple team
+funny|2|Name the five breakfast orders around this table; couple with most correct wins.||couple team
+funny|2|Contest: who folds a pretend fitted sheet with more dignity, {couple_1_player_2} or {couple_2_player_1}?||couple team
+chaotic|2|Each team acts a goldfish's view of your home; rivals judge which home sounds wilder.||couple team
+funny|2|Both couples pitch the one rule every house needs; loudest table agreement wins.||couple team
+funny|2|Show your "that's going back to the shop" speech; most convincing couple wins the refund.||couple team
+## five cat=couple_vs_couple_competitions
+competitive|2|Name 3 pizza toppings your partner allows at home; {couple_1_player_1}'s pair races the rivals.||couple team
+funny|2|Guess-off: name 3 things your partner would buy with a small windfall; {couple_2_player_2} goes first, best wins.||couple team
+competitive|1|Each duo name 3 fruits that live in your bowl until too late; first finished wins.||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Hold a mock auction for your partner's weirdest keepsake; higher imaginary bid wins.||couple team
+chaotic|2|Couples perform the "it was already broken" defence; rivals convict the weaker one.||couple team
+funny|2|Each team designs an imaginary shelf label system; simplest one everyone understands wins.||couple team
+
+## ft cat=relationship_compatibility
+wholesome|1|{player_name}, guess: how does {partner_name} want the bedroom at night?|Pitch dark;Small glow;Curtains open|couple
+funny|2|Guess what {partner_name} does first with a free Saturday at home.|Deep clean;Sleep in;Rearrange;Shop|couple
+wholesome|1|{player_name}, which would {partner_name} pick for a dream extra room?|Craft studio;Second kitchen;Nap room;Guest room|couple
+funny|2|Guess how {partner_name} treats a recipe.|Law;Suggestion;Never opened it|couple
+icebreaker|1|{player_name}, which wall colour would {partner_name} choose without you?|White;Deep green;Warm yellow;Blue|couple
+savage|2|Guess what {partner_name} does when a shelf hangs crooked.|Fixes it now;Tilts their head;Claims it's art|couple
+wholesome|1|{player_name}, what does {partner_name} need most after a long day indoors?|Food;Quiet;Chat;A cuddle|couple
+funny|2|Guess {partner_name}'s move when the dish pile gets tall.|Washes;Soaks it;Blames you;Uses paper|couple
+awkward|2|{player_name}, how would {partner_name} handle a guest staying a week too long?|Hints gently;Says it;Suffers silently;Leaves with them|couple
+wholesome|1|Guess which pet {partner_name} secretly wants.|Dog;Cat;Rabbit;Turtle|couple
+funny|2|{player_name}, which shopping style is truly {partner_name}'s?|List only;Wander aisles;Grab and go|couple
+nostalgic|1|Guess the meal {partner_name} would cook to remember home.|Dal and rice;Pasta;Roast;Soup|couple
+funny|2|{player_name}, how does {partner_name} deal with an unreachable top shelf?|Climbs a chair;Calls you;Gives up|couple
+wholesome|1|Guess what {partner_name} wants on the walls.|Art;Mirrors;Shelves;Nothing at all|couple
+savage|2|{player_name}, what would {partner_name} save from a kitchen clear-out?|Gadgets;Containers;Mugs;Nothing|couple
+funny|2|Guess who {partner_name} thinks is the better housemate here.|Me;You;The pet|couple
+wholesome|1|{player_name}, which breakfast would {partner_name} happily eat daily?|Toast;Idli;Cereal;Eggs|couple
+awkward|2|Guess how {partner_name} reacts to a surprise visit at ten at night.|Warm welcome;Hides;Fake smile|couple
+funny|2|{player_name}, what is {partner_name}'s shopping weakness for home?|Stationery;Candles;Plants;Kitchen tools|couple
+wholesome|1|Guess {partner_name}'s favourite sound at home.|Rain;Cooking;Laughter;Total silence|couple
+funny|2|{player_name}, how would {partner_name} assemble a bed?|Manual first;Instinct;Calls a friend|couple
+icebreaker|1|Guess how {partner_name} likes a shared calendar.|Detailed;Rough;Never looks|couple
+savage|2|{player_name}, which habit would {partner_name} least like to give up?|Late snacks;Shoes anywhere;Long showers|couple
+wholesome|1|Guess what would make {partner_name} happiest to find at home.|Clean sheets;Hot meal;Flowers;Empty bin|couple
+funny|2|{player_name}, how does {partner_name} choose between two identical towels?|Long study;Random;Asks you|couple
+
+## tot cat=relationship_compatibility
+chaotic|1|Unpack everything on day one, or live from boxes for a month?|Unpack now;Box life|couple
+funny|2|Should the toilet seat rule be a serious household law?|Yes, law;Relax|couple
+wholesome|1|A home should smell of cooking or of fresh laundry?|Cooking;Laundry|couple
+competitive|2|Is it cleaning if you only moved the clutter?|It counts;It does not|couple
+funny|1|Cushions on a bed: pretty or pure nuisance?|Pretty;Nuisance|couple
+chaotic|2|One giant duvet or two small ones for a happy couple?|One giant;Two small|couple
+funny|2|Kitchen counter: everything visible, or everything hidden?|Visible;Hidden|couple
+romantic|2|Small dinner table for closeness or big one for guests?|Small;Big|couple
+funny|2|Recipes measured by spoon or by heart?|Spoon;Heart|couple
+competitive|2|Who's right: fridge items labelled with dates, or trust your nose?|Labels;Nose|couple
+wholesome|1|Weekend chores first thing, or pushed to Sunday night?|First thing;Sunday night|couple
+funny|1|Real plants that might die or fake ones that always smile?|Real;Fake|couple
+funny|2|Rice cooked by measuring knuckle or measuring cup?|Knuckle;Cup|couple
+chaotic|2|Buy the big pack and store it, or buy small every week?|Big pack;Weekly small|couple
+romantic|2|Read in bed with the lamp, or talk in the dark?|Lamp reading;Dark talking|couple
+funny|2|Shared wardrobe: colour order or whatever fits?|Colour order;Whatever fits|couple
+competitive|1|TV as the centre of the room, or chairs facing each other?|TV centre;Chairs facing|couple
+wholesome|1|New home: old furniture with stories or everything fresh?|Old with stories;All new|couple
+funny|2|Freeze leftovers hopefully or eat them bravely tomorrow?|Freeze;Eat tomorrow|couple
+romantic|2|Lazy morning together or early market trip together?|Lazy morning;Market trip|couple
+
+## wyr cat=relationship_compatibility
+funny|2|Would you rather share one wardrobe forever or one bathroom shelf?|One wardrobe;One shelf|couple
+chaotic|2|Would you rather live with a partner who never closes drawers or never shuts cupboards?|Open drawers;Open cupboards|couple
+funny|2|Would you rather your partner rearrange monthly or never move anything, ever?|Monthly changes;Never move|couple
+wholesome|1|Would you rather plan your home with a mood board or by wandering shops?|Mood board;Wandering|couple
+savage|2|Would you rather inherit your partner's snack shelf rules or their sock drawer logic?|Snack rules;Sock logic|couple
+romantic|2|Would you rather have different sleep times or different ideas of a warm room?|Sleep times;Room warmth|couple
+funny|2|Would you rather a partner who narrates cooking or one who hovers silently?|Narrator;Hoverer|couple
+chaotic|2|Would you rather adopt a dog who snores or a cat who judges both of you?|Snoring dog;Judging cat|couple
+wholesome|1|Would you rather every guest love your food or your sofa?|Food;Sofa|couple
+funny|2|Would you rather have a partner who saves jars or one who saves boxes?|Jar saver;Box saver|couple
+savage|2|Would you rather your partner admit they hate your art or hang it in the toilet?|Admit it;Hang it there|couple
+wholesome|1|Would you rather do all the cooking or all the planning of what to cook?|Cooking;Planning|couple
+funny|2|Would you rather a tidy partner with strict rules or a messy one who's relaxed?|Strict tidy;Relaxed messy|couple
+romantic|2|Would you rather have a partner who cooks new things or perfects one dish?|New things;Perfect one|couple
+chaotic|2|Would you rather the alarm wakes only you, or wakes both and nobody gets up?|Only me;Both, nobody moves|couple
+funny|1|Would you rather your partner pick all paint colours or all cushions?|All paint;All cushions|couple
+
+## truth cat=relationship_compatibility
+deep|2|How clean is "clean" to you, and where do our versions differ?||couple
+deep|3|Which money habit about home stuff should we discuss before it causes trouble?||couple
+wholesome|2|Are we a house that cooks or a house that orders, honestly?||couple
+awkward|2|What would you struggle to share, even with someone you love?||couple
+deep|2|How much alone time do you need at home, and how would you ask for it?||couple
+funny|2|{player_name}, which of your own habits would make you a hard flatmate?||couple
+deep|3|Which family rule would you want to bring, and which would your partner refuse?||couple
+wholesome|2|Do you want guests often, sometimes, or only with warning?||couple
+deep|2|What does a fair split of chores look like to you, really?||couple
+awkward|2|Which of your partner's storage choices do you secretly think is wrong?||couple
+funny|2|Who decides dinner when you both say "I don't mind" and both do?||couple
+deep|3|How do you act when you feel your partner is not noticing your work at home?||couple
+wholesome|2|Would your ideal home have a family room full of noise or calm corners?||couple
+romantic|2|What routine of yours should your partner protect because it keeps you happy?||couple
+funny|2|How long can a dirty pan "soak" before it is a lie?||couple
+deep|2|What matters more to you in a home: order, warmth, or freedom?||couple
+awkward|2|What would you pretend to like so your partner could keep their decor?||couple
+deep|3|If one of you earned less for a while, how should home costs be shared?||couple
+funny|2|{player_name}, what's your actual limit for pets sleeping on the pillows?||couple
+wholesome|2|Which chore do you do well but never want to be your job?||couple
+
+## rapid cat=relationship_compatibility
+funny|2|Quick: you both name window open or closed, light on or off, sock or barefoot.||couple
+competitive|2|Fast, without looking: early bird, night owl, and which of you sets alarms.||couple
+romantic|1|Answer together on three: our dream pet, our first buy, our worst chore.||couple
+funny|2|No thinking: sweet or savoury breakfast, cereal before or after milk, one each.||couple
+chaotic|2|Ready: each say thick or thin blanket, fan speed, and number of pillows.||couple
+funny|2|Quick fire for {player_name}: what would {partner_name} buy, cook and refuse to clean?||couple
+
+## finish cat=relationship_compatibility
+funny|2|We are totally compatible, except when it comes to ___||couple
+deep|2|At home, the thing I will not compromise on is ___||couple
+wholesome|1|I can live with almost anything if you let me keep ___||couple
+savage|2|If we had separate kitchens, yours would be famous for ___||couple
+funny|2|Our biggest difference around the house is that you ___||couple
+romantic|2|The reason we would make great housemates is ___||couple
+deep|2|Before we share a home forever, I need you to understand that I ___||couple
+awkward|2|I have been quietly redoing your ___ for a while.||couple
+
+## truth cat=relationship_compatibility
+funny|2|Which of you would design the home, and who would actually live in it?||couple
+deep|2|What kind of noise at home drains you, and does your partner know?||couple
+wholesome|2|Do you fix things together, or is one of you the whole repair team?||couple
+awkward|2|What thing of yours does your partner tolerate with visible effort?||couple
+deep|3|How do you want us to say "I need help tonight" without it sounding like blame?||couple
+funny|2|{player_name}, are you a "put it back" person or a "leave it for later" person?||couple
+deep|2|What would make you feel like a guest in your own home?||couple
+wholesome|2|Which small luxury at home would you happily pay for every month?||couple
+
+## ft cat=relationship_compatibility
+funny|2|{player_name}, guess what {partner_name} thinks a perfect fridge looks like.|Packed full;Neat and labelled;Half empty, peaceful|couple
+wholesome|1|Guess {partner_name}'s ideal temperature style.|Always cold;Always warm;Changes hourly|couple
+savage|2|{player_name}, which of these would {partner_name} call their greatest household skill?|Cooking;Repairing;Napping;Finding things|couple
+funny|2|Guess where {partner_name} drops their things on arriving.|Chair;Table;Floor;Proper place|couple
+icebreaker|1|{player_name}, which room would {partner_name} decorate first?|Bedroom;Kitchen;Living room;Bathroom|couple
+awkward|2|Guess what {partner_name} does when dinner you made flops.|Praises it;Orders food;Eats silently|couple
+funny|2|{player_name}, what would {partner_name} name a houseplant?|A person's name;A pun;No name at all|couple
+wholesome|1|Guess how {partner_name} likes to be woken.|Gently;With tea;Never;With noise|couple
+funny|2|{player_name}, which gadget would {partner_name} buy tonight?|Air fryer;Robot vacuum;Coffee maker;None|couple
+savage|2|Guess who {partner_name} says loses the remote most.|Me;You;It just leaves|couple
+
+## tot cat=relationship_compatibility
+funny|2|Spare room becomes your hobby den or your partner's?|Mine;Theirs|couple
+chaotic|2|Open all curtains at dawn, or sleep like bats?|Open early;Bat cave|couple
+wholesome|1|Home-cooked every night or a standing weekly takeaway?|Cook nightly;Weekly takeaway|couple
+funny|2|Ketchup in the fridge or on the shelf?|Fridge;Shelf|couple
+romantic|2|Matching mugs or two strange ones you each love?|Matching;Two strange|couple
+competitive|2|Bathroom: who goes first in the morning, early riser or slow one?|Early riser;Slow one|couple
+funny|2|Should dinner guests remove shoes, even the fancy ones?|Always;Only if muddy|couple
+wholesome|1|Buy the sofa that looks good or the one that naps well?|Looks good;Naps well|couple
+chaotic|2|Make the bed daily or is an unmade bed just honest?|Make it;Honest bed|couple
+funny|2|Sheets changed weekly or "when it feels right"?|Weekly;When it feels right|couple
+
+## hot cat=relationship_compatibility
+funny|2|{player_name}, defend your way of stacking the fridge against {partner_name}'s.||couple
+deep|3|{player_name}, what living habit would you change for {partner_name} if asked nicely?||couple
+savage|2|{player_name}, score {partner_name}'s tidiness out of ten and give one example.||couple
+awkward|2|{player_name}, what rule of {partner_name}'s have you been secretly breaking?||couple
+funny|2|{player_name}, which part of home life with {partner_name} runs perfectly?||couple
+funny|2|{player_name}, explain {partner_name}'s unwritten rules about guests to a beginner.||couple
+## wyr cat=relationship_compatibility
+funny|2|Would you rather your partner water plants by schedule or by guilt?|Schedule;Guilt|couple
+romantic|2|Would you rather grocery shop hand in hand or split the list and race?|Hand in hand;Split and race|couple
+savage|2|Would you rather be told your cooking needs salt or watch them add it silently?|Be told;Watch silently|couple
+chaotic|2|Would you rather a home with one tiny television or none at all?|Tiny TV;No TV|couple
+wholesome|1|Would you rather host family for holidays or be hosted and go home early?|Host;Be hosted|couple
+funny|2|Would you rather share your toothbrush holder space or your favourite chair?|Holder space;Chair|couple
+deep|2|Would you rather be thanked for chores or have them quietly noticed?|Thanked;Noticed|couple
+funny|2|Would you rather your partner read manuals aloud or never read them?|Read aloud;Never read|couple
+romantic|2|Would you rather fall asleep to their audiobook or their endless chatting?|Audiobook;Chatting|couple
+awkward|2|Would you rather your partner keep every gift or quietly pass them on?|Keep all;Pass on|couple
+
+## truth cat=relationship_compatibility
+deep|2|Do you calm down by cleaning, cooking or lying still, and what does your partner do?||couple
+funny|2|Which of you thinks the home is "fine" when the other sees a disaster?||couple
+wholesome|2|What tiny ritual would make your mornings together easier?||couple
+awkward|2|What have you bought for the home without mentioning the price?||couple
+deep|3|If a parent moved in for a while, what would you need from your partner?||couple
+funny|2|Who is the thermostat's true owner, and how did that happen?||couple
+romantic|2|Which compromise would you happily make for a home with a window garden?||couple
+wholesome|2|What do you want your home to feel like after a bad week?||couple
+deep|2|Is it harder for you to ask for help, or to accept the way help comes?||couple
+awkward|2|Which unfinished home project do you two avoid mentioning?||couple
+
+## tot cat=relationship_compatibility
+funny|2|Which is worse: a partner who leaves lights on or one who switches them off on you?|Leaves them on;Switches off on me|couple
+chaotic|2|Is eating on the bed cosy or a crime?|Cosy;A crime|couple
+wholesome|1|Soft rugs everywhere or cool bare floors?|Rugs;Bare floor|couple
+funny|2|Washed dishes: air dry or towel dry right away?|Air dry;Towel dry|couple
+competitive|2|Is a sofa nap allowed with chores still pending?|Allowed;Not allowed|couple
+romantic|2|Bedroom: calm and simple, or full of your shared keepsakes?|Calm;Keepsakes|couple
+funny|2|The last slice of bread is the end piece: give it or keep it?|Give;Keep|couple
+chaotic|1|Music loud while cleaning, or a quiet podcast of one person's choice?|Loud music;Quiet voice|couple
+
+## rapid cat=relationship_compatibility
+funny|2|Instantly: who is the cook, who is the cleaner, who is just the critic?||couple
+romantic|2|Fast answers: your shared comfort meal, your favourite hour, your future pet name.||couple
+competitive|2|Count of three, both show how often you think bedsheets need washing.||couple
+chaotic|2|Speed it: rate your partner's loading, folding and fridge skills out of five.||couple
+icebreaker|1|Quick: name the thing each of you does that makes mornings easier.||couple
+
+## finish cat=relationship_compatibility
+funny|2|Your idea of "clean enough" and mine differ by ___||couple
+wholesome|2|Living together works for us because you handle ___ and I handle ___||couple
+deep|2|I feel at home when my partner respects my need to ___||couple
+romantic|2|The compromise I would make happily, just for you, is ___||couple
+savage|2|If our home had a complaint box, the first note about you would say ___||couple
+awkward|2|I act relaxed, but I am secretly very particular about ___||couple
+
+## ft cat=relationship_compatibility
+funny|2|Guess what {partner_name} would do if you painted the kitchen without asking.|Love it;Freeze in silence;Repaint it|couple
+wholesome|1|{player_name}, what does {partner_name} value most in a home?|Quiet;Company;Order;Comfort|couple
+savage|2|Guess how long {partner_name} will ignore an empty toilet roll holder.|Zero seconds;A day;Forever|couple
+funny|2|{player_name}, which would {partner_name} buy twice by mistake?|Ketchup;Toothpaste;Scissors;Cumin|couple
+wholesome|1|Guess {partner_name}'s favourite job in the kitchen.|Chopping;Stirring;Tasting;Plating|couple
+awkward|2|{player_name}, how would {partner_name} say your new cushion is awful?|Directly;With a long pause;Never|couple
+funny|2|Guess the thing {partner_name} would rather not share.|Blanket;Snacks;Charger;Chair|couple
+icebreaker|1|{player_name}, pick the home {partner_name} dreams of.|City flat;Cottage;Farmhouse;Flat near parents|couple
+funny|2|Guess what {partner_name} does at a home shop.|Tests every chair;Heads to snacks;Plans escape|couple
+## truth cat=relationship_compatibility
+funny|2|Could you two share one small desk for a week without a treaty?||couple
+deep|2|Which of your partner's homely habits calms you more than you expected?||couple
+wholesome|2|What would your perfect shared Saturday reset look like?||couple
+
+## truth cat=bold_relationship_questions
+awkward|3|What part of your partner's taste do you pretend to like?||couple
+savage|3|{player_name}, which of {partner_name}'s dishes should be retired, gently?||couple
+awkward|3|What have you secretly thrown away that your partner still looks for?||couple
+awkward|2|Have you ever re-washed something your partner had already washed?||couple
+deep|4|Which home argument was never really about the thing you argued over?||couple
+savage|3|What does your partner think they're great at around the house, but aren't?||couple
+awkward|3|What did you break at home and quietly let age take the blame for?||couple
+spicy|3|Which household job does your partner do that you find oddly attractive?||couple
+deep|3|When have you felt more like a manager than a partner at home?||couple
+spicy|4|What is your favourite way to lure your partner away from chores?||couple
+awkward|3|Which gift for the house from your partner did you hide in a cupboard?||couple
+mysterious|2|What do you do at home only when you are sure your partner is asleep?||couple
+savage|3|If your partner were a flatmate, what would the complaint be?||couple
+funny|2|What lie have you told about "already being on the way" to do a chore?||couple
+deep|3|Which compromise did you agree to that still bothers you a little?||couple
+spicy|4|{player_name}, what do you want to happen after {partner_name} says "leave the dishes"?||couple
+awkward|3|What do you do badly on purpose so your partner takes over?||couple
+savage|2|Which of your partner's "decorations" would vanish first if you dared?||couple
+deep|4|What do you fear living together for years might turn into?||couple
+awkward|2|When did you last eat something your partner was clearly saving?||couple
+spicy|3|What do you wear around the house hoping your partner will notice?||couple
+deep|3|What did you expect your partner to know without being told?||couple
+funny|2|{player_name}, what is your sneakiest trick for winning the better blanket?||couple
+awkward|3|What does your partner do in bed that wrecks your sleep, but you never said?||couple
+deep|4|Where do you feel your effort at home goes unseen, and who should see it?||couple
+
+## hot cat=bold_relationship_questions
+savage|3|{player_name}, what would you secretly redecorate if {partner_name} went away for a weekend?||couple
+awkward|3|{player_name}, when did you pretend to sleep so {partner_name} would get up instead?||couple
+spicy|4|{player_name}, what at-home look on {partner_name} do you find unfairly tempting?||couple
+deep|3|{player_name}, what would {partner_name} say you avoid talking about over dinner?||couple
+savage|3|{player_name}, name the chore {partner_name} does worst and demonstrate the evidence.||couple
+reckless|3|{player_name}, tell {partner_name} now one honest opinion about their cooking.||couple
+funny|2|{player_name}, how many times have you said "I'll assemble it tomorrow"?||couple
+deep|4|{player_name}, what is one thing you need more of at home from {partner_name}?||couple
+awkward|3|{player_name}, what have you agreed to buy just to end a shop visit?||couple
+spicy|3|{player_name}, what's the cheekiest way you've distracted {partner_name} while they cooked?||couple
+reckless|3|{player_name}, admit which rule {partner_name} made that you think is silly.||couple
+savage|3|{player_name}, which pet would {partner_name} lose to in a fairness vote, and why?||couple
+deep|3|{player_name}, which habit of yours probably tests {partner_name} the most?||couple
+mysterious|3|{player_name}, is there something at home you hide purely to enjoy alone?||couple
+funny|2|{player_name}, what did you hand {partner_name} as "cooked from scratch" that wasn't?||couple
+
+## wyr cat=bold_relationship_questions
+savage|3|Would you rather your partner critiques your cooking or your cleaning, loudly?|Cooking;Cleaning|couple
+spicy|4|Would you rather get a slow dance in the kitchen or a long cuddle that delays dinner?|Kitchen dance;Delaying cuddle|couple
+reckless|3|Would you rather admit your worst home habit now or let your partner list them?|Admit it;Let them list|couple
+awkward|3|Would you rather your partner's parent reorganises your kitchen or your wardrobe?|Kitchen;Wardrobe|couple
+savage|3|Would you rather lose your say on decor or lose your side of the bed?|Decor say;Bed side|couple
+spicy|3|Would you rather your partner cooks in your old T-shirt or meets you at the door with a hug?|Old T-shirt;Door hug|couple
+deep|3|Would you rather have an honest partner about mess or a patient silent one?|Honest;Patient|couple
+reckless|3|Would you rather swap all chores for a month or swap how you spend home money?|Swap chores;Swap money|couple
+awkward|3|Would you rather guests overhear your bickering or find your laundry pile?|Bickering;Laundry pile|couple
+savage|3|Would you rather your partner labels everything or keeps mystery containers?|Labels all;Mystery tubs|couple
+spicy|4|Would you rather bedtime starts early with cuddles or late with flirting?|Early cuddles;Late flirting|couple
+deep|4|Would you rather split the home exactly equal or by who minds what less?|Exactly equal;By who minds|couple
+funny|2|Would you rather your partner be messy in the kitchen or bossy in it?|Messy;Bossy|couple
+awkward|3|Would you rather confess a secret purchase or a secret disposal?|Purchase;Disposal|couple
+reckless|3|Would you rather tell your partner their decor is dated or their recipe is bland?|Dated decor;Bland recipe|couple
+
+## nhie cat=bold_relationship_questions
+awkward|3|Never have I ever faked being busy to avoid unloading the dishwasher.||couple
+funny|2|Never have I ever blamed the pet for a mess I made myself.||couple
+awkward|3|Never have I ever quietly moved my partner's thing and then helped them search.||couple
+spicy|3|Never have I ever interrupted a chore purely to get kissed.||couple
+savage|2|Never have I ever redone my partner's bed-making when they left the room.||couple
+awkward|3|Never have I ever said "I love it" about furniture I wanted to return.||couple
+reckless|3|Never have I ever bought something big for home and then told the truth later.||couple
+deep|3|Never have I ever gone quiet for a whole evening over a household thing.||couple
+funny|2|Never have I ever eaten the last treat and replaced it before anyone noticed.||couple
+spicy|4|Never have I ever planned an early night that had nothing to do with sleep.||couple
+awkward|2|Never have I ever let a plant die and secretly bought an identical one.||couple
+savage|3|Never have I ever rated my partner's cooking higher to get out of cooking.||couple
+funny|2|Never have I ever pretended the doorbell did not ring while in my home clothes.||couple
+awkward|3|Never have I ever stretched a chore to get away from my partner for a bit.||couple
+reckless|2|Never have I ever "lost" a hideous housewarming present on purpose.||couple
+
+## finish cat=bold_relationship_questions
+savage|3|The one thing you buy for this home that I secretly cannot stand is ___||couple
+romantic|4|If you want me to leave the chores immediately, try ___||couple
+awkward|3|I have never told you, but when you cook I usually ___||couple
+deep|3|I get resentful at home when ___||couple
+savage|3|If I ran this house alone for a month, the first thing gone would be ___||couple
+romantic|3|You are most distracting around the house when you ___||couple
+savage|2|Your cleaning style can only be described as ___||couple
+deep|4|The thing about living together that scared me but I never said was ___||couple
+awkward|2|The chore I pretend not to know how to do is ___||couple
+funny|2|My secret revenge when you leave mess is ___||couple
+
+## truth cat=bold_relationship_questions
+savage|3|Which of your partner's family recipes do you politely survive?||couple
+awkward|3|What's the grossest thing your partner has let pile up, and did you speak up?||couple
+deep|3|Do you feel your opinion on our home really counts? Give an example.||couple
+spicy|3|What is the best spot at home for stealing a kiss, and have you tested it?||couple
+awkward|3|What did you once say sorry for at home without meaning it?||couple
+mysterious|3|Is there a box of yours your partner has never been curious enough to open?||couple
+deep|3|What makes you want to escape to another room, honestly?||couple
+funny|2|What is the worst "surprise" improvement your partner made while you were out of the room?||couple
+reckless|3|What is one thing you would ban from our home if you had full power tonight?||couple
+spicy|4|Which part of your partner's bedtime routine makes you want to skip sleeping?||couple
+awkward|3|What do you tell guests that your partner knows is completely untrue about your tidiness?||couple
+deep|4|What would you want to renegotiate about how we run this place?||couple
+savage|3|Who is the bigger hoarder, and what item proves the case?||couple
+awkward|3|What have you let your partner believe you fixed?||couple
+spicy|3|What tiny thing at home gets your partner flirting, without them knowing you use it?||couple
+deep|3|What did a past home teach you to be nervous about?||couple
+funny|2|Which argument about an object have you won by simply waiting?||couple
+reckless|3|What "temporary" item of yours has no intention of ever leaving?||couple
+awkward|2|Which drawer would you hate your partner to open in front of guests?||couple
+savage|3|What does your partner say they'll "sort out" that you know they never will?||couple
+
+## hot cat=bold_relationship_questions
+spicy|3|{player_name}, rate your partner's skill at luring you to bed early and explain.||couple
+awkward|3|{player_name}, which smell at home have you blamed on {partner_name} unfairly?||couple
+deep|4|{player_name}, have you ever felt {partner_name}'s taste took over your shared space?||couple
+savage|3|{player_name}, pick the object {partner_name} loves that you'd happily lose.||couple
+reckless|3|{player_name}, give {partner_name} one new house rule they will definitely resist.||couple
+
+## wyr cat=bold_relationship_questions
+awkward|3|Would you rather your partner see you tidy in a panic or fall asleep drooling on the sofa?|Panic tidy;Drooling nap|couple
+spicy|3|Would you rather trade one month of dishes for nightly massages or breakfast in bed?|Massages;Breakfast|couple
+deep|3|Would you rather argue often and clear the air or rarely and let things pile up?|Argue often;Let it pile|couple
+savage|3|Would you rather your partner rearranges your desk or your side of the bathroom?|Desk;Bathroom side|couple
+reckless|2|Would you rather tell guests the truth about who cooked or never host again?|Tell truth;Never host|couple
+
+## tot cat=bold_relationship_questions
+spicy|3|Which interruption would you forgive: a kiss mid-cooking or mid-cleaning?|Mid-cooking;Mid-cleaning|couple
+competitive|3|Who is harder to live with: the perfectionist or the "it's fine" person?|Perfectionist;It's-fine person|couple
+funny|3|Would your partner call you the bigger nag or the bigger excuse-maker?|Nag;Excuse-maker|couple
+spicy|4|Staying in wins when your partner offers: a slow dance or a back massage?|Slow dance;Back massage|couple
+
+## mlt cat=bold_relationship_questions
+savage|3|Who is most likely to "forget" the bin night on purpose?||couple
+awkward|2|Who is most likely to hide new shopping bags until the other is in the bath?||couple
+spicy|3|Who is most likely to abandon dinner halfway because someone looked too good?||couple
+savage|3|Who is most likely to say "I did it last time" with no memory of last time?||couple
+reckless|3|Who is most likely to invite people over without asking the other first?||couple
+awkward|3|Who is most likely to fake sleep while the other hunts a mystery noise?||couple
+
+## truth cat=bold_relationship_questions
+awkward|3|How often do you nod while your partner explains how to load something?||couple
+deep|3|When did you last feel lonely even with your partner in the next room?||couple
+spicy|3|What do you secretly hope happens when the house is finally empty?||couple
+savage|2|What is your partner's most overrated household "hack"?||couple
+funny|2|What did your partner cook that you quietly gave a second chance in the bin?||couple
+awkward|3|Which chore have you claimed to have done while actually still planning it?||couple
+deep|4|What is something about our home you agreed to because you did not want a fight?||couple
+reckless|3|Who would you honestly pick to organise the kitchen: yourself, your partner, or their mum?||couple
+savage|3|Which of your partner's "I'm a neat person" claims deserves a court case?||couple
+spicy|4|What would turn an ordinary laundry night into your favourite memory?||couple
+mysterious|2|What habit do you hide from your partner because you enjoy it too much?||couple
+awkward|3|What did you once complain about to a friend that your partner did with the towels?||couple
+
+## rapid cat=bold_relationship_questions
+savage|3|Quick, one each: your partner's messiest spot and laziest excuse.||couple
+spicy|3|No thinking: the flirtiest chore, the best room, the worst moment to be interrupted.||couple
+reckless|3|Instantly: one thing to bin, one to keep, one your partner won't admit is broken.||couple
+funny|3|Fast: who snores, who steals the duvet, who denies both.||couple
+
+## five cat=bold_relationship_questions
+savage|3|{player_name}, name 3 things {partner_name} does in the kitchen that test your patience.||couple
+reckless|3|{player_name}, name 3 things {partner_name} does at home that make chores wait.||couple
+awkward|3|Name 3 things you pretend not to notice until your partner handles them.||couple
+reckless|3|{player_name}, name 3 things you would change about your partner's side of the room.||couple
+
+## ttl cat=bold_relationship_questions
+awkward|3|Two truths and a lie: chores you have secretly dodged while living together.||couple
+mysterious|3|{player_name}, tell two truths and one lie about things you have hidden from {partner_name} at home.||couple
+awkward|2|Tell two truths and a lie about your most dramatic domestic sulk.||couple
+
+## ft cat=bold_relationship_questions
+savage|3|{player_name}, guess what {partner_name} would call your worst household crime.|Leaving lights on;Mess;Nagging;Forgetting|couple
+funny|3|Guess which makes {partner_name} more likely to flirt.|Fresh shower;Home cooking;Tidy room;Lazy clothes|couple
+awkward|3|{player_name}, how would {partner_name} react if you redecorated their corner?|Delighted;Wounded;Revenge|couple
+wholesome|3|Guess what {partner_name} finds hardest about sharing space.|Noise;Mess;Lack of quiet;Splitting work|couple
+## truth cat=bold_relationship_questions
+deep|3|What would your partner have to stop doing for home to feel fully relaxing?||couple
+awkward|3|Which of your partner's kitchen visitors brings chaos, and what do they do?||couple
+spicy|3|What compliment about your partner's domestic skills would make them blush?||couple
+savage|3|When your partner tidies, what important thing always goes missing?||couple
+funny|2|What did you insist you could repair, right before paying someone?||couple
+deep|4|Which part of your own upbringing makes you hardest to share a kitchen with?||couple
+reckless|3|What would you say about your partner's snack habits if they could not reply?||couple
+awkward|3|Do you have a secret system for avoiding the worst chore? Reveal it.||couple
+spicy|3|What is your partner's most irresistible habit while doing something boring?||couple
+mysterious|3|What is one thing you would buy for home and never admit the reason?||couple
+deep|3|What do you need to hear after a row about mess?||couple
+
+## finish cat=bold_relationship_questions
+awkward|3|The truth about why I always offer to do the shopping is ___||couple
+savage|3|If I could ban one of your kitchen habits forever, it would be ___||couple
+romantic|4|The most tempting way you could end my cleaning spree is ___||couple
+deep|3|I wish you knew how much it costs me when I ___||couple
+
+## wyr cat=bold_relationship_questions
+savage|3|Would you rather your partner tell your family you can't cook or you can't clean?|Can't cook;Can't clean|couple
+awkward|3|Would you rather your partner catch you dancing with the broom or talking to the fridge?|Broom dance;Fridge chat|couple
+deep|3|Would you rather discuss home money weekly or only when something breaks?|Weekly;When broken|couple
+reckless|3|Would you rather let your partner choose your next rug or your next haircut?|Rug;Haircut|couple
+
+## hot cat=bold_relationship_questions
+deep|3|{player_name}, what would you do differently on your first week living with {partner_name}?||couple
+savage|3|{player_name}, which promise about chores did {partner_name} break fastest?||couple
+spicy|3|{player_name}, describe the moment {partner_name} looked far too good doing laundry.||couple
+awkward|3|{player_name}, admit the time {partner_name} caught you hiding from a job.||couple
+
+## nhie cat=bold_relationship_questions
+savage|2|Never have I ever corrected how my partner cuts an onion.||couple
+awkward|3|Never have I ever promised a repair just to end a conversation.||couple
+spicy|3|Never have I ever "needed help" with something just to get my partner close.||couple
+reckless|3|Never have I ever vetoed furniture my partner clearly loved.||couple
+
+## mlt cat=bold_relationship_questions
+savage|3|Who is most likely to have a secret stash of the good chocolate?||couple
+awkward|3|Who is most likely to sulk because the other reorganised one shelf?||couple
+spicy|3|Who is most likely to pull the other into the pantry for a kiss?||couple
+
+## tot cat=bold_relationship_questions
+funny|3|Worse sin: an empty jar put back or a bin left overflowing?|Empty jar;Full bin|couple
+funny|3|Your partner's bigger flaw at home: vanishing during chores or supervising them?|Vanishing;Supervising|couple
+chaotic|2|Say it straight: your partner's decor taste or their music while cooking is worse?|Decor;Music|couple
+
+## mlt cat=mixed_group_relationship
+funny|2|Which couple is most likely to still be assembling the same shelf next year?||couple acq
+wholesome|1|Which couple is most likely to feed every visitor until they cannot move?||couple bf fam
+savage|2|Which couple is most likely to argue in whispers while guests are in the next room?||couple bf
+funny|2|Which couple is most likely to adopt a pet "just for the weekend" and keep it?||couple bf
+wholesome|1|Which couple is most likely to have the home everyone drifts to on Sundays?||couple bf fam
+savage|2|Which couple is most likely to hand you slippers and then inspect your socks?||couple acq
+funny|2|Which couple is most likely to own one extremely overused serving dish?||couple fam
+chaotic|2|Which couple is most likely to lose the TV remote inside the fridge?||couple bf
+funny|2|Which couple is most likely to give a guided tour of their new tap?||couple acq
+wholesome|1|Which couple is most likely to remember every guest's favourite snack?||couple fam
+savage|2|Which couple is most likely to move furniture just to hide a wall stain?||couple bf
+chaotic|2|Which couple is most likely to serve dinner two hours late with great confidence?||couple bf
+
+## truth cat=mixed_group_relationship
+funny|2|Everyone: what did you learn about a couple the first time you visited their place?||couple bf
+wholesome|2|Which couple here would you want to stay with when you're ill, and why?||couple bf fam
+awkward|2|Has anyone ever overheard a couple's kitchen argument? Retell it gently.||couple bf
+icebreaker|1|Couples and singles: what's one thing a perfect shared home must have?||couple acq
+nostalgic|2|Which home of a married relative felt the happiest, and what did they do?||couple fam
+funny|2|What is the strangest house rule you have met while visiting a couple?||couple acq
+wholesome|2|What is one homely thing couples do that makes single people smile?||couple bf
+awkward|2|Which housewarming gift did you bring a couple that clearly missed?||couple bf
+deep|2|What did your parents' home teach you about how partners should share chores?||couple fam
+funny|2|Who here would be the worst lodger in a couple's spare room?||couple bf
+
+## hot cat=mixed_group_relationship
+funny|2|{player_name}, which couple at this table has the cosiest home, and convince the others.||couple bf
+savage|3|{player_name}, pick the couple most likely to have mystery containers in the fridge.||couple bf
+funny|1|{player_name}, describe {target_name} as a future husband or wife doing the dishes.||couple acq
+funny|2|{player_name}, what would you gift {target_name} and their partner for a new home?||couple bf fam
+savage|3|{player_name}, predict how {target_name} would react to a partner moving their things.||couple bf
+awkward|2|{player_name}, would you trust {target_name} and their partner with your plants? Explain.||couple bf
+deep|3|{player_name}, what home advice would you give a couple moving in next week?||couple acq
+
+## wrong cat=mixed_group_relationship
+funny|2|Wrong answers only: advice for couples buying their first sofa.||couple acq
+chaotic|2|Wrong answers only: how a couple should divide the wardrobe fairly.||couple bf
+savage|2|Wrong answers only: what guests really think when a couple says "it's nothing fancy".||couple bf
+funny|2|Wrong answers only: signs that a couple has been living together too long.||couple bf
+chaotic|2|Wrong answers only: how to introduce your partner to your plants.||couple acq
+funny|2|Wrong answers only: what the neighbours say about the happy couple next door's curtains.||couple fam
+
+## wyr cat=mixed_group_relationship
+funny|2|Would you rather live next to a couple who cooks loudly or one who repairs loudly?|Loud cooks;Loud fixers|couple acq
+wholesome|1|Would you rather dine at a tidy couple's home or a messy couple's feast?|Tidy home;Messy feast|couple bf
+savage|2|Would you rather review a couple's decor honestly or lie for the whole visit?|Honest;Lie|couple bf
+chaotic|2|Would you rather babysit a couple's parrot or their ten dramatic houseplants?|Parrot;Plants|couple bf fam
+funny|2|Would you rather help a couple move boxes or help them choose tiles?|Move boxes;Choose tiles|couple bf
+awkward|2|Would you rather overstay at a couple's place or leave before the dessert?|Overstay;Leave early|couple acq
+
+## tot cat=mixed_group_relationship
+funny|2|Best guest gift for a couple: a plant or something they can eat?|Plant;Something edible|couple acq
+chaotic|2|A couple's home: should visitors help wash up or refuse to move?|Help wash;Stay seated|couple bf fam
+wholesome|1|Is the happier couple the one that cooks together or eats in peace?|Cooks together;Eats in peace|couple bf
+competitive|2|Which couple type hosts better: the planners or the improvisers?|Planners;Improvisers|couple acq
+
+## five cat=mixed_group_relationship
+funny|2|Name 3 things a couple hides right before you visit.||couple bf
+icebreaker|1|Name 3 perfect housewarming presents for two people who have everything.||couple acq
+chaotic|2|{player_name}, name 3 ways {target_name} would surprise a partner at home.||couple bf
+funny|2|Name 3 topics a couple should never discuss while painting a wall.||couple bf fam
+competitive|2|Name 3 things that start a friendly fight between any husband and wife.||couple fam
+
+## finish cat=mixed_group_relationship
+funny|2|You can tell a couple just moved in when ___||couple acq
+wholesome|2|The sweetest thing I have seen a couple do at home is ___||couple bf fam
+savage|2|Visiting you two feels like ___||couple bf
+funny|2|If I lived with a couple here for a week, I would discover ___||couple bf
+deep|2|A home shared by two people works when ___||couple acq
+
+## ft cat=mixed_group_relationship
+funny|2|Guess what {target_name} would do if a partner filled the house with plants.|Join in;Negotiate;Move out|couple bf
+wholesome|1|{player_name}, which home job would {target_name} happily do for someone they love?|Cooking;Fixing;Cleaning;Shopping|couple bf fam
+savage|2|Guess {target_name}'s behaviour as a new couple's first houseguest.|Helpful;Lounging;Snooping;Early to leave|couple bf
+icebreaker|1|{player_name}, guess {target_name}'s must-have for a shared home.|Big table;Good bed;Quiet corner;Pet|couple acq
+
+## ttl cat=mixed_group_relationship
+funny|2|Tell two truths and one lie about couples whose homes you have visited.||couple acq
+nostalgic|2|Couples, share two truths and a lie about your first guests together.||couple bf
+chaotic|2|Friends of a couple: two truths and one lie about their kitchen.||couple bf
+
+## rapid cat=mixed_group_relationship
+funny|2|Everyone quickly: which couple burns toast, forgets bins and overbuys snacks?||couple bf
+competitive|2|Fast around the table: one golden rule for two people sharing a bathroom.||couple bf fam
+
+## dare cat=mixed_group_relationship
+funny|2|{player_name}, act as a museum guide praising a couple's messy corner.||couple bf
+chaotic|2|Friends vote on a couple to mime their usual Saturday clean; everyone narrates.||couple bf
+funny|2|{player_name}, impersonate {target_name} being very polite about a couple's odd painting.||couple acq
+wholesome|1|Each friend awards one couple here a silly homemaking title and says why.||couple bf fam
+chaotic|2|A single player plays the confused houseguest while a couple explains their shower.||couple acq
+funny|2|Couples describe their spare room; friends vote whether they would risk sleeping there.||couple bf
+wholesome|2|Friends, invent a housewarming chant for the couple of your choice.||couple bf
+savage|2|{player_name}, redesign a couple's living room aloud while they defend every item.||couple bf
+
+## truth cat=mixed_group_relationship
+funny|2|Couples, which friend would you never let cook in your kitchen again?||couple bf
+wholesome|2|Friends, what tells you a couple's home is a happy one?||couple bf fam
+awkward|2|What is the worst moment you have walked into at a couple's house?||couple bf
+funny|2|Couples, which visitor always stays longest, and do they know?||couple bf fam
+deep|2|What would you copy from a friend's marriage into your own home?||couple bf
+
+## mlt cat=mixed_group_relationship
+funny|2|Who is most likely to rearrange a couple's cushions while visiting?||couple bf
+savage|2|Who is most likely to open the couple's fridge without asking?||couple bf
+wholesome|1|Who is most likely to fix a friend's leaky tap during a dinner visit?||couple acq
+funny|2|Who is most likely to marry someone purely for their tidy cupboards?||couple bf
+chaotic|2|Who is most likely to crash on a couple's sofa for a month?||couple bf fam
+## hot cat=mixed_group_relationship
+funny|2|{player_name}, which two people here would run the noisiest kitchen if they married?||couple bf
+funny|1|{player_name}, what would a partner of {target_name} love most about their homemaking?||couple bf fam
+
+## truth cat=mixed_group_relationship
+awkward|2|Couples, what did a relative say about your home that still stings a bit?||couple fam
+funny|2|Everyone, which grown-up at home always lost the decorating debate?||couple fam
+wholesome|2|Couples, what home habit did you borrow from someone at this table?||couple bf fam
+icebreaker|1|New faces and couples: who at your place decides what hangs on the walls?||couple acq
+
+## wyr cat=mixed_group_relationship
+funny|2|Would you rather a couple assign you dessert duty or dishwashing duty at their dinner?|Dessert;Dishes|couple acq
+savage|2|Would you rather be a couple's decorator or their referee?|Decorator;Referee|couple bf
+
+## finish cat=mixed_group_relationship
+funny|2|The couple I would call at midnight for a repair is ___ because ___||couple bf
+wholesome|1|My favourite thing about eating at a friend couple's table is ___||couple bf
+
+## wrong cat=mixed_group_relationship
+funny|2|Wrong answers only: how to tell a couple their guest bed is uncomfortable.||couple bf
+chaotic|2|Wrong answers only: the secret to a marriage that survives flat-pack furniture.||couple acq
+
+## five cat=mixed_group_relationship
+funny|2|Name 3 things that only happen at a house where newlyweds live.||couple fam
+icebreaker|1|Name 3 ways friends can help a couple settle into a new place.||couple bf
+
+## mlt cat=mixed_group_relationship
+chaotic|2|Which couple is most likely to set out fancy plates for a delivery meal?||couple bf
+wholesome|1|Which couple is most likely to send every guest home with a container of food?||couple bf fam
+
+## tot cat=mixed_group_relationship
+funny|2|A couple's spare chair goes to: the oldest guest or whoever grabs it?|Oldest;Grabber|couple fam
+funny|2|Are couples with matching aprons adorable or showing off?|Adorable;Showing off|couple bf
+
+## truth cat=romantic_memories
+nostalgic|2|What is the first meal you two ever ate sitting on the floor together?||couple
+nostalgic|2|{player_name}, what was {partner_name}'s face like when you first cooked for them?||couple
+romantic|2|Which rainy day indoors with your partner do you wish you could replay?||couple
+nostalgic|2|What did your first shared shopping trip reveal about the two of you?||couple
+nostalgic|2|Which kitchen disaster do you now tell like a love story?||couple
+romantic|2|What did you two do the first time the electricity went off?||couple
+nostalgic|2|{player_name}, which item did {partner_name} give you that started your collection at home?||couple
+romantic|3|When did your partner first make you want to stay the whole night talking?||couple
+nostalgic|2|What was the first thing you two disagreed about buying, and who won?||couple
+romantic|2|Which festival at home with your partner felt the most magical?||couple
+
+## finish cat=romantic_memories
+nostalgic|2|The first time I watched you in a kitchen, I thought ___||couple
+nostalgic|2|Our funniest repair memory is the day ___||couple
+romantic|2|I still smile remembering the morning you ___||couple
+nostalgic|2|The song that takes me back to cleaning together is ___||couple
+romantic|2|I knew I wanted endless floor picnics with you the night ___||couple
+
+## hot cat=romantic_memories
+romantic|2|{player_name}, tell the story of the first time {partner_name} looked after you when ill.||couple
+funny|2|{player_name}, what did your first attempt at impressing {partner_name} with food involve?||couple
+funny|2|{player_name}, describe the first plant, pet or object you two chose together.||couple
+
+## ttl cat=romantic_memories
+nostalgic|2|Two truths and a lie about your first time hosting people as a couple.||couple
+nostalgic|2|{player_name}, tell two truths and one lie about moving your things together.||couple
+
+## nhie cat=romantic_memories
+nostalgic|2|Never have I ever kept a receipt just because it was from a day with my partner.||couple
+nostalgic|2|Never have I ever cooked an old favourite to remind us of an early date.||couple
+
+## rapid cat=romantic_memories
+icebreaker|2|Quick, both: first gift for the home, first burnt dish, first silly argument.||couple
+icebreaker|2|Fast: where you sat, what you ate and who yawned first on your early nights in.||couple
+
+## mlt cat=romantic_memories
+romantic|2|Who is most likely to remember exactly what the other wore on your first night in?||couple
+wholesome|2|Who is most likely to keep a broken souvenir because of the memory?||couple
+
+## tot cat=romantic_memories
+nostalgic|2|Better memory: your first cooked meal together or first lazy Sunday?|First meal;First Sunday|couple
+
+## wyr cat=romantic_memories
+wholesome|2|Would you rather relive your first shop together or your first cooking attempt?|First shop;First cooking|couple
+
+## truth cat=romantic_memories
+romantic|2|What small thing at home did your partner do that you knew you'd never forget?||couple
+nostalgic|2|What did your parents or friends say after seeing your first home setup?||couple
+
+## dare cat=creative_couple_activities
+romantic|1|Together, invent a signature dish using only foods the group shouts out, and name it.||couple
+funny|2|As a pair, design a flag for your home and describe each symbol.||couple
+romantic|2|Compose a four-line poem about your sofa, taking turns line by line.||couple
+funny|2|Invent a holiday only your household celebrates, with one rule and one snack.||couple
+wholesome|1|Build an imaginary dream bookshelf, each placing one item and saying why.||couple
+romantic|2|Write an air recipe for a perfect evening with three "ingredients" each.||couple
+funny|2|Make up a commercial selling your partner's way of making a bed.||couple
+romantic|2|Together, act out a slow home tour as if you were proud museum guides.||couple
+funny|2|Create a theme song for your morning routine and perform the chorus.||couple
+wholesome|1|Invent a two-person code word for "please rescue me from this guest".||couple
+romantic|2|Plan a three-course picnic on your own living room floor, each choosing a course.||couple
+funny|2|Sketch your shared pet's job interview and play both the boss and the pet.||couple
+romantic|1|Optional: build a blanket-fort plan together, then share one hug to seal it.||couple hug
+funny|2|Rename every room in your home like planets and give a guided flight.||couple
+wholesome|2|Design a chore wheel with one reward square that you both love.||couple
+romantic|2|Tell a bedtime story where the two of you are a kettle and a mug.||couple
+funny|2|Draft a peace treaty about the blanket, then sign it with a flourish.||couple
+romantic|2|Choose one song for cooking, one for cleaning, one for cuddling, and hum each.||couple
+wholesome|1|Describe a garden window together, taking turns adding one pot at a time.||couple
+funny|2|Act out a cooking show where one chef only whispers and one only shouts.||couple
+romantic|2|Invent your own anniversary ritual that needs nothing but your kitchen.||couple
+funny|2|Sculpt your dream armchair with your two bodies while the group names it.||couple
+
+## truth cat=creative_couple_activities
+romantic|2|What would you two build by hand if you had one free month?||couple
+wholesome|2|Which skill would you learn together to make your home nicer?||couple
+
+## finish cat=creative_couple_activities
+romantic|2|Our next homemade project should be a ___ so that we can ___||couple
+funny|2|If we opened a tiny cafe in our kitchen, we would call it ___||couple
+
+## five cat=creative_couple_activities
+funny|2|Together, name 3 date ideas that never need leaving your home.||couple
+funny|2|Name 3 things you could upcycle as a pair before they reach the bin.||couple
+
+## wyr cat=creative_couple_activities
+funny|2|Would you rather paint a mural together or sew a patchwork quilt of your history?|Mural;Quilt|couple
+romantic|2|Would you rather cook a recipe from your childhoods or invent one from today?|Childhood recipe;New one|couple

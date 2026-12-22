@@ -35,6 +35,9 @@ partner, a parent), or a picture so specific that someone at the table is instan
 A script also rejects a card that opens with the same five words as four earlier cards, and near-repeats of
 cards other writers made. Vary your openings and prefer unusual, specific ideas over the first one you think of.
 
+Over 3,000 cards have been thrown out as repeats. Write at most two cards about any one object, place or
+situation in your whole file, and move to a new one.
+
 ## File format
 A section header, then one card per line: `mood|intensity|text|optionA;optionB|flags`
 Leave trailing fields off. A card with flags but no options is `mood|intensity|text||flags`.

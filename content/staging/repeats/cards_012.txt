@@ -1,0 +1,1845 @@
+# group 1
+D00001 [five_second_rule] Name 3 sound effects you make without noticing.
+D00002 [rapid_fire] Describe your last holiday using only sound effects.
+D00003 [would_you_rather] Would you rather end every sentence with a family saying or a sound effect? (Family saying; Sound effect)
+D00004 [most_likely_to] Who is most likely to start a sound effect war in the car?
+D00005 [truth_or_dare] Group, choose a sound effect for each couple and defend your choice.
+D00006 [truth_or_dare] Each couple: make a sound effect for each stage of your relationship.
+D00007 [rapid_fire] {player_name}, rate {target_name}'s patience with a sound effect.
+D00008 [truth_or_dare] Share your best sound effect and let others guess what it is meant to be.
+D00009 [rapid_fire] What sound effect should play when you enter a room?
+D00010 [truth_or_dare] Communicate only with sound effects until someone understands what you want.
+D00011 [most_likely_to] Who is most likely to tell on a sibling with dramatic sound effects?
+D00012 [rapid_fire] Sum up your sibling in one sound effect. They may reply with one.
+# group 2
+D00013 [five_second_rule] {sibling_name}, name 3 things you caught {player_name} doing.
+D00014 [most_likely_to] Who is most likely to be caught doing a villain laugh while cooking?
+D00015 [hot_seat] {player_name}, what innocent thing were you caught doing that looked deeply suspicious?
+D00016 [five_second_rule] Name 3 ways to look busy when caught doing nothing.
+D00017 [rapid_fire] On the spot: what were you last caught doing?
+D00018 [rapid_fire] Freeze like you just got caught; the group guesses doing what.
+D00019 [hot_seat] What's something you've never been caught doing, but almost were?
+D00020 [two_truths_and_a_lie] Things you have been caught doing alone, two true stories and a lie.
+D00021 [most_likely_to] Who is most likely to be caught doing a voice for the family pet?
+D00022 [most_likely_to] Who is most likely to act tough after being caught doing something sweet?
+D00023 [hot_seat] Which grown-up caught you doing something embarrassing but harmless?
+# group 3
+D00024 [wrong_answers_only] Wrong answers only: why do brothers and sisters argue?
+D00025 [truth_or_dare] What did you blame on a brother, sister, cousin or pet that was really you?
+D00026 [never_have_i_ever] Never have I ever read a brother's or sister's secret notebook.
+D00027 [never_have_i_ever] Never have I ever covered for a brother or sister without being asked.
+D00028 [truth_or_dare] What do you secretly admire in your brother or sister?
+D00029 [hot_seat] {player_name}, what would your brother, sister or best friend say you overdo?
+D00030 [five_second_rule] Name 3 noises your brother or sister makes to annoy you.
+D00031 [rapid_fire] Deliver a ten-word advert selling your brother or sister. (sib)
+D00032 [five_second_rule] Name 3 zoo signs that would fit your brother or sister.
+D00033 [never_have_i_ever] Never have I ever been dressed exactly like my brother or sister for an occasion.
+D00034 [truth_or_dare] Which rule at home exists entirely because of your brother or sister?
+# group 4
+D00035 [rapid_fire] {sibling_name}'s most annoying habit, {player_name}, go.
+D00036 [five_second_rule] In 5 seconds, name 3 tiny habits that annoy your partner instantly.
+D00037 [truth_or_dare] Let the group name your most annoying habit, then defend it proudly.
+D00038 [hot_seat] {player_name}, what would {sibling_name} say is your most annoying habit?
+D00039 [truth_or_dare] Which habit of your partner's annoyed you first and now charms you?
+D00040 [would_you_rather] Would you rather have everyone agree on your most annoying habit, or argue over five? (One agreed habit; Five argued habits)
+D00041 [hot_seat] {player_name}, give the person on your left an award for a very annoying habit.
+D00042 [five_second_rule] {player_name}, name 3 habits of {target_name} that would annoy a roommate.
+D00043 [truth_or_dare] Which of your own habits would annoy you most in a friend?
+D00044 [truth_or_dare] Present a short commercial for {target_name}'s most annoying habit.
+# group 5
+D00045 [two_truths_and_a_lie] Excuses your best friend has used: two truths and one lie.
+D00046 [truth_or_dare] Which excuse have you used to escape a date early?
+D00047 [truth_or_dare] Which excuse for being late have you used until it wore out?
+D00048 [never_have_i_ever] Never have I ever used a game as an excuse to sit beside someone.
+D00049 [five_second_rule] Name 3 excuses {player_name} has used to skip washing up.
+D00050 [truth_or_dare] What is the most creative excuse you have ever actually used?
+D00051 [finish_the_sentence] Before we were official, I used to find excuses to ___
+D00052 [five_second_rule] Name 3 excuses {target_name} has already used up.
+D00053 [truth_or_dare] Perform the excuse you used most as a child, with full acting.
+# group 6
+D00054 [truth_or_dare] Which one of you would the tour guide ask to keep up?
+D00055 [truth_or_dare] What is the longest you have followed the wrong group on a guided tour?
+D00056 [wrong_answers_only] Wrong answers only: a tour guide's description of your bedroom.
+D00057 [most_likely_to] Which couple is most likely to give a guided tour of their new tap?
+D00058 [truth_or_dare] Draw your childhood bedroom in the air and give a guided tour.
+D00059 [most_likely_to] Who is most likely to correct a tour guide about dinosaurs in front of everyone?
+D00060 [truth_or_dare] Be a tour guide who has clearly never been to this room before.
+D00061 [most_likely_to] Who is most likely to make friends with the tour guide and abandon the group?
+# group 7
+D00062 [most_likely_to] Who is most likely to finish your sentence, completely wrong, with total confidence?
+D00063 [truth_or_dare] What meal did you serve with total confidence that went badly wrong?
+D00064 [truth_or_dare] Explain how a fridge works with total confidence and no facts.
+D00065 [rapid_fire] Five-second science: explain why babies stare, with total confidence.
+D00066 [hot_seat] {player_name}, what is the worst gift you and {partner_name} exchanged with total confidence?
+D00067 [most_likely_to] Who is most likely to sing the wrong lyrics with total confidence?
+D00068 [two_truths_and_a_lie] Wrong answers you gave with total confidence: two real, one lie.
+D00069 [most_likely_to] Who is most likely to do the wrong dance with total confidence?
+# group 8
+D00070 [two_truths_and_a_lie] Things you said while half asleep, two true and one lie.
+D00071 [never_have_i_ever] Never have I ever got {partner_name} to say something sweet while they were half asleep and then quoted it back.
+D00072 [never_have_i_ever] Never have I ever agreed to something half asleep and then had to honour it.
+D00073 [would_you_rather] Would you rather turn up late looking great or on time looking half asleep? (Late and great; On time and asleep)
+D00074 [five_second_rule] Name 3 things a partner does half asleep that you find adorable.
+D00075 [truth_or_dare] {player_name}, what does {partner_name} do half asleep that you secretly adore?
+D00076 [five_second_rule] Couples, name 3 things your partner says in their sleep or half asleep.
+# group 9
+D00077 [hot_seat] {player_name}, which of us would you trust least with a wedding toast about you?
+D00078 [wrong_answers_only] Wrong answers only: why {player_name} should never give a wedding toast.
+D00079 [rapid_fire] {player_name}, name the person here whose taste you trust least.
+D00080 [finish_the_sentence] I will never trust a person who puts ___ on their toast.
+D00081 [truth_or_dare] Who here would you trust least with your hiding place, and why?
+D00082 [hot_seat] {player_name}, what would your wedding toast to {partner_name} begin with?
+D00083 [truth_or_dare] Whose "I am five minutes away" do you trust the least?
+# group 10
+D00084 [five_second_rule] Name 3 reasons {sibling_name} would give to get the bigger slice.
+D00085 [five_second_rule] Name 3 reasons the last slice should be yours.
+D00086 [finish_the_sentence] The face I make when someone else gets the bigger slice says ___
+D00087 [never_have_i_ever] Never have I ever been the grandchild who clearly gets the bigger slice.
+D00088 [most_likely_to] Who is most likely to remember who got the bigger slice three years ago?
+D00089 [most_likely_to] Who is most likely to compare who got the bigger slice with a ruler?
+D00090 [never_have_i_ever] Never have I ever had a serious falling out over who got the bigger slice.
+# group 11
+D00091 [hot_seat] {player_name}, what warning label should your partner come with?
+D00092 [wrong_answers_only] Wrong answers only: the warning label on {player_name}'s cooking.
+D00093 [truth_or_dare] Give each player a one-word warning label, and survive the reaction.
+D00094 [finish_the_sentence] If our love story had a warning label, it would say ___
+D00095 [finish_the_sentence] Kissing you should come with a warning that ___
+D00096 [hot_seat] {player_name}, which of your moods should come with a warning for {partner_name}?
+D00097 [truth_or_dare] What would your friends put on a warning label about your shopping?
+# group 12
+D00098 [finish_the_sentence] Our group would fall apart if someone ever ___
+D00099 [most_likely_to] Who is most likely to play matchmaker while their own love life falls apart?
+D00100 [rapid_fire] No thinking: what would fall apart first if you vanished for a week?
+D00101 [never_have_i_ever] Never have I ever proudly shown off something I made and watched it fall apart.
+D00102 [truth_or_dare] How do you each behave when a plan falls apart at the last minute?
+D00103 [truth_or_dare] Which of your partner's life rules falls apart the moment it is inconvenient?
+D00104 [truth_or_dare] Whose alibi here would fall apart at the very first question?
+# group 13
+D00105 [finish_the_sentence] The weather forecast for {target_name} should just say ___
+D00106 [never_have_i_ever] Never have I ever refreshed the weather forecast late at night hoping school would get cancelled next morning.
+D00107 [truth_or_dare] Describe a kiss from a film using only weather forecast language.
+D00108 [rapid_fire] Sum up {player_name}'s driving style in a weather forecast.
+D00109 [truth_or_dare] Each pair presents a weather forecast for their home tonight; best forecast wins.
+D00110 [truth_or_dare] Tell {partner_name} the weather forecast for your bedroom tonight in a flirty voice.
+D00111 [truth_or_dare] Give a weather forecast for the mood of each person at the table.
+# group 14
+D00112 [hot_seat] {player_name}, who here gets too little credit, and who gets far too much?
+D00113 [this_or_that] Which is riskier on a first date, too much eye contact or too little? (Too much; Too little)
+D00114 [most_likely_to] Who is most likely to describe an attractive character in far too much detail?
+D00115 [finish_the_sentence] The walls of this house have heard far too much about ___
+D00116 [truth_or_dare] What family story do you suspect has been polished far too much?
+D00117 [never_have_i_ever] Never have I ever borrowed my partner's clothes and enjoyed their reaction far too much.
+D00118 [never_have_i_ever] Never have I ever fought a moth with far too much drama.
+# group 15
+D00119 [hot_seat] {player_name}, what gives you away when you find someone attractive?
+D00120 [two_truths_and_a_lie] Ordinary habits you secretly find attractive: two truths, one lie.
+D00121 [truth_or_dare] What do you find weirdly attractive and cannot explain?
+D00122 [hot_seat] {player_name}, what is something you find attractive that surprises your friends?
+D00123 [wrong_answers_only] Wrong answers only: {player_name}, what does {partner_name} find wildly attractive about you?
+D00124 [truth_or_dare] {player_name}, what does {partner_name} find most attractive about you, in your opinion?
+# group 16
+D00125 [five_second_rule] Name 3 things this group would do if you fell asleep first.
+D00126 [truth_or_dare] What was the best place you ever fell asleep as a child?
+D00127 [wrong_answers_only] Wrong answers only: how to hide that you fell asleep during the ceremony.
+D00128 [truth_or_dare] What did you think your parents did after you fell asleep?
+D00129 [truth_or_dare] What did you imagine happened at home after you fell asleep?
+D00130 [friendship_test] What was {player_name} like about bedtime when little? (One more story; Hid; Fell asleep fast; Endless questions)
+# group 17
+D00131 [two_truths_and_a_lie] Your most dramatic exits, told as two truths and a lie.
+D00132 [truth_or_dare] Stage a dramatic exit over something the next person chooses.
+D00133 [would_you_rather] Would you rather be the friend with the longest excuses, or the one with the most dramatic exits? (Long excuses; Dramatic exits)
+D00134 [most_likely_to] Who is most likely to begin a dramatic exit and then forget their shoes?
+D00135 [truth_or_dare] What would {player_name} shout just before a dramatic exit?
+D00136 [never_have_i_ever] Never have I ever tripped during my own dramatic exit.
+# group 18
+D00137 [most_likely_to] Which couple is most likely to have a secret code for "rescue me"?
+D00138 [most_likely_to] Who is most likely to invent a secret code and then forget what it means?
+D00139 [never_have_i_ever] Never have I ever given a secret code name to a grown-up.
+D00140 [truth_or_dare] Invent a secret eyebrow code with your partner and test it.
+D00141 [truth_or_dare] Invent a two-person code word for "please rescue me from this guest".
+D00142 [hot_seat] Which secret code or made-up word did you once think was genius?
+# group 19
+D00143 [most_likely_to] Who is most likely to accept a compliment and then add to it?
+D00144 [truth_or_dare] {player_name}, compliment {sibling_name} without adding a single joke.
+D00145 [truth_or_dare] Show how you accept a compliment from someone you secretly fancy.
+D00146 [truth_or_dare] What compliment did you accept that turned out to be meant for someone else?
+D00147 [truth_or_dare] What compliment from your partner do you never know how to accept?
+D00148 [this_or_that] Compliments: do you accept them or argue with them? (Accept; Argue)
+# group 20
+D00149 [hot_seat] {player_name}, what is your honest review of your own dancing?
+D00150 [would_you_rather] Would you rather have the group hear your honest review of their cooking, or their fashion? (Cooking; Fashion)
+D00151 [would_you_rather] Would you rather read your friends' honest review of you, or write theirs? (Read mine; Write theirs)
+D00152 [truth_or_dare] Show the group your "we should go" signal, then receive honest reviews.
+D00153 [truth_or_dare] Give an honest one-star review of how {target_name} tells stories.
+D00154 [hot_seat] {player_name}, give a brutally honest review of your own bedroom.
+# group 21
+D00155 [never_have_i_ever] Never have I ever rehearsed saying sorry and still got it wrong.
+D00156 [most_likely_to] Who is most likely to be caught saying sorry to a table they bumped?
+D00157 [never_have_i_ever] Never have I ever cooked a whole meal to say sorry without saying it.
+D00158 [two_truths_and_a_lie] Things you have rehearsed saying to someone: two truths and a lie.
+D00159 [truth_or_dare] Each couple demonstrates how they say sorry without saying sorry.
+D00160 [hot_seat] {player_name}, what did you rehearse saying to {partner_name} and then completely forget?
+# group 22
+D00161 [truth_or_dare] Which story about your early childhood do you hear far too often?
+D00162 [truth_or_dare] When did you stand up to get off far too early and pretend it was deliberate?
+D00163 [most_likely_to] Who is most likely to decorate for the next season far too early?
+D00164 [finish_the_sentence] The thing I need to hear from you more often is ___
+D00165 [five_second_rule] Name 3 things every couple at this table says too often.
+D00166 [five_second_rule] Name 3 lines from a film you quote far too often.
+# group 23
+D00167 [truth_or_dare] When did you feel very small, in a good way?
+D00168 [most_likely_to] Who is most likely to laugh at your joke just so you feel good?
+D00169 [hot_seat] {player_name}, who made you feel important when you were very small?
+D00170 [finish_the_sentence] A small thing that made me feel really included was ___
+D00171 [finish_the_sentence] A small thing that makes me feel cared for at home is ___
+D00172 [finish_the_sentence] I feel pressure to be good at ___
+# group 24
+D00173 [finish_the_sentence] The sound that means my sibling is up to something is ___
+D00174 [five_second_rule] Name 3 sounds that mean your family is about to argue.
+D00175 [five_second_rule] Name 3 words that sound like what they mean.
+D00176 [finish_the_sentence] The sound that means childhood to me is ___
+D00177 [hot_seat] {player_name}, what song or sound means you are finally safe at home?
+D00178 [rapid_fire] Rapid: a smell, a song and a sound that mean holidays to you.
+# group 25
+D00179 [two_truths_and_a_lie] Share two truths and a lie about your kitchen disasters.
+D00180 [truth_or_dare] Describe your first kitchen disaster like an old war veteran.
+D00181 [five_second_rule] Name 3 disasters that happen when everyone helps in the kitchen.
+D00182 [five_second_rule] Name 3 things you might hear just before a kitchen disaster.
+D00183 [truth_or_dare] Which kitchen disaster do you now tell like a love story?
+D00184 [rapid_fire] No mercy: rate your own cooking with one kitchen disaster.
+# group 26
+D00185 [truth_or_dare] What outfit would you pick for your partner to wear just for you?
+D00186 [five_second_rule] Name 3 outfits you wear at home that would shock your colleagues.
+D00187 [truth_or_dare] Rap about the outfit you are wearing for four lines.
+D00188 [wrong_answers_only] Wrong answers only: your motive for wearing that outfit tonight.
+D00189 [friendship_test] Asked to wear a very old family outfit, {player_name} says... (Gladly; Only for one minute; It does not fit; Make my sibling)
+D00190 [would_you_rather] Would you rather wear your parent's old outfit to a party, or have them wear yours? (I wear theirs; They wear mine)
+# group 27
+D00191 [this_or_that] Morning kisses: brush teeth first, or love has no rules? (Brush first; No rules)
+D00192 [this_or_that] What did you lie about more as a kid, homework or brushing your teeth? (Homework; Teeth)
+D00193 [wrong_answers_only] Wrong answers only: how did dinosaurs brush their teeth?
+D00194 [this_or_that] Morning breath kiss or a polite wave until teeth are brushed? (Kiss anyway; Wait)
+D00195 [never_have_i_ever] Never have I ever pretended to brush my teeth by just wetting the brush.
+D00196 [rapid_fire] Pick a theme song for brushing your teeth. Hum it now.
+# group 28
+D00197 [hot_seat] {player_name}, how often is your "nearly ready" actually true?
+D00198 [would_you_rather] Would you rather date someone who's always right, or always "nearly ready"? (Always right; Nearly ready)
+D00199 [wrong_answers_only] Wrong answers only: what does "I'm nearly ready" actually involve?
+D00200 [truth_or_dare] {couple_1_player_1} and {couple_2_player_1} translate their partner's "I'm nearly ready" into honest minutes.
+D00201 [wrong_answers_only] Wrong answers only: couples say what "I'm nearly ready" means in your home.
+D00202 [truth_or_dare] Imitate how someone here says they are nearly ready, and let them guess who.
+# group 29
+D00203 [truth_or_dare] What "secret talent" should your partner keep well hidden?
+D00204 [would_you_rather] Would you rather discover a hidden talent at seventy, or a secret admirer at thirty? (Late talent; Secret admirer)
+D00205 [truth_or_dare] What have you hidden so well that you could not find it again?
+D00206 [hot_seat] {player_name}, what secret talent would surprise this table the most?
+D00207 [wrong_answers_only] Wrong answers only: what's {target_name}'s hidden talent?
+D00208 [never_have_i_ever] Never have I ever hidden so well that the game ended without me.
+# group 30
+D00209 [would_you_rather] Would you rather someone owe you money or owe you an apology? (Money; Apology)
+D00210 [truth_or_dare] Which plant have you failed so badly that you owe it an apology?
+D00211 [truth_or_dare] Who still owes you money and thinks you have forgotten?
+D00212 [hot_seat] {player_name}, what apology do you still owe and keep postponing?
+D00213 [most_likely_to] Who is most likely to apologise to the person who owes them an apology?
+D00214 [truth_or_dare] Who here still owes you money, and why have you never asked?
+# group 31
+D00215 [truth_or_dare] Choose a theme tune for three people here and hum each one.
+D00216 [truth_or_dare] Hum a well-known tune like a very nervous bee until someone names it.
+D00217 [truth_or_dare] Hum a theme tune from your childhood until somebody names it.
+D00218 [truth_or_dare] Each pair slow dances to a tune another couple hums badly. Skip if unwilling.
+D00219 [would_you_rather] Would you rather your partner narrate the kiss or hum a theme tune during it? (Narration; Theme tune)
+D00220 [truth_or_dare] Hum a tune so slowly that others must guess the song.
+# group 32
+D00221 [truth_or_dare] What did you get caught practising alone?
+D00222 [never_have_i_ever] Never have I ever practised a game alone just to beat one particular person.
+D00223 [hot_seat] {player_name}, have you ever practised an argument alone, and did you win?
+D00224 [would_you_rather] Would you rather be caught dancing seductively alone or practising compliments aloud? (Dancing; Compliments)
+D00225 [two_truths_and_a_lie] Things you practised alone to impress people: include a lie.
+# group 33
+D00226 [finish_the_sentence] {player_name}, finish this: the first exhibit in a museum about {partner_name} and me would be ___.
+D00227 [wrong_answers_only] Wrong answers only: name the museum exhibit built from your bad habits.
+D00228 [truth_or_dare] Become a museum guide and describe {player_name} as a rare exhibit.
+D00229 [rapid_fire] Pitch a museum about one person here in three exhibits.
+D00230 [finish_the_sentence] The museum of our relationship has one strange exhibit: ___
+# group 34
+D00231 [five_second_rule] Name 3 things people rehearse in the mirror.
+D00232 [truth_or_dare] What did you rehearse in the mirror and then never say to anyone?
+D00233 [wrong_answers_only] Wrong answers only: what {player_name} rehearses in the mirror.
+D00234 [never_have_i_ever] Never have I ever rehearsed a winner's speech in front of the mirror.
+D00235 [most_likely_to] Who is most likely to rehearse an argument with the bathroom mirror and lose?
+# group 35
+D00236 [five_second_rule] Name 3 reasons {target_name} should be banned from the kitchen.
+D00237 [would_you_rather] Would you rather be banned from the kitchen for life, or be the only one allowed in it? (Banned; Only cook)
+D00238 [never_have_i_ever] Never have I ever been the reason a family game got banned for a year.
+D00239 [wrong_answers_only] Wrong answers only: each couple's reason for being banned from a museum.
+D00240 [finish_the_sentence] The most likely reason {player_name} gets banned from the zoo is ___
+# group 36
+D00241 [truth_or_dare] Which animal sound can you do that you are far too proud of?
+D00242 [truth_or_dare] What have you lost by being too proud?
+D00243 [most_likely_to] Which couple is most likely to end up with far too many animals?
+D00244 [finish_the_sentence] The thing I am still too proud to apologise for is ___
+D00245 [truth_or_dare] Be the parent at a talent show who is far too proud, cheering for {target_name}.
+# group 37
+D00246 [truth_or_dare] What is the worst romantic advice you ever actually followed?
+D00247 [truth_or_dare] Which love song has advice nobody should ever follow?
+D00248 [rapid_fire] Who gives advice they never follow? Point now.
+D00249 [most_likely_to] Who is most likely to act like your advice was bad and then follow it?
+D00250 [hot_seat] {player_name}, which of us gives advice they never follow themselves?
+# group 38
+D00251 [truth_or_dare] What is your signature move for escaping a conversation?
+D00252 [most_likely_to] Who is most likely to fake a cough to escape a conversation?
+D00253 [hot_seat] {player_name}, what is your signature move when you want to be kissed?
+D00254 [never_have_i_ever] Never have I ever rescued my parent from a conversation they could not escape.
+D00255 [hot_seat] {player_name}, what is your signature move when you have no idea what you are doing?
+# group 39
+D00256 [truth_or_dare] Show the face you make while people sing you happy birthday.
+D00257 [would_you_rather] Would you rather sing happy birthday alone, or clap far too early while others are still singing? (Sing alone; Clap early)
+D00258 [never_have_i_ever] Never have I ever joined in singing "Happy Birthday" without knowing the person's name.
+D00259 [most_likely_to] Who is most likely to sing to the wrong name in the birthday song?
+D00260 [would_you_rather] Would you rather sing happy birthday solo, or be sung to for five minutes? (Sing it solo; Endure five minutes)
+# group 40
+D00261 [never_have_i_ever] Never have I ever fallen asleep in the middle of a romantic moment.
+D00262 [two_truths_and_a_lie] Three strange places you have fallen asleep: one is a lie.
+D00263 [most_likely_to] Who is most likely to fall asleep in the middle of their own story?
+D00264 [five_second_rule] One couple at a time, name 3 films you have both fallen asleep during.
+D00265 [never_have_i_ever] Never have I ever explained a whole story to someone who had fallen asleep.
+# group 41
+D00266 [five_second_rule] Name 3 ways your family says no without saying it.
+D00267 [five_second_rule] Name 3 ways someone says "I told you so" without saying it.
+D00268 [truth_or_dare] Act like a parent saying "we will see" in four different ways.
+D00269 [five_second_rule] Name 3 ways your partner says no without saying no.
+D00270 [five_second_rule] Name 3 ways a parent can embarrass you without saying a word.
+# group 42
+D00271 [most_likely_to] Which couple is most likely to turn doing dishes into flirting?
+D00272 [most_likely_to] Who is most likely to flirt for an hour without realising they are doing it?
+D00273 [most_likely_to] Who is most likely to make doing the dishes look like an invitation?
+D00274 [most_likely_to] Which couple is most likely to still be flirting when the dishes are done?
+D00275 [wrong_answers_only] Wrong answers only: start a cheer for doing the dishes.
+# group 43
+D00276 [wrong_answers_only] Wrong answers only: the right time to admit you dislike their pet.
+D00277 [rapid_fire] {player_name}, blurt the pet name you pretend to dislike.
+D00278 [would_you_rather] Would you rather admit you lost the ring or say you never liked it? (Admit I lost it; Say I disliked it)
+D00279 [finish_the_sentence] The pet name I will never admit to liking is ___
+D00280 [finish_the_sentence] The pet name I will never admit I secretly love is ___
+# group 44
+D00281 [wrong_answers_only] Wrong answers only: a flirty line for returning a borrowed pen.
+D00282 [five_second_rule] {player_name}, name 3 things {sibling_name} "borrowed" and never returned.
+D00283 [truth_or_dare] What was the first thing your partner ever borrowed and never returned?
+D00284 [hot_seat] {player_name}, whose laugh at this table would you borrow, and whose would you return?
+D00285 [this_or_that] Ruder: borrowing a pen forever, or returning it chewed? (Keeping it; Chewing it)
+# group 45
+D00286 [wrong_answers_only] Wrong answers only: what is the good biscuit tin really for?
+D00287 [this_or_that] Which should be an emergency, an empty biscuit tin or a dead kettle? (Empty tin; Dead kettle)
+D00288 [truth_or_dare] Be a dragon at a job interview for guarding the biscuit tin.
+D00289 [five_second_rule] Name 3 things a biscuit tin might hold, except biscuits.
+D00290 [five_second_rule] Name 3 reasons the biscuit tin is empty that do not involve you.
+# group 46
+D00291 [most_likely_to] Who is most likely to remember the exact thing you wore when you met?
+D00292 [most_likely_to] Between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, which pair is most likely to still remember what both wore on their very first date?
+D00293 [truth_or_dare] {player_name}, what do you still remember {partner_name} wearing when you met?
+D00294 [most_likely_to] Who is most likely to remember exactly how every couple here met?
+D00295 [rapid_fire] Quickfire duel: each couple says where you met and what one wore.
+# group 47
+D00296 [two_truths_and_a_lie] Deal-breakers you have actually had: offer two truths and a lie.
+D00297 [truth_or_dare] Which dating deal-breaker of yours is completely unreasonable?
+D00298 [this_or_that] Deal-breaker or adorable: someone who says "yummy" about every meal? (Deal-breaker; Adorable)
+D00299 [this_or_that] Deal-breaker or charming: they do a little dance after parking? (Deal-breaker; Charming)
+D00300 [rapid_fire] Name the deal-breaker that even a gorgeous face could not fix.
+# group 48
+D00301 [most_likely_to] Who is most likely to change the rules halfway through because they're losing?
+D00302 [most_likely_to] Who is most likely to get lost in their own excuse halfway through?
+D00303 [most_likely_to] Who is most likely to forget what they were complaining about halfway through?
+D00304 [friendship_test] {player_name}, what would {target_name} most likely do when losing a board game? (Change the rules; Go very quiet; Blame the dice)
+D00305 [never_have_i_ever] Never have I ever won by changing the rules halfway and calling it tradition.
+# group 49
+D00306 [truth_or_dare] {player_name}, when do you find {partner_name} most irresistible, honestly?
+D00307 [five_second_rule] {player_name}, name 3 things {partner_name} finds irresistible before they can object.
+D00308 [hot_seat] {player_name}, what do you secretly hope someone finds irresistible about you?
+D00309 [truth_or_dare] Whisper one thing you find irresistible about them, or skip with a wink.
+D00310 [truth_or_dare] What is one thing this group does that you find honestly exhausting?
+# group 50
+D00311 [truth_or_dare] {player_name}, what compliment are you too shy to give {partner_name} often enough?
+D00312 [hot_seat] {player_name}, what compliment made you so shy that you ruined it?
+D00313 [finish_the_sentence] I still do not tell you often enough that you ___
+D00314 [truth_or_dare] What did you agree to only because you were too shy to say no?
+# group 51
+D00315 [truth_or_dare] {player_name}, which friend did {partner_name} have to work hardest to impress?
+D00316 [hot_seat] {player_name}, whose good opinion of you do you work hardest to keep?
+D00317 [truth_or_dare] How did you dress to impress on an early date, and did it work?
+D00318 [truth_or_dare] {player_name}, when did you try hardest to impress {partner_name} and overdo it?
+D00319 [hot_seat] Which nickname have you worked hardest to make people forget, {player_name}?
+# group 52
+D00320 [truth_or_dare] Which of your odd rituals as a couple would you defend to anyone?
+D00321 [truth_or_dare] What odd little ritual do you do before something important?
+D00322 [two_truths_and_a_lie] Odd rituals you perform before eating: two truths and one lie.
+D00323 [truth_or_dare] What family tradition would you defend even if your partner found it odd?
+D00324 [most_likely_to] Who is most likely to defend a parent's odd habit and then realise they share it?
+# group 53
+D00325 [would_you_rather] Would you rather your couple speak only in questions or only in compliments tonight? (Questions; Compliments)
+D00326 [truth_or_dare] {player_name}, speak to {partner_name} only in compliments until your next turn.
+D00327 [would_you_rather] Would you rather speak only in pet names for a day, or only compliments? (Only pet names; Only compliments)
+D00328 [truth_or_dare] Speak only in questions until the next player finishes their turn.
+D00329 [truth_or_dare] Speak only in questions until you make someone answer three of them.
+# group 54
+D00330 [wrong_answers_only] Wrong answers only: every pair describes the correct way to load a dishwasher.
+D00331 [most_likely_to] Which couple is most likely to argue passionately about loading a dishwasher?
+D00332 [five_second_rule] Name 3 reasons your way of loading a fridge is correct.
+D00333 [would_you_rather] Would you rather marry someone who reloads your dishwasher, or someone who never loads it? (Reloader; Never loads)
+D00334 [truth_or_dare] Each couple: imitate each other loading the dishwasher, with full commentary.
+# group 55
+D00335 [never_have_i_ever] Never have I ever blamed the pet for a mess I made myself.
+D00336 [hot_seat] {player_name}, who in this house makes the most mess and blames others?
+D00337 [never_have_i_ever] Never have I ever blamed an imaginary friend for a real mess.
+D00338 [never_have_i_ever] Never have I ever blamed my partner for something I clearly did myself.
+D00339 [friendship_test] Who would {player_name} blame for a mysterious mess? ({sibling_name}; The pet; A ghost; Themselves)
+# group 56
+D00340 [two_truths_and_a_lie] Three dramatic things you did to avoid chores, one a lie.
+D00341 [truth_or_dare] What is the most dramatic thing you have done to avoid washing up?
+D00342 [truth_or_dare] What is your sneakiest way of avoiding a chore?
+D00343 [truth_or_dare] {player_name}, when did you act asleep to avoid a chat or chore?
+D00344 [hot_seat] {player_name}, what dramatic thing have you done to get out of a chore?
+# group 57
+D00345 [truth_or_dare] Translate the last thing {target_name} said into what they really meant.
+D00346 [never_have_i_ever] Never have I ever said "do what you want" and meant the opposite.
+D00347 [wrong_answers_only] Wrong answers only: what you meant when you said "you too" to the waiter.
+D00348 [wrong_answers_only] Wrong answers only: translate what the cat just said to you.
+D00349 [never_have_i_ever] Never have I ever said I would definitely be famous, and meant it.
+# group 58
+D00350 [hot_seat] {player_name}, what is the strangest thing you believed for far too long?
+D00351 [hot_seat] {player_name}, what accidental touch did you think about for far too long?
+D00352 [truth_or_dare] Which truth about yourself took you far too long to accept?
+D00353 [never_have_i_ever] Never have I ever been stood up and waited far too long, acting fine.
+D00354 [hot_seat] {player_name}, what is the strangest thing you believed about someone at school?
+# group 59
+D00355 [truth_or_dare] What do you wish adults would stop saying to people your age?
+D00356 [truth_or_dare] Share one wish for someone at this table without saying who.
+D00357 [hot_seat] {player_name}, what do you wish adults understood about being your age?
+D00358 [wrong_answers_only] Wrong answers only: why do adults say "when I was your age"?
+D00359 [truth_or_dare] Play an adult saying "When I was your age" and exaggerate the hardship.
+# group 60
+D00360 [wrong_answers_only] Wrong answers only: what does {player_name} practise in secret?
+D00361 [never_have_i_ever] Never have I ever practised my name with my partner's surname in secret.
+D00362 [hot_seat] What is the most unnecessary thing you have ever practised in secret, {player_name}?
+D00363 [most_likely_to] Who is most likely to practise in secret before a "just for fun" dance game?
+D00364 [most_likely_to] Who is most likely to practise in secret and then say they are just winging it?
+# group 61
+D00365 [most_likely_to] Who is most likely to pack snacks for a journey to the next room?
+D00366 [five_second_rule] Without conferring, name 3 things your partner always packs for a trip.
+D00367 [never_have_i_ever] Never have I ever packed everything for a trip except the one thing I needed.
+D00368 [would_you_rather] Would you rather pack for a trip in one minute, or let your sibling pack? (One-minute packing; Sibling packs)
+D00369 [hot_seat] {player_name}, who here would you trust least to pack your bag for a trip?
+# group 62
+D00370 [hot_seat] {player_name}, what have you done on purpose to make a partner a little jealous?
+D00371 [never_have_i_ever] Never have I ever enjoyed making someone I was seeing a little jealous.
+D00372 [would_you_rather] Would you rather a partner who gets jealous a little, or never at all? (A little; Never)
+D00373 [most_likely_to] Who is most likely to lose on purpose so a little kid can smile?
+# group 63
+D00374 [hot_seat] {sibling_name}, how did {player_name} cheat at games when you were small?
+D00375 [two_truths_and_a_lie] Harmless cheating at family games: confess two truths and one lie.
+D00376 [two_truths_and_a_lie] {player_name}, share two truths and a lie about games you cheated at.
+D00377 [truth_or_dare] Who here cheats at games in the most obvious way?
+# group 64
+D00378 [five_second_rule] Name 3 habits of yours that deserve a warning sign.
+D00379 [five_second_rule] Name 3 warning signs that {player_name} is about to give a lecture.
+D00380 [finish_the_sentence] The habit of mine that deserves a written warning is ___
+D00381 [truth_or_dare] Write a warning sign for anyone who sits next to {player_name}.
+# group 65
+D00382 [two_truths_and_a_lie] {partner_name}, share two truths and a lie about {player_name}'s sleeping noises.
+D00383 [five_second_rule] Name 3 noises a sleeping person should apologise for.
+D00384 [would_you_rather] Would you rather your partner imitate your flirting face, or your sleeping noises? (Flirting face; Sleep noises)
+D00385 [most_likely_to] Who is most likely to fake sleep while the other hunts a mystery noise?
+# group 66
+D00386 [five_second_rule] Name 3 house rules you would break at your partner's parents' home.
+D00387 [truth_or_dare] Which house rule were you the first to break?
+D00388 [hot_seat] {player_name}, which of your couple rules do you secretly break?
+D00389 [truth_or_dare] Which grown-up at home breaks their own rules the most?
+# group 67
+D00390 [hot_seat] {player_name}, what do you hide from visitors at the very last minute?
+D00391 [most_likely_to] Who is most likely to hide from visitors by lying flat under the window?
+D00392 [wrong_answers_only] Wrong answers only: how do you hide from visitors who have already seen you?
+D00393 [most_likely_to] Who is most likely to hide in the kitchen when visitors arrive?
+# group 68
+D00394 [truth_or_dare] What does your closest friend do that slowly drives you mad?
+D00395 [truth_or_dare] Which of your own habits would drive you mad in someone else?
+D00396 [hot_seat] {player_name}, name something everyone here does that secretly drives you mad.
+D00397 [rapid_fire] Three fast noises your sibling makes that drive you mad.
+# group 69
+D00398 [never_have_i_ever] Never have I ever stayed quiet when I should have defended someone.
+D00399 [would_you_rather] Would you rather friends tell you their doubts about your partner or stay quiet? (Tell me; Stay quiet)
+D00400 [hot_seat] {player_name}, when do you most want a hug from {partner_name} but stay quiet?
+D00401 [never_have_i_ever] Never have I ever had a very interesting dream about my partner and stayed quiet.
+# group 70
+D00402 [most_likely_to] Who is most likely to fall for their sworn enemy?
+D00403 [never_have_i_ever] Never have I ever discovered that my sworn enemy thought we were friends.
+D00404 [rapid_fire] {player_name}, pick fast: who is your quiz partner, lifeline and sworn enemy?
+D00405 [most_likely_to] Who is most likely to have a sworn enemy that is a household appliance?
+# group 71
+D00406 [most_likely_to] Who is most likely to borrow something so long that it becomes theirs?
+D00407 [two_truths_and_a_lie] Items you borrowed for so long they became yours: two truths, one lie.
+D00408 [truth_or_dare] What did you borrow so long ago that it now feels like yours?
+D00409 [truth_or_dare] Whose clothes have you borrowed so long that they are basically yours?
+# group 72
+D00410 [most_likely_to] Who is most likely to lose a fight with a self-checkout machine?
+D00411 [wrong_answers_only] Wrong answers only: what the self checkout is accusing you of.
+D00412 [most_likely_to] Who is most likely to say thank you to a talking checkout machine?
+D00413 [this_or_that] Self-checkout beeping at you or a cashier judging your choices? (Beeping machine; Judging cashier)
+# group 73
+D00414 [would_you_rather] Would you rather introduce someone and forget their name, or forget you have already met? (Forgotten name; Forgotten meeting)
+D00415 [most_likely_to] Who is most likely to introduce two friends and forget both names?
+D00416 [never_have_i_ever] Never have I ever said "nice to meet you" to someone I had already met.
+D00417 [truth_or_dare] {player_name}, introduce {partner_name} again as if nobody here has met them.
+# group 74
+D00418 [finish_the_sentence] If this friend group had a complaint box, I would write about ___
+D00419 [most_likely_to] Who is most likely to write a formal complaint and enjoy every word?
+D00420 [finish_the_sentence] If our home had a complaint box, the first note about you would say ___
+D00421 [finish_the_sentence] If this table had a complaints box, it would be full of notes about ___
+# group 75
+D00422 [finish_the_sentence] The advice I ignored that turned out to be right was ___
+D00423 [hot_seat] {player_name}, when did attraction make you ignore your own good advice?
+D00424 [two_truths_and_a_lie] Advice you gave and ignored yourself: two truths and one lie.
+D00425 [truth_or_dare] What advice about love did you ignore, and are glad you did?
+# group 76
+D00426 [two_truths_and_a_lie] Old nicknames and how you earned them: two truths and a lie.
+D00427 [two_truths_and_a_lie] Nicknames you have earned: list two truths and one lie.
+D00428 [wrong_answers_only] Wrong answers only: how you earned your nickname, in heroic detail.
+D00429 [wrong_answers_only] Wrong answers only: what did {target_name} do to earn their nickname?
+# group 77
+D00430 [hot_seat] {player_name}, what's something {partner_name} does that you still find adorable?
+D00431 [finish_the_sentence] {player_name}: what I'd never admit I find adorable in {partner_name} is ___
+D00432 [hot_seat] {player_name}, what would {partner_name} never guess you find completely adorable?
+# group 78
+D00433 [truth_or_dare] Say "I should probably go" in a way that begs someone to stop you.
+D00434 [truth_or_dare] Tell a joke, then explain it until everyone begs you to stop.
+D00435 [most_likely_to] Who is most likely to play the same song until everyone begs them to stop?
+D00436 [hot_seat] {player_name}, if your wallet could speak, what would it beg you to stop?
+# group 79
+D00437 [most_likely_to] Who is most likely to agree loudly and then quietly do their own thing?
+D00438 [hot_seat] {player_name}, what hobby did you announce loudly and quit quietly?
+D00439 [truth_or_dare] Do you prefer being pursued loudly or noticed quietly?
+D00440 [would_you_rather] Would you rather have a partner who argues loudly or withdraws quietly? (Loudly; Quietly)
+# group 80
+D00441 [would_you_rather] Would you rather reveal your celebrity crush, or your cartoon one? (Celebrity; Cartoon)
+D00442 [two_truths_and_a_lie] Crushes you revealed by accident: two truths and one lie.
+D00443 [truth_or_dare] Who was your most embarrassing celebrity crush, and are you truly over it?
+D00444 [most_likely_to] Who is most likely to give a very long defence of their celebrity crush?
+# group 81
+D00445 [rapid_fire] {player_name}, say which of {partner_name}'s habits you would miss first.
+D00446 [hot_seat] Which ordinary habit of yours did you learn from someone you miss?
+D00447 [truth_or_dare] What small family habit would you miss the most if it stopped?
+D00448 [truth_or_dare] Which of {target_name}'s habits would you secretly miss, even though you complain?
+# group 82
+D00449 [most_likely_to] Who is most likely to argue about a fact, check it and change the subject?
+D00450 [truth_or_dare] How has your partner changed the way you argue?
+D00451 [never_have_i_ever] Never have I ever bragged about my partner until someone changed the subject.
+D00452 [friendship_test] Choose {player_name}'s weapon in an argument. (Facts; Volume; Puppy eyes; Changing the subject)
+# group 83
+D00453 [truth_or_dare] Which smell takes you straight back to when you were small?
+D00454 [five_second_rule] Name 3 sounds that take you straight back to childhood.
+D00455 [truth_or_dare] Which smell outdoors takes you straight back to being eight years old?
+D00456 [finish_the_sentence] {player_name}: a smell that takes me back to our early days is ___
+# group 84
+D00457 [never_have_i_ever] Never have I ever cut my own fringe and regretted it quickly.
+D00458 [wrong_answers_only] Wrong answers only: advise a friend who wants to cut their own fringe at midnight.
+D00459 [would_you_rather] Would you rather have {sibling_name} mark your homework or cut your fringe? (Mark homework; Cut fringe)
+D00460 [most_likely_to] Who is most likely to cut their own fringe with the craft scissors?
+# group 85
+D00461 [truth_or_dare] Have you ever blamed someone for losing something you had lost, and what was it?
+D00462 [hot_seat] {player_name}, what have you lost that you still have not confessed to losing?
+D00463 [hot_seat] {player_name}, what would your team blame you for after losing?
+D00464 [five_second_rule] Name 3 things {target_name} always blames when losing.
+# group 86
+D00465 [most_likely_to] Who is most likely to press every button on a spaceship just to see?
+D00466 [most_likely_to] Who is most likely to press every button just to learn what one does?
+D00467 [most_likely_to] Who is most likely to press the big red button on a space station to see?
+D00468 [wrong_answers_only] Wrong answers only: the job of the button marked "do not press".
+# group 87
+D00469 [finish_the_sentence] The house rule I would invent just for guests is ___
+D00470 [hot_seat] {player_name}, what is your most unreasonable demand as a house guest?
+D00471 [wrong_answers_only] Wrong answers only: what happens in your house after guests leave.
+D00472 [truth_or_dare] Who can yawn guests out of the house more politely, {couple_1_player_2} or {couple_2_player_1}?
+# group 88
+D00473 [five_second_rule] Name 3 things your grandparents find very surprising.
+D00474 [five_second_rule] Name 3 things you never want a surprise visitor to find.
+D00475 [would_you_rather] Would you rather find out your pet has a second family, or your grandparent had a stage name? (Pet's second family; Stage name)
+# group 89
+D00476 [rapid_fire] Sum up {target_name}'s morning self as one animal sound, {player_name}.
+D00477 [truth_or_dare] Make three animal noises that sum up your week.
+D00478 [truth_or_dare] Guess your partner's morning self as an animal. Matching couple wins; ties guess evening animals.
+D00479 [hot_seat] {player_name}, what would {partner_name} change about your morning self?
+# group 90
+D00480 [rapid_fire] Label each grown-up with a warning sign, quick as you can. (fam)
+D00481 [five_second_rule] Name 3 signs a grown-up is about to tell that story again.
+# group 91
+D00482 [would_you_rather] Would you rather read your childhood diary aloud or watch your school play again? (Read the diary; Watch the play)
+D00483 [would_you_rather] Would you rather your partner meet your ex, or your childhood diary? (My ex; My diary)
+D00484 [would_you_rather] Would you rather your partner read your old diary or watch you practise flirting? (Old diary; Flirting practice)
+D00485 [would_you_rather] Would you rather a robot read your diary aloud or grade your dance moves? (Read my diary; Grade my dancing)
+# group 92
+D00486 [five_second_rule] Each couple, name 3 compliments between you that went badly wrong.
+D00487 [truth_or_dare] What did you try to cook as a child that went badly wrong?
+D00488 [two_truths_and_a_lie] Two truths, one lie: performances you gave that went badly wrong.
+D00489 [truth_or_dare] Which compliment from a friend did you answer so badly that you still cringe?
+# group 93
+D00490 [this_or_that] {player_name}, does {partner_name} fall asleep cuddling or claiming space? (Cuddling; Claiming space)
+D00491 [most_likely_to] Who is most likely to claim they never fall asleep, then snore mid-sentence?
+D00492 [this_or_that] {player_name}, does {partner_name} want cuddles first or space first after work? (Cuddles; Space)
+D00493 [would_you_rather] Would you rather fall asleep cuddled and wake sore, or comfy and apart? (Cuddled and sore; Comfy apart)
+# group 94
+D00494 [this_or_that] Is falling asleep mid-movie together romantic or a betrayal? (Romantic; Betrayal)
+D00495 [this_or_that] Which is the bigger betrayal: eating the car snacks or falling asleep as co-pilot? (Eating the snacks; Sleeping as co-pilot)
+D00496 [most_likely_to] Who is most likely to fall asleep mid-sentence while their partner is pouring out feelings?
+# group 95
+D00497 [hot_seat] {player_name}, what excuse have you invented just to sit closer to {partner_name}?
+D00498 [wrong_answers_only] Wrong answers only: a reason to sit much closer on the sofa.
+D00499 [truth_or_dare] Invite your partner to sit closer using only your eyebrows.
+D00500 [finish_the_sentence] The dumbest excuse I used to sit closer to you was ___
+# group 96
+D00501 [truth_or_dare] Every couple: describe your partner using only your hands while others guess.
+D00502 [truth_or_dare] Describe yourself using only food words and let others explain them.
+D00503 [truth_or_dare] {player_name}, describe {partner_name} without using any word about looks.
+D00504 [truth_or_dare] Describe your week using three hand gestures and no words.
+# group 97
+D00505 [wrong_answers_only] Wrong answers only: wedding vows the group should never have to hear.
+D00506 [would_you_rather] Would you rather your dad pick your wedding song, or your best friend write your vows? (Dad picks song; Friend writes vows)
+D00507 [truth_or_dare] Each couple improvises new wedding vows in under twenty seconds.
+D00508 [wrong_answers_only] Wrong answers only: the vow your partner would add at a wedding.
+# group 98
+D00509 [truth_or_dare] {player_name} and {partner_name}, on three, point to whoever is more stubborn.
+D00510 [rapid_fire] Couples, both point to whoever says "where did you put it?" more.
+D00511 [truth_or_dare] Both partners point to who is stubborn, then explain your finger.
+D00512 [rapid_fire] Point and name: most dramatic, most stubborn, most suspiciously calm.
+# group 99
+D00513 [truth_or_dare] One partner from each couple draws the other with eyes closed; partners judge.
+D00514 [truth_or_dare] Draw a house with your eyes closed and sell it as modern art.
+D00515 [truth_or_dare] Close your eyes, draw a horse, and defend every choice you made.
+D00516 [truth_or_dare] Draw your partner with eyes closed; the kinder likeness wins the duel.
+# group 100
+D00517 [rapid_fire] Fast verdict: whose dancing needs a referee?
+D00518 [rapid_fire] Fast verdict: a date who orders for you without asking.
+D00519 [rapid_fire] Fast verdict, {player_name}: who is the worst at keeping secrets here?
+D00520 [hot_seat] {player_name}, who here needs a referee the most, and for what?
+# group 101
+D00521 [most_likely_to] Who is most likely to remember your promise word for word and forget their own?
+D00522 [truth_or_dare] Who was your holiday best friend that you promised to never forget?
+D00523 [truth_or_dare] What did you promise to do "tomorrow" that everyone still remembers?
+D00524 [would_you_rather] Would you rather have your partner remember every promise or forget every grumpy remark? (Every promise; Forget grumbles)
+# group 102
+D00525 [truth_or_dare] What do you think adults forget about being your age?
+D00526 [most_likely_to] Who is most likely to forget their own age when somebody asks?
+D00527 [most_likely_to] Who is most likely to forget their own age for a full three seconds?
+# group 103
+D00528 [never_have_i_ever] Never have I ever tried to whisper and been heard by the entire room.
+D00529 [two_truths_and_a_lie] Things you heard adults whisper about: two truths, one lie.
+D00530 [never_have_i_ever] Never have I ever heard about a relative whose name people only whisper.
+D00531 [never_have_i_ever] Never have I ever whispered an entire argument so we would not get told off.
+# group 104
+D00532 [most_likely_to] Who is most likely to believe their house is haunted?
+D00533 [most_likely_to] Who is most likely to believe the old guesthouse is definitely haunted?
+D00534 [truth_or_dare] What did you once believe was haunted until you learned the boring truth?
+D00535 [truth_or_dare] In a haunted house film, what silly decision would you definitely make?
+# group 105
+D00536 [truth_or_dare] Conduct a silent orchestra until the group guesses the song.
+D00537 [never_have_i_ever] Never have I ever conducted an invisible orchestra and then noticed a witness.
+D00538 [truth_or_dare] Conduct the silence like an orchestra and end with a huge finale.
+D00539 [truth_or_dare] Conduct the whole table as an orchestra of complaining adults.
+# group 106
+D00540 [never_have_i_ever] Never have I ever borrowed money from a sibling and waited for them to forget.
+D00541 [most_likely_to] Who is most likely to borrow your hoodie until you forget you own it?
+D00542 [five_second_rule] {player_name}, name 3 signs a friend is about to borrow money.
+D00543 [would_you_rather] Would you rather be the friend who is always late, or always borrowing money? (Always late; Always borrowing)
+# group 107
+D00544 [five_second_rule] Name 3 things that always go missing on a road trip.
+D00545 [rapid_fire] No mercy: who at the table would be voted off the road trip?
+D00546 [rapid_fire] Instantly: what would your sibling complain about first on a road trip?
+D00547 [finish_the_sentence] A road trip with this group would end the moment somebody ___
+# group 108
+D00548 [wrong_answers_only] Wrong answers only: how can you tell a relative is about to pinch your cheek?
+D00549 [would_you_rather] Would you rather let your auntie pinch your cheeks on stage or tell your baby story? (Pinch cheeks; Baby story)
+D00550 [most_likely_to] Who is most likely to become the aunt who pinches every cheek?
+D00551 [friendship_test] A relative pinches {player_name}'s cheeks. What is the reaction? (Polite smile; Quick escape; Loud protest; Secretly enjoys it)
+# group 109
+D00552 [truth_or_dare] Thank {sibling_name} for something as if accepting a huge award together.
+D00553 [wrong_answers_only] Wrong answers only: accept the award for Worst Timing.
+D00554 [wrong_answers_only] Wrong answers only: accept a huge award for washing one plate.
+D00555 [truth_or_dare] Accept an award for worst navigator and thank the people you misled.
+# group 110
+D00556 [most_likely_to] Who is most likely to create a museum for things that should be thrown away?
+D00557 [finish_the_sentence] {target_name} would get us thrown out of a museum by ___
+D00558 [wrong_answers_only] Wrong answers only: what gets you thrown out of a very fancy museum.
+D00559 [truth_or_dare] What have you secretly thrown away that your partner still looks for?
+# group 111
+D00560 [would_you_rather] Would you rather push a pull door with everyone watching, or trip on a flat floor? (Push a pull door; Trip on nothing)
+D00561 [never_have_i_ever] Never have I ever pushed a door marked "pull" in front of an audience.
+D00562 [would_you_rather] Would you rather push a "pull" door twice, or call someone "mum" by accident? (The door; The mum)
+D00563 [most_likely_to] Who is most likely to trip on a flat floor and blame the floor?
+# group 112
+D00564 [five_second_rule] Name 3 reasons someone should sit next to you.
+D00565 [wrong_answers_only] Wrong answers only: the reason nobody sits next to {player_name} at films.
+D00566 [would_you_rather] Would you rather be the reason the team lost, or the only one not playing? (Lose it for them; Sit out)
+# group 113
+D00567 [hot_seat] {player_name}, what small thing could someone do that would make your week?
+D00568 [would_you_rather] Would you rather be rewarded with a week of no dishes, or no small talk? (No dishes; No small talk)
+D00569 [five_second_rule] Name 3 small wins that made your week better.
+D00570 [truth_or_dare] What did you refuse to take off for weeks when you were small?
+# group 114
+D00571 [hot_seat] {player_name}, what do you wish people here knew without you saying it?
+D00572 [finish_the_sentence] I wish you knew how much it costs me when I ___
+D00573 [finish_the_sentence] Something I wish I had been braver about saying is ___
+# group 115
+D00574 [finish_the_sentence] Someone at this table deserves more credit for ___
+D00575 [this_or_that] Who deserves more credit: the one who started the group or the one who keeps it alive? (Starter; Keeper)
+D00576 [hot_seat] {player_name}, who in your family never got the credit they deserved?
+D00577 [truth_or_dare] Which friend deserves credit, or blame, for you two being together?
+# group 116
+D00578 [finish_the_sentence] A kind habit I borrowed from a friend is ___
+D00579 [truth_or_dare] Whose kind of courage would you like to borrow from your family?
+D00580 [finish_the_sentence] A habit I borrowed from someone I admired is ___
+D00581 [truth_or_dare] Which couple habit around this table would you happily borrow?
+# group 117
+D00582 [truth_or_dare] What is something this group is surprisingly good at when it really counts?
+D00583 [wrong_answers_only] Wrong answers only: a good reason to leave your own surprise party.
+D00584 [rapid_fire] Somebody moved the good chair. Name them before the count of three.
+D00585 [truth_or_dare] Count to ten as if each number is more surprising than the last.
+# group 118
+D00586 [most_likely_to] Who is most likely to flip the Ludo board and blame dice rigging after losing one token?
+D00587 [most_likely_to] Who is most likely to flip the board when they are clearly losing?
+# group 119
+D00588 [most_likely_to] Who is most likely to trip over completely flat carpet and immediately inspect the floor for clues?
+D00589 [never_have_i_ever] Never have I ever tripped on a perfectly flat floor and then inspected it angrily.
+# group 120
+D00590 [never_have_i_ever] Never have I ever opened the fridge three times in five minutes hoping better snacks appeared.
+D00591 [five_second_rule] Name 3 times it is wrong to open a noisy snack.
+D00592 [wrong_answers_only] Wrong answers only: why is the fridge opened forty times a day?
+# group 121
+D00593 [never_have_i_ever] Never have I ever woken myself up with my own snore and blamed someone.
+D00594 [never_have_i_ever] Never have I ever blamed my own snoring on the person next to me.
+D00595 [never_have_i_ever] Never have I ever woken myself up with a noise and checked who heard it.
+# group 122
+D00596 [hot_seat] {player_name}, what is the most serious place you have ever got the giggles?
+D00597 [rapid_fire] Quick, both of you: who gets the giggles during serious cuddles?
+D00598 [most_likely_to] Who is most likely to get the giggles during a very serious museum tour?
+# group 123
+D00599 [hot_seat] {player_name}, when did you play innocent and get away with everything?
+D00600 [finish_the_sentence] {sibling_name} got away with everything by ___
+D00601 [truth_or_dare] What did your sibling get away with by simply looking innocent?
+# group 124
+D00602 [five_second_rule] Name 3 sleep habits you would deny.
+D00603 [two_truths_and_a_lie] Tell two truths and a lie about your sleeping habits.
+D00604 [hot_seat] {player_name}, which of your partner's habits did you secretly adopt and deny?
+# group 125
+D00605 [five_second_rule] Name 3 things you were sure were magic as a child.
+D00606 [finish_the_sentence] As a child I was sure that by this age I would ___
+D00607 [finish_the_sentence] As a little kid, I was completely sure that ___
+# group 126
+D00608 [five_second_rule] Name 3 things you hope nobody noticed you do today.
+D00609 [hot_seat] {player_name}, what do you wear when you hope your partner notices?
+D00610 [truth_or_dare] {player_name}, which habit of yours do you hope {partner_name} never notices?
+# group 127
+D00611 [would_you_rather] Would you rather be caught practising kisses on your hand or practising pick-up lines aloud? (Hand kisses; Pick-up lines)
+D00612 [never_have_i_ever] Never have I ever practised kissing on something that was not a person.
+# group 128
+D00613 [never_have_i_ever] Never have I ever stayed in an uncomfortable position so someone could keep sleeping on me.
+D00614 [wrong_answers_only] Wrong answers only: invent a new sleeping position and name it.
+D00615 [five_second_rule] Name 3 sleeping positions using animal names.
+# group 129
+D00616 [most_likely_to] Which couple is most likely to turn flat-pack furniture into a silent war?
+D00617 [friendship_test] Given flat-pack furniture, how does {target_name} start? (Reads instructions; Guesses; Sorts every screw; Finds someone else)
+D00618 [wrong_answers_only] Wrong answers only: the secret to a marriage that survives flat-pack furniture.
+# group 130
+D00619 [most_likely_to] Who is most likely to make a spreadsheet for a relaxing holiday?
+D00620 [most_likely_to] Who is most likely to say the holiday was relaxing after ruining everyone else's?
+D00621 [most_likely_to] Which couple is most likely to keep a serious spreadsheet about their holidays?
+# group 131
+D00622 [most_likely_to] Who is most likely to apologise to a chair after walking into it?
+D00623 [truth_or_dare] Do a silly walk from your chair and back.
+D00624 [never_have_i_ever] Never have I ever apologised to furniture after walking into it.
+# group 132
+D00625 [most_likely_to] Who is most likely to fall asleep at a partner's family dinner?
+D00626 [most_likely_to] Who is most likely to fall asleep on their partner before the big ending?
+# group 133
+D00627 [most_likely_to] Who is most likely to tell a long dream that only they find interesting?
+D00628 [wrong_answers_only] Wrong answers only: how to seem interested in a very long story.
+# group 134
+D00629 [would_you_rather] Would you rather assemble furniture with your partner or with their father? (Partner; Their father)
+D00630 [truth_or_dare] Rank everyone here by how badly they would assemble furniture.
+D00631 [truth_or_dare] Every couple acts out assembling furniture, including the moment it goes wrong.
+# group 135
+D00632 [five_second_rule] Name 3 lazy inventions you would pay serious money for.
+D00633 [five_second_rule] Name 3 inventions every lazy person is waiting for.
+D00634 [finish_the_sentence] The invention my parents would pay anything for is ___
+# group 136
+D00635 [five_second_rule] Name 3 jobs around the house you do better than {target_name}.
+D00636 [finish_the_sentence] You are most distracting around the house when you ___
+D00637 [truth_or_dare] Look around and name one way each person here makes the group better.
+# group 137
+D00638 [most_likely_to] Who is most likely to have a hidden stash of emergency biscuits?
+D00639 [wrong_answers_only] Wrong answers only: what is the emergency plan when the biscuits run out?
+D00640 [two_truths_and_a_lie] Hidden sweet stashes of your past: two truths, one lie.
+# group 138
+D00641 [wrong_answers_only] Wrong answers only: what does {player_name} do during a "deep clean"?
+D00642 [most_likely_to] Who is most likely to pause deep-cleaning for two hours after finding one old photo album?
+D00643 [most_likely_to] Who is most likely to start deep-cleaning at three in the morning?
+# group 139
+D00644 [truth_or_dare] Which piece of someone's clothing do you most like borrowing for sleep, and why?
+D00645 [truth_or_dare] Which piece of clothing do you keep because of who you were in it?
+D00646 [never_have_i_ever] Never have I ever got stuck in a piece of clothing while trying it on.
+# group 140
+D00647 [truth_or_dare] Be a hotel lift that stops at every floor and apologises each time.
+D00648 [most_likely_to] Which couple is most likely to get caught kissing in the hotel lift?
+D00649 [hot_seat] {player_name}, what do you want {partner_name} to stop apologising for?
+# group 141
+D00650 [truth_or_dare] Do the commentary as {target_name} attempts to put up an imaginary tent.
+D00651 [finish_the_sentence] Put us in one tiny tent and by morning ___
+D00652 [truth_or_dare] Do a commentary on {sibling_name} attempting to do a chore.
+# group 142
+D00653 [truth_or_dare] Read an airport departure board in your smoothest late-night radio voice.
+D00654 [finish_the_sentence] If my life had a departure board, today's status would read ___
+D00655 [truth_or_dare] Reveal three things that make you melt in a late-night radio voice.
+# group 143
+D00656 [most_likely_to] Who is most likely to argue with the satnav and then quietly obey it?
+D00657 [most_likely_to] Who is most likely to argue with a satnav and lose?
+D00658 [most_likely_to] Who is most likely to argue with a satnav as if it has feelings?
+# group 144
+D00659 [most_likely_to] Who is most likely to get locked out wearing hotel slippers?
+D00660 [would_you_rather] Would you rather limp through dinner in tight shoes, or wear hotel slippers there? (Tight shoes; Slippers)
+D00661 [most_likely_to] Who is most likely to arrive at school still wearing slippers?
+# group 145
+D00662 [most_likely_to] Who is most likely to act like an expert after watching one wildlife programme?
+D00663 [never_have_i_ever] Never have I ever rooted for the predator during a wildlife programme.
+D00664 [truth_or_dare] Narrate the person on your left doing nothing as a wildlife programme.
+# group 146
+D00665 [finish_the_sentence] My personal natural habitat is ___
+D00666 [truth_or_dare] Narrate {player_name} as a wild creature in its natural snack habitat.
+D00667 [wrong_answers_only] Wrong answers only: describe {target_name}'s natural habitat.
+# group 147
+D00668 [two_truths_and_a_lie] Can we spot the lie among three claims about your driving?
+D00669 [two_truths_and_a_lie] Make {target_name} spot the lie among two truths about your pettiness.
+D00670 [two_truths_and_a_lie] {partner_name} must spot the lie among three things you love about them.
+# group 148
+D00671 [two_truths_and_a_lie] Three animals that have chased you, or did they? One is a lie.
+D00672 [rapid_fire] Blurt it: Dad's animal, Mum's animal, and who chases whom. (fam)
+D00673 [two_truths_and_a_lie] Animals that have chased or followed you: two truths, one lie.
+# group 149
+D00674 [this_or_that] Are slow walkers in pairs worse than one person stopping dead in doorways? (Slow pairs; Doorway stopper)
+D00675 [would_you_rather] Would you rather pass a law against slow walkers, or against people who stop at escalator ends? (Slow walkers; Escalator stoppers)
+D00676 [this_or_that] Is a loud chewer worse than a slow walker? (Loud chewer; Slow walker)
+# group 150
+D00677 [truth_or_dare] What did you say to fill a silence that made everything worse?
+D00678 [rapid_fire] Fill the silence: your best reason for keeping something you never use.
+D00679 [most_likely_to] Who is most likely to overshare to fill one tiny silence?
+# group 151
+D00680 [truth_or_dare] What first made you feel properly grown up?
+D00681 [two_truths_and_a_lie] Things that make you feel very grown up: two truths and a lie.
+D00682 [finish_the_sentence] The first time I felt properly grown up was when ___
+# group 152
+D00683 [truth_or_dare] {player_name}, roast {target_name}'s sense of direction with real affection.
+D00684 [truth_or_dare] Each pair roasts the other's sense of direction once; table picks the sharper.
+D00685 [two_truths_and_a_lie] Improvise a lie and two truths about your sense of direction.
+# group 153
+D00686 [truth_or_dare] Rate your own flirting out of ten and demonstrate your evidence.
+D00687 [rapid_fire] {player_name}, instantly rate {partner_name}'s flirting today out of ten.
+D00688 [hot_seat] {player_name}, name the chore {partner_name} does worst and demonstrate the evidence.
+# group 154
+D00689 [truth_or_dare] Perform your victory celebration after finding the perfect parking space.
+D00690 [most_likely_to] Who is most likely to treat finding a parking space like an Olympic final?
+D00691 [this_or_that] Parking behaviour: circle for the perfect space or take the far one and suffer? (Circle; Far space)
+# group 155
+D00692 [never_have_i_ever] Never have I ever said "nearly done" about something I had not started.
+D00693 [never_have_i_ever] Never have I ever said "I'm nearly there" before I had even left my bed.
+D00694 [hot_seat] {player_name}, have you ever nearly said "I love you" too early? Explain.
+# group 156
+D00695 [never_have_i_ever] Never have I ever heard something through a wall that I can never forget.
+D00696 [would_you_rather] Would you rather be heard singing through the wall or heard arguing with a jar lid? (Singing; Jar lid)
+# group 157
+D00697 [never_have_i_ever] Never have I ever bought something just because the shop assistant was lovely.
+D00698 [most_likely_to] Who is most likely to ask a shop assistant's advice and do the opposite?
+D00699 [most_likely_to] Who is most likely to reply "love you too" to a shop assistant?
+# group 158
+D00700 [most_likely_to] Which couple is most likely to be caught kissing when they should be helping?
+D00701 [two_truths_and_a_lie] Places you have been nearly caught kissing: two truths and one lie.
+# group 159
+D00702 [most_likely_to] Who is most likely to treat their pet better than any human?
+D00703 [this_or_that] A better sign of a good person: how they treat pets or waiters abroad? (Pets; Waiters)
+D00704 [never_have_i_ever] Never have I ever blamed a pet for something a human clearly did.
+# group 160
+D00705 [rapid_fire] Invent the title of your autobiography right now.
+D00706 [wrong_answers_only] Wrong answers only: the title of {player_name}'s unwritten autobiography.
+D00707 [five_second_rule] Name 3 titles for {player_name}'s autobiography about losing.
+# group 161
+D00708 [rapid_fire] Who would survive your family dinner the worst? Point fast.
+D00709 [rapid_fire] Point fast: who here would survive a day as a chicken?
+D00710 [wrong_answers_only] Wrong answers only: the rules for surviving dinner with this couple.
+# group 162
+D00711 [five_second_rule] Name 3 fashion choices {player_name} will one day regret.
+D00712 [rapid_fire] Go: the fashion choice you would silently judge on a first meeting.
+D00713 [truth_or_dare] What fashion choice from your early dates should never return?
+# group 163
+D00714 [hot_seat] {player_name}, what is your most hopeless flirting move, demonstrated if you dare?
+D00715 [truth_or_dare] Demonstrate your partner's worst flirting move and let them defend it.
+D00716 [would_you_rather] Would you rather love someone hopeless with maps or hopeless at flirting? (Maps; Flirting)
+# group 164
+D00717 [wrong_answers_only] Wrong answers only: how to make instant noodles sound impressive.
+D00718 [truth_or_dare] What do you brag about that is not as impressive as you make it sound?
+D00719 [hot_seat] {player_name}, which one of us would fail at making instant noodles?
+# group 165
+D00720 [finish_the_sentence] The version of me nobody here has met would ___
+D00721 [would_you_rather] Would you rather your partner tell friends how you met honestly, or improve it? (Honest version; Improved version)
+D00722 [would_you_rather] Would you rather tell the group how you met truthfully or keep the polished version? (Truth; Polished version)
+# group 166
+D00723 [truth_or_dare] What did a teacher say that changed how you saw yourself?
+D00724 [truth_or_dare] What did someone cook for you that changed how you saw them?
+D00725 [truth_or_dare] {player_name}, what did {partner_name} see in you before you saw it yourself?
+# group 167
+D00726 [truth_or_dare] What would the neighbours say they hear most often from your home?
+D00727 [hot_seat] How often do you pretend not to hear your partner, honestly?
+# group 168
+D00728 [truth_or_dare] Impersonate how this group behaves when the bill arrives.
+D00729 [truth_or_dare] Impersonate how this group behaves when nobody wants to choose dinner.
+D00730 [wrong_answers_only] Wrong answers only: {player_name}'s strategy when the bill arrives.
+# group 169
+D00731 [would_you_rather] Would you rather your partner meet your most embarrassing relative first, or your most honest friend? (Embarrassing relative; Honest friend)
+D00732 [never_have_i_ever] Never have I ever had a relative tell my most embarrassing toddler story to guests.
+D00733 [truth_or_dare] What is the most embarrassing thing you believed because a relative said so?
+# group 170
+D00734 [this_or_that] Who is more dramatic when slightly ill: your mother or your partner? (Mother; Partner)
+D00735 [hot_seat] {player_name}, how dramatic are you when ill, and who can prove it?
+D00736 [five_second_rule] Name 3 things {player_name} complains about when slightly ill.
+# group 171
+D00737 [five_second_rule] Name 3 dishes you would fight anyone here over making best.
+D00738 [never_have_i_ever] Never have I ever started a silly fight hoping for the making up.
+D00739 [wrong_answers_only] Wrong answers only: the secret to never fighting about dishes.
+# group 172
+D00740 [wrong_answers_only] Wrong answers only: the true purpose of the junk drawer.
+D00741 [five_second_rule] Name 3 things in a junk drawer that nobody can explain.
+D00742 [five_second_rule] Name 3 mysterious objects from your family's junk drawer.
+# group 173
+D00743 [finish_the_sentence] My secret sign that guests have stayed too long is ___
+D00744 [hot_seat] {player_name}, when did you stay somewhere too long, and what finally moved you?
+D00745 [wrong_answers_only] Wrong answers only: signs that a couple has been living together too long.
+# group 174
+D00746 [finish_the_sentence] The excuse my friends have stopped believing is ___
+D00747 [five_second_rule] Name 3 excuses that only a grandparent would believe.
+D00748 [hot_seat] {player_name}, which excuse of yours has officially stopped working on everyone?
+# group 175
+D00749 [rapid_fire] Finish in a flash: a green flag, a red flag, a confusing flag.
+D00750 [this_or_that] Is narrating your own cooking like a TV chef a red flag? (Red flag; Green flag)
+D00751 [rapid_fire] Green flag or red flag, fast: they keep intense eye contact while ordering.
+# group 176
+D00752 [five_second_rule] Name 3 ways a shopping trolley can betray you.
+D00753 [never_have_i_ever] Never have I ever grabbed a shopping trolley that was not mine and walked off.
+D00754 [most_likely_to] Who is most likely to ride the shopping trolley until a parent says the full name?
+# group 177
+D00755 [hot_seat] {player_name}, what's your most elaborate way of avoiding small talk?
+D00756 [truth_or_dare] Which person's cooking have you avoided with an elaborate excuse?
+D00757 [hot_seat] {player_name}, what's the most elaborate plan you made for something tiny?
+# group 178
+D00758 [hot_seat] {player_name}, when did {partner_name} last surprise you into total silence?
+D00759 [never_have_i_ever] Never have I ever caused total silence by shouting at the wrong moment.
+D00760 [would_you_rather] Would you rather a road trip with one song on repeat, or total silence? (One song on repeat; Total silence)
+# group 179
+D00761 [wrong_answers_only] Wrong answers only: the ultimate sign someone wants to stay the night.
+D00762 [finish_the_sentence] As a child, the ultimate sign of being important was ___
+D00763 [never_have_i_ever] Never have I ever stayed up all night just to say that I had.
+# group 180
+D00764 [wrong_answers_only] Wrong answers only: the thing to announce at a silent dinner table.
+D00765 [five_second_rule] Name 3 topics that make a whole family dinner go silent.
+D00766 [never_have_i_ever] Never have I ever had a silent argument with my partner during a dinner party.
+# group 181
+D00767 [two_truths_and_a_lie] Secret food combinations: state two truths and a lie.
+D00768 [most_likely_to] Who is most likely to have a strange food combination they only eat alone?
+D00769 [hot_seat] What food combination do you make only when nobody is watching?
+# group 182
+D00770 [truth_or_dare] {player_name}, what does {partner_name} do at parties that makes you feel proud?
+D00771 [most_likely_to] Who is most likely to be in pyjamas at four and feel completely proud?
+D00772 [hot_seat] {player_name}, when did you last feel truly proud of yourself and tell nobody?
+# group 183
+D00773 [most_likely_to] Who is most likely to read a romance novel behind a very serious cover?
+D00774 [truth_or_dare] Both couples pose like a romance novel cover; {player_name} awards the bestseller.
+D00775 [truth_or_dare] {player_name}, pose like a romance novel cover with {partner_name}, optional embrace.
+# group 184
+D00776 [finish_the_sentence] The speech I have rehearsed in my head but never given is about ___
+D00777 [wrong_answers_only] Wrong answers only: your speech for becoming head of the family.
+D00778 [never_have_i_ever] Never have I ever rehearsed a speech to get one thing bought for me.
+# group 185
+D00779 [two_truths_and_a_lie] About the house you grew up in, two truths and one lie.
+D00780 [finish_the_sentence] You can tell I grew up in my house because I always ___.
+D00781 [two_truths_and_a_lie] The house rules you grew up with: two real, one a lie.
+# group 186
+D00782 [truth_or_dare] What is your flirting move that has never once worked?
+D00783 [most_likely_to] Who is most likely to panic when their flirting actually works?
+D00784 [hot_seat] {player_name}, what move of {partner_name}'s works on you every single time?
+# group 187
+D00785 [most_likely_to] Who is most likely to be secretly dating someone and hide it terribly?
+D00786 [most_likely_to] Who is most likely to book a surprise weekend away and hide it terribly?
+D00787 [truth_or_dare] Which pet name from someone you dated made you want to hide?
+# group 188
+D00788 [hot_seat] {player_name}, what face gives away your real opinion every time?
+D00789 [never_have_i_ever] Never have I ever had my face reveal my opinion before my mouth could lie.
+D00790 [most_likely_to] Who is most likely to give away the surprise with their face alone?
+# group 189
+D00791 [would_you_rather] Would you rather take the blame for a smell, or for eating the last biscuit? (The smell; The biscuit)
+D00792 [never_have_i_ever] Never have I ever blamed my own smell on an innocent dog.
+D00793 [rapid_fire] Point now: who here would eat the last biscuit and lie?
+# group 190
+D00794 [would_you_rather] Would you rather hold the door for someone too far away, or let it swing? (Hold and wait; Let it swing)
+D00795 [most_likely_to] Who is most likely to hold a door open for someone way too far away and force them into an awkward half-jog?
+D00796 [never_have_i_ever] Never have I ever held a door for someone who was still very far away.
+# group 191
+D00797 [would_you_rather] Would you rather a partner who finishes your food, or your sentences? (Food; Sentences)
+D00798 [would_you_rather] Would you rather your best friend finished your sentences or your snacks? (Sentences; Snacks)
+D00799 [this_or_that] Is finishing your partner's sentences adorable or theft? (Adorable; Theft)
+# group 192
+D00800 [rapid_fire] Say the compliment you fish for most, no hesitating.
+D00801 [rapid_fire] Don't hesitate: who here takes compliments the worst?
+D00802 [truth_or_dare] What compliment from your partner do you fish for most obviously?
+# group 193
+D00803 [rapid_fire] Who here would correct your grammar at your own celebration? Point!
+D00804 [never_have_i_ever] Never have I ever corrected someone's grammar and then made a mistake myself.
+D00805 [most_likely_to] Who is most likely to correct your grammar while you are upset?
+# group 194
+D00806 [rapid_fire] Claim a world record you could only set on your sofa.
+D00807 [five_second_rule] {player_name}, name 3 world records you might break by accident.
+D00808 [truth_or_dare] Declare a new world record you just set and demand witnesses.
+# group 195
+D00809 [wrong_answers_only] Wrong answers only: why is that chair still wearing all your clothes?
+D00810 [never_have_i_ever] Never have I ever kept a chair that holds clothes and nothing else.
+D00811 [truth_or_dare] What item of clothing do you wear at home that must never be seen?
+# group 196
+D00812 [most_likely_to] Who is most likely to notice you're left out and quietly fix it?
+D00813 [most_likely_to] Who is most likely to notice that someone at the table feels left out?
+D00814 [this_or_that] Show love by fixing things or by noticing things? (Fixing; Noticing)
+# group 197
+D00815 [most_likely_to] Who is most likely to know the gossip and pretend they're shocked?
+D00816 [never_have_i_ever] Never have I ever acted shocked at gossip I had started myself at home.
+D00817 [truth_or_dare] Deliver the school morning notices as if each one is shocking gossip.
+# group 198
+D00818 [two_truths_and_a_lie] Money you saved in embarrassing ways: two truths and a lie.
+D00819 [two_truths_and_a_lie] Two truths, one lie: ways you have embarrassed yourself on a stage.
+D00820 [never_have_i_ever] Never have I ever saved money for so long I forgot what for.
+# group 199
+D00821 [finish_the_sentence] I have nodded along to an entire conversation about ___
+D00822 [five_second_rule] Name 3 excuses for nodding off mid-conversation.
+D00823 [truth_or_dare] What have you nodded along to for years without understanding at all?
+# group 200
+D00824 [most_likely_to] Who is most likely to win a staring contest against a cat?
+D00825 [this_or_that] Who would win a staring contest: a grandparent or a very focused cat? (Grandparent; Cat)
+D00826 [five_second_rule] Name 3 things a cat thinks while staring at you.
+# group 201
+D00827 [most_likely_to] Who is most likely to open the fridge, sigh and close it, again and again?
+D00828 [never_have_i_ever] Never have I ever opened something I was told to leave closed.
+D00829 [most_likely_to] Who is most likely to open the couple's fridge without asking?
+# group 202
+D00830 [hot_seat] {player_name}, which animal do you secretly think you could beat in an argument?
+D00831 [two_truths_and_a_lie] Arguments you have had with an animal: two truths, one lie.
+D00832 [rapid_fire] Beat the table: say a country, an animal and a name, all with "M".
+# group 203
+D00833 [never_have_i_ever] Never have I ever pressed every button just to see what would happen.
+D00834 [most_likely_to] Who is most likely to wait ages for the lift without ever pressing the button?
+D00835 [truth_or_dare] Act as a broken remote control while {player_name} presses your buttons.
+# group 204
+D00836 [would_you_rather] Would you rather sit at the children's table forever or make speeches at the grown-ups' table? (Children's table; Speeches)
+D00837 [this_or_that] Who has the better poker face here, the grown-ups or the children? (Grown-ups; Children)
+D00838 [truth_or_dare] What did you do when the grown-ups sent the children away to talk?
+# group 205
+D00839 [truth_or_dare] What did you believe about grown-ups that turned out to be completely wrong?
+D00840 [wrong_answers_only] Wrong answers only: explain why grown-ups really stay up late.
+D00841 [truth_or_dare] What did you believe about grown-ups as a child that now sounds ridiculous?
+# group 206
+D00842 [wrong_answers_only] Wrong answers only: how did people wake up before alarm clocks?
+D00843 [five_second_rule] Name 3 creatures that could replace your alarm clock.
+D00844 [would_you_rather] Would you rather a goose as your alarm clock, or your most dramatic friend? (A goose; Dramatic friend)
+# group 207
+D00845 [most_likely_to] Who is most likely to count the points again because they do not believe them?
+D00846 [rapid_fire] Count to three, then everyone points at the biggest cheat.
+D00847 [most_likely_to] Who is most likely to count the points again when your team wins?
+# group 208
+D00848 [truth_or_dare] Introduce your right hand to your left as if they have never met.
+D00849 [wrong_answers_only] Wrong answers only: how the couple on your left really met.
+# group 209
+D00850 [never_have_i_ever] Never have I ever run a pretend restaurant and served my family invisible food.
+D00851 [wrong_answers_only] Wrong answers only: how this group would run a restaurant.
+D00852 [five_second_rule] Name 3 names for a restaurant that serves only burnt food.
+# group 210
+D00853 [truth_or_dare] What sound in your home instantly makes you feel safe?
+D00854 [truth_or_dare] What sound at night made you feel completely safe when you were little?
+D00855 [truth_or_dare] What did your parent do on bad days that made things feel safe?
+# group 211
+D00856 [this_or_that] Accused by the family: would you invent a story or faint dramatically? (Invent a story; Faint)
+D00857 [most_likely_to] Who is most likely to faint dramatically when the internet stops for ten seconds?
+D00858 [truth_or_dare] If you fainted dramatically, who here would step over you to finish the game?
+# group 212
+D00859 [most_likely_to] Who is most likely to solve a mystery and then realise they did it?
+D00860 [truth_or_dare] What is one mystery about {player_name} that you want solved tonight?
+D00861 [truth_or_dare] What small mystery in your home has never been properly solved?
+# group 213
+D00862 [wrong_answers_only] Wrong answers only: why does {target_name} always get the biggest slice?
+D00863 [never_have_i_ever] Never have I ever taken the biggest slice while everyone was distracted.
+D00864 [truth_or_dare] Act out {target_name} explaining why they deserve the biggest slice.
+# group 214
+D00865 [wrong_answers_only] Wrong answers only: the reason crabs walk sideways.
+D00866 [most_likely_to] Who is most likely to walk sideways like a crab across wet grass just to protect fresh white sneakers?
+D00867 [truth_or_dare] Challenge {target_name} to a crab race, moving sideways only.
+# group 215
+D00868 [never_have_i_ever] Never have I ever said "I knew that" about something I learned seconds before.
+D00869 [hot_seat] {player_name}, when were you the last to learn something everyone else knew?
+D00870 [never_have_i_ever] Never have I ever said "I knew it" when I absolutely did not know.
+# group 216
+D00871 [never_have_i_ever] Never have I ever practised a signature long before anyone needed it.
+D00872 [hot_seat] {player_name}, how long did you practise before saying "I love you" the first time?
+D00873 [never_have_i_ever] Never have I ever practised my signature for the day I become famous.
+# group 217
+D00874 [never_have_i_ever] Never have I ever answered "yes" to an elder question I did not hear.
+D00875 [most_likely_to] Who is most likely to answer a question in class before hearing it?
+D00876 [never_have_i_ever] Never have I ever answered "I love you too" without hearing anything.
+# group 218
+D00877 [truth_or_dare] Who from your childhood deserves a medal for putting up with you?
+D00878 [finish_the_sentence] My flatmate or family deserves a medal for ___
+D00879 [finish_the_sentence] My partner deserves an award for putting up with ___
+# group 219
+D00880 [truth_or_dare] Which sibling got away with everything, and how did they manage it?
+D00881 [truth_or_dare] What strange noise on a night away did you never manage to explain?
+# group 220
+D00882 [hot_seat] {player_name}, what did an elder predict about you that came surprisingly true?
+D00883 [hot_seat] {player_name}, what did someone predict about you that came strangely true?
+D00884 [hot_seat] {player_name}, predict one surprise in another couple's next five years.
+# group 221
+D00885 [hot_seat] {player_name}, what did you claim you could do until someone asked for proof?
+D00886 [truth_or_dare] Claim you can speak to pigeons and hold a short conversation as proof.
+D00887 [never_have_i_ever] Never have I ever claimed a talent and hoped nobody would request proof.
+# group 222
+D00888 [finish_the_sentence] My family's secret weapon in any argument is ___
+D00889 [truth_or_dare] What secret weapon does your partner bring to any couples competition?
+D00890 [finish_the_sentence] When a friend is grumpy, my secret weapon is ___
+# group 223
+D00891 [finish_the_sentence] A rule from my childhood that made no sense was ___
+D00892 [hot_seat] {player_name}, which childhood cartoon villain secretly made way more sense to you as you grew up?
+D00893 [five_second_rule] Name 3 rules your childhood home had that made no sense.
+# group 224
+D00894 [truth_or_dare] Turn the last thing {player_name} said into a huge musical number.
+D00895 [truth_or_dare] Narrate the dinner table as the opening number of a musical.
+D00896 [truth_or_dare] Burst into a musical number about whatever just happened.
+# group 225
+D00897 [two_truths_and_a_lie] Impressions you can perform: prove two truths, bluff one lie.
+D00898 [most_likely_to] Who is most likely to perform an impression of the boss near the boss?
+D00899 [hot_seat] {player_name}, which teacher impression are you secretly brilliant at? Prove it.
+# group 226
+D00900 [truth_or_dare] What did you collect with total devotion and no good reason?
+D00901 [truth_or_dare] What did you collect as a child with completely unreasonable devotion?
+D00902 [five_second_rule] Name 3 things you collected for no reason as a kid.
+# group 227
+D00903 [finish_the_sentence] I still smile about the time you tried so hard to ___
+D00904 [finish_the_sentence] I still cringe at how hard I tried to impress ___
+D00905 [never_have_i_ever] Never have I ever believed a swing could go all the way over if I tried hard.
+# group 228
+D00906 [truth_or_dare] What did your partner remember that you were sure they had forgotten?
+D00907 [finish_the_sentence] I act like I have forgotten, but I still remember when ___
+D00908 [truth_or_dare] What is something you are sure happened but nobody else remembers?
+# group 229
+D00909 [hot_seat] {player_name}, which argument did you pretend to lose just to get some sleep?
+D00910 [most_likely_to] Who is most likely to lose an argument with a goose?
+D00911 [would_you_rather] Would you rather lose an argument publicly or win it and sleep on the sofa? (Lose publicly; Win on sofa)
+# group 230
+D00912 [truth_or_dare] What do you do when you miss your partner but refuse to admit it?
+D00913 [never_have_i_ever] Never have I ever explained a rule wrongly and then refused to admit it.
+D00914 [never_have_i_ever] Never have I ever changed my opinion but refused to admit it.
+# group 231
+D00915 [finish_the_sentence] I can tell a kiss is coming because my partner ___
+D00916 [this_or_that] What wins, a surprise kiss or a kiss you saw coming for minutes? (Surprise; Slow build)
+D00917 [hot_seat] {player_name}, how does {partner_name} give away that a kiss is coming?
+# group 232
+D00918 [five_second_rule] Name 3 excuses your partner uses to get close to you.
+D00919 [rapid_fire] {player_name}, one breath: every excuse you use for losing.
+D00920 [hot_seat] {player_name}, which friend do you use as your excuse most often?
+# group 233
+D00921 [truth_or_dare] Alternate naming foods your partner refuses; the first couple to stall loses the round.
+D00922 [five_second_rule] Each couple, name 3 foods one of you refuses to share.
+D00923 [rapid_fire] {couple_1_player_1} and {couple_2_player_1}, alternate compliments for your partner until one stalls.
+# group 234
+D00924 [would_you_rather] Would you rather be the one who falls first or the one who falls harder? (First; Harder)
+D00925 [this_or_that] Would a partner's bad karaoke make you cringe or fall harder? (Cringe; Fall harder)
+D00926 [truth_or_dare] {player_name}, what made you fall a little harder just recently?
+# group 235
+D00927 [truth_or_dare] {player_name}, let {partner_name} choose: a quick peck, a long kiss, or skip.
+D00928 [would_you_rather] Would you rather have one unforgettable kiss a month or quick pecks all day? (One unforgettable; Pecks all day)
+D00929 [most_likely_to] Who is most likely to turn a quick peck into a full performance?
+# group 236
+D00930 [rapid_fire] Say together what your partner does for a living, in kid words.
+D00931 [truth_or_dare] Draw the house every child draws, then tell us who lives there.
+D00932 [finish_the_sentence] The thing about living together that scared me but I never said was ___
+# group 237
+D00933 [truth_or_dare] {player_name}, do you believe you would have found each other anyway? Argue it.
+D00934 [most_likely_to] Who is most likely to remember the holiday completely wrong and argue anyway?
+D00935 [truth_or_dare] Couples, what did one of you hide from guests that they found anyway?
+# group 238
+D00936 [truth_or_dare] {player_name} and {partner_name}, improvise a soap opera scene about a missing sock.
+D00937 [truth_or_dare] {player_name} and {target_name}, perform a soap opera about a missing parcel.
+D00938 [truth_or_dare] Improvise an opera scene about who finished the milk.
+# group 239
+D00939 [most_likely_to] Which couple is most likely to be secretly run entirely by one partner?
+D00940 [finish_the_sentence] Every pair finishes: our partnership runs entirely on ___
+D00941 [this_or_that] A shop run entirely by toddlers or entirely by grandparents? (Toddlers; Grandparents)
+# group 240
+D00942 [rapid_fire] Shout together: your partner's snack, chore they dodge, song they ruin.
+D00943 [rapid_fire] Shout it: one game you rule, one you dodge, one you fake.
+D00944 [two_truths_and_a_lie] Two truths and a lie: chores you have secretly dodged while living together.
+# group 241
+D00945 [two_truths_and_a_lie] Pairs tell two truths and one lie about their first year together.
+D00946 [two_truths_and_a_lie] Pairs take turns: two true holiday mishaps and one lie, told together.
+D00947 [finish_the_sentence] Pairs finish together: Our fridge would expose us by ___
+# group 242
+D00948 [would_you_rather] Would you rather be teased all evening or complimented until you hide? (Teased; Complimented)
+D00949 [truth_or_dare] Which compliment would you pay your partner if nobody could tease you?
+D00950 [truth_or_dare] Give an over-the-top compliment to the person you tease the most.
+# group 243
+D00951 [truth_or_dare] When did your partner catch you trying far too hard to impress them?
+D00952 [most_likely_to] Who is most likely to laugh far too hard at their boss's joke?
+D00953 [hot_seat] {player_name}, what did your friends catch you doing to impress {partner_name}?
+# group 244
+D00954 [hot_seat] What did loving your partner reveal about you that surprised even you?
+D00955 [hot_seat] {player_name}, which surprisingly bold thing has {partner_name} done that you loved?
+D00956 [most_likely_to] Who is most likely to plan a surprise and then nearly reveal it?
+# group 245
+D00957 [finish_the_sentence] A hug from you fixes everything except ___
+D00958 [truth_or_dare] {player_name}, when did a simple hug from {partner_name} fix more than words could?
+# group 246
+D00959 [rapid_fire] Couples alternate: something your partner always loses. Repeat or pause, you're out.
+D00960 [truth_or_dare] Battle of the pet names: couples alternate, first to repeat or blush loses.
+D00961 [truth_or_dare] Compliment rally: {couple_1_player_1} {couple_1_player_2} and {couple_2_player_1} {couple_2_player_2} alternate; first pause loses.
+# group 247
+D00962 [truth_or_dare] Who fell harder first, and what evidence have you been hiding?
+D00963 [this_or_that] Who bargains harder while their partner hides: {couple_1_player_1} or {couple_2_player_1}? ({couple_1_player_1}; {couple_2_player_1})
+D00964 [truth_or_dare] Which of you fell first, and what is the best evidence?
+# group 248
+D00965 [wrong_answers_only] Wrong answers only: how to confess you broke their favourite mug.
+D00966 [wrong_answers_only] Wrong answers only: give a tragic speech for a mug that broke.
+D00967 [truth_or_dare] {player_name}, act out {target_name} finding someone using their favourite mug.
+# group 249
+D00968 [most_likely_to] Which couple is most likely to drop everything when a friend needs them?
+D00969 [most_likely_to] Who is most likely to insist on carrying everything in one go and drop half?
+D00970 [hot_seat] {player_name}, which compliment would make you drop everything and kiss {partner_name}?
+# group 250
+D00971 [wrong_answers_only] Wrong answers only: the real reason this couple invited everyone over.
+D00972 [never_have_i_ever] Never have I ever "forgotten" to invite someone for a very petty reason.
+D00973 [rapid_fire] Invite the room to applaud you, then give a reason afterwards.
+# group 251
+D00974 [truth_or_dare] Who here would you ask for relationship advice, and about what?
+D00975 [truth_or_dare] Which fictional couple would you trust for honest relationship advice, and why?
+D00976 [truth_or_dare] What is the strangest relationship advice anyone here has received from family?
+# group 252
+D00977 [truth_or_dare] What do you do badly on purpose so your partner takes over?
+D00978 [truth_or_dare] Which chore do you do badly on purpose so nobody asks again?
+D00979 [never_have_i_ever] Never have I ever performed something badly on purpose and fully committed to it.
+# group 253
+D00980 [hot_seat] {player_name}, which promise about chores did {partner_name} break fastest?
+D00981 [truth_or_dare] Which fitness promise did you break the fastest, and what broke it?
+D00982 [two_truths_and_a_lie] Promises to yourself you keep breaking: two truths and one lie.
+# group 254
+D00983 [truth_or_dare] What do you hope the two of you still argue about at eighty?
+D00984 [hot_seat] {player_name}, what will you two inevitably argue about at eighty?
+D00985 [finish_the_sentence] I hope my friends and I are still arguing about ___ when we're old
+# group 255
+D00986 [most_likely_to] Which couple is most likely to miss a flight while buying snacks?
+D00987 [truth_or_dare] {player_name}, give {partner_name} a ten-second reason to miss a flight.
+D00988 [truth_or_dare] Which shop from your childhood do you miss, and what did you buy there?
+# group 256
+D00989 [most_likely_to] Which couple is most likely to still flirt outrageously at ninety?
+D00990 [truth_or_dare] Flirt outrageously with the dessert menu until someone says the word stop.
+D00991 [most_likely_to] Which couple is most likely to still flirt like new at ninety?
+# group 257
+D00992 [truth_or_dare] Each couple re-enacts their last disagreement about directions, with accents.
+D00993 [truth_or_dare] {player_name}, re-enact your last disagreement with {partner_name} as a grand opera.
+D00994 [truth_or_dare] Each couple, re-enact your last argument about directions in twenty seconds.
+# group 258
+D00995 [would_you_rather] Would you rather captain the weakest team here, or be last pick on the best? (Captain the weakest; Last pick on the best)
+D00996 [five_second_rule] Name 3 things a good survival team captain must never say.
+D00997 [would_you_rather] Would you rather be the weakest on a brilliant space crew or captain of a hopeless one? (Weakest on brilliant; Captain of hopeless)
+# group 259
+D00998 [most_likely_to] Who is most likely to cry over a cartoon and say it is allergies?
+D00999 [most_likely_to] Who is most likely to cry at a song from a cartoon?
+D01000 [never_have_i_ever] Never have I ever cried over a cartoon character and blamed my allergies.
+# group 260
+D01001 [most_likely_to] Who is most likely to reenact an entire argument, playing both people?
+D01002 [would_you_rather] Would you rather reenact your first kiss or your first argument for everyone? (First kiss; First argument)
+# group 261
+D01003 [never_have_i_ever] Never have I ever told a very long story and realised there was no ending.
+D01004 [never_have_i_ever] Never have I ever told a long story and realised the listener was in it.
+D01005 [truth_or_dare] What did you realise everyone had noticed, long after you thought you hid it?
+# group 262
+D01006 [never_have_i_ever] Never have I ever given someone the broken crayon and kept the good ones.
+D01007 [most_likely_to] Who is most likely to hide the good snacks and share the broken ones?
+D01008 [never_have_i_ever] Never have I ever kept something broken because it came with a good memory.
+# group 263
+D01009 [truth_or_dare] Deliver a proud acceptance speech for winning absolutely nothing.
+D01010 [truth_or_dare] Give an acceptance speech for winning the heart of your dream person.
+D01011 [rapid_fire] On the spot: a victory speech for winning absolutely nothing.
+# group 264
+D01012 [five_second_rule] Name 3 dramatic things {sibling_name} has done over almost nothing.
+D01013 [truth_or_dare] What is the most dramatic your partner has been over nothing?
+D01014 [truth_or_dare] What was the best thing you and your friends ever built from almost nothing?
+# group 265
+D01015 [never_have_i_ever] Never have I ever finished something and put the empty jar back with the lid on.
+D01016 [this_or_that] Bigger household crime: the empty packet put back or the lid left loose? (Empty packet; Loose lid)
+D01017 [this_or_that] Worse sin: an empty jar put back or a bin left overflowing? (Empty jar; Full bin)
+# group 266
+D01018 [never_have_i_ever] Never have I ever eaten the food that was being saved for guests.
+D01019 [never_have_i_ever] Never have I ever eaten the treat my partner was saving and denied it.
+D01020 [five_second_rule] Name 3 foods you have only eaten at someone else's house.
+# group 267
+D01021 [friendship_test] In a silent room {player_name}'s stomach growls; what next? (Own it; Cough loudly; Blame a chair; Pretend nothing)
+D01022 [friendship_test] The class goes silent and {player_name}'s stomach growls. What do they do? (Own it; Blame a chair; Stare ahead)
+D01023 [wrong_answers_only] Wrong answers only: good things to say when your stomach growls loudly.
+# group 268
+D01024 [finish_the_sentence] If {player_name} invented something, the instructions would read ___
+D01025 [truth_or_dare] {player_name}, impersonate how {partner_name} reads instructions, then they return the favour.
+D01026 [most_likely_to] Who is most likely to read the instructions only after breaking it?
+# group 269
+D01027 [truth_or_dare] Whose "I will pay you back" means the least in this room?
+D01028 [wrong_answers_only] Wrong answers only: what {player_name} means by I will pay next time.
+D01029 [most_likely_to] Who is most likely to say "one more kiss" and mean at least four?
+# group 270
+D01030 [truth_or_dare] What do you check the price of again and again but never buy?
+D01031 [most_likely_to] Who is most likely to check the price of a gift you gave them?
+D01032 [truth_or_dare] What would you buy for someone here if price did not matter?
+# group 271
+D01033 [most_likely_to] Who is most likely to give you a present that was clearly theirs first?
+D01034 [truth_or_dare] What gift did you hand a host that you had clearly grabbed at home?
+D01035 [truth_or_dare] Say thank you to an invisible aunt for a gift you clearly dislike.
+# group 272
+D01036 [truth_or_dare] What award speech have you already practised in your head?
+D01037 [truth_or_dare] Give your partner an award speech for a small thing they do.
+D01038 [finish_the_sentence] I practised a whole speech in my head and then only said ___
+# group 273
+D01039 [truth_or_dare] Make up a bedtime story starring everyone here, in four sentences.
+D01040 [truth_or_dare] Tell a love story in five sentences starring two objects on the table.
+D01041 [truth_or_dare] Tell a bedtime story in thirty seconds starring someone here as the dragon.
+# group 274
+D01042 [never_have_i_ever] Never have I ever blamed my teammate for a mistake that was clearly mine.
+D01043 [most_likely_to] Who is most likely to blame Mercury for a mistake they clearly made?
+D01044 [most_likely_to] Who is most likely to blame their teammate before the game is even over?
+# group 275
+D01045 [most_likely_to] Who is most likely to win at hide and seek because everyone gave up?
+D01046 [most_likely_to] Who is most likely to try to beat a toddler at hide and seek properly?
+D01047 [never_have_i_ever] Never have I ever got stuck inside something during hide-and-seek.
+# group 276
+D01048 [most_likely_to] Who is most likely to choose the winning team over their best friend?
+D01049 [never_have_i_ever] Never have I ever refused to move seats because my team was finally winning.
+D01050 [would_you_rather] Would you rather your partner choose you in a team game, or choose to win? (Pick me; Pick winning)
+# group 277
+D01051 [five_second_rule] {player_name}, name 3 things that are hard to say with a straight face.
+D01052 [rapid_fire] Keep a straight face while {target_name} makes noises for ten seconds.
+D01053 [never_have_i_ever] Never have I ever kept a straight face while a sibling got blamed for my joke.
+# group 278
+D01054 [wrong_answers_only] Wrong answers only: how should you react to a present you already own?
+D01055 [five_second_rule] Name 3 ways to react to a present you do not understand.
+D01056 [hot_seat] {player_name}, what present did you react to with truly terrible acting?
+# group 279
+D01057 [two_truths_and_a_lie] Two truths and a lie about times you won something ridiculous.
+D01058 [two_truths_and_a_lie] Times you won something by pure luck: two truths and one lie.
+D01059 [truth_or_dare] Do your most ridiculous victory dance for having won your partner.
+# group 280
+D01060 [truth_or_dare] Act out trying to carry every bag from the car in one trip.
+D01061 [most_likely_to] Who is most likely to carry a whole first aid kit in their bag for a day trip?
+D01062 [would_you_rather] Would you rather carry every bag in one trip and drop one, or walk twice? (One heroic trip; Two calm trips)
+# group 281
+D01063 [never_have_i_ever] Never have I ever been told gossip about myself by someone who did not realise.
+D01064 [truth_or_dare] When did you realise the person you were gossiping about was two seats away?
+# group 282
+D01065 [would_you_rather] Would you rather have your dream job far away, or an okay one near friends? (Dream job far; Okay job near)
+D01066 [truth_or_dare] If one of you got a dream job far away, what would the first conversation sound like?
+D01067 [would_you_rather] Would you rather move far for your partner's dream or stay near your families? (Move for them; Stay near)
+# group 283
+D01068 [finish_the_sentence] I'm quietly proud of my friend {player_name} for ___
+D01069 [hot_seat] {player_name}, what are you quietly proud of that your reputation never mentions?
+D01070 [hot_seat] {player_name}, what are you quietly proud of that nobody clapped for?
+# group 284
+D01071 [never_have_i_ever] Never have I ever exaggerated how much I enjoy something popular.
+D01072 [truth_or_dare] Couples in turn: which of you exaggerates stories, and by how much?
+D01073 [hot_seat] {player_name}, which popular food do you think everyone is only pretending to enjoy?
+# group 285
+D01074 [five_second_rule] Name 3 compliments that somehow sound like insults.
+D01075 [truth_or_dare] When did a compliment from you accidentally land as an insult?
+D01076 [hot_seat] {player_name}, which compliment from an elderly relative sounded more like an insult?
+# group 286
+D01077 [hot_seat] {player_name}, what praise did you accept for something you didn't do?
+D01078 [two_truths_and_a_lie] Gifts you didn't like but praised: two truths and one lie.
+D01079 [wrong_answers_only] Wrong answers only: accept a talent show prize you didn't win.
+# group 287
+D01080 [finish_the_sentence] My future house will definitely have a room just for ___
+D01081 [finish_the_sentence] The future version of this group will definitely argue about ___
+D01082 [rapid_fire] {player_name}, three rules your future children will definitely ignore.
+# group 288
+D01083 [truth_or_dare] Which of your stories has this group heard so often it needs retiring?
+D01084 [hot_seat] {player_name}, which person here needs to retire their one dance move?
+# group 289
+D01085 [never_have_i_ever] Never have I ever been told I remind someone of a cartoon animal.
+D01086 [never_have_i_ever] Never have I ever been told I look like a cartoon animal.
+D01087 [truth_or_dare] Pick the animal each person reminds you of and defend one choice.
+# group 290
+D01088 [finish_the_sentence] A question about my future that I dodge every time is ___
+D01089 [most_likely_to] Who is most likely to use a kiss to dodge a hard question?
+D01090 [five_second_rule] Name 3 questions you'd love to ask your future self.
+# group 291
+D01091 [wrong_answers_only] Wrong answers only: a fridge that judges you says what tonight?
+D01092 [would_you_rather] Would you rather be judged by your bookshelf or by your fridge? (Bookshelf; Fridge)
+D01093 [this_or_that] A talking mirror that praises or a talking fridge that judges? (Praising mirror; Judging fridge)
+# group 292
+D01094 [wrong_answers_only] Wrong answers only: a calm reaction to losing at your own game.
+D01095 [two_truths_and_a_lie] Your most theatrical reactions to losing: two truths, one lie.
+D01096 [wrong_answers_only] Wrong answers only: how do you calm down a losing parent?
+# group 293
+D01097 [hot_seat] {player_name}, how do you behave in the first ten seconds of a real panic?
+D01098 [hot_seat] {player_name}, describe how you behave in the ten minutes after losing.
+D01099 [finish_the_sentence] When guests are ten minutes away, I panic and ___
+# group 294
+D01100 [finish_the_sentence] The scent that immediately drops me back into childhood summer holidays is ___.
+D01101 [friendship_test] Which would {player_name} rather have back from childhood? (A lost toy; A summer holiday; A pet; An old friend)
+# group 295
+D01102 [finish_the_sentence] The exact moment I realized I was truly an adult was not paying rent, it was ___.
+D01103 [hot_seat] {player_name}, explain why your {sibling_name} should pay you rent.
+# group 296
+D01104 [finish_the_sentence] In {player_name} and {partner_name}'s relationship, "we should really go to sleep early tonight" actually translates to ___
+D01105 [this_or_that] Would your partner rather talk it out tonight or sleep on it? (Talk tonight; Sleep on it)
+# group 297
+D01106 [finish_the_sentence] {player_name}, finish this: One small compliment I keep meaning to give someone in this circle is ___.
+D01107 [finish_the_sentence] The compliment I give when I actually mean "no" is ___
+# group 298
+D01108 [finish_the_sentence] I know {partner_name} is testing my patience when they casually say ___.
+D01109 [truth_or_dare] What travel habit of yours tests your partner's patience most?
+# group 299
+D01110 [five_second_rule] Each couple gets 5 seconds to name 3 dance moves their own partner does that need names.
+D01111 [truth_or_dare] If a parent moved in for a while, what would you need from your partner?
+# group 300
+D01112 [five_second_rule] In 5s, name 3 things people yell right before a rollercoaster drops.
+D01113 [truth_or_dare] Lead everyone in a seated rollercoaster, calling every turn and drop.
+# group 301
+D01114 [friendship_test] {target_name}, guess which school-play role {player_name} would fight for. (The villain; Narrator; Tree with one line; Lighting from the back)
+D01115 [friendship_test] Which role would {player_name} take in a musical? (Lead; Villain; Tree; Backstage)
+# group 302
+D01116 [hot_seat] {player_name}, what is the fastest way someone sitting in this room could accidentally make you blush in under ten words?
+D01117 [rapid_fire] {player_name}, three seconds: what makes you blush fastest?
+# group 303
+D01118 [most_likely_to] Who is most likely to give a lost visitor confident directions to a shop that closed years ago?
+D01119 [truth_or_dare] Which place do you still give directions by, although it closed years ago?
+# group 304
+D01120 [most_likely_to] Who is most likely to copy every statue's pose on a walk through town?
+D01121 [rapid_fire] Three, two, one: everyone copy {target_name}'s thinking pose.
+# group 305
+D01122 [most_likely_to] Who is most likely to set off a museum alarm just by leaning in to read the small sign?
+D01123 [five_second_rule] Name 3 signs someone wants you to lean in.
+# group 306
+D01124 [most_likely_to] Who is most likely to fall asleep sitting upright during a movie they personally begged everyone to watch?
+D01125 [most_likely_to] Who is most likely to fall asleep sitting up and deny it instantly?
+# group 307
+D01126 [never_have_i_ever] Never have I ever replayed an old argument in the shower and declared myself the champion.
+D01127 [most_likely_to] Who is most likely to replay a lost argument in the shower and win?
+# group 308
+D01128 [never_have_i_ever] Never have I ever laughed at a slightly terrible pun just because I liked the person telling it.
+D01129 [most_likely_to] Who is most likely to defend a terrible pun until everyone gives up?
+# group 309
+D01130 [never_have_i_ever] Never have I ever raced two raindrops down a school bus window pretending it was an Olympic finale.
+D01131 [never_have_i_ever] Never have I ever raced a raindrop down a window and cheered for mine.
+# group 310
+D01132 [never_have_i_ever] Never have I ever caught a giggle fit during a minute of silence.
+D01133 [never_have_i_ever] Never have I ever had a giggling fit at a very intimate moment.
+# group 311
+D01134 [never_have_i_ever] Never have I ever cried at an advert and pretended it was an onion.
+D01135 [never_have_i_ever] Never have I ever cried at a television advert.
+# group 312
+D01136 [never_have_i_ever] Never have I ever let out a squeak when a toaster popped.
+D01137 [two_truths_and_a_lie] Things that squeaked, ripped or popped at bad times: two truths, one lie.
+# group 313
+D01138 [never_have_i_ever] Never have I ever acted like I was stretching after waving at nobody.
+D01139 [friendship_test] {player_name} waves at someone who was not waving. What next? (Pretend to stretch; Keep waving; Laugh; Walk away fast)
+# group 314
+D01140 [never_have_i_ever] Never have I ever invented a rival who has no idea that I exist.
+D01141 [most_likely_to] Who is most likely to have a gym rival who has no idea?
+# group 315
+D01142 [never_have_i_ever] Never have I ever competed with a pet for someone's affection and lost.
+D01143 [never_have_i_ever] Never have I ever secretly competed to be someone's favourite person.
+# group 316
+D01144 [never_have_i_ever] Never have I ever invented a magic word that I still secretly use.
+D01145 [most_likely_to] Who is most likely to use their one magic wish on lunch?
+# group 317
+D01146 [never_have_i_ever] Never have I ever played dirty by flirting to distract my opponent.
+D01147 [five_second_rule] Name 3 ways to distract an opponent without touching them.
+# group 318
+D01148 [never_have_i_ever] Never have I ever been jealous of a fictional character my partner adores.
+D01149 [truth_or_dare] Which fictional character are you more like than you wish?
+# group 319
+D01150 [never_have_i_ever] Never have I ever mocked a superstition and then quietly followed it myself.
+D01151 [truth_or_dare] Which couple rule do you mock in others but follow at home?
+# group 320
+D01152 [never_have_i_ever] Never have I ever pulled a muscle during a victory dance.
+D01153 [most_likely_to] Who is most likely to pull a muscle playing a pretend sport on the sofa?
+# group 321
+D01154 [never_have_i_ever] Never have I ever cried real tears over losing a party game.
+D01155 [never_have_i_ever] Never have I ever cried at my own birthday party.
+# group 322
+D01156 [most_likely_to] Who is most likely to turn bright red when flirted with even slightly?
+D01157 [most_likely_to] Who is most likely to turn bright red at the mildest compliment?
+# group 323
+D01158 [most_likely_to] Who is most likely to have a face that says exactly what they mean to hide?
+D01159 [most_likely_to] Who is most likely to know exactly what you did just by looking at your face?
+# group 324
+D01160 [most_likely_to] Who is most likely to form an alliance and betray it in one turn?
+D01161 [friendship_test] {target_name} offers an alliance. Does {player_name} accept? (Yes, loyally; Yes, then betrays; No deal)
+# group 325
+D01162 [most_likely_to] Who is most likely to be walked in on while practising a proposal?
+D01163 [never_have_i_ever] Never have I ever practised a proposal on a mirror, pet or pillow.
+# group 326
+D01164 [most_likely_to] Who is most likely to be blamed first when something goes missing?
+D01165 [truth_or_dare] When your partner tidies, what important thing always goes missing?
+# group 327
+D01166 [most_likely_to] Who is most likely to deserve their reputation as the slowest to get ready?
+D01167 [hot_seat] {player_name}, which friend here gets the award for slowest to get ready?
+# group 328
+D01168 [most_likely_to] Who is most likely to shout the wrong answer first, very proudly?
+D01169 [truth_or_dare] Invent a slogan for your family and shout it proudly.
+# group 329
+D01170 [most_likely_to] Which couple is most likely to have secret signals for cheating at cards?
+D01171 [rapid_fire] Call out who would be first to cheat, snack or cry at cards.
+# group 330
+D01172 [most_likely_to] Which couple is most likely to argue about who snores while both do?
+D01173 [truth_or_dare] Couples, clap once if you agree who snores; argue until you clap.
+# group 331
+D01174 [most_likely_to] Who is most likely to get caught peeking at their own birthday present?
+D01175 [truth_or_dare] Which chore would you give up a birthday present to never do again?
+# group 332
+D01176 [most_likely_to] Who is most likely to make a chair squeak and then recreate it as proof?
+D01177 [wrong_answers_only] Wrong answers only: the thing to do when your chair squeaks suspiciously.
+# group 333
+D01178 [hot_seat] What is the pettiest way you have ever tried to win, {player_name}?
+D01179 [truth_or_dare] {player_name}, confess the pettiest way you have tried to get a compliment.
+# group 334
+D01180 [hot_seat] {player_name}, what game brings out a version of you that frightens people?
+D01181 [finish_the_sentence] The version of me you bring out is ___
+# group 335
+D01182 [hot_seat] {player_name}, what coincidence have you never been able to explain away?
+D01183 [truth_or_dare] Is there something from childhood you have never been able to give away, and why?
+# group 336
+D01184 [hot_seat] {player_name}, what is the longest you have argued with an object?
+D01185 [rapid_fire] Speed: your household's most argued-about object.
+# group 337
+D01186 [hot_seat] {player_name}, whose success made you pretend to be happy the hardest?
+D01187 [hot_seat] {player_name}, whose success made you happy and annoyed at the same time?
+# group 338
+D01188 [hot_seat] {player_name}, which of your "lovable quirks" do you know is just annoying?
+D01189 [hot_seat] {player_name}, what is your partner's most lovable way of being annoying?
+# group 339
+D01190 [hot_seat] {player_name}, what happens to your voice around someone you like?
+D01191 [truth_or_dare] What happens to your voice when you talk to someone you fancy?
+# group 340
+D01192 [five_second_rule] Name 3 ways your body shows you fancy someone.
+D01193 [five_second_rule] Name 3 ways your body says "party over".
+# group 341
+D01194 [five_second_rule] Name 3 objects that have personally wronged you.
+D01195 [hot_seat] {player_name}, which vegetable has personally wronged you?
+# group 342
+D01196 [five_second_rule] Name 3 things a smug winner says.
+D01197 [finish_the_sentence] A fair punishment for a smug winner is one evening of ___
+# group 343
+D01198 [five_second_rule] Name 3 rumours you would happily let spread about yourself.
+D01199 [hot_seat] What childhood rumour did you fully believe and spread proudly?
+# group 344
+D01200 [five_second_rule] Name 3 innocent sentences that sound guilty when whispered.
+D01201 [rapid_fire] Right now: the most innocent thing you have ever felt guilty about.
+# group 345
+D01202 [five_second_rule] Name 3 things {player_name} and {target_name} should settle with a contest.
+D01203 [truth_or_dare] What contest between you two has never been officially settled?
+# group 346
+D01204 [five_second_rule] Name 3 things you believe purely because someone's mum said so.
+D01205 [truth_or_dare] What did you say yes to purely because someone said you would not?
+# group 347
+D01206 [rapid_fire] Immediately point at whoever would fall asleep first tonight.
+D01207 [rapid_fire] Point immediately at whoever would be best friends with a camel.
+# group 348
+D01208 [rapid_fire] {player_name}, give a five-second winner's speech with fake tears.
+D01209 [most_likely_to] Who is most likely to tear up at a wedding speech for a couple they barely know?
+# group 349
+D01210 [rapid_fire] Without delay: what nickname would make you melt?
+D01211 [truth_or_dare] Which nickname from your partner secretly melts you?
+# group 350
+D01212 [would_you_rather] Would you rather get caught flirting with your own partner by parents or by friends? (Parents; Friends)
+D01213 [most_likely_to] Who is most likely to be caught flirting with their own partner across the room?
+# group 351
+D01214 [two_truths_and_a_lie] Objects you have apologised to. Mix two truths with one lie.
+D01215 [truth_or_dare] Which object do you talk to, apologise to or give a name?
+# group 352
+D01216 [two_truths_and_a_lie] Games from childhood that ended badly: two truths, one lie.
+D01217 [two_truths_and_a_lie] Two truths and one lie about your childhood toys and games.
+# group 353
+D01218 [two_truths_and_a_lie] Serious ceremonies you nearly ruined: two truths and one lie.
+D01219 [finish_the_sentence] I nearly ruined a celebration by ___
+# group 354
+D01220 [two_truths_and_a_lie] Disasters that followed the words "trust me": two truths and a lie.
+D01221 [most_likely_to] Who is most likely to say "trust me" right before a small household disaster?
+# group 355
+D01222 [two_truths_and_a_lie] What your classmates would have voted you: two truths, one lie.
+D01223 [would_you_rather] Would you rather your family votes on your haircut, or your classmates vote on your bedroom? (Family picks hair; Classmates pick room)
+# group 356
+D01224 [two_truths_and_a_lie] Bedtime routines you insisted on when little, two truths, one lie.
+D01225 [finish_the_sentence] Before bedtime as a child, I always insisted on ___
+# group 357
+D01226 [never_have_i_ever] Never have I ever built a pillow wall to protect my half of the bed.
+D01227 [never_have_i_ever] Never have I ever built a pillow wall with strict entry rules.
+# group 358
+D01228 [never_have_i_ever] Never have I ever dreamed I got up, got ready, and was still in bed.
+D01229 [rapid_fire] Ready, couples: first pair to agree on a dream car takes the round.
+# group 359
+D01230 [never_have_i_ever] Never have I ever "rested my eyes" through the best part of a film someone begged me to watch.
+D01231 [wrong_answers_only] Wrong answers only: what does Grandma really do while "resting her eyes"?
+# group 360
+D01232 [never_have_i_ever] Never have I ever put cold feet on a warm person on purpose.
+D01233 [this_or_that] What says love more: warming your cold feet, or killing the spider? (Cold feet; Spider duty)
+# group 361
+D01234 [never_have_i_ever] Never have I ever wished my gym buddy would cancel so I did not have to.
+D01235 [would_you_rather] Would you rather have your best friend date your sibling, or your parent become their gym buddy? (Date sibling; Gym buddy)
+# group 362
+D01236 [never_have_i_ever] Never have I ever secretly enjoyed beating a partner at something they "trained" for.
+D01237 [most_likely_to] Who is most likely to train in secret to beat Grandpa at his own game?
+# group 363
+D01238 [never_have_i_ever] Never have I ever left dishes "to soak" until soaking became their permanent home.
+D01239 [truth_or_dare] Who introduced you to something that became a permanent part of you?
+# group 364
+D01240 [never_have_i_ever] Never have I ever eaten dinner straight from the pan to avoid washing a plate.
+D01241 [most_likely_to] Who is most likely to eat standing up over the sink to avoid washing a plate?
+# group 365
+D01242 [never_have_i_ever] Never have I ever been defeated by a fitted sheet and simply given up.
+D01243 [wrong_answers_only] Wrong answers only: how do you fold a fitted sheet?
+# group 366
+D01244 [never_have_i_ever] Never have I ever refused a coat out of pride and then suffered all evening.
+D01245 [most_likely_to] Who is most likely to refuse a coat and then borrow yours?
+# group 367
+D01246 [never_have_i_ever] Never have I ever realised I loved someone while they were doing nothing special.
+D01247 [truth_or_dare] What did your family do every week that you did not realise was special?
+# group 368
+D01248 [most_likely_to] Who is most likely to say "just a cuddle" and mean nothing of the sort?
+D01249 [wrong_answers_only] Wrong answers only: what a partner means when they say nothing is wrong.
+# group 369
+D01250 [most_likely_to] Who is most likely to start dreading Monday on Friday evening?
+D01251 [rapid_fire] Act out your Monday face, then your Friday face, in three seconds.
+# group 370
+D01252 [most_likely_to] Who is most likely to lose the remote and accuse three innocent people?
+D01253 [rapid_fire] Three seconds: accuse someone of moving the remote and give your evidence.
+# group 371
+D01254 [most_likely_to] Who is most likely to balance one more thing on the bin instead of emptying it?
+D01255 [most_likely_to] Who is most likely to need a parade after emptying one bin?
+# group 372
+D01256 [most_likely_to] Who is most likely to spend an hour choosing something to watch and then sleep?
+D01257 [most_likely_to] Who is most likely to spend an hour choosing a character and ten minutes playing?
+# group 373
+D01258 [most_likely_to] Who is most likely to lose their keys while holding them?
+D01259 [most_likely_to] Who is most likely to lose the thing they are currently holding?
+# group 374
+D01260 [most_likely_to] Who is most likely to have seven half-finished drinks around their bed?
+D01261 [most_likely_to] Who is most likely to leave seven half-full water glasses around one room?
+# group 375
+D01262 [most_likely_to] Who is most likely to start a chore and end up reading old school reports?
+D01263 [truth_or_dare] Act out reading a terrible school report and spinning it into great news.
+# group 376
+D01264 [most_likely_to] Who is most likely to need a holiday to recover from doing nothing?
+D01265 [most_likely_to] Which couple is most likely to need a full day to recover from hosting?
+# group 377
+D01266 [hot_seat] {player_name}, how many alarms does it take, and who suffers for it?
+D01267 [truth_or_dare] How many alarms does your partner need, and how many can you bear?
+# group 378
+D01268 [hot_seat] {player_name}, what is the oddest dream you have had about someone here?
+D01269 [truth_or_dare] Sketch your dream home separately, then compare the oddest rooms.
+# group 379
+D01270 [hot_seat] {player_name}, who here takes longest to get ready and still denies it?
+D01271 [most_likely_to] Who is most likely to have needed the training wheels longest, and still deny it?
+# group 380
+D01272 [hot_seat] {player_name}, what is your worst story about oversleeping something important?
+D01273 [truth_or_dare] What is the closest you have come to missing something important by oversleeping?
+# group 381
+D01274 [hot_seat] {player_name}, when did the weather completely destroy your attempt to look good?
+D01275 [most_likely_to] Who is most likely to plan a proposal and have the weather destroy it?
+# group 382
+D01276 [truth_or_dare] When did a nap completely ruin something you were looking forward to?
+D01277 [five_second_rule] Name 3 things that can ruin a good nap.
+# group 383
+D01278 [truth_or_dare] What is the most awkward thing a doctor or dentist has said to you?
+D01279 [five_second_rule] Name 3 things that are awkward to hear from a dentist.
+# group 384
+D01280 [truth_or_dare] What lengths have you gone to just to stay cool at night?
+D01281 [truth_or_dare] What ridiculous lengths have you gone to just to avoid someone?
+# group 385
+D01282 [truth_or_dare] What has your body done loudly in a quiet waiting room or class?
+D01283 [five_second_rule] Name 3 quiet animals, very loudly.
+# group 386
+D01284 [truth_or_dare] Which bed, chair or floor gave you the best sleep of your life?
+D01285 [would_you_rather] Would you rather use a squeaky bed at their parents' or sleep on the floor? (Squeaky bed; Floor)
+# group 387
+D01286 [would_you_rather] Would you rather be banned from the remote or from choosing the takeaway? (Remote; Takeaway)
+D01287 [most_likely_to] Who is most likely to be banned from choosing the group holiday again?
+# group 388
+D01288 [wrong_answers_only] Wrong answers only: how do you get out of helping someone move?
+D01289 [never_have_i_ever] Never have I ever invented plans to avoid helping someone move house.
+# group 389
+D01290 [wrong_answers_only] Wrong answers only: describe {player_name}'s ideal Friday night.
+D01291 [truth_or_dare] Describe your ideal date night as a menu with three tempting courses.
+# group 390
+D01292 [five_second_rule] Name 3 excuses that sound fake when you cancel plans.
+D01293 [truth_or_dare] Which excuse have you completely invented to cancel on a friend?
+# group 391
+D01294 [five_second_rule] Name 3 ways {player_name} ruins a group plan.
+D01295 [five_second_rule] Name 3 ways a birthday surprise gets ruined.
+# group 392
+D01296 [five_second_rule] Name 3 household projects you started and abandoned.
+D01297 [truth_or_dare] If you could restart one abandoned project today, which would you pick?
+# group 393
+D01298 [five_second_rule] Name 3 habits you hide during the first week of living with someone.
+D01299 [hot_seat] {player_name}, who would you swap lives with here for one week, and what first?
+# group 394
+D01300 [five_second_rule] Name 3 ways to pretend you have been up for hours.
+D01301 [five_second_rule] Name 3 ways {player_name} can turn five minutes into an hour.
+# group 395
+D01302 [would_you_rather] Would you rather be caught practising dance moves or rehearsing an argument? (Dance moves; Argument)
+D01303 [would_you_rather] Would you rather be caught practising a flirty smile, or rehearsing a comeback in the mirror? (Flirty smile; Comeback practice)
+# group 396
+D01304 [hot_seat] {player_name}, whose holiday habits would make you book a separate room?
+D01305 [finish_the_sentence] My worst habit on holiday is ___
+# group 397
+D01306 [never_have_i_ever] Never have I ever cheated at a family board game on a rainy afternoon.
+D01307 [truth_or_dare] What did you do on rainy afternoons before there were endless things to watch?
+# group 398
+D01308 [most_likely_to] Who is most likely to hide a puzzle piece so they can place the last one?
+D01309 [most_likely_to] Who is most likely to "help" with a puzzle by taking the last piece?
+# group 399
+D01310 [wrong_answers_only] Wrong answers only: how do you apologise for shrinking a beloved jumper?
+D01311 [truth_or_dare] Who makes a better guilty face after shrinking a jumper, {couple_1_player_2} or {couple_2_player_2}?
+# group 400
+D01312 [truth_or_dare] What was the last thing you broke while trying to be helpful around the house?
+D01313 [most_likely_to] Who is most likely to act so helpful that everyone knows something broke?
+# group 401
+D01314 [truth_or_dare] Where have you confidently led everyone that turned out to be completely wrong?
+D01315 [hot_seat] {player_name}, what have you confidently taught someone that turned out to be wrong?
+# group 402
+D01316 [truth_or_dare] Who have you greeted like an old friend before realising you had never met?
+D01317 [never_have_i_ever] Never have I ever smiled for ages at someone before realising we had never met.
+# group 403
+D01318 [truth_or_dare] What ridiculous thing did you buy on holiday and immediately regret?
+D01319 [truth_or_dare] Which favour did you say yes to and immediately regret?
+# group 404
+D01320 [truth_or_dare] What coincidence has happened to you that nobody ever fully believes?
+D01321 [truth_or_dare] {player_name}, what coincidence had to happen for you two to meet?
+# group 405
+D01322 [truth_or_dare] What is the most confident wave you have given to completely the wrong car?
+D01323 [hot_seat] {player_name}, what's the most confident wrong answer you've ever given?
+# group 406
+D01324 [truth_or_dare] When did you last talk to an animal as if it were your manager?
+D01325 [rapid_fire] No thinking: which animal is secretly the boss of all the others?
+# group 407
+D01326 [truth_or_dare] What is the silliest reason you have argued with someone in a car?
+D01327 [truth_or_dare] What was your silliest reason for crying as a child?
+# group 408
+D01328 [truth_or_dare] What is the most personal thing a taxi driver has got out of you?
+D01329 [most_likely_to] Who is most likely to share an overly personal story because the taxi felt safe?
+# group 409
+D01330 [truth_or_dare] What do you do in the car alone that passengers would pay to watch?
+D01331 [truth_or_dare] Who here is the most annoying car passenger, and what gives them away?
+# group 410
+D01332 [truth_or_dare] What did you find in a hotel room drawer or cupboard that raised questions?
+D01333 [hot_seat] If one locked drawer of yours opened tonight, what would raise questions?
+# group 411
+D01334 [truth_or_dare] Whose idea of a relaxing holiday here sounds like a punishment to you?
+D01335 [truth_or_dare] What did your partner's idea of a relaxing holiday turn out to involve?
+# group 412
+D01336 [truth_or_dare] Walk across the room like a penguin who is late for a meeting.
+D01337 [wrong_answers_only] Wrong answers only: how did the couple across from you really meet?
+# group 413
+D01338 [truth_or_dare] Be a satnav that has clearly given up on the person driving.
+D01339 [truth_or_dare] Be a satnav that has given up caring where anyone goes.
+# group 414
+D01340 [truth_or_dare] Pack an invisible suitcase that will not close and fight it for twenty seconds.
+D01341 [truth_or_dare] All pairs pack an invisible suitcase together while bickering about shoes.
+# group 415
+D01342 [truth_or_dare] Act out spotting someone gorgeous and then walking straight into a glass door.
+D01343 [most_likely_to] Who is most likely to walk into a glass door and then say sorry to it?
+# group 416
+D01344 [truth_or_dare] Deliver a nature documentary on {target_name}'s habits when hungry on a trip.
+D01345 [truth_or_dare] Deliver a nature documentary voice-over on whoever is talking right now.
+# group 417
+D01346 [truth_or_dare] Fold an enormous invisible map while it fights back in the wind.
+D01347 [truth_or_dare] Act out losing a fight with an invisible folding chair.
+# group 418
+D01348 [truth_or_dare] Pick an animal for your neighbour based only on how they are sitting.
+D01349 [truth_or_dare] Give each player a film character nickname based only on how they are sitting.
+# group 419
+D01350 [most_likely_to] Who is most likely to name every duck in the pond and have favourites?
+D01351 [most_likely_to] Who is most likely to trust a sat nav voice straight into a duck pond?
+# group 420
+D01352 [most_likely_to] Who is most likely to lose an argument to a very determined toddler on a plane?
+D01353 [would_you_rather] Would you rather lose a staring contest to your pet, or an argument to a toddler? (Lose to pet; Lose to toddler)
+# group 421
+D01354 [most_likely_to] Who is most likely to move seats just to sit near someone cute?
+D01355 [friendship_test] Guess where {player_name} sits if every seat is free. (Window; Corner; Near the snacks; Near the exit)
+# group 422
+D01356 [most_likely_to] Who is most likely to cheat at I spy and defend it passionately?
+D01357 [most_likely_to] Who is most likely to claim a made-up word and defend it passionately?
+# group 423
+D01358 [most_likely_to] Who is most likely to be asleep before the car leaves the drive, every time?
+D01359 [wrong_answers_only] Wrong answers only: what does a self-driving car do on its day off?
+# group 424
+D01360 [most_likely_to] Who is most likely to whisper encouragement to a car going up a hill?
+D01361 [most_likely_to] Who is most likely to name the car and apologise to it on hills?
+# group 425
+D01362 [most_likely_to] Who is most likely to interview the next table about their entire holiday?
+D01363 [truth_or_dare] Interview {target_name} as though they just rescued the entire group.
+# group 426
+D01364 [finish_the_sentence] {sibling_name} ruins every journey by ___
+D01365 [would_you_rather] Would you rather be the reason the trip was cancelled, or the reason it was unbearable? (Cancelled it; Ruined it)
+# group 427
+D01366 [finish_the_sentence] I still cannot believe my parents let us ___ on holiday.
+D01367 [truth_or_dare] What dance does your partner believe they can do but absolutely cannot?
+# group 428
+D01368 [finish_the_sentence] The animal I would ask for life advice is ___ because ___
+D01369 [wrong_answers_only] Wrong answers only: {player_name} gives life advice. What is it?
+# group 429
+D01370 [finish_the_sentence] If border control asked me to describe this group, I would say ___
+D01371 [five_second_rule] {couple_1_player_1} against {couple_2_player_2}: name 3 things never to say at border control.
+# group 430
+D01372 [finish_the_sentence] The adult who made journeys magical for me used to ___
+D01373 [finish_the_sentence] The adult who made my childhood more magical is ___ because ___
+# group 431
+D01374 [this_or_that] Who is the better housemate, a parrot who gossips or a cat who judges? (Gossiping parrot; Judging cat)
+D01375 [would_you_rather] Would you rather have a dog that gossips or a cat that gives marks out of ten? (Gossiping dog; Judging cat)
+# group 432
+D01376 [this_or_that] More offensive in a shared room: alarm snoozing or rustling at midnight? (Snoozing alarms; Midnight rustling)
+D01377 [this_or_that] {player_name}, is {partner_name} one alarm or five snoozes? (One alarm; Five snoozes)
+# group 433
+D01378 [this_or_that] Would your friends say you bring the calm or the chaos on trips? (Calm; Chaos)
+D01379 [rapid_fire] Finish fast: you are my calm when, you are my chaos when.
+# group 434
+D01380 [this_or_that] Truer love: waiting an hour in the cold or driving across town at midnight? (Waiting in the cold; Midnight drive)
+D01381 [most_likely_to] Who is most likely to drive across town because their partner forgot lunch?
+# group 435
+D01382 [rapid_fire] Speed round: the animal you are when tired, hungry and delighted.
+D01383 [five_second_rule] Name 3 animals you are like when you're hungry.
+# group 436
+D01384 [truth_or_dare] What did you stay in far longer than you should have?
+D01385 [truth_or_dare] What trick did you fall for far longer than you'd like to admit?
+# group 437
+D01386 [truth_or_dare] Where is the cheekiest place you have ever stolen a kiss?
+D01387 [truth_or_dare] What is the most romantic place you two have stolen a quick kiss?
+# group 438
+D01388 [truth_or_dare] What is the oddest job anyone has ever paid you to do?
+D01389 [truth_or_dare] What is the oddest thing you have ever been paid to do at home?
+# group 439
+D01390 [truth_or_dare] What do you hoard that you cannot possibly justify keeping?
+D01391 [five_second_rule] Name 3 warnings elders give that cannot possibly be true.
+# group 440
+D01392 [truth_or_dare] Which small kindness from someone have you never forgotten?
+D01393 [this_or_that] Is a fake laugh a kindness or a small crime? (Kindness; Crime)
+# group 441
+D01394 [truth_or_dare] {player_name}, hold eye contact with {partner_name} for twenty seconds without laughing.
+D01395 [truth_or_dare] Hold eye contact while each says "thank you for" something specific. Hands optional.
+# group 442
+D01396 [truth_or_dare] Strike a statue pose called "payday", then one called "rent day".
+D01397 [truth_or_dare] Strike a statue pose and let the others give the sculpture a title.
+# group 443
+D01398 [truth_or_dare] Tell {target_name} what you would miss most if they moved away.
+D01399 [most_likely_to] Who is most likely to keep the family together after everyone moves away?
+# group 444
+D01400 [truth_or_dare] Promote your self-help book, although your methods clearly failed you.
+D01401 [wrong_answers_only] Wrong answers only: the title of {player_name}'s self-help book.
