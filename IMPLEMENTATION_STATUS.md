@@ -5,11 +5,11 @@ Updated 2026-12-22. English-only party game, 12 games.
 ## Question library (in progress)
 | Category | Staged and model-reviewed | Target |
 |---|---:|---:|
-| Normal | 1,977 | 2,400 |
-| Teenagers | 3,746 | 4,800 |
-| Adults 18+ | 3,512 | 4,800 |
-| Adult couples | 2,403 | 3,000 |
-| Total (1 card has no category yet) | 11,639 | 15,000 |
+| Normal | 1,979 | 2,400 |
+| Teenagers | 4,012 | 4,800 |
+| Adults 18+ | 3,934 | 4,800 |
+| Adult couples | 2,402 | 3,000 |
+| Total (1 card has no category yet) | 12,328 | 15,000 |
 
 - "Reviewed" means an AI reviewer kept the card. **No human playtest has been run.**
 - Excel: `content/exports/after_hours_library_staged.xlsx` (local, not in git).
