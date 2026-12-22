@@ -19,4 +19,4 @@ Cards in progress live in `content/staging`; earlier authored shards in `content
 - Code-level cleanup: unused code, the optional Gemini pipeline, unused dependencies.
 - PostgreSQL and Redis load test, hosting.
 
-Removed plans and reports remain in git history (commit fccb790).
+Removed plans and reports remain in git history (commit c701fb4).
