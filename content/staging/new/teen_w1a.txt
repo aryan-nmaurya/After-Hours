@@ -1,0 +1,1007 @@
+## truth
+funny|1|What is the weakest excuse you have ever given for missing homework?
+awkward|2|When did you last answer confidently in class and get it completely wrong?
+mysterious|2|What do your teachers believe about you that is not true at all?
+funny|1|Which school rule would you delete first, and what chaos would follow?
+deep|1|What subject made you feel clever for the first time?
+funny|1|What are you really doing when it looks like you are taking notes?
+savage|2|Who here would you never pick for a group project, and why?||bf
+nostalgic|1|What do you remember best about your very first classroom?
+awkward|2|How long have you pretended to follow a lesson while totally lost?
+reckless|2|If you could tell your whole school one honest thing, what would it be?
+icebreaker|1|Which lesson would you happily teach for one day?
+funny|1|What is the strangest thing you have done to stay awake in class?
+chaotic|1|What is the weirdest thing living in your school bag right now?
+funny|1|Which school lunch still haunts your memory?
+wholesome|1|What did a teacher once say to you that you still remember?
+funny|2|What is the most dramatic you have been over a tiny bit of homework?
+mysterious|2|What rumour about your school did you honestly believe for a while?
+reckless|2|What have you said to a teacher that surprised even you?
+deep|3|When did you feel completely left out of something at school?
+wholesome|1|What did someone at this table do that made your week better?||bf
+savage|2|{player_name}, who here takes the longest to get to the point of a story?||bf
+deep|2|What do you wish your friends asked you about more often?
+icebreaker|1|{player_name}, what did you first think of {target_name} before you knew them?||acq
+savage|2|{player_name}, which habit of {target_name} would you ban by law?
+mysterious|2|What are you good at that your friends would never guess?
+awkward|2|When did you laugh at a story you had not heard, then get asked about it?
+wholesome|1|Who would you tell first if you had brilliant news, and why them?||bf
+deep|3|Which old friendship do you miss, even though you would never say it first?
+funny|2|What fake excuse have you used to get out of seeing friends?
+savage|3|Who here gives the worst advice with the most confidence?||bf
+chaotic|2|What was the most ridiculous argument your friend group ever had?||bf
+deep|2|What makes you trust someone enough to tell them a real secret?
+icebreaker|1|What would your closest friend say you never stop talking about?
+wholesome|1|What little thing does {target_name} do that you secretly appreciate?||bf
+awkward|3|Which kind thing have you done mostly because someone was watching?
+reckless|3|What honest opinion have you been holding back from this group?||bf
+funny|1|Which inside joke of yours would make no sense to anyone here?
+mysterious|2|What secret did you keep so well that you almost forgot it yourself?
+savage|2|Which friend would forget everything if you stopped reminding them?||bf
+funny|1|What is the pettiest thing you have ever fought about with {sibling_name}?||sib
+wholesome|2|When did {sibling_name} stick up for you, while pretending not to care?||sib
+savage|2|What does {sibling_name} do while thinking nobody in the house notices?||sib
+mysterious|2|What did you blame on {sibling_name} that they still do not know about?||sib
+deep|2|What have you learned from watching {sibling_name} get things wrong first?||sib
+funny|1|Which chore do you do badly on purpose so nobody asks again?
+awkward|2|What has your family caught you doing when you thought you were alone?||fam
+funny|1|What do the adults at home say so often that you want to scream?
+nostalgic|1|What smell instantly makes you think of home?
+chaotic|1|What happens in your house when the internet stops working?||fam
+reckless|2|Which family rule do you break most often without being caught?||fam
+wholesome|1|What family tradition would you keep forever, even as an adult?||fam
+savage|2|Who in your family handles losing a board game the worst?||fam
+funny|1|What is the strangest thing your family argues about at dinner?||fam
+deep|2|What did an adult do for you that you only understood much later?
+mysterious|1|Which hiding place at home do you believe nobody has ever found?
+funny|1|What do you say you are doing when you are just lying on your bed?
+awkward|2|When did you complain about someone who was standing right behind you?
+chaotic|2|What have you broken and tried to fix before anyone saw?
+nostalgic|1|Which show or story could you not fall asleep without?
+funny|2|What tiny lie have you told so often that it feels true?
+mysterious|2|Which present did you pretend to love, and where is it hiding now?
+awkward|2|Which lie fell apart in front of you, and how did you try to save it?
+funny|2|What series have you claimed to watch but never actually seen?
+deep|2|When did you say something kind that was not really true?
+reckless|3|What harmless confession would shock your family the most?||fam
+funny|1|What were you doing the last time "five more minutes" became an hour?
+mysterious|3|What is something about you that only one person knows?
+savage|2|Whose bragging at this table do you believe the least?||bf
+funny|1|What do you do every day that a visitor would find very odd?
+funny|1|What odd little ritual do you need before you can fall asleep?
+chaotic|1|How do you behave in the ten minutes before you have to leave?
+icebreaker|1|Which habit of yours did you only notice because somebody copied it?
+awkward|1|Which word have you been saying wrong for years?
+funny|1|Do you talk more to pets, to objects or to yourself, and about what?
+deep|2|Which habit would you drop tomorrow if it were easy?
+mysterious|1|What do you keep collecting that you cannot really explain?
+funny|2|What huge effort have you made just to avoid a tiny job?
+funny|1|What daydream do you return to when you are meant to be listening?
+deep|1|Where do you picture yourself living when you are twenty-five?
+funny|2|What award speech have you already practised in your head?
+deep|2|What would you try tomorrow if you knew nobody would laugh?
+chaotic|2|If you ran the school for one day, what would you announce first?
+mysterious|1|What secret talent do you suspect you have but have never tested?
+icebreaker|1|What job did you want before you found out what it involved?
+funny|1|Which argument did you win brilliantly, but only later in your head?
+nostalgic|1|What did you believe as a little kid that makes you laugh now?
+nostalgic|1|Which toy did you love until it started falling apart?
+funny|1|What was your biggest childhood meltdown actually about?
+nostalgic|1|What game did you invent with rules only you understood?
+nostalgic|2|Who was your first best friend, and what do you remember about them?
+funny|1|What did little you try to sell to your own family?
+mysterious|1|What were you sure lived under your bed or in your cupboard?
+nostalgic|1|Which song takes you straight back to a long car journey?
+nostalgic|2|What did little you swear never to do that you now do constantly?
+wholesome|1|What is the kindest thing a grown-up did when you were little?
+funny|1|Which food did you refuse as a child and now love?
+nostalgic|1|What was the name of your imaginary friend, pet or kingdom?
+funny|1|What outfit did you once insist on wearing everywhere?
+funny|1|What strange snack mix do you defend with your whole heart?
+savage|2|Whose cooking do you praise but secretly fear?||fam
+funny|1|Which food would you hide so you never had to share it?
+icebreaker|1|What meal could you happily eat three days in a row?
+chaotic|2|What was your worst kitchen disaster, and who cleaned it up?
+nostalgic|1|Which treat did you only get on very special days?
+funny|1|What game turns you into a completely different person?
+deep|2|Which hobby did you quit and sometimes wish you had kept?
+awkward|2|When did you celebrate a win and then learn you had not won?
+savage|2|Who here cheats at games in the most obvious way?||bf
+funny|1|What do you blame first when you lose a game?
+wholesome|1|What are you working on getting better at right now?
+reckless|2|Which popular thing do you find completely overrated?
+awkward|2|What is your most awkward moment from a sports lesson or a match?
+icebreaker|1|What could you talk about for twenty minutes with no preparation?
+funny|1|Which sport would you be worst at, and how badly would it go?
+deep|2|When did you feel proud of yourself although nobody else noticed?
+funny|2|What is the silliest thing you have ever cried about?
+awkward|1|Which compliment left you with no idea what to say?
+deep|3|What worry keeps you awake that you usually laugh off?
+wholesome|1|Who always makes you feel calmer, and how do they do it?
+funny|1|What would your life story be called if you wrote it this week?
+funny|2|Which adult can you imitate best when they are not listening?
+chaotic|2|What was the most chaotic day of your school life so far?
+deep|2|What do people usually get wrong about you when they first meet you?||acq
+icebreaker|1|Which nickname have you had, and how did it start?||acq
+awkward|2|What question do you dread hearing from relatives?||fam
+funny|2|Which trend did you follow hard and now wish to forget?
+mysterious|1|What is the oddest coincidence that has ever happened to you?
+mysterious|1|Which dream have you had more than once?
+deep|3|What are you still a little annoyed at yourself about?
+reckless|2|When did you disagree with everyone out loud and turn out right?
+wholesome|1|What is the best advice someone younger than you has given you?
+funny|1|Which animal are you on a Monday morning, and what is it doing?
+funny|2|What happens when you are home alone with the music up?
+awkward|2|Whose name did you forget while they clearly remembered yours?||acq
+savage|2|Who at this table would crack first if asked about your secret?||bf
+chaotic|2|Which plan with friends went wrong in the funniest way?||bf
+mysterious|1|What in your room has a story nobody here has heard?
+deep|2|What change in yourself are you glad about since last year?
+funny|2|What does your most convincing "I feel ill" performance involve?
+funny|1|Which tiny problem makes you far angrier than it should?
+awkward|2|What went wrong the last time you presented in front of the class?
+wholesome|1|What do you think {target_name} will be brilliant at one day?||bf
+savage|2|{player_name}, what is {target_name} far too competitive about?||bf
+funny|2|What have you rehearsed saying in front of a mirror?
+deep|2|Which person from your past would you like to thank properly?
+icebreaker|1|What is the very first thing you do when you get home?
+chaotic|2|When did you get the giggles at the worst possible time?
+nostalgic|1|Which childhood place would you visit again if you could?
+funny|1|What would a pet say about your daily life if it could talk?
+funny|2|What skill did you brag about and then have to prove?
+awkward|2|What did you say that made a whole room go quiet?
+mysterious|2|What private rule have you made for yourself that nobody knows about?
+deep|3|When do you act confident while feeling the complete opposite?
+funny|1|Which made-up world did you expect to get into one day?
+reckless|2|Which opinion that adults love would you argue against in a debate?
+wholesome|1|What small thing lately made you unexpectedly happy?
+savage|1|Which of your own old opinions now makes you cringe?
+funny|1|What is the worst present you have ever given someone?
+chaotic|2|What did you leave until the night before that needed weeks?
+mysterious|2|What is the strangest thing you have found in your own home?
+deep|1|What does a really good day look like for you, start to finish?
+funny|1|Which noise does someone at home make that drives you up the wall?||fam
+wholesome|2|Which quality of a parent or carer would you like to have?||fam
+reckless|2|What have you always wanted to ask a teacher but never dared?
+funny|1|How long does your bedroom stay tidy before it gives up?
+nostalgic|2|What did your family do at weekends that you miss now?||fam
+savage|3|Which friend talks a big game but panics first?||bf
+funny|2|What is your trick for looking busy when someone needs help?
+deep|2|Which fictional character feels most like you, and why?
+awkward|2|When were you caught staring into space right at someone?
+mysterious|3|What did you find out by accident that you were not meant to know?
+funny|1|What is the worst way somebody has woken you up?
+chaotic|1|What did you lose and then find somewhere completely absurd?
+wholesome|1|What would you make for a friend who had a terrible day?
+icebreaker|1|What would a detective work out about you from your bedroom floor?
+funny|1|What do you do when you stop listening halfway through instructions?
+deep|2|What have you changed your mind about because of a friend?
+savage|2|Which teacher habit can you copy perfectly?
+funny|2|What did you last pretend to be an expert on?
+awkward|3|What did you do the last time two friends argued in front of you?
+nostalgic|1|What was your proudest achievement at the age of seven?
+mysterious|1|Which superstition do you follow while claiming not to believe it?
+deep|3|When did you last say sorry and truly mean it?
+funny|1|Which household object have you had a serious argument with?
+reckless|3|When did you refuse to join in although everyone else was?
+wholesome|2|What do you like about yourself that took a while to notice?
+funny|1|Which of {sibling_name}'s excuses can you see through instantly?||sib
+chaotic|2|What is the most chaotic thing your friends have ever talked you into?||bf
+savage|2|Which story has someone here told far more than twice?||bf
+funny|1|What are you weirdly, unreasonably fast at?
+awkward|1|Which goodbye of yours went on painfully long?
+deep|2|What do you think adults forget about being your age?
+icebreaker|1|What is the best thing you have discovered this month?
+mysterious|1|Which family legend are you not sure is actually true?||fam
+funny|2|What have you done purely to avoid reading aloud?
+wholesome|1|Whose laugh here is easiest to set off, and how do you do it?||bf
+nostalgic|1|What baby word or phrase does your family still tease you with?||fam
+funny|1|What did you think a grown-up word meant for years?
+deep|2|What helps you feel better when you do not want to talk?
+savage|3|What pointless thing have you seen {target_name} put real effort into?||bf
+funny|1|Which chore would you give up a birthday present to never do again?
+awkward|3|What did you say about someone that somehow got back to them?
+chaotic|1|What started the last great battle over the remote at home?||fam
+mysterious|2|What did you once do that you still cannot explain?
+wholesome|2|Who believed you could do something before you believed it yourself?
+funny|1|What talent would you fake if the talent show was tomorrow?
+reckless|2|What did you last volunteer for with no idea how to do it?
+nostalgic|1|Which school trip do you still talk about?
+funny|1|What would be the first law if your bedroom became a country?
+deep|3|What pressure do you feel that grown-ups do not seem to notice?
+awkward|2|Which rule at a friend's house confused you the most?
+icebreaker|1|What is the most unusual thing you have ever won?
+savage|2|Which of your habits would annoy you if somebody else did it?
+funny|2|What cool nickname did you try to give yourself that never stuck?
+chaotic|1|What did you do the last time you slept through your alarm?
+mysterious|1|What would you lock in a box for yourself to open in ten years?
+wholesome|1|What tradition do you and your friends have without ever planning it?||bf
+funny|2|What was your most suspicious "I have no idea how that happened" moment?
+deep|2|What did failing at something end up teaching you?
+nostalgic|1|Which cartoon theme tune can you still sing word for word?
+awkward|1|When did you reply to a name that was meant for someone else?
+funny|1|What item would be the star of a museum about your family?||fam
+savage|2|{player_name}, who here is always late, and what is their usual excuse?||bf
+chaotic|2|What mess did you make while trying to surprise someone?
+mysterious|3|Which choice of yours would make no sense without the full story?
+deep|2|What would you like classmates to remember about you?
+funny|2|What fact did you invent that somebody completely believed?
+wholesome|1|What is the nicest thing you have overheard someone say about you?
+awkward|2|What did you agree to only because you were too shy to say no?
+funny|1|How many snoozes does it take before you accept the day has started?
+awkward|2|What happened the last time you tried to look cool and it backfired?
+savage|2|Which hobby of yours would your family pay you to stop?||fam
+icebreaker|1|What word would your classmates use for you, and is it fair?||acq
+nostalgic|1|What did you love doing on rainy days when you were little?
+deep|2|What do you wish you worried about less?
+funny|2|What is your survival plan when a teacher starts picking people at random?
+mysterious|2|What do you imagine your friends say when you leave the room?||bf
+chaotic|1|What has a pet ruined at the worst possible moment?
+wholesome|2|What is secretly impressive about {sibling_name}?||sib
+funny|1|Which rule have you invented mid-game so you could keep winning?
+awkward|1|What do you do when you cannot remember if you already said hello?
+deep|3|What did you nearly quit but stick with anyway?
+savage|3|Who here would you never let organise your birthday, and why?||bf
+funny|1|What have you hidden so well that you could not find it again?
+nostalgic|1|Which primary school rule did you take far too seriously?
+icebreaker|1|What small thing are you looking forward to?
+reckless|2|What is the boldest thing you have done to get the best seat?
+funny|1|What sound effect should play every time you walk into class?
+wholesome|2|What did someone teach you that you now teach other people?
+reckless|2|What is the most honest answer you have ever given to "what do you think?"
+
+## dare
+funny|1|Take the class register as your strictest teacher, using everyone here.
+funny|1|Call the group down to dinner exactly like an adult from your home.||fam
+savage|2|Do your best impression of {target_name} laughing.||bf
+funny|1|Commentate on the next person's sip of water like a cup final.
+funny|1|Announce like a serious newsreader that homework has been cancelled forever.
+funny|2|Narrate what {player_name} is doing like a wildlife documentary.
+icebreaker|1|Introduce everyone here like the host of a loud game show.
+funny|1|Give a weather forecast for the mood of each person at the table.
+chaotic|2|Perform a dramatic film trailer about your morning.
+funny|2|Deliver an evil villain speech about who has to wash up.
+funny|1|Act out your morning routine as a low-battery robot.
+funny|2|Explain your favourite game as a very confused great-grandparent.
+chaotic|2|Be a toddler negotiating for a later bedtime with the person on your left.
+funny|1|Act like a dog that has just heard the word "walk".
+savage|2|Be a bored cat and judge each person with one look.
+funny|1|Order your lunch as an opera singer.
+chaotic|2|Give a football manager's furious interview about a lost board game.
+funny|2|Sing "Happy Birthday" as the saddest song ever written.
+chaotic|2|Sing the alphabet like the lead singer of a heavy metal band.
+funny|1|Invent a catchy advert jingle for the nearest spoon.
+reckless|3|Rap four lines about your school day.
+icebreaker|1|Hum a theme tune until somebody guesses it.
+reckless|2|Sing your next sentence as if you are in a musical.
+funny|1|Brush your teeth in dramatic slow motion, using only imagination.
+funny|1|Mime opening the most stubborn jar in history.
+chaotic|2|Act out the last five minutes of Friday's final lesson.
+competitive|1|Mime a sport and see who can guess it first.
+funny|2|Say "red lorry, yellow lorry" five times as fast as you can.
+chaotic|2|Speak only in questions until your next turn.
+chaotic|2|Make everything you say rhyme until someone else takes a turn.
+icebreaker|2|Tell a tiny story where each word starts with the next letter, A to H.
+competitive|2|Spell your full first name backwards without stopping.
+competitive|1|Recite the months of the year backwards in fifteen seconds.
+wholesome|1|Give every person at the table a one-word compliment.
+wholesome|2|Thank {target_name} as if you are accepting a huge award.
+wholesome|2|Make up a two-line poem praising the person on your right.
+wholesome|2|Tell {sibling_name} one thing you honestly admire about them.||sib
+funny|2|Sell the nearest object to the group like it costs a fortune.
+funny|2|Interview a salt pot or cup about its hard life.
+chaotic|2|Invent three wild new uses for something on the table.
+funny|2|Give a tearful farewell speech for a pen that has run out.
+funny|1|Introduce a random object to everyone as your new best friend.
+mysterious|1|Close your eyes and name the colour of everyone's top.
+competitive|1|Balance a book on your head while naming five animals.
+competitive|1|Start a clapping rhythm and get everyone to copy it.
+competitive|1|Challenge {target_name} to rock paper scissors and give a winner's or loser's speech.
+competitive|1|Have a staring contest with {target_name}.
+funny|1|Keep a completely straight face while {target_name} tries to make you laugh.
+nostalgic|1|Perform an action song or clapping game you knew as a little kid.
+nostalgic|1|Act out yourself at five years old being told it is bedtime.
+chaotic|2|Do a sports replay, in slow motion, of the last funny thing that happened.
+funny|1|Say "I did not eat it" in three very guilty voices.
+awkward|2|Act out realising halfway through a chat that you have the wrong person.
+awkward|2|Show your face when a teacher picks you and you were not listening.
+reckless|3|Give a thirty-second motivational speech to someone who cannot find a lid.
+funny|2|Debate with yourself, using two voices, whether to get out of bed.
+savage|3|Roast your own handwriting as cruelly as you like.
+savage|2|Give {sibling_name} a fake report card for behaviour at home.||sib
+savage|2|Impersonate how {target_name} acts when they lose a game.||bf
+funny|1|Laugh like a cartoon villain, then like a polite librarian.
+chaotic|2|Sneeze in the style of three different personalities.
+funny|1|Say "good morning" as a pirate, a robot and a sleepy teenager.
+mysterious|2|Read the next card like it is an ancient curse.
+funny|2|Whisper a boring shopping list as if it is a thrilling secret.
+chaotic|2|Shout-whisper a warning about a runaway sandwich.
+icebreaker|1|Invent a secret no-touch greeting with the person beside you.
+icebreaker|1|Guess the favourite school subject of the person opposite, with reasons.||acq
+icebreaker|2|Act out your favourite hobby without saying a single word.||acq
+funny|1|Make up a new word and use it in three sentences.
+funny|2|Explain what a chair is to an alien who has never sat down.
+chaotic|2|Teach the group an invented dance move using only your arms.
+reckless|3|Do a catwalk-style entrance back to your own seat.
+reckless|2|Take a long, proud bow while the others stay completely silent.
+funny|2|Act like a museum guide showing off the items on this table.
+funny|1|Be a shop assistant who is far too excited about selling one button.
+chaotic|2|Be a customer service helper dealing with a complaint about Monday.
+mysterious|2|Tell {player_name}'s fortune using an empty cup as a crystal ball.
+funny|2|Make up a bedtime story starring everyone here, in four sentences.
+nostalgic|2|Retell a famous fairy tale in under twenty seconds.
+competitive|2|Name seven things found in a classroom before someone counts to ten.
+competitive|2|Count to twenty, clapping instead of saying every third number.
+chaotic|2|Pat your head and rub your tummy while naming your classes.
+competitive|1|Touch your nose and opposite ear, then swap hands five times fast.
+funny|2|Say the alphabet in the voice of someone falling asleep halfway.
+awkward|2|Try a high five with {target_name} that keeps awkwardly missing.
+awkward|2|Start a conversation about the weather and keep it painfully polite.||acq
+funny|1|Draw a horse in the air and let the group judge the legs.
+competitive|1|Draw an animal in the air until someone names it correctly.
+savage|2|Describe {target_name} as a type of weather and defend it.||bf
+wholesome|1|Name an animal that matches each person, and make it a compliment.
+wholesome|2|Tell the group about something {target_name} did that was really kind.||bf
+funny|1|Hold a serious face while saying "bubbly jelly wobble" three times.
+chaotic|2|Act out a fight with an invisible wasp that has a personal grudge.
+funny|2|Pretend your chair is a rocket and talk the group through take-off.
+funny|2|Give the safety instructions for this table like a flight attendant.
+chaotic|2|Report live from the middle of a pretend pillow battle.
+savage|2|Review this game so far as a very harsh critic.
+funny|1|Show how you walk when you think you hear your name from another room.
+funny|2|Act out trying to stay silent while finding something very funny.
+awkward|2|Show how you behave when a relative says you have "grown so much".||fam
+funny|2|Copy the way an adult you know answers when they are too busy to listen.
+chaotic|2|Act as three members of your family all looking for the remote.||fam
+nostalgic|1|Sing the song that got stuck in your head as a child.
+nostalgic|2|Show the group the victory dance little you would have done.
+reckless|3|Make up a chant for this group and lead everyone in it.
+wholesome|1|Invent a team name and motto for the whole table.||team
+competitive|1|With your partner for this round, clap out a pattern from memory.||team
+competitive|2|Both teams pick an actor to mime "bad haircut day"; loudest cheer wins.||team
+competitive|2|Each team builds the tallest tower from table items in thirty seconds.||team
+funny|2|Teams invent an animal noise password, and you must perform yours.||team
+funny|2|Speak like a royal and grant each person a silly title.
+funny|1|Say "but why?" to everything for the next three things you hear.
+chaotic|2|Talk without closing your mouth until someone guesses your sentence.
+chaotic|1|Narrate your own actions in the third person until your next turn.
+funny|1|Use a fancy accent every time you say someone's name this round.
+reckless|2|Ask the person opposite for an autograph like their biggest fan.
+awkward|3|Compliment a spoon so sincerely that someone looks away.
+funny|2|Propose a peace treaty between two objects on the table.
+funny|1|Act out a plant that has not been watered for a week.
+chaotic|2|Be popcorn slowly popping, then finish with a big finale.
+funny|1|Show your impression of a penguin going to school.
+funny|2|Chew imaginary toffee while trying to give important advice.
+mysterious|2|Speak like a detective and accuse someone of moving the sofa cushions.
+mysterious|2|Without speaking, make {target_name} guess which object you are thinking of.
+mysterious|1|Send a wink, nod or eyebrow code around the table and see if it survives.
+competitive|1|Hold your most heroic statue pose while others count to twenty.
+chaotic|3|Do a dramatic soap opera reaction to the next thing anyone says.
+funny|2|Act out a text-adventure game, asking the group what you should do next.
+funny|2|Give a cooking show demonstration of making plain toast.
+savage|3|Rate everyone's poker face out of ten, with one reason each.||bf
+savage|2|Predict what {target_name} will be doing at thirty, roast style.||bf
+wholesome|2|Predict a brilliant future headline about the person on your left.
+wholesome|1|Say one thing you learned from someone at this table.||bf
+deep|2|Give a sixty-second speech about something you wish more people cared about.
+deep|2|Tell the group one goal for this year and accept a round of applause.
+deep|2|Say something you found hard last year and how you got through it.
+funny|1|Reenact your reaction to the school bell on the last day of term.
+nostalgic|1|Demonstrate how you used to "read" before you could actually read.
+funny|2|Pretend to be a substitute teacher who keeps getting every name wrong.
+chaotic|2|Start a class debate as a teacher who has completely lost control.
+funny|1|Act out carrying a tray of drinks across a floor full of toys.
+funny|2|Perform an interview with yourself after winning at doing nothing.
+awkward|2|Politely explain to an imaginary neighbour why their noisy parrot must leave.
+awkward|2|Show your best "I already knew that" face and explain it.
+funny|2|Invent a holiday, then tell everyone how it is celebrated.
+funny|2|Pitch an app that solves one very tiny household problem.
+chaotic|3|Pitch the worst business idea you can as if it is genius.
+reckless|3|Deliver a passionate defence of homework, even if you disagree.
+reckless|3|Stand and announce your least popular food opinion like a president.
+savage|2|Give the person on your right a fake award for their funniest habit.||bf
+funny|2|Act like a waiter and describe an empty plate as a fine meal.
+funny|1|Make the sound of your house on a busy school morning.
+competitive|2|Make five different animal noises and have others name them all.
+competitive|1|Say a word; take turns rhyming with {target_name} until one of you stalls.
+competitive|2|Answer three quick sums from the group without saying "um".
+funny|2|Freeze like a paused film every time someone says your name.
+chaotic|2|Do everything in reverse as you pick up and put down a cup.
+chaotic|2|Act out being caught in a tiny, very personal windstorm.
+funny|1|Give a tour of your imaginary dream bedroom with hand gestures.
+mysterious|2|Invent a spooky legend about your school in three sentences.
+mysterious|1|Guess what is in {target_name}'s pocket or bag without looking.
+funny|2|Say goodbye to the group as if leaving for a year, then sit back down.
+awkward|2|Try to end a pretend conversation that the other person keeps restarting.
+funny|1|Impersonate a computer game character who only has three lines.
+chaotic|2|Act out losing a video game with just one life left.
+funny|2|Commentate on your own attempt to stack three small objects.
+wholesome|1|Lead a round of applause for someone and explain why they earned it.
+wholesome|2|Give {sibling_name} a pep talk like a coach before a big match.||sib
+funny|2|Copy {sibling_name} asking the adults for something they want.||sib
+savage|2|Show how {sibling_name} pretends not to hear their name.||sib
+funny|2|Swap voices with {target_name} and have a ten-second chat.||bf
+chaotic|3|Lip-sync dramatically while {target_name} sings any song.
+competitive|2|Mirror every move {target_name} makes for twenty seconds.
+funny|1|Act out your favourite meal arriving, with no words.
+funny|1|Pretend you have just discovered what a sock is.
+funny|2|Talk about your lunch as if it were a tragic love of art.
+chaotic|2|Be an over-excited tour guide for the walk to your kitchen.
+reckless|2|Declare yourself ruler of the table and make one silly law.
+reckless|3|Give an honest, kind speech about why you should win this game.
+savage|3|Give your own dance skills a brutal review, with a demonstration.
+funny|2|Perform a puppet show using your two hands arguing over a chore.
+icebreaker|1|Say your name with an action, and have everyone repeat both.||acq
+icebreaker|1|Guess three things the person next to you enjoys, and get marked.||acq
+nostalgic|2|Describe your childhood favourite toy as if it were a legend.
+nostalgic|1|Act out learning to ride a bike, wobbles and all.
+funny|1|Look through pretend binoculars and report what each person is "up to".
+chaotic|2|React to an imaginary exam result in five different ways.
+funny|2|Act like your pencil case has just come alive.
+awkward|3|Hold eye contact with {target_name} while listing vegetables very seriously.
+deep|2|Describe the person you hope to be in five years, as if introducing them.
+wholesome|1|Make up a short song about why this group is good company.||bf
+funny|1|Say "I am very calm" while getting steadily less calm.
+funny|2|Answer the next question as your future self aged ninety.
+chaotic|2|Act out a whole school day in fifteen seconds.
+competitive|2|Name a country for each letter of your first name.
+competitive|1|Keep an imaginary balloon in the air with {target_name} without laughing.
+funny|1|Give a very serious lecture on the correct way to hold a biscuit.
+mysterious|2|Reveal a made-up secret identity and explain your cover story.
+mysterious|2|Gaze at {target_name} like a fortune teller and predict their next school disaster.
+funny|2|Act out being a teacher who has just found chewing gum on the chair.
+savage|2|Give the group a school-style report card, one comment per person.||bf
+funny|2|Apologise dramatically to a cushion for sitting on it.
+funny|1|Communicate only with sound effects until someone understands what you want.
+chaotic|3|Stage a hostage-style negotiation over the last imaginary biscuit.
+funny|2|Say a tongue twister while pretending to be a confident radio host.
+reckless|2|Give an impromptu toast to the person who talks the most.||bf
+wholesome|2|Act out your favourite memory with someone here and let them guess.||fam
+funny|2|Play an adult discovering the mess you usually leave behind.||fam
+competitive|2|Beat {target_name} at naming colours while you both count on your fingers.
+funny|1|Yawn so convincingly that someone else catches it.
+funny|2|Invent a superhero whose power is extremely minor, and demonstrate.
+chaotic|2|Pretend the table is a ship in a storm and give your crew orders.
+awkward|2|Act out realising your chair is too low and pretending everything is normal.
+nostalgic|2|Recreate a sentence you said constantly when you were little.
+funny|2|Act as a referee and give someone a card for a silly offence.
+savage|2|Give a sports pundit's harsh analysis of how {player_name} sits.
+deep|2|Name something you are grateful for without using the words friend or family.
+funny|2|Teach the group one word in a language you have just invented.
+funny|1|Act out a slow, painful decision between two exactly equal pencils.
+funny|2|Deliver the school morning notices as if each one is shocking gossip.
+chaotic|2|Act like your chair is slowly swallowing you while you keep chatting.
+funny|1|Pretend to be a queue of one person getting more and more impatient.
+funny|2|Give a museum audio guide about the person opposite's water glass or cup.
+competitive|2|Name four board or card games before {target_name} counts to eight.
+competitive|1|Clap once exactly when you think ten seconds have passed, eyes shut.
+competitive|2|Hop your fingers across the table without touching anything on it.
+chaotic|2|Talk like your mouth is running at double speed about your weekend.
+funny|2|Move and speak in slow motion until it is your turn again.
+awkward|2|Practise refusing a third helping from an imaginary, very keen host.
+awkward|3|Give a heartfelt speech to someone who has already "left the room".
+reckless|2|Interrupt yourself with a triumphant trumpet noise three times while speaking.
+reckless|3|Recite a nursery rhyme as a deeply serious poem, standing up.
+nostalgic|1|Explain the rules of a playground game you loved, very passionately.
+nostalgic|2|Act out the way you used to wake everyone up on special mornings.
+wholesome|1|Give {target_name} a made-up medal and say what it honours.||bf
+wholesome|2|Describe {sibling_name} as the hero of an adventure story.||sib
+funny|1|Count to ten as if each number is more surprising than the last.
+funny|2|Pretend to be a lift announcing floors full of very odd departments.
+chaotic|2|Act as a referee, a coach and an angry fan in one argument.
+savage|2|Do a slow, sarcastic clap for yourself and explain what you failed at today.
+savage|3|Guess which excuse {target_name} will use next, and act it out.||bf
+mysterious|2|Stare into the distance and deliver a warning about next Tuesday.
+mysterious|1|Make up the secret history of an ordinary thing in front of you.
+icebreaker|1|Show your signature pose and teach it to the person next to you.||acq
+icebreaker|2|Introduce the person beside you using three facts you must quickly ask for.||acq
+deep|2|Give your younger self one piece of advice out loud.
+deep|2|Name one thing about the person opposite that you wish you had too.
+funny|1|Pretend your hand has a mind of its own and apologise for it.
+chaotic|2|Act out discovering one minute before school that today is a trip day.
+funny|2|Sing the rules of this game in any tune you like.
+
+## nhie
+funny|1|Never have I ever confidently explained a film ending that I completely made up.
+awkward|2|Never have I ever smiled for ages at someone before realising we had never met.
+awkward|1|Never have I ever pushed a door that clearly said pull, with people watching.
+funny|1|Never have I ever acted out both sides of a chat between two pets.
+awkward|2|Never have I ever said "you too" when it made no sense at all.
+funny|1|Never have I ever pretended to be asleep to avoid doing something.
+funny|1|Never have I ever hidden vegetables in a napkin at dinner.
+funny|1|Never have I ever blamed a missing snack on someone else at home.||fam
+reckless|2|Never have I ever answered a register for someone who was not there.
+awkward|2|Never have I ever laughed so much in a silent lesson that I got sent out.
+funny|1|Never have I ever copied homework so fast that I copied the name too.
+funny|2|Never have I ever read only the first page and discussed the whole book.
+awkward|2|Never have I ever walked confidently into the wrong classroom and sat down.
+funny|1|Never have I ever asked to use the toilet just to escape a lesson.
+reckless|2|Never have I ever corrected a teacher and felt very proud about it.
+funny|1|Never have I ever handed in work with a doodle I forgot to rub out.
+funny|1|Never have I ever made my handwriting huge to fill up a page.
+awkward|1|Never have I ever forgotten my own sports kit and worn something ridiculous instead.
+funny|2|Never have I ever faked a limp to get out of running.
+icebreaker|1|Never have I ever been the only person to put my hand up.
+icebreaker|1|Never have I ever joined a club just because the snacks sounded good.
+icebreaker|1|Never have I ever been the new person who got completely lost on day one.||acq
+icebreaker|1|Never have I ever had a teacher call me by my sibling's name.||sib
+awkward|2|Never have I ever stayed quiet while being called the wrong name for weeks.||acq
+icebreaker|1|Never have I ever won a prize I did not expect to win.
+nostalgic|1|Never have I ever believed my toys came alive when I left the room.
+nostalgic|1|Never have I ever packed a bag to run away and got as far as the door.
+nostalgic|1|Never have I ever built a den out of sofa cushions and refused to leave.
+nostalgic|1|Never have I ever tried to dig to the other side of the world.
+nostalgic|1|Never have I ever cut a doll's or toy's hair expecting it to grow back.
+nostalgic|2|Never have I ever been convinced that my cupboard led somewhere magical.
+nostalgic|1|Never have I ever made a "potion" out of bathroom products.
+nostalgic|1|Never have I ever cried because a balloon floated away.
+nostalgic|1|Never have I ever held a pretend school and been a very bossy teacher.
+nostalgic|2|Never have I ever got lost in a shop and followed the wrong adult.
+nostalgic|1|Never have I ever believed swallowing a seed would grow a tree inside me.
+nostalgic|1|Never have I ever written a secret code so clever that I forgot it.
+nostalgic|1|Never have I ever run up the stairs to escape something after switching lights off.
+funny|1|Never have I ever held a whole concert in the shower, with encores.
+funny|1|Never have I ever given a fake interview to nobody while brushing my teeth.
+funny|1|Never have I ever narrated my own life as if it were a documentary.
+mysterious|2|Never have I ever imagined a whole different life for myself during one lesson.
+mysterious|2|Never have I ever known what someone was going to say just before they said it.
+mysterious|2|Never have I ever been certain that something in my room had moved by itself.
+mysterious|2|Never have I ever kept a notebook that nobody is allowed to open.
+mysterious|2|Never have I ever found money in a place I am sure I never left it.
+mysterious|2|Never have I ever solved a family mystery and kept the answer to myself.||fam
+mysterious|3|Never have I ever kept a secret so big that it was hard to act normal.
+mysterious|2|Never have I ever listened from the stairs to adults talking about me.||fam
+mysterious|2|Never have I ever had a dream and then felt annoyed at someone all day.
+deep|2|Never have I ever smiled and said I was fine when I really was not.
+deep|2|Never have I ever stood up for someone when it would have been easier not to.
+deep|2|Never have I ever stayed quiet and wished afterwards that I had spoken up.
+deep|3|Never have I ever felt lonely while sitting in a room full of people.
+deep|2|Never have I ever cried at a film and pretended something was in my eye.
+deep|2|Never have I ever pretended not to care about a result that I badly wanted.
+deep|2|Never have I ever changed my opinion just because everyone else had a different one.
+deep|3|Never have I ever missed a friend and been too proud to tell them.||bf
+deep|2|Never have I ever felt secretly jealous when a friend did really well.||bf
+deep|1|Never have I ever been proud of a sibling and never told them.||sib
+deep|2|Never have I ever apologised just to end an argument, without meaning it.
+savage|2|Never have I ever let a little brother or sister "play" with an unplugged controller.||sib
+savage|2|Never have I ever taken the comfiest seat the second someone stood up.||fam
+savage|2|Never have I ever won an argument with a sibling by being far louder.||sib
+savage|2|Never have I ever pretended not to hear someone calling me from downstairs.||fam
+savage|2|Never have I ever rolled my eyes so hard that somebody noticed.
+savage|2|Never have I ever peeked at someone else's cards and used what I saw.
+savage|2|Never have I ever let someone tell a whole story I had already heard.
+savage|2|Never have I ever celebrated a friend losing a little too loudly.||bf
+savage|3|Never have I ever told someone their terrible idea was great and watched what happened.
+savage|2|Never have I ever laughed at a friend falling over before asking if they were okay.||bf
+savage|2|Never have I ever pretended to be busy to dodge someone's boring story.
+reckless|2|Never have I ever started singing in a quiet room just to see what happens.
+reckless|2|Never have I ever volunteered to go first when everyone else was hiding.
+reckless|2|Never have I ever argued with a referee or umpire.
+reckless|3|Never have I ever told an adult that their joke was not funny.
+reckless|3|Never have I ever made up an answer and defended it to the very end.
+reckless|2|Never have I ever asked for seconds at someone else's house without being offered.
+reckless|2|Never have I ever done a silly voice while someone important was listening.
+reckless|2|Never have I ever accepted a challenge I knew I would completely fail at.
+funny|1|Never have I ever laughed at my own joke before I could finish it.
+funny|1|Never have I ever tripped over absolutely nothing and then blamed the floor.
+funny|2|Never have I ever had a full conversation without knowing what it was about.
+funny|1|Never have I ever searched for something that was already in my hand.
+funny|1|Never have I ever put the cereal box in the fridge by mistake.
+funny|1|Never have I ever worn a piece of clothing inside out all day.
+funny|1|Never have I ever gone to school on a day when there was no school.
+funny|1|Never have I ever fallen asleep sitting up at the dinner table.||fam
+funny|1|Never have I ever said something to my reflection and then felt judged.
+funny|1|Never have I ever danced wildly and then found someone watching in the doorway.
+funny|2|Never have I ever kept a straight face while having no idea where to go.
+funny|1|Never have I ever shouted at a board game piece for betraying me.
+funny|1|Never have I ever celebrated a goal or point before it actually counted.
+funny|1|Never have I ever scored for the other team by mistake.
+funny|2|Never have I ever claimed my controller was broken because I was losing.
+funny|1|Never have I ever restarted a game quickly so the loss would not count.
+funny|1|Never have I ever practised a trick for hours and failed in front of people.
+funny|1|Never have I ever stayed up far too late to finish "just one more" level.
+funny|1|Never have I ever cheered for the wrong team because I was not paying attention.
+funny|2|Never have I ever pretended to understand the rules of a sport.
+funny|2|Never have I ever been beaten at a game by someone half my age.
+icebreaker|1|Never have I ever met someone who has exactly the same birthday as me.
+icebreaker|1|Never have I ever performed on a stage in front of a big crowd.
+icebreaker|1|Never have I ever cooked a whole meal for my family by myself.||fam
+icebreaker|1|Never have I ever learned to say something in a language just to show off.
+icebreaker|1|Never have I ever grown something from a seed and kept it alive.
+icebreaker|1|Never have I ever taught an adult how to do something they were sure about.
+icebreaker|1|Never have I ever had a pet that only liked one person in the house.
+icebreaker|1|Never have I ever read a whole book in a single day.
+icebreaker|1|Never have I ever invented a recipe that somebody asked for again.
+awkward|2|Never have I ever held a door for someone who was much too far away.
+awkward|2|Never have I ever clapped at the wrong moment and clapped alone.
+awkward|2|Never have I ever answered a question that was meant for the person behind me.
+awkward|2|Never have I ever gone for a high five and been completely ignored.
+awkward|2|Never have I ever forgotten a name in the middle of introducing two people.||acq
+awkward|2|Never have I ever nodded along to a question I did not hear.
+awkward|2|Never have I ever talked loudly after the whole room suddenly went quiet.
+awkward|2|Never have I ever sung "Happy Birthday" and mumbled the person's name.
+awkward|2|Never have I ever given a present back to the person who first gave it to me.
+awkward|2|Never have I ever started telling a story and realised it had no ending.
+awkward|2|Never have I ever repeated a joke louder because nobody laughed the first time.
+awkward|3|Never have I ever complained about a meal and then found out who cooked it.||fam
+awkward|3|Never have I ever said something about a person who turned out to be related to the listener.
+awkward|2|Never have I ever sat in silence because I could not think of anything to say.||acq
+awkward|2|Never have I ever been caught pulling strange faces when I thought nobody could see.
+awkward|2|Never have I ever waited for my turn to speak and then forgotten my point.
+funny|1|Never have I ever said I was "nearly ready" while still in pyjamas.
+funny|1|Never have I ever cleaned my room by pushing everything under the bed.
+funny|1|Never have I ever said I had tidied when I had only moved one thing.
+funny|1|Never have I ever pretended to brush my teeth by just wetting the brush.
+funny|1|Never have I ever eaten a treat in secret and hidden the wrapper very carefully.
+funny|2|Never have I ever watched ahead in a series and then faked surprise.||fam
+funny|2|Never have I ever got fully ready for school far too early by mistake.
+funny|1|Never have I ever left a plate in my room long enough to forget it existed.
+funny|1|Never have I ever claimed I had already done a chore and then raced to do it.
+funny|2|Never have I ever worn my sibling's clothes and denied it while still wearing them.||sib
+funny|1|Never have I ever made up a fake rule to get the front seat.||sib
+funny|1|Never have I ever had a long argument about who breathed too loudly.||sib
+funny|1|Never have I ever teamed up with a sibling to get something out of the adults.||sib
+mysterious|2|Never have I ever had a lucky object that I secretly believe really works.
+mysterious|2|Never have I ever made a wish that actually came true soon afterwards.
+mysterious|1|Never have I ever drawn a treasure map that led to something real.
+mysterious|2|Never have I ever been sure I saw something that nobody else could see.
+mysterious|2|Never have I ever had a plan for surviving if the school got locked in overnight.
+mysterious|2|Never have I ever had a private nickname for someone that they still do not know.
+deep|2|Never have I ever been nervous for days about something that turned out fine.
+deep|2|Never have I ever given someone advice that I really needed to hear myself.
+deep|2|Never have I ever quit something just before I was about to get good.
+deep|3|Never have I ever acted happier than I felt so nobody would worry.
+deep|2|Never have I ever been surprised by how much a small compliment meant.
+deep|2|Never have I ever let someone else take the last place so they felt included.
+nostalgic|1|Never have I ever made a friendship bracelet and expected it to last forever.||bf
+nostalgic|1|Never have I ever had a "best friend" I had only known for one afternoon.
+nostalgic|1|Never have I ever been so attached to a blanket or teddy that it travelled everywhere.
+nostalgic|1|Never have I ever refused to step on the cracks because of what might happen.
+nostalgic|2|Never have I ever stayed awake to catch the tooth fairy or a magical visitor.
+nostalgic|1|Never have I ever started a secret club with a password and very strict rules.
+nostalgic|1|Never have I ever wrapped myself in a towel and believed I could be a hero.
+nostalgic|2|Never have I ever told a little cousin or sibling something completely made up.||fam
+savage|2|Never have I ever pretended a friend's bad joke was funny just once too often.||bf
+savage|2|Never have I ever "forgotten" to mention there was food left.
+savage|2|Never have I ever voted against a friend's idea because it was their idea.||bf
+savage|3|Never have I ever enjoyed watching a know-it-all get something wrong.
+savage|2|Never have I ever corrected someone's grammar in the middle of their sad story.
+reckless|2|Never have I ever spoken up in an assembly or a big meeting.
+reckless|2|Never have I ever changed seats without asking and acted like it was normal.
+reckless|3|Never have I ever bluffed that I could do something and then had to do it.
+reckless|2|Never have I ever been the one to tell a group their plan would not work.
+reckless|2|Never have I ever asked a question everyone else was too scared to ask.
+funny|1|Never have I ever talked to a vending machine or printer as if it hated me.
+funny|1|Never have I ever been more excited about the box than the thing inside.
+funny|1|Never have I ever practised my signature for the day I become famous.
+funny|2|Never have I ever said a word wrong on purpose so often that it stuck.
+funny|1|Never have I ever had a serious debate about which way the toilet paper goes.||fam
+funny|1|Never have I ever finished someone else's puzzle piece just to claim the glory.
+funny|1|Never have I ever held my breath to win a silly contest and nearly laughed instead.
+funny|1|Never have I ever packed everything for a trip except the one thing I needed.
+funny|1|Never have I ever asked where my glasses or hat were while wearing them.
+funny|2|Never have I ever rehearsed saying "here" before my name was called.
+awkward|2|Never have I ever tried to whisper and been heard by the entire room.
+awkward|2|Never have I ever hugged the wrong parent's legs when I was little.
+awkward|2|Never have I ever been praised for work that someone else mostly did.
+awkward|2|Never have I ever pretended I had been joking when I was completely serious.
+awkward|2|Never have I ever taken ages to leave because nobody else had said goodbye.
+awkward|3|Never have I ever been caught imitating someone by the person I was imitating.
+icebreaker|1|Never have I ever stayed up with friends all night at a sleepover.||bf
+icebreaker|1|Never have I ever shared my first name with someone else in the same class.||acq
+icebreaker|1|Never have I ever made something with my hands that I still use.
+icebreaker|1|Never have I ever been completely obsessed with one topic for a whole month.
+icebreaker|1|Never have I ever taken part in a school play as something like a tree.
+icebreaker|1|Never have I ever solved a puzzle that everyone else had given up on.
+deep|2|Never have I ever been grateful that something I wanted did not happen.
+deep|2|Never have I ever forgiven someone before they even said sorry.
+mysterious|2|Never have I ever pretended I did not know about a surprise that I had already discovered.
+savage|2|Never have I ever agreed to be on a team only because they were likely to win.||team
+funny|1|Never have I ever blamed my teammate for a mistake that was clearly mine.||team
+funny|2|Never have I ever claimed to be a natural at something after one lucky try.
+awkward|2|Never have I ever joined in with a group's laughter and then asked what was funny.||acq
+nostalgic|1|Never have I ever thought the moon was following our car home.
+nostalgic|1|Never have I ever "driven" a parked chair and made all the engine noises.
+funny|1|Never have I ever given a household object a name and felt bad replacing it.
+reckless|2|Never have I ever invented a dance and performed it for guests without being asked.||fam
+funny|1|Never have I ever poured the drink before checking the cup was the right way up.
+funny|1|Never have I ever talked in a silly accent for so long that I forgot to stop.
+funny|2|Never have I ever planned how I would spend a fortune, right down to the furniture.
+funny|1|Never have I ever been defeated by the packaging on something I really wanted.
+funny|1|Never have I ever searched the fridge again hoping new food had appeared.
+funny|1|Never have I ever turned down the music to help me look for something.
+funny|1|Never have I ever laughed so much that nobody could understand what I was saying.
+funny|2|Never have I ever had a serious falling out over who got the bigger slice.||sib
+funny|1|Never have I ever made up lyrics about my pet and sung them proudly.
+funny|2|Never have I ever kept a chair as a wardrobe for so long I forgot it was a chair.
+awkward|2|Never have I ever sat in someone's usual seat and felt the whole family staring.
+awkward|2|Never have I ever said goodbye on a doorstep and then had to come back for something.
+awkward|2|Never have I ever been asked to repeat a comment I only meant for one friend.
+awkward|2|Never have I ever stood up too early, thinking my name had been called.
+awkward|2|Never have I ever pretended to recognise a relative who clearly remembered me.||fam
+awkward|1|Never have I ever been sung to and had no idea where to look.
+awkward|3|Never have I ever cried in front of people over something I knew was small.
+awkward|2|Never have I ever got a fact wrong while proudly showing off to someone new.||acq
+reckless|2|Never have I ever shouted a wrong answer with total confidence during a quiz.
+reckless|2|Never have I ever asked a teacher how old they were.
+reckless|3|Never have I ever said exactly what the whole class was thinking.
+reckless|2|Never have I ever introduced myself to the most popular person in the room first.||acq
+reckless|2|Never have I ever tried to talk my way out of trouble with a very long speech.
+reckless|2|Never have I ever challenged an adult to a game and promised to destroy them.||fam
+savage|2|Never have I ever quietly rated a friend's cooking much lower than I told them.||bf
+savage|2|Never have I ever "helped" someone just to prove I could do it better.
+savage|2|Never have I ever given a sibling the wrong instructions and enjoyed the result.||sib
+savage|2|Never have I ever pretended not to know the answer so someone else had to do it.
+savage|3|Never have I ever watched a friend search for something and waited before helping.||bf
+savage|2|Never have I ever answered a sibling's question with the least useful reply possible.||sib
+mysterious|2|Never have I ever had a feeling something odd would happen, and it did.
+mysterious|2|Never have I ever heard my name when the house was completely empty.
+mysterious|2|Never have I ever created a second identity for myself in a game of pretend.
+mysterious|1|Never have I ever tried to move something just by staring at it.
+deep|2|Never have I ever kept something broken because of who gave it to me.
+deep|2|Never have I ever worried that my friends were having more fun without me.||bf
+deep|3|Never have I ever felt that nobody at home was really listening to me.
+deep|2|Never have I ever been braver than usual because someone younger was watching.
+deep|2|Never have I ever realised too late that an adult was right all along.
+nostalgic|1|Never have I ever poured a tea party for guests who were stuffed animals.
+nostalgic|1|Never have I ever turned the living room floor into lava.
+nostalgic|1|Never have I ever insisted on "helping" to cook and made a floury disaster.||fam
+nostalgic|1|Never have I ever asked "are we there yet" before we had even left.||fam
+nostalgic|2|Never have I ever been heartbroken when a favourite childhood shop or cafe closed.
+icebreaker|1|Never have I ever had to share a bedroom for longer than a month.
+icebreaker|1|Never have I ever changed schools and had to start again from zero.||acq
+icebreaker|1|Never have I ever been taller than a teacher and enjoyed it far too much.
+icebreaker|1|Never have I ever finished a really big jigsaw from start to end.
+
+## mlt
+funny|1|Who is most likely to wave at a friend and walk straight into a door?
+funny|1|Who is most likely to arrive at school still wearing slippers?
+funny|1|Who is most likely to laugh so hard that no sound comes out?
+funny|1|Who is most likely to lose something while holding it?
+funny|2|Who is most likely to argue with a satnav voice and take it personally?
+funny|1|Who is most likely to fall asleep in the loudest room?
+funny|1|Who is most likely to get the words of every saying slightly wrong?
+funny|1|Who is most likely to trip while showing someone how to walk properly?
+funny|2|Who is most likely to apologise to a chair after bumping into it?
+funny|2|Who is most likely to say "I'm on my way" from under the duvet?
+funny|1|Who is most likely to spill a drink right after saying they never spill?
+funny|1|Who is most likely to be found eating cereal at midnight?
+funny|2|Who is most likely to become famous for something completely by accident?
+funny|2|Who is most likely to get stuck inside a jumper and call for help?
+funny|1|Who is most likely to tell a joke and forget the ending?
+funny|1|Who is most likely to cry laughing during a very serious speech?
+funny|2|Who is most likely to adopt a snail and give it a full name?
+funny|2|Who is most likely to turn a tiny paper cut into a heroic survival story?
+funny|1|Who is most likely to sing to themselves without noticing everyone can hear?
+funny|1|Who is most likely to miss their stop because they were daydreaming?
+funny|2|Who is most likely to say something so random that the whole conversation dies?
+funny|1|Who is most likely to wear the same hoodie until someone hides it?
+funny|2|Who is most likely to befriend a pigeon and defend it in an argument?
+funny|1|Who is most likely to put something somewhere "safe" and never see it again?
+funny|1|Who is most likely to believe an obviously made-up fact?
+funny|2|Who is most likely to give directions that lead everyone to the wrong room?
+funny|1|Who is most likely to get hiccups at the quietest moment?
+funny|2|Who is most likely to invent a word and insist it is real?
+funny|1|Who is most likely to talk through the best part of a film?
+funny|2|Who is most likely to have a sworn enemy that is a household appliance?
+funny|1|Who is most likely to read the instructions only after breaking it?
+funny|2|Who is most likely to claim they are "basically a professional" after one lesson?
+funny|1|Who is most likely to forget what they came into a room for?
+funny|2|Who is most likely to get emotional about saying goodbye to an old school bag?
+funny|1|Who is most likely to bring snacks and then eat them all themselves?
+funny|2|Who is most likely to explain a film so badly that nobody wants to see it?
+funny|1|Who is most likely to scare themselves with their own reflection?
+funny|2|Who is most likely to hold a grudge against a board game for years?
+funny|1|Who is most likely to say "that's easy" and then need help?
+funny|2|Who is most likely to end up on a school trip with no lunch?
+competitive|1|Who is most likely to win a quiz by guessing every answer?
+competitive|2|Who is most likely to turn a friendly game into a world final?
+competitive|2|Who is most likely to demand a rematch before the game has even ended?
+competitive|1|Who is most likely to win at hide and seek because everyone gave up?
+competitive|2|Who is most likely to keep a secret scoreboard of every win against friends?
+competitive|1|Who is most likely to run for a bus as if it were the Olympics?
+competitive|2|Who is most likely to read the rule book aloud to prove a point?
+competitive|1|Who is most likely to win a staring contest against a cat?
+competitive|2|Who is most likely to make their little cousin lose with no mercy at all?
+competitive|1|Who is most likely to finish the whole test while others are on question two?
+competitive|2|Who is most likely to practise alone in secret just to beat one person?
+competitive|1|Who is most likely to answer a quiz question before it is finished?
+competitive|2|Who is most likely to stay calm when the score is level with seconds left?
+competitive|2|Who is most likely to blame the sun, the wind and the grass for losing?
+competitive|1|Who is most likely to win sports day by sheer determination?
+competitive|1|Who is most likely to solve a puzzle cube while having a conversation?
+competitive|2|Who is most likely to negotiate a better mark from a teacher?
+competitive|1|Who is most likely to collect every item in a game before doing anything else?
+competitive|2|Who is most likely to sabotage an ally at the very end of a game?
+competitive|1|Who is most likely to remember every answer from a film quiz?
+savage|2|Who is most likely to talk for ten minutes and say nothing at all?
+savage|2|Who is most likely to ask a question the teacher answered five seconds ago?
+savage|2|Who is most likely to copy someone's idea and call it their own?
+savage|3|Who is most likely to disappear the moment the group project work begins?
+savage|2|Who is most likely to correct your story while you are still telling it?
+savage|2|Who is most likely to take the last biscuit while looking you in the eye?
+savage|3|Who is most likely to give honest feedback that nobody asked for?
+savage|2|Who is most likely to spoil the ending and say it was obvious anyway?
+savage|2|Who is most likely to say "I told you so" before anything has gone wrong?
+savage|2|Who is most likely to borrow a pen and never give it back?
+savage|3|Who is most likely to act surprised at news they have already heard twice?
+savage|2|Who is most likely to be late and then complain about waiting?
+savage|2|Who is most likely to agree to a plan and then forget it exists?
+savage|3|Who is most likely to brag about a result that was not even that good?
+savage|2|Who is most likely to say they barely studied and get top marks?
+savage|2|Who is most likely to laugh at their own joke far longer than anyone else?
+savage|2|Who is most likely to need the same rule explained every single round?
+savage|3|Who is most likely to start drama and then ask what happened?
+savage|2|Who is most likely to say "just one bite" and take half your food?
+savage|2|Who is most likely to make a simple story last until everyone forgets the start?
+reckless|2|Who is most likely to put their hand up with no idea of the answer?
+reckless|2|Who is most likely to start a slow clap in a silent room?
+reckless|3|Who is most likely to tell the head teacher exactly how to run the school?
+reckless|2|Who is most likely to sing a solo in assembly if somebody dared them?
+reckless|2|Who is most likely to give a speech at a party without being asked?
+reckless|3|Who is most likely to argue with a teacher and somehow win?
+reckless|2|Who is most likely to volunteer the whole group for something without asking?
+reckless|3|Who is most likely to give an honest answer when a polite one was expected?
+reckless|2|Who is most likely to wear a full costume when nobody else is dressing up?
+reckless|2|Who is most likely to ask for a discount at a school bake sale?
+reckless|3|Who is most likely to interrupt an adult argument to declare who is right?
+reckless|2|Who is most likely to sit in the teacher's chair just to see what happens?
+reckless|2|Who is most likely to run for class president with one very silly promise?
+reckless|3|Who is most likely to accept a challenge before hearing what it is?
+reckless|2|Who is most likely to shout the answer across the room during a silent test?
+chaotic|2|Who is most likely to turn making toast into a full kitchen emergency?
+chaotic|2|Who is most likely to start a water fight indoors?
+chaotic|2|Who is most likely to pack for a school trip five minutes before leaving?
+chaotic|2|Who is most likely to have forty things open in their head at once?
+chaotic|3|Who is most likely to set off a chain reaction of disasters before breakfast?
+chaotic|2|Who is most likely to lose a shoe in a completely normal situation?
+chaotic|2|Who is most likely to knock over the whole display at a school fair?
+chaotic|3|Who is most likely to get the entire class talking about something else for an hour?
+chaotic|2|Who is most likely to try three new hobbies in one weekend?
+chaotic|2|Who is most likely to redecorate their bedroom at one in the morning?
+chaotic|2|Who is most likely to turn a calm game into shouting within a minute?
+chaotic|3|Who is most likely to bring a very strange object for show and tell at this age?
+chaotic|2|Who is most likely to finish their project while walking into the classroom?
+chaotic|2|Who is most likely to say "watch this" right before something goes wrong?
+chaotic|2|Who is most likely to get glitter on every surface and deny it?
+awkward|2|Who is most likely to say "love you" to a teacher by accident?
+awkward|2|Who is most likely to laugh nervously while being told off?
+awkward|2|Who is most likely to go for a hug when the other person offers a handshake?
+awkward|2|Who is most likely to forget their own age when an adult asks?
+awkward|2|Who is most likely to start clapping before the performance has finished?
+awkward|3|Who is most likely to gossip about someone who is standing right behind them?
+awkward|2|Who is most likely to hide in the kitchen when visitors arrive?
+awkward|2|Who is most likely to say goodbye and then end up leaving together?
+awkward|2|Who is most likely to answer "fine, thanks" before anyone asks how they are?
+awkward|2|Who is most likely to freeze when asked to say one fun fact about themselves?
+awkward|2|Who is most likely to call a teacher by their first name by mistake?
+awkward|2|Who is most likely to rehearse ordering food and still get it wrong?
+awkward|3|Who is most likely to accidentally reveal their own surprise party plan?
+awkward|2|Who is most likely to make a joke that only the wrong person hears?
+awkward|2|Who is most likely to pretend to know someone they have never met before?
+wholesome|1|Who is most likely to notice that someone is quiet and check on them?
+wholesome|1|Who is most likely to remember your birthday without any reminder?
+wholesome|1|Who is most likely to share their lunch with someone who forgot theirs?
+wholesome|1|Who is most likely to make a little kid feel like the coolest person alive?
+wholesome|1|Who is most likely to cheer the loudest for someone who came last?
+wholesome|1|Who is most likely to rescue a spider instead of letting anyone squash it?
+wholesome|1|Who is most likely to make a gift by hand and put real thought into it?
+wholesome|1|Who is most likely to sit beside the new student on their first day?
+wholesome|1|Who is most likely to defend a friend who is not there to hear it?
+wholesome|1|Who is most likely to keep a birthday card for ten years?
+wholesome|2|Who is most likely to give advice that actually changes your mind?
+wholesome|1|Who is most likely to stay calm and help when everything goes wrong?
+wholesome|1|Who is most likely to make their family breakfast just to be nice?
+wholesome|1|Who is most likely to become the teacher everyone loved?
+wholesome|2|Who is most likely to say sorry first after a big argument?
+wholesome|1|Who is most likely to cry at a film about a lost dog?
+wholesome|1|Who is most likely to turn a bad day around with one silly face?
+wholesome|2|Who is most likely to still be close to their school friends at fifty?
+wholesome|1|Who is most likely to thank the bus driver with complete sincerity?
+wholesome|1|Who is most likely to end up looking after every pet on their street?
+mysterious|2|Who is most likely to know everyone's secrets and never say a word?
+mysterious|2|Who is most likely to have a hidden talent that would shock us all?
+mysterious|1|Who is most likely to vanish from a party and be found reading?
+mysterious|2|Who is most likely to be secretly writing a book?
+mysterious|2|Who is most likely to turn out to be a spy when they grow up?
+mysterious|1|Who is most likely to believe their house is haunted?
+mysterious|2|Who is most likely to work out the ending of a mystery in five minutes?
+mysterious|2|Who is most likely to have a secret hiding place full of sweets?
+mysterious|2|Who is most likely to disappear into a hobby and come back an expert?
+mysterious|1|Who is most likely to notice one tiny thing that nobody else saw?
+mysterious|2|Who is most likely to give a perfect alibi before anyone accuses them?
+mysterious|2|Who is most likely to have a whole plan that they are not telling anyone?
+mysterious|1|Who is most likely to remember a dream in ridiculous detail?
+mysterious|2|Who is most likely to find a secret door and keep it to themselves?
+mysterious|3|Who is most likely to seem quiet now and surprise everyone later in life?
+funny|2|Who is most likely to become a school legend because of one strange moment?
+funny|1|Who is most likely to get lost inside their own school?
+funny|2|Who is most likely to end up with a pet goat and no explanation?
+funny|1|Who is most likely to put their jumper on backwards twice in a row?
+funny|2|Who is most likely to plan their whole future around a game they just discovered?
+funny|1|Who is most likely to ask what day it is more than once a day?
+funny|2|Who is most likely to run out of a room because of one moth?
+funny|1|Who is most likely to mistake salt for sugar while baking?
+funny|2|Who is most likely to win an argument by making weird noises?
+funny|1|Who is most likely to talk in their sleep about homework?
+chaotic|2|Who is most likely to build something huge and leave it in the hallway?
+savage|2|Who is most likely to turn down every suggestion and offer none of their own?
+competitive|2|Who is most likely to train seriously for an egg and spoon race?
+funny|1|Who is most likely to still be asleep when the party at their house starts?
+awkward|2|Who is most likely to hold up a whole queue while counting tiny coins?
+reckless|2|Who is most likely to tell a long story to a room that is trying to leave?
+funny|2|Who is most likely to become a grandparent who tells the same story daily?
+chaotic|2|Who is most likely to end up in charge and have absolutely no plan?
+funny|1|Who is most likely to get far too attached to a character who is not real?
+competitive|2|Who is most likely to turn washing up into a race against their sibling?
+funny|1|Who is most likely to laugh at a joke five minutes after everyone else?
+funny|2|Who is most likely to accidentally start a new trend in their class?
+funny|1|Who is most likely to hold a full conversation while clearly still asleep?
+funny|1|Who is most likely to burn a bowl of plain noodles?
+funny|2|Who is most likely to have a dramatic farewell for a pair of old trainers?
+funny|1|Who is most likely to reply to a question from yesterday as if no time passed?
+funny|1|Who is most likely to get a song stuck in everyone else's head?
+funny|2|Who is most likely to fake a fainting fit to avoid the washing up?
+funny|1|Who is most likely to name their houseplant and greet it each morning?
+funny|2|Who is most likely to spend an hour choosing a character and ten minutes playing?
+funny|1|Who is most likely to sneeze five times just as the room goes quiet?
+funny|2|Who is most likely to wear odd socks and call it a fashion choice?
+funny|1|Who is most likely to confuse left and right while giving orders?
+funny|1|Who is most likely to say something wise and have no idea how?
+competitive|2|Who is most likely to get up early just to beat a family record?
+competitive|1|Who is most likely to save their sweets just to show off having the last one?
+competitive|2|Who is most likely to claim victory because of a tiny detail in the rules?
+competitive|1|Who is most likely to stay unbeaten at table football all evening?
+competitive|2|Who is most likely to check everyone else's mark before looking pleased with theirs?
+competitive|1|Who is most likely to guess a mystery sound before anyone else?
+competitive|2|Who is most likely to be banned from playing because they are too good?
+competitive|1|Who is most likely to win a dance battle they did not know they entered?
+competitive|2|Who is most likely to whisper the wrong answer to the other team on purpose?
+savage|2|Who is most likely to say "nice try" in the most annoying voice ever?
+savage|2|Who is most likely to remember your worst moment for the rest of your life?
+savage|2|Who is most likely to finish your sentence, and get it completely wrong?
+savage|3|Who is most likely to choose the winning team over their best friend?
+savage|2|Who is most likely to give a one-word reaction to your amazing news?
+savage|2|Who is most likely to moan about a film they chose themselves?
+savage|3|Who is most likely to offer to help only once the job is done?
+savage|2|Who is most likely to claim a song was their discovery first?
+reckless|2|Who is most likely to start a conversation with the quietest teacher about their weekend?
+reckless|2|Who is most likely to wave and shout hello across a silent library?
+reckless|3|Who is most likely to say the awkward truth that everyone else is avoiding?
+reckless|2|Who is most likely to try speaking a language they barely know to a native speaker?
+reckless|2|Who is most likely to suggest an improvement to a recipe older than them?
+reckless|3|Who is most likely to bargain with their parents like a business deal?
+reckless|2|Who is most likely to do a dance in the middle of a school corridor?
+chaotic|2|Who is most likely to open a fizzy drink straight after shaking it?
+chaotic|2|Who is most likely to lose the only copy of the game instructions mid-game?
+chaotic|2|Who is most likely to turn a sleepover into no sleep for anyone?
+chaotic|3|Who is most likely to cause a small flood while doing something ordinary?
+chaotic|2|Who is most likely to suggest a completely new plan as everyone is leaving?
+chaotic|2|Who is most likely to start building furniture and end with spare pieces?
+chaotic|2|Who is most likely to end a tidy-up with the room messier than before?
+chaotic|3|Who is most likely to make a science experiment do something nobody planned?
+awkward|2|Who is most likely to sit on the only chair that squeaks in an exam?
+awkward|2|Who is most likely to say "what?" and then answer before you repeat it?
+awkward|2|Who is most likely to read something out loud that was meant to stay private?
+awkward|2|Who is most likely to stand silently nearby hoping someone includes them?
+awkward|2|Who is most likely to thank someone who was actually complaining at them?
+awkward|3|Who is most likely to repeat a family secret in front of the wrong relative?
+awkward|2|Who is most likely to carry on talking after the other person has walked off?
+wholesome|1|Who is most likely to save the last slice for someone who is not there?
+wholesome|1|Who is most likely to spot that you are new and explain how everything works?
+wholesome|1|Who is most likely to listen to your whole story without interrupting once?
+wholesome|1|Who is most likely to teach a grandparent something new with endless patience?
+wholesome|1|Who is most likely to make up a silly song to cheer you up?
+wholesome|2|Who is most likely to tell you the truth because they care about you?
+wholesome|1|Who is most likely to organise a surprise just because someone had a rough week?
+wholesome|1|Who is most likely to let a younger child win and act amazed?
+mysterious|2|Who is most likely to have read all about something nobody knows they like?
+mysterious|1|Who is most likely to be the last one anyone suspects of a prank?
+mysterious|2|Who is most likely to invent a code that nobody else ever cracks?
+mysterious|2|Who is most likely to move somewhere far away and send no explanation?
+mysterious|1|Who is most likely to claim they have seen something from outer space?
+mysterious|2|Who is most likely to remember a detail from years ago that everyone forgot?
+funny|1|Who is most likely to get excited about a really good stick or rock?
+funny|2|Who is most likely to end up presenting a children's television show?
+chaotic|2|Who is most likely to say yes to looking after five small cousins at once?

@@ -1,0 +1,9 @@
+{
+  "backup": "backend\\backups\\db-before-reconstruction.sqlite3",
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "tables": 35,
+  "row_count_mismatches": [],
+  "question_templates": 15474,
+  "sha256": "337490e3b12cf2d5e750ba9f34fe91d080b1fff044e10c4e6490f10c6aa33b1a"
+}

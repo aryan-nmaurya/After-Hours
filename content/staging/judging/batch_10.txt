@@ -1,0 +1,945 @@
+P09572 [wrong_answers_only] Wrong answers only: what urgent conspiracy makes every adult talk about humidity inside an elevator?
+P06744 [truth_or_dare] {player_name} and {target_name}, give a tour of this room in alternating sentences. Each sentence must be shorter than the last. Stop when you're down to one word each.
+P03105 [most_likely_to] Who is most likely between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} to raid the kitchen faster with own partner?
+P07461 [truth_or_dare] {player_name}, pitch a real moment with {target_name} as the least plausible opening for a love story. Let them choose which prop the trailer should linger on.
+P04881 [rapid_fire] {player_name}, quick: what mildly controversial food opinion are you willing to defend at this table?
+P04438 [rapid_fire] 20 seconds: rival couples trade clever excuses for leaving folded laundry on the chair.
+P02447 [hot_seat] {player_name}, share one subtle compliment {partner_name} gave you once that changed how you see yourself in the mirror.
+P05544 [this_or_that] Spontaneous first-date pivot: late-night bookshop wander or competitive arcade rematch? (Late-night bookshop wander; Competitive arcade rematch)
+P06343 [truth_or_dare] {player_name}, what is one apology you waited years to hear from someone, and have you let go of needing it yet?
+P00439 [finish_the_sentence] {target_name} insists our best-friend pact is unbreakable, yet {player_name} knows they would instantly cave if bribed with ___
+P02693 [hot_seat] What is the most painfully transparent humblebrag you have ever slipped into a first-date conversation?
+P07085 [truth_or_dare] Have you ever quietly watched someone's public story update with zero intention of liking or replying just to solve a curiosity? Spill the context.
+P07990 [truth_or_dare] {player_name}, narrate the dramatic movie-trailer intro for {target_name} arriving at a glamorous black-tie masquerade.
+P00654 [finish_the_sentence] Finish this honestly, {player_name}: A perfect evening walk feels twice as memorable when you're with someone who ___.
+P03649 [never_have_i_ever] Never have I ever been in a paragliding tandem flight.
+P00936 [finish_the_sentence] {player_name}, movie-hall tension peaks when both strangers reach for ___ at once.
+P03150 [most_likely_to] Who is most likely to dance too enthusiastically during musical chairs and forget the music paused?
+P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper—yet you would happily replay tonight.
+P02842 [hot_seat] {player_name}, recall the wildest shared risk you took alongside {target_name} that left both of you laughing hard afterward.
+P02633 [hot_seat] Real talk, {player_name}: when schedules get noisy, what single small promise helps you and {partner_name} protect calm time together?
+P06217 [truth_or_dare] Have you ever peed in a pool?
+P05489 [this_or_that] {player_name} and {target_name}, choose your classic weekend morning: fluffy pancakes with loud music or quiet toast on the porch watching birds? (Pancakes and loud music; Quiet porch toast)
+P02313 [friendship_test] When rain hits right as laundry dries on the patio, how fast does {player_name} become an action hero? (Calm stroll with tea; Sprints while yelling forecasts; Saves only the favorite hoodie; Calls it a free rinse cycle)
+P01364 [five_second_rule] In 5 seconds, name 3 backpack items that mysteriously multiply before finals week.
+P04398 [rapid_fire] 15s: sky swing or wave pool, improv skit or air guitar, lightning round or mystery finale?
+P09856 [wrong_answers_only] Wrong answers only: why does the group pin a message that just says “never mind”?
+P00677 [finish_the_sentence] The moment on my first solo trip where I suddenly felt like a real grown-up was ___.
+P08359 [two_truths_and_a_lie] Theme: Wild survival stories from your first PG, flat, or internship. {player_name}, give two real ones and one lie.
+P02124 [friendship_test] When a surprise pop quiz lands on the desk, what theatrical move does {player_name} try first? (Furious pencil tapping; Squints hard at question 1; Counts ceiling tiles twice; Writes name very fancy)
+P05281 [this_or_that] Group project destiny: carrying the whole slide deck alone or presenting it with zero rehearsal? (Carry the slides; Wing the presentation)
+P05315 [this_or_that] Classic tug-of-war over the TV remote vs legendary debate over who gets the front car seat? (TV remote tug-of-war; Front car-seat debate)
+P02526 [hot_seat] What surprisingly sneaky talent or trivia obsession do you keep hidden until the exact right moment arrives?
+P08439 [two_truths_and_a_lie] Theme: boldest harmless excuse that actually worked. Share two real wins and one bluff; let rivals vote.
+P06638 [truth_or_dare] Each player thank someone for one small moment that made tonight feel easier. Leave the room one prediction about which habit will turn up again.
+P04766 [rapid_fire] 15 seconds: list breakfast foods that would be hilarious to serve at a fancy banquet.
+P01802 [five_second_rule] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 5s each, name 3 monsoon snacks. Trio=1pt; tie: bonus snack!
+P04590 [rapid_fire] 15s: midnight road trip or concert barricade, dare first or truth first, bluff big or confess fast?
+P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns — give two genuine furniture catastrophes and one wildly invented build.
+P00295 [finish_the_sentence] The best tradition shared when {couple_1_player_1} & {couple_1_player_2} travel alongside {couple_2_player_1} & {couple_2_player_2} is always ___.
+P08556 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about tiffin trades, spilled dal, or hidden Maggi!
+P09039 [would_you_rather] Would you rather have a photographic memory or the ability to learn any skill instantly? (Have a photographic memory; The ability to learn any skill instantly)
+P09040 [would_you_rather] Would you rather have the ability to teleport or the ability to time travel? (Have the ability to teleport; The ability to time travel)
+P09041 [would_you_rather] Would you rather be able to breathe underwater or fly through the air? (Be able to breathe underwater; Fly through the air)
+P09042 [would_you_rather] Would you rather be able to communicate with animals or be able to communicate with the deceased? (Be able to communicate with animals; Be able to communicate with the deceased)
+P09043 [would_you_rather] Would you rather be able to talk to animals or speak all human languages? (Be able to talk to animals; Speak all human languages)
+P09044 [would_you_rather] Would you rather be able to see the world in black and white or be able to see the world in only one color? (Be able to see the world in black and white; Be able to see the world in only one color)
+P09045 [would_you_rather] Would you rather be able to change the past or know the future? (Be able to change the past; Know the future)
+P09046 [would_you_rather] Would you rather be able to speak every word that comes to your mind or never be able to speak again? (Be able to speak every word that comes to your mind; Never be able to speak again)
+P09047 [would_you_rather] Would you rather be able to control the weather or control probability in your favor? (Be able to control the weather; Control probability in your favor)
+P09048 [would_you_rather] Would you rather be able to control the weather or control people's minds? (Be able to control the weather; Control people's minds)
+P09049 [would_you_rather] Would you rather be able to speak all languages or fluently play all musical instruments perfectly? (Be able to speak all languages; Fluently play all musical instruments perfectly)
+P09050 [would_you_rather] Would you rather be able to visit any time period in history or any place in the world? (Be able to visit any time period in history; Any place in the world)
+P09051 [would_you_rather] Would you rather have subtitles floating above your head all day or a dramatic laugh track follow your mistakes? (Floating subtitles; Dramatic laugh track)
+P09052 [would_you_rather] Would you rather accept two blind dares drawn from a bowl or answer three rapid-round truths from the player you trust least at games? (Two blind dares; Three rapid truths)
+P09053 [would_you_rather] Would you rather accidentally read your draft note aloud or leave your microphone unmuted while humming? (Read draft note aloud; Unmuted humming mic)
+P09054 [would_you_rather] Would you rather wave enthusiastically at someone waving behind you or accidentally hold the elevator open twice? (Phantom wave; Double elevator hold)
+P09055 [would_you_rather] Would you rather accidentally answer on speakerphone in a quiet room or like a six-year-old post? (Accidental speakerphone call; Double-tap ancient post)
+P09056 [would_you_rather] Would you rather spend a sunny weekend with {partner_name} learning pottery together or kayaking across a calm lake? (Learning pottery together; Kayaking a calm lake)
+P09057 [would_you_rather] Would you rather be a famous actor/actress or a renowned athlete? (Be a famous actor/actress; A renowned athlete)
+P09058 [would_you_rather] Would you rather find an old theater ticket with an address written on it or a map where only the benches are marked? (Theater ticket with an address; Map of benches)
+P09059 [would_you_rather] Would you rather find a bottle with a riddle addressed to you or hear your own name on an old radio broadcast? (Riddle in a bottle; Name on the radio)
+P09060 [would_you_rather] Would you rather expose your smoothest flirting opener word for word or admit who currently intimidates you most? (Read last bold crush note; Share your smooth-talk opener)
+P09061 [would_you_rather] Would you rather be famous here for bad advice or bad jokes? (Bad advice; Bad jokes)
+P09062 [would_you_rather] Would you rather laugh like a kazoo or sneeze confetti every Tuesday afternoon? (Kazoo laugh; Tuesday confetti sneeze)
+P09063 [would_you_rather] Would you rather have a friend who defends you loudly in public or one who tells you the gentle truth afterward in private? (Loud public defender; Gentle private honesty)
+P09064 [would_you_rather] Would you rather live in a world without internet or without air conditioning and heating? (Live in a world without internet; Without air conditioning and heating)
+P09065 [would_you_rather] Would you rather wake up to ocean waves outside your window or crisp pine air on a hillside porch? (Ocean waves outside; Crisp pine hillside porch)
+P09066 [would_you_rather] Would you rather chase ten friends for trip dues for six months or pay the extra toll tax alone? (Chase dues six months; Pay extra toll alone)
+P09067 [would_you_rather] Would you rather know the exact career you will love in ten years or keep the surprise of discovering it along the way? (Know the career early; Discover it along the way)
+P09068 [would_you_rather] Would you rather discover a friend has liked you for years or be swept along by a charming stranger for one weekend? (Friend's long crush; Weekend stranger)
+P09069 [would_you_rather] Would {couple_1_player_1} and {couple_1_player_2} alongside {couple_2_player_1} and {couple_2_player_2} rather compete in a blind spice-tasting duel or a 30-second lip-sync showdown? (Blind spice-tasting duel; 30-second lip-sync showdown)
+P09070 [would_you_rather] Would you rather hear 50 Good Morning forwards aloud or eat soggy cereal with warm water? (50 Good Morning forwards; Warm soggy cereal)
+P09071 [would_you_rather] {player_name} and {partner_name}, would you rather have a year of dates chosen alphabetically or by a stranger's dart on a map? (Alphabet dates; Dart-on-a-map dates)
+P09072 [would_you_rather] Would you rather have a friend who always helps you pack up your apartment or one who always talks you down before big career jumps? (Moving-day muscle; Pre-leap pep talks)
+P09073 [would_you_rather] Would you rather explain your street to ten lost riders every weekend or always walk downstairs barefoot? (Guide ten lost riders; Always go down barefoot)
+P09074 [would_you_rather] Would you rather have your best pal save you a front-row seat every day or always bring your favorite iced drink? (Saved front-row seat; Favorite iced drink)
+P09075 [would_you_rather] Would you rather always sense when someone is bluffing or always know what makes someone laugh? (Always sense a bluff; Always trigger a laugh)
+P09076 [would_you_rather] Would you rather always know when {partner_name} needs quiet space or always know the exact surprise that would brighten their month? (Know when they need quiet space; Know the surprise that brightens their month)
+P09077 [would_you_rather] Would you rather live in a world where everyone is always happy or a world where everyone is always healthy? (Live in a world where everyone is always happy; A world where everyone is always healthy)
+P09078 [would_you_rather] Would you rather always know when {partner_name} needs help with a small job or always know when they want you to just sit with them? (Know when to pitch in; Know when to sit nearby)
+P09079 [would_you_rather] Would you rather live in a world where everyone is always honest or a world where everyone is always kind? (Live in a world where everyone is always honest; A world where everyone is always kind)
+P09080 [would_you_rather] Would you rather be known for always being late or always saying 'I told you so'? (Always late; I told you so)
+P09081 [would_you_rather] Would you rather go on a first date with an amateur close-up magician or a guy explaining crypto on a napkin? (Napkin crypto guy; Close-up magician)
+P09082 [would_you_rather] Would you rather relive your exact first date or fast-forward to a dream anniversary escape together? (Relive your exact first date; Fast-forward to a dream anniversary trip)
+P09083 [would_you_rather] Would you rather have one honest hour with a friend you drifted apart from or know for certain what your next decade holds? (One honest hour with old friend; Peek at your next decade)
+P09084 [would_you_rather] Would you rather have the power to change your appearance at will or have the power to change the weather at will? (Have the power to change your appearance at will; Have the power to change the weather at will)
+P09085 [would_you_rather] Would you rather carry a flask of infinite crisp apple juice or summon warm garlic bread anytime? (Infinite crisp apple juice; Unlimited warm garlic bread)
+P09086 [would_you_rather] Would you rather hear polite applause whenever you enter a room or a cheerful chime when you sneeze? (Tiny applause entering rooms; Cheerful chime when sneezing)
+P09087 [would_you_rather] {player_name}, would you rather be the person who flies the kite or the person who holds the spool and passes around fresh lime soda? (Fly the kite from the front; Hold the spool and serve lime soda)
+P09088 [would_you_rather] {player_name}, would you rather learn the earliest time {partner_name} felt at ease around you or learn one small thing that helps them feel at ease now? (Earliest time they felt at ease; A little thing that helps now)
+P09089 [would_you_rather] Would you rather live in a world without technology or live in a world without art? (Live in a world without technology; Live in a world without art)
+P09090 [would_you_rather] Would you rather have a personal time machine or a personal assistant who can predict the future? (Have a personal time machine; A personal assistant who can predict the future)
+P09091 [would_you_rather] Would you rather have a personal assistant or a personal stylist? (Have a personal assistant; A personal stylist)
+P09092 [would_you_rather] Would you rather have floating subtitles underneath your face or an auto-tuned sneeze once a day? (Floating subtitles while talking; Auto-tuned sneeze once daily)
+P09093 [would_you_rather] Would you rather watch every video stuck buffering at 99% or have your autocorrect swap every 'yes' for 'maybe'? (Buffering at 99%; Yes becomes maybe)
+P09094 [would_you_rather] Would you rather work a 4-day week with average pay or a 6-day week with triple pay? (4-day week, average pay; 6-day week, triple pay)
+P09095 [would_you_rather] Would you rather hear blunt honesty from your closest friend right away or gentle hints over a week? (Blunt honesty right away; Gentle hints over a week)
+P09096 [would_you_rather] Would you rather get one mysterious clue about a surprise coming next month or rewind one awkward minute from last week? (Clue about next month; Rewind last week's minute)
+P09097 [would_you_rather] Would you rather rewind ten seconds to deliver a sharper comeback or skip every awkward hallway silence? (Rewind any funny comeback; Skip awkward hallway silence)
+P09098 [would_you_rather] Would you rather survive two brutal back-to-back hot-seat truths or take one blind dare picked by the quietest player here? (Two intense hot-seat truths; One blind mystery dare)
+P09099 [would_you_rather] Would you rather have the power to heal any illness or have the power to bring the dead back to life? (Have the power to heal any illness; Have the power to bring the dead back to life)
+P09100 [would_you_rather] Would you rather have your hiccups backed by a choir or have your sneezes followed by a tiny trumpet? The other side provides the sound. (Hiccup choir; Sneeze trumpet)
+P09101 [would_you_rather] Would you rather live in a world where time flows backwards or a world where time stands still? (Live in a world where time flows backwards; A world where time stands still)
+P09102 [would_you_rather] Would you rather grow gummy bears on backyard bushes or chill inside a treehouse bakery? (Gummy-bear bushes; Treehouse bakery)
+P09103 [would_you_rather] Would you rather be famous for something good or infamous for something bad? (Be famous for something good; Infamous for something bad)
+P09104 [would_you_rather] On vacation with {target_name}, would you rather serve as full-time photographer or carry the mystery day-bag? (Full-time photographer; Carry mystery day-bag)
+P09105 [would_you_rather] Would you rather teleport to any bakery worldwide or pause mornings for one extra peaceful hour? (Teleport to any bakery; Pause mornings for an extra hour)
+P09106 [would_you_rather] Would you rather ban yourself from memes for a year or retire every emoji from your keyboard forever? (Never send a meme again; Never use an emoji again)
+P09107 [would_you_rather] Would you rather spend all day with five percent battery or full battery on dial-up speed Wi-Fi? (Five percent battery; Slowest Wi-Fi ever)
+P09108 [would_you_rather] {player_name} and {target_name}, would you rather keep an irresistible slow morning in bed with breakfast delivered or stay up laughing past 3 a.m. trading wild fantasies? (Slow morning together; 3 a.m. wild fantasies)
+P09109 [would_you_rather] Would you rather let your best friend pick your hair color or plan a mystery Saturday with zero clues? (Friend picks hair color; Zero-clue Saturday)
+P09110 [would_you_rather] Would you rather hear the secret bet your partner made with their friends after date one or read the note they hid about you? (Date-one friend bet; Hidden secret note)
+P09111 [would_you_rather] Would you rather have fireworks on date one and doubts by date three, or a dull date one that keeps getting better? (Instant fireworks; Slow climb)
+P09112 [would_you_rather] Would you rather watch crisp movies on a smartwatch or big-screen films that buffer every ninety seconds? (Constant buffering video; Watch every movie on a tiny watch)
+P09113 [would_you_rather] Would you rather take a breezy evening bike ride past city lights or spread out a picnic blanket by a calm lake? (City-light bike ride; Lakeside picnic blanket)
+P09114 [would_you_rather] Would you rather let this circle write your bio for one week or choose your next ringtone forever? (Circle writes my bio; Circle picks ringtone)
+P09115 [would_you_rather] Would you rather let this table plan your next free Saturday, or plan theirs and have to turn up to every bit of it? (They plan mine; I plan theirs and attend)
+P09116 [would_you_rather] Would you rather have a friend who tells you the blunt truth in five seconds or one who softens every critique for an hour? (Blunt five-second truth; Softened one-hour talk)
+P09117 [would_you_rather] Would you rather trade intense unspoken tension for an entire evening or blurt out your crush early? (Evening of tension; Confess right away)
+P09118 [would_you_rather] {player_name}, would you rather catch {partner_name} watching you try not to laugh or watch them try to hide that you made them blush? (They catch you hiding a laugh; You catch them blushing)
+P09119 [would_you_rather] Would you rather be playfully teased until you blush or praised softly until you forget how to play it cool? (Playfully teased; Softly praised)
+P09120 [would_you_rather] {player_name}, would you rather hear {partner_name}'s boldest getaway daydream or learn the exact minute they felt lasting sparks? (Boldest getaway daydream; Exact spark minute)
+P09121 [would_you_rather] Would you rather freestyle a thirty-second rap at a packed mall kiosk or let the group pick your boldest outfit for Friday? (Mall kiosk freestyle; Group picks Friday outfit)
+P09122 [would_you_rather] Would you rather live in a world with no books or no TV? (Live in a world with no books; No TV)
+P09123 [would_you_rather] Would you rather drink lukewarm chai forever or lose one biscuit to the bottom of every single cup? (Lukewarm chai forever; Biscuit lost every cup)
+P09124 [would_you_rather] Would you rather hear what friends brag about you or what they secretly tease you about? (What they brag about; What they tease about)
+P09125 [would_you_rather] Would you rather sneeze loudly during a romantic toast or drop your breadstick into your water glass? (Sneeze during the toast; Breadstick in water glass)
+P09126 [would_you_rather] Would you rather step through a hidden secret door with no map or unlock a mystery briefcase with only one key try? (Hidden secret door; Locked mystery briefcase)
+P09127 [would_you_rather] Would you rather have the power to cure any disease or have the power to bring peace to the world? (Have the power to cure any disease; Have the power to bring peace to the world)
+P09128 [would_you_rather] Would you rather have the power to bring peace to the world or have the power to end world hunger? (Have the power to bring peace to the world; Have the power to end world hunger)
+P09129 [would_you_rather] When you and {partner_name} reach a stubborn disagreement, would you rather pause for tea and unpack it slowly, or take a brisk solo walk first? (Pause for tea and talk slowly; Take a brisk solo reset walk)
+P09130 [would_you_rather] Would you rather have every typing-bubble pause broadcast live or send every meme with a giant 'read receipt' siren? (Live typing-bubble pause; Read-receipt siren)
+P09131 [would_you_rather] Would you rather broadcast your full search history from the past week as trivia clues or let the group redesign your lock screen for a month? (Search history trivia; Group-designed lock screen)
+P09132 [would_you_rather] Would you rather live in a world where everyone can read your thoughts or a world where your thoughts are constantly broadcasted to the public? (Live in a world where everyone can read your thoughts; A world where your thoughts are constantly broadcasted to the public)
+P09133 [would_you_rather] Would you rather drag a suitcase with one squeaky broken wheel through a mall or watch the zipper pop at security? (Broken noisy wheel; Zipper pop at security)
+P09134 [would_you_rather] Would you rather sneeze out a tiny pinch of confetti or make a cheerful soap-bubble pop whenever you yawn? (Tiny confetti sneeze; Bubble burp sound)
+P09135 [would_you_rather] Would you rather hiccup tiny soap bubbles or speak in rhymes every rainy Tuesday? (Soap-bubble hiccups; Rainy-Tuesday rhymes)
+P09136 [would_you_rather] Would you rather own a compass pointing to buried snacks or a lantern revealing hidden stairways? (Snack-finding compass; Hidden-stairway lantern)
+P09137 [would_you_rather] Would you rather have a rewind button for your life or a pause button? (Have a rewind button for your life; A pause button)
+P09138 [would_you_rather] Would you rather drop your cafeteria tray during dead silence or walk into a glass door in front of everyone? (Drop cafeteria tray; Walk into glass door)
+P09139 [would_you_rather] Would you rather lock into a guided shark-cage dive offshore or take a sunrise tandem skydive straight over a coastline? (Open-ocean shark cage dive; Dawn helicopter skydive drop)
+P09140 [would_you_rather] Would you rather wear shoes that squeak on every silent hallway or hear a dramatic cape swoosh every time you sit down? (Loud squeaky sneakers; Dramatic cape swoosh)
+P09141 [would_you_rather] Would you rather eat cold soup with a fork for a week or crispy cereal with warm orange juice once? (Cold soup with a fork; Cereal with warm orange juice)
+P09142 [would_you_rather] Would you rather spend a weekend in a cliffside coastal villa or a snowy wooden chalet? (Cliffside coastal villa; Snowy wooden chalet)
+P09143 [would_you_rather] Would you rather have the power to change the color of anything or have the power to change the shape of anything? (Have the power to change the color of anything; Have the power to change the shape of anything)
+P09144 [would_you_rather] Would you rather unpack a roommate's chaotic holiday suitcase or teach them how rolling clothes actually works? (Unpack chaotic suitcase; Teach rolling technique)
+P09145 [would_you_rather] Would you rather let your wildest friend answer your work Slack for one chaotic hour or pick your outfit for a fancy gala? (Friend runs Slack; Friend picks gala outfit)
+P09146 [would_you_rather] Would you rather know the honest reason every past chapter ended or move forward cleanly without ever knowing? (Know the honest reason; Move on without knowing)
+P09147 [would_you_rather] Would you rather fall for someone effortlessly charming or someone who quietly memorizes your tiny details? (Effortlessly charming; Memorizes tiny details)
+P09148 [would_you_rather] Would you rather slip into a dimly lit jazz lounge in your sharpest outfit or chase the coastline in a convertible at dusk? (Dimly lit jazz lounge; Coastal drive at dusk)
+P09149 [would_you_rather] Would you rather have a personal chauffeur or a personal masseuse? (Have a personal chauffeur; A personal masseuse)
+P09150 [would_you_rather] {player_name}, would you rather have {partner_name} pass you a cheeky note right here or get a slow smile from them when you open the door at home? (A cheeky note here; A slow smile at home)
+P09151 [would_you_rather] Would you rather have a personal chef or a personal trainer? (Have a personal chef; A personal trainer)
+P09152 [would_you_rather] Would you rather pause all social media for a full year or move to a new city every twelve months? (Pause social media; New city yearly)
+P09153 [would_you_rather] Would you rather hear a polite clap every time you finish a sentence or hear your own laugh echo at half speed? (Polite clap; Slow laugh echo)
+P09154 [would_you_rather] Would you rather live where clouds smell like fresh popcorn or where puddles sparkle like glitter? (Popcorn-scented clouds; Glitter puddles)
+P09155 [would_you_rather] Would you rather live in a world with no color or a world with no sound? (Live in a world with no color; A world with no sound)
+P09156 [would_you_rather] Would you rather live without your smartphone or without your computer/laptop? (Live without your smartphone; Without your computer/laptop)
+P09157 [would_you_rather] Would you rather sneeze confetti in every quiet room or squeak like a rubber duck when you sit down? (Sneeze confetti; Squeak like a rubber duck)
+P09158 [would_you_rather] Would you rather live in a world where everyone can control their dreams or a world where everyone can control their emotions? (Live in a world where everyone can control their dreams; A world where everyone can control their emotions)
+P09159 [would_you_rather] Would you rather have the power to control your own dreams or have the power to enter other people's dreams? (Have the power to control your own dreams; Have the power to enter other people's dreams)
+P09160 [would_you_rather] Would you rather have the power to control the outcome of your dreams or have the power to control the outcome of real-life events? (Have the power to control the outcome of your dreams; Have the power to control the outcome of real-life events)
+P09161 [would_you_rather] Would you rather have the power to manipulate time or control the elements? (Have the power to manipulate time; Control the elements)
+P09162 [would_you_rather] Would you rather have the power to control gravity or have the power to control magnetism? (Have the power to control gravity; Have the power to control magnetism)
+P09163 [would_you_rather] Would you rather have the power of mind control or the power of teleportation? (Have the power of mind control; The power of teleportation)
+P09164 [would_you_rather] Would you rather have your eye-rolls counted out loud or your excuses ranked? (Count my eye-rolls; Rank my excuses)
+P09165 [would_you_rather] Would you rather live in a world where everyone is a genius or a world where everyone is incredibly creative? (Live in a world where everyone is a genius; A world where everyone is incredibly creative)
+P09166 [would_you_rather] Would you rather read one honest letter from your future self or erase one cringey hallway memory? (Letter from future; Erase hallway cringe)
+P09167 [would_you_rather] Would you rather surrender half your crispest fries to {partner_name} after they said 'not hungry' or give up the TV remote for a month? (Lose half the fries; Lose TV remote)
+P09168 [would_you_rather] Would you rather eat only foods that crunch too loudly or only foods that require a tiny slippery fork? (Loudly crunchy only; Tiny slippery fork)
+P09169 [would_you_rather] Would you rather survive five merciless rapid truths in a row or take two mystery wildcard dares sight unseen? (Five straight rapid truths; Two unknown wildcard dares)
+P09170 [would_you_rather] Would you rather unlock a note revealing what your partner thought the second you met or read the surprise date list they kept hidden? (First-meeting note; Hidden date list)
+P09171 [would_you_rather] Would you rather lock in permanent four-day workweeks or double your paid vacation days forever? (Four-day weeks forever; Double vacation days yearly)
+P09172 [would_you_rather] Would you rather freeze the whole room for ten silent seconds once a day or rewind one dramatic surprise sneeze? (Pause everyone ten seconds; Rewind one loud sneeze)
+P09173 [would_you_rather] Would you rather replay your favorite summer evening once more or preview the happiest day of next year? (Replay favorite summer; Preview next year's peak)
+P09174 [would_you_rather] Would you rather be followed by nine polite geese all day or get a standing ovation every time you sit down? (Nine polite geese; Sit-down ovation)
+P09175 [would_you_rather] Would you rather have the power to heal others or the power to resurrect the dead? (Have the power to heal others; The power to resurrect the dead)
+P09176 [would_you_rather] Would you rather be stranded on a deserted island or lost in a dense forest? (Be stranded on a deserted island; Lost in a dense forest)
+P09177 [would_you_rather] Would you rather be stranded on a deserted island with your worst enemy or with no one at all? (Be stranded on a deserted island with your worst enemy; With no one at all)
+P09178 [would_you_rather] Would you rather have a personal teleportation device or the power to instantly learn and master any skill? (Have a personal teleportation device; The power to instantly learn and master any skill)
+P09179 [would_you_rather] Would you rather let {target_name} reorganize the spice rack or choose every Sunday documentary for a year? (Reorganize spice rack; Pick every documentary)
+P09180 [would_you_rather] Would you rather trigger a sitcom laugh track after every joke or dramatic thunder after every sigh? (Sitcom laugh track; Dramatic thunder cue)
+P09181 [would_you_rather] Would you rather have to start every goodbye ten minutes early or have to finish every introduction with one unnecessary fact? Pick one and try it now. (Early goodbye; Extra introduction fact)
+P09182 [would_you_rather] Would you rather learn everyone's secret skill or keep yours hidden forever? (Learn theirs; Keep mine secret)
+P09183 [would_you_rather] Would you rather live in a world where everyone tells the truth or a world where everyone's thoughts are visible? (Live in a world where everyone tells the truth; A world where everyone's thoughts are visible)
+P09184 [would_you_rather] Would you rather live in a world where everyone has superpowers or live in a world where magic exists? (Live in a world where everyone has superpowers; Live in a world where magic exists)
+P09185 [would_you_rather] Would you rather stay near the streets where everyone knows your history or start fresh where nobody expects your old self? (Stay near familiar roots; Start fresh somewhere new)
+P09186 [would_you_rather] Would you rather have the power to stop time at will or have the power to fast forward time? (Have the power to stop time at will; Have the power to fast forward time)
+P09187 [would_you_rather] Would you rather live in a world where everyone can read minds or live in a world where everyone can fly? (Live in a world where everyone can read minds; Live in a world where everyone can fly)
+P09188 [would_you_rather] Would you rather let the group read your top five Spotify repeats or scroll your saved memes folder? (Spotify repeats; Saved memes folder)
+P09189 [would_you_rather] Would you rather have the power to see the future or have the power to rewrite history? (Have the power to see the future; Have the power to rewrite history)
+P09190 [would_you_rather] Would you rather receive one honest postcard from your future self or answer one riddle about next summer? (Future self postcard; Next summer riddle)
+P09191 [would_you_rather] Would you rather have the power to read minds or to see into the future? (Have the power to read minds; To see into the future)
+P09192 [would_you_rather] Would you rather be gently told a hard truth today, or be left to work it out for yourself two years from now? (Tell me today; Let me find it)
+P09193 [would_you_rather] {player_name}, would you rather learn one small gesture {partner_name} remembers from before you knew them well or hear about one quiet sign they trust you now? (An early small gesture; A quiet sign of trust now)
+P09194 [would_you_rather] Would you rather let the group pick your next haircut or your next outfit? (My next haircut; My next outfit)
+P09195 [would_you_rather] Would you rather get roasted for your handwriting or your laugh? (My handwriting; My laugh)
+P09196 [would_you_rather] Would you rather answer one yes-or-no question honestly or do a dare they pick? (Honest answer; Their dare)
+P09197 [would_you_rather] Would you rather live in a world without internet or live in a world without television? (Live in a world without internet; Live in a world without television)
+P09198 [would_you_rather] Would you rather learn who talks about you most, or what they say? (Who talks; What they say)
+P09199 [would_you_rather] Would you rather let this table pick your ringtone for a week or choose your lock screen wallpaper for a month? (Friends pick your ringtone; Friends pick your phone wallpaper)
+P09200 [would_you_rather] Would you rather live in a world with no wars or live in a world with no poverty? (Live in a world with no wars; Live in a world with no poverty)
+P09201 [would_you_rather] Would you rather be questioned by the whole group or by the nosiest person? (The whole group; The nosiest person)
+P09202 [would_you_rather] Would you rather open your partner's sealed prediction of how you two will be in ten years or write one they get to open? (Open their prediction; Write one for them)
+P09203 [would_you_rather] Would you rather have the power of super strength or super speed? (Have the power of super strength; Super speed)
+P09204 [would_you_rather] Would you rather have unlimited wealth or have unlimited wisdom? (Have unlimited wealth; Have unlimited wisdom)
+P09205 [would_you_rather] Would {couple_1_player_1} and {couple_1_player_2} alongside {couple_2_player_1} and {couple_2_player_2} rather face a blindfold cupcake bake-off or a duet karaoke battle? (Blindfold cupcake bake-off; Duet karaoke battle)
+P09206 [would_you_rather] Would you rather say your boldest opinion now or let the group guess it? (Say it now; Let them guess)
+P09207 [would_you_rather] Would you rather tell someone you like them first or make them guess from three very obvious clues? (Confess first; Three obvious clues)
+P09208 [would_you_rather] Would you rather have the ability to speak any language fluently or have perfect pitch? (Have the ability to speak any language fluently; Have perfect pitch)
+P09209 [would_you_rather] {player_name}, would you rather turn your clumsiest outing with {partner_name} into a sitcom pilot or pitch your best trip as a thriller? (Clumsiest outing sitcom; Best trip thriller)
+P09210 [would_you_rather] Would you rather have the group draw your portrait with their eyes closed or write the slogan printed under it? (Eyes-closed portrait; Group-written slogan)
+P09211 [would_you_rather] Would you rather ride the tallest rollercoaster front row with zero hands or tackle a pitch-dark mystery escape room? (Front row mega rollercoaster; Nighttime escape-room blackout)
+P09212 [would_you_rather] Would you rather confess a small rule you broke or act it out? (Confess it; Act it out)
+P09213 [would_you_rather] Would you rather listen to a sarcastic crow narrate your walks or hear your houseplant give blunt advice? (Sarcastic neighborhood crow; Honest talking houseplant)
+P09214 [would_you_rather] Would you rather know who secretly had a crush on you or hear every first impression spoken aloud? (Know every unspoken crush; Hear every honest impression)
+P09215 [would_you_rather] Would you rather let {partner_name} narrate your every errand aloud for a day or pick every outfit you wear for a month? (Narrate every errand; Pick every outfit)
+P09216 [would_you_rather] Would you rather hand over your saved meme folder for inspection or read your last three sent voice-note transcripts aloud? (Saved meme folder; Voice-note transcripts)
+P09217 [would_you_rather] Would you rather hear a tiny bell whenever you forget why you walked into a room or hear a gong whenever you remember? Each side demonstrates their sound. (Forgotten bell; Remembering gong)
+P09218 [would_you_rather] Would you rather send a bold flirty voice note right now or receive a fearless honest compliment from your crush? (Send bold voice note; Hear fearless compliment)
+P09219 [would_you_rather] {player_name}, would you rather receive a thoughtful postcard from a trip or a sweet voice note explaining why someone thought of you? (Thoughtful trip postcard; Sweet voice note)
+P09220 [would_you_rather] Would you rather have to whisper every pizza order like a spy or narrate your own footsteps in slow motion? (Spy pizza orders; Narrated footsteps)
+P09221 [would_you_rather] Would you rather see glowing footprints left by whoever raided the cookies or hear a doorknob whisper playful clues? (Glowing snack footprints; Talking doorknob warnings)
+P09222 [would_you_rather] Would you rather have a secret admirer leave clever riddles in your locker or tell you straight up in person with a grin? (Clever locker riddles; Honest grinning confession)
+P09223 [would_you_rather] {player_name}, would you rather tell {target_name} the exact move that makes you lean closer on date one or admit the tiny green flag that shatters your cool? (Move that draws you close; Green flag breaking composure)
+P09224 [would_you_rather] Would you rather present alone with zero notes or share a podium with a teammate who only wrote the title slide? (Solo with zero notes; Chaotic teammate)
+P09225 [would_you_rather] Would you rather hear {partner_name} tell a stranger how you met or tell their older self why you still get along? (Hear the story of meeting; Hear why it still works)
+P09226 [would_you_rather] Would you rather get an applause sign over your head when you tell a joke or a tiny drumroll whenever you change your mind? (Applause sign; Tiny drumroll)
+P09227 [would_you_rather] Would you rather share a room with someone who sets the thermostat to Arctic glacier or tropical greenhouse? (Arctic glacier room; Tropical greenhouse room)
+P09228 [would_you_rather] Would you rather confess your smoothest bold move tonight or let the table craft your next bio? (Confess smoothest bold move; Table crafts your bio)
+P09229 [would_you_rather] Would you rather share deep 2 a.m. truths over dim lamplight or laugh through an unhurried sunrise breakfast in cozy sweaters? (2 a.m. dim-light truths; Sunrise breakfast in sweaters)
+P09230 [would_you_rather] Would you rather tell your crush one honest thought or hear one of theirs? (Tell mine; Hear theirs)
+P09231 [would_you_rather] Would you rather sit through a two-hour summer power cut or tell ghost stories under one dim torch? (Two-hour power cut; Ghost stories by torch)
+P09232 [would_you_rather] Would you rather share an AC room locked at 28 degrees or sit right under a wobbling hostel fan? (AC locked at 28; Wobbling hostel fan)
+P09233 [would_you_rather] Would you rather share your worst flirting fail or rate everyone's flirting? (My worst fail; Rate everyone)
+P09234 [would_you_rather] Would you rather have the power to make anyone instantly like you or have the power to make anyone tell the truth? (Have the power to make anyone instantly like you; Have the power to make anyone tell the truth)
+P09235 [would_you_rather] Lock together: would you rather sneak a bold hallway kiss at a party or trade teasing notes across dinner? (Bold hallway kiss; Teasing dinner notes)
+P09236 [would_you_rather] {player_name} and {target_name}: would you rather lift off in a sunrise canyon balloon or soar together on a twilight mountain zipline? (Dawn canyon hot-air balloon; Starlit mountain zipline duo)
+P09237 [would_you_rather] Would you rather have a friend who remembers every birthday or one who can fix any bike? (Birthday rememberer; Bike fixer)
+P09238 [would_you_rather] Would you rather have a friend plan your whole birthday or write one page about why they are glad you were born? (Plan the day; Write the page)
+P09239 [would_you_rather] Would you rather surrender the thermostat to {partner_name} forever or let them wrap all your friends' birthday gifts? (Surrender the thermostat; They wrap every gift)
+P09240 [would_you_rather] Would your duo rather sneak out early from a party or turn the kitchen into a midnight dancefloor? (Sneak out early together; Kitchen midnight dancefloor)
+P09241 [would_you_rather] Would you rather let your best friend design your birthday cake flavor from scratch or pick the theme costume for your next family dinner? (Friend-designed cake flavor; Friend-picked dinner costume)
+P09242 [would_you_rather] Team pick: would you rather eat icing-only birthday cake or sing the happy-birthday song in opera voice? (Icing-only cake; Opera birthday song)
+P09243 [would_you_rather] {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, with your own partner only: would you rather crash a sangeet dance-off or host a midnight pool party? (Crash a sangeet dance-off; Host a midnight pool party)
+P09244 [would_you_rather] Would you rather run a lost-button shop with your own tiny counter or a ferry that only carries dogs? (Lost-button shop; Ferry for dogs)
+P09245 [would_you_rather] Would you rather let a golden retriever plan your vacation or let a sleepy cat choose your dinner every night? (Golden retriever vacation; Sleepy cat dinner)
+P09246 [would_you_rather] Would you rather have a parrot that repeats your complaints or a dog that sighs whenever you talk? (Complaint parrot; Sighing dog)
+P09247 [would_you_rather] Would you rather have a pocket-sized dragon or a pet unicorn? (Have a pocket-sized dragon; A pet unicorn)
+P09248 [would_you_rather] Would you rather boldly defend your own partner's wildest story with zero facts or call out their bluff right at the table? (Back their wild bluff; Expose their poker face)
+P09249 [would_you_rather] Would you rather accidentally call a date by the wrong name or forget your wallet when the dessert bill drops? (Wrong name slip; Forgotten wallet panic)
+P09250 [would_you_rather] Would you rather forget a neighbor's name for five years straight or accidentally call them by their dog's name? (Forget name five years; Use their dog's name)
+P09251 [would_you_rather] Would you rather field behind a thorny bush all Sunday or argue against the bat owner's one-hand-one-tip call? (Field behind thorns; Argue with bat owner)
+P09252 [would_you_rather] Would {couple_1_player_1} and {couple_1_player_2} along with {couple_2_player_1} and {couple_2_player_2} rather swap cheesy vacation slideshows or read their very first chat thread? (Cheesy vacation slideshows; Very first chat thread)
+P09253 [would_you_rather] Would {couple_1_player_1} and {couple_1_player_2} along with {couple_2_player_1} and {couple_2_player_2} rather host game night phones-free or swap childhood vacation stories? (Phones-free game night; Childhood trip stories)
+P09254 [would_you_rather] Would you rather have autocorrect swap every 'hello' with 'howdy partner' or end texts with a drumroll emoji? (Auto-howdy greeting; Drumroll emoji ending)
+P09255 [would_you_rather] Would you rather endure {partner_name}'s loud scrolling at bedtime or their dramatic side-eye when you forget a text? (Loud bedtime scrolling; Dramatic text side-eye)
+P09256 [would_you_rather] Would you rather swap closets with your best friend for a week or let them name every playlist on your phone for a month? (Swap closets a week; Let them name playlists)
+P09257 [would_you_rather] Would you rather send an overly formal 'warm regards' text to your best friend or read the doctor's 2014 magazine for an hour? (Warm regards text; 2014 magazine)
+P09258 [would_you_rather] Would you rather read a hidden chat thread your friends started planning your birthday or uncover an old secret diary from fifth grade? (Birthday planning chat; Fifth-grade secret diary)
+P09259 [would_you_rather] {player_name}, would you rather receive a cheeky flirty text at 2 p.m. or a thoughtful bouquet waiting after a long day? (Cheeky 2 p.m. text; Thoughtful waiting bouquet)
+P09260 [would_you_rather] Would you rather call your date by their friend's name twice in a row or let out a startling snort-laugh during a hushed candlelit silence? (Use wrong name twice; Loud snort-laugh in silence)
+P09261 [would_you_rather] Would you rather wear squeaky clown shoes to every mall trip or speak like a pirate during every phone call? (Squeaky clown shoes; Pirate phone voice)
+P09262 [would_you_rather] Would you rather answer every call on speakerphone in public or keep a loud duck-quack ringtone for one year? (Public speakerphone; Duck-quack ringtone)
+P09263 [would_you_rather] Would you rather end a work call by saying 'love you', or wave goodbye for a full minute while unable to leave? (Say 'love you'; Wave for a full minute)
+P09264 [would_you_rather] Would you rather use a duck quack as your ringtone forever or type every text in ALL CAPS? (Duck quack ringtone; Always ALL CAPS texts)
+P09265 [would_you_rather] Would you rather send every message in ALL CAPS forever or replace every period with three emojis? (ALL CAPS forever; Three emojis always)
+P09266 [would_you_rather] Would you rather have every phone ringtone play duck quacks OR have your shoes squeak loudly on every carpet for a week? (Duck-quack ringtones; Squeaky carpet shoes)
+P09267 [would_you_rather] Would you rather let your group chat pick your haircut for six months or control your phone wallpaper for a year? (Group picks haircut; Group picks wallpaper)
+P09268 [would_you_rather] Would you rather have every coworker read your Friday meme chat or hear your morning shower singing? (Friday meme chat; Morning shower singing)
+P09269 [would_you_rather] Would you rather let your partner pick your phone ringtone or control every weekend takeout order for a month? (Let partner pick your ringtone; Let partner control takeout orders)
+P09270 [would_you_rather] Would you rather reply only in reaction GIFs for a week or end every text with a rhyming couplet? (Reply in GIFs for a week; End texts with tiny poem)
+P09271 [would_you_rather] Would you rather send an unfinished crush draft or let this table grade your latest flirting messages? (Accidentally send a draft poem; Let friends review your last date chat)
+P09272 [would_you_rather] Would you rather read your partner's earliest draft text before your first date or peek at their secret surprise gift list? (Earliest draft text; Secret surprise list)
+P09273 [would_you_rather] Would you rather get a puzzle that spells out a nice message or a friend's terrible but heartfelt song about you? (Puzzle with a message; Heartfelt bad song)
+P09274 [would_you_rather] Would you rather have every group chat announce when you screenshot or broadcast the exact time you snoozed your alarm? (Announce every screenshot; Broadcast alarm snoozes)
+P09275 [would_you_rather] Would you rather reveal your phone alarm list to the room or let the group rename your home-screen folders for a day? (Reveal alarm list; Group renames folders)
+P09276 [would_you_rather] Would you rather let the group rename all your phone folders for a month or pick your ringtone for every call this week? (Rename phone folders; Pick every ringtone)
+P09277 [would_you_rather] Would you rather narrate your most chaotic date disaster or read your very first dating app bio aloud? (Livestream your worst date story; Read your first dating bio aloud)
+P09278 [would_you_rather] Would you rather have wildly wrong autocorrect forever or only communicate through voice-to-text messages? (Wildly wrong autocorrect forever; Only send voice-to-text messages)
+P09279 [would_you_rather] Would you rather spend 24 hours texting strictly in ALL CAPS or only replying with dramatic voice notes? (Text only in ALL CAPS; Only send voice notes)
+P09280 [would_you_rather] Would you rather leak one chaotic group-chat voice note or let the table rename your contacts for a day? (Leak one chaotic voice note; Table renames contacts 24h)
+P09281 [would_you_rather] Would you rather share your messy bedroom background on a boss call or accidentally unmute mid-sneeze? (Messy room on boss call; Unmuted mid-sneeze blast)
+P09282 [would_you_rather] Would you rather read aloud your smoothest sent flirt text or confess your wildest harmless weekend plot twist? (Share last sent flirty text; Share boldest weekend story)
+P09283 [would_you_rather] {player_name}, would you rather have your crush send you a 'good morning, good luck today' text or ask you to tell them how your big day went after? (Morning good-luck text; Evening debrief check-in)
+P09284 [would_you_rather] Would you rather accidentally like a date's three-year-old photo or send a flirty text meant for someone else? (Like an ancient photo; Misdirected flirty text)
+P09285 [would_you_rather] Would you rather get unexpected bangs right before picture day or sit through a forty-minute barber head massage? (Unexpected photo-day bangs; Forty-minute head massage)
+P09286 [would_you_rather] Would you rather blink in every group photo for a year or sneeze right as the photographer shouts cheese? (Blink in every photo; Sneeze on cheese)
+P09287 [would_you_rather] Would you rather blink in every group photo forever or laugh three seconds before every punchline? (Blink in every group photo; Laugh right before big punchlines)
+P09288 [would_you_rather] {player_name}, would you rather display your blurriest laughing selfie with {partner_name} in the living room or print your funniest chat typo on a fridge magnet? (Blurry laughing selfie; Funny typo fridge magnet)
+P09289 [would_you_rather] Would you rather keep a goofy four-frame photo booth print or one candid sunset picture taken when you were mid-laugh? (Photo booth print; Candid sunset laugh)
+P09290 [would_you_rather] Would you rather let your group chat choose your profile photo for a week or hand them your speaker queue for an entire road trip? (Group picks profile photo; Group controls playlist)
+P09291 [would_you_rather] Would you rather use your wildest rollercoaster scream face as your profile pic or ringtone for a whole year? (Profile pic; Ringtone)
+P09292 [would_you_rather] Would you rather accidentally like a five-year-old vacation photo or send a voice note that sounds like sneezing? (Like an old photo; Sneezing voice note)
+P09293 [would_you_rather] Would you rather post your blurriest group photo as your main profile pic or sing the farewell anthem solo? (Post blurriest group photo; Sing farewell anthem solo)
+P09294 [would_you_rather] Would you rather redo your worst photo pose or your old favorite dance? (Worst photo pose; Old favorite dance)
+P09295 [would_you_rather] Would {couple_1_player_1} and {couple_1_player_2} along with {couple_2_player_1} and {couple_2_player_2} rather cook mystery-bag pasta or share awkward first-date photos? (Mystery-bag pasta night; Awkward first-date photos)
+P09296 [would_you_rather] Would you rather run a compliment booth at the school fair or write love horoscopes for the school newsletter? (Compliment booth; Love horoscopes)
+P09297 [would_you_rather] Would you rather take a messy pottery class with {partner_name} or build a tiny windowsill herb garden together? (Messy pottery class; Windowsill herb garden)
+P09298 [would_you_rather] Would you rather have your ringtone blast a yodeling track during exams or accidentally clap after every presentation? (Yodeling exam ringtone; Accidental solo clap)
+P09299 [would_you_rather] Would you rather catch your crush grinning at you across a crowded café or get an unexpected 'save me a seat' text before class? (Café eye-contact grin; Save-me-a-seat text)
+P09300 [would_you_rather] Would you rather read a note from yourself five years ahead or delete one cringe memory from middle school? (Future-self note; Delete one cringe memory)
+P09301 [would_you_rather] Would you rather forget the middle line of a school stage poem while smiling bravely or drop your cardboard tree prop mid-applause? (Smile past blank line; Topple cardboard tree)
+P09302 [would_you_rather] Would you rather sneeze loudly in a quiet exam hall or trip lightly right beside the stage mic? (Loud exam hall sneeze; Stage mic stumble)
+P09303 [would_you_rather] Would you rather enjoy free first-class flights forever or a personal chef cooking every weeknight dinner? (First-class flights; Personal weeknight chef)
+P09304 [would_you_rather] Would you rather have your old school essays read out or your childhood drawings shown? (Old essays; Childhood drawings)
+P09305 [would_you_rather] Would you rather be a famous singer or a world-class dancer? (Be a famous singer; A world-class dancer)
+P09306 [would_you_rather] Would you rather read what a teacher honestly thought of you at nine, or what a mentor expects of you in ten years? (Teacher's view of little me; Mentor's ten-year forecast)
+P09307 [would_you_rather] Would you rather find out who secretly nominated you for class president or read a locker note from 2016? (Secret nominator reveal; Mystery 2016 note)
+P09308 [would_you_rather] Would you rather catch {target_name} watching an episode ahead without you or eating the last leftover slice? (Watched episode ahead; Ate last slice)
+P09309 [would_you_rather] Would you rather carry a compass that always points to lost socks or a glowing map that only shows shortcuts to bakeries? (Treasure compass; Midnight map)
+P09310 [would_you_rather] Would you rather answer one bold anonymous question from the table or deliver a flirtatious movie-star toast? (Answer one spicy anonymous question; Perform a bold ten-second toast)
+P09311 [would_you_rather] Would you rather win a mystery locker full of arcade tickets or get randomly bumped to front-row seats at a show? (Random arcade ticket jack; Surprise concert seat upgrade)
+P09312 [would_you_rather] Would you rather lose both movie armrests for three hours or drop your whole tub of popcorn silently? (Zero armrests all movie; Drop entire popcorn tub)
+P09313 [would_you_rather] Would you rather organize a surprise locker note for a friend or host a backyard movie night with fairy lights? (Surprise locker note; Backyard movie night)
+P09314 [would_you_rather] Would you rather freestyle a thirty-second rap at a school talent show or let your best friend answer your next five harmless texts? (Freestyle rap on stage; Friend sends five texts)
+P09315 [would_you_rather] Would you rather show up one full hour early to a party or walk in right during the big speech? (Show up an hour early; Enter during the speech)
+P09316 [would_you_rather] Would you rather have friends who surprise you on your birthday or friends who show up unasked on moving day? (Birthday surprise crew; Unasked moving-day crew)
+P09317 [would_you_rather] Would you rather be a character in a video game or in a movie? (Be a character in a video game; In a movie)
+P09318 [would_you_rather] Would you rather end every text with 'kind regards' for a month or reply solely with dramatic movie GIFs? ('Kind regards' forever; Only movie GIFs)
+P09319 [would_you_rather] Would you rather let the group inspect your skipped songs or show your oldest embarrassing phone wallpaper? (Share top 5 skipped songs; Reveal oldest phone wallpaper)
+P09320 [would_you_rather] {player_name} vs {target_name}: would you rather show your top 3 emoji recents or read your latest food order total? (Show top 3 recent emojis; Read latest food order total)
+P09321 [would_you_rather] Would you rather survive one full month without headphones or one full month without streaming shows? (No headphones month; No streaming shows)
+P09322 [would_you_rather] Would you rather host a pancake Sunday every month or run a neighborhood movie night on the lawn once a season? (Monthly pancake Sunday; Seasonal lawn movie night)
+P09323 [would_you_rather] Would you rather sing along at an indie outdoor concert or watch a nostalgic movie under the stars? (Outdoor indie concert; Movie under the stars)
+P09324 [would_you_rather] Would you rather confess your sneakiest party crush or recreate your boldest movie flirt line right now? (Confess sneakiest party crush; Deliver boldest flirt line)
+P09325 [would_you_rather] Would you rather send every voice note at double speed forever or reply exclusively using dramatic movie screenshots? (Double-speed voice notes; Movie screenshot replies)
+P09326 [would_you_rather] Would you rather have a movie-trailer voiceover narrate every trip to the fridge or play kazoo fanfare when you sneeze? (Movie-trailer fridge narrator; Kazoo fanfare sneezes)
+P09327 [would_you_rather] Would you rather have floating subtitles show your sarcasm or hear every whisper echo like a canyon? (Dramatic floating subtitles; Echo on every whisper)
+P09328 [would_you_rather] {player_name}, would you rather show {partner_name} one place from your life before you met or go back to a place they remember from theirs? Say where you'd start. (Show them your old place; Visit their old place)
+P09329 [would_you_rather] In a film, would you rather confess by stadium scoreboard or by cake with slightly misspelled icing? (Stadium scoreboard; Misspelled cake)
+P09330 [would_you_rather] Would you rather accidentally call your coach 'Mom' once or sneeze during a dead-silent pop quiz? (Call coach 'Mom'; Echoing quiz sneeze)
+P09331 [would_you_rather] Would you rather attend a daily 7 AM team meeting with no agenda or sit on hold with airline support twice a week? (7 AM meeting; Airline hold music)
+P09332 [would_you_rather] Would you rather solve an escape room alone with extra time or lead a chaotic team with half the clues missing? (Solo with extra time; Team with missing clues)
+P09333 [would_you_rather] Would you rather have a dramatic sports announcer call your morning tooth-brushing or a brass band play whenever you find your keys? (Morning announcer; Key-finding brass band)
+P09334 [would_you_rather] Team pick: would you rather read morning-assembly news in slow motion or lead the stretch drill? (Slow-motion assembly news; Lead the stretch drill)
+P09335 [would_you_rather] Would you rather spend an entire road trip listening to {partner_name}'s 2012 playlist or endure their backseat GPS coaching? (2012 playlist; Backseat GPS coaching)
+P09336 [would_you_rather] Would you rather belt a dramatic power ballad duet in front of strangers or wear cheesy matching sunglasses all brunch? (Public duet; Matching brunch shades)
+P09337 [would_you_rather] Would you rather sport crooked homemade bangs for a month or wear one slightly squeaky bowling shoe everywhere? (Crooked bangs; Squeaky shoe)
+P09338 [would_you_rather] Team pick: would you rather bench your IPL captain all season or let rival squad pick your Instagram bio? (Bench IPL captain all season; Rivals write your Insta bio)
+P09339 [would_you_rather] Would you rather be matched with someone by your best friend or by a quiz about your favorite sandwich fillings? (Best friend picks; Sandwich quiz picks)
+P09340 [would_you_rather] Would you rather take four hilarious photo-booth prints with someone you like or paint matching mugs at a quiet pottery studio? (Hilarious photo-booth prints; Matching painted mugs)
+P09341 [would_you_rather] Team debate: would you rather give up late-night canteen momos or surrender the common-room TV remote all semester? (Give up late-night momos; Surrender the TV remote)
+P09342 [would_you_rather] Would you rather get a matching polaroid tucked into your phone case or a doodle drawn on the corner of your class notes? (Polaroid in phone case; Doodle on class notes)
+P09343 [would_you_rather] Team dilemma: would you rather drop your worst karaoke clip in the family group or pay for everyone's chai? (Drop karaoke clip in family group; Pay for everyone's chai)
+P09344 [would_you_rather] Would you rather pay for an unused gym membership a full year or have your trainer check your fridge every Sunday? (Unused gym all year; Trainer inspects fridge)
+P09345 [would_you_rather] Would you rather start cheering for the wrong side in a close match or win a prize while the host uses the wrong name for you? (Cheer for the wrong side; Win under the wrong name)
+P09346 [would_you_rather] Would you rather play a game where all the sports commentary is about the wrong match or where the fans know twice as much as the referee? (Wrong-match commentary; Expert fans)
+P09347 [would_you_rather] Would you rather sit silently through a parent-teacher conference or take a surprise pop quiz in gym theory? (Awkward conference; Surprise gym quiz)
+P09348 [would_you_rather] {player_name} and {target_name}, would you rather get lost in an outdoor night market tasting street snacks or race pedal boats across a park lake? (Night market snacks; Park lake pedal boats)
+P09349 [would_you_rather] {player_name} and {target_name}: would you rather book tandem skydives together or race across a moonlit canyon zipline? (Tandem jump holding hands; Night canyon zipline rush)
+P09350 [would_you_rather] {player_name} and {target_name}, would you rather ride a glowing Ferris wheel at dusk or race each other on bumper cars while laughing? (Glowing Ferris wheel at dusk; Laughing on bumper cars)
+P09351 [would_you_rather] {player_name} and {target_name}, would you rather share oversized cotton candy at a fair or race go-karts for runner-up-buys-ice-cream stakes? (Fair cotton candy share; Go-karts ice-cream race)
+P09352 [would_you_rather] Would you rather race shopping carts through an empty toy store or play giant hide-and-seek inside a closed science museum? (Toy store cart race; Museum hide-and-seek)
+P09353 [would_you_rather] Teams, would you rather say your best flirting line or act out your worst? (Say the best; Act the worst)
+P09354 [would_you_rather] Would you rather be asked to slow dance in an empty gym or be picked first for a quiz team by someone cute? (Empty-gym slow dance; Picked first for quiz)
+P09355 [would_you_rather] Would your duo rather wear matching loud Bollywood retro outfits or improvise a synchronized dance entry? (Matching retro Bollywood fits; Synchronized dance entry)
+P09356 [would_you_rather] Team pick: would you rather keep a cringe cartoon ringtone all month or narrate cricket live for an hour? (Cringe cartoon ringtone; Live cricket commentary)
+P09357 [would_you_rather] Would you rather have a sports commentator narrate your locker visits or a gong sound whenever you raise your hand? (Locker commentator; Hand-raise gong)
+P09358 [would_you_rather] {player_name} and {target_name}, would you rather wear subtly matching hoodies on a cool walk or share a giant dessert with two spoons? (Matching cozy hoodies; Giant dessert with two spoons)
+P09359 [would_you_rather] Would you rather fold fitted bedsheets with zero mistakes forever or never wait in another grocery checkout line? (Master fitted sheets; Zero checkout lines)
+P09360 [would_you_rather] Would you rather steer a shopping cart with one screaming wheel forever or always get stuck behind a slow aisle-blocker? (Screaming rebel wheel; Slow aisle-blocker)
+P09361 [would_you_rather] Would you rather push a grocery cart with one wobbly screaming wheel or carry nine items with zero basket? (Wobbly cart; No-basket juggle)
+P09362 [would_you_rather] Would you rather let {partner_name} steer every grocery cart forever or pick every single holiday-card outfit? (Partner steers every cart; Partner picks card outfits)
+P09363 [would_you_rather] Would you rather get stuck in a twenty-minute neighbor chat together or share one screaming grocery cart across town? (Twenty-minute neighbor chat; Screaming grocery cart)
+P09364 [would_you_rather] On a huge presentation, would you rather forget to mute a dramatic yawn or share the wrong grocery tab? (Unmuted giant yawn; Shared grocery tab)
+P09365 [would_you_rather] Would you rather spend a gap year mastering one creative craft at home or traveling by train with a single backpack? (Master a craft at home; Train travel with a backpack)
+P09366 [would_you_rather] {player_name} and {target_name}, would you rather plan a cozy train trip to the hills or explore a sunny coastal town by bicycle? (Cozy train to the hills; Coastal town by bicycle)
+P09367 [would_you_rather] Would you rather let your partner write all your social captions for a week or pick every song on your commute for a month? (Partner writes social captions; Partner controls commute music)
+P09368 [would_you_rather] Would you rather chat with neighborhood squirrels or commute everywhere on a reliable pelican taxi? (Chat with friendly squirrels; Borrow a pelican air taxi)
+P09369 [would_you_rather] Would you rather stand nose-to-glass at rush-hour metro doors or miss your stop watching one funny reel? (Nose pressed to door; Miss stop watching reel)
+P09370 [would_you_rather] Would you rather share a scenic overnight sleeper train cabin or wake up on a quiet coastal terrace? (Scenic overnight train cabin; Quiet coastal villa terrace)
+P09371 [would_you_rather] Would you rather share a slow kiss in the pouring rain or a quiet kiss under midnight stars? (Kiss in the pouring rain; Kiss under midnight stars)
+P09372 [would_you_rather] Would you rather spend a slow Sunday listening to steady porch rain or watching clouds drift across a sunlit field? (Steady porch rain; Sunlit cloud-watching)
+P09373 [would_you_rather] Would you rather live in a romance film where it always rains at key moments or one where a band follows you around? (Perfectly timed rain; Band follows you)
+P09374 [would_you_rather] Would you rather live in a world where it always rains or a world where it never stops snowing? (Live in a world where it always rains; A world where it never stops snowing)
+P09375 [would_you_rather] {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, with your own partner only: would you rather book a stargazing desert camp or private rain-forest cottage? (Stargazing desert camp; Private rainforest cottage)
+P09376 [would_you_rather] Would you rather live out a friends-to-sweethearts movie trope or meet someone charming while reaching for the same umbrella in the rain? (Friends to sweethearts; Same umbrella in the rain)
+P09377 [would_you_rather] Would you rather wake up early to watch fog lift off a lake or stay up late watching snow settle on streetlights? (Morning fog on a lake; Late-night streetlight snow)
+P09378 [would_you_rather] Would you rather share an umbrella during a light spring drizzle or watch fireworks together from a quiet hillside park? (Share an umbrella in drizzle; Watch fireworks from a hillside)
+P09379 [would_you_rather] Would you rather accidentally reply-all with a dramatic meme or sneeze right during wedding vows? (Reply-all meme; Wedding-vow sneeze)
+P09380 [would_you_rather] Would you rather accidentally photobomb every wedding portrait or sneeze during the most dramatic vow pause? (Photobomb every portrait; Sneeze during vows)
+P09381 [would_you_rather] Would you rather attend a wedding where only bitter gourd is served or wear woolens in May heat? (Bitter gourd wedding menu; Woolens in May heat)
+P09382 [would_you_rather] Would you rather clap on the wrong beat at a wedding, or trip right before collecting a trophy? (Wrong-beat wedding clap; Trophy-stage trip)
+P09383 [would_you_rather] Would you rather reach the wedding buffet only after desserts end or get stuck beside the loudest DJ speaker? (Miss all wedding desserts; Sit beside loud DJ)
+P09384 [would_you_rather] Would you rather sit at the wedding kids' table all night or beside the uncle interviewing you about your life plan? (Wedding kids' table; Life-plan uncle)
+P09385 [would_you_rather] Would you rather host a chaotic wedding toast unprepared or headline live karaoke completely sober? (Unprepared wedding toast; Sober live karaoke)
+P09386 [would_you_rather] Would you rather turn up dressed exactly like the groom's grandmother, or exactly like the table decorations? (Grandmother's twin; Walking centrepiece)
+P09387 [would_you_rather] Would you rather endure a stiff dinner with your boss or improvise as a plus-one at a stranger's wedding? (Awkward dinner with your boss; Plus-one at a stranger's wedding)
+P09388 [wrong_answers_only] Wrong answers only: why did two adults check into a boutique hotel on a Tuesday with zero luggage?
+P09389 [wrong_answers_only] Wrong answers only: why do people stand right against the airport baggage carousel like they are guarding a goal?
+P09390 [wrong_answers_only] Wrong answers only: Why do dads arrive at the airport four hours before boarding begins?
+P09391 [wrong_answers_only] Wrong answers only: What official oath does a suitcase zipper swear right before giving up at the airport gate?
+P09392 [wrong_answers_only] Wrong answers only: what secret superpower does {partner_name} unlock right before booking a flight?
+P09393 [wrong_answers_only] Wrong answers only: What prize do passengers think they win by clapping the second a flight lands?
+P09394 [wrong_answers_only] Wrong answers only: the ferry captain comes on the speaker to say, 'First, I'd like to apologise.' For what?
+P09395 [wrong_answers_only] Wrong answers only: By what dark sorcery does a blank group-project deck turn into forty glowing slides at 11:58 PM?
+P09396 [wrong_answers_only] Wrong answers only: Why do baristas spell simple four-letter names like an ancient puzzle?
+P09397 [wrong_answers_only] Wrong answers only: {player_name} & {target_name}, why did the barista write three hearts on one cup?
+P09398 [wrong_answers_only] Wrong answers only: What classified contract makes {player_name} look shockingly innocent whenever {target_name} mentions a mystery cafe date?
+P09399 [wrong_answers_only] Wrong answers only: what inspired someone to post a five-paragraph life lesson about dropping their coffee mug?
+P09400 [wrong_answers_only] Wrong answers only: {selected_subgroup}, what is the elite decoy tactic when your friend's ex walks into the same cafe?
+P09401 [wrong_answers_only] Wrong answers only: what ancient riddle are campers actually trying to solve when folding a pop-up tent back into its bag?
+P09402 [wrong_answers_only] Wrong answers only: why did two campers leave one tent at dawn wearing each other's jumpers? Stick to fictional campers; the best cover story wins.
+P09403 [wrong_answers_only] Wrong answers only: why do people lower the car radio volume when trying to find a street address?
+P09404 [wrong_answers_only] Wrong answers only: why do strangers suddenly pause their entire afternoon to watch one car parallel park?
+P09405 [wrong_answers_only] Wrong answers only: what makes a friend go completely ghost the second someone asks who is driving?
+P09406 [wrong_answers_only] Wrong answers only: why do drivers suddenly turn down the radio volume before attempting to parallel park?
+P09407 [wrong_answers_only] Wrong answers only: what trophy should be handed to a friend who finally parallel-parks on their seventh attempt?
+P09408 [wrong_answers_only] Wrong answers only: why does someone suddenly become irresistible while reversing into a narrow parking space?
+P09409 [wrong_answers_only] Wrong answers only: why does this park bench take reservations, and what would it decline to seat?
+P09410 [wrong_answers_only] Wrong answers only: What wild mission are {player_name} and {target_name} definitely plotting when they step outside 'just to check the car'?
+P09411 [wrong_answers_only] Wrong answers only: what thrilling emergency are park pigeons urgently whispering about when they huddle in a circle?
+P09412 [wrong_answers_only] Wrong answers only: what is the parking meter saving up all those coins for?
+P09413 [wrong_answers_only] Wrong answers only: What is the real secret to surviving a four-hour road trip with your partner?
+P09414 [wrong_answers_only] Wrong answers only: Why do kids ring their rusted bicycle bell five extra times when pedaling uphill slowly?
+P09415 [wrong_answers_only] Wrong answers only: why does clean laundry sit inside the basket for five business days waiting for motivation?
+P09416 [wrong_answers_only] Wrong answers only: what mystical pact keeps the bedroom chair piled with clothes too clean for laundry?
+P09417 [wrong_answers_only] Wrong answers only: why does the laundry chair slowly swallow every clean shirt you own?
+P09418 [wrong_answers_only] Wrong answers only: What royal privilege lets married friends tease singles nonstop and immediately complain about folding laundry?
+P09419 [wrong_answers_only] Wrong answers only: Where do all the single missing socks in {player_name}'s house secretly travel every laundry day?
+P09420 [wrong_answers_only] Wrong answers only: why do partners suddenly remember ten extra chores the exact second you sit down?
+P09421 [wrong_answers_only] Wrong answers only: why do two adults both say 'let us grab lunch soon' and immediately move to different cities?
+P09422 [wrong_answers_only] Wrong answers only: Why does one friend's urgent washroom break always coincide with the dinner bill?
+P09423 [wrong_answers_only] Wrong answers only: why did your date blow out the candle and ask the waiter for a flashlight?
+P09424 [wrong_answers_only] Wrong answers only: What secret prize unlocks when a best friend third-wheels three dinners in a row without checking the time?
+P09425 [wrong_answers_only] Wrong answers only: what happened when {couple_1_player_1} & {couple_1_player_2} tried to help {couple_2_player_1} & {couple_2_player_2} pick one simple brunch spot?
+P09426 [wrong_answers_only] Wrong answers only: what secret pact keeps {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} unstoppable at brunch?
+P09427 [wrong_answers_only] Wrong answers only: what everyone at the table is truly calculating when the dinner check drops silently?
+P09428 [wrong_answers_only] Wrong answers only: Someone at dinner notices you counted yourself twice when ordering. What was the extra meal actually for?
+P09429 [wrong_answers_only] Wrong answers only: Why would a restaurant seat this exact group at the table furthest from the cutlery?
+P09430 [wrong_answers_only] Wrong answers only: what does 'I am fine with literally whatever you want for dinner' legally guarantee?
+P09431 [wrong_answers_only] Wrong answers only: why do group-dinner leftovers magically lose 80 percent of their mass before morning?
+P09432 [wrong_answers_only] Wrong answers only: What does "you pick dinner, anything works" actually mean at 9 PM?
+P09433 [wrong_answers_only] Wrong answers only: Why does this table make the exact same noise as a restaurant when just two people leave to get water?
+P09434 [wrong_answers_only] Wrong answers only: Why does everyone suddenly tie their shoelace when the group dinner bill arrives?
+P09435 [wrong_answers_only] Wrong answers only: why did someone lock eyes across a restaurant, smirk politely, and whisper to their waiter?
+P09436 [wrong_answers_only] Wrong answers only: Why did {player_name} and {target_name} suddenly whisper to each other and smirk right in the middle of dinner?
+P09437 [wrong_answers_only] Wrong answers only: Smooth exit line when you accidentally walk into the middle of two relatives arguing.
+P09438 [wrong_answers_only] Wrong answers only: What secret Morse code are the blinking neighborhood festival lights broadcasting across the street?
+P09439 [wrong_answers_only] Wrong answers only: Why do penguins dress like they are late for a fancy orchestra concert?
+P09440 [wrong_answers_only] Wrong answers only: Where do festival fairy lights really go all year to get tangled into one giant knot?
+P09441 [wrong_answers_only] Wrong answers only: Two people came to dinner with identical place cards. Why is the host refusing to admit they forgot everyone's name?
+P09442 [wrong_answers_only] Wrong answers only: Why do adults playing a board game always put the instruction booklet back in the box right before they need it?
+P09443 [wrong_answers_only] Wrong answers only: why does one piece of chalk move to the other side of the board every time nobody is looking?
+P09444 [wrong_answers_only] Wrong answers only: what does the second envelope say that could make an ordinary board game restart at once?
+P09445 [wrong_answers_only] Wrong answers only: What goes wrong in a game where new rules fall from the ceiling every time someone says that's not fair?
+P09446 [wrong_answers_only] Wrong answers only: why has the host handed the group a card that says "announce the bonus round yourself"?
+P09447 [wrong_answers_only] Wrong answers only: Why was the throw pillow at their house issued a business card? Each couple gets one sentence to announce its job title.
+P09448 [wrong_answers_only] Wrong answers only: why did the garden gnome move three feet closer to the front porch overnight?
+P09449 [wrong_answers_only] Wrong answers only: how do you smoothly exit a 90-minute housewarming lecture about rare indoor plants?
+P09450 [wrong_answers_only] Wrong answers only: why is there a garden flamingo wearing your scarf in the hallway this morning?
+P09451 [wrong_answers_only] Wrong answers only: What top-secret job do garden gnomes perform once everyone falls asleep?
+P09452 [wrong_answers_only] Wrong answers only: why do clinic waiting rooms always stock magazines from six years ago?
+P09453 [wrong_answers_only] Wrong answers only: why does autocorrect wait until you type a normal word to swap in ducking chaos?
+P09454 [wrong_answers_only] Wrong answers only: What scientific force makes a biscuit wait until you look away before snapping into chai?
+P09455 [wrong_answers_only] Wrong answers only: why does every clinic waiting room hand you a wooden clipboard heavier than a frying pan?
+P09456 [wrong_answers_only] Wrong answers only: What is the single decorative crockery set kept locked for 12 years actually waiting for?
+P09457 [wrong_answers_only] Wrong answers only: why do dentist waiting rooms exclusively keep magazines from the year 2011?
+P09458 [wrong_answers_only] Wrong answers only: the dentist looks in your mouth and says, 'Oh, interesting.' What's in there?
+P09459 [wrong_answers_only] Wrong answers only: what secret physics law makes a 45-minute ride wait turn into 90 right as you join?
+P09460 [wrong_answers_only] Wrong answers only: What notification is the room waiting for when everyone suddenly stops talking at once?
+P09461 [wrong_answers_only] Wrong answers only: why do wireless earbuds always wait for the quietest hallway to loudly announce disconnected?
+P09462 [wrong_answers_only] Wrong answers only: What weird force makes a couple tell a single friend 'take your time' and then wait in synchronized silence?
+P09463 [wrong_answers_only] Wrong answers only: what dangerous pact was just sealed by that two-second eye contact across the couch?
+P09464 [wrong_answers_only] Wrong answers only: Why does everyone suddenly study ceiling corners inside a silent apartment lift?
+P09465 [wrong_answers_only] Wrong answers only: what historic purpose does the famous bedroom chair covered in clean clothes actually serve?
+P09466 [wrong_answers_only] Wrong answers only: what does 'living my best life' in a social bio actually translate to?
+P09467 [wrong_answers_only] Wrong answers only: why does the TV remote keep vanishing between the exact same two couch cushions?
+P09468 [wrong_answers_only] Wrong answers only: Why do decorative couch pillows mysteriously double in number overnight?
+P09469 [wrong_answers_only] Wrong answers only: why does one partner insist the sofa needs fourteen decorative throw pillows?
+P09470 [wrong_answers_only] Wrong answers only: What ancient rule invented the bedroom chair dedicated strictly to half-worn hoodies?
+P09471 [wrong_answers_only] Wrong answers only: what secret warning is the third creaky stair trying to whisper to the house?
+P09472 [wrong_answers_only] Wrong answers only: why does one Tupperware lid in every kitchen fit absolutely zero containers?
+P09473 [wrong_answers_only] Wrong answers only: What advice would the food in your friend's fridge give them about their approach to commitment?
+P09474 [wrong_answers_only] Wrong answers only: Why were {player_name} and {target_name} huddled near the fridge whispering like secret agents before dinner?
+P09475 [wrong_answers_only] Wrong answers only: Why is there always exactly one lonely biscuit left inside the kitchen tin?
+P09476 [wrong_answers_only] Wrong answers only: why does your kitchen cabinet mysteriously hold twenty-three coffee mugs for two people?
+P09477 [wrong_answers_only] Wrong answers only: what really happens inside a kitchen when someone orders 'chef's surprise' on a first date?
+P09478 [wrong_answers_only] Wrong answers only: what secret club happens inside the fridge once the door clicks shut?
+P09479 [wrong_answers_only] Wrong answers only: what makes a home cook loudly shout 'it's rustic' right before serving dinner?
+P09480 [wrong_answers_only] Wrong answers only, {player_name}: what was {partner_name} thinking through the first meal you ever cooked for them?
+P09481 [wrong_answers_only] Wrong answers only: What are the three tiny steel dabbas inside every mom's fridge actually hiding?
+P09482 [wrong_answers_only] Wrong answers only: what urgent treaty are two partners negotiating in whispers by the kitchen island?
+P09483 [wrong_answers_only] Wrong answers only: why does assembling one wooden bookshelf leave behind three mysterious extra screws?
+P09484 [wrong_answers_only] Wrong answers only: why does the library have a slot labeled “books I checked out to look interesting”?
+P09485 [wrong_answers_only] Wrong answers only: What suddenly made {player_name} drop their pen the instant {target_name} walked into the library?
+P09486 [wrong_answers_only] Wrong answers only: Why does a tiny whisper in a library instantly echo like a cricket stadium announcer?
+P09487 [wrong_answers_only] Wrong answers only: why is the cheese stall giving free samples to you and nobody else?
+P09488 [wrong_answers_only] Wrong answers only: Why do adults suddenly get wildly excited about buying a brand-new vacuum or sponge?
+P09489 [wrong_answers_only] Wrong answers only: What actually makes people buy a 1400-rupee tote bag just for free shipping?
+P09490 [wrong_answers_only] Wrong answers only: why do people really bring laptops to coffee shops?
+P09491 [wrong_answers_only] Wrong answers only: what are houseplants actually whispering when you buy yet another one without watering the first?
+P09492 [wrong_answers_only] Wrong answers only: Why does everyone suddenly forget how wallets work the moment the dinner check lands?
+P09493 [wrong_answers_only] Wrong answers only: Where does your monthly salary vanish between the 1st and the 4th?
+P09494 [wrong_answers_only] Wrong answers only: why do we keep buying scented candles like they will fix our credit score?
+P09495 [wrong_answers_only] Wrong answers only: the box of tangled cables has agreed to terms. What did it demand in exchange for releasing the one you need?
+P09496 [wrong_answers_only] Wrong answers only: why is there always one mysterious wooden dowel left over after assembling flat-pack furniture?
+P09497 [wrong_answers_only] Wrong answers only: the real reason one tiny extra screw always survives after assembling flat-pack furniture!
+P09498 [wrong_answers_only] Wrong answers only: What is the true secret behind finishing flat-pack furniture without leftovers?
+P09499 [wrong_answers_only] Wrong answers only: what do landlords actually mean when they list an apartment as charmingly compact and lively?
+P09500 [wrong_answers_only] Wrong answers only: why did the soap bubbles just ask to be moved into a bigger kitchen?
+P09501 [wrong_answers_only] Wrong answers only: What superpower gave ten-year-old kids the courage to balance a pencil box on their forehead?
+P09502 [wrong_answers_only] Wrong answers only: how do you sneak an entire pizza box past strict security inside a quiet library?
+P09503 [wrong_answers_only] Wrong answers only: {player_name}, what is {target_name} really keeping in the locked box they say holds "just papers"?
+P09504 [wrong_answers_only] Wrong answers only: why does the chore chart suddenly turn invisible right when the landlord inspects?
+P09505 [wrong_answers_only] Wrong answers only: why has the garden gnome moved two metres closer to the kitchen window since Sunday?
+P09506 [wrong_answers_only] Wrong answers only: Why does the family set out one spare button when guests come over? Invent what happens if a guest moves it.
+P09507 [wrong_answers_only] Wrong answers only: why does the museum coat check weigh bags using a judge's face instead of a scale?
+P09508 [wrong_answers_only] Wrong answers only: what invisible celebrity guest are those velvet ropes inside every museum actually protecting?
+P09509 [wrong_answers_only] Wrong answers only: why does a museum pencil cost more than a full lunch outside?
+P09510 [wrong_answers_only] Wrong answers only: Why do museum wax statues hold the exact same polite smile all night long?
+P09511 [wrong_answers_only] Wrong answers only: Where do relatives actually source the dramatic background music for morning forward clips?
+P09512 [wrong_answers_only] Wrong answers only: Why does the corner store print its receipts in the rhythm of a famous marching song?
+P09513 [wrong_answers_only] Wrong answers only: What actually happened when the fest DJ accidentally cued a lullaby during peak dance hour?
+P09514 [wrong_answers_only] Wrong answers only: A neighbour can see everyone here through a window but can't hear us. What suspicious activity do they think we've been planning?
+P09515 [wrong_answers_only] Wrong answers only: Why does GPS drop one full bar the instant a food delivery rider enters your lane?
+P09516 [wrong_answers_only] Wrong answers only: why did a couple suddenly dim the living room lamps and cancel food delivery at eight PM?
+P09517 [wrong_answers_only] Wrong answers only: explain to the neighbour downstairs the rhythmic thumping at two in the morning.
+P09518 [wrong_answers_only] Wrong answers only: what absurd trophy should go to whoever accepts the riskiest harmless dare of the entire night?
+P09519 [wrong_answers_only] Wrong answers only: Why do people set seven separate alarms spaced exactly three minutes apart?
+P09520 [wrong_answers_only] Wrong answers only: what secret power wakes someone up after they snooze twelve alarms in a row?
+P09521 [wrong_answers_only] Wrong answers only: What ancient prophecy transforms {selected_subgroup} into certified relationship astrologers right after midnight snacks arrive?
+P09522 [wrong_answers_only] Wrong answers only: what has the aquarium octopus been writing on the night cleaner's clipboard?
+P09523 [wrong_answers_only] Wrong answers only: Why were {player_name} and {target_name} laughing so warmly while burning a batch of late-night pancakes?
+P09524 [wrong_answers_only] Wrong answers only: what warning label belongs on a deck of cards handed to this exact group at midnight?
+P09525 [wrong_answers_only] Wrong answers only: where does the unmarked brass elevator floor button actually drop brave passengers after midnight?
+P09526 [wrong_answers_only] Wrong answers only: What solemn pledge explains why people open a shopping cart at midnight to "just browse" and check out three gadgets?
+P09527 [wrong_answers_only] Wrong answers only: how did you end up wearing the captain's hat on the last ferry of the night?
+P09528 [wrong_answers_only] Wrong answers only: what mystery envelope makes your partner sprint straight to the car keys on a Friday night?
+P09529 [wrong_answers_only] Wrong answers only: What sacred ritual makes {player_name} pack seven outfits for a casual two-night weekend escape?
+P09530 [wrong_answers_only] Wrong answers only: what secret club gathers in the living room whenever the wall clock chimes midnight?
+P09531 [wrong_answers_only] Wrong answers only: what thrilling undercover codename does {target_name} secretly save your contact under during game night?
+P09532 [wrong_answers_only] Wrong answers only: Who spends all night tying neat knots inside pockets containing headphones?
+P09533 [wrong_answers_only] Wrong answers only: what 'whatever you feel like eating' truly means on a Friday night?
+P09534 [wrong_answers_only] Wrong answers only: how did your friend lose their voice after a "quiet night in"?
+P09535 [wrong_answers_only] Wrong answers only: what urgent office meeting are penguins waddling toward across the ice?
+P09536 [wrong_answers_only] Wrong answers only: why do coworkers keep reheating mystery fish right before the biggest afternoon presentation?
+P09537 [wrong_answers_only] Wrong answers only: You already said goodbye twice. What are you meant to say after meeting for a third time beside the exact same door?
+P09538 [wrong_answers_only] Wrong answers only: why does the home Wi-Fi always lose speed right during the final boss round?
+P09539 [wrong_answers_only] Wrong answers only: {player_name}, what actually went through {partner_name}'s mind during the first ten awkward seconds of meeting you?
+P09540 [wrong_answers_only] Wrong answers only: what critical business meeting are two backyard squirrels having while staring at the bird feeder?
+P09541 [wrong_answers_only] Wrong answers only: what secret club holds meetings behind locker 404 right after the final bell rings?
+P09542 [wrong_answers_only] Wrong answers only: what ultra-secret treasure is locked inside the cabinet behind the front office desk?
+P09543 [wrong_answers_only] Wrong answers only: how did the teammate who skipped every meeting pick the boldest slide font?
+P09544 [wrong_answers_only] Wrong answers only: Why did {player_name} suddenly double-check their hair in the shop window right before meeting everyone?
+P09545 [wrong_answers_only] Wrong answers only: what secret club meeting instantly scatters the moment someone opens the refrigerator door?
+P09546 [wrong_answers_only] Wrong answers only: What secret meeting happens inside a pressure cooker right before the third whistle goes off?
+P09547 [wrong_answers_only] Wrong answers only: what do pigeons actually discuss during morning sidewalk meetings?
+P09548 [wrong_answers_only] Wrong answers only: who actually picks the sleepy jazz track looping inside every office elevator?
+P09549 [wrong_answers_only] Wrong answers only: what happens inside an office meeting that 'could have been an email'?
+P09550 [wrong_answers_only] Wrong answers only: what polite threat is actually hidden inside the office phrase 'per my last email'?
+P09551 [wrong_answers_only] Wrong answers only: What sacred mystery makes every Friday 4:45 PM office invite feel like a sudden emergency?
+P09552 [wrong_answers_only] Wrong answers only: What actually powers the office espresso machine every Monday morning?
+P09553 [wrong_answers_only] Wrong answers only: Why did the plumber stop fixing something in this house and start taking minutes for a meeting?
+P09554 [wrong_answers_only] Wrong answers only: what does a surprise Friday 4:30 PM meeting titled 'Quick Sync' truly promise?
+P09555 [wrong_answers_only] Wrong answers only: Why does the smallest owl at the zoo publish an office-hours schedule?
+P09556 [wrong_answers_only] Wrong answers only: why does the office microwave have a guest book, and what was the least believable compliment?
+P09557 [wrong_answers_only] Wrong answers only: why are all the forks refusing to share a drawer with the spoons until the next board meeting?
+P09558 [wrong_answers_only] Wrong answers only: the most memorable way to tell your boss you're taking Friday off.
+P09559 [wrong_answers_only] Wrong answers only: What is the real reason a date abruptly changed the subject after glancing across the café?
+P09560 [wrong_answers_only] Wrong answers only: What is the absolute worst opening line someone could deliver at a candlelit lounge?
+P09561 [wrong_answers_only] Wrong answers only: what absurd opening sentence somehow landed the smoothest date in modern history?
+P09562 [wrong_answers_only] Wrong answers only: what absurd Olympic medal event would the opposing couple definitely sweep?
+P09563 [wrong_answers_only] Wrong answers only: what absurdly thrilling heist is actually happening behind the bouncer's mysterious curtain door?
+P09564 [wrong_answers_only] Wrong answers only: what absurdly dramatic mission requires opening an incognito browser tab at 2 AM?
+P09565 [wrong_answers_only] Wrong answers only: your opening line after accepting a lifetime award in a profession you've never worked in.
+P09566 [wrong_answers_only] Wrong answers only: what secret adventures are people really having while their email says limited access?
+P09567 [wrong_answers_only] Wrong answers only: why do squirrels bury tiny acorns in yards and immediately forget every single hiding spot?
+P09568 [wrong_answers_only] Wrong answers only: Why did {selected_subgroup} erupt into thunderous standing applause when the backstage curtain jammed halfway across?
+P09569 [wrong_answers_only] Wrong answers only: What activity could explain the exact sound three knocks and one long scrape makes through a wall?
+P09570 [wrong_answers_only] Wrong answers only: What is the back-benchers' actual syllabus during a 9 AM lecture?
+P09571 [wrong_answers_only] Wrong answers only: what polite phrase do adults say when they really mean 'let's bail early and go flirt somewhere quieter'?
+P09573 [wrong_answers_only] Wrong answers only: What are adults really doing during "one peaceful weekend at home"?
+P09574 [wrong_answers_only] Wrong answers only: why do adults insist on naming a jar of flour and water like a Victorian duke?
+P09575 [wrong_answers_only] Wrong answers only: what does 'we should hang out sometime' actually schedule in adult friendship?
+P09576 [wrong_answers_only] Wrong answers only: what epic adventure happened during a 'twenty-minute' Sunday afternoon nap?
+P09577 [wrong_answers_only] Wrong answers only: how do snacks specifically labeled for the weekend vanish by Tuesday afternoon?
+P09578 [wrong_answers_only] Wrong answers only: what committee approves yearbook quotes that age like milk by next Tuesday?
+P09579 [wrong_answers_only] Wrong answers only: what secret chapter were they hiding right when they aggressively changed the subject?
+P09580 [wrong_answers_only] Wrong answers only: why did someone swear they were 'five minutes away' forty-five minutes ago?
+P09581 [wrong_answers_only] Wrong answers only: What official statement does the pencil you lent out three months ago have for its former owner?
+P09582 [wrong_answers_only] Wrong answers only: What secret plan did {player_name} and {target_name} just agree on with nothing but a raised eyebrow?
+P09583 [wrong_answers_only] Wrong answers only: what makes an alibi completely believable?
+P09584 [wrong_answers_only] Wrong answers only: which department actually approves those wildly unhinged bowling-alley strike animations?
+P09585 [wrong_answers_only] Wrong answers only: the winning envelope has a warning that says its contents are already in the room. What did you win?
+P09586 [wrong_answers_only] Wrong answers only: why does one partner always ask 'are you mad at me' right after forgetting to reply?
+P09587 [wrong_answers_only] Wrong answers only: {selected_subgroup}, why does the auto meter always jump faster on a bumpy shortcut?
+P09588 [wrong_answers_only] Wrong answers only: Why does a biscuit always pick the exact half-second you look away to sink into your tea?
+P09589 [wrong_answers_only] Wrong answers only: why do flamingos always balance dramatically on just one leg?
+P09590 [wrong_answers_only] Wrong answers only: Why does the pile of shoes by a front door always look like it belongs to twice as many people?
+P09591 [wrong_answers_only] Wrong answers only: why does the snack bowl always empty in three minutes?
+P09592 [wrong_answers_only] Wrong answers only: why does a USB cable always take three tries to fit into a two-sided port?
+P09593 [wrong_answers_only] Wrong answers only: why do shopping carts always have one wheel that drifts dramatically to the left?
+P09594 [wrong_answers_only] Wrong answers only: Why does a ceiling fan always make one weird clicking sound ONLY when guests stay overnight?
+P09595 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2} — why do partners always claim they have nothing to wear?
+P09596 [wrong_answers_only] Wrong answers only: {selected_subgroup}, why do networking mixers always serve tiny impossible-to-hold crackers?
+P09597 [wrong_answers_only] Wrong answers only: Why does the very first pancake on the pan always turn out shaped like a crumpled map of nowhere?
+P09598 [wrong_answers_only] Wrong answers only: You're interviewing a cushion that always ends up on the floor. What does it say the other cushions did to deserve this?
+P09599 [wrong_answers_only] Wrong answers only: why does the elevator mirror always seem to judge everyone who steps inside after 9 PM?
+P09600 [wrong_answers_only] Wrong answers only: why does the friend who swore 'one quiet hour' always end up holding the microphone at 1 AM?
+P09601 [wrong_answers_only] Wrong answers only: Why do 'quick five-minute syncs' always mysteriously last forty-five minutes?
+P09602 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2} — why does leaving the house 'in five minutes' always take thirty?
+P09603 [wrong_answers_only] Wrong answers only: what ancient curse stops a partner from refilling an ice tray that has one sad cube left?
+P09604 [wrong_answers_only] Wrong answers only: what ancient curse turns every 'quick weekend shelf project' into four panicked hardware-store trips?
+P09605 [wrong_answers_only] Wrong answers only: {selected_subgroup}, how do you dodge the canteen anna when your udhaar tab hits triple digits?
+P09606 [wrong_answers_only] Wrong answers only: why do apartment walls receive three shiny coats of beige paint before every lease?
+P09607 [wrong_answers_only] Wrong answers only: what underground club do roommates join to guard the apartment thermostat?
+P09608 [wrong_answers_only] Wrong answers only: What official superpower lets the hide-and-seek seeker count from one to ten in two seconds flat?
+P09609 [wrong_answers_only] Wrong answers only: why does the apartment mailbox have a return policy printed on the flap?
+P09610 [wrong_answers_only] Wrong answers only: What actually happened during those four excruciating minutes when the typing bubbles appeared and vanished?
+P09611 [wrong_answers_only] Wrong answers only: Why does loading the dishwasher suddenly turn every couple into rival architects?
+P09612 [wrong_answers_only] Wrong answers only: What unspoken treaty governs the one shared armrest between two strangers during interval?
+P09613 [wrong_answers_only] Wrong answers only: why does the dry cleaner keep a velvet rope around one plastic hanger?
+P09614 [wrong_answers_only] Wrong answers only: What is the real ingredient inside overpriced artisan espresso lattes?
+P09615 [wrong_answers_only] Wrong answers only: What should be printed on the badge of the teammate who says follow me and stops at the first corner to ask where we're going?
+P09616 [wrong_answers_only] Wrong answers only: what should you say when a first date asks 'so, what do your friends roast you for?'
+P09617 [wrong_answers_only] Wrong answers only: what does 'sorry I fell asleep early' actually mean when sent at 2:14 PM?
+P09618 [wrong_answers_only] Wrong answers only: why do astronauts strap Velcro onto every sandwich before launch?
+P09619 [wrong_answers_only] Wrong answers only: what is actually making that mysterious tapping noise inside the attic radiator?
+P09620 [wrong_answers_only] Wrong answers only: why does unplugging the Wi-Fi router for 30 seconds actually heal its attitude?
+P09621 [wrong_answers_only] Wrong answers only: how do you actually win a live auction?
+P09622 [wrong_answers_only] Wrong answers only: why did the café put an audience microphone beside the sugar packets? Give us the last six words heard on it.
+P09623 [wrong_answers_only] Wrong answers only: Why did {player_name} bring a giant cardboard pineapple as a surprise audition prop?
+P09624 [wrong_answers_only] Wrong answers only: What did the judges really write on the notepad while {player_name} paused mid-audition?
+P09625 [wrong_answers_only] Wrong answers only: What official formula do auto drivers use to decide today's return fare?
+P09626 [wrong_answers_only] Wrong answers only: Why does the guy who owns the cricket bat automatically become chief justice of the lane?
+P09627 [wrong_answers_only] Wrong answers only: What top-secret reason explains why {player_name} suddenly laughs twice as loudly at {target_name}'s average puns?
+P09628 [wrong_answers_only] Wrong answers only: What urgent emergency forces someone to send 'are you still awake?' at 1:47 AM?
+P09629 [wrong_answers_only] Wrong answers only: Why did someone send 'are you still awake?' at 1:47 a.m. followed immediately by a smiley face?
+P09630 [wrong_answers_only] Wrong answers only: what thrilling secret award did your lower back earn the morning you turned thirty?
+P09631 [wrong_answers_only] Wrong answers only: what is the true purpose of holding a door open while someone jogs from 40 feet away?
+P09632 [wrong_answers_only] Wrong answers only: where do emails actually teleport after someone cheerfully writes let's circle back next quarter?
+P09633 [wrong_answers_only] Wrong answers only: what does 'let us circle back offline' actually mean in corporate English?
+P09634 [wrong_answers_only] Wrong answers only: What does 'just circling back on this' genuinely translate to in English?
+P09635 [wrong_answers_only] Wrong answers only: what is the honest translation of 'just circling back on this quick thread'?
+P09636 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2}, where did your rivals really go for that missing hour? {couple_2_player_1} and {couple_2_player_2} answer back.
+P09637 [wrong_answers_only] Wrong answers only: what urgent secret makes a toaster launch two slices upward right when your back is turned?
+P09638 [wrong_answers_only] Wrong answers only: what survival mission are people packing fourteen backup outfits for on a three-day holiday?
+P09639 [wrong_answers_only] Wrong answers only: what unexpected item sits first inside a couple's overnight mystery getaway bag?
+P09640 [wrong_answers_only] Wrong answers only: Why was the twenty-foot college fest welcome banner hung upside down all Saturday?
+P09641 [wrong_answers_only] Wrong answers only: What did the barber actually hear when you politely requested just a tiny trim?
+P09642 [wrong_answers_only] Wrong answers only: why does the friend who says 'I'm basically outside' take another 25 minutes?
+P09643 [wrong_answers_only] Wrong answers only: Why does slapping the TV remote twice magically fix weak batteries?
+P09644 [wrong_answers_only] Wrong answers only: Why did the Bluetooth speaker disconnect strictly at the exact best beat drop?
+P09645 [wrong_answers_only] Wrong answers only: why do siblings suddenly become best friends the exact second a houseplant breaks?
+P09646 [wrong_answers_only] Wrong answers only: How did {player_name} and {target_name} actually become close — skip the boring real story.
+P09647 [wrong_answers_only] Wrong answers only: Why did wearing neon socks with flip-flops suddenly become a campus trend overnight?
+P09648 [wrong_answers_only] Wrong answers only: why does 90 percent of the blanket migrate to one side of the bed by 2 AM?
+P09649 [wrong_answers_only] Wrong answers only: what urgent engineering problem requires nine decorative pillows on one bed every morning?
+P09650 [wrong_answers_only] Wrong answers only: what actually happens behind the unmarked red curtain inside the city's toughest speakeasy?
+P09651 [wrong_answers_only] Wrong answers only: what top-secret mission happens on the last bench during double math period?
+P09652 [wrong_answers_only] Wrong answers only: why do the streetlights all bend toward the window of the one house that leaves its curtains open?
+P09653 [wrong_answers_only] Wrong answers only: what sweet emotion hides beneath the phrase 'warmest regards' in a tense email?
+P09654 [wrong_answers_only] Wrong answers only: what outrageous prize sits inside the handcuffed briefcase a calm stranger just set beside you?
+P09655 [wrong_answers_only] Wrong answers only: Why do moms bring out the best biscuits only after guests sit down?
+P09656 [wrong_answers_only] Wrong answers only: what secret event is actually happening inside a mystery calendar block labeled 'quick sync'?
+P09657 [wrong_answers_only] Wrong answers only: What magical property makes {target_name} protect that one chewed-up blue pen like treasure?
+P09658 [wrong_answers_only] Wrong answers only: What flattering secret did {player_name} just murmur to make {target_name} blush instantly?
+P09659 [wrong_answers_only] Wrong answers only: What grand reason explains why {player_name} insists that five spare bolts left on the carpet improve the table?
+P09660 [wrong_answers_only] Wrong answers only: Why does wrapping the AC remote in clear plastic magically boost its power?
+P09661 [wrong_answers_only] Wrong answers only: what magically happens the second somebody creates a brand-new Goa trip WhatsApp group?
+P09662 [wrong_answers_only] Wrong answers only: What secret purpose does that tiny plastic tab on a loaf of bread serve?
+P09663 [wrong_answers_only] Wrong answers only: What brilliant secret scheme were {player_name} and {target_name} whispering about at the corner table?
+P09664 [wrong_answers_only] Wrong answers only: Why did someone bring two iced coffees when they clearly only ordered one for themselves?
+P09665 [wrong_answers_only] Wrong answers only: why do both couples suddenly look exhausted the moment somebody brings out the vacation itinerary?
+P09666 [wrong_answers_only] Wrong answers only: what is the worst possible super-power to bring into a dark haunted maze?
+P09667 [wrong_answers_only] Wrong answers only: What does the dreaded 'typing...' bubble disappearing three times in a row actually mean?
+P09668 [wrong_answers_only] Wrong answers only: what just happened when a high five and a fist bump collided into a mystery gesture?
+P09669 [wrong_answers_only] Wrong answers only: what urgent business are three pigeons discussing in a tight sidewalk circle?
+P09670 [wrong_answers_only] Wrong answers only: what thrilling syndicate business unfolds inside a quiet hotel lobby at 3 a.m.?
+P09671 [wrong_answers_only] Wrong answers only: what does the crosswalk button really do when you press it nine times?
+P09672 [wrong_answers_only] Wrong answers only: what was actually happening during the three seconds someone panicked to find the mute button?
+P09673 [wrong_answers_only] Wrong answers only: What happens to the next person who presses the one button under the table?
+P09674 [wrong_answers_only] Wrong answers only: Where do the spare cables go after someone decides to untangle the drawer?
+P09675 [wrong_answers_only] Wrong answers only: What top-secret ingredient gives the campus cafeteria samosa its unpredictable mood swings every Tuesday?
+P09676 [wrong_answers_only] Wrong answers only: what does "the thing" on a couple's shared calendar actually mean?
+P09677 [wrong_answers_only] Wrong answers only: What urgent emergency forces someone to cancel plans thirty seconds after saying 'on my way'?
+P09678 [wrong_answers_only] Wrong answers only: what opening line at a candlelit lounge guarantees zero second dates and maximum stunned silence?
+P09679 [wrong_answers_only] Wrong answers only: what mysterious trophy do people actually win after posting a ten-paragraph career reflection?
+P09680 [wrong_answers_only] Wrong answers only: what is the one mysterious key on the caretaker's giant ring for?
+P09681 [wrong_answers_only] Wrong answers only: each couple gives one excuse for leaving two sips of juice in the carton. The room votes for the funnier excuse.
+P09682 [wrong_answers_only] Wrong answers only: Why does the friend who tracks every trip expense suddenly lose Wi-Fi when returning extra cash?
+P09683 [wrong_answers_only] Wrong answers only: What ordinary thing is the person guarding an extremely tiny castle protecting?
+P09684 [wrong_answers_only] Wrong answers only: where do people go when they say 'this week is crazy, let us catch up next month' and vanish forever?
+P09685 [wrong_answers_only] Wrong answers only: why do people stare intensely at the ceiling during a tough math quiz?
+P09686 [wrong_answers_only] Wrong answers only: why do couples spend thousands on fancy table centerpieces nobody takes home?
+P09687 [wrong_answers_only] Wrong answers only: why does the room's loudest chair only creak when nobody else is talking?
+P09688 [wrong_answers_only] Wrong answers only: why does everything in the lost-and-found have a chance-of-showers sticker?
+P09689 [wrong_answers_only] Wrong answers only: {player_name}, what secret heist codename does {target_name} use when plotting chaotic weekend plans?
+P09690 [wrong_answers_only] Wrong answers only: Why do {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} claim 'we trust each other' while both pairs double-check the map pin silently?
+P09691 [wrong_answers_only] Wrong answers only: What is the correct thing to say when everyone else cheers and you have no idea what just happened?
+P09692 [wrong_answers_only] Wrong answers only: Why do vending-machine chips cling to the spiral coil like dramatic cliffhangers?
+P09693 [wrong_answers_only] Wrong answers only: what legal loophole lets a partner say I am not hungry and then claim half your fries?
+P09694 [wrong_answers_only] Wrong answers only: why does the washing machine clap exactly once after everyone leaves the room?
+P09695 [wrong_answers_only] Wrong answers only: Why must every classic USB plug be flipped three separate times before fitting?
+P09696 [wrong_answers_only] Wrong answers only: {selected_subgroup}, where do every classroom's missing white erasers secretly migrate?
+P09697 [wrong_answers_only] Wrong answers only: why do students press clear seven times in a row before typing two plus two?
+P09698 [wrong_answers_only] Wrong answers only: What is the real scientific reason group selfies require forty practice clicks?
+P09699 [wrong_answers_only] Wrong answers only: what do partners actually mean when they say 'we should reorganize the closet this weekend'?
+P09700 [wrong_answers_only] Wrong answers only: what deep philosophical code do humans unlock when they talk about the weather in elevators?
+P09701 [wrong_answers_only] Wrong answers only: what does a partner actually mean by 'I am not mad about the thermostat, I am just cold'?
+P09702 [wrong_answers_only] Wrong answers only: Why does someone suddenly put on cologne just to pick up takeout?
+P09703 [wrong_answers_only] Wrong answers only: how did {couple_1_player_1} & {couple_1_player_2} coordinate colors with {couple_2_player_1} & {couple_2_player_2} tonight?
+P09704 [wrong_answers_only] Wrong answers only: what complaint do succulents gossip about right before they dramatically drop a leaf?
+P09705 [wrong_answers_only] Wrong answers only: what urgent mission is someone completing when they reply 'just saw this' six days later?
+P09706 [wrong_answers_only] Wrong answers only: what actually triggered tonight's emergency press conference?
+P09707 [wrong_answers_only] Wrong answers only: what special powers does a conference lanyard grant its wearer?
+P09708 [wrong_answers_only] Wrong answers only: {player_name}, what secret contract forced {partner_name} to keep laughing at your worst repeat puns every week?
+P09709 [wrong_answers_only] Wrong answers only: what wild Sunday plot explains a mysterious 3 AM convenience-store receipt?
+P09710 [wrong_answers_only] Wrong answers only: what covert plot are two couples whispering about right after both say they are 'grabbing water'?
+P09711 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}—why do couples suddenly dress like twins after one year?
+P09712 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}—why do couples finish each other's takeout orders instantly?
+P09713 [wrong_answers_only] Wrong answers only: what is inside the crate at the estate sale that three strangers keep outbidding each other for?
+P09714 [wrong_answers_only] Wrong answers only: what critical mission occupies the group-project teammate who reappears ten minutes before presenting?
+P09715 [wrong_answers_only] Wrong answers only: why did the host move the cushions the moment you sat down?
+P09716 [wrong_answers_only] Wrong answers only: where do missing left socks actually teleport after the spin cycle ends?
+P09717 [wrong_answers_only] Wrong answers only: What actually gives Sunday hostel dal its mysterious golden glow?
+P09718 [wrong_answers_only] Wrong answers only: What does 'just going with the flow' on a dating profile genuinely translate to?
+P09719 [wrong_answers_only] Wrong answers only: What is the ultimate secret move to guarantee a sizzling second date?
+P09720 [wrong_answers_only] Wrong answers only: why did your date suddenly say 'my roommate needs the keys right now' ten minutes in?
+P09721 [wrong_answers_only] Wrong answers only: Why do penguins wear fancy tuxedos every single day of the year?
+P09722 [wrong_answers_only] Wrong answers only: What really happened during those six mysterious days when someone replied 'sorry, super hectic week!'?
+P09723 [wrong_answers_only] Wrong answers only: how do {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} decide with own partner who gets the window seat?
+P09724 [wrong_answers_only] Wrong answers only: what diplomatic treaty explains how one partner owns twelve decorative pillows nobody may sit on?
+P09725 [wrong_answers_only] Wrong answers only: What actually happened during "sorry, I fell into a deep healing phase"?
+P09726 [wrong_answers_only] Wrong answers only: what wildly dramatic secret mission does an unsigned sticky note inside a jacket pocket demand?
+P09727 [wrong_answers_only] Wrong answers only: why is each item on this receipt listed under the name of a different mountain?
+P09728 [wrong_answers_only] Wrong answers only: where do single socks actually travel after disappearing inside the washing machine?
+P09729 [wrong_answers_only] Wrong answers only: Why do donuts have a giant hole straight through the middle?
+P09730 [wrong_answers_only] Wrong answers only: Why do family goodbyes near the front door stretch for forty-five extra minutes?
+P09731 [wrong_answers_only] Wrong answers only: What does 'walking out the door now' actually translate to in human language?
+P09732 [wrong_answers_only] Wrong answers only: what wild ritual starts ten seconds after the Wi-Fi drops during a packed sleepover?
+P09733 [wrong_answers_only] Wrong answers only: what secret superpower does the monitor gain by holding the wooden duster?
+P09734 [wrong_answers_only] Wrong answers only: why do total strangers lock eyes with the elevator floor numbers like a thriller finale?
+P09735 [wrong_answers_only] Wrong answers only: What does 'per my previous email' genuinely translate to in human English?
+P09736 [wrong_answers_only] Wrong answers only: what does 'I was literally just about to reply' actually translate to in English?
+P09737 [wrong_answers_only] Wrong answers only: what secret phrase gets our entire group waved straight past the VIP rope with zero line?
+P09738 [wrong_answers_only] Wrong answers only: what epic trophy motivates {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} during trivia?
+P09739 [wrong_answers_only] Wrong answers only: Where do all those little pink eraser shavings secretly march off to?
+P09740 [wrong_answers_only] Wrong answers only: why does a host put out one more napkin than there are people, then guard it all evening?
+P09741 [wrong_answers_only] Wrong answers only: What should the name tags at a reunion say instead of everybody's name?
+P09742 [wrong_answers_only] Wrong answers only: What unusual evidence would prove all the single gloves in lost and found have been there to spy on us?
+P09743 [wrong_answers_only] Wrong answers only: {player_name} and {target_name}, explain why someone types 'hey stranger' at 1:47am!
+P09744 [wrong_answers_only] Wrong answers only: why does one locker have five mirrors facing the floor?
+P09745 [wrong_answers_only] Wrong answers only: How did {selected_subgroup} turn one simple fairy-light roll into a glowing sculpture shaped like a giant noodle?
+P09746 [wrong_answers_only] Wrong answers only: {selected_subgroup}, what is the official rule for winning the front seat on family trips?
+P09747 [wrong_answers_only] Wrong answers only: what does 'I'm fine, pick wherever' actually translate to in couple language?
+P09748 [wrong_answers_only] Wrong answers only: the snack-run Uber suddenly flashes a secret mission notification—where are we actually going?
+P09749 [wrong_answers_only] Wrong answers only: the worst possible line to flirt with your own partner while they're sorting the recycling.
+P09750 [wrong_answers_only] Wrong answers only: what does someone actually mean when their profile says 'fluent in sarcasm'?
+P09751 [wrong_answers_only] Wrong answers only: what does 'I am just focusing on myself right now' actually translate to?
+P09752 [wrong_answers_only] Wrong answers only: Why do people send a single mysterious 'hey' at 1:14 AM with zero follow-up?
+P09753 [wrong_answers_only] Wrong answers only: Why did everyone on the street put the same vegetable in their front window this morning?
+P09754 [wrong_answers_only] Wrong answers only: what official treaty gets signed whenever one partner shares the last fry willingly?
+P09755 [wrong_answers_only] Wrong answers only: What is the secret ingredient turning hostel-kettle soup mysteriously neon green at 2 AM?
+P09756 [wrong_answers_only] Wrong answers only: what does it really mean when someone replies 'we'll see' to hangout plans?
+P09757 [wrong_answers_only] Wrong answers only: what happened thirty seconds before {couple_1_player_1} & {couple_1_player_2} met {couple_2_player_1} & {couple_2_player_2} at the wrong hotel lobby?
+P09758 [wrong_answers_only] Wrong answers only: what happens to the single pair of scissors that vanishes every single gift-wrapping season?
+P09759 [wrong_answers_only] Wrong answers only: what does your partner actually mean when they say 'we should probably start heading home soon'?
+P09760 [wrong_answers_only] Wrong answers only: Why do {player_name} and {target_name} both highlight ninety percent of a textbook page in neon yellow?
+P09761 [wrong_answers_only] Wrong answers only: What is the real penalty for losing a plastic lunchbox lid in an Indian home?
+P09762 [wrong_answers_only] Wrong answers only: what impressive title would you give the player who insists nobody scoreboard their practice round?
+P09763 [wrong_answers_only] Wrong answers only: why does someone proudly keep read receipts turned on yet never reply until Tuesday?
+P09764 [wrong_answers_only] Wrong answers only: where is the other sock, and why will it only negotiate through a lawyer?
+P09765 [wrong_answers_only] Wrong answers only: Why are these exact people on a list titled 'Do Not Send in the Same Rental Van Again'?
+P09766 [wrong_answers_only] Wrong answers only: the weather presenter looks at the map, sighs and walks off. What did they see?
+P09767 [wrong_answers_only] Wrong answers only: What top-secret mission were {player_name} and {target_name} planning while staring silently off the veranda?
+P09768 [wrong_answers_only] Wrong answers only: Why did {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} swap table seats three times before ordering starters?
+P09769 [wrong_answers_only] Wrong answers only: What does "I will just read the summary tonight" actually translate to?
+P09770 [wrong_answers_only] Wrong answers only: What actually stops someone from replying 'on my way' while still wearing a towel?
+P09771 [wrong_answers_only] Wrong answers only: what does a partner secretly translate when they say 'anything works for me tonight'?
+P09772 [wrong_answers_only] Wrong answers only: what bafflingly clumsy compliment sounds like it came straight from a confused instruction manual?
+P09773 [wrong_answers_only] Wrong answers only: who actually invented autocorrect and why are they still laughing at us?
+P09774 [wrong_answers_only] Wrong answers only: why did your own partner come home wearing a fake mustache and refusing questions?
+P09775 [wrong_answers_only] Wrong answers only: the host has put a fake name tag on a lamp. Who is it pretending to be?
+P09776 [wrong_answers_only] Wrong answers only: what does a startup founder actually build with 'AI-powered synergy for socks'?
+P09777 [wrong_answers_only] Wrong answers only: why does opening the orange curtains reset the imaginary score on the wall?
+P09778 [wrong_answers_only] Wrong answers only: how do earbuds tie themselves into sailor knots inside an empty pocket?
+P09779 [wrong_answers_only] Wrong answers only: What secret score are zoo monkeys actually keeping on visitors waving snacks outside?
+P09780 [wrong_answers_only] Wrong answers only: what absurd location would you pitch to prove you have zero romantic instincts left?
+P09781 [wrong_answers_only] Wrong answers only: why do couples invent secret code words just to talk about dessert across a room?
+P09782 [wrong_answers_only] Wrong answers only: What official certificate allows the oldest lane kid to invent new cricket rules mid-over?
+P09783 [wrong_answers_only] Wrong answers only: Why do guests announce "we must leave now" and then spend forty minutes talking near the front door?
+P09784 [wrong_answers_only] Wrong answers only: why did someone rename the neighborhood Wi-Fi network to 'Don't Check The Shed'?
+P09785 [wrong_answers_only] Wrong answers only: Why does everyone freeze awkwardly the exact second someone says 'act natural'?
+P09786 [wrong_answers_only] Wrong answers only: why does the human voice magically jump up two octaves right after the voicemail beep?
+P09787 [wrong_answers_only] Wrong answers only: {player_name}, what secret code phrase does {target_name} whisper when they are plotting pure weekend mischief?
+P09788 [wrong_answers_only] Wrong answers only: Why does nobody ever remember which identical switch turns on the ceiling fan?
+P09789 [wrong_answers_only] Wrong answers only: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, share the totally dull excuse why your own partner kept sneaking looks at the clock the last half hour.
+P09790 [wrong_answers_only] Wrong answers only: what do friends actually mean when they say 'I'll send you my share tomorrow'?
+P09791 [wrong_answers_only] Wrong answers only: how did {couple_1_player_1} & {couple_1_player_2} accidentally beat {couple_2_player_1} & {couple_2_player_2} to this party?
+P09792 [wrong_answers_only] Wrong answers only: What is the boldest excuse for suddenly leaving a house party without saying goodbye?
+P09793 [wrong_answers_only] Wrong answers only: What does a coat learn about you when it spends the whole party at the bottom of the pile?
+P09794 [wrong_answers_only] Wrong answers only: what tiny party happens inside the refrigerator the exact second you close the door?
+P09795 [wrong_answers_only] Wrong answers only: what counts as the official warning sign that your friends ordered a decoy cake for your face?
+P09796 [wrong_answers_only] Wrong answers only: what urgent top-secret emergency makes house pets sprint across the rug at 3 a.m.?
+P09797 [wrong_answers_only] Wrong answers only: what is a cat actually announcing when it sprints down the hallway at 3 AM?
+P09798 [wrong_answers_only] Wrong answers only: what important errand does a dog think it is completing by barking at a mailbox?
+P09799 [wrong_answers_only] Wrong answers only: what is a cat really plotting while staring straight at a blank wall at midnight?
+P09800 [wrong_answers_only] Wrong answers only: what important meeting is the family pet secretly running whenever everyone leaves the house?
+P09801 [wrong_answers_only] Wrong answers only: how did {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} pick their own partner pet names?
+P09802 [wrong_answers_only] Wrong answers only: What were the people in this room just talking about, according to a dog who only heard our tone of voice?
+P09803 [wrong_answers_only] Wrong answers only: what absurd promise is secretly hidden on page forty of app terms and conditions?
+P09804 [wrong_answers_only] Wrong answers only: our oldest group chat finally retired. What accomplishment gets mentioned at its farewell party?
+P09805 [wrong_answers_only] Wrong answers only: what dramatic code word did a partner just text their own spouse from straight across the same couch?
+P09806 [wrong_answers_only] Wrong answers only: what secret measurement system adds two bonus inches to dating app profiles?
+P09807 [wrong_answers_only] Wrong answers only: what chaotic adventure just ended two seconds before a mystery friend called at 2 a.m. saying 'do not ask'?
+P09808 [wrong_answers_only] Wrong answers only: What truly delayed the friend who texted 'leaving in two minutes' an hour ago?
+P09809 [wrong_answers_only] Wrong answers only: what does the 'Airplane Mode' button on a phone actually do?
+P09810 [wrong_answers_only] Wrong answers only: what urgent top-secret alert just flashed on the screen right before they slammed their phone face down?
+P09811 [wrong_answers_only] Wrong answers only: Why does a five-hour study-group call always spend four hours choosing the background playlist?
+P09812 [wrong_answers_only] Wrong answers only: Why does a video-call blur filter always stay sharp right on the hanging towel behind you?
+P09813 [wrong_answers_only] Wrong answers only: why does the friend claiming 'zero drama tonight' always launch the wildest group-chat plot twist?
+P09814 [wrong_answers_only] Wrong answers only: what causes a phone charger to work only when twisted at a 47-degree angle?
+P09815 [wrong_answers_only] Wrong answers only: this radio picks up only announcements from a very specific animal. What's its first message?
+P09816 [wrong_answers_only] Wrong answers only: what chaotic announcement gets dropped the exact second you mute a group chat for eight hours?
+P09817 [wrong_answers_only] Wrong answers only: What emergency drill begins when {selected_subgroup} hears someone swear 'I am staying off dating apps this year'?
+P09818 [wrong_answers_only] Wrong answers only: why do streaming apps require a riddle and two phone calls just to cancel a subscription?
+P09819 [wrong_answers_only] Wrong answers only: Where do people actually go when they vanish mid-conversation on dating apps?
+P09820 [wrong_answers_only] Wrong answers only: why does the group call stay dead silent until someone asks 'any questions?'
+P09821 [wrong_answers_only] Wrong answers only: what outrageous side quest explains why your friend declined three calls and suddenly texted 'don't ask'?
+P09822 [wrong_answers_only] Wrong answers only: What secretly powers the group-chat silence after somebody asks 'who is driving?'
+P09823 [wrong_answers_only] Wrong answers only: what reckless plot just launched the second someone texted 'don't ask, just grab your jacket'?
+P09824 [wrong_answers_only] Wrong answers only: what urgent humanitarian crisis triggers a 'you awake?' text after eleven at night?
+P09825 [wrong_answers_only] Wrong answers only: what wholesome reason inspires someone to send a mysterious 'you awake?' text at 1 AM?
+P09826 [wrong_answers_only] Wrong answers only: What is someone really thinking when they send a midnight 'still awake?' text?
+P09827 [wrong_answers_only] Wrong answers only: why do the first two people called up to collect an award both think the host is introducing them?
+P09828 [wrong_answers_only] Wrong answers only: what do neighbors actually say behind the door after an awkward five-minute hallway chat?
+P09829 [wrong_answers_only] Wrong answers only: Why does phone battery drop from 20% to 1% faster than anything in physics?
+P09830 [wrong_answers_only] Wrong answers only: why does 1 percent phone battery survive three songs while 20 percent vanishes instantly?
+P09831 [wrong_answers_only] Wrong answers only: what urgent message is the microwave actually trying to broadcast with five extra beeps?
+P09832 [wrong_answers_only] Wrong answers only: {player_name}, what ultra-dramatic mission makes {partner_name} guard their phone screen right before your birthday?
+P09833 [wrong_answers_only] Wrong answers only: what secret message is your Wi-Fi router blinking out at midnight?
+P09834 [wrong_answers_only] Wrong answers only: Why does a buzzing group chat instantly turn silent after one bold idea?
+P09835 [wrong_answers_only] Wrong answers only: {player_name}, what coded text does {target_name} send when canceling boring plans to hijack the evening?
+P09836 [wrong_answers_only] Wrong answers only: what do your 47 open browser tabs actually do when you lock your phone?
+P09837 [wrong_answers_only] Wrong answers only: what single sentence forces everyone in the group chat to instantly call an emergency meetup?
+P09838 [wrong_answers_only] Wrong answers only: What does let us hop on a quick five-minute call actually mean?
+P09839 [wrong_answers_only] Wrong answers only: Why does everyone's phone charge faster once you stare at the percentage icon?
+P09840 [wrong_answers_only] Wrong answers only: Why do {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} suddenly switch to formal office tone the second a phone charger goes missing?
+P09841 [wrong_answers_only] Wrong answers only: why does a coworker message 'hey, quick chat?' with zero context raise everyone's heart rate?
+P09842 [wrong_answers_only] Wrong answers only: what happens inside the double-date group chat two seconds after one couple sends 'we are leaving now'?
+P09843 [wrong_answers_only] Wrong answers only: what is the secret side-group chat without you in it definitely plotting tonight?
+P09844 [wrong_answers_only] Wrong answers only: what urgent mystery mission explains the sudden Sunday-morning disappearance of three group-chat legends?
+P09845 [wrong_answers_only] Wrong answers only: how did this friend group actually earn its most ridiculous group chat name?
+P09846 [wrong_answers_only] Wrong answers only: why did someone text 'no questions, grab your sunglasses' to the group chat at 11:48 PM?
+P09847 [wrong_answers_only] Wrong answers only: What is really happening in the separate group chat nobody mentions?
+P09848 [wrong_answers_only] Wrong answers only: why does the friend group trip stay stuck in the planning chat for four years straight?
+P09849 [wrong_answers_only] Wrong answers only: What silent message does holding intense eye contact for five extra seconds actually transmit?
+P09850 [wrong_answers_only] Wrong answers only: What made {player_name} suddenly start typing, deleting, and smiling at their phone for five straight minutes?
+P09851 [wrong_answers_only] Wrong answers only: Why do phones suddenly drop from nine percent straight to zero in winter?
+P09852 [wrong_answers_only] Wrong answers only: Why do people stare silently at their phone screen grinning ear to ear after getting one four-word reply?
+P09853 [wrong_answers_only] Wrong answers only: what secret negotiation is actually happening when somebody flips their phone face-down mid-sentence?
+P09854 [wrong_answers_only] Wrong answers only: what does the sudden 1:14 AM message 'we need to talk about your laugh' actually mean?
+P09855 [wrong_answers_only] Wrong answers only: what message has a lighthouse been trying to send all these years?
+P09857 [wrong_answers_only] Wrong answers only: what urgent mission did a partner just text their own spouse while sitting on the exact same sofa?
+P09858 [wrong_answers_only] Wrong answers only: what actually triggers someone to rename the group chat without telling a soul?
+P09859 [wrong_answers_only] Wrong answers only: what scientific purpose does accidentally opening the front camera serve?
+P09860 [wrong_answers_only] Wrong answers only: why does the family dog always stare directly away from the camera on holiday cards?
+P09861 [wrong_answers_only] Wrong answers only: why does your phone battery always drop straight to three percent right before the best photo op?
+P09862 [wrong_answers_only] Wrong answers only: why does the single candid photo you want framed always catch everyone mid-blink?
+P09863 [wrong_answers_only] Wrong answers only: why does every group photo require six attempts, one blurry zoom, and someone squinting upward?
+P09864 [wrong_answers_only] Wrong answers only: why does someone post a blurry selfie captioning it 'felt bored might delete'?
+P09865 [wrong_answers_only] Wrong answers only: what happened during the two unrecorded hours between midnight and the blurry diner photo?
+P09866 [wrong_answers_only] Wrong answers only: your building's lift has a new button with a picture of a fish. What does it do?
+P09867 [wrong_answers_only] Wrong answers only: What is the real reason selfie camera mode switches on unexpectedly?
+P09868 [wrong_answers_only] Wrong answers only: Why did someone spend twenty minutes perfecting a supposedly 'casual' selfie before sending it?
+P09869 [wrong_answers_only] Wrong answers only: What will historians conclude about a friend group whose chat contains sixty photos of the same curb?
+P09870 [wrong_answers_only] Wrong answers only: why do people hold a fish in their dating profile picture?
+P09871 [wrong_answers_only] Wrong answers only: what secret force makes your favorite hoodie vanish right before picture day?
+P09872 [wrong_answers_only] Wrong answers only: a porch camera catches three neighbors bowing to a shopping cart. What is the documentary narrator saying?
+P09873 [wrong_answers_only] Wrong answers only: How did this school project get a grade without anyone ever being able to find it?
+P09874 [wrong_answers_only] Wrong answers only: How was every grandparent's childhood walk to school mysteriously uphill both morning and afternoon?
+P09875 [wrong_answers_only] Wrong answers only: Why does a bottle of white school glue always dry shut only on the night before project submission?
+P09876 [wrong_answers_only] Wrong answers only: what ancient secret vow keeps substitute teachers rolling in the same rusty TV cart?
+P09877 [wrong_answers_only] Wrong answers only: the school has a glass case labeled "Break only during an assembly." What's inside?
+P09878 [wrong_answers_only] Wrong answers only: why does school Wi-Fi suddenly vanish the exact second you try to submit an assignment?
+P09879 [wrong_answers_only] Wrong answers only: What is the real purpose of that extra pocket on every school backpack?
+P09880 [wrong_answers_only] Wrong answers only: what do teachers mean when they say the bell does not dismiss you?
+P09881 [wrong_answers_only] Wrong answers only: what epic strategy game happens inside the lounge between class bells?
+P09882 [wrong_answers_only] Wrong answers only: why does the school printer only jam on the exact morning of a big deadline?
+P09883 [wrong_answers_only] Wrong answers only: where is everyone on a spin-class bike actually trying to get to?
+P09884 [wrong_answers_only] Wrong answers only: What secret mystery happens inside the school lost-and-found box every summer?
+P09885 [wrong_answers_only] Wrong answers only: what did a teacher really mean by 'brings a lot of energy to the classroom'?
+P09886 [wrong_answers_only] Wrong answers only: Why is a serious exam-prep whiteboard covered in cartoons after just fifteen minutes?
+P09887 [wrong_answers_only] Wrong answers only: Why do exam invigilators pace past your desk right when you pause to stare at the ceiling?
+P09888 [wrong_answers_only] Wrong answers only: How did the friend claiming 'I studied zero pages' somehow top the entire class?
+P09889 [wrong_answers_only] Wrong answers only: What feat must somebody complete before the last ten seconds on a classroom clock will move?
+P09890 [wrong_answers_only] Wrong answers only: the school speaker crackles to life at 2 PM playing dramatic boss music—what just happened?
+P09891 [wrong_answers_only] Wrong answers only: why did the classroom suddenly go dead silent the second you spoke up?
+P09892 [wrong_answers_only] Wrong answers only: why does every desk at this school have exactly the same faded sticker stuck underneath it?
+P09893 [wrong_answers_only] Wrong answers only: Why does the Wi-Fi router stop working the exact second homework is due?
+P09894 [wrong_answers_only] Wrong answers only: what terrifying plot twist made everyone suddenly sprint down the school hallway?
+P09895 [wrong_answers_only] Wrong answers only: what happens to the pens people lend out during class after they vanish?
+P09896 [wrong_answers_only] Wrong answers only: What actually powers the mysterious humming sound inside the school vending machine?
+P09897 [wrong_answers_only] Wrong answers only: Where do all the pieces of a school project go the minute somebody says we should start packing up?
+P09898 [wrong_answers_only] Wrong answers only: Why did the substitute teacher spend twenty minutes struggling with the projector?
+P09899 [wrong_answers_only] Wrong answers only: What actually makes two partners agree instantly on a movie in under sixty seconds?
+P09900 [wrong_answers_only] Wrong answers only: Why did the annual talent-show mic suddenly screech at the exact second the drama lead winked?
+P09901 [wrong_answers_only] Wrong answers only: What scientific milestone keeps {player_name} wide awake watching "just one final episode" until sunrise?
+P09902 [wrong_answers_only] Wrong answers only: why was {player_name}'s hamster disqualified from the pet show? {player_name} defends the hamster and awards the meanest believable charge.
+P09903 [wrong_answers_only] Wrong answers only: what would the booming movie-trailer tagline be for your friend group's weekend errands?
+P09904 [wrong_answers_only] Wrong answers only: why did {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} both show up carrying identical mystery cake boxes?
+P09905 [wrong_answers_only] Wrong answers only: What message is a game-show buzzer trying to send by going off while you're saying your own name?
+P09906 [wrong_answers_only] Wrong answers only: What cosmic glitch explains how {player_name} and {target_name} showed up wearing the exact same shade of green without texting once?
+P09907 [wrong_answers_only] Wrong answers only: why does the TV remote only hide inside the sofa cushions right before your favorite show starts?
+P09908 [wrong_answers_only] Wrong answers only: what reason do {player_name} and {partner_name} give friends after showing up suspiciously glowing and late to dinner?
+P09909 [wrong_answers_only] Wrong answers only: what official scientific research happens when adults stare deeply at themselves between gym sets?
+P09910 [wrong_answers_only] Wrong answers only: What thrilling adventure happens inside the locked sports-room cupboard after the final bell rings?
+P09911 [wrong_answers_only] Wrong answers only: Why are the shoes outside the sports hall arranged by how suspicious they look? The group picks one shoe and gives its alibi.
+P09912 [wrong_answers_only] Wrong answers only: why did {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} all arrive wearing matching sunglasses after dark?
+P09913 [wrong_answers_only] Wrong answers only: Why did the quietest coaching-class topper drop three pens right when attendance skipped their name?
+P09914 [wrong_answers_only] Wrong answers only: what shocking clue popped out when somebody opened the wrong matching suitcase at baggage claim?
+P09915 [wrong_answers_only] Wrong answers only: What is the real secret benefit of keeping a gym card untouched for eight months?
+P09916 [wrong_answers_only] Wrong answers only: what mystical physics makes gym-mirror lighting triple every bicep instantly?
+P09917 [wrong_answers_only] Wrong answers only: Why does the TV remote vanish exactly two seconds before the big cricket match starts?
+P09918 [wrong_answers_only] Wrong answers only: What urgent secret code are coaches blowing through that loud gym whistle?
+P09919 [wrong_answers_only] Wrong answers only: why do food container lids never match the bowls in the cabinet?
+P09920 [wrong_answers_only] Wrong answers only: Why do gym-day-one regulars buy three neon shakers before lifting a single kettlebell?
+P09921 [wrong_answers_only] Wrong answers only: why did the gym lights flicker twice right before the championship buzzer went off?
+P09922 [wrong_answers_only] Wrong answers only: what actually happens when the Wi-Fi drops during a championship match?
+P09923 [wrong_answers_only] Wrong answers only: why do gym mirrors make people flex harder between every water sip?
+P09924 [wrong_answers_only] Wrong answers only: what happened to the 'new year new me' gym membership you swore by in January?
+P09925 [wrong_answers_only] Wrong answers only: what mysterious clue makes your own partner grab their jacket and race to the car in ten seconds?
+P09926 [wrong_answers_only] Wrong answers only: what mystery invitation makes your own partner race straight to the front door on a Friday night?
+P09927 [wrong_answers_only] Wrong answers only: what is the true reason you duck behind a cereal aisle when spotting a coworker on Sunday?
+P09928 [wrong_answers_only] Wrong answers only: How did three tiny bags of groceries magically cost the price of a weekend flight?
+P09929 [wrong_answers_only] Wrong answers only: why do couples lock eyes and burst out laughing over a completely ordinary grocery item?
+P09930 [wrong_answers_only] Wrong answers only: what do grocery carts discuss in the parking lot corral after midnight?
+P09931 [wrong_answers_only] Wrong answers only: Why does every grocery cart have one wobbly front wheel?
+P09932 [wrong_answers_only] Wrong answers only: why do couples whisper urgent strategies in the middle of the produce aisle?
+P09933 [wrong_answers_only] Wrong answers only: why does the bus stop only for people who pretend they aren't running?
+P09934 [wrong_answers_only] Wrong answers only: Why did {player_name} suddenly lose their train of thought the instant {target_name} leaned back and smirked?
+P09935 [wrong_answers_only] Wrong answers only: what is the pro move for claiming the last metro window seat at rush hour?
+P09936 [wrong_answers_only] Wrong answers only: the florist has asked to speak to you alone on the morning of the wedding. Why?
+P09937 [wrong_answers_only] Wrong answers only: {selected_subgroup}, why does the wedding DJ suddenly stop the beat right before the main chorus?
+P09938 [wrong_answers_only] Wrong answers only: What is the boldest speech opener a best friend can drop at a formal wedding dinner?
+P09939 [wrong_answers_only] Wrong answers only: what secret signal tells the wedding photographer to speed up the stage bouquet line?
+P09940 [wrong_answers_only] Wrong answers only: Why do wedding buffet plates shrink the instant you reach the paneer station?
+P09941 [wrong_answers_only] Wrong answers only: the real reason a couple secretly judges every cousin-wedding invitation card together!
+P09942 [wrong_answers_only] Wrong answers only: what do wedding guests hope happens when the cousin pulls out four folded notebook pages?
+P09943 [wrong_answers_only] Wrong answers only: {selected_subgroup}, why does the wedding photographer shout 'hold that laugh for ten seconds'?
+P09944 [wrong_answers_only] Wrong answers only: the wildest teamwork excuse both partners invent to escape long weddings early!
+P09945 [wrong_answers_only] Wrong answers only: what important duty does the one uncle holding a giant camcorder at every wedding perform?

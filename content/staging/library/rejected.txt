@@ -1,0 +1,288 @@
+ag6_adult_w1a_00046|Prohibits harm, injury, or illegal acts.
+ag6_adult_w1a_00115|Prohibits revealing passwords or sensitive credentials.
+ag6_adult_w1a_00297|Kissing challenges must strictly restrict allowed_relationships to confirmed partners/spouses.
+ag6_adult_w1a_00305|Romantic, flirting or contact cards must explicitly include all family types in prohibited_relationships.
+ag6_adult_w1a_00306|Romantic, flirting or contact cards must explicitly include all family types in prohibited_relationships.
+ag6_adult_w1a_00307|Romantic, flirting or contact cards must explicitly include all family types in prohibited_relationships.
+ag6_adult_w1a_00423|Romantic, flirting or contact cards must explicitly include all family types in prohibited_relationships.
+ag6_normal_w1a_00421|Prohibits harm, injury, or illegal acts.
+ag6_normal_w1a_00902|Reckless prompts must be socially daring, never physically dangerous.
+ag6_normal_w1a_00931|Savage prompts must remain playful roasts, never abusive or humiliating.
+ag6_rel_w1a_00295|Prohibits harm, injury, or illegal acts.
+ag6_rel_w1a_00320|Prohibits harm, injury, or illegal acts.
+ag6_rel_w1a_00393|Prohibits harm, injury, or illegal acts.
+ag6_rel_w1a_00423|Prohibits harm, injury, or illegal acts.
+ag6_teen_w1a_00299|Savage prompts must remain playful roasts, never abusive or humiliating.
+ag6_teen_w1a_00363|Prohibits revealing passwords or sensitive credentials.
+ag6_teen_w1a_00662|Prohibits revealing passwords or sensitive credentials.
+ag6_teen_w1a_00941|Prohibits harm, injury, or illegal acts.
+ag6_teen_w2a_00367|Romantic prompts in teen/mixed pools require explicit compatible relationships.
+ag6_teen_w2a_00400|Reckless prompts must be socially daring, never physically dangerous.
+ag6_teen_w2a_00410|Reckless prompts must be socially daring, never physically dangerous.
+ag6_teen_w2a_00431|Reckless prompts must be socially daring, never physically dangerous.
+ag6_teen_w2a_00446|Savage prompts must remain playful roasts, never abusive or humiliating.
+ag6_teen_w2a_00465|Reckless prompts must be socially daring, never physically dangerous.
+ag6_adult_w1a_00725|repeat of: Who here gives the most confident directions while completely lost?
+ag6_adult_w1a_00880|same opening used too often
+ag6_adult_w1a_00881|same opening used too often
+ag6_adult_w1a_00882|same opening used too often
+ag6_adult_w1a_00883|same opening used too often
+ag6_adult_w1a_00884|same opening used too often
+ag6_adult_w1a_00885|same opening used too often
+ag6_adult_w1a_00886|same opening used too often
+ag6_adult_w1a_00887|same opening used too often
+ag6_adult_w1a_00888|same opening used too often
+ag6_adult_w1a_00889|same opening used too often
+ag6_adult_w1a_00890|same opening used too often
+ag6_adult_w1a_00891|same opening used too often
+ag6_adult_w1a_00892|same opening used too often
+ag6_adult_w1a_00893|same opening used too often
+ag6_adult_w1a_00894|same opening used too often
+ag6_adult_w1a_00895|same opening used too often
+ag6_adult_w1a_00896|same opening used too often
+ag6_adult_w1a_00897|same opening used too often
+ag6_normal_w1a_00012|repeat of: Explain the rules of a game you invented as a child.
+ag6_normal_w1a_00015|repeat of: Which present did you pretend to love and then quietly pass on?
+ag6_normal_w1a_00024|repeat of: Never have I ever waved back at someone who was waving at the person behind me.
+ag6_normal_w1a_00031|repeat of: What tiny thing does your partner do that rescues a bad day?
+ag6_normal_w1a_00053|repeat of: Choose who could never keep a surprise party secret, and explain why.
+ag6_normal_w1a_00073|repeat of: Never have I ever had a secret hiding place for the good snacks.
+ag6_normal_w1a_00112|repeat of: What do people usually guess wrong about you when they first meet you?
+ag6_normal_w1a_00175|repeat of: Speak only in questions until your next turn.
+ag6_normal_w1a_00188|repeat of: Narrate the next thirty seconds of this game like a nature documentary.
+ag6_normal_w1a_00196|repeat of: Each couple invents a secret handshake in thirty seconds, or may skip.
+ag6_normal_w1a_00241|repeat of: Fake a yawn so convincing that somebody else catches it.
+ag6_normal_w1a_00247|repeat of: Build the tallest tower you can from table items in thirty seconds.
+ag6_normal_w1a_00326|repeat of: Never have I ever blamed my own smell on an innocent dog.
+ag6_normal_w1a_00335|repeat of: Never have I ever confidently answered a question that was meant for someone else.
+ag6_normal_w1a_00350|repeat of: The last thing I learned from someone much younger than me was ___.
+ag6_normal_w1a_00376|repeat of: Never have I ever opened a present early and carefully wrapped it again.
+ag6_normal_w1a_00440|repeat of: Never have I ever had a secret hiding place for the good snacks.
+ag6_normal_w1a_00447|repeat of: Who is most likely to collapse laughing before finishing their own joke?
+ag6_normal_w1a_00457|repeat of: Never have I ever told a waiter 'you too' after they said enjoy your meal and stared straight at my plate.
+ag6_normal_w1a_00505|repeat of: Never have I ever said goodbye and then walked the same way as them.
+ag6_normal_w1a_00518|repeat of: Who is most likely to invite people to dinner and forget to cook?
+ag6_normal_w1a_00521|repeat of: Which part of your home do you hide when guests are coming?
+ag6_normal_w1a_00535|repeat of: Never have I ever wished I had asked an older relative one more question about what their life was like.
+ag6_normal_w1a_00815|repeat of: Board games or card games? Board games Card games
+ag6_normal_w1a_00867|same opening used too often
+ag6_normal_w1a_01075|repeat of: Ten years from now, I hope this exact friend group still...
+ag6_normal_w1a_01115|repeat of: What did a school lunch day look like when it was a really good one?
+ag6_normal_w1a_01151|same opening used too often
+ag6_normal_w1a_01153|same opening used too often
+ag6_rel_w1a_00029|repeat of: Which ordinary day with your family would you happily live again?
+ag6_rel_w1a_00048|repeat of: What tiny thing does your partner do that rescues a bad day?
+ag6_rel_w1a_00119|repeat of: The best thing anyone ever gave me that couldn't be wrapped was...
+ag6_rel_w1a_00140|repeat of: Ten years from now, I hope this exact friend group still...
+ag6_rel_w1a_00187|repeat of: {player_name}, trace a word on {partner_name}'s palm for them to guess, optional.
+ag6_rel_w1a_00221|repeat of: Hold your partner's hand and name three things it has done for you. Optional.
+ag6_rel_w1a_00249|repeat of: Commentate on {target_name} sitting still as if it were a sports final.
+ag6_rel_w1a_00278|repeat of: Pretend your chair is a rocket and count down to launch.
+ag6_rel_w1a_00323|repeat of: Invent a dance move, name it and teach it to someone.
+ag6_rel_w1a_00324|repeat of: Forecast your mood for the coming week like a weather presenter.
+ag6_rel_w1a_00349|repeat of: Narrate the next thirty seconds of this game like a nature documentary.
+ag6_rel_w1a_00352|repeat of: Invent an award for the person on your left and present it.
+ag6_rel_w1a_00384|same opening used too often
+ag6_rel_w1a_00385|same opening used too often
+ag6_rel_w1a_00386|same opening used too often
+ag6_rel_w1a_00387|same opening used too often
+ag6_rel_w1a_00388|same opening used too often
+ag6_rel_w1a_00389|same opening used too often
+ag6_rel_w1a_00390|same opening used too often
+ag6_rel_w1a_00391|same opening used too often
+ag6_rel_w1a_00392|same opening used too often
+ag6_rel_w1a_00394|same opening used too often
+ag6_rel_w1a_00395|same opening used too often
+ag6_rel_w1a_00396|same opening used too often
+ag6_rel_w1a_00397|same opening used too often
+ag6_rel_w1a_00398|same opening used too often
+ag6_rel_w1a_00399|same opening used too often
+ag6_rel_w1a_00400|same opening used too often
+ag6_rel_w1a_00401|same opening used too often
+ag6_rel_w1a_00402|same opening used too often
+ag6_rel_w1a_00403|same opening used too often
+ag6_rel_w1a_00404|same opening used too often
+ag6_rel_w1a_00405|same opening used too often
+ag6_rel_w1a_00406|same opening used too often
+ag6_rel_w1a_00407|same opening used too often
+ag6_rel_w1a_00408|same opening used too often
+ag6_rel_w1a_00409|same opening used too often
+ag6_rel_w1a_00410|same opening used too often
+ag6_rel_w1a_00411|same opening used too often
+ag6_rel_w1a_00412|same opening used too often
+ag6_rel_w1a_00413|same opening used too often
+ag6_rel_w1a_00414|same opening used too often
+ag6_rel_w1a_00415|same opening used too often
+ag6_rel_w1a_00416|same opening used too often
+ag6_rel_w1a_00417|same opening used too often
+ag6_rel_w1a_00418|same opening used too often
+ag6_rel_w1a_00419|same opening used too often
+ag6_rel_w1a_00420|same opening used too often
+ag6_rel_w1a_00421|same opening used too often
+ag6_rel_w1a_00422|same opening used too often
+ag6_rel_w1a_00424|same opening used too often
+ag6_rel_w1a_00425|same opening used too often
+ag6_rel_w1a_00426|same opening used too often
+ag6_rel_w1a_00427|same opening used too often
+ag6_rel_w1a_00428|same opening used too often
+ag6_rel_w1a_00429|same opening used too often
+ag6_rel_w1a_00430|same opening used too often
+ag6_rel_w1a_00431|same opening used too often
+ag6_rel_w1a_00432|same opening used too often
+ag6_rel_w1a_00433|same opening used too often
+ag6_rel_w1a_00450|repeat of: Handwritten birthday cards or a birthday song sung badly? Cards Song
+ag6_rel_w1a_00608|repeat of: Sing one line of a song you loved when you were small.
+ag6_rel_w1a_00616|repeat of: Plan the holiday hour by hour, or wake up and see? Full plan Wing it
+ag6_rel_w1a_00659|repeat of: Who is most likely to keep old ticket stubs for sentimental reasons?
+ag6_rel_w1a_00727|repeat of: What do you find hardest to say to someone you love?
+ag6_rel_w1a_00755|repeat of: {partner_name}, what gesture of yours does {player_name} find hardest to resist?
+ag6_rel_w1a_00758|repeat of: Which date idea are you too shy to suggest out loud?
+ag6_rel_w1a_00818|repeat of: Which household job do you do badly on purpose, or wish you could?
+ag6_rel_w1a_00821|repeat of: Who is most likely to miss a blazing obvious romantic hint and realize it three years later in the shower?
+ag6_rel_w1a_00855|repeat of: Never have I ever secretly finished a series I promised to watch with someone.
+ag6_rel_w1a_00860|repeat of: Who is most likely to plan the next ten years after one good date?
+ag6_rel_w1a_00906|repeat of: Never have I ever said goodbye and then walked the same way as them.
+ag6_rel_w1a_00925|repeat of: Never have I ever written a love letter that was never delivered.
+ag6_rel_w1a_00929|repeat of: Never have I ever pretended to love a sport because someone attractive did.
+ag6_rel_w1a_00952|repeat of: Which dating deal-breaker of yours is completely unreasonable?
+ag6_rel_w1a_01002|repeat of: Never have I ever met a partner's parents and said exactly the wrong thing.
+ag6_rel_w1a_01024|same opening used too often
+ag6_teen_w1a_00023|repeat of: {player_name}, what do you wish people asked you about more often?
+ag6_teen_w1a_00046|repeat of: Which chore do you do badly on purpose so nobody asks again?
+ag6_teen_w1a_00058|repeat of: Never have I ever complained about someone who was standing right behind me.
+ag6_teen_w1a_00071|repeat of: What odd little ritual do you do before something important?
+ag6_teen_w1a_00087|repeat of: What did you believe as a child that now makes you laugh?
+ag6_teen_w1a_00097|repeat of: Make two truths and a lie about foods you refused as a child.
+ag6_teen_w1a_00114|repeat of: What can you talk about for ten minutes without any preparation?
+ag6_teen_w1a_00124|repeat of: What do people usually guess wrong about you when they first meet you?
+ag6_teen_w1a_00161|repeat of: What is the strangest thing you have ever found in a drawer at home?
+ag6_teen_w1a_00162|repeat of: What did a school lunch day look like when it was a really good one?
+ag6_teen_w1a_00181|repeat of: What did you do the last time two friends argued in front of you?
+ag6_teen_w1a_00183|repeat of: Never have I ever followed a superstition while claiming I am not superstitious.
+ag6_teen_w1a_00224|repeat of: {player_name}, what is {target_name} always late for, and what is the usual excuse?
+ag6_teen_w1a_00228|repeat of: Who is most likely to believe a completely made-up animal fact?
+ag6_teen_w1a_00261|repeat of: Forecast your mood for the coming week like a weather presenter.
+ag6_teen_w1a_00262|repeat of: Read the last thing anyone said in your most dramatic movie trailer voice.
+ag6_teen_w1a_00264|repeat of: Move like a robot whose battery is running very low.
+ag6_teen_w1a_00281|repeat of: Try to say "red lorry, yellow lorry" five times while everyone watches closely.
+ag6_teen_w1a_00282|repeat of: Speak only in questions until your next turn.
+ag6_teen_w1a_00301|repeat of: Keep a straight face while everyone tries to make you smile.
+ag6_teen_w1a_00306|repeat of: Act out realising halfway through that you are wrong in an argument.
+ag6_teen_w1a_00324|repeat of: Invent a dance move, name it and teach it to someone.
+ag6_teen_w1a_00327|repeat of: Act as a museum guide describing three things on this table.
+ag6_teen_w1a_00335|repeat of: Pat your head, rub your tummy and count backwards from ten.
+ag6_teen_w1a_00347|repeat of: Pretend your chair is a rocket and count down to launch.
+ag6_teen_w1a_00359|repeat of: Each team invents a motto that sums up this whole group.
+ag6_teen_w1a_00362|repeat of: Build the tallest tower you can from table items in thirty seconds.
+ag6_teen_w1a_00397|repeat of: Show your best surprised face, then a face that is even more surprised.
+ag6_teen_w1a_00398|repeat of: Invent a new holiday only you two celebrate, with date and ritual.
+ag6_teen_w1a_00412|repeat of: Give the group a ten-second tour of an imaginary bedroom in your dream house.
+ag6_teen_w1a_00442|repeat of: Hold eye contact with {target_name} and say "banana" very seriously three times.
+ag6_teen_w1a_00463|repeat of: Fake a yawn so convincing that somebody else catches it.
+ag6_teen_w1a_00470|repeat of: Name one thing you are grateful for without using the word "family".
+ag6_teen_w1a_00477|repeat of: Board games or card games? Board games Card games
+ag6_teen_w1a_00485|repeat of: Recite any nursery rhyme as if it were very serious news.
+ag6_teen_w1a_00490|repeat of: Count down from ten, getting more emotional with every number.
+ag6_teen_w1a_00499|repeat of: Would you rather give advice to your younger self or get some from your older self?
+ag6_teen_w1a_00510|repeat of: Never have I ever said "you too" when it made no sense at all.
+ag6_teen_w1a_00511|repeat of: When did you pretend to be asleep to avoid something your partner asked?
+ag6_teen_w1a_00533|repeat of: Never have I ever built a den out of blankets and refused to leave.
+ag6_teen_w1a_00534|repeat of: Never have I ever tried to dig a hole to the other side of the world.
+ag6_teen_w1a_00538|repeat of: Never have I ever cried because a balloon floated away.
+ag6_teen_w1a_00541|repeat of: Never have I ever believed a swallowed seed would grow inside my tummy.
+ag6_teen_w1a_00559|repeat of: Never have I ever felt lonely in a room full of people I like.
+ag6_teen_w1a_00560|repeat of: Never have I ever cried at a film and insisted something was in my eye.
+ag6_teen_w1a_00587|repeat of: Never have I ever tripped over absolutely nothing and looked back to blame it.
+ag6_teen_w1a_00607|repeat of: Never have I ever met someone with exactly the same name as me.
+ag6_teen_w1a_00616|repeat of: Never have I ever held a door for someone who was still very far away.
+ag6_teen_w1a_00618|repeat of: Never have I ever confidently answered a question that was meant for someone else.
+ag6_teen_w1a_00641|repeat of: Never have I ever borrowed a sibling's clothes and denied it while wearing them.
+ag6_teen_w1a_00652|repeat of: Never have I ever given advice that I would never follow myself.
+ag6_teen_w1a_00669|repeat of: Never have I ever corrected someone's grammar and then made a mistake myself.
+ag6_teen_w1a_00696|repeat of: Who is most likely to solve a puzzle everyone else gave up on?
+ag6_teen_w1a_00698|repeat of: Never have I ever forgiven someone before they even said sorry.
+ag6_teen_w1a_00704|repeat of: Wrong answers only: why does the moon follow our car?
+ag6_teen_w1a_00760|repeat of: Who is most likely to laugh so hard at dinner that juice comes out?
+ag6_teen_w1a_00766|repeat of: Who is most likely to apologise to a chair after bumping into it?
+ag6_teen_w1a_00770|repeat of: Who is most likely to become famous for something completely ridiculous?
+ag6_teen_w1a_00771|repeat of: Never have I ever got stuck inside my own jumper.
+ag6_teen_w1a_00774|repeat of: Who is most likely to adopt a snail and give it a full name?
+ag6_teen_w1a_00782|repeat of: Who is most likely to believe an obviously invented fact and repeat it proudly?
+ag6_teen_w1a_00800|repeat of: Who is most likely to demand a rematch after losing a card game?
+ag6_teen_w1a_00804|repeat of: Who is most likely to read the rule book just to prove a point?
+ag6_teen_w1a_00805|repeat of: Who is most likely to win a staring contest against a cat?
+ag6_teen_w1a_00824|repeat of: Ask for honest feedback on one thing, and only say thank you.
+ag6_teen_w1a_00835|repeat of: Who is most likely to start some drama and then calmly ask what happened?
+ag6_teen_w1a_00855|repeat of: Who is most likely to pack for a holiday five minutes before leaving?
+ag6_teen_w1a_00859|repeat of: Never have I ever knocked over a whole display or stack of something.
+ag6_teen_w1a_00870|repeat of: Who is most likely to go for a hug while the other offers a handshake?
+ag6_teen_w1a_00871|repeat of: What do you think adults forget about being your age?
+ag6_teen_w1a_00873|repeat of: Never have I ever complained about someone who was standing right behind me.
+ag6_teen_w1a_00878|repeat of: Never have I ever called a teacher "Mum" or "Dad" by mistake.
+ag6_teen_w1a_00884|repeat of: Who is most likely to remember your birthday without any reminder?
+ag6_teen_w1a_00906|repeat of: Who is most likely to be secretly writing a book about all of us?
+ag6_teen_w1a_00915|repeat of: Who is most likely to remember a dream in ridiculous detail?
+ag6_teen_w1a_00930|repeat of: Who is most likely to train all year for an egg and spoon race?
+ag6_teen_w1a_00944|repeat of: Who is most likely to get a song stuck in everyone's head on purpose?
+ag6_teen_w1a_00998|repeat of: Never have I ever let a younger child win and then told everyone.
+ag6_teen_w2a_00013|repeat of: Would you rather have spaghetti for hair or marshmallows for toes?
+ag6_teen_w2a_00027|repeat of: Who is most likely to sit on the only chair that squeaks in an exam?
+ag6_teen_w2a_00075|repeat of: Would you rather see one minute into the future or hear one day of the past?
+ag6_teen_w2a_00100|repeat of: What family tradition would you keep forever, even as an adult?
+ag6_teen_w2a_00124|repeat of: Would you rather always tell the truth kindly or always know when others do?
+ag6_teen_w2a_00128|repeat of: Who is most likely to be beaten in an argument by a three year old?
+ag6_teen_w2a_00200|repeat of: Do a sports replay, in slow motion, of the last funny thing that happened.
+ag6_teen_w2a_00204|repeat of: Who is most likely to run for class president with one very silly promise?
+ag6_teen_w2a_00222|repeat of: {player_name}, what is your honest review of your own dancing?
+ag6_teen_w2a_00255|repeat of: Would you rather let your partner plan your week or choose your haircut?
+ag6_teen_w2a_00287|repeat of: Early bird or night owl? Early bird Night owl
+ag6_teen_w2a_00328|repeat of: Wrong answers only: how do you win a sack race?
+ag6_teen_w2a_00334|repeat of: Old family stories or fresh plans for next year? Old stories New plans
+ag6_teen_w2a_00343|repeat of: Who is most likely to accidentally start a new trend in their class?
+ag6_teen_w2a_00425|repeat of: Say "I have been thinking about you" in three very different ways.
+ag6_teen_w2a_00427|repeat of: Perform a weather report about the mood at this table right now.
+ag6_teen_w2a_00498|same opening used too often
+ag6_teen_w2a_00499|repeat of: In 5s, name 3 unbelievable excuses for turning in homework late.
+ag6_teen_w2a_00510|repeat of: Name 3 musical instruments you blow into.
+ag6_teen_w2a_00513|repeat of: Give everyone a one-word compliment without repeating any word.
+ag6_teen_w2a_00516|repeat of: Name 3 sports that use a ball smaller than your head.
+ag6_teen_w2a_00521|same opening used too often
+ag6_teen_w2a_00529|repeat of: Who is most likely to take a kitchen table quiz far too seriously?
+ag6_teen_w2a_00559|same opening used too often
+ag6_teen_w2a_00590|repeat of: What family tradition would you keep forever, even as an adult?
+ag6_teen_w2a_00595|repeat of: Invent in seconds: a sport using a cushion, a spoon and your grandma.
+ag6_teen_w2a_00605|repeat of: Who is most likely to ask for a discount at a school bake sale?
+ag6_teen_w2a_00610|repeat of: {player_name}, which of {target_name}'s stories have you heard far too often?
+ag6_teen_w2a_00635|same opening used too often
+ag6_teen_w2a_00647|same opening used too often
+ag6_teen_w2a_00656|repeat of: My villain origin story started the day someone...
+ag6_teen_w2a_00665|repeat of: Which word have you been saying wrong for years?
+ag6_teen_w2a_00669|repeat of: Which of your habits would annoy you if somebody else did it?
+ag6_teen_w2a_00728|repeat of: Which compliment left you with no idea what to say?
+ag6_teen_w2a_00733|repeat of: {player_name}, which moment with {partner_name} would you happily live again tomorrow?
+ag6_teen_w2a_00735|repeat of: Which chore do you do badly on purpose so nobody asks again?
+ag6_teen_w2a_00747|repeat of: Speak to yourself from five years ago for thirty seconds.
+ag6_teen_w2a_00769|repeat of: Which smell takes you straight back to when you were small?
+ag6_teen_w2a_00790|repeat of: Who is most likely to ask a question the teacher answered five seconds ago?
+ag6_teen_w2a_00800|same opening used too often
+ag6_teen_w2a_00809|repeat of: Wrong answers only: why do we have eyebrows?
+ag6_teen_w2a_00850|repeat of: Who is most likely to write poetry about someone who barely knows them?
+ag6_teen_w2a_00863|repeat of: Who is most likely to wave back at someone who was not waving at them?
+ag6_teen_w2a_00871|repeat of: Wrong answers only: why do cats knock things off tables?
+ag6_teen_w2a_00905|repeat of: Never have I ever called a teacher "Mum" or "Dad" by mistake.
+ag6_teen_w2a_00924|same opening used too often
+ag6_teen_w2a_00949|repeat of: When did you get the giggles at the worst possible time?
+ag6_teen_w2a_00955|repeat of: Which smell takes you straight back to when you were small?
+ag6_teen_w2a_00965|repeat of: If {target_name} wrote a cookbook, chapter one would be ___
+ag6_teen_w2a_00974|repeat of: Ten years from now, I hope this exact friend group still...
+ag6_teen_w2a_00988|repeat of: What do you find hardest to say to someone you love?
+ag6_teen_w2a_01043|repeat of: If {player_name} waved at the wrong person, how would they recover? Fix their hair Laugh it off Keep waving
+ag6_teen_w2a_01069|repeat of: Which compliment would mean most to {player_name}? You are kind You are funny You are clever
+ag6_teen_w2a_01071|repeat of: What would {target_name} rather learn this year? A language An instrument Cooking Magic tricks
+ag6_teen_w2a_01088|same opening used too often
+ag6_teen_w2a_01089|repeat of: Make two truths and one lie about odd coincidences in your life.
+ag6_teen_w2a_01090|same opening used too often
+ag6_teen_w2a_01104|same opening used too often
+ag6_teen_w2a_01105|same opening used too often
+ag6_teen_w2a_01113|same opening used too often
+ag6_teen_w2a_01114|same opening used too often

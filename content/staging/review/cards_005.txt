@@ -1,0 +1,314 @@
+R0001 [would_you_rather teen wholesome] Would you rather {sibling_name} knew your secret snack spot, or your secret worries? (Snack spot; Worries)
+R0002 [would_you_rather teen wholesome] Would you rather swap one talent with {target_name}, or learn it from them slowly? (Swap; Learn)
+R0003 [would_you_rather normal wholesome] Would you rather get a long letter from a friend or a long visit? (A letter; A visit)
+R0004 [would_you_rather normal funny] Would you rather wear a moustache made of moss or a wig of noodles? (Moss moustache; Noodle wig)
+R0005 [would_you_rather adult romantic] Would you rather be serenaded by your partner or painted by them? (Serenade; Portrait)
+R0006 [would_you_rather normal deep] Would you rather have more time or more patience? (More time; More patience)
+R0007 [would_you_rather teen awkward] Would you rather be praised for your sibling's work, or have them praised for yours? (I get theirs; They get mine)
+R0008 [would_you_rather adult deep] Would you rather your partner solve your problem or just sit with you? (Solve it; Sit with me)
+R0009 [would_you_rather teen deep] Would you rather have more time, or worry less about how you spend it? (More time; Less worry)
+R0010 [would_you_rather normal funny] Would you rather have a tail that wags or whiskers that twitch? (Wagging tail; Twitching whiskers)
+R0011 [would_you_rather normal awkward] Would you rather have everyone watch you tie shoes or watch you eat noodles? (Tying shoes; Eating noodles)
+R0012 [would_you_rather adult romantic] Would you rather have a calm love or a dramatic one? {player_name}, guess {partner_name}. (Calm; Dramatic)
+R0013 [would_you_rather teen reckless] Would you rather pitch your silliest invention to adults, or debate that socks are pointless? (Pitch it; Debate socks)
+R0014 [would_you_rather teen reckless] Would you rather introduce your friends like wrestlers, or announce your own arrival loudly? (Wrestler intros; Loud arrival)
+R0015 [would_you_rather normal savage] Would you rather have your family tell guests your baby stories or act them out? (Tell them; Act them)
+R0016 [would_you_rather teen awkward] Would you rather unwrap a gift you hate slowly, or act shocked at one you chose? (Slow unwrap; Fake shock)
+R0017 [would_you_rather teen savage] Would you rather your friends finish your sentences wrongly, or act them out as you speak? (Wrong endings; Live acting)
+R0018 [would_you_rather teen awkward] Would you rather be asked to "say something funny" daily, or "do that voice" at every gathering? (Be funny; Do the voice)
+R0019 [would_you_rather teen funny] Would you rather chew gum that narrates flavours, or drink juice that changes your voice? (Talking gum; Voice juice)
+R0020 [would_you_rather teen savage] Would you rather wear {sibling_name}'s old clothes, or let them narrate your morning routine? (Their clothes; Their narration)
+R0021 [would_you_rather teen reckless] Would you rather compliment everyone you see today, or narrate every decision out loud? (Compliment all; Narrate all)
+R0022 [would_you_rather adult awkward] Would you rather hear your partner's first impression or confess your own? (Hear theirs; Confess mine)
+R0023 [would_you_rather teen awkward] Would you rather have your voice crack in every speech, or forget the ending every story? (Voice cracks; Lost endings)
+R0024 [would_you_rather teen funny] Would you rather {player_name} did your laugh all day, or {target_name} did your voice? (My laugh; My voice)
+R0025 [would_you_rather teen savage] Would you rather your impression of everyone be terrible, or everyone's impression of you be perfect? (I mimic badly; They mimic me)
+R0026 [would_you_rather normal funny] Would you rather have eyebrows that reveal your thoughts or a voice that reveals them? (Telltale eyebrows; Telltale voice)
+R0027 [would_you_rather normal funny] Would you rather have a fancy voice on Mondays or a pirate voice on Sundays? (Fancy Mondays; Pirate Sundays)
+R0028 [would_you_rather normal awkward] Would you rather give a speech in a chicken costume or whisper it in normal clothes? (Chicken costume; Whisper it)
+R0029 [would_you_rather teen awkward] Would you rather give a wrong answer very confidently, or a right one in a tiny whisper? (Loud wrong; Whisper right)
+R0030 [would_you_rather teen deep] Would you rather have friends who tell you the truth, or friends who always take your side? (Truth; My side)
+R0031 [would_you_rather normal deep] Would you rather always tell the truth kindly or always know when others do? (Speak kindly; Spot truth)
+R0032 [would_you_rather teen chaotic] Would you rather share a brain with your best friend for a day, or one wardrobe all year? (Shared brain; Shared wardrobe)
+R0033 [would_you_rather teen savage] Would you rather your friends reveal your most dramatic meltdown, or your proudest cringe moment? (Meltdown; Cringe moment)
+R0034 [would_you_rather adult romantic] Would you rather your partner remember every date or every little preference? (Every date; Every preference)
+R0035 [would_you_rather adult deep] Would you rather erase one fight or remember every good day perfectly? (Erase a fight; Remember good days)
+R0036 [would_you_rather normal deep] Would you rather remember every happy moment or forget every embarrassing one? (Keep the happy; Lose the embarrassing)
+R0037 [would_you_rather normal mysterious] Would you rather forget how a great story ends or remember one you never heard? (Forget the ending; Borrowed memory)
+R0038 [would_you_rather teen deep] Would you rather forget your worst mistake, or remember exactly what it taught you? (Forget it; Keep the lesson)
+R0039 [would_you_rather adult deep] Would you rather hear {partner_name}'s thoughts for an hour, {player_name}, or share yours? (Hear theirs; Share mine)
+R0040 [would_you_rather teen wholesome] Would you rather plant a tree that grows memories, or bake a cake that ends arguments? (Memory tree; Peace cake)
+R0041 [would_you_rather normal chaotic] Would you rather have a house full of balloons or a bathtub full of jelly? (Balloon house; Jelly bath)
+R0042 [would_you_rather teen wholesome] Would you rather relive your best birthday once a year, or get one mystery perfect day? (Old birthday; Mystery day)
+R0043 [would_you_rather teen awkward] Would you rather learn you've mispronounced a friend's name for years, or had their birthday wrong? (Name; Birthday)
+R0044 [would_you_rather normal wholesome] Would you rather relive your happiest birthday or plan the perfect new one? (Relive it; Plan a new one)
+R0045 [would_you_rather teen wholesome] Would you rather be the person who remembers birthdays, or the one who turns up when needed? (Remember; Show up)
+R0046 [would_you_rather normal savage] Would you rather have {player_name} pack your suitcase or plan your birthday? (Pack my case; Plan my birthday)
+R0047 [would_you_rather normal funny] Would you rather live in a house made of cheese or one made of cake? (Cheese house; Cake house)
+R0048 [would_you_rather teen deep] Would you rather know what people say at your surprise party, or keep the surprise forever? (Hear everything; Keep surprise)
+R0049 [would_you_rather normal chaotic] Would you rather host a party for twenty toddlers or twenty grandparents? (Toddlers; Grandparents)
+R0050 [would_you_rather teen reckless] Would you rather freestyle a birthday poem on the spot, or mime your whole day? (Poem; Mime)
+R0051 [would_you_rather teen savage] Would you rather your friend do your impression at dinner, or your family do it at parties? (Friend at dinner; Family at parties)
+R0052 [would_you_rather teen funny] Would you rather be followed by three loyal ducks, or bossed around by one very organised cat? (Three ducks; Boss cat)
+R0053 [would_you_rather normal mysterious] Would you rather know what your pet thinks or what babies are thinking? (Pet thoughts; Baby thoughts)
+R0054 [would_you_rather normal savage] Would you rather be beaten at running by your dad or at spelling by your dog? (Dad wins; Dog wins)
+R0055 [would_you_rather normal wholesome] Would you rather be given breakfast by your pet or a bedtime story by it? (Pet breakfast; Pet story)
+R0056 [would_you_rather normal mysterious] Would you rather be invisible to cats only or irresistible to all pigeons? (Cats ignore me; Pigeons adore me)
+R0057 [would_you_rather normal funny] Would you rather your pet could drive or your pet could cook? (Driving pet; Cooking pet)
+R0058 [would_you_rather normal chaotic] Would you rather have a parrot that repeats everything or a dog that opens presents? (Gossiping parrot; Nosy dog)
+R0059 [would_you_rather adult wholesome] Would you rather raise a noisy puppy or a fussy garden together? (Noisy puppy; Fussy garden)
+R0060 [would_you_rather teen chaotic] Would you rather a seagull manage your money, or a puppy plan your week? (Seagull banker; Puppy planner)
+R0061 [would_you_rather teen wholesome] Would you rather have a pet dragon the size of a mug, or a friendly pocket ghost? (Mug dragon; Pocket ghost)
+R0062 [would_you_rather teen mysterious] Would you rather know why your pet stares at walls, or where missing socks go? (Wall staring; Lost socks)
+R0063 [would_you_rather adult funny] Would you rather only use pet names or never use one again? (Only pet names; Never again)
+R0064 [would_you_rather teen funny] Would you rather wake up as your pet, or have your pet wake up as you? (Be the pet; Pet as me)
+R0065 [would_you_rather teen mysterious] Would you rather find a message in a bottle from 1800, or bury one for 2200? (Find old; Send forward)
+R0066 [would_you_rather normal chaotic] Would you rather furniture that wanders at night or toys that chat at breakfast? (Wandering furniture; Chatty toys)
+R0067 [would_you_rather teen deep] Would you rather be the friend everyone calls in a crisis, or the one everyone calls for fun? (Crisis friend; Fun friend)
+R0068 [would_you_rather adult funny] Would you rather your partner snore in melody or chat in their sleep? (Musical snoring; Sleep chatting)
+R0069 [would_you_rather teen savage] Would you rather be the friend in every photo mid-blink, or mid-sentence in every memory? (Mid-blink; Mid-sentence)
+R0070 [would_you_rather teen mysterious] Would you rather have a photo memory, or forget endings so every story stays fresh? (Perfect memory; Fresh endings)
+R0071 [would_you_rather teen reckless] Would you rather swap seats with the teacher for an hour, or be the announcer all day? (Teacher seat; Announcer)
+R0072 [would_you_rather teen chaotic] Would you rather be handcuffed with ribbon to your best friend all day, or swap schools apart? (Ribbon together; Schools apart)
+R0073 [would_you_rather teen funny] Would you rather wear a knight's armour to class, or a full mascot suit to dinner? (Armour; Mascot suit)
+R0074 [would_you_rather teen reckless] Would you rather ask a silly question in every class, or volunteer first for everything? (Silly question; Always first)
+R0075 [would_you_rather teen awkward] Would you rather sit through your own baby video, or your first school performance, with friends? (Baby video; School show)
+R0076 [would_you_rather teen funny] Would you rather your backpack bark at homework, or your shoes complain about every step? (Barking bag; Moaning shoes)
+R0077 [would_you_rather teen mysterious] Would you rather hear what your house would say, or what your school bag would say? (The house; The bag)
+R0078 [would_you_rather teen chaotic] Would you rather a mariachi band follow you to school, or a tap dancer copy you? (Mariachi band; Tap dancer)
+R0079 [would_you_rather teen chaotic] Would you rather your pet become mayor, or your little cousin run your school? (Pet mayor; Cousin headmaster)
+R0080 [would_you_rather teen savage] Would you rather your sibling write your school report, or your best friend write your life story? (Sibling report; Friend biography)
+R0081 [would_you_rather normal awkward] Would you rather wear oven gloves at school or a bicycle helmet at dinner? (Oven gloves; Helmet)
+R0082 [would_you_rather teen funny] Would you rather ride a giant snail to school, or bounce there on a space hopper? (Giant snail; Space hopper)
+R0083 [would_you_rather teen reckless] Would you rather give a toast at every dinner, or end every class with a bow? (Dinner toast; Class bow)
+R0084 [would_you_rather teen funny] Would you rather your homework turn into paper planes, or your pencils turn into breadsticks? (Flying homework; Breadstick pencils)
+R0085 [would_you_rather teen awkward] Would you rather call your teacher "mum" all year, or wave at the wrong person daily? (Call them mum; Daily wrong wave)
+R0086 [would_you_rather normal awkward] Would you rather trip in front of your class or call the teacher "Grandma"? (Trip; Say Grandma)
+R0087 [would_you_rather normal funny] Would you rather ride a giant snail to school or a flying carrot? (Giant snail; Flying carrot)
+R0088 [would_you_rather teen funny] Would you rather live in a house made of pillows, or a school made of chocolate? (Pillow house; Chocolate school)
+R0089 [would_you_rather normal chaotic] Would you rather a pet octopus helping with homework or a monkey helping with chores? (Octopus tutor; Monkey helper)
+R0090 [would_you_rather teen awkward] Would you rather have your inner thoughts play during exams, or during family dinner? (Exams; Family dinner)
+R0091 [would_you_rather teen funny] Would you rather have to wear flippers to PE, or oven gloves during every exam? (Flippers; Oven gloves)
+R0092 [would_you_rather teen awkward] Would you rather join a video lesson as a potato filter, or sneeze into the class microphone? (Potato face; Mic sneeze)
+R0093 [would_you_rather teen mysterious] Would you rather find a secret room in your school, or a hidden floor at your home? (School room; Home floor)
+R0094 [would_you_rather normal awkward] Would you rather wear your school uniform forever or your sleepwear to every party? (Uniform; Sleepwear)
+R0095 [would_you_rather teen mysterious] Would you rather have a friendly ghost help with homework, or guard your snacks at night? (Homework ghost; Snack guard)
+R0096 [would_you_rather teen chaotic] Would you rather swap voices with your sibling, or swap handwriting and homework with them? (Voice swap; Homework swap)
+R0097 [would_you_rather teen chaotic] Would you rather your house rearrange itself nightly, or your school timetable reshuffle hourly? (Moving house; Shuffling timetable)
+R0098 [would_you_rather normal savage] Would you rather have {player_name} as your teacher or as your boss? (Teacher; Boss)
+R0099 [would_you_rather teen awkward] Would you rather explain your weirdest habit to your class, or act it out for family? (Explain to class; Act for family)
+R0100 [would_you_rather teen reckless] Would you rather challenge your head teacher to a rap battle, or a dance-off? (Rap battle; Dance-off)
+R0101 [would_you_rather adult funny] Would you rather have your partner as your boss or dance teacher? (Boss; Dance teacher)
+R0102 [would_you_rather teen reckless] Would you rather host a talk show for your family, or run a fake auction at dinner? (Talk show; Auction)
+R0103 [would_you_rather teen funny] Would you rather have a clown nose that honks at lies, or glasses that show everyone's hunger level? (Lie honker; Hunger glasses)
+R0104 [would_you_rather teen awkward] Would you rather laugh loudly during total silence, or clap alone when a film ends? (Silent laugh; Solo clap)
+R0105 [would_you_rather normal mysterious] Would you rather a diary that writes back or a mirror that shows childhood you? (Talking diary; Childhood mirror)
+R0106 [would_you_rather adult romantic] Would you rather have your love story become a song or a film? (A song; A film)
+R0107 [would_you_rather teen funny] Would you rather burp like a movie dragon, or hiccup like a squeaky dog toy? (Dragon burps; Squeaky hiccups)
+R0108 [would_you_rather teen chaotic] Would you rather every door you open play a game show buzzer, or a dramatic scream? (Buzzer; Scream)
+R0109 [would_you_rather teen wholesome] Would you rather get a handwritten letter from your grandparent's childhood, or a film of it? (Letter; Film)
+R0110 [would_you_rather teen chaotic] Would you rather your classmates speak only in sound effects, or only in movie quotes? (Sound effects; Movie quotes)
+R0111 [would_you_rather teen mysterious] Would you rather have dreams that solve problems, or dreams that continue like a series? (Solving dreams; Series dreams)
+R0112 [would_you_rather adult funny] Would you rather your partner pick every film or every dinner? (Every film; Every dinner)
+R0113 [would_you_rather teen funny] Would you rather be stuck in a lift with {sibling_name} singing, or explaining their favourite show? (Singing; Explaining)
+R0114 [would_you_rather adult chaotic] Would you rather run a food truck together or host a quiz show? (Food truck; Quiz show)
+R0115 [would_you_rather teen wholesome] Would you rather watch your parents as teenagers, or show them yourself at forty? (See them young; Show future me)
+R0116 [would_you_rather normal awkward] Would you rather show the table your oldest haircut or your oldest school report? (Old haircut; School report)
+R0117 [would_you_rather teen reckless] Would you rather narrate your walk like a nature show, or commentate your friend eating? (Narrate myself; Commentate friend)
+R0118 [would_you_rather teen savage] Would you rather be the first out in every game, or the one everyone teams up against? (First out; Public enemy)
+R0119 [would_you_rather teen chaotic] Would you rather your team captain be {player_name} on sugar, or {target_name} half asleep? (Sugar captain; Sleepy captain)
+R0120 [would_you_rather teen savage] Would you rather be the worst player on a great team, or the captain of chaos? (Worst on great; Chaos captain)
+R0121 [would_you_rather normal savage] Would you rather your team captain be {player_name} or a confused hamster? ({player_name}; Hamster)
+R0122 [would_you_rather normal funny] Would you rather have a snowman as a roommate or a scarecrow as a coach? (Snowman roommate; Scarecrow coach)
+R0123 [would_you_rather adult wholesome] Would you rather wear matching pyjamas or share a secret handshake? (Matching pyjamas; Secret handshake)
+R0124 [would_you_rather normal chaotic] Would you rather every meal arrived by catapult or by toy train? (Catapult; Toy train)
+R0125 [would_you_rather normal awkward] Would you rather have to curtsey to every cat or bow to every bus? (Curtsey to cats; Bow to buses)
+R0126 [would_you_rather teen mysterious] Would you rather inherit a lighthouse full of diaries, or a train carriage full of costumes? (Lighthouse diaries; Costume carriage)
+R0127 [would_you_rather normal chaotic] Would you rather have it rain jelly beans or snow popcorn? (Jelly beans; Popcorn)
+R0128 [would_you_rather teen chaotic] Would you rather have a volcano erupt glitter in your bedroom, or snow inside your classroom? (Glitter volcano; Classroom snow)
+R0129 [would_you_rather adult funny] Would you rather share one blanket forever or one tiny umbrella forever? (One blanket; Tiny umbrella)
+R0130 [would_you_rather normal awkward] Would you rather accidentally wear a costume to a wedding or a suit to a pool party? (Costume wedding; Suit at pool)
+R0131 [would_you_rather teen savage] Would you rather have your worst excuse read at your wedding day party, or at graduation? (Big party; Graduation)
+R0132 [wrong_answers_only teen savage] Wrong answers only: what would {player_name} bring to a survival camp?
+R0133 [wrong_answers_only teen funny] Wrong answers only: what was the Stone Age's most popular toy?
+R0134 [wrong_answers_only teen funny] Wrong answers only: what did knights do on their lunch break?
+R0135 [wrong_answers_only teen chaotic] Wrong answers only: how does a microwave actually heat your dinner?
+R0136 [wrong_answers_only teen awkward] Wrong answers only: what do you say when you drop your whole lunch?
+R0137 [wrong_answers_only normal funny] Wrong answers only: what was grandma like as a secret agent?
+R0138 [wrong_answers_only teen awkward] Wrong answers only: how do you explain a bad mark to your parents?
+R0139 [wrong_answers_only normal funny] Wrong answers only: how did the first grandparent become so wise?
+R0140 [wrong_answers_only teen awkward] Wrong answers only: how do you greet a friend's parents for the first time?
+R0141 [wrong_answers_only teen savage] Wrong answers only: what will {player_name} be like as a grandparent?
+R0142 [wrong_answers_only teen savage] Wrong answers only: why does {player_name} always win at this game?
+R0143 [wrong_answers_only teen funny] Wrong answers only: how do you play chess?
+R0144 [wrong_answers_only teen chaotic] Wrong answers only: how do seeds know which way is up?
+R0145 [wrong_answers_only teen awkward] Wrong answers only: what's the best way to end a conversation with your dentist?
+R0146 [wrong_answers_only teen funny] Wrong answers only: what is the capital of your bedroom?
+R0147 [wrong_answers_only normal chaotic] Wrong answers only: how does a lift know which floor you want?
+R0148 [wrong_answers_only teen chaotic] Wrong answers only: how does a fridge stay cold?
+R0149 [wrong_answers_only normal funny] Wrong answers only: what is the secret ingredient in this family's cooking?
+R0150 [wrong_answers_only teen funny] Wrong answers only: what's the point of a library?
+R0151 [wrong_answers_only teen funny] Wrong answers only: what's a museum curator's biggest daily task?
+R0152 [wrong_answers_only teen reckless] Wrong answers only: teach the group a self-invented dance with its full history.
+R0153 [wrong_answers_only normal chaotic] Wrong answers only: how do you teach a tortoise to tap dance?
+R0154 [wrong_answers_only teen awkward] Wrong answers only: what do you whisper to someone who is singing off key?
+R0155 [wrong_answers_only normal awkward] Wrong answers only: what should a new neighbour bring to introduce themselves?
+R0156 [wrong_answers_only normal funny] Wrong answers only: why does the moon follow our car?
+R0157 [wrong_answers_only normal chaotic] Wrong answers only: what happens at midnight in a toy shop?
+R0158 [wrong_answers_only teen chaotic] Wrong answers only: what's really inside the Moon?
+R0159 [wrong_answers_only teen chaotic] Wrong answers only: what does the Wi-Fi do at night?
+R0160 [wrong_answers_only teen reckless] Wrong answers only: open an important meeting about where the biscuits went.
+R0161 [wrong_answers_only teen reckless] Wrong answers only: give a heartfelt acceptance speech for Best Napper.
+R0162 [wrong_answers_only teen funny] Wrong answers only: how was the alphabet put in order?
+R0163 [wrong_answers_only teen awkward] Wrong answers only: how should you react to a present you already own?
+R0164 [wrong_answers_only teen savage] Wrong answers only: why is {target_name} always last to be ready?
+R0165 [wrong_answers_only normal savage] Wrong answers only: why is {player_name} always first to the snacks?
+R0166 [wrong_answers_only teen reckless] Wrong answers only: introduce {player_name} to the room like a royal announcer.
+R0167 [wrong_answers_only normal savage] Wrong answers only: what is {player_name} thinking when asked to help?
+R0168 [wrong_answers_only teen awkward] Wrong answers only: how do you stop laughing in a serious assembly?
+R0169 [wrong_answers_only teen funny] Wrong answers only: what does an astronaut do on weekends?
+R0170 [wrong_answers_only teen savage] Wrong answers only: what would {sibling_name}'s autobiography leave out?
+R0171 [wrong_answers_only teen chaotic] Wrong answers only: why do leaves fall in autumn?
+R0172 [wrong_answers_only teen savage] Wrong answers only: what was {target_name} like as a baby?
+R0173 [wrong_answers_only normal awkward] Wrong answers only: what do you say when a baby hands you a soggy biscuit?
+R0174 [wrong_answers_only teen funny] Wrong answers only: what's inside a golf ball?
+R0175 [wrong_answers_only teen awkward] Wrong answers only: what's a polite thing to say about a terrible haircut on a teddy bear?
+R0176 [wrong_answers_only normal funny] Wrong answers only: how do bees decide who is queen?
+R0177 [wrong_answers_only teen funny] Wrong answers only: how do bees make honey?
+R0178 [wrong_answers_only normal chaotic] Wrong answers only: what is the best thing to feed a robot?
+R0179 [wrong_answers_only normal awkward] Wrong answers only: what is the best way to greet the King?
+R0180 [wrong_answers_only teen awkward] Wrong answers only: what's the best response to "we need to talk about your room"?
+R0181 [wrong_answers_only teen savage] Wrong answers only: what is {player_name} best remembered for in the year 3000?
+R0182 [wrong_answers_only teen chaotic] Wrong answers only: what's inside a black hole?
+R0183 [wrong_answers_only normal funny] Wrong answers only: why do people say "bless you" after a sneeze?
+R0184 [wrong_answers_only teen funny] Wrong answers only: why do we say "bless you" after a sneeze?
+R0185 [wrong_answers_only teen chaotic] Wrong answers only: why is the sky blue?
+R0186 [wrong_answers_only teen chaotic] Wrong answers only: what's at the bottom of the ocean?
+R0187 [wrong_answers_only normal chaotic] Wrong answers only: how is bread really made?
+R0188 [wrong_answers_only normal funny] Wrong answers only: how did dinosaurs brush their teeth?
+R0189 [wrong_answers_only normal chaotic] Wrong answers only: what is the first step in building a sandwich?
+R0190 [wrong_answers_only teen funny] Wrong answers only: why did the pyramids get built that shape?
+R0191 [wrong_answers_only normal chaotic] Wrong answers only: how do you calm down an excited goose?
+R0192 [wrong_answers_only teen funny] Wrong answers only: what's a camel storing in its hump?
+R0193 [wrong_answers_only teen chaotic] Wrong answers only: what causes hiccups?
+R0194 [wrong_answers_only normal funny] Wrong answers only: what did people do before chairs?
+R0195 [wrong_answers_only normal savage] Wrong answers only: why is {player_name} the champion of this table?
+R0196 [wrong_answers_only normal savage] Wrong answers only: why should {player_name} be in charge of the map?
+R0197 [wrong_answers_only teen funny] Wrong answers only: how is cheese made?
+R0198 [wrong_answers_only teen savage] Wrong answers only: why is {player_name} the favourite child?
+R0199 [wrong_answers_only teen funny] Wrong answers only: why do we clap at the end of things?
+R0200 [wrong_answers_only teen chaotic] Wrong answers only: how do clocks know the time?
+R0201 [wrong_answers_only normal funny] Wrong answers only: what is inside a cloud?
+R0202 [wrong_answers_only normal funny] Wrong answers only: what is the job of the person who names paint colours?
+R0203 [wrong_answers_only teen chaotic] Wrong answers only: how does a rainbow get its colours?
+R0204 [wrong_answers_only teen funny] Wrong answers only: why do shoes come in pairs?
+R0205 [wrong_answers_only teen reckless] Wrong answers only: give a very confident speech about why you are a genius.
+R0206 [wrong_answers_only teen awkward] Wrong answers only: how should you join a conversation you weren't listening to?
+R0207 [wrong_answers_only teen awkward] Wrong answers only: what's the correct way to eat a very tall sandwich in public?
+R0208 [wrong_answers_only teen savage] Wrong answers only: how would {player_name} run a country?
+R0209 [wrong_answers_only normal funny] Wrong answers only: what does a cow think about all day?
+R0210 [wrong_answers_only teen funny] Wrong answers only: why do cows stare at people?
+R0211 [wrong_answers_only teen funny] Wrong answers only: what's the secret to a perfect cup of squash?
+R0212 [wrong_answers_only teen chaotic] Wrong answers only: what's the Loch Ness Monster's daily schedule?
+R0213 [wrong_answers_only teen savage] Wrong answers only: what does {sibling_name} do all day in their room?
+R0214 [wrong_answers_only teen funny] Wrong answers only: why are there seven days in a week?
+R0215 [wrong_answers_only teen chaotic] Wrong answers only: explain how a volcano decides when to erupt.
+R0216 [wrong_answers_only teen chaotic] Wrong answers only: who decided how long a minute is?
+R0217 [wrong_answers_only teen reckless] Wrong answers only: deliver an urgent news flash about a missing spoon.
+R0218 [wrong_answers_only teen reckless] Wrong answers only: explain your outfit as if you're a famous designer.
+R0219 [wrong_answers_only teen funny] Wrong answers only: what's the difference between a turtle and a tortoise?
+R0220 [wrong_answers_only teen chaotic] Wrong answers only: what's the real reason dinosaurs disappeared?
+R0221 [wrong_answers_only teen savage] Wrong answers only: what is {player_name} actually doing when they say "thinking"?
+R0222 [wrong_answers_only normal chaotic] Wrong answers only: what are the instructions for looking after a dragon?
+R0223 [wrong_answers_only teen chaotic] Wrong answers only: why do we dream?
+R0224 [wrong_answers_only teen funny] Wrong answers only: why do ducks walk like that?
+R0225 [wrong_answers_only teen chaotic] Wrong answers only: what really happens during a solar eclipse?
+R0226 [wrong_answers_only normal chaotic] Wrong answers only: how do you wash an elephant?
+R0227 [wrong_answers_only teen chaotic] Wrong answers only: why do onions make people emotional?
+R0228 [wrong_answers_only teen reckless] Wrong answers only: sell the group an empty jar as if it's priceless.
+R0229 [wrong_answers_only teen savage] Wrong answers only: how did {player_name} get so good at excuses?
+R0230 [wrong_answers_only normal funny] Wrong answers only: why do we have eyebrows?
+R0231 [wrong_answers_only teen funny] Wrong answers only: what's an owl's favourite subject to gossip about?
+R0232 [wrong_answers_only teen funny] Wrong answers only: what do fish talk about?
+R0233 [wrong_answers_only normal awkward] Wrong answers only: what do you say when you forget your lines in a play?
+R0234 [wrong_answers_only normal funny] Wrong answers only: why is a tomato secretly a fruit?
+R0235 [wrong_answers_only teen funny] Wrong answers only: what does a lighthouse keeper do for fun?
+R0236 [wrong_answers_only normal funny] Wrong answers only: why do giraffes have such long necks?
+R0237 [wrong_answers_only teen funny] Wrong answers only: what's a pigeon's life goal?
+R0238 [wrong_answers_only teen chaotic] Wrong answers only: why is grass green?
+R0239 [wrong_answers_only normal awkward] Wrong answers only: what is a polite thing to say about lumpy gravy?
+R0240 [wrong_answers_only normal savage] Wrong answers only: what is {sibling_name}'s greatest talent?
+R0241 [wrong_answers_only teen reckless] Wrong answers only: teach us a traditional greeting you just made up.
+R0242 [wrong_answers_only teen chaotic] Wrong answers only: what happens inside a vending machine?
+R0243 [wrong_answers_only teen savage] Wrong answers only: why do {player_name}'s plans never happen on time?
+R0244 [wrong_answers_only teen funny] Wrong answers only: how did the first sandwich happen?
+R0245 [wrong_answers_only normal funny] Wrong answers only: how do you know when a melon is happy?
+R0246 [wrong_answers_only teen savage] Wrong answers only: what is {player_name}'s hidden talent?
+R0247 [wrong_answers_only normal chaotic] Wrong answers only: what are the rules of hide and seek?
+R0248 [wrong_answers_only teen funny] Wrong answers only: what's the history of the sock puppet?
+R0249 [wrong_answers_only teen funny] Wrong answers only: what did Vikings pack for holidays?
+R0250 [wrong_answers_only teen reckless] Wrong answers only: give a motivational speech to a houseplant.
+R0251 [wrong_answers_only normal chaotic] Wrong answers only: how should you water a houseplant?
+R0252 [wrong_answers_only normal funny] Wrong answers only: what do snails do when they are in a hurry?
+R0253 [wrong_answers_only teen funny] Wrong answers only: how did the first king get the job?
+R0254 [wrong_answers_only teen funny] Wrong answers only: what's the main job of a king?
+R0255 [wrong_answers_only normal funny] Wrong answers only: what was the first joke ever told?
+R0256 [wrong_answers_only normal funny] Wrong answers only: what is a kangaroo's pouch actually for?
+R0257 [wrong_answers_only teen funny] Wrong answers only: what do penguins keep in their pockets?
+R0258 [wrong_answers_only teen chaotic] Wrong answers only: how do magnets know what to stick to?
+R0259 [wrong_answers_only normal funny] Wrong answers only: why do owls stay up so late?
+R0260 [wrong_answers_only teen savage] Wrong answers only: what does {player_name} mean by "I'll do it later"?
+R0261 [wrong_answers_only normal funny] Wrong answers only: where do missing socks go to live?
+R0262 [wrong_answers_only normal savage] Wrong answers only: why does {player_name} take so long to get ready?
+R0263 [wrong_answers_only teen awkward] Wrong answers only: what should you say after a very long silence?
+R0264 [wrong_answers_only normal funny] Wrong answers only: how do penguins stay so smart looking?
+R0265 [wrong_answers_only teen funny] Wrong answers only: what's the purpose of maths?
+R0266 [wrong_answers_only teen savage] Wrong answers only: what's {player_name}'s morning routine?
+R0267 [wrong_answers_only teen savage] Wrong answers only: what is {target_name} secretly planning right now?
+R0268 [wrong_answers_only teen savage] Wrong answers only: what's the real reason {target_name} is so quiet right now?
+R0269 [wrong_answers_only normal savage] Wrong answers only: how did {target_name} get to be so organised?
+R0270 [wrong_answers_only normal chaotic] Wrong answers only: how do you pack a suitcase properly?
+R0271 [wrong_answers_only normal funny] Wrong answers only: how do rainbows get painted?
+R0272 [wrong_answers_only teen funny] Wrong answers only: how is a pencil made?
+R0273 [wrong_answers_only teen funny] Wrong answers only: why do people yawn?
+R0274 [wrong_answers_only teen funny] Wrong answers only: how does a piano work?
+R0275 [wrong_answers_only teen chaotic] Wrong answers only: how do planes stay up?
+R0276 [wrong_answers_only teen chaotic] Wrong answers only: how does popcorn pop?
+R0277 [wrong_answers_only normal funny] Wrong answers only: where does the wind go to rest?
+R0278 [wrong_answers_only teen chaotic] Wrong answers only: what do robots do when they're tired?
+R0279 [wrong_answers_only teen chaotic] Wrong answers only: why is the sea salty?
+R0280 [wrong_answers_only normal awkward] Wrong answers only: what do you do when your shoe squeaks in silence?
+R0281 [wrong_answers_only teen funny] Wrong answers only: what was the first word ever spoken?
+R0282 [wrong_answers_only teen funny] Wrong answers only: where does the wind go when it stops?
+R0283 [wrong_answers_only teen chaotic] Wrong answers only: how did the zebra get stripes?
+R0284 [wrong_answers_only teen savage] Wrong answers only: how does {player_name} study for a test?
+R0285 [wrong_answers_only teen funny] Wrong answers only: what's a submarine for?
+R0286 [wrong_answers_only teen chaotic] Wrong answers only: what makes thunder?
+R0287 [wrong_answers_only teen reckless] Wrong answers only: convince us, loudly, that you invented the chair.
+R0288 [wrong_answers_only normal funny] Wrong answers only: who invented the spoon, and why?
+R0289 [wrong_answers_only teen chaotic] Wrong answers only: who invented Tuesdays?
+R0290 [wrong_answers_only normal chaotic] Wrong answers only: how do you fold a fitted sheet?
+R0291 [wrong_answers_only teen reckless] Wrong answers only: announce the winner of an award nobody has heard of.
+R0292 [wrong_answers_only teen reckless] Wrong answers only: perform a dramatic reading of an imaginary shopping list.
+R0293 [wrong_answers_only teen awkward] Wrong answers only: how do you tell someone you've forgotten who they are?
+R0294 [wrong_answers_only normal chaotic] Wrong answers only: what should you do with a spare hundred balloons?
+R0295 [wrong_answers_only normal awkward] Wrong answers only: what should the best man or woman say about the cake?
+R0296 [wrong_answers_only teen funny] Wrong answers only: how do sharks celebrate birthdays?
+R0297 [wrong_answers_only normal funny] Wrong answers only: what do fish do on their birthdays?
+R0298 [wrong_answers_only teen awkward] Wrong answers only: how do you politely leave a party you're hosting?
+R0299 [wrong_answers_only normal funny] Wrong answers only: why do cats knock things off tables?
+R0300 [wrong_answers_only normal funny] Wrong answers only: what does the dog do when everyone is out?
+R0301 [wrong_answers_only teen awkward] Wrong answers only: what's the right thing to say when a teacher calls your name twice?
+R0302 [wrong_answers_only teen funny] Wrong answers only: what's the juiciest secret the school caretaker knows?
+R0303 [wrong_answers_only normal awkward] Wrong answers only: what should you shout during a quiet school concert?
+R0304 [wrong_answers_only teen chaotic] Wrong answers only: what's the secret ingredient in school dinners?
+R0305 [wrong_answers_only teen awkward] Wrong answers only: what's a good thing to shout during a silent exam?
+R0306 [wrong_answers_only teen funny] Wrong answers only: what's a giraffe's favourite school subject?
+R0307 [wrong_answers_only teen awkward] Wrong answers only: how should you greet your head teacher on a Monday?
+R0308 [wrong_answers_only normal savage] Wrong answers only: what did {target_name} learn at school?
+R0309 [wrong_answers_only normal chaotic] Wrong answers only: what is on the lost property shelf at a wizard school?
+R0310 [wrong_answers_only normal awkward] Wrong answers only: what do you say when you meet a new teacher?
+R0311 [wrong_answers_only teen funny] Wrong answers only: what do teachers do in the staff room?
+R0312 [wrong_answers_only teen reckless] Wrong answers only: host a cooking show for making a glass of water.
+R0313 [wrong_answers_only teen savage] Wrong answers only: why did {player_name}'s team lose?
+R0314 [wrong_answers_only normal chaotic] Wrong answers only: how do you win a sack race?

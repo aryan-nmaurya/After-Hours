@@ -222,8 +222,8 @@ def replace(commit: bool) -> None:
             cell = (row["game_id"], row["maturity_bucket"])
             return (want[cell] - have[cell]) / max(want[cell], 1)
 
-        # Prefer the game furthest below its quota; among equals keep the same game and mood.
-        best = max(options, key=lambda r: (need(r), r["game_id"] == old.game_id, r["primary_mood"] == old.primary_mood))
+        # Keep the same game and mood where possible; then help the game furthest below its share.
+        best = max(options, key=lambda r: (r["game_id"] == old.game_id, r["primary_mood"] == old.primary_mood, need(r)))
         pool.remove(best)
         have[(best["game_id"], best["maturity_bucket"])] += 1
         have[(old.game_id, old.maturity_bucket)] -= 1

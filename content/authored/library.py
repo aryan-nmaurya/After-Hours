@@ -1,0 +1,327 @@
+"""Assemble the 15,000-card library in staging. Never writes to the live database.
+
+    python content/authored/library.py build     # check retained + new cards, drop failures and repeats
+    python content/authored/library.py review N  # write blind review files of unreviewed new cards, N per file
+    python content/authored/library.py status    # counts against the targets
+
+Inputs: staging/pool.json + staging/judging/verdicts_*.txt (retained cards),
+staging/new/*.txt (authored cards), staging/review/keep_*.txt (reviewer's keepers).
+
+Authored file format, one card per line under a section header:
+    ## mlt                      (or `## truth cat=couple_romantic_questions` for the couples pack)
+    mood|intensity|text|optionA;optionB|flags
+The bucket comes from the file name: normal_*, teen_*, adult_*, rel_*.
+"""
+
+from __future__ import annotations
+
+from collections import Counter, defaultdict
+from hashlib import sha256
+import json
+import re
+import sys
+
+import concepts
+import stage5_checkpoint
+
+STAGING = stage5_checkpoint.ROOT.parent / "staging"
+NEW, REVIEW, OUT = STAGING / "new", STAGING / "review", STAGING / "library"
+BUCKETS = {"normal": 2400, "teen": 4800, "adult": 4800, "rel": 3000}
+FRAME_LIMIT = 4  # cards allowed to open with the same five words
+
+GAMES = {
+    "truth": ("truth_or_dare", "truth"), "dare": ("truth_or_dare", "dare"),
+    "nhie": ("never_have_i_ever", "statement"), "mlt": ("most_likely_to", "nomination"),
+    "wyr": ("would_you_rather", "dilemma"), "tot": ("this_or_that", "binary"),
+    "rapid": ("rapid_fire", "rapid"), "five": ("five_second_rule", "five_second"),
+    "hot": ("hot_seat", "hot_seat"), "wrong": ("wrong_answers_only", "wrong_answer"),
+    "finish": ("finish_the_sentence", "sentence"), "ttl": ("two_truths_and_a_lie", "theme"),
+    "ft": ("friendship_test", "preference"),
+}
+FAMILY = ["siblings", "parent_child", "child_parent", "relatives"]
+NON_FAMILY = ["partners", "spouses", "friends", "best_friends", "acquaintances", "colleagues", "unspecified"]
+COUPLE = ["partners", "spouses"]
+RELATIONS = {
+    "bf": ["best_friends", "friends"], "sib": ["siblings"], "fam": FAMILY,
+    "acq": ["acquaintances", "colleagues", "unspecified"], "couple": COUPLE, "friends": ["friends", "best_friends"],
+}
+CONTACT = {"light": "light", "hug": "hug", "cheek": "forehead_cheek_kiss", "lip": "lip_kiss"}
+COUPLE_TARGETING = {"MULTI_PAIR", "COUPLE_VS_COUPLE"}
+
+
+def record(key: str, bucket: str, game_code: str, category: str, line: str) -> dict:
+    """Turn one authored line into an import record. Metadata only; the wording is untouched."""
+    from apps.content.eligibility import ROMANTIC_WORDING
+
+    cells = [c.strip() for c in line.split("|")]
+    mood, intensity, text = cells[0].lower(), int(cells[1]), cells[2]
+    options = [o.strip() for o in cells[3].split(";") if o.strip()] if len(cells) > 3 else []
+    flags = [f for f in re.split(r"[\s,]+", cells[4].lower()) if f] if len(cells) > 4 else []
+    game, kind = GAMES[game_code]
+    names = set(re.findall(r"\{([a-z0-9_]+)\}", text))
+    if mood == "competitive" and game == "truth_or_dare":
+        mood = "chaotic"  # not an allowed mood for this game; only the tag changes, never the wording
+    contact = next((CONTACT[f] for f in flags if f in CONTACT), "none")
+    relation = next((RELATIONS[f] for f in flags if f in RELATIONS), None)
+
+    if any(n.startswith("couple_") for n in names):
+        targeting = "MULTI_PAIR" if "multi" in flags else "COUPLE_VS_COUPLE"
+        relation = COUPLE
+    elif "partner_name" in names:
+        targeting, relation = "PAIR", COUPLE
+    elif names & {"target_name", "sibling_name", "friend_name"}:
+        targeting = "PAIR"
+        if "sibling_name" in names:
+            relation = relation or ["siblings"]
+    elif "selected_subgroup" in names:
+        targeting = "SUBGROUP"
+    elif "team" in flags:
+        targeting = "TEAM"
+    elif "player_name" in names:
+        targeting = "INDIVIDUAL"
+    else:
+        targeting = "ALL_PLAYERS"
+
+    pack = "adult_relationship_5k" if bucket == "rel" else "core_20k"
+    maturity = "adult" if bucket == "rel" else bucket
+    sensitive = bucket == "rel" or mood in {"romantic", "spicy"} or contact != "none"
+    sensitive = sensitive or any(ROMANTIC_WORDING.search(t) for t in [text, *options])
+    if sensitive:
+        allowed = [r for r in (relation or NON_FAMILY) if r not in FAMILY] or NON_FAMILY
+        prohibited = FAMILY
+    else:
+        allowed, prohibited = relation or ["any"], []
+
+    if bucket == "rel":
+        adult_category = category
+    elif maturity != "adult":
+        adult_category = ""
+    elif targeting in COUPLE_TARGETING:
+        adult_category = "multi_couple_group"
+    elif sensitive:
+        adult_category = "couple_challenges" if relation == COUPLE else "romantic_flirting"
+    else:
+        adult_category = {"awkward": "awkward_confessions", "deep": "deep_intimate", "funny": "funny_adult"}.get(
+            mood, "bold_personal")
+
+    return {
+        "canonical_key": key, "content_pack": pack, "adult_category": adult_category, "game_id": game,
+        "prompt_kind": kind, "maturity_bucket": maturity, "targeting_type": targeting,
+        "min_eligible_pairs": 2 if targeting in COUPLE_TARGETING else (1 if relation == COUPLE else 0),
+        "allowed_relationships": list(allowed), "prohibited_relationships": list(prohibited),
+        "physical_contact_type": contact, "romantic_contact": contact in {"forehead_cheek_kiss", "lip_kiss"},
+        "requires_mutual_willingness": contact != "none",
+        "group_size_min": 4 if targeting in COUPLE_TARGETING else 2, "group_size_max": 20,
+        "primary_mood": mood, "mood_tags": [mood], "intensity": intensity, "concept_family": key[:48],
+        "timer_hint_seconds": 5 if game == "five_second_rule" else None,
+        "localizations": {"en": text}, "options": {"en": options}, "batch_id": key.rsplit("_", 1)[0],
+        "pack_version": "agent-v2",
+    }
+
+
+def authored() -> tuple[list[dict], list[tuple[str, str]]]:
+    rows, broken = [], []
+    for path in sorted(NEW.glob("*.txt")):
+        bucket = path.stem.split("_", 1)[0]
+        game_code, category = None, ""
+        for number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            line = raw.strip()
+            if not line:
+                continue
+            key = f"ag6_{path.stem}_{number:05d}"
+            if line.startswith("##"):
+                words = line[2:].split()
+                game_code = words[0] if words and words[0] in GAMES else None
+                category = next((w[4:] for w in words if w.startswith("cat=")), "")
+                continue
+            try:
+                rows.append(record(key, bucket, game_code, category, line))
+            except (ValueError, IndexError, KeyError) as exc:
+                broken.append((key, f"unreadable line: {exc}"))
+    return rows, broken
+
+
+def verdicts() -> dict[str, list[bool]]:
+    """Pool id -> one keep/drop vote per verdict file. A bare id means keep."""
+    votes: defaultdict[str, list[bool]] = defaultdict(list)
+    for path in sorted((STAGING / "judging").glob("verdicts_*.txt")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            cells = [c for c in re.split(r"[\s|:,]+", line.strip()) if c]
+            if cells and re.fullmatch(r"P\d{5}", cells[0]):
+                votes[cells[0]].append(len(cells) == 1 or cells[1].upper() == "K")
+    return votes
+
+
+def retained() -> list[dict]:
+    """Cards from the judged pool that a judge kept. Repeated anchor cards need a majority."""
+    pool = json.loads((STAGING / "pool.json").read_text(encoding="utf-8"))
+    votes, anchors = verdicts(), set(pool["anchor_ids"])
+    files = max(len(list((STAGING / "judging").glob("verdicts_*.txt"))), 1)
+
+    def keep(ident):
+        if ident in anchors:
+            return sum(votes.get(ident, [])) * 2 > files
+        return any(votes.get(ident, []))
+
+    return [item for item in pool["items"] if keep(item["id"])]
+
+
+def fingerprint(row: dict) -> str:
+    """Changes when a card's wording changes, so an edited card is reviewed again."""
+    return sha256((row["localizations"]["en"] + "|" + ";".join(row["options"]["en"])).encode()).hexdigest()[:16]
+
+
+def reviewed() -> tuple[set[str], set[str]]:
+    """(cards answered by a reviewer, cards kept). A review file counts once its keep file exists."""
+    seen, kept = set(), set()
+    for index in sorted(REVIEW.glob("index_*.json")):
+        answer = REVIEW / f"keep_{index.stem.split('_', 1)[1]}.txt"
+        if not answer.is_file():
+            continue
+        mapping = json.loads(index.read_text(encoding="utf-8"))
+        chosen = set(re.findall(r"R\d{4}", answer.read_text(encoding="utf-8")))
+        for short, entry in mapping.items():
+            seen.add(entry)
+            if short in chosen:
+                kept.add(entry)
+    return seen, kept
+
+
+def new_rows() -> list[dict]:
+    path = OUT / "new_checked.jsonl"
+    return [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
+
+
+def build() -> None:
+    stage5_checkpoint.setup_django()
+    from apps.content.readability import reading_report
+    from apps.content.validators import game_shape_problem, normalize_stem
+    from apps.intelligence.agent_authoring import AuthoredTemplateRecord, _validate_record_deterministically
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    database = {c["key"]: c for c in concepts.library_cards()}
+    old = []
+    for item in retained():
+        live = database.get(item["ref"])
+        old.append({"key": item["ref"], "origin": item["origin"], "game": item["game"], "text": item["text"],
+                    "options": item["options"], "bucket": live["bucket"] if live else None})
+
+    new, problems = authored()
+    checked = []
+    for row in new:
+        text, options = row["localizations"]["en"], row["options"]["en"]
+        try:
+            reasons = _validate_record_deterministically(AuthoredTemplateRecord.model_validate(row))
+        except ValueError as exc:
+            reasons = [str(exc).replace("\n", " ")[:160]]
+        report = reading_report(text, options)
+        if report.level == "rewrite":
+            reasons.append("; ".join(report.reasons))
+        if row["maturity_bucket"] == "teen" and row["primary_mood"] == "romantic":
+            reasons.append("no romantic cards for teenagers in new content")
+        shape = game_shape_problem(row["game_id"], text, options)
+        if shape and shape not in reasons:
+            reasons.append(shape)
+        if reasons:
+            problems.append((row["canonical_key"], reasons[0]))
+        else:
+            checked.append(row)
+
+    def whole(game, text, options):
+        """Option games share their lead-in, so the options are part of the card's concept."""
+        return " ".join([text, *options]) if game in {"this_or_that", "rapid_fire", "friendship_test"} else text
+
+    def as_card(key, game, text, options):
+        return {"key": key, "game": game, "text": whole(game, text, options)}
+
+    index_cards = [as_card(c["key"], c["game"], c["text"], c["options"]) for c in old]
+    fresh_cards = [as_card(r["canonical_key"], r["game_id"], r["localizations"]["en"], r["options"]["en"])
+                   for r in checked]
+    index = concepts.Index([dict(c) for c in index_cards + fresh_cards])
+    index.cards, index.postings = [], defaultdict(list)
+    for card in index_cards:
+        index.add(card)
+    seen = {normalize_stem(c["text"]) for c in index_cards}
+    frames: Counter = Counter()
+    accepted = []
+    for row, card in zip(checked, fresh_cards, strict=True):
+        stem = normalize_stem(card["text"])
+        opener = re.sub(r"^(never have i ever|would you rather|who is most likely to|wrong answers only|"
+                        r"two truths and a lie)\W*", "", row["localizations"]["en"].lower())
+        words = re.findall(r"[a-z{}_0-9']+", opener)[:5]
+        frame = (row["game_id"], " ".join(words))
+        score, shared, other = index.nearest(card)
+        if stem in seen or (other and score >= 0.62 and shared >= 3):
+            problems.append((row["canonical_key"], f"repeat of: {other['text'] if other else card['text']}"))
+        elif len(words) == 5 and frames[frame] >= FRAME_LIMIT:
+            problems.append((row["canonical_key"], "same opening used too often"))
+        else:
+            seen.add(stem)
+            frames[frame] += 1
+            index.add(card)
+            accepted.append(row)
+
+    (OUT / "new_checked.jsonl").write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in accepted), encoding="utf-8")
+    stage5_checkpoint.write_json(OUT / "retained.json", old)
+    (OUT / "rejected.txt").write_text("".join(f"{k}|{why}\n" for k, why in problems), encoding="utf-8")
+    print(f"retained {len(old):,}; new authored {len(new):,}, passed checks {len(accepted):,}, "
+          f"failed {len(problems):,}")
+    for why, n in Counter(w.split(":")[0][:70] for _, w in problems).most_common(8):
+        print(f"  {n:5d} {why}")
+
+
+def review(per_file: int) -> None:
+    REVIEW.mkdir(parents=True, exist_ok=True)
+    issued = set()
+    for index in REVIEW.glob("index_*.json"):
+        issued |= set(json.loads(index.read_text(encoding="utf-8")).values())
+    todo = [r for r in new_rows() if fingerprint(r) not in issued]
+
+    def order(row):
+        setting, action, stems = concepts.signature(row["game_id"], row["localizations"]["en"])
+        return (row["game_id"], setting, action, sorted(stems)[:3], row["canonical_key"])
+
+    todo.sort(key=order)
+    start = len(list(REVIEW.glob("index_*.json"))) + 1
+    for number, offset in enumerate(range(0, len(todo), per_file), start):
+        chunk = todo[offset: offset + per_file]
+        mapping, lines = {}, []
+        for i, row in enumerate(chunk, 1):
+            short = f"R{i:04d}"
+            mapping[short] = fingerprint(row)
+            options = f' ({"; ".join(row["options"]["en"])})' if row["options"]["en"] else ""
+            lines.append(f'{short} [{row["game_id"]} {row["maturity_bucket"]} {row["primary_mood"]}] '
+                         f'{row["localizations"]["en"]}{options}')
+        (REVIEW / f"cards_{number:03d}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        stage5_checkpoint.write_json(REVIEW / f"index_{number:03d}.json", mapping)
+        print(f"review/cards_{number:03d}.txt: {len(chunk)} cards")
+
+
+def status() -> None:
+    old = json.loads((OUT / "retained.json").read_text(encoding="utf-8"))
+    rows = new_rows()
+    seen, kept = reviewed()
+    good = [r for r in rows if fingerprint(r) in kept]
+    kept_old = Counter((c["origin"], c["bucket"]) for c in old)
+    fresh = Counter("rel" if r["content_pack"] != "core_20k" else r["maturity_bucket"] for r in good)
+    waiting = sum(1 for r in rows if fingerprint(r) not in seen)
+    print("retained (origin, bucket):", dict(kept_old))
+    print(f"new kept: {len(good):,} {dict(fresh)}; reviewed {len(rows) - waiting:,}; awaiting review {waiting:,}")
+    print("targets:", BUCKETS, "total", sum(BUCKETS.values()))
+    print("running total:", len(old) + len(good))
+    print("new kept by game:", dict(Counter(r["game_id"] for r in good)))
+    print("new kept by mood:", dict(Counter(r["primary_mood"] for r in good)))
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    command, *args = sys.argv[1:]
+    if command == "build":
+        build()
+    elif command == "review":
+        review(int(args[0]) if args else 800)
+    elif command == "status":
+        status()
+    else:
+        raise SystemExit(__doc__)

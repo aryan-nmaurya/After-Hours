@@ -1,0 +1,1153 @@
+## truth
+funny|1|What did you believe as a child that now makes you laugh?||fam
+nostalgic|1|Which smell takes you straight back to when you were small?||fam
+wholesome|1|What is something someone here did for you that you still remember?||fam
+awkward|2|When did you last call someone by completely the wrong name?||acq
+funny|1|Which food did you secretly give to a pet under the table?||fam
+deep|2|What is something you changed your mind about this year?
+icebreaker|1|What small thing can you do that most people here have never seen?||acq
+savage|2|Whose cooking at this table do you praise a bit more than it deserves?||fam
+mysterious|1|What is the strangest thing you have ever found in a drawer at home?
+chaotic|2|What is the biggest mess you ever made while trying to help?||fam
+nostalgic|1|What game did you invent as a child, and how did you play it?||fam
+funny|1|What word did you say wrong for years before someone told you?
+wholesome|1|Which ordinary day with your family would you happily live again?||fam
+awkward|2|Have you ever pretended to love a present? What was it?||fam
+deep|2|What did a grandparent or older person teach you that you still use?||fam
+icebreaker|1|What were you weirdly proud of when you were seven years old?||acq
+funny|2|What excuse have you used more than once to skip washing dishes?||fam
+mysterious|2|Is there a family story you suspect has grown bigger every year?||fam
+savage|2|{player_name}, which habit of {sibling_name} would you put on a museum shelf?||sib
+nostalgic|1|What toy did you love so much that it nearly fell apart?||fam
+funny|1|What animal do you turn into when you are very sleepy, and why?
+wholesome|1|{player_name}, what do you like most about how {target_name} laughs or talks?||bf
+awkward|2|When did you wave back at someone who was waving at another person?
+chaotic|1|Which holiday at home went most wonderfully wrong?||fam
+deep|2|When did you feel really brave, even if nobody else noticed?
+icebreaker|1|If your week had a title like a storybook, what would it be?||acq
+funny|2|What is the silliest argument your family has had more than once?||fam
+nostalgic|1|What did your bedroom look like when you were about ten?
+mysterious|1|What dream do you still remember, even though it made no sense?
+wholesome|1|What tiny thing can turn your bad day into a good one?
+savage|2|Which person here takes the longest to say goodbye, and how long?||fam
+funny|1|What did you once try to keep as a pet that was not a pet?||fam
+awkward|2|Have you ever laughed at the worst possible moment? What set you off?
+deep|2|What is something you are slowly getting better at?
+nostalgic|1|Which song was always playing at home when you were growing up?||fam
+chaotic|2|What did you break and then hide, hoping nobody would notice?||fam
+icebreaker|1|What is your name's story, and would you have picked it?||acq
+funny|1|Which grown-up saying did you completely misunderstand as a child?||fam
+mysterious|2|What is one thing about you that would surprise your own family?||fam
+wholesome|1|Who at this table gives the best advice, and what did they say?||fam
+savage|2|{player_name}, what does {target_name} always claim to know but really does not?||bf
+nostalgic|1|What was the best thing about visiting your grandparents' or relatives' home?||fam
+funny|2|What did you do to look busy when a chore was coming your way?||fam
+awkward|1|When did you sing along loudly and then notice someone was listening?
+deep|2|What would your younger self be most happy to hear about your life now?
+icebreaker|1|What can you talk about for ten minutes without any preparation?||acq
+funny|1|Which shoes, hat or jumper did you refuse to take off as a child?||fam
+chaotic|2|What is the worst haircut you have ever given to someone or something?
+wholesome|1|What is a nice thing you did that nobody ever found out about?
+mysterious|1|Which noise at night did your imagination turn into something enormous?
+nostalgic|1|What treat felt like the biggest luxury when you were little?
+savage|2|Who here would you never trust to keep a surprise party secret, and why?||fam
+funny|1|What do you say to animals when you think no one can hear?
+awkward|2|Have you ever nodded for a whole story without hearing any of it?
+deep|2|What does a good friend do that people do not notice enough?||bf
+icebreaker|1|What is the most unusual job you wanted when you were small?||acq
+funny|2|Which of your own habits would drive you mad in someone else?
+nostalgic|1|What is the earliest birthday you can remember, and what happened?
+wholesome|1|What is something your family does that you hope never stops?||fam
+chaotic|2|What happened the last time you cooked without reading the instructions?
+mysterious|2|Have you ever had a feeling something would happen, and then it did?
+funny|1|What did you once collect that nobody else thought was worth keeping?
+awkward|2|When did you give a very confident answer that was completely wrong?
+savage|2|{player_name}, which of your own stories do you know you tell too often?
+deep|2|What is something you are glad you did not give up on?
+nostalgic|1|Which teacher do you still think about, and what did they do?
+icebreaker|1|Which would your friends say first about you: your voice, laugh or questions?||acq
+funny|1|What is the funniest thing a young child has ever said to you?||fam
+wholesome|1|When did a pet or animal seem to understand exactly how you felt?
+awkward|2|What is the longest you have carried on a conversation at cross purposes?
+chaotic|1|What was the loudest, busiest meal you can remember?||fam
+mysterious|1|What secret hiding place did you have as a child?||fam
+deep|2|What do you think you got from your parents, good or funny?||fam
+funny|2|Which household job do you do badly on purpose, or wish you could?||fam
+nostalgic|1|What did you and your friends argue about in the school playground?
+wholesome|1|What compliment have you kept in your head for a long time?
+savage|2|Which relative could fill the thickest book with advice nobody asked for?||fam
+icebreaker|1|What is a food from home that you think everyone should try?||acq
+funny|1|What did you dress up as that nobody could guess?
+awkward|1|Have you ever pushed a door for ages that needed to be pulled?
+deep|2|When did being wrong turn out to be a good thing for you?
+nostalgic|1|What bedtime story or rhyme can you still say from memory?||fam
+chaotic|2|Which school morning started so badly that you still remember it?
+mysterious|2|What question about your family's past would you love answered?||fam
+wholesome|1|{player_name}, what is something {sibling_name} is better at than you?||sib
+funny|1|What made-up word does your family use that others would not understand?||fam
+savage|2|{player_name}, what is {target_name} always late for, and what is the usual excuse?||bf
+awkward|2|When did you forget why you walked into a room and invent a reason?
+icebreaker|1|What is something you have done once and would gladly do again?||acq
+deep|2|What is a small rule you live by?
+nostalgic|1|What was your favourite thing to do on a rainy day as a child?
+funny|1|Which vegetable did you treat like your personal enemy?||fam
+wholesome|1|Which moment this year made you feel lucky?
+chaotic|2|What plan did you and a friend think was brilliant, but really was not?||bf
+mysterious|1|What did you think happened at night while you were asleep?
+awkward|2|Have you ever thanked a machine or apologised to a chair?
+funny|2|What is the most dramatic thing you have done over something very small?
+deep|2|Who did you misjudge at first, and what changed your mind?
+nostalgic|1|What family saying do you now catch yourself repeating?||fam
+icebreaker|1|What would your signature dish be, even if you cannot cook it yet?||acq
+savage|2|Who here gives directions that somehow make everyone more lost?||fam
+wholesome|1|What is the kindest thing a neighbour or classmate ever did for you?
+funny|1|What did you practise in front of the mirror?
+mysterious|2|What is a talent you think you might have but have never tested?
+awkward|2|What did you say to sound clever that came out very silly?
+deep|2|What would you like to be remembered for at family dinners?||fam
+nostalgic|1|What did a school lunch day look like when it was a really good one?
+chaotic|1|When did an animal cause complete confusion in your day?
+funny|1|What is the oddest thing you have ever talked your way into doing?
+wholesome|1|What did someone make for you by hand that you still value?
+icebreaker|1|What do people usually guess wrong about you when you first meet?||acq
+savage|2|{player_name}, rate {sibling_name}'s skill at sharing and explain your number.||sib
+awkward|1|Have you ever answered "you too" when it made no sense at all?
+deep|2|What is something simple that you wish you had more time for?
+nostalgic|1|Which cartoon or story character did you believe was your friend?
+mysterious|1|If your pet could tell one of your secrets, what would worry you?
+funny|2|What is the worst nickname you have ever been given by your family?||fam
+chaotic|2|What went wrong the last time everyone tried to leave the house together?||fam
+wholesome|1|What do you love about the season we are in right now?
+awkward|2|When did you realise your clothes were on back to front all day?
+funny|1|What did you once cry about that sounds hilarious now?||fam
+deep|2|What is a hard thing that taught you something useful?
+nostalgic|1|What did you want most for a birthday and finally get?
+icebreaker|1|Which animal would you pick as your class or family mascot, and why?||team
+savage|2|Which person at this table thinks they are the funniest, and are they?||bf
+mysterious|2|What old object at home has a story you only half know?||fam
+funny|1|What do you do when you forget the name of someone who remembers yours?||acq
+wholesome|1|{player_name}, when did {target_name} make you feel really welcome?||bf
+chaotic|2|What is the most things you have tried to carry at once, and then what?
+awkward|2|Which question do relatives always ask you that you never know how to answer?||fam
+nostalgic|1|What did the grown-ups do that seemed magical to you then?||fam
+deep|2|What makes a house feel like home to you?
+funny|1|What is your most serious opinion about how toast should be made?
+icebreaker|1|What is one thing on your list of things to learn?||acq
+wholesome|1|Who always saves you a seat or a last piece, and how do you feel?||fam
+mysterious|1|What is the biggest coincidence that has ever happened to you?
+savage|2|{player_name}, which of {target_name}'s plans never actually happen?||bf
+awkward|2|When did you realise a whole room had heard what you whispered?
+funny|2|What did you blame on a brother, sister, cousin or pet that was really you?||fam
+funny|1|What did you once mistake for something far more exciting?
+wholesome|1|Which job at home do you secretly enjoy doing for other people?||fam
+nostalgic|1|Where was your favourite place to sit and watch the grown-ups?||fam
+icebreaker|1|What is something your hometown or street is known for among friends?||acq
+chaotic|2|Which outing did you spend mostly looking for someone or something?
+deep|2|When did asking for help turn out better than struggling alone?
+mysterious|1|What did you imagine was behind a door you were not allowed to open?
+awkward|2|When did you laugh politely and then learn the story was sad?
+savage|2|{sibling_name} is describing you to a stranger. What exaggeration do you expect?||sib
+funny|1|What tune do you make up words to while doing boring jobs?
+wholesome|1|What made you feel part of the group the first time you joined it?||acq
+## dare
+funny|1|Say your own name the way a grand opera singer would.
+chaotic|2|Talk like a sports commentator while someone near you pours a drink of water.
+wholesome|1|Give everyone at the table a very short and very real compliment.||fam
+icebreaker|1|Introduce yourself as if you are the guest of honour at a royal dinner.||acq
+funny|1|Make the sound of your favourite animal until someone names it.
+awkward|2|Keep a completely serious face while {player_name} tries to make you giggle.||bf
+nostalgic|1|Sing one line of a song you loved when you were small.||fam
+savage|2|Do a loving impression of how {player_name} reacts to bad news about dessert.||fam
+chaotic|2|Pat your head, rub your tummy and count backwards from ten.
+mysterious|1|Become a fortune teller and predict what {player_name} will eat tomorrow.
+funny|1|Show your best surprised face, then a face that is even more surprised.
+wholesome|1|Thank the person on your left for something they probably forgot about.
+deep|1|Share one hope you have for someone at this table.||fam
+funny|2|Sell your own sock to the group like it is a rare treasure.
+icebreaker|1|Teach everyone a greeting you invent on the spot, with a hand movement.||acq
+chaotic|1|Walk your fingers across the table like a very nervous spider.
+awkward|1|Hold eye contact with {target_name} and say "banana" very seriously three times.||bf
+funny|1|Laugh like three different people: a baby, a giant and a villain.
+nostalgic|1|Act out your favourite thing to do as a child without saying anything.||fam
+wholesome|1|Draw {player_name} with your finger in the air and describe the masterpiece.
+savage|2|Give a short awards speech for the messiest eater at the table.||fam
+funny|1|Balance a spoon on your nose, or at least try very proudly.
+chaotic|2|Speak only in questions until your next turn.
+mysterious|2|Tell a two-sentence spooky story starring the salt shaker.
+icebreaker|1|Do a silent mime of your morning until someone guesses three steps.||acq
+funny|2|Perform a weather report about the mood at this table right now.
+wholesome|1|Let {player_name} choose a gentle song and hum it for the group.
+awkward|2|Praise a fork for one whole minute as if it saved your life.
+chaotic|1|Make up a dance called the Sleepy Penguin and teach two moves.
+funny|1|Say "I did not eat the last biscuit" in five different feelings.||fam
+nostalgic|1|Copy the voice an older relative uses to call everyone to eat.||fam
+savage|2|Imitate {sibling_name} explaining why something was definitely not their fault.||sib
+deep|1|Name one thing you are grateful for without using the word "family".||fam
+icebreaker|1|Describe yourself using only food words and let others explain them.||acq
+funny|1|Turn a napkin into a hat and wear it until your next turn.
+chaotic|2|Narrate everything {player_name} does for the next thirty seconds like a nature film.
+wholesome|1|Make up a short poem about the person on your right.
+mysterious|1|Look into an empty cup and report the secret message you see.
+awkward|1|Wave like a famous person arriving, and greet each fan at the table.
+funny|2|Read the last thing anyone said in your most dramatic movie trailer voice.
+nostalgic|1|Show how you used to pretend to be asleep.||fam
+chaotic|1|Spell your first name while moving your shoulders for each letter.
+savage|2|Give {player_name} a silly new title and explain why they earned it.||bf
+wholesome|1|Invent a secret handshake with {target_name} and show it twice.||bf
+funny|1|Pretend your chair is a rocket and count down to launch.
+icebreaker|1|Guess the middle name of someone here, and keep guessing with style.||acq
+awkward|2|Apologise very sincerely to the nearest cushion or chair.
+funny|1|Cluck like a hen who has just heard shocking gossip.
+chaotic|2|Invent a new rule for breakfast and defend it like a lawyer.
+deep|1|Tell one person here a quality of theirs you would like to copy.
+funny|1|Move like a robot whose battery is running very low.
+nostalgic|1|Recite any nursery rhyme as if it were very serious news.
+mysterious|2|Choose someone and reveal their imaginary secret life as a lighthouse keeper.
+wholesome|1|Start a slow round of applause for whoever set the table or snacks.||fam
+savage|2|Show the group how {player_name} looks when they pretend to listen.||bf
+funny|1|Say the alphabet as if you are very angry at the letter Q.
+chaotic|1|Make a sandwich in the air and tell us every strange filling.
+icebreaker|1|Give your left neighbour an interview with three cheerful questions.||acq
+awkward|1|Freeze like a statue until someone names what you are.
+funny|2|Deliver a heartfelt farewell to your empty plate.
+wholesome|1|Do one small job for {player_name}, like refilling water or folding a napkin.||fam
+nostalgic|1|Tell a tiny story that begins "When I was little, I really thought..."||fam
+chaotic|2|Conduct the table as an orchestra, giving every person one funny sound.||team
+funny|1|Clean your face like a very fussy cat getting ready for visitors.
+mysterious|1|Pick an object and explain its magic power in one breath.
+savage|2|Present a short advert selling {player_name}'s snoring as relaxing music.||fam
+icebreaker|1|Name everyone here in a little rhyme, however bad it sounds.||acq
+funny|1|Meow your way through "Happy Birthday" with full emotion.
+deep|1|Say what you think made today good, even if it was tiny.
+awkward|2|Try to whistle a tune, or confidently fake it, until someone guesses.
+chaotic|1|Act like your hands belong to two different people having a quarrel.
+wholesome|1|Ask the oldest person willing to share one thing they loved at your age.||fam
+funny|1|Waddle in your seat like a duck who is very late.
+nostalgic|1|Demonstrate a clapping game you remember, or invent one that looks old.
+savage|2|Give a gentle movie review of {player_name}'s dancing, then suggest a sequel.||bf
+chaotic|2|Order an imaginary meal using only sound effects.
+icebreaker|1|Pick an animal for each neighbour and give one friendly reason.||acq
+funny|1|Pretend you just tasted the sourest lemon in history.
+mysterious|2|Whisper a very dramatic announcement about something completely ordinary.
+wholesome|1|Make {player_name} smile without touching anything or saying any words.
+awkward|1|Introduce your own elbow to the person beside you.
+funny|2|Do your best impression of a parent calling every child's name before the right one.||fam
+chaotic|1|Hum while {target_name} gently squeezes their own cheeks to make you lose focus.||bf
+funny|1|Act as a museum guide describing three things on this table.
+nostalgic|1|Mimic a sound from your childhood home and let others guess it.||fam
+savage|2|Rank the chairs at the table by who got the best one, loudly and unfairly.
+deep|1|Finish this out loud: "One thing I love about us is..."||fam
+icebreaker|1|Show your most useless talent with great confidence.||acq
+funny|1|Yawn so convincingly that somebody else catches it.
+chaotic|2|Swap accents every time somebody says your name until your next turn.
+wholesome|1|Invent a family motto and have everyone repeat it.||fam
+mysterious|1|Close your eyes and guess who makes a small animal noise.
+awkward|2|Bargain very seriously with a spoon over who gets the last crumb.
+funny|1|Pretend to be a toddler explaining how a car works.
+chaotic|1|Build the tallest tower you can from table items in fifteen seconds.
+savage|2|Act out how {sibling_name} wakes up on a school or work morning.||sib
+wholesome|1|Tell {target_name} about a moment you were glad they were around.||bf
+funny|1|Sneeze in slow motion with a full story in your face.
+icebreaker|1|Share your favourite word and use it in a silly sentence.||acq
+chaotic|2|Lead the table in a wave, then reverse it, then speed it up.||team
+nostalgic|1|Show the funny walk or pose you did when you were young.
+funny|1|Make your eyebrows dance while someone claps a beat.
+awkward|1|Compliment your own hair as if you have just met it.
+savage|2|Give the table a polite warning about {player_name} and board games.||fam
+mysterious|1|Read {player_name}'s palm and discover their future pet.
+funny|1|Speak like a tiny mouse giving very important orders.
+deep|1|Ask someone here a question you have never asked them before.||fam
+chaotic|1|Describe a normal spoon as though aliens have just found it.
+wholesome|1|Say goodnight to three objects in the room with real affection.
+funny|2|Perform the victory lap of someone who won something tiny, using two fingers.
+nostalgic|1|Teach the group a word or phrase from an older generation of your family.||fam
+icebreaker|1|Give the group a ten-second tour of an imaginary bedroom in your dream house.||acq
+savage|2|Draw an invisible cartoon of {target_name} and explain the big features kindly.||bf
+funny|1|Turn your next sentence into a song from a musical.
+chaotic|1|Pass an invisible, very wriggly fish to the person next to you.||team
+awkward|2|Try to say "red lorry, yellow lorry" five times while everyone watches closely.
+funny|1|Be a waiter who has forgotten every dish on the menu.
+wholesome|1|Make up a short bedtime story with {player_name} choosing the hero.||fam
+mysterious|2|Stare at the ceiling and convince the table you have seen something amazing.
+chaotic|2|Argue passionately with yourself about whether soup is a drink.
+funny|1|Hop your hand around like a frog and narrate its big journey.
+nostalgic|1|Act out a holiday moment from your family and let them name it.||fam
+icebreaker|1|Say hello in as many languages or made-up languages as you can.
+savage|2|Do a kind roast of your own cooking in three lines.
+funny|1|Become a statue of a proud hero holding a kitchen spoon.
+wholesome|1|Name the helper of the week at this table and crown them properly.||fam
+chaotic|1|Tap a rhythm and make the whole table copy it, getting harder each time.||team
+awkward|1|Say the next compliment you hear back to them in a robot voice.
+funny|1|Impersonate a kettle from first gurgle to final click.
+deep|1|Tell us one thing you would like the group to do together soon.||bf
+chaotic|1|Deal out invisible cards and get very upset about your own hand.
+funny|1|Demonstrate how a very polite dinosaur would ask for more peas.
+wholesome|1|Look around and point out one thing that makes this gathering nice.
+icebreaker|1|Strike a pose that shows your favourite hobby and hold it for guesses.||acq
+nostalgic|1|Show how you blew out candles when you were very small.||fam
+mysterious|1|Act as a detective and accuse someone of hiding the missing teaspoon.
+awkward|1|Give your best royal curtsey or bow to the person opposite.
+chaotic|2|Act out getting a sofa through a tiny door with {player_name}.||team
+savage|2|Impersonate the way {player_name} insists they are not tired.||fam
+funny|1|Say something very ordinary as if it were the last line of a film.
+## nhie
+funny|1|Never have I ever put something in the fridge that did not belong there.
+awkward|2|Never have I ever held a door for someone who was still very far away.
+nostalgic|1|Never have I ever built a den out of blankets and refused to leave.||fam
+funny|1|Never have I ever talked to a plant as if it could answer.
+mysterious|1|Never have I ever been sure a toy moved by itself.
+icebreaker|1|Never have I ever met someone with exactly the same name as me.||acq
+savage|2|Never have I ever rolled my eyes at a joke someone here told twice.||fam
+deep|1|Never have I ever cried happy tears at something very small.
+funny|1|Never have I ever worn odd socks and claimed it was fashion.
+awkward|2|Never have I ever joined in singing "Happy Birthday" without knowing the person's name.
+nostalgic|1|Never have I ever believed a swallowed seed would grow inside my tummy.
+funny|2|Never have I ever pretended to be asleep so somebody would carry me.||fam
+icebreaker|1|Never have I ever won a prize for something I can no longer do.
+mysterious|1|Never have I ever solved a mystery about a missing snack.||fam
+savage|2|Never have I ever let someone lose an argument I knew they were right about.
+funny|1|Never have I ever called a teacher "Mum" or "Dad" by mistake.
+awkward|1|Never have I ever tried to get out of a chair and taken it with me.
+nostalgic|1|Never have I ever kept a shell, stone or ticket just to remember a day.
+deep|2|Never have I ever been nervous about something that turned out wonderful.
+funny|1|Never have I ever given a pet a second, secret name.
+icebreaker|1|Never have I ever been in a school play or show.||acq
+awkward|2|Never have I ever clapped at the wrong moment and carried on anyway.
+funny|1|Never have I ever cut my own fringe and regretted it quickly.
+mysterious|1|Never have I ever made a wish that actually came true.
+savage|2|Never have I ever hidden the good biscuits from my own family.||fam
+nostalgic|1|Never have I ever written a letter to a made-up or magical character.
+funny|1|Never have I ever searched for glasses that were already on my head.
+awkward|2|Never have I ever forgotten a person's name seconds after hearing it.||acq
+deep|1|Never have I ever stayed up talking with someone because neither wanted to stop.||bf
+funny|1|Never have I ever had a full conversation with a parrot or other noisy bird.
+icebreaker|1|Never have I ever been the tallest or smallest in a whole class.
+nostalgic|1|Never have I ever tried to dig a hole to the other side of the world.
+funny|2|Never have I ever blamed a funny smell on the dog.
+savage|2|Never have I ever stopped listening halfway through a relative's long story.||fam
+awkward|1|Never have I ever walked confidently in the wrong direction rather than turn round.
+mysterious|2|Never have I ever been certain I had lived a moment before.
+funny|1|Never have I ever poured cereal and then found there was no milk.
+nostalgic|1|Never have I ever made potions from shampoo, mud or flower petals.
+deep|2|Never have I ever been glad that a plan of mine fell through.
+funny|1|Never have I ever laughed so much that no sound came out.
+icebreaker|1|Never have I ever had a hobby that lasted less than one week.
+awkward|2|Never have I ever answered a question that was meant for someone behind me.
+funny|1|Never have I ever got stuck inside my own jumper.
+savage|2|Never have I ever corrected someone's grammar and then made a mistake myself.
+nostalgic|1|Never have I ever swapped my packed lunch for something much worse.
+mysterious|1|Never have I ever heard my name when nobody had called me.
+funny|2|Never have I ever finished a sibling's treat and returned the empty wrapper.||sib
+awkward|1|Never have I ever smiled and nodded because I did not understand an accent.
+deep|1|Never have I ever kept a promise that was really hard to keep.
+icebreaker|1|Never have I ever lived in a home with more than six people.
+funny|1|Never have I ever tried to copy a bird call and got a reply.
+nostalgic|1|Never have I ever slept in a tent made somewhere inside the house.
+savage|2|Never have I ever let a younger child win and then told everyone.||fam
+awkward|2|Never have I ever read something aloud and skipped a word I could not say.
+funny|1|Never have I ever eaten cake for breakfast and called it a celebration.
+mysterious|1|Never have I ever found money in a pocket I forgot about.
+deep|2|Never have I ever learned something important from someone much younger than me.
+funny|1|Never have I ever made a face at myself in a spoon.
+icebreaker|1|Never have I ever been told I look just like a relative.||fam
+nostalgic|1|Never have I ever had an imaginary friend with a very strong personality.
+awkward|2|Never have I ever started a story and forgotten the ending halfway.
+funny|1|Never have I ever salted something that was supposed to be sweet.
+savage|2|Never have I ever claimed I helped cook when I only stirred once.||fam
+mysterious|1|Never have I ever seen an animal somewhere it definitely should not be.
+funny|2|Never have I ever acted out a whole argument alone, after it had finished.
+deep|1|Never have I ever missed a place more than I expected to.
+nostalgic|1|Never have I ever ridden on someone's shoulders to see a parade or show.
+awkward|1|Never have I ever tried to high five someone who did not notice.
+funny|1|Never have I ever pretended the floor could not be touched, as an adult.
+icebreaker|1|Never have I ever grown something from a seed that I could eat.
+savage|2|Never have I ever volunteered someone else for a job while they were away.
+funny|1|Never have I ever hummed one tune for so long that others complained.
+mysterious|2|Never have I ever kept a secret treasure map or secret box.
+nostalgic|1|Never have I ever stayed up far past bedtime because the adults forgot.||fam
+awkward|2|Never have I ever been caught dancing when I thought the room was empty.
+deep|2|Never have I ever changed a family recipe and secretly liked mine better.||fam
+funny|1|Never have I ever tripped over absolutely nothing and looked back to blame it.
+icebreaker|1|Never have I ever been able to wiggle my ears or nose.
+funny|2|Never have I ever put a jumper on a pet who clearly did not agree.
+savage|2|Never have I ever pretended my team did not lose a family quiz fairly.||fam
+awkward|1|Never have I ever said "nice to meet you" to someone I had already met.||acq
+nostalgic|1|Never have I ever made a friend in one afternoon and never seen them again.
+funny|1|Never have I ever opened a gift early and wrapped it back up.
+mysterious|1|Never have I ever had the same dream more than once.
+deep|1|Never have I ever been comforted by an animal that was not mine.
+funny|1|Never have I ever put salt and sugar in the wrong jars.
+icebreaker|1|Never have I ever celebrated a birthday on a day that was also a holiday.
+awkward|2|Never have I ever told a joke and then had to explain it twice.
+savage|2|Never have I ever used my best sweet voice just before asking for something.||fam
+nostalgic|1|Never have I ever recorded my own pretend radio show or concert.
+funny|1|Never have I ever named a stuffed toy something very boring, like Bob.
+mysterious|2|Never have I ever guessed what a present was just by shaking it.
+deep|2|Never have I ever forgiven someone before they even said sorry.
+awkward|1|Never have I ever knocked over a whole display or stack of something.
+funny|2|Never have I ever claimed to love a film I slept all the way through.
+nostalgic|1|Never have I ever had a lucky object for tests or big days.
+icebreaker|1|Never have I ever met someone who shares my exact birthday.
+funny|1|Never have I ever been outsmarted by a squirrel, seagull or cat.
+savage|2|Never have I ever taken the biggest slice while everyone was distracted.
+awkward|2|Never have I ever rehearsed an order and still got the words mixed up.
+mysterious|1|Never have I ever checked under the bed just to be sure.
+funny|1|Never have I ever tried to eat soup with a fork to save washing up.
+deep|1|Never have I ever felt proud of a friend as if it were my own success.||bf
+nostalgic|1|Never have I ever cried because a balloon floated away.
+awkward|1|Never have I ever sat in someone else's usual seat and caused a drama.||fam
+funny|1|Never have I ever worn a costume on a day with no party.
+icebreaker|1|Never have I ever been able to say the alphabet backwards.
+savage|2|Never have I ever said "five more minutes" knowing it meant an hour.
+funny|2|Never have I ever made up a rule in the middle of a game to win.||fam
+mysterious|1|Never have I ever lost one thing and found a much older lost thing instead.
+nostalgic|1|Never have I ever sold lemonade, drawings or "shows" to my relatives.||fam
+awkward|2|Never have I ever laughed at something because everyone else did, without understanding it.
+deep|2|Never have I ever said sorry and felt lighter straight away.
+funny|1|Never have I ever mistaken a coat on a chair for a person.
+icebreaker|1|Never have I ever taught a grandparent or older person how to do something.||fam
+funny|1|Never have I ever been chased around a garden by a goose or hen.
+savage|2|Never have I ever watched someone struggle with a jar just for entertainment.
+nostalgic|1|Never have I ever tried to stay awake to catch a midnight visitor.
+awkward|1|Never have I ever got the giggles in a very quiet library or ceremony.
+funny|1|Never have I ever washed something that shrank enough to fit a doll.
+mysterious|2|Never have I ever been sure someone was planning a surprise for me.
+deep|1|Never have I ever kept a handwritten note for more than five years.
+funny|2|Never have I ever answered for a baby or pet in a silly voice.
+icebreaker|1|Never have I ever had a nickname that came from a mistake.
+awkward|2|Never have I ever promised to water a plant and then watered it far too much.
+savage|2|Never have I ever given a gift that I secretly wanted to borrow.
+nostalgic|1|Never have I ever learned a dance from a parent, aunt or grandparent.||fam
+funny|1|Never have I ever tried to catch food in my mouth and hit my own eyebrow.
+deep|2|Never have I ever been the one who had to cheer everyone else up.
+funny|1|Never have I ever invented a sport with a sofa cushion as equipment.||sib
+mysterious|1|Never have I ever heard a family story that sounded too amazing to be true.||fam
+awkward|1|Never have I ever stuck a label or sticker on myself and forgotten it.
+funny|1|Never have I ever set an alarm for the wrong half of the day.
+savage|2|Never have I ever hidden while someone was looking for help with the shopping bags.||fam
+icebreaker|1|Never have I ever had a pet smaller than my thumb.
+nostalgic|1|Never have I ever made a birthday card with far too much glitter.
+funny|1|Never have I ever narrated my own cooking like a television chef.
+funny|1|Never have I ever been so comfortable that I asked others to fetch everything.
+mysterious|2|Never have I ever suspected a pet could understand every word we said.||fam
+deep|2|Never have I ever seen something in nature that made me go completely quiet.
+## mlt
+funny|1|Who is most likely to fall asleep in the middle of their own story?
+wholesome|1|Who is most likely to save the last piece for someone else?||fam
+chaotic|2|Who is most likely to turn making one cake into a whole kitchen disaster?||fam
+competitive|2|Who is most likely to demand a rematch after losing a card game?
+savage|2|Who is most likely to say they are ready while still in pyjamas?||fam
+mysterious|1|Who is most likely to have a secret hiding place for sweets?
+awkward|2|Who is most likely to wave back at someone who was not waving at them?
+funny|1|Who is most likely to adopt a snail and give it a full name?
+wholesome|1|Who is most likely to remember your birthday without any reminder?||bf
+competitive|1|Who is most likely to practise in secret for a family game night?||fam
+chaotic|2|Who is most likely to pack for a holiday five minutes before leaving?
+savage|2|Who is most likely to give advice on something they have never tried?
+funny|1|Who is most likely to laugh at their own joke before finishing it?
+mysterious|1|Who is most likely to know everyone's news before anyone tells them?||fam
+awkward|1|Who is most likely to clap when the plane lands all by themselves?
+wholesome|1|Who is most likely to notice that someone at the table feels left out?||acq
+chaotic|2|Who is most likely to set off every noisy toy in the house by accident?||fam
+funny|1|Who is most likely to argue with a satnav and lose?
+competitive|2|Who is most likely to read the rule book just to prove a point?
+savage|2|Who is most likely to ask what is for dinner while eating lunch?||fam
+funny|1|Who is most likely to end up on a farm with seventeen animals?
+mysterious|2|Who is most likely to be secretly writing a book about all of us?
+awkward|2|Who is most likely to say "you too" when the waiter says "enjoy your meal"?
+wholesome|1|Who is most likely to make soup for a neighbour who has a cold?
+chaotic|1|Who is most likely to lose a shoe without leaving the house?
+funny|1|Who is most likely to dance while waiting for the toaster?
+competitive|1|Who is most likely to turn washing up into a race?||fam
+savage|2|Who is most likely to take twenty minutes choosing and then copy your order?||bf
+wholesome|1|Who is most likely to become the grandparent everyone wants to visit?||fam
+funny|1|Who is most likely to talk to every dog and ignore every human?
+awkward|2|Who is most likely to tell a secret surprise to the very person it is for?
+mysterious|1|Who is most likely to vanish just before it is time to clean up?||fam
+chaotic|2|Who is most likely to try a new recipe on the most important day?
+competitive|2|Who is most likely to celebrate a tiny win like a world title?
+funny|1|Who is most likely to believe a completely made-up animal fact?
+savage|2|Who is most likely to "just rest their eyes" for two hours?||fam
+wholesome|1|Who is most likely to keep every drawing a child has ever given them?||fam
+funny|1|Who is most likely to get lost in a supermarket and enjoy it?
+awkward|2|Who is most likely to mix up twins for the whole evening?
+chaotic|1|Who is most likely to come home with a pet nobody agreed to?||fam
+mysterious|1|Who is most likely to be a wizard and simply not mention it?
+competitive|1|Who is most likely to count everyone's roast potatoes to check fairness?||fam
+savage|2|Who is most likely to start a story with "long story short" and lie?
+funny|1|Who is most likely to sneeze loudly enough to wake the cat next door?
+wholesome|1|Who is most likely to turn a boring queue into a fun game?
+awkward|2|Who is most likely to join the wrong family at a busy museum?
+chaotic|2|Who is most likely to press a button just to find out what it does?
+funny|1|Who is most likely to be beaten in an argument by a three year old?
+competitive|2|Who is most likely to flip a board game, or at least threaten to?
+mysterious|2|Who is most likely to find hidden treasure in an ordinary cupboard?
+savage|2|Who is most likely to forget what they were complaining about halfway through?
+funny|1|Who is most likely to wear sunglasses indoors and call it a lifestyle?
+wholesome|1|Who is most likely to plant a tree and visit it every week?
+chaotic|1|Who is most likely to start a pillow fight at a serious moment?||sib
+awkward|1|Who is most likely to sing happy birthday in the wrong key with total confidence?
+competitive|1|Who is most likely to win a staring contest against a cat?
+funny|1|Who is most likely to name their car and apologise to it?
+savage|2|Who is most likely to "help" in the kitchen by eating the ingredients?||fam
+mysterious|1|Who is most likely to remember a dream in ridiculous detail?
+wholesome|1|Who is most likely to cheer the loudest at a small child's show?||fam
+chaotic|2|Who is most likely to drop the cake while showing everyone how careful they are?
+funny|1|Who is most likely to write a shopping list and leave it on the table?
+awkward|2|Who is most likely to forget they are still wearing a party hat at work or school?
+competitive|2|Who is most likely to turn a relaxing walk into a speed contest?
+savage|2|Who is most likely to claim the big comfy chair with one dirty look?||fam
+funny|1|Who is most likely to become best friends with a very grumpy goat?
+wholesome|1|Who is most likely to give their umbrella away and arrive soaked?
+mysterious|2|Who is most likely to guess the ending of a film in the first scene?
+chaotic|1|Who is most likely to wrap a present using an entire roll of tape?
+funny|1|Who is most likely to cry at a cartoon about a lonely sock?
+awkward|2|Who is most likely to say goodbye and then walk the same way as you?||acq
+competitive|2|Who is most likely to secretly keep score in a game with no score?
+savage|2|Who is most likely to tell you the whole plot while saying "no spoilers"?
+wholesome|1|Who is most likely to teach a shy newcomer how to play?||acq
+funny|1|Who is most likely to get a song stuck in everyone's head on purpose?
+chaotic|2|Who is most likely to say "watch this" just before something goes wrong?
+mysterious|1|Who is most likely to have a second life as a famous puppet maker?
+funny|1|Who is most likely to try to teach a fish a trick?
+awkward|1|Who is most likely to walk into a glass door and then say sorry to it?
+competitive|1|Who is most likely to train all year for an egg and spoon race?||fam
+savage|2|Who is most likely to "fix" something and leave three spare pieces?||fam
+wholesome|1|Who is most likely to make a homemade gift instead of buying one?
+funny|1|Who is most likely to keep a birthday balloon until it is a sad raisin?
+chaotic|2|Who is most likely to invite twelve people and cook for three?
+mysterious|1|Who is most likely to know a strange fact about every single animal?
+awkward|2|Who is most likely to answer a question in class before hearing it?
+funny|1|Who is most likely to hide from guests in their own home?||fam
+competitive|2|Who is most likely to argue that a word is real during a word game?
+wholesome|1|Who is most likely to stop everything to watch a beautiful sunset?
+savage|2|Who is most likely to open the fridge, sigh and close it, again and again?
+chaotic|1|Who is most likely to make a paper plane out of something important?
+funny|1|Who is most likely to live in a house shaped like a teapot?
+mysterious|2|Who is most likely to keep a perfectly calm face while planning a prank?
+awkward|2|Who is most likely to laugh so hard at dinner that juice comes out?
+wholesome|1|Who is most likely to rescue a ladybird from a windowsill?
+competitive|1|Who is most likely to take a kitchen table quiz far too seriously?||team
+funny|1|Who is most likely to lose a debate with a talking toy?
+chaotic|2|Who is most likely to decorate for a holiday months too early?
+savage|2|Who is most likely to start a diet of vegetables that lasts one meal?
+funny|1|Who is most likely to copy a film character's accent for a whole day?
+wholesome|1|Who is most likely to ask an older relative for one more story?||fam
+mysterious|1|Who is most likely to be the one aliens choose to explain Earth?
+awkward|1|Who is most likely to get the words of a famous saying completely mixed up?
+competitive|2|Who is most likely to blow up the most balloons before needing a long rest?||team
+chaotic|1|Who is most likely to turn the living room into an obstacle course?||fam
+funny|1|Who is most likely to have snacks in every coat pocket?
+savage|2|Who is most likely to act surprised by a chore they have done every week?||fam
+wholesome|1|Who is most likely to stick up for someone who is being teased too much?
+funny|1|Who is most likely to make friends with the mascot at a theme park?
+chaotic|2|Who is most likely to fill the bath and forget all about it?
+mysterious|2|Who is most likely to solve a puzzle everyone else gave up on?
+awkward|2|Who is most likely to use a very formal voice with a tiny baby?
+competitive|1|Who is most likely to build the best sandcastle and guard it all day?
+savage|2|Who is most likely to say "I told you so" before anything has happened?
+funny|1|Who is most likely to argue that cereal counts as a proper dinner?
+wholesome|1|Who is most likely to leave a kind note inside a lunch box?||fam
+chaotic|1|Who is most likely to bring a ukulele to an event that did not need one?
+awkward|1|Who is most likely to get the giggles during a school or family speech?
+funny|1|Who is most likely to believe the pet is judging their life choices?
+mysterious|1|Who is most likely to disappear into a book and miss their own name?
+competitive|2|Who is most likely to make up a new rule exactly when they are losing?||bf
+savage|2|Who is most likely to send everyone the long way because they "know a shortcut"?||fam
+chaotic|2|Who is most likely to accidentally start a craze among all the cousins?||fam
+wholesome|1|Who is most likely to turn an ordinary Tuesday into a celebration?
+funny|1|Who is most likely to fall in the pond while explaining how not to?
+awkward|2|Who is most likely to repeat a joke that somebody else just told?||acq
+mysterious|2|Who is most likely to have kept a diary that would explain everything?
+competitive|1|Who is most likely to insist on one more round at bedtime?||fam
+funny|1|Who is most likely to hold a funeral speech for a broken mug?
+savage|2|Who is most likely to correct your pronunciation in the middle of your sad story?||bf
+chaotic|1|Who is most likely to sneeze into the flour?
+wholesome|1|Who is most likely to make every visitor feel like part of the family?||fam
+awkward|1|Who is most likely to wear two different shoes without noticing until evening?
+competitive|2|Who is most likely to know the answer and still shout the wrong one first?
+mysterious|1|Who is most likely to talk to the moon when nobody is looking?
+funny|1|Who is most likely to be chosen as king or queen by a group of ducks?
+savage|2|Who is most likely to be "nearly there" while still looking for their keys?
+chaotic|2|Who is most likely to agree to host the school hamster and lose it indoors?||fam
+wholesome|1|Who is most likely to sit beside someone quietly until they feel better?||bf
+funny|1|Who is most likely to give the houseplants a pep talk?
+## wyr
+funny|1|Would you rather have a nose that honks or ears that flap?|Honking nose;Flapping ears
+wholesome|1|Would you rather cook with a grandparent or hear their childhood stories?|Cook together;Hear stories|fam
+chaotic|2|Would you rather live with ten puppies or one very curious elephant?|Ten puppies;One elephant
+mysterious|1|Would you rather find a hidden door at home or a map in an old book?|Hidden door;Old map
+deep|2|Would you rather be very wise or be very cheerful all your life?|Wise;Cheerful
+awkward|2|Would you rather forget everyone's name or have everyone forget yours?|Forget theirs;They forget mine|acq
+savage|2|Would you rather {player_name} cut your hair or pick your outfit?|Cut my hair;Pick my outfit|bf
+funny|1|Would you rather your shoes squeak loudly or your tummy sing opera?|Squeaky shoes;Singing tummy
+wholesome|1|Would you rather get one big present or a small surprise every week?|One big present;Weekly surprise
+deep|1|Would you rather visit your own past as a child or meet your great-grandparents?|My childhood;Great-grandparents|fam
+chaotic|1|Would you rather have it rain jelly beans or snow popcorn?|Jelly beans;Popcorn
+funny|1|Would you rather speak every animal language or make animals speak yours?|Learn theirs;Teach mine
+mysterious|2|Would you rather know what your pet thinks or what babies are thinking?|Pet thoughts;Baby thoughts
+awkward|2|Would you rather sing everything you say or dance everywhere you walk?|Sing it all;Dance everywhere
+wholesome|1|Would you rather have a huge family dinner or a cosy picnic for two?|Huge dinner;Little picnic|fam
+funny|1|Would you rather have a tail that wags or whiskers that twitch?|Wagging tail;Twitching whiskers
+deep|2|Would you rather remember every happy moment or forget every embarrassing one?|Keep the happy;Lose the embarrassing
+chaotic|2|Would you rather have a kangaroo as a taxi or a penguin as a butler?|Kangaroo taxi;Penguin butler
+savage|2|Would you rather hear {sibling_name}'s favourite song all day or do their chores?|Hear the song;Do the chores|sib
+mysterious|1|Would you rather own a clock that pauses time or a box that never empties?|Pausing clock;Endless box
+funny|1|Would you rather wear a crown made of pasta or a cape made of socks?|Pasta crown;Sock cape
+wholesome|1|Would you rather be great at giving hugs or great at telling stories?|Great hugs;Great stories
+awkward|2|Would you rather give a speech in a chicken costume or whisper it in normal clothes?|Chicken costume;Whisper it
+chaotic|1|Would you rather every door in your house opened onto a slide or a trampoline?|Slide;Trampoline
+funny|2|Would you rather have eyebrows that reveal your thoughts or a voice that reveals them?|Telltale eyebrows;Telltale voice
+deep|2|Would you rather have more time or more patience?|More time;More patience
+wholesome|1|Would you rather grow a garden of vegetables or a garden of flowers?|Vegetables;Flowers
+mysterious|2|Would you rather discover a new animal or solve an ancient puzzle?|New animal;Ancient puzzle
+funny|1|Would you rather have spaghetti for hair or marshmallows for toes?|Spaghetti hair;Marshmallow toes
+awkward|1|Would you rather sneeze every time you fib or blush every time you're praised?|Sneeze at fibs;Blush at praise
+chaotic|2|Would you rather have a parrot that repeats everything or a dog that opens presents?|Gossiping parrot;Nosy dog|fam
+funny|1|Would you rather be tiny in a giant kitchen or giant in a tiny town?|Tiny;Giant
+wholesome|1|Would you rather relive your happiest birthday or plan the perfect new one?|Relive it;Plan a new one
+savage|2|Would you rather be told your jokes are old or your dancing is older?|Old jokes;Older dancing
+deep|1|Would you rather be listened to carefully or make people laugh easily?|Be heard;Make them laugh
+mysterious|1|Would you rather live in a lighthouse or in a library with secret rooms?|Lighthouse;Secret library
+funny|1|Would you rather laugh in slow motion or cry bubbles?|Slow laugh;Bubble tears
+chaotic|1|Would you rather furniture that wanders at night or toys that chat at breakfast?|Wandering furniture;Chatty toys
+awkward|2|Would you rather trip in front of your class or call the teacher "Grandma"?|Trip;Say Grandma
+wholesome|1|Would you rather send your family on a lovely trip or build them a treehouse?|Lovely trip;Treehouse|fam
+funny|2|Would you rather have a permanent milk moustache or permanent hat hair?|Milk moustache;Hat hair
+deep|2|Would you rather be the best at one thing or quite good at everything?|Best at one;Good at all
+chaotic|2|Would you rather cook dinner blindfolded with a helper or using only one hand?|Blindfolded;One hand
+mysterious|2|Would you rather read old family letters or watch a day from a hundred years ago?|Old letters;Watch the day|fam
+funny|1|Would you rather ride a giant snail to school or a flying carrot?|Giant snail;Flying carrot
+savage|2|Would you rather lose to a toddler at chess or to your gran at a video game?|Toddler at chess;Gran at gaming|fam
+wholesome|1|Would you rather have a best friend next door or a cousin in every country?|Friend next door;Cousins everywhere
+awkward|2|Would you rather wear your school uniform forever or your sleepwear to every party?|Uniform;Sleepwear
+funny|1|Would you rather your laugh sound like a goat or a squeaky gate?|Goat;Squeaky gate
+chaotic|1|Would you rather a pet octopus helping with homework or a monkey helping with chores?|Octopus tutor;Monkey helper
+deep|2|Would you rather know your future hobby or know your future friends?|Future hobby;Future friends
+mysterious|1|Would you rather shrink to explore an anthill or breathe underwater to explore a reef?|Anthill;Reef
+funny|1|Would you rather eat only round food or only food shaped like stars?|Round food;Star food
+wholesome|1|Would you rather be remembered for your cooking or your jokes?|Cooking;Jokes|fam
+awkward|1|Would you rather have to curtsey to every cat or bow to every bus?|Curtsey to cats;Bow to buses
+chaotic|2|Would you rather have a house full of balloons or a bathtub full of jelly?|Balloon house;Jelly bath
+funny|2|Would you rather smell like fresh bread or like oranges, everywhere, forever?|Fresh bread;Oranges
+savage|2|Would you rather have {player_name} as your teacher or as your boss?|Teacher;Boss|bf
+deep|1|Would you rather have a quiet, peaceful year or a busy, surprising one?|Peaceful;Surprising
+mysterious|2|Would you rather meet a friendly ghost or a shy sea monster?|Friendly ghost;Shy monster
+funny|1|Would you rather a hat that gives advice or a spoon that reviews your food?|Advising hat;Critic spoon
+wholesome|1|Would you rather spend an afternoon swapping memories or inventing things together?|Swap memories;Invent things
+chaotic|1|Would you rather every meal arrived by catapult or by toy train?|Catapult;Toy train
+awkward|2|Would you rather shake hands for a full minute or say goodbye five times?|Long handshake;Five goodbyes|acq
+funny|1|Would you rather your pet could drive or your pet could cook?|Driving pet;Cooking pet
+deep|2|Would you rather always tell the truth kindly or always know when others do?|Speak kindly;Spot truth
+mysterious|1|Would you rather a magic pencil that draws real things or a magic eraser?|Magic pencil;Magic eraser
+wholesome|1|Would you rather teach a child to ride a bike or to bake bread?|Ride a bike;Bake bread
+funny|2|Would you rather have hiccups that play music or yawns that change the lights?|Musical hiccups;Magic yawns
+chaotic|2|Would you rather swap homes with a neighbour for a week or swap bedtimes with a baby?|Swap homes;Baby bedtime
+savage|2|Would you rather your family rated your cooking or your singing out of ten?|Rate cooking;Rate singing|fam
+awkward|1|Would you rather be introduced with your baby nickname or a silly middle name?|Baby nickname;Silly middle name
+funny|1|Would you rather be followed by a marching band or a line of ducklings?|Marching band;Ducklings
+deep|2|Would you rather learn from books or learn from people's stories?|Books;Stories
+mysterious|2|Would you rather see one minute into the future or hear one day of the past?|See ahead;Hear the past
+wholesome|1|Would you rather start a family tradition of pancake days or story nights?|Pancake days;Story nights|fam
+funny|1|Would you rather live in a house made of cheese or one made of cake?|Cheese house;Cake house
+chaotic|1|Would you rather be chased by friendly bubbles or followed by a singing cloud?|Friendly bubbles;Singing cloud
+awkward|2|Would you rather show the table your oldest haircut or your oldest school report?|Old haircut;School report
+funny|2|Would you rather have a fancy voice on Mondays or a pirate voice on Sundays?|Fancy Mondays;Pirate Sundays
+savage|2|Would you rather be beaten at running by your dad or at spelling by your dog?|Dad wins;Dog wins
+deep|1|Would you rather give advice to your younger self or get some from your older self?|Give it;Get it
+mysterious|1|Would you rather own a key to any museum at night or any zoo at dawn?|Museum at night;Zoo at dawn
+wholesome|1|Would you rather make one person very happy or many people smile a little?|One very happy;Many smiles
+funny|1|Would you rather wear roller skates for a week or flippers for a week?|Roller skates;Flippers
+chaotic|2|Would you rather your alarm be a rooster in your room or an uncle with a trumpet?|Rooster;Trumpet uncle|fam
+awkward|1|Would you rather have everyone watch you tie shoes or watch you eat noodles?|Tying shoes;Eating noodles
+funny|1|Would you rather a talking fridge that judges or a talking sofa that complains?|Judging fridge;Grumpy sofa
+deep|2|Would you rather be brave enough to try things or calm enough to enjoy them?|Brave;Calm
+mysterious|2|Would you rather forget how a great story ends or remember one you never heard?|Forget the ending;Borrowed memory
+wholesome|1|Would you rather have dinner cooked by everyone together or served like royalty?|Cook together;Royal service|team
+chaotic|1|Would you rather play hide and seek in a castle or a toy shop?|Castle;Toy shop
+funny|1|Would you rather turn into a potato when shy or a beetroot when excited?|Shy potato;Excited beetroot
+savage|2|Would you rather wash {target_name}'s socks or listen to their plan for an hour?|Wash socks;Hear the plan|bf
+awkward|2|Would you rather accidentally wear a costume to a wedding or a suit to a pool party?|Costume wedding;Suit at pool
+funny|1|Would you rather have a trunk like an elephant or a neck like a giraffe?|Elephant trunk;Giraffe neck
+deep|2|Would you rather have one lifelong friend or a new great friend every year?|One lifelong;New each year|bf
+mysterious|1|Would you rather explore a cave of crystals or an island of giant mushrooms?|Crystal cave;Mushroom island
+wholesome|1|Would you rather wake to birdsong or to the smell of breakfast?|Birdsong;Breakfast
+chaotic|2|Would you rather judge a cooking contest of five year olds or referee a pillow fight?|Little chefs;Pillow referee
+funny|1|Would you rather your handwriting smell like chocolate or glow in the dark?|Chocolate ink;Glowing ink
+awkward|1|Would you rather meet your idol with spinach in your teeth or a squeaky voice?|Spinach smile;Squeaky voice
+funny|2|Would you rather burp like a lion or giggle like a dolphin?|Lion burp;Dolphin giggle
+deep|1|Would you rather spend your holiday seeing new places or returning to a loved one?|New places;Loved place
+mysterious|2|Would you rather be invisible to cats only or irresistible to all pigeons?|Cats ignore me;Pigeons adore me
+wholesome|1|Would you rather be the one who plans holidays or the one who makes them funny?|Planner;Entertainer|fam
+chaotic|1|Would you rather have gravity switch off at breakfast or at bedtime?|Floating breakfast;Floating bedtime
+funny|1|Would you rather have a snowman as a roommate or a scarecrow as a coach?|Snowman roommate;Scarecrow coach
+savage|2|Would you rather let your cousin name your pet or your grandpa style your hair?|Cousin names;Grandpa styles|fam
+awkward|2|Would you rather have to rhyme all day or speak about yourself as "the chef"?|Rhyme all day;Be the chef
+funny|1|Would you rather keep a dragon the size of a mouse or a mouse the size of a dragon?|Tiny dragon;Huge mouse
+deep|2|Would you rather lose your favourite object or forget why it mattered?|Lose it;Forget why
+wholesome|1|Would you rather plant trees with your friends or paint a giant wall together?|Plant trees;Paint a wall|team
+mysterious|1|Would you rather a diary that writes back or a mirror that shows childhood you?|Talking diary;Childhood mirror
+chaotic|2|Would you rather host a party for twenty toddlers or twenty grandparents?|Toddlers;Grandparents|fam
+funny|1|Would you rather every chair make trumpet noises or every step make a splash?|Trumpet chairs;Splashy steps
+awkward|1|Would you rather be asked to solve maths aloud or to dance alone for guests?|Maths aloud;Solo dance
+funny|1|Would you rather own a magic pan that only makes waffles or only dumplings?|Waffles;Dumplings
+deep|2|Would you rather be the person people ask for help or for fun?|For help;For fun
+wholesome|1|Would you rather name a star after someone here or a new flavour of ice cream?|A star;A flavour
+mysterious|2|Would you rather wake up knowing the piano or knowing a forgotten language?|Piano;Lost language
+savage|2|Would you rather your team captain be {player_name} or a confused hamster?|{player_name};Hamster|team
+chaotic|1|Would you rather a kitchen robot that sneezes or a cleaning robot that hoards?|Sneezy robot;Hoarding robot
+funny|1|Would you rather hop like a rabbit or gallop like a horse to the table?|Hop;Gallop
+awkward|2|Would you rather read your childhood poem aloud or sing your childhood song?|Read the poem;Sing the song
+funny|1|Would you rather have a beard of clouds or eyelashes like feather dusters?|Cloud beard;Duster lashes
+wholesome|1|Would you rather get a long letter from a friend or a long visit?|A letter;A visit|bf
+deep|2|Would you rather always learn something new or master something you already love?|Learn new;Master one
+mysterious|1|Would you rather ride in a time machine backwards or a submarine very deep?|Back in time;Deep sea
+chaotic|2|Would you rather your house slowly turn or move to a new street each night?|Spinning house;Travelling house
+funny|1|Would you rather sleep on a giant marshmallow or swing in a giant sock?|Marshmallow bed;Sock hammock
+savage|2|Would you rather have your family tell guests your baby stories or act them out?|Tell them;Act them|fam
+wholesome|1|Would you rather be a helpful big sibling or a cheeky youngest one?|Big sibling;Youngest|sib
+awkward|1|Would you rather wear oven gloves at school or a bicycle helmet at dinner?|Oven gloves;Helmet
+funny|1|Would you rather wear a moustache made of moss or a wig of noodles?|Moss moustache;Noodle wig
+wholesome|1|Would you rather be given breakfast by your pet or a bedtime story by it?|Pet breakfast;Pet story
+deep|2|Would you rather understand people better or be better understood?|Understand others;Be understood
+chaotic|2|Would you rather have a volcano of custard or a waterfall of lemonade nearby?|Custard volcano;Lemonade falls
+mysterious|1|Would you rather wake up in a painting or inside a storybook?|A painting;A storybook
+savage|2|Would you rather have {player_name} pack your suitcase or plan your birthday?|Pack my case;Plan my birthday|fam
+## tot
+funny|1|Crunchy cereal or soggy cereal?|Crunchy;Soggy
+wholesome|1|Breakfast in bed or breakfast with everyone at the table?|In bed;At the table|fam
+competitive|1|Board games or card games?|Board games;Card games
+nostalgic|1|Bedtime story read aloud or made up on the spot?|Read aloud;Made up|fam
+chaotic|1|Ketchup on the food or in a little puddle beside it?|On top;On the side
+icebreaker|1|Early bird or night owl?|Early bird;Night owl|acq
+funny|1|Is a hot dog a sandwich: yes or absolutely not?|Sandwich;Not a sandwich
+wholesome|1|A walk in autumn leaves or a day in deep snow?|Autumn leaves;Deep snow
+competitive|2|Who wins a long quiz: grandparents or grandchildren?|Grandparents;Grandchildren|fam,team
+nostalgic|1|Homemade birthday cake or a fancy one from a bakery?|Homemade;Bakery
+chaotic|2|Plan the holiday hour by hour, or wake up and see?|Full plan;Wing it
+funny|1|Do you bite ice cream or lick it politely?|Bite;Lick
+wholesome|1|A long hug or a warm cup of cocoa after a hard day?|Hug;Cocoa
+nostalgic|1|Playing shop or playing school?|Shop;School
+icebreaker|1|Cooking the meal or tasting and giving opinions?|Cooking;Tasting|acq
+funny|1|Toilet paper over the top or from underneath?|Over;Under
+competitive|1|Would your family rather win at singing or at drawing?|Singing;Drawing|team
+chaotic|1|Open presents carefully or rip the paper to bits?|Carefully;Rip it
+nostalgic|1|Paper maps or asking someone the way?|Paper map;Ask someone
+wholesome|1|Sunday lunch that lasts all afternoon or a quick tasty supper?|Long lunch;Quick supper|fam
+funny|2|Is a loud chewer worse than a slow walker?|Loud chewer;Slow walker
+icebreaker|1|Mountains or the seaside?|Mountains;Seaside
+competitive|1|Racing games or puzzle games?|Racing;Puzzles
+chaotic|2|A house full of cousins or a quiet weekend alone?|Cousins;Quiet|fam
+nostalgic|1|Swings or slides?|Swings;Slides
+funny|1|Crusts on or crusts off?|Crusts on;Crusts off
+wholesome|1|Baking biscuits or planting seeds with a little one?|Baking;Planting
+competitive|2|Arm yourself with facts or win by bluffing?|Facts;Bluffing
+icebreaker|1|Do you fold clothes neatly or make a chair mountain?|Fold;Chair mountain
+funny|1|Socks on in bed or bare toes?|Socks;Toes
+nostalgic|1|Handwritten birthday cards or a birthday song sung badly?|Cards;Song
+chaotic|1|Glitter crafts or muddy boots: which mess would you rather clean?|Glitter;Mud
+wholesome|1|A dog that greets you or a cat that sits on you?|Greeting dog;Lap cat
+funny|2|Sing in the shower or hold a full debate there?|Sing;Debate
+competitive|1|Play to win or play for the giggles?|Win;Giggles
+nostalgic|1|Pillow fort or a den under the table?|Pillow fort;Table den|sib
+icebreaker|1|Tell the story or listen to it?|Tell;Listen|acq
+wholesome|1|Gifts you make or gifts you choose carefully?|Make;Choose
+funny|1|Pancakes or waffles, and no saying "both"?|Pancakes;Waffles
+chaotic|2|Big noisy party or small party that goes a bit strange?|Big and noisy;Small and strange
+competitive|1|Hide or seek?|Hide;Seek
+nostalgic|1|Cartoons on Saturday morning or playing out in pyjamas indoors?|Cartoons;Pyjama games
+funny|1|Should you put milk in the bowl before the cereal?|Milk first;Cereal first
+wholesome|1|Tell someone you appreciate them or show it with a favour?|Say it;Show it
+icebreaker|1|Sweet breakfast or salty breakfast?|Sweet;Salty
+competitive|2|Family sports day or family talent show?|Sports day;Talent show|fam
+chaotic|1|A kitten in the wool or a puppy in the laundry?|Kitten;Puppy
+funny|1|Is it a sofa or a couch, and will you fight for it?|Sofa;Couch
+nostalgic|1|Climbing trees or splashing in puddles?|Trees;Puddles
+wholesome|1|Old family stories or fresh plans for next year?|Old stories;New plans|fam
+competitive|1|Chess brain or table football hands?|Chess;Table football
+funny|2|Fancy restaurant manners or happy eating with fingers?|Manners;Fingers
+icebreaker|1|Would you pick talking first or waiting to be asked?|Talk first;Wait|acq
+chaotic|2|Surprise visitors at dinner or surprise cancellation of plans?|Visitors;Cancelled
+nostalgic|1|Grandma's kitchen or grandpa's shed: which held more treasures?|Kitchen;Shed|fam
+wholesome|1|Celebrate small wins or save it all for one big party?|Small wins;Big party
+funny|1|Sleep like a starfish or curl up like a snail?|Starfish;Snail
+competitive|2|Beat your sibling at a game or finish chores before them?|Beat them;Finish first|sib
+icebreaker|1|Gravy on everything or gravy kept well away?|Everywhere;Kept away
+chaotic|1|Water balloons or paper snowballs?|Water balloons;Paper snowballs|team
+nostalgic|1|The first day of holidays or the night before a birthday?|First day;Birthday eve
+wholesome|1|Stargazing or cloud watching?|Stars;Clouds
+funny|1|Laugh until you snort or laugh until you go silent?|Snort;Silent
+competitive|1|Best jigsaw edge finder or best sky piece finisher?|Edges;Sky pieces
+icebreaker|1|A team captain who plans or one who cheers?|Planner;Cheerer|team
+funny|2|Who is harder to wake: a teenager or a dad on the sofa?|Teenager;Dad on sofa|fam
+nostalgic|1|School trip on a bus or a car journey with snacks?|Bus trip;Car snacks
+chaotic|2|Cooking with a recipe or with pure imagination?|Recipe;Imagination
+wholesome|1|A rainy day with puzzles or a sunny day with a picnic?|Puzzles;Picnic
+funny|1|Roast potatoes or mashed potatoes, and are you sure?|Roast;Mashed
+competitive|2|Is it cheating to let the youngest win?|Cheating;Kindness|fam
+icebreaker|1|Big group chatter or one good chat in the corner?|Big group;One chat|acq
+nostalgic|1|Knock knock jokes or tongue twisters?|Knock knock;Twisters
+chaotic|1|Would a monkey or a goat ruin lunch faster?|Monkey;Goat
+wholesome|1|Read together or make something together?|Read;Make
+funny|2|Admit you got lost or keep walking with confidence?|Admit it;Keep walking
+competitive|1|Quick reflexes or a very long memory?|Reflexes;Memory
+funny|1|Save the best bite for last or eat it first?|Last;First
+wholesome|1|A lively pet or a sleepy old one?|Lively;Sleepy
+funny|1|Should pyjamas be allowed at the dinner table?|Allowed;Never|fam
+## five
+funny|1|Name 3 things you should never say to a sleeping bear.
+chaotic|2|Name 3 things that would be awful to keep in your pocket.
+competitive|1|Name 3 animals that are longer than this table.
+icebreaker|1|Name 3 things you enjoy that cost nothing at all.||acq
+awkward|2|Name 3 things people say when they have forgotten your name.||acq
+savage|2|Name 3 excuses {player_name} might use to avoid tidying up.||fam
+funny|1|Name 3 sounds a grandparent makes when sitting down.||fam
+competitive|1|Name 3 fruits that are yellow or green inside.
+chaotic|1|Name 3 noisy things you could use as a band.
+icebreaker|1|Name 3 foods that always appear at your family celebrations.||fam
+funny|1|Name 3 jobs a penguin would be terrible at.
+competitive|2|Name 3 words that rhyme with "cheese".
+awkward|1|Name 3 places where it is very hard to stop giggling.
+savage|2|Name 3 things {player_name} always says at the start of a game.||bf
+chaotic|2|Name 3 things that could go wrong at a picnic.
+funny|1|Name 3 names you would never give a goldfish.
+competitive|1|Name 3 things with wheels that have no engine.
+icebreaker|1|Name 3 games that need no board and no cards.
+funny|1|Name 3 things a cat thinks it owns.
+chaotic|1|Name 3 things you might find down the back of the sofa.||fam
+competitive|1|Name 3 sports that use a ball smaller than your head.
+awkward|2|Name 3 things you do when you do not understand a joke.
+savage|2|Name 3 things {target_name} has "nearly finished" for ages.||bf
+funny|1|Name 3 hats a dinosaur might enjoy.
+competitive|1|Name 3 creatures that carry their home with them.
+icebreaker|1|Name 3 things you would show a visitor from space first.
+chaotic|2|Name 3 ways to wake someone that they would not thank you for.
+funny|1|Name 3 things that are funnier in slow motion.
+competitive|2|Name 3 vegetables that grow under the ground.
+savage|2|Name 3 ways {sibling_name} tries to get the last biscuit.||sib
+awkward|1|Name 3 things that are loud when you want to be quiet.
+funny|1|Name 3 things a witch would pack for a holiday.
+competitive|1|Name 3 stories that have a wolf in them.
+icebreaker|1|Name 3 things that make you feel at home.
+chaotic|1|Name 3 things a toddler would put in the washing machine.
+funny|1|Name 3 words that sound silly if you say them slowly.
+competitive|2|Name 3 countries that start with the letter M.||team
+awkward|2|Name 3 things that are awkward to hear from a dentist.
+funny|1|Name 3 rules a hamster government would make.
+competitive|1|Name 3 musical instruments you blow into.
+chaotic|2|Name 3 things you should not decorate a cake with.
+icebreaker|1|Name 3 smells that make you hungry.
+savage|2|Name 3 things {player_name} is suspiciously quiet about after dinner.||fam
+funny|1|Name 3 things a ghost might complain about.
+competitive|1|Name 3 things in the sky that are not birds.
+chaotic|1|Name 3 things that bounce but really should not.
+funny|2|Name 3 things parents say that make no sense.||fam
+competitive|2|Name 3 words longer than ten letters.
+icebreaker|1|Name 3 hobbies you would try for one week.||acq
+awkward|1|Name 3 things you might shout by mistake in a museum.
+funny|1|Name 3 presents a giraffe would return.
+competitive|1|Name 3 things that are round and can be eaten.
+chaotic|2|Name 3 animals that would cause chaos in a library.
+savage|2|Name 3 signs that {player_name} has not been listening.||bf
+funny|1|Name 3 things a snowman worries about.
+competitive|1|Name 3 jobs that need a uniform.
+icebreaker|1|Name 3 songs everyone here could probably sing.||team
+chaotic|1|Name 3 items you would grab to build a pretend spaceship.
+awkward|2|Name 3 things you say when a present is rather strange.
+funny|1|Name 3 things that live in a grandparent's handbag or cupboard.||fam
+competitive|2|Name 3 things that have keys but open no doors.
+funny|1|Name 3 pet names for a very spoiled rabbit.
+chaotic|2|Name 3 things that make a morning go completely sideways.
+competitive|1|Name 3 animals that hop.
+icebreaker|1|Name 3 things you always pack for a holiday.
+funny|1|Name 3 things a king should not do at breakfast.
+savage|2|Name 3 chores {target_name} mysteriously becomes too busy for.||sib
+competitive|1|Name 3 things you can do with a cardboard box.
+awkward|1|Name 3 noises your stomach has made at a bad moment.
+chaotic|1|Name 3 things that are sticky and always end up everywhere.
+funny|1|Name 3 superheroes our family pet could be called.||fam
+competitive|2|Name 3 books with an animal in the title.
+icebreaker|1|Name 3 kind things you can do in one minute.
+funny|1|Name 3 things that would be better with tiny bells on.
+chaotic|2|Name 3 things you might hear just before a kitchen disaster.
+competitive|1|Name 3 things you see only in one season.
+awkward|2|Name 3 things that happen right after you say "I never get lost."
+funny|1|Name 3 foods that would make terrible hats.
+competitive|1|Name 3 board games older than the youngest person here.||fam,team
+chaotic|1|Name 3 things that could be hiding inside a very large pie.
+## rapid
+funny|1|Three quick ones: the funniest animal, the funniest food, the funniest word.
+icebreaker|1|Quick, no thinking: favourite day of the week, and why in five words.||acq
+chaotic|1|In ten seconds, invent names for three brand new dinosaurs.
+competitive|2|Fast round: say five things that are blue before the table counts to ten.
+savage|2|Quick: describe {player_name}'s morning face in three words.||fam
+funny|1|Without pausing, give three uses for a very small umbrella.
+icebreaker|1|Answer fast: sweet, sour or salty, which one describes you today?
+chaotic|2|No thinking: what would you shout, grab and do if a goat walked in?
+competitive|1|Quick as you can, count down from twenty in twos.
+funny|1|Speed round: your dragon's name, its favourite snack and its worst habit.
+savage|2|Fast: which family member is loudest, slowest and most likely to complain?||fam
+icebreaker|1|Quickly name your favourite season, meal and way to relax.||acq
+chaotic|1|Point fast: who here would survive a day as a chicken?
+competitive|1|Each say one animal in a chain; go as fast as you can until someone repeats.||team
+funny|1|Instantly give your pet, real or imaginary, three job titles.
+icebreaker|1|Quick answers: morning or night, loud or quiet, plan or surprise?
+savage|2|Snap judgement: give {player_name}'s singing, drawing and cooking a score.||bf
+chaotic|2|In one breath, tell us the strangest sandwich you can imagine.
+funny|1|Quick: finish this meal for a troll, starter, main and pudding.
+competitive|2|Ten seconds: how many words can you say that start with P?
+icebreaker|1|No pausing: one thing you love, one you avoid, one you wonder about.
+funny|1|Fast as you like, name your boat, your castle and your loyal snail.
+chaotic|1|Quickly act surprised, sleepy and then very hungry, one after another.
+savage|2|Quick fire: who at the table gives up first at puzzles, jars and jokes?||bf
+competitive|1|Race your neighbour: who can clap ten times fastest?
+funny|1|Three rapid opinions: socks, spiders and Mondays.
+icebreaker|1|Say the first food, place and person from a story that come to mind.||acq
+chaotic|2|Quick: if the chairs came alive, what would yours say first?
+funny|1|No thinking: which animal is secretly the boss of all the others?
+competitive|2|Spell your surname backwards as fast as you can.
+savage|2|Answer at once: what would {sibling_name} rescue first, snacks or you?||sib
+icebreaker|1|Speed round: best smell, best sound and best thing to touch.
+funny|1|Instantly invent a new holiday and name its special food.
+chaotic|1|Give three ridiculous reasons you are late, as fast as possible.
+competitive|1|Everyone point: fastest eater, slowest dresser and best whistler, go!||fam
+icebreaker|1|Quickly, what would your market stall sell and what is its name?||acq
+funny|2|Fast: what are three things your shoes would say about you?
+savage|2|No mercy, very quick: {player_name}'s most repeated phrase is what?||fam
+chaotic|2|Blurt out a title, a hero and a villain for our family film.||fam
+competitive|2|Name the days of the week in reverse before someone counts five.
+funny|1|Quick choices: rule the clouds, the puddles or the sandpit, and why?
+icebreaker|1|Snap answer: what colour, animal and weather match your mood?
+funny|1|Say the first three rhymes you can find for your own name.
+chaotic|1|Quickly, make three different weather sounds with only your mouth.
+competitive|1|Touch something soft, something shiny and something wooden, as fast as you can.
+savage|2|Quick verdict on {target_name}: tidy, messy or a mystery?||bf
+icebreaker|1|Three speedy answers: a dream pet, a dream meal, a dream day off.
+funny|1|No thinking: what should the moon be made of instead?
+chaotic|2|Speed story: each person adds one word about a runaway pudding.||team
+competitive|2|How many animals with four legs can you name in one breath?
+funny|1|Fast: give your left hand a name and your right hand a job.
+icebreaker|1|Quickly: what made you smile first today?
+savage|2|Rapid ranking: who here is the best loser, and who is definitely not?||fam
+chaotic|1|Instantly: what is in the wizard's bag? Give four things.
+competitive|1|Say "toy boat" six times quickly without a single slip.
+funny|1|Quick: which three words would a seagull add to the dictionary?
+icebreaker|1|Fast answer: what song would play when you enter a room?
+chaotic|2|Ten seconds to design a hat for the person on your right.
+funny|1|Three quick noises: a happy whale, a cross duck and a sleepy robot.
+competitive|1|Take turns naming sweet treats; hesitate and you are out.||team
+## wrong
+funny|1|Wrong answers only: why do giraffes have such long necks?
+chaotic|2|Wrong answers only: how do you wash an elephant?
+awkward|2|Wrong answers only: what do you say when you meet a new teacher?
+savage|2|Wrong answers only: why is {player_name} always first to the snacks?||fam
+funny|1|Wrong answers only: what do fish do on their birthdays?
+chaotic|1|Wrong answers only: how is bread really made?
+funny|1|Wrong answers only: where do missing socks go to live?
+awkward|1|Wrong answers only: what should you shout during a quiet school concert?
+savage|2|Wrong answers only: what is {sibling_name}'s greatest talent?||sib
+funny|1|Wrong answers only: why do cats knock things off tables?
+chaotic|2|Wrong answers only: what are the instructions for looking after a dragon?
+funny|1|Wrong answers only: how did the first grandparent become so wise?||fam
+awkward|2|Wrong answers only: what is the best way to greet the King?
+funny|1|Wrong answers only: what is inside a cloud?
+chaotic|1|Wrong answers only: what is the first step in building a sandwich?
+savage|2|Wrong answers only: how did {target_name} get to be so organised?||bf
+funny|1|Wrong answers only: what does a cow think about all day?
+chaotic|2|Wrong answers only: how do you calm down an excited goose?
+funny|1|Wrong answers only: why do we have eyebrows?
+awkward|1|Wrong answers only: what do you say when a baby hands you a soggy biscuit?
+savage|2|Wrong answers only: why should {player_name} be in charge of the map?
+funny|1|Wrong answers only: how do penguins stay so smart looking?
+chaotic|1|Wrong answers only: what happens at midnight in a toy shop?
+funny|1|Wrong answers only: what is the secret ingredient in this family's cooking?||fam
+awkward|2|Wrong answers only: what should a new neighbour bring to introduce themselves?
+chaotic|2|Wrong answers only: how do you pack a suitcase properly?
+funny|1|Wrong answers only: who invented the spoon, and why?
+savage|2|Wrong answers only: what is {player_name} thinking when asked to help?||bf
+funny|1|Wrong answers only: how do bees decide who is queen?
+chaotic|1|Wrong answers only: what should you do with a spare hundred balloons?
+funny|1|Wrong answers only: why does the moon follow our car?
+awkward|1|Wrong answers only: what do you do when your shoe squeaks in silence?
+funny|1|Wrong answers only: how did dinosaurs brush their teeth?
+chaotic|2|Wrong answers only: how do you win a sack race?
+savage|2|Wrong answers only: why does {player_name} take so long to get ready?||fam
+funny|1|Wrong answers only: what is a kangaroo's pouch actually for?
+chaotic|1|Wrong answers only: how should you water a houseplant?
+funny|1|Wrong answers only: why do people say "bless you" after a sneeze?
+awkward|2|Wrong answers only: what is a polite thing to say about lumpy gravy?
+funny|1|Wrong answers only: what do snails do when they are in a hurry?
+chaotic|2|Wrong answers only: what are the rules of hide and seek?
+funny|1|Wrong answers only: how do you know when a melon is happy?
+savage|2|Wrong answers only: what did {target_name} learn at school?||bf
+funny|1|Wrong answers only: why do owls stay up so late?
+chaotic|1|Wrong answers only: what is the best thing to feed a robot?
+funny|1|Wrong answers only: what did people do before chairs?
+awkward|1|Wrong answers only: what should the best man or woman say about the cake?
+funny|1|Wrong answers only: how do rainbows get painted?
+chaotic|2|Wrong answers only: what is on the lost property shelf at a wizard school?
+funny|1|Wrong answers only: what was grandma like as a secret agent?||fam
+funny|2|Wrong answers only: what does the dog do when everyone is out?||fam
+chaotic|1|Wrong answers only: how do you fold a fitted sheet?
+savage|2|Wrong answers only: why is {player_name} the champion of this table?
+funny|1|Wrong answers only: where does the wind go to rest?
+awkward|2|Wrong answers only: what do you say when you forget your lines in a play?
+chaotic|1|Wrong answers only: how does a lift know which floor you want?
+funny|1|Wrong answers only: why is a tomato secretly a fruit?
+funny|1|Wrong answers only: what is the job of the person who names paint colours?
+chaotic|2|Wrong answers only: how do you teach a tortoise to tap dance?
+funny|1|Wrong answers only: what was the first joke ever told?
+## ft
+funny|1|Guess: what would {player_name} be in a pantomime?|The hero;The villain;The back end of a horse|bf
+wholesome|1|What would cheer {player_name} up fastest?|A hug;A snack;A silly joke;Quiet time|fam
+nostalgic|1|Guess which childhood treat {player_name} would choose right now.|Ice cream;Jam on toast;Jelly;Chocolate buttons
+icebreaker|1|Which would {target_name} join first: a choir, a club or a team?|Choir;Craft club;Sports team|acq
+savage|2|Guess where {player_name} would be during a big clean-up.|Leading it;Looking busy;Hiding with a snack|fam
+awkward|2|If {player_name} forgot a name mid-chat, what would they do?|Ask again;Bluff;Say "my friend!"|acq
+funny|1|Which animal would {target_name} most like to swap lives with for a day?|House cat;Eagle;Dolphin;Panda|bf
+wholesome|1|Guess {player_name}'s ideal slow Sunday.|Big family lunch;A long walk;Staying in pyjamas|fam
+nostalgic|1|Which old-fashioned game would {player_name} pick?|Marbles;Skipping;Hopscotch;Snakes and ladders
+icebreaker|1|What would {target_name} rather learn this year?|A language;An instrument;Cooking;Magic tricks|acq
+funny|1|How does {player_name} react to a spider in the room?|Calm rescue;Loud squeak;Calls someone else
+savage|2|Guess how long {player_name} can keep a surprise secret.|Weeks;One day;Ten minutes|bf
+wholesome|1|Which job would {target_name} volunteer for at a family party?|Decorating;Cooking;Entertaining children;Washing up|fam
+awkward|2|If {player_name} got a strange present, what face would appear?|Huge fake smile;Honest puzzle;Nervous giggle
+nostalgic|1|What did {player_name} most likely love doing at age eight?|Drawing;Climbing;Reading;Building things|fam
+funny|1|Which hat would {player_name} wear all day without complaining?|Chef hat;Crown;Pirate hat|bf
+icebreaker|1|Guess which {target_name} would save first from a picnic in the rain.|The cake;The blanket;The people|acq
+wholesome|1|What would {player_name} do with a whole free afternoon?|Visit someone;Make something;Nap;Play a game
+savage|2|In a quiz, what would {player_name} do if they did not know?|Guess loudly;Blame the question;Copy a neighbour|bf
+nostalgic|1|Which holiday moment does {sibling_name} like best?|Decorating;The big meal;Opening presents|sib
+funny|1|What would {player_name} name a new puppy?|Something fancy;A food name;A human name like Kevin|fam
+awkward|2|What does {target_name} do when a joke falls flat?|Explain it;Try another;Pretend it never happened
+wholesome|1|Which compliment would mean most to {player_name}?|You are kind;You are funny;You are clever|bf
+icebreaker|1|Where would {player_name} sit at a new gathering?|Near the food;In the middle;Quiet corner|acq
+nostalgic|1|Which story would {player_name} want read to them again?|Fairy tale;Animal adventure;A mystery
+savage|2|Who would {player_name} blame for a missing biscuit?|The dog;A sibling;Nobody, suspiciously|fam
+funny|1|What would {target_name} do if they met a talking sheep?|Interview it;Run home;Adopt it|bf
+wholesome|1|What would {player_name} cook to say thank you?|A cake;A roast;Pancakes;Toast with love|fam
+awkward|1|If everyone sang to {player_name}, what would they do?|Sing along;Hide their face;Take a bow
+nostalgic|1|Guess the subject {player_name} liked most at school.|Art;Science;Sports;Stories|acq
+icebreaker|1|Which would {target_name} pick for a team day?|Treasure hunt;Cooking contest;Talent show|team
+funny|2|How would {player_name} behave in charge of the whole house for a day?|Strict captain;Party planner;Total nap|fam
+wholesome|1|Which would {sibling_name} be happiest to receive?|Handmade card;New book;A day out together|sib
+savage|2|What is {player_name} like when a game goes badly?|Good sport;Quiet sulk;Suddenly tired|bf
+nostalgic|1|Which would {player_name} bring back from the past?|Old games;Old recipes;Old songs|fam
+funny|1|What would {player_name} do with a room full of bubbles?|Pop them all;Dive in;Look for the towel
+awkward|2|When {target_name} is asked to speak, what happens?|Short and sweet;Goes on forever;Passes it on|acq
+wholesome|1|What does {player_name} do when a friend is quiet?|Asks gently;Makes them laugh;Sits beside them|bf
+icebreaker|1|Guess {player_name}'s favourite kind of weather.|Bright sun;Cosy rain;Crisp snow;Windy|acq
+funny|1|Which would {player_name} be worst at?|Keeping still;Keeping quiet;Keeping tidy
+nostalgic|1|Which treasure would child {player_name} have kept?|A pebble;A sticker;A broken watch|fam
+savage|2|How would {target_name} assemble a new shelf?|Read every step;Guess;Ask someone else to do it|bf
+wholesome|1|Which way would {player_name} like a birthday?|Big party;Favourite meal at home;A surprise trip|fam
+funny|1|What would {player_name} say first after winning a prize?|Thank you all;I knew it;Is there cake?
+awkward|1|If {player_name} waved at the wrong person, how would they recover?|Fix their hair;Laugh it off;Keep waving
+icebreaker|1|Guess which role {player_name} takes in a group project.|Organiser;Ideas person;Peacemaker|team
+nostalgic|1|Which would {target_name} rather hear again?|A school bell;An old lullaby;A grandparent's laugh
+funny|1|What would {player_name} smuggle into a cosy den?|Snacks;Books;The cat|sib
+wholesome|1|Which would {player_name} choose to share with a new friend?|A favourite song;A recipe;A secret spot at home|acq
+savage|2|How ready is {player_name} when it is time to leave?|Ready early;Missing one sock;Still in the bath|fam
+## finish
+nostalgic|1|When I was little, the best part of the week was ___||fam
+funny|1|If my pet wrote a report about me, it would say ___
+wholesome|1|I feel most looked after when someone ___
+chaotic|1|The day the whole house turned upside down, it started with ___||fam
+awkward|2|The worst time to get hiccups is ___
+deep|2|Something I understand now that I did not before is ___
+savage|2|{player_name} would never admit that their cooking ___||fam
+funny|1|My secret talent, which nobody has asked for, is ___
+nostalgic|1|The sound that reminds me of my grandparents is ___||fam
+wholesome|1|This group is at its best when we ___||bf
+chaotic|2|If I were allowed one silly house rule, everyone would ___
+awkward|2|I always pretend to understand when people talk about ___
+deep|2|I am happiest being myself when ___
+funny|1|A sandwich is never complete without ___
+savage|2|If {target_name} wrote a cookbook, chapter one would be ___||bf
+nostalgic|1|The thing I was sure I would be when I grew up was ___
+wholesome|1|A small thing I want to thank someone here for is ___||fam
+chaotic|1|The fastest way to start a commotion in our home is ___||fam
+funny|2|I will never trust a person who puts ___ on their toast.
+deep|2|If I could keep one lesson for my whole life, it would be ___
+awkward|1|The most embarrassing sound my body makes is ___
+nostalgic|1|On long car journeys we always used to ___||fam
+funny|1|Aliens would be most confused to see us ___
+wholesome|1|One thing I hope we still do ten years from now is ___||bf
+savage|2|The only competition {player_name} would surely win is ___
+chaotic|2|If animals ran the school, lunch time would ___
+deep|2|The person who encouraged me most taught me that ___
+funny|1|My bed and I have an agreement that ___
+nostalgic|1|The first thing I ever cooked or baked was ___
+wholesome|1|I knew a new friend was a good one when they ___||bf
+awkward|2|When someone tells me to "act natural", I immediately ___
+funny|1|If socks could talk, mine would complain about ___
+chaotic|1|The worst possible thing to say on a calm, quiet morning is ___
+deep|2|I used to worry about ___, and now it seems small.
+savage|2|{sibling_name} thinks they are an expert at ___||sib
+nostalgic|1|The holiday tradition I would fight to keep is ___||fam
+wholesome|1|Something nice about getting older must be ___
+funny|1|The grandest thing in my pocket right now could be ___
+awkward|1|The first thing I do when I walk into a room of new people is ___||acq
+funny|2|My life story, told by the fridge, would be called ___
+## hot
+funny|1|{player_name}, what is the silliest thing you are still scared to admit you like?
+deep|2|{player_name}, what are you most proud of from the past year?
+mysterious|1|{player_name}, what is something about your childhood that nobody here knows?||fam
+awkward|2|{player_name}, what is a moment you wish you could replay and do better?
+savage|2|{player_name}, which person here copies you, and which one do you copy?||bf
+funny|2|{player_name}, how would you defend your most ridiculous daily habit?
+deep|2|{player_name}, who has shaped you the most, and in what way?||fam
+mysterious|2|{player_name}, is there a small thing you believe that you cannot explain?
+funny|1|{player_name}, if this family had a film, who would you cast as yourself?||fam
+awkward|2|{player_name}, when have you been most sure you were right and were not?
+savage|2|{player_name}, which of your promises is still waiting to happen?||fam
+deep|2|{player_name}, what do you wish people asked you about more often?
+funny|1|{player_name}, what would your perfect completely silly day include?
+mysterious|1|{player_name}, what hidden skill have you been quietly practising?
+deep|2|{player_name}, when did somebody's kindness catch you by surprise?||acq
+awkward|1|{player_name}, what is something everyone can do that you find tricky?
+funny|2|{player_name}, which family rule would you cancel today and why?||fam
+savage|2|{player_name}, honestly, who at this table is the best at board games?||bf
+deep|2|{player_name}, what would you tell someone who is nervous about starting school?||fam
+mysterious|2|{player_name}, what is the nearest you have come to seeing something magical?
+funny|1|{player_name}, why should you be trusted with the last slice of cake?
+awkward|2|{player_name}, what have you pretended to know all about to impress someone?
+deep|2|{player_name}, what does a really good day look like to you now?
+funny|1|{player_name}, which animal do you secretly think you could beat in an argument?
+mysterious|1|{player_name}, what would you put in a box to be opened in fifty years?
+savage|2|{player_name}, what would {sibling_name} say is your most annoying habit?||sib
+deep|2|{player_name}, what is something you admire in {target_name} but rarely say?||bf
+funny|1|{player_name}, what is your honest review of your own dancing?
+awkward|1|{player_name}, what is the funniest trouble you got into as a child?||fam
+mysterious|2|{player_name}, what is a place you keep imagining but have never seen?
+## ttl
+nostalgic|1|Tell two truths and one lie about your first school.
+funny|1|Share two truths and a lie about animals you have met.
+mysterious|2|Give two truths and one lie about strange things that happened at home.||fam
+awkward|2|Tell two truths and a lie about your most red-faced moments.
+icebreaker|1|Say two truths and one lie about things you can do.||acq
+chaotic|2|Offer two truths and a lie about kitchen disasters you have caused.
+deep|2|Tell two truths and one lie about things that matter a lot to you.
+funny|1|Make two truths and a lie about foods you refused as a child.||fam
+nostalgic|1|Give two truths and one lie about holidays you remember.||fam
+icebreaker|1|Tell two truths and a lie about your name or nicknames.||acq
+mysterious|1|Share two truths and one lie about dreams you have had.
+awkward|1|Try two truths and a lie about times you got completely lost.
+funny|2|Tell two truths and one lie about pets, real or borrowed.
+chaotic|1|Give two truths and a lie about things you have broken.
+nostalgic|1|Say two truths and one lie about your childhood toys.
+icebreaker|1|Offer two truths and a lie about your hobbies, past and present.||acq
+deep|2|Share two truths and one lie about people who have inspired you.
+funny|1|Tell two truths and a lie about your sleeping habits.
+mysterious|2|Give two truths and one lie about your older relatives' adventures.||fam
+awkward|2|Say two truths and a lie about presents you have received.
+chaotic|2|Tell two truths and one lie about a very busy celebration.||fam
+nostalgic|1|Offer two truths and a lie about games you played outside at break time.
+funny|1|Share two truths and one lie about silly talents you have.
+icebreaker|1|Tell two truths and a lie about places you have lived or stayed.||acq
+mysterious|1|Make two truths and one lie about odd coincidences in your life.
+deep|1|Give two truths and a lie about things you hope to do one day.
+funny|1|Say two truths and one lie about weird things you believe about food.
+awkward|1|Tell two truths and a lie about performing in front of people.
+chaotic|1|Share two truths and one lie about your messiest day ever.
+nostalgic|1|Tell two truths and a lie about what your grandparents told you.||fam

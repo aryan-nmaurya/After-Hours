@@ -1,0 +1,456 @@
+R0001 [finish_the_sentence adult funny] The first time you cooked for me, I remember ___
+R0002 [finish_the_sentence adult nostalgic] Our early money-saving dates usually involved ___
+R0003 [finish_the_sentence adult romantic] The night I did not want to end was the one when ___
+R0004 [finish_the_sentence adult romantic] Right before our first kiss, my brain was saying ___
+R0005 [finish_the_sentence adult awkward] I have never admitted that on our second date I ___
+R0006 [finish_the_sentence adult nostalgic] If I could replay one afternoon of ours, I would pick ___
+R0007 [finish_the_sentence adult nostalgic] Back when we were new, you always used to ___
+R0008 [finish_the_sentence adult deep] Younger us would be amazed to learn that we now ___
+R0009 [finish_the_sentence adult awkward] The most awkward pause in our early days happened after ___
+R0010 [finish_the_sentence adult romantic] The sound that takes me straight back to our beginning is ___
+R0011 [finish_the_sentence adult deep] Looking back, the moment that changed everything between us was ___
+R0012 [finish_the_sentence adult nostalgic] The place I would take us back to first is ___
+R0013 [finish_the_sentence adult funny] The story we will never stop telling begins when you ___
+R0014 [finish_the_sentence adult romantic] You last reminded me of our very beginning when you ___
+R0015 [finish_the_sentence adult funny] Our most chaotic trip is remembered mainly for ___
+R0016 [finish_the_sentence adult funny] Early on, I was completely convinced that you ___
+R0017 [finish_the_sentence adult romantic] On our first date, the thing I could not stop noticing was ___
+R0018 [finish_the_sentence adult chaotic] The day everything went wrong for us, we ended up ___
+R0019 [finish_the_sentence adult deep] The day I knew we could survive anything was ___
+R0020 [finish_the_sentence adult romantic] The first gift I got from you made me feel ___
+R0021 [finish_the_sentence adult romantic] I felt truly yours for the first time when ___
+R0022 [finish_the_sentence adult wholesome] If our memories filled a jar, the one on top would be ___
+R0023 [finish_the_sentence adult wholesome] I still smile about the time you tried so hard to ___
+R0024 [finish_the_sentence adult nostalgic] The first time I saw you, I honestly thought ___
+R0025 [finish_the_sentence adult wholesome] My warmest memory of us involves ___
+R0026 [finish_the_sentence adult wholesome] The first tradition we ever started was ___
+R0027 [five_second_rule adult funny] {couple_1_player_1} and {couple_1_player_2}, name 3 things in your fridge right now.
+R0028 [five_second_rule adult competitive] {couple_1_player_1} and {couple_1_player_2}, name 3 things you always agree on.
+R0029 [five_second_rule adult funny] {couple_1_player_2}, name 3 faces {couple_1_player_1} makes when annoyed.
+R0030 [five_second_rule adult awkward] Name 3 things you never expected to argue about. Quickest wins; ties swear peace.
+R0031 [five_second_rule adult funny] {couple_1_player_1}, name 3 things {couple_1_player_2} mumbles while half asleep.
+R0032 [five_second_rule adult awkward] {couple_1_player_1}, name 3 things {couple_1_player_2} does that you secretly copy.
+R0033 [five_second_rule adult awkward] {couple_1_player_1} and {couple_1_player_2}, name 3 things you pretended to enjoy for each other.
+R0034 [five_second_rule adult awkward] {couple_1_player_2}, name 3 times {couple_1_player_1} was right and you hated it.
+R0035 [five_second_rule adult chaotic] {couple_1_player_1} and {couple_1_player_2}, name 3 household items you squabble over.
+R0036 [five_second_rule adult funny] {couple_1_player_2}, name 3 shop aisles {couple_1_player_1} cannot walk past.
+R0037 [friendship_test teen nostalgic] Which school memory would {player_name} mention first? (Sports day; A school play; A trip; A funny teacher)
+R0038 [hot_seat adult spicy] {player_name}, which kiss would you replay tonight if you could choose any?
+R0039 [hot_seat adult awkward] {player_name}, when did you last say "I'm fine" and absolutely not mean it?
+R0040 [hot_seat adult spicy] {player_name}, what is your partner's best asset, according to your very biased eyes?
+R0041 [hot_seat adult romantic] {player_name}, when did you feel so lucky you almost could not speak?
+R0042 [hot_seat adult awkward] {player_name}, have you ever practised an argument alone, and did you win?
+R0043 [hot_seat adult deep] {player_name}, what is one thing you are still nervous to ask your partner?
+R0044 [hot_seat adult awkward] {player_name}, what did you once overreact to so badly you still cringe?
+R0045 [hot_seat adult deep] {player_name}, how do you behave when you know you are in the wrong?
+R0046 [hot_seat adult spicy] {player_name}, who is better at teasing in your couple, and why is it unfair?
+R0047 [hot_seat adult romantic] {player_name}, what makes you certain your partner is on your side?
+R0048 [hot_seat adult spicy] {player_name}, which memory of your partner still makes your cheeks warm?
+R0049 [hot_seat adult spicy] {player_name}, what is the cheekiest thought you have had about your partner this week?
+R0050 [hot_seat adult awkward] {player_name}, what did you say on an early date that still haunts you?
+R0051 [hot_seat adult deep] {player_name}, what are you like to love on your most difficult days?
+R0052 [hot_seat adult spicy] {player_name}, rate your own flirting and defend the number to your partner.
+R0053 [hot_seat adult spicy] {player_name}, how quickly can your partner distract you, and using what?
+R0054 [hot_seat adult deep] {player_name}, what would you never want your partner to feel because of you?
+R0055 [hot_seat adult deep] {player_name}, what do you need from your partner that you find hard to say?
+R0056 [hot_seat adult funny] {player_name}, what do you nag about that even you find tiring?
+R0057 [hot_seat adult romantic] {player_name}, what have you done for your partner that they never found out about?
+R0058 [hot_seat adult funny] {player_name}, which of your own habits would you struggle to live with?
+R0059 [hot_seat adult funny] {player_name}, how many times have you "tidied" by hiding things?
+R0060 [hot_seat adult awkward] {player_name}, what did you first think of your partner's sense of humour, honestly?
+R0061 [hot_seat adult spicy] {player_name}, what do you wear when you hope your partner notices?
+R0062 [hot_seat adult spicy] {player_name}, what is your signature move when you want to be kissed?
+R0063 [hot_seat adult deep] {player_name}, where would you like your relationship to be five years from now?
+R0064 [hot_seat adult deep] {player_name}, which of your partner's sacrifices do you think about most?
+R0065 [hot_seat adult romantic] {player_name}, what would you write on a ring only your partner reads?
+R0066 [hot_seat adult deep] {player_name}, what did you give up that you have never regretted?
+R0067 [hot_seat adult romantic] {player_name}, what is the sweetest thing you thought but did not say today?
+R0068 [hot_seat adult spicy] {player_name}, what would you whisper if only your partner could hear it now?
+R0069 [hot_seat adult deep] {player_name}, what is one worry about growing old together you can share?
+R0070 [hot_seat adult funny] {player_name}, what silly thing makes you jealous, like their pillow or the dog?
+R0071 [most_likely_to adult chaotic] Who is most likely to turn an anniversary dinner into a comedy of errors?
+R0072 [most_likely_to adult romantic] Who is most likely to save a restaurant napkin for sentimental reasons?
+R0073 [most_likely_to adult romantic] Who is most likely to stage an elaborate surprise that involves violins?
+R0074 [most_likely_to adult romantic] Who is most likely to wait years for the right person without complaining?
+R0075 [most_likely_to adult wholesome] Who is most likely to cook a feast to cheer a heartbroken friend?
+R0076 [most_likely_to adult awkward] Who is most likely to forget they are on a date and talk shop?
+R0077 [most_likely_to adult funny] Who is most likely to apologise to furniture during an argument walk-out?
+R0078 [most_likely_to adult awkward] Who is most likely to say "I love you" back to a delivery driver?
+R0079 [most_likely_to adult awkward] Who is most likely to reply "you too" to a compliment?
+R0080 [most_likely_to adult awkward] Who is most likely to go for a hug while the other offers a handshake?
+R0081 [most_likely_to adult funny] Who is most likely to give superb love advice and follow none of it?
+R0082 [most_likely_to adult chaotic] Who is most likely to marry someone they argued with when they first met?
+R0083 [most_likely_to adult competitive] Who is most likely to win an argument and lose the whole evening?
+R0084 [most_likely_to adult chaotic] Who is most likely to fall asleep halfway through a romantic evening?
+R0085 [most_likely_to adult funny] Who is most likely to choose a partner based on how they queue?
+R0086 [most_likely_to adult romantic] Who is most likely to believe in love at first sight until death?
+R0087 [most_likely_to adult funny] Who is most likely to keep a list of deal breakers with footnotes?
+R0088 [most_likely_to adult wholesome] Who is most likely to make a brilliant speech about other people's love?
+R0089 [most_likely_to adult funny] Who is most likely to bring a spreadsheet to a relationship talk?
+R0090 [most_likely_to adult funny] Who is most likely to rehearse "casual" hellos before seeing their crush?
+R0091 [most_likely_to adult funny] Who is most likely to check their horoscope before liking someone?
+R0092 [most_likely_to adult funny] Who is most likely to name future children before the second date?
+R0093 [most_likely_to adult spicy] Who is most likely to make eye contact feel like a whole event?
+R0094 [most_likely_to adult competitive] Who is most likely to insist their relationship style is the correct one?
+R0095 [most_likely_to adult competitive] Who is most likely to turn a first date into a debate they must win?
+R0096 [most_likely_to adult funny] Who is most likely to declare they are done with love every other Monday?
+R0097 [most_likely_to adult awkward] Who is most likely to laugh nervously during a heartfelt declaration?
+R0098 [most_likely_to adult funny] Who is most likely to diagnose your relationship from one story?
+R0099 [most_likely_to adult romantic] Who is most likely to choose love over a dream job?
+R0100 [most_likely_to adult chaotic] Who is most likely to fall in love on holiday and learn a language?
+R0101 [most_likely_to adult chaotic] Who is most likely to fall for someone because they laughed at one joke?
+R0102 [most_likely_to adult spicy] Who is most likely to flirt shamelessly once they are officially in love?
+R0103 [most_likely_to adult awkward] Who is most likely to miss that someone is flirting for a whole year?
+R0104 [most_likely_to adult wholesome] Who is most likely to set up two friends and be proud forever?
+R0105 [most_likely_to adult spicy] Who is most likely to be a shockingly good kisser and never mention it?
+R0106 [most_likely_to adult romantic] Who is most likely to write a poem and actually hand it over?
+R0107 [most_likely_to adult wholesome] Who is most likely to be married to the same person for sixty happy years?
+R0108 [most_likely_to adult chaotic] Who is most likely to propose on impulse with a key ring?
+R0109 [most_likely_to adult spicy] Who is most likely to leave someone speechless with a single look?
+R0110 [most_likely_to adult spicy] Who is most likely to have a smooth line ready for any occasion?
+R0111 [most_likely_to adult wholesome] Who is most likely to notice when a couple needs a quiet moment?
+R0112 [most_likely_to adult competitive] Who is most likely to try to out-romance every couple in the room?
+R0113 [most_likely_to adult funny] Who is most likely to act mysterious and then overshare in five minutes?
+R0114 [most_likely_to adult spicy] Who is most likely to fall for a lovely voice before seeing the face?
+R0115 [most_likely_to adult romantic] Who is most likely to remember exactly how every couple here met?
+R0116 [most_likely_to adult funny] Who is most likely to ask their pet to approve a new partner?
+R0117 [most_likely_to adult chaotic] Who is most likely to have a dramatic romance on a short train ride?
+R0118 [most_likely_to adult wholesome] Who is most likely to cry hardest at a friend's wedding?
+R0119 [never_have_i_ever adult nostalgic] Never have I ever had a childhood crush on a cartoon character.
+R0120 [never_have_i_ever adult funny] Never have I ever secretly redone a chore after my partner "finished" it.
+R0121 [never_have_i_ever adult romantic] Never have I ever imagined growing old with my partner during a boring wait.
+R0122 [never_have_i_ever adult funny] Never have I ever learned a recipe just to impress someone special.
+R0123 [never_have_i_ever adult romantic] Never have I ever made a playlist to secretly say what I felt.
+R0124 [never_have_i_ever adult romantic] Never have I ever watched my partner sleep and felt ridiculously lucky.
+R0125 [never_have_i_ever adult spicy] Never have I ever started a kiss somewhere we definitely should have behaved.
+R0126 [never_have_i_ever adult awkward] Never have I ever gone in for a kiss that turned into a head bump.
+R0127 [never_have_i_ever adult spicy] Never have I ever winked at my partner across a room to make them flustered.
+R0128 [never_have_i_ever adult deep] Never have I ever wanted romance but acted as if I did not care.
+R0129 [never_have_i_ever adult funny] Never have I ever given confident dating advice with zero experience to support it.
+R0130 [never_have_i_ever adult spicy] Never have I ever deliberately taken ages saying goodnight to tempt my partner.
+R0131 [never_have_i_ever adult awkward] Never have I ever agreed with my partner without knowing what we were discussing.
+R0132 [never_have_i_ever adult deep] Never have I ever stayed silent when my partner deserved an apology from me.
+R0133 [never_have_i_ever adult spicy] Never have I ever worn my best outfit just in case they appeared.
+R0134 [never_have_i_ever adult spicy] Never have I ever kissed my partner just to end an argument I was losing.
+R0135 [never_have_i_ever adult nostalgic] Never have I ever doodled hearts around a name during a lesson.
+R0136 [never_have_i_ever adult awkward] Never have I ever complimented someone so strangely that they asked me to explain.
+R0137 [never_have_i_ever adult funny] Never have I ever asked my friends to decode one sentence for an hour.
+R0138 [never_have_i_ever adult funny] Never have I ever pretended not to hear my partner asking for help.
+R0139 [never_have_i_ever adult spicy] Never have I ever changed my walk because someone attractive was watching.
+R0140 [never_have_i_ever adult funny] Never have I ever planned an entire future with someone who barely knew me.
+R0141 [never_have_i_ever adult funny] Never have I ever blamed my partner for something I clearly did myself.
+R0142 [never_have_i_ever adult awkward] Never have I ever introduced my partner and briefly blanked on their surname.
+R0143 [never_have_i_ever adult spicy] Never have I ever had a very romantic dream about someone and blushed later.
+R0144 [never_have_i_ever adult spicy] Never have I ever borrowed my partner's clothes and enjoyed their reaction far too much.
+R0145 [never_have_i_ever adult funny] Never have I ever rehearsed a breakup speech for a relationship that never started.
+R0146 [never_have_i_ever adult awkward] Never have I ever been caught smiling at nothing because of a crush.
+R0147 [never_have_i_ever adult deep] Never have I ever changed my mind completely about marriage.
+R0148 [never_have_i_ever adult romantic] Never have I ever changed my plans just to get ten more minutes with them.
+R0149 [never_have_i_ever adult funny] Never have I ever claimed to be fine with being single, far too loudly.
+R0150 [never_have_i_ever adult funny] Never have I ever claimed I was nearly ready while still in a towel.
+R0151 [never_have_i_ever adult spicy] Never have I ever faked being cold to get held closer.
+R0152 [never_have_i_ever adult deep] Never have I ever envied how comfortable a happy old couple looked.
+R0153 [never_have_i_ever adult deep] Never have I ever felt jealous over something my partner found completely harmless.
+R0154 [never_have_i_ever adult awkward] Never have I ever laughed at completely the wrong moment during a romantic scene.
+R0155 [never_have_i_ever adult awkward] Never have I ever confused simple kindness with serious romantic interest.
+R0156 [never_have_i_ever adult spicy] Never have I ever held eye contact on purpose to see what happened.
+R0157 [never_have_i_ever adult deep] Never have I ever cried because of something lovely my partner did.
+R0158 [never_have_i_ever adult spicy] Never have I ever flirted with someone I was dating purely to get a favour.
+R0159 [never_have_i_ever adult nostalgic] Never have I ever kept a silly souvenir from an early date with my partner.
+R0160 [never_have_i_ever adult awkward] Never have I ever forgotten an important date and improvised wildly.
+R0161 [never_have_i_ever adult awkward] Never have I ever been the only one who thought it was a date.
+R0162 [never_have_i_ever adult romantic] Never have I ever imagined my own proposal in ridiculous detail.
+R0163 [never_have_i_ever adult deep] Never have I ever rehearsed a serious talk with my partner and then dodged it.
+R0164 [never_have_i_ever adult awkward] Never have I ever been set up and known within one minute it was doomed.
+R0165 [never_have_i_ever adult deep] Never have I ever said yes to my partner's plan while secretly dreading every minute.
+R0166 [never_have_i_ever adult spicy] Never have I ever dressed up purely to watch my partner lose focus.
+R0167 [never_have_i_ever adult funny] Never have I ever practised my signature with somebody else's surname.
+R0168 [never_have_i_ever adult romantic] Never have I ever planned a surprise and spoiled it through sheer excitement.
+R0169 [never_have_i_ever adult awkward] Never have I ever missed obvious flirting until a friend explained it.
+R0170 [never_have_i_ever adult deep] Never have I ever stayed quiet about my feelings and regretted it.
+R0171 [never_have_i_ever adult romantic] Never have I ever rooted for a fictional couple harder than real ones.
+R0172 [never_have_i_ever adult funny] Never have I ever taken a quiz to find out who my soulmate is.
+R0173 [never_have_i_ever adult funny] Never have I ever hidden the good snacks from the person I love.
+R0174 [never_have_i_ever adult funny] Never have I ever stretched a short hello into a whole love story.
+R0175 [never_have_i_ever adult spicy] Never have I ever lost track of time kissing and missed something important.
+R0176 [never_have_i_ever adult deep] Never have I ever been scared of how much I liked someone.
+R0177 [never_have_i_ever adult romantic] Never have I ever wanted to redo a romantic moment I rushed.
+R0178 [never_have_i_ever adult spicy] Never have I ever made the first move and surprised even myself.
+R0179 [never_have_i_ever adult awkward] Never have I ever been caught doing an impression of my partner by my partner.
+R0180 [never_have_i_ever adult funny] Never have I ever invented an imaginary partner to end an awkward chat.
+R0181 [never_have_i_ever adult awkward] Never have I ever called my partner a pet name in front of my boss.
+R0182 [never_have_i_ever adult awkward] Never have I ever called someone I liked by the wrong name.
+R0183 [never_have_i_ever adult nostalgic] Never have I ever kept a gift from a school crush for years.
+R0184 [never_have_i_ever adult romantic] Never have I ever believed a film was teaching me how love works.
+R0185 [never_have_i_ever adult romantic] Never have I ever cried at a wedding of people I hardly knew.
+R0186 [truth_or_dare adult deep] What is the difference between being wanted and being cared for?
+R0187 [truth_or_dare adult spicy] What is one thing your partner does that drives you wild, politely described?
+R0188 [truth_or_dare adult chaotic] {player_name}, how would {partner_name} describe your driving or your directions?
+R0189 [truth_or_dare adult deep] What did the couples in your childhood teach you about love?
+R0190 [truth_or_dare adult nostalgic] {partner_name}, which childhood story does {player_name} tell with the most joy?
+R0191 [truth_or_dare adult funny] What chore would your ideal partner have to love doing?
+R0192 [truth_or_dare adult chaotic] {player_name}, what would {partner_name} save for last on a dinner plate?
+R0193 [truth_or_dare adult chaotic] Design a board game about your life together and announce three rules.
+R0194 [truth_or_dare adult chaotic] Invent a game using only two spoons and teach your partner.
+R0195 [truth_or_dare adult romantic] Which compliment are you still waiting to hear from your partner?
+R0196 [truth_or_dare adult awkward] What have you been meaning to admit about your cooking or theirs?
+R0197 [truth_or_dare adult wholesome] Write a recipe for your relationship with your partner, including amounts.
+R0198 [truth_or_dare adult funny] Read an imaginary bad review of your home cooking and reply graciously.
+R0199 [truth_or_dare adult nostalgic] Which day with no money and no plans became a treasured memory?
+R0200 [truth_or_dare adult funny] {partner_name}, what excuse would {player_name} give for buying something unnecessary?
+R0201 [truth_or_dare adult funny] {player_name}, what would {partner_name} buy first after winning a small prize?
+R0202 [truth_or_dare adult deep] Which money habit of yours worries your partner most?
+R0203 [truth_or_dare adult funny] Give a museum tour of three imaginary objects from your relationship.
+R0204 [truth_or_dare adult funny] Which love song has advice nobody should ever follow?
+R0205 [truth_or_dare adult chaotic] Sell tickets to the musical of your relationship by singing its chorus.
+R0206 [truth_or_dare adult romantic] Make up a lullaby-style love song using your partner's name.
+R0207 [truth_or_dare adult chaotic] Choreograph a victory dance for the day you both agree on dinner.
+R0208 [truth_or_dare adult spicy] Which dance, song or setting turns you into a shameless flirt?
+R0209 [truth_or_dare adult funny] What does your sleeping partner do that keeps you wide awake?
+R0210 [truth_or_dare adult spicy] What would your perfect night with no interruptions begin with?
+R0211 [truth_or_dare adult spicy] Describe your ideal date night as a menu with three tempting courses.
+R0212 [truth_or_dare adult funny] Thank your partner in a grand accent, then kiss both cheeks. Optional.
+R0213 [truth_or_dare adult romantic] Kiss your partner's shoulder and tell them one thing you admire. Optional.
+R0214 [truth_or_dare adult chaotic] Freeze mid-hug with your partner like a perfume advert and name it. Optional.
+R0215 [truth_or_dare adult wholesome] {partner_name}, what compliment does {player_name} most like to hear from you?
+R0216 [truth_or_dare adult spicy] What was going through your mind just before your first kiss?
+R0217 [truth_or_dare adult funny] Hug your partner and hum until they guess the tune. Optional.
+R0218 [truth_or_dare adult spicy] What is your idea of the perfect first kiss?
+R0219 [truth_or_dare adult spicy] What kind of kiss would you like to receive later tonight?
+R0220 [truth_or_dare adult nostalgic] Give your partner the kiss you were once too shy to try. Optional.
+R0221 [truth_or_dare adult chaotic] Which dating rule would you abolish immediately if you had the power?
+R0222 [truth_or_dare adult chaotic] Which fictional character would be an absolute nightmare to marry?
+R0223 [truth_or_dare adult funny] Which of your habits will a future or current partner simply have to accept?
+R0224 [truth_or_dare adult funny] Present a slideshow with no slides about your partner's greatest achievements.
+R0225 [truth_or_dare adult spicy] What is the most charming thing someone can do across a crowded room?
+R0226 [truth_or_dare adult funny] What do you find irritating and adorable about your partner in equal measure?
+R0227 [truth_or_dare adult funny] What would your dating advert say if it had to be completely honest?
+R0228 [truth_or_dare adult funny] Play your future old selves visiting to give advice.
+R0229 [truth_or_dare adult wholesome] Which love advice from an older person has stayed with you?
+R0230 [truth_or_dare adult awkward] What affectionate thing do you do that you hope nobody else ever sees?
+R0231 [truth_or_dare adult wholesome] Agree on three wishes for your next year and seal them aloud.
+R0232 [truth_or_dare adult funny] Which opinion of your partner's do you nod along to but completely reject?
+R0233 [truth_or_dare adult romantic] Plan a date using only one letter of the alphabet with your partner.
+R0234 [truth_or_dare adult romantic] Choose an animal pair that represents you and imitate their greeting.
+R0235 [truth_or_dare adult romantic] Deliver your own golden anniversary speech together in thirty seconds.
+R0236 [truth_or_dare adult romantic] What would your perfect anniversary look like, even if imaginary for now?
+R0237 [truth_or_dare adult funny] Hold a press conference announcing who now controls the thermostat.
+R0238 [truth_or_dare adult spicy] What makes someone instantly more attractive to you, apart from looks?
+R0239 [truth_or_dare adult spicy] Where is your favourite place to be kissed, apart from the lips?
+R0240 [truth_or_dare adult nostalgic] Who was your first celebrity crush, and what was the appeal?
+R0241 [truth_or_dare adult awkward] How do you behave around a crush that gives you away at once?
+R0242 [truth_or_dare adult funny] Trace your partner's eyebrows with one finger and declare them fine art. Optional.
+R0243 [truth_or_dare adult awkward] When did you pretend to be asleep to avoid something your partner asked?
+R0244 [truth_or_dare adult romantic] What is one thing you would ask your partner to never stop doing?
+R0245 [truth_or_dare adult deep] What support do you wish you had asked for during a recent struggle?
+R0246 [truth_or_dare adult awkward] What was your most disastrous attempt to impress someone you liked?
+R0247 [truth_or_dare adult funny] Which early attempt by your partner to impress you still makes you laugh?
+R0248 [truth_or_dare adult spicy] {player_name}, what would {partner_name} say you do when you want attention?
+R0249 [truth_or_dare adult romantic] {player_name}, what does {partner_name} find most attractive about you, in your opinion?
+R0250 [truth_or_dare adult spicy] What did you first find physically attractive about your partner, and still do?
+R0251 [truth_or_dare adult romantic] Give your partner an award speech for a small thing they do.
+R0252 [truth_or_dare adult awkward] What is the most awkward moment your romance has ever survived?
+R0253 [truth_or_dare adult nostalgic] What phrase did you two use back then that has since disappeared?
+R0254 [truth_or_dare adult deep] {player_name}, what does {partner_name} need from you after a truly bad day?
+R0255 [truth_or_dare adult chaotic] Improvise a rap about your partner's finest qualities, partner beatboxing.
+R0256 [truth_or_dare adult nostalgic] Which outing of yours went completely wrong and became a favourite story?
+R0257 [truth_or_dare adult romantic] Would you believe in soulmates more after hearing which couple's story?
+R0258 [truth_or_dare adult romantic] When did you last see something that made you believe in love?
+R0259 [truth_or_dare adult funny] Interview your partner as if they just won best partner of the year.
+R0260 [truth_or_dare adult romantic] What was the best surprise your partner ever pulled off?
+R0261 [truth_or_dare adult spicy] Who between you is secretly the bigger flirt, and what is the evidence?
+R0262 [truth_or_dare adult funny] Present the evening news on the biggest event in your home this week.
+R0263 [truth_or_dare adult spicy] What is the boldest way your partner has ever flirted with you?
+R0264 [truth_or_dare adult deep] {partner_name}, what was the bravest thing {player_name} ever did for your relationship?
+R0265 [truth_or_dare adult funny] Which rule of your partner's do you break whenever they are not looking?
+R0266 [truth_or_dare adult funny] Which dating deal-breaker of yours is completely unreasonable?
+R0267 [truth_or_dare adult deep] What made you wonder, even briefly, whether you two would last?
+R0268 [truth_or_dare adult deep] What expectation did you bring into this relationship and later drop?
+R0269 [truth_or_dare adult romantic] What rainy, delayed or cancelled day turned out wonderfully because of them?
+R0270 [truth_or_dare adult deep] Make a two-person time capsule out loud: three items and why.
+R0271 [truth_or_dare adult awkward] {partner_name}, what topic makes {player_name} suddenly very interested in the ceiling?
+R0272 [truth_or_dare adult deep] What would you fight hardest to keep if life changed completely?
+R0273 [truth_or_dare adult deep] What did you think your future looked like before this relationship changed it?
+R0274 [truth_or_dare adult romantic] What do you want the next chapter of your relationship to feel like?
+R0275 [truth_or_dare adult nostalgic] What did you think married life would be like as a child?
+R0276 [truth_or_dare adult funny] What fashion choice from your early dates should never return?
+R0277 [truth_or_dare adult funny] {partner_name}, what is {player_name} about to complain about, most likely?
+R0278 [truth_or_dare adult deep] {partner_name}, what would {player_name} do with a whole year completely free?
+R0279 [truth_or_dare adult wholesome] What does a good partner do on a completely ordinary Tuesday?
+R0280 [truth_or_dare adult awkward] What romantic moment did you completely ruin by talking?
+R0281 [truth_or_dare adult romantic] Compose a four-line poem, taking turns with your partner line by line.
+R0282 [truth_or_dare adult deep] What is one thing you will never compromise on in love?
+R0283 [truth_or_dare adult deep] Where do you think you compromise more than your partner notices?
+R0284 [truth_or_dare adult deep] What conversation about your future have you been putting off?
+R0285 [truth_or_dare adult nostalgic] {player_name} and {partner_name}, who remembers your first date outfit correctly?
+R0286 [truth_or_dare adult funny] Re-enact ordering takeaway as a dramatic courtroom negotiation.
+R0287 [truth_or_dare adult spicy] What was the most daring thing you did to see each other early on?
+R0288 [truth_or_dare adult romantic] {partner_name}, which place would {player_name} pick for a second first date?
+R0289 [truth_or_dare adult awkward] What silence from your early days felt endless at the time?
+R0290 [truth_or_dare adult nostalgic] Which small object instantly reminds you of your early days as a couple?
+R0291 [truth_or_dare adult nostalgic] What did your partner smell, sound or look like on a day you treasure?
+R0292 [truth_or_dare adult romantic] {player_name}, what would {partner_name} choose as your perfect day together?
+R0293 [truth_or_dare adult romantic] What did your partner do on your worst day that you replay still?
+R0294 [truth_or_dare adult awkward] What is the worst romantic line you have ever heard or delivered?
+R0295 [truth_or_dare adult deep] {player_name}, which goal of {partner_name}'s are you most determined to support?
+R0296 [truth_or_dare adult deep] What did heartbreak, yours or a friend's, teach you to do differently?
+R0297 [truth_or_dare adult romantic] When did a goodbye first feel genuinely difficult?
+R0298 [truth_or_dare adult chaotic] Improvise an infomercial for a gadget that fixes your silliest disagreement.
+R0299 [truth_or_dare adult romantic] What does your dream proposal look like, whether you give or receive it?
+R0300 [truth_or_dare adult deep] What part of you takes the longest for someone to earn?
+R0301 [truth_or_dare adult funny] {player_name}, what would {partner_name} order for you, and would you eat it?
+R0302 [truth_or_dare adult spicy] Write your partner a two-line love riddle that ends flirtatiously.
+R0303 [truth_or_dare adult spicy] Which evening together still makes you grin when you think about it?
+R0304 [truth_or_dare adult deep] Which tradition from your family do you hope your partner never expects?
+R0305 [truth_or_dare adult romantic] What small gesture would win you over faster than any expensive gift?
+R0306 [truth_or_dare adult awkward] {player_name}, what do you think {partner_name}'s family first thought of you?
+R0307 [truth_or_dare adult wholesome] {partner_name}, which small treat would fix {player_name}'s mood fastest?
+R0308 [truth_or_dare adult nostalgic] What did your first shared home or favourite hangout teach you about each other?
+R0309 [truth_or_dare adult deep] When do you feel a little lonely, even with your partner nearby?
+R0310 [truth_or_dare adult deep] Which memory do you visit when your relationship feels tired?
+R0311 [truth_or_dare adult romantic] What makes you feel most wanted by your partner?
+R0312 [truth_or_dare adult deep] What do you find hardest to forgive in yourself within this relationship?
+R0313 [truth_or_dare adult spicy] {partner_name}, what gesture of yours does {player_name} find hardest to resist?
+R0314 [truth_or_dare adult spicy] {player_name}, when does {partner_name} find you most irresistible, do you think?
+R0315 [truth_or_dare adult spicy] How do you flirt when you are actually trying?
+R0316 [truth_or_dare adult deep] Which part of your partner's life do you still not fully understand?
+R0317 [truth_or_dare adult deep] Write one sentence each about your future, then merge them into one.
+R0318 [truth_or_dare adult deep] Write three gentle promises on a napkin and sign together.
+R0319 [truth_or_dare adult chaotic] {partner_name}, how would {player_name} react to surprise guests in ten minutes?
+R0320 [truth_or_dare adult romantic] {partner_name}, which of your habits would {player_name} miss the most?
+R0321 [truth_or_dare adult awkward] What habit of your partner's would you remove if nobody could be offended?
+R0322 [truth_or_dare adult romantic] {player_name}, how does {partner_name} know you are loved and happy?
+R0323 [truth_or_dare adult deep] What do people in happy relationships understand that others often miss?
+R0324 [truth_or_dare adult romantic] What do you secretly hope your partner will do more often?
+R0325 [truth_or_dare adult awkward] What did you do to impress your partner that you would never repeat?
+R0326 [truth_or_dare adult spicy] Which of your partner's voices or tones works on you instantly?
+R0327 [truth_or_dare adult wholesome] List three things to try together this month and rank them jointly.
+R0328 [truth_or_dare adult nostalgic] {partner_name}, what was {player_name} wearing when you knew you liked them?
+R0329 [truth_or_dare adult chaotic] Make up a secret language of three words with your partner.
+R0330 [truth_or_dare adult deep] {partner_name}, can you name what has been worrying {player_name} lately?
+R0331 [truth_or_dare adult wholesome] When did you first laugh together until neither of you could speak?
+R0332 [truth_or_dare adult deep] What did you learn about your partner the first time you travelled together?
+R0333 [truth_or_dare adult romantic] What was the moment you stopped seeing them as just someone you liked?
+R0334 [truth_or_dare adult deep] What did your partner teach you about yourself that stung a little?
+R0335 [truth_or_dare adult funny] {player_name}, how long does {partner_name} really need to get ready?
+R0336 [truth_or_dare adult deep] What matters more to you now in love than it used to?
+R0337 [truth_or_dare adult deep] {player_name}, which value matters to {partner_name} more than it does to you?
+R0338 [truth_or_dare adult wholesome] What was the first meal you two made together, and how did it go?
+R0339 [truth_or_dare adult funny] What did you each get wrong when retelling how you met?
+R0340 [truth_or_dare adult wholesome] {player_name}, what does {partner_name} do to relax when nobody needs anything?
+R0341 [truth_or_dare adult romantic] {player_name} and {partner_name}, what did each of you notice first about the other?
+R0342 [truth_or_dare adult romantic] Rewrite a nursery rhyme so it is about your partner.
+R0343 [truth_or_dare adult spicy] What outfit would you pick for your partner to wear just for you?
+R0344 [truth_or_dare adult romantic] What is the most romantic thing you have ever witnessed between two people?
+R0345 [truth_or_dare adult wholesome] Who was the first person to say you two seemed right together?
+R0346 [truth_or_dare adult spicy] What did your partner do in public that made you want privacy?
+R0347 [truth_or_dare adult deep] What promise would you like the two of you to make tonight?
+R0348 [truth_or_dare adult deep] {player_name}, what do you think {partner_name} is secretly most proud of?
+R0349 [truth_or_dare adult romantic] What is the first thing your partner ever said that stayed with you?
+R0350 [truth_or_dare adult romantic] What would you say to your partner if you were not shy at all?
+R0351 [truth_or_dare adult wholesome] What makes you think a couple will last?
+R0352 [truth_or_dare adult awkward] What small lie did you tell early on to seem more interesting?
+R0353 [truth_or_dare adult wholesome] Build a dream week together, each adding one activity in turn.
+R0354 [truth_or_dare adult deep] Draw a tree of your relationship, naming roots, branches and new buds.
+R0355 [truth_or_dare adult deep] Do you think people find love or build it, and why?
+R0356 [truth_or_dare adult wholesome] Sketch your dream home separately, then compare the oddest rooms.
+R0357 [truth_or_dare adult wholesome] Draw up a lazy Sunday schedule together, hour by nonsense hour.
+R0358 [truth_or_dare adult romantic] Draw a map of your love story with three important stops.
+R0359 [truth_or_dare adult romantic] Draw your partner as a royal and reveal their official title.
+R0360 [truth_or_dare adult wholesome] Fold a napkin into something for your partner and explain the meaning.
+R0361 [truth_or_dare adult nostalgic] Sketch a souvenir from your favourite memory and let your partner identify it.
+R0362 [truth_or_dare adult romantic] Each draw half a heart separately. Best fit wins; ties swap halves and try again.
+R0363 [truth_or_dare adult nostalgic] Each couple tells one early memory. Sweetest wins by table vote; split votes share it.
+R0364 [truth_or_dare adult wholesome] Tie your partner's shoelace like a knight pledging loyalty. Optional.
+R0365 [truth_or_dare adult funny] Sit back to back with your partner and guess each other's expression. Optional.
+R0366 [truth_or_dare adult romantic] Create a slogan for your love and deliver it like an advert.
+R0367 [truth_or_dare adult wholesome] Create a coupon for your partner and read its terms aloud.
+R0368 [truth_or_dare adult funny] Invent a signature handshake for winning arguments, without touching.
+R0369 [truth_or_dare adult funny] Pitch your relationship as a new product to investors around the table.
+R0370 [truth_or_dare adult romantic] Invent a new holiday only you two celebrate, with date and ritual.
+R0371 [truth_or_dare adult spicy] Invent a dessert for your relationship and describe its cheeky flavour.
+R0372 [truth_or_dare adult spicy] Invent a secret eyebrow code with your partner and test it.
+R0373 [truth_or_dare adult funny] Invent a horoscope for your couple for the coming week.
+R0374 [truth_or_dare adult wholesome] Create a two-person motto and design its flag on paper.
+R0375 [truth_or_dare adult funny] Invent a mascot for your couple with your partner and describe it.
+R0376 [truth_or_dare adult funny] Write the household constitution together: three rights and one forbidden act.
+R0377 [truth_or_dare adult funny] Act out your partner's morning as a tense spy mission.
+R0378 [truth_or_dare adult funny] {partner_name}, can you perform {player_name}'s favourite complaint word for word?
+R0379 [truth_or_dare adult spicy] What is your weakness: a voice, hands, a laugh or confidence?
+R0380 [truth_or_dare adult chaotic] Let your partner gently sculpt you into their dream pose. Optional.
+R0381 [truth_or_dare adult romantic] Script your partner's perfect evening and perform the opening line.
+R0382 [truth_or_dare adult nostalgic] Recreate your partner's version of how you met using only hand puppets.
+R0383 [truth_or_dare adult funny] Perform the opening scene of a sitcom starring you and your partner.
+R0384 [truth_or_dare adult romantic] Name a constellation after your partner and tell its ancient legend.
+R0385 [truth_or_dare adult funny] What was the first silly fight you can still remember clearly?
+R0386 [truth_or_dare adult funny] How would your friends describe your type, and are they right?
+R0387 [truth_or_dare adult romantic] Describe your partner as a season, then paint it with words together.
+R0388 [truth_or_dare adult nostalgic] Which journey together do you remember more than the destination?
+R0389 [truth_or_dare adult deep] What is the hardest memory you share that you are now grateful for?
+R0390 [truth_or_dare adult deep] How would you want your partner to tell you something hard?
+R0391 [truth_or_dare adult chaotic] Tell a love story together where each sentence starts with the next letter.
+R0392 [truth_or_dare adult nostalgic] What do you remember most about the first place you two sat together?
+R0393 [truth_or_dare adult deep] {player_name}, how can {partner_name} tell you are upset before you speak?
+R0394 [truth_or_dare adult wholesome] Which birthday together would you most like to repeat?
+R0395 [truth_or_dare adult chaotic] {player_name}, what would {partner_name} name a shared pet goat?
+R0396 [truth_or_dare adult funny] Describe a cat while your partner draws with eyes closed. Best cat wins; ties draw dogs.
+R0397 [truth_or_dare adult wholesome] {player_name}, who does {partner_name} call their second family, and why them?
+R0398 [truth_or_dare adult romantic] {player_name}, which moment would {partner_name} call your most romantic one?
+R0399 [truth_or_dare adult wholesome] {player_name} and {partner_name}, what do you each call a successful week together?
+R0400 [truth_or_dare adult spicy] Write a flirty fortune cookie message and hand it to your partner.
+R0401 [truth_or_dare adult romantic] What can you still picture perfectly from your first kiss?
+R0402 [truth_or_dare adult awkward] {couple_1_player_1} and {couple_1_player_2}, show how you flirted before either admitted it.
+R0403 [truth_or_dare adult funny] Which romantic film behaviour would be alarming in real life?
+R0404 [truth_or_dare adult nostalgic] Stage your first date again as a silent film with captions spoken aloud.
+R0405 [truth_or_dare adult nostalgic] Which film or show will always belong to your first months together?
+R0406 [truth_or_dare adult wholesome] Which couple from a film or book would you invite to dinner?
+R0407 [truth_or_dare adult chaotic] What would the reality show about your love life be called?
+R0408 [truth_or_dare adult romantic] Which celebration together felt the most like a film?
+R0409 [truth_or_dare adult funny] {player_name}, which film would {partner_name} happily watch for the hundredth time?
+R0410 [truth_or_dare adult nostalgic] Narrate a film trailer for the earliest chapter of your romance.
+R0411 [truth_or_dare adult chaotic] Invent a team sport for two and demonstrate its winning celebration.
+R0412 [truth_or_dare adult wholesome] Which couple here or anywhere would you trust to plan your wedding?
+R0413 [two_truths_and_a_lie teen funny] {target_name}, tell two truths and one lie about {player_name}.
+R0414 [would_you_rather adult funny] Would you rather always drive or always navigate? {player_name}, place {partner_name}. (Always drive; Always navigate)
+R0415 [would_you_rather adult deep] Would you rather move abroad for {partner_name}'s dream or wait a year, {player_name}? (Move now; Wait a year)
+R0416 [would_you_rather adult wholesome] Would you rather spend spare money on memories or comforts? {player_name} argues, {partner_name} rules. (Memories; Comforts)
+R0417 [would_you_rather adult funny] Would you rather {partner_name} wrote you a terrible song or no song, {player_name}? (Terrible song; No song)
+R0418 [would_you_rather adult wholesome] Would you rather learn dancing or a language together? {player_name}, guess {partner_name}. (Dancing; A language)
+R0419 [would_you_rather adult wholesome] Would you rather have ten minutes daily or one long weekly night? {player_name}, check {partner_name} agrees. (Ten minutes daily; One weekly night)
+R0420 [would_you_rather adult romantic] Would you rather get date nights all season or one weekend away? {partner_name} decides if {player_name} guessed right. (Season of dates; One weekend)
+R0421 [would_you_rather adult wholesome] Would you rather wake first or sleep last? {player_name} guesses {partner_name}'s choice. (Wake first; Sleep last)
+R0422 [would_you_rather adult funny] Would you rather {partner_name} sang at dawn or hummed all night, {player_name}? (Sings at dawn; Hums at night)
+R0423 [would_you_rather adult deep] Would you rather get a hug or a plan when upset? {player_name}, answer for {partner_name}. (A hug; A plan)
+R0424 [would_you_rather adult chaotic] Would you rather argue loudly for a minute or sulk all day? Which is {player_name}, according to {partner_name}? (Loud minute; Quiet sulk)
+R0425 [would_you_rather adult deep] Would you rather your families adored {partner_name} or your friends did, {player_name}? (Families; Friends)
+R0426 [would_you_rather adult funny] Would you rather {partner_name} cried at adverts or giggled during sad films, {player_name}? (Cries at adverts; Giggles at sad films)
+R0427 [would_you_rather adult chaotic] Would you rather have a private chef or cleaner? {player_name} and {partner_name} must agree. (Chef; Cleaner)
+R0428 [would_you_rather adult deep] Would you rather lose your keepsakes or your inside jokes? Do {player_name} and {partner_name} agree? (Keepsakes; Inside jokes)
+R0429 [would_you_rather adult awkward] Would you rather {player_name} planned the whole anniversary alone or {partner_name} did? (I plan it; My partner plans it)
+R0430 [would_you_rather adult romantic] Would you rather have {partner_name} always dependable or always surprising, {player_name}? (Dependable; Surprising)
+R0431 [would_you_rather teen awkward] Would you rather be caught practising a victory speech, or arguing with yourself? (Victory speech; Self argument)
+R0432 [would_you_rather adult spicy] Would you rather keep a surprise for months or blurt it instantly? Ask {player_name}, then {partner_name}. (Keep it; Blurt it)
+R0433 [would_you_rather teen savage] Would you rather be the friend who laughs before the punchline, or asks what it meant? (Laughs early; Asks after)
+R0434 [would_you_rather teen chaotic] Would you rather be joined by a ribbon to your best friend all day, or only speak through notes? (Ribbon; Notes only)
+R0435 [would_you_rather adult deep] Would you rather borrow {partner_name}'s patience or their confidence, {player_name}? (Patience; Confidence)
+R0436 [would_you_rather adult spicy] Would you rather have pillow talk or breakfast talk? {player_name} predicts {partner_name}'s pick. (Pillow talk; Breakfast talk)
+R0437 [would_you_rather adult chaotic] Would you rather be quietly rich or briefly famous together? {partner_name} chooses, {player_name} predicts. (Quietly rich; Briefly famous)
+R0438 [would_you_rather adult romantic] Would you rather have met as children or later than you did, {player_name} and {partner_name}? (As children; Later)
+R0439 [would_you_rather adult deep] Would you rather retire early and simple or late and comfortable? {player_name} and {partner_name}, on three. (Early and simple; Late and comfy)
+R0440 [would_you_rather adult awkward] Would you rather {player_name} and {partner_name} shared one wardrobe or one tiny desk? (One wardrobe; One desk)
+R0441 [would_you_rather adult wholesome] Would you rather keep a shared fun jar or separate treats? {player_name} and {partner_name}? (Shared jar; Separate treats)
+R0442 [would_you_rather adult wholesome] Would you rather host guests every weekend or never? {partner_name} answers after {player_name} guesses. (Every weekend; Never)
+R0443 [would_you_rather adult funny] Would you rather {partner_name} won a home makeover or a month off with {player_name}? (Home makeover; Month off)
+R0444 [would_you_rather adult deep] Would you rather have no plans or every hour planned? {player_name}, choose for {partner_name}. (No plans; Full schedule)
+R0445 [would_you_rather adult romantic] Would you rather marry quietly twice or hugely once? {player_name} predicts {partner_name}. (Quietly twice; Hugely once)
+R0446 [would_you_rather adult funny] Would you rather work at {partner_name}'s job, {player_name}, or work opposite shifts? (Same job; Opposite shifts)
+R0447 [would_you_rather adult spicy] Would you rather be praised publicly or later in private? {player_name}, what suits {partner_name}? (In public; Later in private)
+R0448 [would_you_rather adult funny] Would you rather style {partner_name} for a week, {player_name}, or be styled? (I style them; They style me)
+R0449 [would_you_rather adult chaotic] Would you rather redecorate yearly or never move a chair? {player_name}, guess {partner_name}. (Redecorate yearly; Never move it)
+R0450 [would_you_rather adult romantic] Would you rather swap surnames or invent a new one, {player_name} and {partner_name}? (Swap; Invent one)
+R0451 [would_you_rather teen awkward] Would you rather deliver a serious speech with a squeaky voice, or with constant giggles? (Squeaky voice; Giggles)
+R0452 [would_you_rather adult awkward] Would you rather relive your worst date or hear {partner_name} narrate it, {player_name}? (Relive it; Hear it)
+R0453 [would_you_rather teen mysterious] Would you rather remember every tiny detail, or forget endings so every story stays fresh? (Perfect memory; Fresh endings)
+R0454 [would_you_rather adult awkward] Would you rather {partner_name} forgot your birthday, {player_name}, or you forgot theirs? (They forget mine; I forget theirs)
+R0455 [would_you_rather teen reckless] Would you rather make up a sport and demonstrate it, or invent a dance and teach it? (New sport; New dance)
+R0456 [wrong_answers_only teen awkward] Wrong answers only: how do you apologise to a chair you just sat on?

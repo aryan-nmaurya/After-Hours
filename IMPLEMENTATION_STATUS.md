@@ -19,7 +19,7 @@ The target was revised from `25,000` to **`15,000`**. Sections further down desc
 
 | Area | State |
 |---|---|
-| **Plan** | [CONTENT_REFINEMENT_PLAN.md](CONTENT_REFINEMENT_PLAN.md). **Awaiting owner go-ahead** before large-scale replacement. |
+| **Rebuild** | Approved 2026-12-22, **in progress**: `3,076` of `15,000` cards staged and model-reviewed in `content/staging` (`456` more await review). Live database unchanged. Run `content/authored/library.py status`. Earlier [plan](CONTENT_REFINEMENT_PLAN.md) is history. |
 | **Drafts** | `15,000` agent drafts in the four target allocations. `0` auto-approved, `0` quality scores. |
 | **Approved (playable) cards** | `47` curated. `6` reworded curated cards are back in draft, awaiting re-approval. |
 | **Safety and eligibility** | `0` flags. The engine now withholds romantic, flirting and contact cards from rooms with recorded family members; new import rules cover reading level and phone content. |
