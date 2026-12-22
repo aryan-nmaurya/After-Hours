@@ -1,0 +1,571 @@
+R0001 [finish_the_sentence adult romantic] {player_name} and {partner_name}, take turns: in our dream garden there is ___
+R0002 [finish_the_sentence adult romantic] Trapped in a lift with my crush, I would probably ___
+R0003 [finish_the_sentence adult romantic] The thing from my first crush that belongs in a museum is ___
+R0004 [finish_the_sentence adult romantic] A museum of my heart would sell a lot of souvenirs shaped like ___
+R0005 [finish_the_sentence adult romantic] My new law would make it compulsory to slow dance, even for the shy, whenever ___
+R0006 [finish_the_sentence adult romantic] I knew someone liked me the night they ___
+R0007 [finish_the_sentence adult romantic] On a lie detector, the needle would jump if you asked who I find ___
+R0008 [finish_the_sentence adult romantic] Behind my acceptance speech for Best Partner, you would find ___
+R0009 [finish_the_sentence adult wholesome] Each couple finishes: the next adventure we should plan is ___
+R0010 [finish_the_sentence adult funny] Single or coupled, everyone agrees {player_name} and {partner_name} are too ___
+R0011 [finish_the_sentence adult funny] {player_name}: our very first argument was bravely fought over ___
+R0012 [finish_the_sentence adult romantic] The answer I blurt when asked who I like is ___
+R0013 [finish_the_sentence adult romantic] {player_name}: the first time you fell asleep beside me, I ___
+R0014 [finish_the_sentence adult romantic] My most dramatic attempt to get noticed happened when ___
+R0015 [finish_the_sentence adult romantic] The nomination I would blush to collect is Best ___
+R0016 [finish_the_sentence adult romantic] If a buzzer sounded every time I checked someone out, tonight would be ___
+R0017 [finish_the_sentence adult romantic] My love story would be cancelled after one season because ___
+R0018 [finish_the_sentence adult romantic] The review my last crush would give me says ___
+R0019 [finish_the_sentence adult romantic] The trophy shelf of my dating life is mostly full of ___
+R0020 [finish_the_sentence adult nostalgic] {player_name}: I still laugh about the day we ___
+R0021 [finish_the_sentence adult romantic] As minister of flirting, my first rule would be ___
+R0022 [finish_the_sentence adult romantic] I once flirted so well that I got ___
+R0023 [finish_the_sentence adult romantic] Whole table, finish: the couple goals moment tonight was when ___
+R0024 [finish_the_sentence adult deep] {player_name}: the hardest goodbye we ever had taught me ___
+R0025 [finish_the_sentence adult nostalgic] {player_name}: if I could replay one hour with you, I would choose ___
+R0026 [finish_the_sentence adult chaotic] Together invent it: our couple comic book begins when ___
+R0027 [finish_the_sentence adult romantic] The judges would describe my flirting as a case of ___
+R0028 [finish_the_sentence adult romantic] The game show of my love life would have a buzzer that goes off whenever I ___
+R0029 [finish_the_sentence adult romantic] The category I would win on a dating show without trying is ___
+R0030 [five_second_rule adult reckless] You just won a car, {player_name}: name 3 things you shout.
+R0031 [five_second_rule adult reckless] Stage {player_name} is here: name 3 things this persona never apologises for.
+R0032 [five_second_rule adult funny] Your story is on stage, {player_name}: name 3 moments the audience gasps at.
+R0033 [five_second_rule adult competitive] Buzzer battle! {player_name}, name 3 sneaky but fair tactics.
+R0034 [five_second_rule adult chaotic] Living room shelter time: {player_name}, name 3 building materials.
+R0035 [five_second_rule adult chaotic] The lift stops and {player_name} takes charge: name 3 calming tactics.
+R0036 [five_second_rule adult funny] Name 3 things a great kisser and a great cook have in common.
+R0037 [five_second_rule adult awkward] Stall all you like, {player_name}, but name 3 things that make you blush.
+R0038 [five_second_rule adult funny] Name 3 old-fashioned courting moves that deserve a comeback.
+R0039 [five_second_rule adult funny] Walk us round, {player_name}: name 3 spots that belong in your love museum.
+R0040 [five_second_rule adult savage] {player_name}, your museum has a "regrets" corner: name 3 exhibits in it.
+R0041 [five_second_rule adult competitive] {player_name}, before the timer ends, name 3 things every museum has.
+R0042 [five_second_rule adult funny] Your museum opens a gift shop, {player_name}: name 3 items on the shelves.
+R0043 [five_second_rule adult reckless] Late-night radio wants your love advice, {player_name}: name 3 tips.
+R0044 [five_second_rule adult competitive] Against the clock, name 3 things you could make together tonight.
+R0045 [five_second_rule adult chaotic] Ambassador {player_name}, name 3 ways to greet an alien politely.
+R0046 [five_second_rule adult awkward] Name 3 questions that always ruin a first date.
+R0047 [five_second_rule adult competitive] Talent judge {player_name}, name 3 things judges always say.
+R0048 [five_second_rule adult awkward] Your date asks for references, {player_name}: name 3 things you say.
+R0049 [five_second_rule adult reckless] {player_name} has to name 3 things that make anyone instantly more attractive.
+R0050 [five_second_rule adult icebreaker] Kindness award jury is listening, {player_name}: name 3 pieces of evidence.
+R0051 [five_second_rule adult reckless] Your date looks bored, {player_name}: name 3 ways to win them back.
+R0052 [five_second_rule adult awkward] Back in the day, {player_name}: name 3 ways you tried to impress a crush.
+R0053 [five_second_rule adult funny] Guide the year 3000, {player_name}: name 3 things they will not believe we used.
+R0054 [five_second_rule adult reckless] {player_name}, name 3 ways to win over your date's best friend.
+R0055 [five_second_rule adult chaotic] Name 3 ways friends can tell you two have been bickering.
+R0056 [five_second_rule adult reckless] {player_name}, think big and name 3 routes to a standing ovation.
+R0057 [five_second_rule adult savage] The group edits your biography, {player_name}: name 3 parts they delete.
+R0058 [five_second_rule adult chaotic] Brainstorm as partners: name 3 date ideas using one blanket.
+R0059 [five_second_rule adult competitive] Champion {player_name}, name 3 breakfast foods of true winners.
+R0060 [five_second_rule adult competitive] Before your buzzer goes, {player_name}, name 3 things with buttons.
+R0061 [five_second_rule adult funny] To sound impressive, {player_name}, name 3 things you would casually mention.
+R0062 [five_second_rule adult competitive] A romantic quiz is coming, {player_name}: name 3 questions on it.
+R0063 [five_second_rule adult competitive] {player_name}, name 3 romantic films before the group counts to five.
+R0064 [five_second_rule adult competitive] Love quiz time: {player_name}, name 3 famous couples.
+R0065 [five_second_rule adult icebreaker] A television course wants you, {player_name}: name 3 things you could teach.
+R0066 [five_second_rule adult reckless] Name 3 ways to make an entrance when your crush is watching.
+R0067 [five_second_rule adult reckless] Rule the dating world, {player_name}: name 3 decrees.
+R0068 [five_second_rule adult awkward] {player_name}, name 3 lines a date might find under "about me".
+R0069 [five_second_rule adult reckless] For a million, {player_name}, name 3 people in history you would date.
+R0070 [five_second_rule adult funny] List the rules: name 3 laws every first date should obey.
+R0071 [five_second_rule adult funny] Mayor {player_name}, name 3 solemn promises for day one.
+R0072 [five_second_rule adult funny] Name 3 perks a professional wingman should demand.
+R0073 [five_second_rule adult funny] Name 3 flirting fails that deserve their own emergency number.
+R0074 [five_second_rule adult reckless] Name 3 ways to flirt using a single spoon.
+R0075 [five_second_rule adult chaotic] The floor is lava, {player_name}: name 3 things you take.
+R0076 [five_second_rule adult competitive] Gold round for {player_name}: name 3 things that start with "gold".
+R0077 [five_second_rule adult awkward] In interviews, {player_name}, name 3 things you only pretend to understand.
+R0078 [five_second_rule adult chaotic] Survival shopping, {player_name}: name 3 items on your list.
+R0079 [five_second_rule adult icebreaker] Judge {player_name}, name 3 subjects you are weirdly qualified to rule on.
+R0080 [five_second_rule adult chaotic] You lead the group through a maze, {player_name}: name 3 tricks you use.
+R0081 [five_second_rule adult funny] Name 3 romantic things you would legalise on Sundays.
+R0082 [five_second_rule adult chaotic] Lights out, {player_name}! Name 3 things to yell.
+R0083 [five_second_rule adult funny] Name 3 things every couple at this table says too often.
+R0084 [five_second_rule adult funny] Make paperwork romantic, {player_name}: name 3 ways.
+R0085 [five_second_rule adult funny] Together, name 3 titles for an album about your relationship.
+R0086 [five_second_rule adult awkward] Name 3 reasons you would be great on a reality dating show.
+R0087 [five_second_rule adult reckless] Name 3 game show style pickup lines faster than your neighbour.
+R0088 [five_second_rule adult funny] Matchmaker {player_name} must name 3 things a perfect match needs.
+R0089 [five_second_rule adult funny] Wedding law is yours, {player_name}: name 3 things to ban.
+R0090 [hot_seat adult spicy] {player_name}, your crush is lost on a hike with you. How disappointed are you, honestly?
+R0091 [hot_seat adult awkward] To impress a panel of relatives, {player_name}, how ridiculous have you been?
+R0092 [hot_seat adult deep] A fair judge reviews your year, {player_name}. Where have you been too hard on yourself?
+R0093 [hot_seat adult spicy] {player_name}, has anyone made you want to lose a dating game on purpose? Explain.
+R0094 [hot_seat adult funny] {player_name}, you are stuck in a lift with three people here. Who do you pick and why?
+R0095 [hot_seat adult funny] You are the official voice of the lift for a day, {player_name}. Say something.
+R0096 [hot_seat adult deep] According to your museum, {player_name}, what are you still learning?
+R0097 [hot_seat adult romantic] Beside your first gift from a crush, {player_name}, what does the museum label say?
+R0098 [hot_seat adult romantic] Give the first chapter of your love museum a title, {player_name}.
+R0099 [hot_seat adult mysterious] A future museum studies you, {player_name}. What do they get completely wrong?
+R0100 [hot_seat adult deep] As visitors leave your museum, {player_name}, what should they be feeling?
+R0101 [hot_seat adult romantic] To prove {partner_name} is a keeper, {player_name}, which single item goes in the museum?
+R0102 [hot_seat adult romantic] In your museum's love wing, {player_name}, what sits under the softest light?
+R0103 [hot_seat adult funny] {player_name}, your survival group votes to ban one of your songs. Which?
+R0104 [hot_seat adult deep] Twenty years from now, {player_name}, what should the awards night say about you?
+R0105 [hot_seat adult awkward] {player_name}, what happened on your first night cooking for {partner_name}?
+R0106 [hot_seat adult awkward] By night two of survival, {player_name}, what has your partner discovered about you?
+R0107 [hot_seat adult romantic] You are president of your partner's fan club, {player_name}. Open the meeting.
+R0108 [hot_seat adult spicy] {player_name}, what warning must your matchmaker give people before meeting you?
+R0109 [hot_seat adult funny] {player_name}, which compliment would you make guests pay by law?
+R0110 [hot_seat adult deep] {player_name}, hold the trophy and thank your past self for one thing.
+R0111 [hot_seat adult spicy] {player_name}, how obvious do you get with a crush? Accept your award and explain.
+R0112 [hot_seat adult savage] {player_name}, who here would happily accept an award they never earned?
+R0113 [hot_seat adult spicy] To accept the award for irresistible, {player_name}, what do you wear, and for whom?
+R0114 [hot_seat adult funny] {player_name}, your acceptance speech thanks someone no sensible person would. Who?
+R0115 [hot_seat adult awkward] No warning, {player_name}: what is your greatest achievement? Sell it.
+R0116 [hot_seat adult awkward] Hired as professional truth teller, {player_name}, what do you admit on your trial day?
+R0117 [hot_seat adult deep] {player_name}, what would make you feel adored this week, in one plain sentence?
+R0118 [hot_seat adult spicy] Your last three crushes sit on a panel, {player_name}. What do they agree on?
+R0119 [hot_seat adult mysterious] A documentary about you airs, {player_name}. Which part can it never explain?
+R0120 [hot_seat adult mysterious] From your room alone, {player_name}, what would archaeologists decide you were?
+R0121 [hot_seat adult savage] {player_name}, whose job application here would be the worst, and what is on it?
+R0122 [hot_seat adult funny] {player_name}, which memory do you and {partner_name} argue about the facts of?
+R0123 [hot_seat adult romantic] A host asks what makes you feel chosen, {player_name}. Answer for real.
+R0124 [hot_seat adult savage] Under oath, {player_name}, what could {sibling_name} testify about your bad habits?
+R0125 [hot_seat adult funny] {player_name}, give your real job title, based on what you actually do all day.
+R0126 [hot_seat adult mysterious] {player_name}, which fact do you beg your referee not to mention?
+R0127 [hot_seat adult spicy] {player_name}, if a buzzer marked your best romantic move, would your partner ever press it?
+R0128 [hot_seat adult savage] {player_name}, who here would fail the interview to be your best friend today?
+R0129 [hot_seat adult romantic] You win for Best First Love Story, {player_name}. What goes in the speech?
+R0130 [hot_seat adult spicy] The prize is a date with your celebrity crush, {player_name}. How far will you bid?
+R0131 [hot_seat adult deep] {player_name}, it is your dating bio with total honesty switched on. Read it.
+R0132 [hot_seat adult spicy] {player_name}, finish your bio with an honest "also, warning" line.
+R0133 [hot_seat adult spicy] {player_name}, which quality do you leave out of a bio but hope someone notices?
+R0134 [hot_seat adult savage] {player_name}, who here breaks a brand new law within the first hour?
+R0135 [hot_seat adult romantic] {player_name}, which gesture makes your heart buzz in before your head?
+R0136 [hot_seat adult awkward] {player_name}, the Department of Silly Walks wants to let you go. Plead your case.
+R0137 [hot_seat adult funny] Crown the monarch of being late, {player_name}, and explain your choice.
+R0138 [hot_seat adult awkward] One "I can do that" of yours would collapse in a real interview, {player_name}. Which?
+R0139 [hot_seat adult awkward] Read the first complaint in your survival diary, {player_name}.
+R0140 [hot_seat adult funny] At eighty, {player_name}, which complaint will you take all the way to parliament?
+R0141 [hot_seat adult deep] A court needs your expert opinion, {player_name}. On which oddly small subject?
+R0142 [hot_seat adult awkward] {player_name}, read the honest second line of your cover letter.
+R0143 [hot_seat adult romantic] {player_name}, your new law gives love one extra day a year. How should people spend it?
+R0144 [hot_seat normal funny] {player_name}, what would you do with one day as the youngest again?
+R0145 [hot_seat adult awkward] {player_name}, what have your friends seen you do for love that you deny?
+R0146 [hot_seat adult romantic] Which romantic mistake deserves a legal pardon, {player_name}, and have you made it?
+R0147 [hot_seat normal funny] {player_name}, what would you do differently as the oldest person here?
+R0148 [hot_seat adult romantic] {player_name}, you hand {partner_name} a trophy tonight. What is engraved on it?
+R0149 [hot_seat adult romantic] {player_name}, a love expert reviews your style. What do they say needs more work?
+R0150 [hot_seat adult funny] {player_name}, explain to your friends why your plans now include a second opinion.
+R0151 [hot_seat adult mysterious] {player_name}, imagine a town that only hears rumours. What are you famous for there?
+R0152 [hot_seat normal funny] {player_name}, who here would be your loudest fan from the front row?
+R0153 [hot_seat adult deep] Only one memory of yours can be saved, {player_name}. Which do you fight for?
+R0154 [hot_seat adult funny] The interviewer gives you ten minutes, {player_name}. What strange topic do you fill them with?
+R0155 [hot_seat adult spicy] {player_name}, friends want to know: who made the first move, really?
+R0156 [hot_seat adult deep] {player_name}, when did the two of you grow up together a little?
+R0157 [hot_seat adult savage] {player_name}, read out the harshest review your zombie plan would get.
+R0158 [hot_seat adult romantic] {player_name}, what surprise from {partner_name} still makes you smile months later?
+R0159 [hot_seat adult funny] Pick your quiz lifeline, {player_name}, and the one subject you trust them on.
+R0160 [hot_seat adult funny] Water is rising in your room, {player_name}. What do you save first, and why?
+R0161 [hot_seat adult spicy] What flattering little lie would you allow in your own bio, {player_name}?
+R0162 [hot_seat adult awkward] The lie detector round starts now, {player_name}. What do you confess first?
+R0163 [hot_seat adult funny] {player_name}, pitch the date idea only you are excited about.
+R0164 [hot_seat adult romantic] Design a grand prize just for your partner, {player_name}. What is it?
+R0165 [hot_seat adult awkward] An old voice recording of you plays at the awards, {player_name}. How do you recover?
+R0166 [hot_seat adult spicy] {player_name}, confess: which of your charms only works in very specific lighting?
+R0167 [hot_seat adult deep] Make one lesson compulsory for everyone, {player_name}, and tell us why.
+R0168 [hot_seat adult awkward] The interviewer is someone whose birthday you forgot, {player_name}. Talk your way through it.
+R0169 [hot_seat adult deep] {player_name}, which friend did you call before making a big relationship decision?
+R0170 [hot_seat adult spicy] {player_name}, on a game show, what do you secretly hope your date brings up?
+R0171 [hot_seat adult spicy] Make one dating show promise you can actually deliver, {player_name}.
+R0172 [hot_seat adult spicy] A dating show plays your entrance song, {player_name}. What is it, and how do you walk?
+R0173 [hot_seat adult awkward] Your game show partner is someone you once dodged, {player_name}. Opening line?
+R0174 [hot_seat adult funny] {player_name}, pick the relative who would dominate a survival series, and say how.
+R0175 [hot_seat normal funny] {player_name}, what would be the title of your one-person show?
+R0176 [hot_seat adult savage] First vote of your game show, {player_name}: who leaves, and why?
+R0177 [hot_seat adult funny] {player_name}, name your cooking show and tell us why it gets cancelled.
+R0178 [hot_seat adult deep] The show ends tonight, {player_name}. How should this group remember you?
+R0179 [hot_seat adult funny] {player_name}, which cause deserves your marching band and matching hats?
+R0180 [hot_seat adult spicy] {player_name}, your flirting coach quits. What finally broke them?
+R0181 [hot_seat adult spicy] Flirting is now a televised sport, {player_name}. Commentate your own performance.
+R0182 [hot_seat adult savage] A survival race begins, {player_name}: who here finishes last from stopping to chat?
+R0183 [hot_seat adult spicy] Snowed in with your crush, {player_name}: what rule do you secretly hope gets broken?
+R0184 [hot_seat adult romantic] {player_name}, why should someone hire you as their date for a wedding? Convince us.
+R0185 [most_likely_to adult competitive] Who is most likely to rank every dish at a friendly potluck?
+R0186 [most_likely_to adult spicy] Who is most likely to lower their voice to make a dish sound irresistible?
+R0187 [most_likely_to adult romantic] Who is most likely to write a whole imaginary romance about a regular waiter?
+R0188 [most_likely_to adult romantic] Who is most likely to keep a partner's old concert stub safer than their own?
+R0189 [most_likely_to adult spicy] Who is most likely to be caught sneaking a kiss in the kitchen?
+R0190 [most_likely_to adult romantic] Who is most likely to describe their partner's cooking as pure poetry, even when burnt?
+R0191 [most_likely_to adult mysterious] Who is most likely to be a local legend at a festival shop?
+R0192 [most_likely_to adult wholesome] Who is most likely to build a playlist for a friend's difficult week?
+R0193 [most_likely_to adult romantic] Who is most likely to argue sweetly that they chose the couple song?
+R0194 [most_likely_to adult romantic] Who is most likely to stop mid-argument because their song came on?
+R0195 [most_likely_to adult romantic] Who is most likely to tear up when an old couple dances at a function?
+R0196 [most_likely_to adult mysterious] Who is most likely to hide a taste in music that nobody would predict?
+R0197 [most_likely_to adult romantic] Which couple is most likely to write a song about each other?
+R0198 [most_likely_to adult romantic] Who is most likely to remember the song but forget the whole conversation?
+R0199 [most_likely_to adult spicy] Who is most likely to answer a simple compliment with a long charged silence?
+R0200 [most_likely_to adult romantic] Who is most likely to invent a secret signal for slipping away together?
+R0201 [most_likely_to adult funny] Which couple is most likely to start a craft project and abandon it gloriously?
+R0202 [most_likely_to adult mysterious] Who is most likely to run a secret fan account for a period drama?
+R0203 [most_likely_to adult spicy] Who is most likely to leave three admirers confused after one charming evening?
+R0204 [most_likely_to adult romantic] Who is most likely to plan a date around one painting their partner mentioned?
+R0205 [most_likely_to adult savage] Who is most likely to answer a kind question about their art with a lecture?
+R0206 [most_likely_to adult romantic] Who is most likely to fall asleep on their partner before the big ending?
+R0207 [most_likely_to adult romantic] Who is most likely to crush on the author rather than the hero?
+R0208 [most_likely_to adult spicy] Who is most likely to become suddenly graceful when someone good-looking is watching?
+R0209 [most_likely_to adult spicy] Who is most likely to sweep out early, leaving perfume and curiosity behind?
+R0210 [most_likely_to adult spicy] Who is most likely to fall for anyone who can carry off a bold colour?
+R0211 [most_likely_to adult romantic] Who is most likely to declare love through a very specific book recommendation?
+R0212 [most_likely_to adult spicy] Who is most likely to give a very long defence of their celebrity crush?
+R0213 [most_likely_to adult romantic] Who is most likely to get emotional because their partner saved them a chair?
+R0214 [most_likely_to adult spicy] Who is most likely to make a simple hello into a memorable performance of charm?
+R0215 [most_likely_to adult romantic] Who is most likely to fall for a fictional chef purely from one scene?
+R0216 [most_likely_to adult spicy] Who is most likely to murmur something that makes their partner choke on dessert?
+R0217 [most_likely_to adult spicy] Who is most likely to claim they are not flirting while clearly flirting?
+R0218 [most_likely_to adult spicy] Who is most likely to send their partner a look that ruins their composure?
+R0219 [most_likely_to adult romantic] Who is most likely to choose a gift so thoughtful it sounds like a confession?
+R0220 [most_likely_to adult spicy] Who is most likely to find a quiet corner with their partner during speeches?
+R0221 [most_likely_to adult funny] Who is most likely to suffer a full outfit crisis ten minutes before leaving?
+R0222 [most_likely_to adult chaotic] Who is most likely to make their partner settle a friendship debate?
+R0223 [most_likely_to adult spicy] Who is most likely to mistake good hosting for a declaration of love?
+R0224 [most_likely_to adult romantic] Who is most likely to keep the flower from a table decoration as evidence?
+R0225 [most_likely_to adult spicy] Who is most likely to turn zipping up a partner's outfit into a delay?
+R0226 [most_likely_to adult savage] Who is most likely to deliver a full review with one raised eyebrow?
+R0227 [most_likely_to adult spicy] Who is most likely to wink and then pretend something was in their eye?
+R0228 [most_likely_to adult spicy] Who is most likely to start feeding their partner just to tease everyone watching?
+R0229 [most_likely_to adult spicy] Who is most likely to use "what are you reading?" as a flirting strategy?
+R0230 [most_likely_to adult wholesome] Who is most likely to secretly ship two single friends for years?
+R0231 [most_likely_to adult spicy] Who is most likely to get noticed for how they laugh, lean and listen?
+R0232 [most_likely_to adult romantic] Who is most likely to read meaning into which sweet someone offered them first?
+R0233 [most_likely_to adult spicy] Who is most likely to turn passing the salt into a romantic moment?
+R0234 [most_likely_to adult romantic] Who is most likely to narrate their love life as if it were a serial?
+R0235 [most_likely_to adult spicy] Who is most likely to make their partner lose track of a sentence mid-party?
+R0236 [most_likely_to adult romantic] Who is most likely to call a chance seat beside someone fate?
+R0237 [most_likely_to adult funny] Who is most likely to turn a friend's breakup chat into praise for their own partner?
+R0238 [most_likely_to adult awkward] Who is most likely to call a friend by their partner's pet name?
+R0239 [most_likely_to adult spicy] Who is most likely to treat a compliment as an invitation to show off?
+R0240 [most_likely_to adult romantic] Who is most likely to believe the right film can fix any lovers' quarrel?
+R0241 [most_likely_to adult romantic] Who is most likely to say yes to a date for an excellent film choice?
+R0242 [most_likely_to adult spicy] Who is most likely to get distracted by a jawline during a serious film?
+R0243 [most_likely_to adult spicy] Who is most likely to overact being unimpressed when their crush's taste matches theirs?
+R0244 [most_likely_to adult romantic] Who is most likely to plan outfits that quietly match their partner's?
+R0245 [most_likely_to adult romantic] Which couple is most likely to turn a wedding into their own private date?
+R0246 [most_likely_to adult funny] Who is most likely to be swept into another family's wedding ritual without objecting?
+R0247 [most_likely_to adult spicy] Who is most likely to practise a mysterious smile for wedding season?
+R0248 [never_have_i_ever adult spicy] Never have I ever exchanged secret looks with my partner across a friends' dinner.
+R0249 [never_have_i_ever adult romantic] Never have I ever wanted a festival evening to be our own private one.
+R0250 [never_have_i_ever adult romantic] Never have I ever missed someone most while surrounded by festival noise.
+R0251 [never_have_i_ever adult romantic] Never have I ever sent an anonymous sweet or card with a fluttering heart.
+R0252 [never_have_i_ever adult romantic] Never have I ever learned the words to a song because someone adored it.
+R0253 [never_have_i_ever adult spicy] Never have I ever let a dance continue long after the song had ended.
+R0254 [never_have_i_ever adult nostalgic] Never have I ever mixed up the date of our own first meeting.
+R0255 [never_have_i_ever adult romantic] Never have I ever treated a friendly compliment as the start of a love story.
+R0256 [never_have_i_ever adult spicy] Never have I ever invented a question just to keep someone talking to me.
+R0257 [never_have_i_ever adult spicy] Never have I ever hoped a stranger's lovely accent would keep talking all evening.
+R0258 [never_have_i_ever adult spicy] Never have I ever acted unimpressed while feeling completely dazzled by someone.
+R0259 [never_have_i_ever teen awkward] Never have I ever curtsied, saluted or bowed to an adult by mistake.
+R0260 [never_have_i_ever adult savage] Never have I ever agreed with friends while they teased my partner.
+R0261 [never_have_i_ever adult awkward] Never have I ever remembered an anniversary at the very last minute.
+R0262 [never_have_i_ever adult deep] Never have I ever stopped liking art once I learned about its maker.
+R0263 [never_have_i_ever adult spicy] Never have I ever asked someone's opinion on my outfit just to hear them.
+R0264 [never_have_i_ever adult funny] Never have I ever made something for my partner that barely survived the handover.
+R0265 [never_have_i_ever normal funny] Never have I ever hidden a snack behind the vegetables so nobody finds it.
+R0266 [never_have_i_ever adult romantic] Never have I ever got butterflies from being saved the last bite.
+R0267 [never_have_i_ever adult romantic] Never have I ever bragged about my partner until someone changed the subject.
+R0268 [never_have_i_ever adult romantic] Never have I ever cast someone I liked as the lead in a daydream.
+R0269 [never_have_i_ever adult romantic] Never have I ever decorated a table for two and pretended it was casual.
+R0270 [never_have_i_ever adult spicy] Never have I ever been kissed during a celebration where nobody noticed.
+R0271 [never_have_i_ever adult romantic] Never have I ever made up a ship name for two characters and defended it.
+R0272 [never_have_i_ever adult romantic] Never have I ever swooned over a character who only gave one long look.
+R0273 [never_have_i_ever adult spicy] Never have I ever melted completely over one well-timed wink.
+R0274 [never_have_i_ever adult romantic] Never have I ever watched someone laugh and quietly decided they were lovely.
+R0275 [never_have_i_ever adult romantic] Never have I ever lit up because someone remembered how I like my dessert.
+R0276 [never_have_i_ever adult romantic] Never have I ever found an excuse to walk someone to the door.
+R0277 [never_have_i_ever adult spicy] Never have I ever dressed to be slightly more noticed than the host.
+R0278 [never_have_i_ever adult spicy] Never have I ever exchanged a look so long that others started noticing.
+R0279 [never_have_i_ever adult funny] Never have I ever wished our friends would go home so we could gossip.
+R0280 [never_have_i_ever adult spicy] Never have I ever played hard to get and then immediately given in.
+R0281 [never_have_i_ever adult nostalgic] Never have I ever still owned something my partner lent me at the start.
+R0282 [never_have_i_ever adult spicy] Never have I ever picked a seat purely for the view of one person.
+R0283 [never_have_i_ever adult romantic] Never have I ever rewatched a proposal scene more than three times.
+R0284 [never_have_i_ever adult spicy] Never have I ever tried a mysterious pose and hoped somebody would investigate.
+R0285 [never_have_i_ever adult romantic] Never have I ever ordered a dessert for two, hoping to share it.
+R0286 [never_have_i_ever adult romantic] Never have I ever longed to skip the whole party and keep my partner.
+R0287 [never_have_i_ever adult spicy] Never have I ever missed a whole film because of who was beside me.
+R0288 [never_have_i_ever adult spicy] Never have I ever had my heart race when a shoulder touched mine at dinner.
+R0289 [rapid_fire adult funny] Instantly: something you would not tell a panel, a parent or a partner.
+R0290 [rapid_fire adult funny] Speed interview: favourite meeting, fake laugh, escape plan.
+R0291 [rapid_fire adult funny] Quick: the worst thing to say to a date, a boss and a judge.
+R0292 [rapid_fire adult funny] Quickly now: your most awkward handshake, goodbye and compliment so far.
+R0293 [rapid_fire adult funny] Rapid honesty: which compliment, question or silence makes you squirm?
+R0294 [rapid_fire adult funny] Buzz in: your last white lie, last bluff and last fake "of course".
+R0295 [rapid_fire adult romantic] Point together: who here would propose during somebody's acceptance speech?
+R0296 [rapid_fire adult funny] {player_name}, quickly admit a skill you listed, a skill you have, and the gap.
+R0297 [rapid_fire adult funny] {player_name}, instantly: one thing you nod along to without understanding.
+R0298 [rapid_fire adult funny] Quick: rate your last interview, date and apology out of ten.
+R0299 [rapid_fire adult reckless] {player_name}, blast out three bold campaign promises without smiling.
+R0300 [rapid_fire adult spicy] {player_name}, fast: what outfit, line and look would you take to a blind date?
+R0301 [rapid_fire adult funny] Without blinking: what do your hands do in interviews, speeches and dates?
+R0302 [rapid_fire adult romantic] Short and sweet, {player_name}: your last butterflies, your first crush, your weak spot.
+R0303 [rapid_fire adult spicy] Plaque time, {player_name}: heartbreaker, hopeless romantic or both? Defend it.
+R0304 [rapid_fire adult funny] Instant replay: something you rehearsed, said wrong, and still defend.
+R0305 [rapid_fire adult funny] Interview lightning: your strength, your weakness, your excuse. Go.
+R0306 [rapid_fire adult spicy] Three in a row, {player_name}: your wink, your pickup line, your smooth exit.
+R0307 [rapid_fire adult funny] Job swap speed round: what would the person next to you be terrible at?
+R0308 [rapid_fire adult romantic] Quick vote: who here falls in love fastest during an emergency?
+R0309 [rapid_fire adult competitive] Buzzer round: say a game show the person on your right would win.
+R0310 [rapid_fire adult spicy] {player_name}, fast: name your dating show villain name, catchphrase and weakness.
+R0311 [this_or_that adult funny] Is it worse to be hired for your looks or for your parents' praise? (Looks; Parents' praise)
+R0312 [this_or_that adult funny] Harder to say on stage, "I love you" or "I was wrong"? (I love you; I was wrong)
+R0313 [this_or_that adult funny] Better joint project: a tiny garden that dies or a jigsaw that never ends? (Dying garden; Endless jigsaw)
+R0314 [this_or_that adult funny] Ruder at your award night: yawning guest or early leaver? (Yawning guest; Early leaver)
+R0315 [this_or_that adult nostalgic] Which lives longer in your memory, the big trip or the quiet ordinary night? (Big trip; Ordinary night)
+R0316 [this_or_that adult romantic] Which should be law: monthly date nights or surprise compliments? (Date nights; Surprise compliments)
+R0317 [this_or_that adult funny] Harder to fake in an interview: enthusiasm or a love of spreadsheets? (Enthusiasm; Spreadsheets)
+R0318 [this_or_that adult romantic] Are couple friends or single friends better at planning your anniversary surprise? (Couple friends; Single friends)
+R0319 [this_or_that adult funny] Would it be more painful to hear your audition or your first speech again? (Audition; First speech)
+R0320 [this_or_that adult funny] Would you rather be caught practising your speech or practising your smile? (Speech; Smile)
+R0321 [this_or_that adult spicy] Is it worse to misread a wink or to miss one completely? (Misread it; Miss it)
+R0322 [this_or_that adult competitive] Is demanding a rematch a noble right or just sulking? (Noble right; Sulking)
+R0323 [this_or_that adult funny] Who makes the worse teammate, a know-it-all or a wild guesser? (Know-it-all; Wild guesser)
+R0324 [this_or_that adult funny] What is worse in an interview, over-laughing or silent nodding? (Over-laughing; Silent nodding)
+R0325 [this_or_that adult funny] Which is scarier, a panel of five or one very quiet interviewer? (Panel of five; One quiet one)
+R0326 [this_or_that adult funny] Which interview slip is worse, calling the boss "Mum" or waving goodbye twice? (Calling them Mum; Waving twice)
+R0327 [this_or_that adult spicy] Who flirts better on a quiz show, the smug winner or the graceful runner-up? (Winner; Graceful one)
+R0328 [this_or_that adult funny] Is it worse to be cut from the quiz team or voted captain by pity? (Cut; Pity captain)
+R0329 [this_or_that adult funny] Which friend is riskier at your wedding, the storyteller or the crier? (Storyteller; Crier)
+R0330 [truth_or_dare adult funny] {player_name} and {partner_name}, pitch your life as a theme park with three rides.
+R0331 [truth_or_dare adult romantic] Which scent, dish or tune now belongs permanently to one person in your mind?
+R0332 [truth_or_dare adult spicy] Say "you clean up nicely" in three very different romantic tones.
+R0333 [truth_or_dare adult romantic] {player_name}, name the dish {partner_name} would be and say why you keep ordering it.
+R0334 [truth_or_dare adult spicy] Which trait in a dinner companion makes you suddenly sit up straighter?
+R0335 [truth_or_dare adult romantic] What small thing would make a stranger's dinner date look enviable to you?
+R0336 [truth_or_dare adult spicy] Flirt outrageously with the dessert menu until someone says the word stop.
+R0337 [truth_or_dare adult spicy] {player_name}, stare into {partner_name}'s eyes while they try to order dinner seriously.
+R0338 [truth_or_dare adult romantic] Describe a kind of love using only items you would find on a dinner table.
+R0339 [truth_or_dare adult romantic] Invent a festival custom that gives shy people a chance at romance.
+R0340 [truth_or_dare adult funny] What festival would your household invent, and what is its oddest custom?
+R0341 [truth_or_dare adult romantic] {player_name}, name three festivals and what you would give {partner_name} at each.
+R0342 [truth_or_dare adult funny] {player_name} and {partner_name}, plot a board game based on your arguments.
+R0343 [truth_or_dare adult funny] {player_name} and {partner_name}, design a flag for your sofa kingdom.
+R0344 [truth_or_dare adult chaotic] Each couple: invent a recipe using only words about your romance.
+R0345 [truth_or_dare adult romantic] {player_name}, design a surprise evening for {partner_name} with zero money.
+R0346 [truth_or_dare adult romantic] {player_name}, name the song a warm optional hug from {partner_name} sounds like.
+R0347 [truth_or_dare adult romantic] Make up the chorus of a love song about waiting for dessert together.
+R0348 [truth_or_dare adult spicy] Which would win you faster, great cooking, great dancing or great stories, and why?
+R0349 [truth_or_dare adult romantic] Which love song embarrasses you because you understand it far too well?
+R0350 [truth_or_dare adult romantic] Deliver a heartfelt thank you to whoever invented slow songs.
+R0351 [truth_or_dare adult spicy] Demonstrate how you would accept a dance from royalty without seeming eager.
+R0352 [truth_or_dare adult spicy] What would someone need to do on a dance floor to get your full attention?
+R0353 [truth_or_dare adult romantic] Sing one line you would dedicate to the best company you have ever had.
+R0354 [truth_or_dare adult romantic] Each couple: create a three-move dance that means "welcome home", optional.
+R0355 [truth_or_dare adult spicy] Name your flirting style like a dance and demonstrate its opening step.
+R0356 [truth_or_dare adult romantic] {player_name}, sing one made-up line praising how {partner_name} dresses.
+R0357 [truth_or_dare adult romantic] What would you paint, sing or write if it had to flatter one person?
+R0358 [truth_or_dare adult nostalgic] What night with friends and your partner deserves its own anniversary?
+R0359 [truth_or_dare adult romantic] Which festival night had a moment with someone that you still replay?
+R0360 [truth_or_dare adult romantic] Which song would you want playing by chance when you meet someone?
+R0361 [truth_or_dare adult chaotic] Couples trade tales: retell another pair's first meeting with feeling.
+R0362 [truth_or_dare adult romantic] Play a nervous admirer trying to compliment a painting and its owner.
+R0363 [truth_or_dare adult romantic] {player_name}, take us back to a kiss that happened at the perfect moment.
+R0364 [truth_or_dare adult spicy] {player_name}, after a dramatic pause, offer {partner_name} an optional forehead or cheek kiss.
+R0365 [truth_or_dare adult spicy] Which dress, shirt or colour has never once failed to get you a compliment?
+R0366 [truth_or_dare adult romantic] Which compliment from your early days together has lasted the longest?
+R0367 [truth_or_dare adult spicy] {player_name}, give {partner_name} a slow twirl and an optional compliment at the end.
+R0368 [truth_or_dare adult spicy] What happens to your manners when the person you like feeds you a compliment?
+R0369 [truth_or_dare adult spicy] {player_name}, give {partner_name} an optional kiss on the hand like an old-world guest.
+R0370 [truth_or_dare adult spicy] Which actor or singer could talk you into absolutely any weekend plan?
+R0371 [truth_or_dare adult funny] Which couple rule among your friends do you think is completely absurd?
+R0372 [truth_or_dare adult romantic] Give a tender acceptance speech for winning the title of best date.
+R0373 [truth_or_dare adult romantic] What would you want written inside a book given to you by an admirer?
+R0374 [truth_or_dare adult spicy] What would your most dangerous admirer need to know about your taste?
+R0375 [truth_or_dare adult spicy] Order water as if every word is meant for a secret admirer.
+R0376 [truth_or_dare adult funny] {player_name} and {partner_name}, write an advert jingle for your household.
+R0377 [truth_or_dare adult romantic] Which fictional couple would you trust for honest relationship advice, and why?
+R0378 [truth_or_dare adult wholesome] {player_name} and {partner_name}, agree on a new weekly tradition before the count ends.
+R0379 [truth_or_dare adult romantic] {player_name}, offer {partner_name} an optional arm and escort them grandly to their seat.
+R0380 [truth_or_dare adult spicy] {player_name}, copy the way {partner_name} looks at you when they want attention.
+R0381 [truth_or_dare adult spicy] What makes someone's way of telling a story strangely attractive?
+R0382 [truth_or_dare adult spicy] What is the most obvious way your face gives away that you fancy someone?
+R0383 [truth_or_dare adult spicy] Who was the last fictional person you would have happily run away with?
+R0384 [truth_or_dare adult spicy] Lean back like a mysterious guest and deliver your most intriguing sentence.
+R0385 [truth_or_dare adult spicy] {player_name}, fix {partner_name}'s sleeve or necklace and linger for one optional beat.
+R0386 [truth_or_dare adult funny] {player_name}, imitate how {partner_name} behaved on the second date.
+R0387 [truth_or_dare adult romantic] Each couple: hum the tune that belongs to your favourite memory.
+R0388 [truth_or_dare adult spicy] Give your best "come sit here" using only your eyebrows.
+R0389 [truth_or_dare adult spicy] Table scores {player_name}'s best pick-up line to {partner_name} out of ten.
+R0390 [truth_or_dare adult wholesome] Which rainy day together turned out better than any sunny plan?
+R0391 [truth_or_dare adult spicy] Stand and take the slow bow of someone who knows they look wonderful.
+R0392 [truth_or_dare adult deep] If you built one thing together that outlasts you, what would it be?
+R0393 [truth_or_dare adult funny] What business would you two open, and what would end it first?
+R0394 [truth_or_dare adult romantic] {player_name}, what did {partner_name} say during a late talk that you still carry?
+R0395 [truth_or_dare adult wholesome] What did you two celebrate that nobody else would have counted?
+R0396 [truth_or_dare adult chaotic] {player_name} and {partner_name}, choreograph a five-second celebration for good news.
+R0397 [truth_or_dare adult romantic] What kind of surprise at a celebration would make your heart completely soft?
+R0398 [truth_or_dare adult deep] {player_name}, which celebration with {partner_name} meant more than you expected?
+R0399 [truth_or_dare adult romantic] {player_name}, which celebration with {partner_name} would you happily live through again?
+R0400 [truth_or_dare adult romantic] If you two painted a mural of your life, what goes in the centre?
+R0401 [truth_or_dare adult romantic] Recite a poem of two lines to the chair of an imagined missing date.
+R0402 [truth_or_dare adult romantic] Which character made you raise your standards, and was that wise?
+R0403 [truth_or_dare adult chaotic] Friends choose a silly obstacle; {player_name} must still charm {partner_name}.
+R0404 [truth_or_dare adult spicy] What is your worst habit when trying to seem charming over a meal?
+R0405 [truth_or_dare adult spicy] What is the cheekiest reason you have for choosing where to sit?
+R0406 [truth_or_dare adult deep] {player_name}, how do you keep friends close without {partner_name} feeling second?
+R0407 [truth_or_dare adult spicy] {player_name}, hum something slow and pull {partner_name} close for one optional turn.
+R0408 [truth_or_dare adult spicy] Deliver the line that would open your own romantic comedy, eyes and all.
+R0409 [truth_or_dare adult wholesome] Each couple: compose a two-line family motto others could cross-stitch.
+R0410 [truth_or_dare adult nostalgic] {player_name}, what did your first gift to {partner_name} cost you in nerves?
+R0411 [truth_or_dare adult spicy] What is one thing that makes a goodbye at the door feel dangerous?
+R0412 [truth_or_dare adult romantic] Which part of getting ready for a date do you enjoy most?
+R0413 [truth_or_dare adult spicy] Sell a date with yourself as though it were a limited theatre season.
+R0414 [truth_or_dare adult spicy] {player_name}, pick a part of {partner_name}'s outfit and praise it like a designer in love.
+R0415 [truth_or_dare adult spicy] Which fashion detail on someone do you pretend not to be looking at?
+R0416 [truth_or_dare adult spicy] What do you do differently when someone you like is also a guest?
+R0417 [truth_or_dare adult romantic] {player_name}, retell your first outing with {partner_name} as a glamorous period drama.
+R0418 [truth_or_dare adult spicy] {player_name}, straighten {partner_name}'s sleeve, optional, as if in a period drama.
+R0419 [truth_or_dare adult romantic] What did you once dress up for, hoping one person would notice?
+R0420 [truth_or_dare adult nostalgic] {player_name}, which early goodbye did you wish you could undo and extend?
+R0421 [truth_or_dare adult spicy] {player_name}, say one line that would make {partner_name} want to leave early.
+R0422 [truth_or_dare adult funny] What was the most ridiculous thing you did together before anyone else woke?
+R0423 [truth_or_dare adult romantic] Hum a slow tune and sway as if the room has emptied.
+R0424 [truth_or_dare adult spicy] What would a truthful trailer for your most flirtatious evening include?
+R0425 [truth_or_dare adult romantic] What would a slow evening without a single screen look like with someone special?
+R0426 [truth_or_dare adult spicy] Read the weather for tonight as if predicting a very romantic evening.
+R0427 [truth_or_dare adult romantic] When did someone's recommendation feel like they were quietly telling you something?
+R0428 [truth_or_dare adult spicy] What flirting move from old films do you wish was still normal?
+R0429 [truth_or_dare adult romantic] {player_name}, hand {partner_name} an imaginary ticket and say where it takes you both.
+R0430 [truth_or_dare adult savage] {player_name}, which friend did {partner_name} have to work hardest to impress?
+R0431 [truth_or_dare adult funny] {player_name}, what did {partner_name} get hilariously wrong about you at first?
+R0432 [truth_or_dare adult nostalgic] {player_name}, what did your home smell like the first time {partner_name} visited?
+R0433 [truth_or_dare adult romantic] Recite your shortest honest vow to someone who shares their last sweet.
+R0434 [truth_or_dare adult romantic] Write an imaginary invitation that nobody you liked could possibly refuse.
+R0435 [truth_or_dare adult romantic] Read the nearest label as though it were the last letter from a lost love.
+R0436 [truth_or_dare adult wholesome] Which skill would you two love to learn side by side this year?
+R0437 [truth_or_dare normal wholesome] Make up a two-line poem about the person opposite you.
+R0438 [truth_or_dare adult romantic] What is the loveliest thing you have seen another couple here do?
+R0439 [truth_or_dare adult nostalgic] {player_name}, what was the first meal you and {partner_name} ever shared?
+R0440 [truth_or_dare adult romantic] Each couple: build a story of your retirement, alternating one sentence at a time.
+R0441 [truth_or_dare adult romantic] {player_name} and {partner_name}, design your dream reading corner, adding one item each.
+R0442 [truth_or_dare adult funny] {player_name} and {partner_name}, invent a signature bedtime drink and name it with ceremony.
+R0443 [truth_or_dare adult romantic] {player_name}, invent a constellation story starring you and {partner_name}.
+R0444 [truth_or_dare adult funny] {player_name}, pitch a sitcom starring every couple present, one line each.
+R0445 [truth_or_dare adult spicy] What compliment makes you lose the ability to act relaxed?
+R0446 [truth_or_dare adult romantic] Act out receiving a love letter at a banquet and trying to stay composed.
+R0447 [truth_or_dare adult spicy] Act out your technique for catching someone's eye at a dull function.
+R0448 [truth_or_dare adult romantic] Act out being swept off your feet by a perfectly wrapped present.
+R0449 [truth_or_dare adult spicy] Act out reading a very tempting invitation while pretending to be unbothered.
+R0450 [truth_or_dare adult spicy] Perform your best "I did not notice you looking" hair or collar adjustment.
+R0451 [truth_or_dare teen awkward] Introduce your own imaginary fan club president and speak in their voice.
+R0452 [truth_or_dare adult spicy] Demonstrate the most dramatic way to remove your glasses and be noticed.
+R0453 [truth_or_dare adult romantic] Narrate the opening page of a romance set at tonight's gathering.
+R0454 [truth_or_dare adult nostalgic] {player_name}, reenact your very first words to {partner_name} with the original nerves.
+R0455 [truth_or_dare adult spicy] Whisper the title of an imaginary romance novel about your own love life.
+R0456 [truth_or_dare adult romantic] {player_name} and {partner_name}, recall your first trip, alternating details until one falters.
+R0457 [truth_or_dare adult romantic] {player_name}, describe the exact evening you would plan to impress {partner_name} again.
+R0458 [truth_or_dare adult romantic] {player_name}, describe the first time {partner_name} held you when you needed it.
+R0459 [truth_or_dare adult romantic] What would you secretly want someone to remember about your first evening together?
+R0460 [truth_or_dare adult spicy] What kind of smile across a party can undo your plan to leave?
+R0461 [truth_or_dare adult romantic] {player_name}, finish this aloud for {partner_name}: the best part of any party is when.
+R0462 [truth_or_dare adult romantic] {player_name}, when did {partner_name} surprise you by being better company than any party?
+R0463 [truth_or_dare adult spicy] Which film kiss do you judge all other film kisses against?
+R0464 [truth_or_dare adult spicy] Show how you would look up from a menu if someone attractive arrived.
+R0465 [truth_or_dare teen chaotic] Explain the plot of a film badly until someone shouts the title.
+R0466 [truth_or_dare adult romantic] {player_name}, which ordinary thing {partner_name} does would look beautiful in a film?
+R0467 [truth_or_dare adult romantic] Which film confession would completely work on you, despite how cheesy it is?
+R0468 [truth_or_dare adult spicy] Show the glance, pause and smile you would use at a crowded exhibition.
+R0469 [truth_or_dare adult spicy] Show the face you make when pretending your crush's joke is hilarious.
+R0470 [truth_or_dare adult spicy] Show your reaction when your favourite screen crush walks into this room.
+R0471 [truth_or_dare adult romantic] Perform the moment a film hero realises they have been in love all along.
+R0472 [truth_or_dare adult romantic] {player_name}, choose a film couple for you two and recreate their best pose, optional.
+R0473 [truth_or_dare adult romantic] Who would you like to recreate a film scene with, even if only as fiction?
+R0474 [truth_or_dare adult romantic] Describe your ideal first meeting as if pitching it to a film producer.
+R0475 [truth_or_dare adult wholesome] Couples form two teams and write a group anthem about staying friends.
+R0476 [truth_or_dare adult funny] {player_name}, narrate {partner_name} and a friend debating dishes like a boxing match.
+R0477 [truth_or_dare adult romantic] Make a proposal of friendship so dramatic it sounds like a wedding.
+R0478 [two_truths_and_a_lie adult funny] Curate three exhibits from your love life, but one is a lie.
+R0479 [two_truths_and_a_lie adult awkward] Retell two times you thought someone was flirting, and add one lie.
+R0480 [two_truths_and_a_lie adult funny] {partner_name} must spot the lie among three things you love about them.
+R0481 [two_truths_and_a_lie adult awkward] About being asked out, share two truths and slide in a lie.
+R0482 [two_truths_and_a_lie adult funny] Sell yourself as a date with two true attractions and one lie.
+R0483 [two_truths_and_a_lie adult deep] Offer two beliefs about love you truly hold and one lie, then defend all three.
+R0484 [two_truths_and_a_lie adult funny] About your best kiss story, give two details that are true and one lie.
+R0485 [two_truths_and_a_lie adult nostalgic] Name two celebrity crushes from your past and one lie.
+R0486 [two_truths_and_a_lie adult funny] What has charmed you instantly? Two truths and a lie.
+R0487 [two_truths_and_a_lie adult funny] Give two real moments when you charmed someone and one lie.
+R0488 [two_truths_and_a_lie adult mysterious] Lay out two romantic coincidences and one lie from your own life.
+R0489 [two_truths_and_a_lie adult chaotic] Name two romantic plans that collapsed spectacularly and one lie.
+R0490 [two_truths_and_a_lie adult awkward] Two compliments you rehearsed for someone, plus a lie.
+R0491 [two_truths_and_a_lie adult funny] Give two truths and one lie about crushes you have had.
+R0492 [two_truths_and_a_lie adult funny] Describe two real date disasters and one lie, news-report style.
+R0493 [two_truths_and_a_lie adult funny] What did you do to impress a date? Two truths, one lie.
+R0494 [two_truths_and_a_lie adult funny] Flirting fact round: two truths and one lie from {player_name}.
+R0495 [two_truths_and_a_lie adult funny] {player_name}, about your type: two honest facts and one lie, please.
+R0496 [two_truths_and_a_lie adult funny] Share two honest turn-ons of personality and one lie.
+R0497 [two_truths_and_a_lie adult funny] {partner_name} judges: tell two true memories of us and one lie, {player_name}.
+R0498 [two_truths_and_a_lie adult mysterious] Testify about your love life: two truths and one lie.
+R0499 [two_truths_and_a_lie adult deep] State two things love has taught you and one lie.
+R0500 [two_truths_and_a_lie adult funny] Three sweet things someone did for you, with one lie mixed in.
+R0501 [two_truths_and_a_lie adult nostalgic] Three ways you once tried to get noticed, one a lie. Who spots it?
+R0502 [two_truths_and_a_lie adult mysterious] Reveal two secret soft spots you have in romance, and one lie.
+R0503 [two_truths_and_a_lie adult mysterious] Which of your three romantic secrets is the lie? Tell all three.
+R0504 [two_truths_and_a_lie adult icebreaker] What would your school report say? Two real comments, one lie.
+R0505 [would_you_rather adult spicy] Would you rather see {player_name} irresistible on stage or adorable in private? (Irresistible; Adorable)
+R0506 [would_you_rather adult deep] Would you rather your museum be visited by your future grandchildren or your teenage self? (Grandchildren; Teenage me)
+R0507 [would_you_rather adult romantic] Would you rather learn ballroom dancing together or cooking from a fussy chef? (Ballroom; Fussy chef)
+R0508 [would_you_rather adult chaotic] Would you rather invent the group's alarm signal or be the one forced to perform it? (Invent it; Perform it)
+R0509 [would_you_rather adult romantic] Would you rather rewatch your first meeting or your first kiss from the outside? (First meeting; First kiss)
+R0510 [would_you_rather adult funny] Would you rather challenge your smartest friend or your luckiest one? (Smartest; Luckiest)
+R0511 [would_you_rather adult spicy] Would you rather get a full-house ovation or one slow clap from someone you fancy? (Full house; One slow clap)
+R0512 [would_you_rather adult funny] Would you rather be the contestant who risks everything or the one who counts every point? (Risk it all; Count points)
+R0513 [would_you_rather adult romantic] Would you rather your crush be your quiz partner or your rival for the final prize? (Partner; Rival)
+R0514 [would_you_rather adult funny] Would you rather win the quiz with luck or lose it knowing every answer too late? (Lucky win; Late genius)
+R0515 [would_you_rather adult funny] Would you rather be runner-up five times or a surprise winner once? (Five times second; One win)
+R0516 [would_you_rather adult chaotic] Would you rather co-write a mystery novel or co-direct a puppet show? (Mystery novel; Puppet show)
+R0517 [would_you_rather adult funny] Would you rather judge your friends' talent show or perform last in it? (Judge; Perform last)
+R0518 [wrong_answers_only adult chaotic] Wrong answers only: essential luggage for a week in a blanket fort.
+R0519 [wrong_answers_only adult chaotic] Wrong answers only: Captain {player_name} addresses the sinking paddle boat.
+R0520 [wrong_answers_only adult spicy] Wrong answers only: the trick to surviving a candlelit dinner.
+R0521 [wrong_answers_only adult reckless] Wrong answers only: your recovery after tripping on stage.
+R0522 [wrong_answers_only adult spicy] Wrong answers only: great small talk for a stuck lift with your crush.
+R0523 [wrong_answers_only adult chaotic] Wrong answers only: step one of building a kitchen raft.
+R0524 [wrong_answers_only adult awkward] Wrong answers only: your reply when asked about salary wishes.
+R0525 [wrong_answers_only adult spicy] Wrong answers only: the painted couple in the museum are arguing over what?
+R0526 [wrong_answers_only adult spicy] Wrong answers only: the headline exhibit at the Museum of First Dates.
+R0527 [wrong_answers_only adult funny] Wrong answers only: the object held by {player_name}'s statue.
+R0528 [wrong_answers_only adult spicy] Wrong answers only: the trick to a romantic museum tour.
+R0529 [wrong_answers_only adult savage] Wrong answers only: why did {player_name}'s audition song fail?
+R0530 [wrong_answers_only adult spicy] Wrong answers only: how secret admirers run their weekly meetings.
+R0531 [wrong_answers_only adult awkward] Wrong answers only: accepting an award meant for someone else, with dignity.
+R0532 [wrong_answers_only adult spicy] Wrong answers only: what our new love anthem is mostly about.
+R0533 [wrong_answers_only adult savage] Wrong answers only: the special skill topping {player_name}'s job application.
+R0534 [wrong_answers_only adult chaotic] Wrong answers only: the first big argument on the lifeboat committee.
+R0535 [wrong_answers_only adult reckless] Wrong answers only: greeting a whole studio audience like a professional.
+R0536 [wrong_answers_only adult reckless] Wrong answers only: getting the interviewer to beg for your autograph.
+R0537 [wrong_answers_only adult awkward] Wrong answers only: two people stand up for your award, so you do what?
+R0538 [wrong_answers_only adult spicy] Wrong answers only: the penalty for flirting badly on a Tuesday.
+R0539 [wrong_answers_only adult reckless] Wrong answers only: the campaign promise that got a marching band involved.
+R0540 [wrong_answers_only adult funny] Wrong answers only: the daily routine of a government run from beanbags.
+R0541 [wrong_answers_only adult funny] Wrong answers only: under the bed of the Queen of Tidiness is what?
+R0542 [wrong_answers_only adult spicy] Wrong answers only: who is behind the curtain on our blind date special?
+R0543 [wrong_answers_only adult funny] Wrong answers only: how the judge passes the time when bored.
+R0544 [wrong_answers_only adult awkward] Wrong answers only: your five-year gap spent "finding chairs", justified.
+R0545 [wrong_answers_only adult awkward] Wrong answers only: confessing to a date that you lost their name.
+R0546 [wrong_answers_only adult spicy] Wrong answers only: the newest law about first dates.
+R0547 [wrong_answers_only adult spicy] Wrong answers only: the {player_name} line that made a dating panel swoon.
+R0548 [wrong_answers_only adult spicy] Wrong answers only: a signature {player_name} move for landing a second date.
+R0549 [wrong_answers_only adult spicy] Wrong answers only: the job description of a professional heartbreaker.
+R0550 [wrong_answers_only adult funny] Wrong answers only: the Minister of Mondays spends all week doing what?
+R0551 [wrong_answers_only adult spicy] Wrong answers only: a romantic use for emergency glitter.
+R0552 [wrong_answers_only adult awkward] Wrong answers only: the most graceful exit from a job interview.
+R0553 [wrong_answers_only adult reckless] Wrong answers only: winning votes using only your eyebrows, explained.
+R0554 [wrong_answers_only adult reckless] Wrong answers only: a flirty sentence about the weather.
+R0555 [wrong_answers_only adult spicy] Wrong answers only: the rule that saved romance forever.
+R0556 [wrong_answers_only adult funny] Wrong answers only: a lifetime supply of spoons, put to good use.
+R0557 [wrong_answers_only adult spicy] Wrong answers only: the reason a goose is our new matchmaker.
+R0558 [wrong_answers_only adult chaotic] Wrong answers only: your plan for warmth when the heating quits.
+R0559 [wrong_answers_only adult awkward] Wrong answers only: winning over the in-laws panel in one move.
+R0560 [wrong_answers_only adult chaotic] Wrong answers only: your first move when the lights go out.
+R0561 [wrong_answers_only adult spicy] Wrong answers only: the three secrets of a truly smouldering look.
+R0562 [wrong_answers_only adult awkward] Wrong answers only: rescuing a speech that has lost everyone.
+R0563 [wrong_answers_only adult chaotic] Wrong answers only: the parrot's testimony at the missing sock trial.
+R0564 [wrong_answers_only adult funny] Wrong answers only: the opening of a speech you never prepared.
+R0565 [wrong_answers_only adult funny] Wrong answers only: the surest sign of a perfect pen pal.
+R0566 [wrong_answers_only adult spicy] Wrong answers only: what did the winner of Best Kiss say?
+R0567 [wrong_answers_only adult spicy] Wrong answers only: which law protects the last goodnight kiss?
+R0568 [wrong_answers_only adult spicy] Wrong answers only: how does {player_name} describe their own smile in a bio?
+R0569 [wrong_answers_only adult awkward] Wrong answers only: a brilliant reply to "tell us your weakness".
+R0570 [wrong_answers_only adult awkward] Wrong answers only: a fitting party for second place.
+R0571 [wrong_answers_only adult spicy] Wrong answers only: rules of the dating show "Who Ate My Heart?"
