@@ -1,0 +1,1100 @@
+R0001 [finish_the_sentence adult nostalgic] The childhood fight my sibling and I still mention is ___
+R0002 [finish_the_sentence adult funny] The dish my partner and I should never attempt again is ___
+R0003 [finish_the_sentence adult awkward] The biggest difference between our families at dinner is ___
+R0004 [finish_the_sentence adult nostalgic] My grandparents' house will always smell to me like ___
+R0005 [finish_the_sentence adult awkward] When a relative asks about marriage, I secretly want to say ___
+R0006 [finish_the_sentence adult wholesome] The habit I am glad I picked up from my parents is ___
+R0007 [finish_the_sentence adult wholesome] Our first festival season together is memorable because ___
+R0008 [finish_the_sentence adult nostalgic] The toy or game I was never allowed to have was ___
+R0009 [finish_the_sentence adult romantic] I pretend not to care, but I wait for my goodbye kiss when ___
+R0010 [finish_the_sentence adult funny] The first time my partner saw my real bedroom, they ___
+R0011 [finish_the_sentence adult deep] The thing we had to discuss before living together was ___
+R0012 [finish_the_sentence adult nostalgic] Before we lived together, the hardest part of saying goodbye was ___
+R0013 [finish_the_sentence adult funny] I am not a bad cook, I just ___
+R0014 [finish_the_sentence adult funny] My cooking style is best described as ___
+R0015 [finish_the_sentence adult chaotic] Each couple, finish together: our kitchen is a danger zone when ___
+R0016 [finish_the_sentence adult chaotic] If my kitchen could talk, it would report that I ___
+R0017 [finish_the_sentence adult awkward] Finish separately, then compare: the thing we always disagree about in shops is ___
+R0018 [finish_the_sentence adult funny] The thing I buy and never use is ___
+R0019 [finish_the_sentence adult nostalgic] Before I earned money, the greatest luxury was ___
+R0020 [finish_the_sentence adult funny] If laziness paid a salary, I would earn it by ___
+R0021 [finish_the_sentence adult deep] Money taught me the hard way that ___
+R0022 [finish_the_sentence adult chaotic] My most ridiculous plan to save money involved ___
+R0023 [finish_the_sentence adult nostalgic] My first salary went mostly on ___
+R0024 [finish_the_sentence adult savage] If this friend group had a complaint box, I would write about ___
+R0025 [finish_the_sentence adult nostalgic] The song my house played on repeat when I was young was ___
+R0026 [finish_the_sentence adult funny] Each couple agrees an ending: the neighbours probably think we ___
+R0027 [finish_the_sentence adult funny] The lie I tell my alarm every morning is ___
+R0028 [finish_the_sentence adult romantic] The night we talked until morning started because ___
+R0029 [finish_the_sentence adult romantic] A quiet night with my partner is perfect only if ___
+R0030 [finish_the_sentence adult funny] The one meeting I would fake a cold to skip is ___
+R0031 [finish_the_sentence adult awkward] My boss once caught me ___
+R0032 [finish_the_sentence adult chaotic] If I ran the office for one day, the first chaos would be ___
+R0033 [finish_the_sentence adult awkward] Meeting my date's friends, the thing I overdid was ___
+R0034 [finish_the_sentence adult chaotic] Every time my partner meets my old friends, we end up hearing about ___
+R0035 [finish_the_sentence adult savage] {player_name} would be a perfect boss if it were not for ___
+R0036 [finish_the_sentence adult deep] The compliment I needed years ago is ___
+R0037 [finish_the_sentence adult romantic] A hug from my partner feels different when ___
+R0038 [finish_the_sentence adult romantic] {player_name}, finish this to {partner_name}: thank you for never ___
+R0039 [finish_the_sentence adult romantic] The sweetest thing I have done without admitting it was ___
+R0040 [finish_the_sentence adult romantic] The first time I felt butterflies as an adult was because ___
+R0041 [finish_the_sentence adult funny] The most adult I have ever felt was when I ___
+R0042 [finish_the_sentence adult wholesome] The advice I would hand down to the youngest person here is ___
+R0043 [finish_the_sentence adult savage] Honestly, {target_name} gives advice like someone who ___
+R0044 [finish_the_sentence adult nostalgic] The place we could never afford back then but dreamed about was ___
+R0045 [finish_the_sentence adult deep] I am most afraid my friends would stop liking me if I ___
+R0046 [finish_the_sentence adult nostalgic] As a child I was sure that by this age I would ___
+R0047 [finish_the_sentence adult wholesome] Each couple, agree on this: the couple to our right would survive anything because ___
+R0048 [finish_the_sentence adult romantic] I would forgive almost anything from someone who ___
+R0049 [finish_the_sentence adult funny] Our couple deserves to win tonight because we have already survived ___
+R0050 [finish_the_sentence adult romantic] The best kisses from my partner always happen right after ___
+R0051 [finish_the_sentence adult funny] Each couple completes: when we host, one of us always ___ while the other ___
+R0052 [finish_the_sentence adult funny] My friends say my partner and I are the couple who always ___
+R0053 [finish_the_sentence adult nostalgic] Summer holidays always meant ___
+R0054 [finish_the_sentence adult deep] The ambition I rarely say out loud is ___
+R0055 [finish_the_sentence adult funny] My partner and I can turn anything into an argument, especially ___
+R0056 [finish_the_sentence adult awkward] The most shameless way I have asked for attention was ___
+R0057 [finish_the_sentence adult romantic] The thing I want from my partner but rarely ask for is ___
+R0058 [finish_the_sentence adult chaotic] The boldest promise I made my partner while half asleep was ___
+R0059 [finish_the_sentence adult savage] {sibling_name} got away with everything by ___
+R0060 [finish_the_sentence adult chaotic] When guests are ten minutes away, I panic and ___
+R0061 [finish_the_sentence adult romantic] The best way to get out of my bad books is ___
+R0062 [finish_the_sentence adult funny] My bank balance looks at me and says ___
+R0063 [finish_the_sentence adult deep] Saying no became possible for me after ___
+R0064 [finish_the_sentence adult deep] I feel behind in life whenever I see ___
+R0065 [finish_the_sentence adult savage] My partner believes they are a great listener, yet ___
+R0066 [finish_the_sentence adult romantic] Each partner finishes separately, then compare: our best day was ___
+R0067 [finish_the_sentence adult wholesome] Our best compromise ever was ___
+R0068 [finish_the_sentence adult romantic] The best date I can imagine ends with ___
+R0069 [finish_the_sentence adult wholesome] The best thing my family ever did without noticing was ___
+R0070 [finish_the_sentence adult wholesome] My partner fits in with my friends best when they ___
+R0071 [finish_the_sentence adult romantic] The fastest way for my partner to make me blush is to ___
+R0072 [finish_the_sentence adult wholesome] I brag about my partner to other people when they ___
+R0073 [finish_the_sentence adult romantic] If I were braver in love, I would ___
+R0074 [finish_the_sentence adult wholesome] The person who made me braver did it by ___
+R0075 [finish_the_sentence adult chaotic] The closest I came to flooding, breaking or losing everything was ___
+R0076 [finish_the_sentence adult funny] If my partner and I opened a tiny business, it would sell ___
+R0077 [finish_the_sentence adult chaotic] Each couple completes: the holiday we will never discuss calmly involved ___
+R0078 [finish_the_sentence adult funny] I have rehearsed an entire speech just in case ___
+R0079 [finish_the_sentence adult awkward] The most couple-like thing I have caught myself saying to friends is ___
+R0080 [finish_the_sentence adult awkward] I was caught talking to myself about ___
+R0081 [finish_the_sentence adult awkward] I nearly ruined a celebration by ___
+R0082 [finish_the_sentence adult deep] The year that changed me most taught me ___
+R0083 [finish_the_sentence adult funny] Each couple completes: our future children will complain that we ___
+R0084 [finish_the_sentence adult romantic] I would move to a new city tomorrow with my partner if ___
+R0085 [finish_the_sentence adult romantic] Nothing says commitment to me like sharing ___
+R0086 [finish_the_sentence adult funny] The strangest thing I am competitive about is ___
+R0087 [finish_the_sentence adult savage] If this group reviewed my relationship, the one-star complaint would be ___
+R0088 [finish_the_sentence adult romantic] Each couple completes together: we will know we made it when ___
+R0089 [finish_the_sentence adult chaotic] The family function went completely off script when ___
+R0090 [finish_the_sentence adult romantic] The laziest thing that still counts as a date for us is ___
+R0091 [finish_the_sentence adult romantic] The thing couples do that I pretend to hate is ___
+R0092 [finish_the_sentence adult wholesome] Where I am weak, my partner quietly covers by ___
+R0093 [finish_the_sentence adult chaotic] The craft most likely to end in a quarrel for us is ___
+R0094 [finish_the_sentence adult savage] The couple most likely to crumble under pressure is ___ because ___
+R0095 [finish_the_sentence adult romantic] My dating history can be summed up as ___
+R0096 [finish_the_sentence adult romantic] On a first date, I decide everything the moment they ___
+R0097 [finish_the_sentence adult romantic] One sentence from my partner that can fix a whole day is ___
+R0098 [finish_the_sentence adult wholesome] A friend won my loyalty forever the day they ___
+R0099 [finish_the_sentence adult romantic] I knew I was in trouble the day my partner ___
+R0100 [finish_the_sentence adult awkward] The moment my partner's family decided I was odd was when I ___
+R0101 [finish_the_sentence adult nostalgic] The fashion phase I defended with my whole heart was ___
+R0102 [finish_the_sentence adult funny] My flatmate or family deserves a medal for ___
+R0103 [finish_the_sentence adult savage] The nickname this table deserves for being late is ___
+R0104 [finish_the_sentence adult wholesome] Someone at this table deserves thanks for ___
+R0105 [finish_the_sentence adult deep] I learned my partner handles stress differently when they ___
+R0106 [finish_the_sentence adult chaotic] If we swapped jobs at home for a week, the first disaster would be ___
+R0107 [finish_the_sentence adult deep] What I want us to still be doing at eighty is ___
+R0108 [finish_the_sentence adult deep] The thing I most hope my partner never doubts is that ___
+R0109 [finish_the_sentence adult romantic] Love got easier for me once I stopped ___
+R0110 [finish_the_sentence adult funny] The one thing my partner does efficiently that I find horrifying is ___
+R0111 [finish_the_sentence adult deep] Before my partner, I never thought I would feel safe enough to ___
+R0112 [finish_the_sentence adult wholesome] My perfect rainy evening includes ___
+R0113 [finish_the_sentence adult funny] The excuse I have retired because it stopped working is ___
+R0114 [finish_the_sentence adult deep] The thing I want my family to stop expecting from me is ___
+R0115 [finish_the_sentence adult romantic] I fall a little for anyone who can ___
+R0116 [finish_the_sentence adult wholesome] My partner makes strangers to our family feel welcome by ___
+R0117 [finish_the_sentence adult deep] The moment I saw my partner as family was ___
+R0118 [finish_the_sentence adult savage] My family would rank me last at ___
+R0119 [finish_the_sentence adult nostalgic] The first time my partner visited my family, I was terrified that ___
+R0120 [finish_the_sentence adult romantic] The fastest way to my heart is someone who ___
+R0121 [finish_the_sentence adult romantic] {player_name}, finish this: home feels like home when {partner_name} ___
+R0122 [finish_the_sentence adult deep] The loneliest I have felt in a full room was when ___
+R0123 [finish_the_sentence adult romantic] What I find hardest to say to someone I like is ___
+R0124 [finish_the_sentence adult romantic] The moment I find hardest to resist is when someone ___
+R0125 [finish_the_sentence adult romantic] I find my partner impossible to resist when they ___
+R0126 [finish_the_sentence adult deep] I have been pretending to be fine about ___
+R0127 [finish_the_sentence adult romantic] Each partner finishes secretly, then reveals: you look happiest when ___
+R0128 [finish_the_sentence adult deep] I still have not forgiven myself for ___
+R0129 [finish_the_sentence adult romantic] The moment I wanted to freeze time with my partner was when ___
+R0130 [finish_the_sentence adult nostalgic] When I first introduced my partner to friends, I was praying they would not ___
+R0131 [finish_the_sentence adult savage] I love my friends, but I will never again trust them with ___
+R0132 [finish_the_sentence adult deep] What friends rarely see about my partner and me is ___
+R0133 [finish_the_sentence adult romantic] If our future home had one room just for us, it would ___
+R0134 [finish_the_sentence adult romantic] My partner and I want the same future, down to the ___
+R0135 [finish_the_sentence adult awkward] The worst moment to get the giggles was when I ___
+R0136 [finish_the_sentence adult awkward] I hugged someone goodbye and then ___
+R0137 [finish_the_sentence adult deep] Growing up, I learned to keep quiet about ___
+R0138 [finish_the_sentence adult funny] My worst habit on holiday is ___
+R0139 [finish_the_sentence adult funny] If my partner handled all our planning, every holiday would ___
+R0140 [finish_the_sentence adult deep] I would be happier at work if I ___
+R0141 [finish_the_sentence adult deep] The hardest thing my partner helped me get through was ___
+R0142 [finish_the_sentence adult wholesome] I laugh hardest in my life when I am with someone who ___
+R0143 [finish_the_sentence adult awkward] The moment I realised everyone could hear me was when I ___
+R0144 [finish_the_sentence adult savage] The phrase I am sick of hearing from this group is ___
+R0145 [finish_the_sentence adult awkward] At an interview I once heard myself say ___
+R0146 [finish_the_sentence adult nostalgic] The first holiday with my partner taught me that they ___
+R0147 [finish_the_sentence adult funny] The group would be shocked to learn that at home my partner ___
+R0148 [finish_the_sentence adult nostalgic] The meal that takes me straight home is ___
+R0149 [finish_the_sentence adult romantic] My idea of being spoiled by a partner is ___
+R0150 [finish_the_sentence adult wholesome] When I am ill, the thing I secretly want my partner to do is ___
+R0151 [finish_the_sentence adult funny] My partner interrupts our sweetest moments by ___
+R0152 [finish_the_sentence adult romantic] A small thing that makes me jealous in love is ___
+R0153 [finish_the_sentence adult awkward] The time I was most obviously jealous, I ___
+R0154 [finish_the_sentence adult chaotic] Our last group trip taught me never to ___
+R0155 [finish_the_sentence adult romantic] {player_name} knew {partner_name} was a keeper when ___
+R0156 [finish_the_sentence adult awkward] I have kept saying yes for years to ___
+R0157 [finish_the_sentence adult romantic] I like being kissed most when ___
+R0158 [finish_the_sentence adult romantic] I knew I liked someone when I started ___
+R0159 [finish_the_sentence adult wholesome] I knew these were my people when we ___
+R0160 [finish_the_sentence adult savage] I know {player_name} is lying when they ___
+R0161 [finish_the_sentence adult romantic] The moment my partner first looked after me made me think ___
+R0162 [finish_the_sentence adult romantic] I want someone to look at me the way I look at ___
+R0163 [finish_the_sentence adult nostalgic] The first friend I ever lost touch with taught me ___
+R0164 [finish_the_sentence adult awkward] The most unromantic moment that somehow made me love them more was ___
+R0165 [finish_the_sentence adult funny] When my partner says five more minutes, what they really mean is ___
+R0166 [finish_the_sentence adult romantic] I secretly melt when my partner ___
+R0167 [finish_the_sentence adult deep] The version of me nobody here has met would ___
+R0168 [finish_the_sentence adult funny] Each couple, finish as one: our group would miss us most for our ___
+R0169 [finish_the_sentence adult deep] If nobody needed anything from me for a month, I would ___
+R0170 [finish_the_sentence adult romantic] If my partner wants a yes from me, they only need to ___
+R0171 [finish_the_sentence adult wholesome] A new Sunday tradition we should try together is ___
+R0172 [finish_the_sentence adult wholesome] I am quietly proud that I can now ___
+R0173 [finish_the_sentence adult romantic] I still think about the person who once told me ___
+R0174 [finish_the_sentence adult awkward] I once pretended to understand ___
+R0175 [finish_the_sentence adult savage] The most overrated thing about {player_name} is ___
+R0176 [finish_the_sentence adult romantic] The project I secretly want to start with my partner is ___
+R0177 [finish_the_sentence adult wholesome] The sound that tells me I am safe is ___
+R0178 [finish_the_sentence adult funny] My partner thinks they are sneaky about surprises, but ___
+R0179 [finish_the_sentence adult romantic] The surprise I still think about from my partner is ___
+R0180 [finish_the_sentence adult chaotic] The only survival rule for travelling with me is ___
+R0181 [finish_the_sentence adult romantic] We are most in sync when we are ___
+R0182 [finish_the_sentence adult wholesome] Each couple tells another pair: you two taught us that ___
+R0183 [finish_the_sentence adult romantic] The most tempting thing you can say to me is ___
+R0184 [finish_the_sentence adult wholesome] The most underrated thing my partner does for us every week is ___
+R0185 [finish_the_sentence adult deep] I only act distant with my partner when secretly I ___
+R0186 [finish_the_sentence adult awkward] My worst first impression happened because I ___
+R0187 [finish_the_sentence adult romantic] I hope my friends describe us at our anniversary as ___
+R0188 [finish_the_sentence adult wholesome] I can tell my partner had a bad day when they ___
+R0189 [finish_the_sentence adult awkward] Each partner completes, then compare: the story you tell about me too often is ___
+R0190 [finish_the_sentence adult awkward] I still cringe when I remember saying ___
+R0191 [finish_the_sentence adult savage] The politest way to describe my flatmate is ___
+R0192 [finish_the_sentence adult funny] You can tell I am trying to look rich when I ___
+R0193 [finish_the_sentence adult deep] What I want most before my next birthday is ___
+R0194 [finish_the_sentence adult funny] The pet name I will never admit to liking is ___
+R0195 [finish_the_sentence adult romantic] Our relationship would be called boring if not for ___
+R0196 [finish_the_sentence adult romantic] If we turned our story into a mural, the biggest picture would be ___
+R0197 [finish_the_sentence adult nostalgic] I can still picture my partner nervously ___
+R0198 [finish_the_sentence adult nostalgic] The teacher who would be shocked by my life now is ___ because ___
+R0199 [finish_the_sentence adult nostalgic] The school rumour I still think about is ___
+R0200 [finish_the_sentence adult wholesome] The couple in my life I learned the most from showed me ___
+R0201 [finish_the_sentence adult funny] If our love story were a film, the trailer would show us ___
+R0202 [finish_the_sentence adult funny] My gym membership and I have agreed that ___
+R0203 [finish_the_sentence adult funny] My partner and I are a perfect match except when it comes to ___
+R0204 [finish_the_sentence adult chaotic] When my partner and I play on one team, you can expect ___
+R0205 [finish_the_sentence adult romantic] A wedding I plan would absolutely ban ___
+R0206 [finish_the_sentence adult funny] At weddings I can always be found ___
+R0207 [finish_the_sentence adult chaotic] If our group planned a wedding, it would end with ___
+R0208 [five_second_rule adult chaotic] Name 3 airport moments that test a friendship.
+R0209 [five_second_rule adult chaotic] Name 3 things you would grab to fake a clean house.
+R0210 [five_second_rule adult funny] Name 3 dishes that look easy and end in disaster.
+R0211 [five_second_rule adult funny] Name 3 ways a simple dinner plan falls apart.
+R0212 [five_second_rule adult reckless] Name 3 things you wish you could say at a family dinner.
+R0213 [five_second_rule adult funny] Name 3 smells that mean dinner has gone wrong.
+R0214 [five_second_rule adult competitive] Name 3 ambitions that would impress a strict aunt.
+R0215 [five_second_rule adult funny] Name 3 things your mum can find that you cannot.
+R0216 [five_second_rule adult funny] Go, name 3 sentences every parent says about your career.
+R0217 [five_second_rule adult competitive] Each couple, name 3 relatives on your partner's side without any help.
+R0218 [five_second_rule adult awkward] Name 3 things that make a lift ride unbearably long.
+R0219 [five_second_rule adult savage] Name 3 kitchen crimes someone here has committed.
+R0220 [five_second_rule adult icebreaker] Each couple, name 3 meals you could cook together without reading anything.
+R0221 [five_second_rule adult chaotic] Each couple, name 3 objects in your home nobody remembers buying.
+R0222 [five_second_rule adult funny] Name 3 things you would do if rent disappeared for a month.
+R0223 [five_second_rule adult awkward] Name 3 silences you would pay money to escape.
+R0224 [five_second_rule adult competitive] {couple_1_player_2} and {couple_2_player_1}, name 3 shops your partner could spend hours inside.
+R0225 [five_second_rule adult funny] Name 3 things people say to sound like they understand money.
+R0226 [five_second_rule adult reckless] Name 3 bold moves you have never had the courage to try socially.
+R0227 [five_second_rule adult chaotic] One couple each: name 3 things you would do differently next moving day.
+R0228 [five_second_rule adult chaotic] {player_name}, name 3 things you would do as landlord for a day.
+R0229 [five_second_rule adult funny] Name 3 promises every couple makes before moving in and never keeps.
+R0230 [five_second_rule adult competitive] Name 3 moves that would win a dance-off tonight.
+R0231 [five_second_rule adult chaotic] Name 3 things that could go wrong while cooking for your boss.
+R0232 [five_second_rule adult reckless] Name 3 things you would say to your manager on your last day.
+R0233 [five_second_rule adult funny] {player_name}, name 3 rules your dream boss must follow.
+R0234 [five_second_rule adult funny] Name 3 signs a meeting will never end.
+R0235 [five_second_rule adult awkward] Name 3 things never to say when meeting your partner's parents.
+R0236 [five_second_rule adult chaotic] Name 3 surprises that would absolutely backfire on {player_name}.
+R0237 [five_second_rule adult icebreaker] {player_name}, name 3 achievements nobody clapped for.
+R0238 [five_second_rule adult savage] {player_name}, name 3 ways {sibling_name} acts like the favourite.
+R0239 [five_second_rule adult funny] Name 3 things that make adults feel fancy for no reason.
+R0240 [five_second_rule adult funny] Name 3 reasons adults need a nap.
+R0241 [five_second_rule adult savage] Name 3 signs someone at the table is about to give unwanted advice.
+R0242 [five_second_rule adult chaotic] Couple versus couple: name 3 rooms where you have argued. {couple_1_player_1} against {couple_2_player_1}.
+R0243 [five_second_rule adult savage] Name 3 ways to tell someone here woke up five minutes ago.
+R0244 [five_second_rule adult competitive] Name 3 qualities that would make you the best flatmate alive.
+R0245 [five_second_rule adult competitive] Each couple, name 3 dates you remember, alternating, faster than the pair before.
+R0246 [five_second_rule adult awkward] Each couple, name 3 topics that always become a debate at home.
+R0247 [five_second_rule adult chaotic] Both couples take turns: name 3 animals your partner resembles when sleepy. Partners judge.
+R0248 [five_second_rule adult chaotic] {player_name}, name 3 things you would ban in your own flat.
+R0249 [five_second_rule adult funny] Name 3 things you only do when no one in the flat is home.
+R0250 [five_second_rule adult funny] Name 3 things that multiply in a shared flat.
+R0251 [five_second_rule adult funny] Name 3 sounds that mean your family is about to argue.
+R0252 [five_second_rule adult competitive] Name 3 ways you can tell a couple in this room just argued.
+R0253 [five_second_rule adult funny] {player_name}, name 3 items every flatmate argument begins with.
+R0254 [five_second_rule adult competitive] Name 3 arguments you are sure you would win today.
+R0255 [five_second_rule adult funny] Name 3 weekend plans that sound great until Saturday arrives.
+R0256 [five_second_rule adult chaotic] {player_name}, name 3 things you would hide before surprise guests arrive.
+R0257 [five_second_rule adult reckless] Name 3 things {player_name} should be brave enough to ask for.
+R0258 [five_second_rule adult reckless] Name 3 questions you are dying to ask the person opposite.
+R0259 [five_second_rule adult funny] Name 3 things that feel like a personal attack before breakfast.
+R0260 [five_second_rule adult funny] Name 3 creative ways to avoid a second invitation.
+R0261 [five_second_rule adult awkward] Name 3 things to avoid saying during a friend's proposal.
+R0262 [five_second_rule adult savage] {player_name}, name 3 ways {target_name} avoids paying first.
+R0263 [five_second_rule adult funny] {couple_1_player_1} and {couple_2_player_2}, name 3 things your partner refuses to throw away.
+R0264 [five_second_rule adult icebreaker] Name 3 words your friends would put on your name badge.
+R0265 [five_second_rule adult awkward] Name 3 ways to react badly to a compliment.
+R0266 [five_second_rule adult funny] Name 3 situations where you become suddenly very polite.
+R0267 [five_second_rule adult funny] Name 3 things you do to delay going to bed.
+R0268 [five_second_rule adult competitive] Name 3 ways to get a raise without begging.
+R0269 [five_second_rule adult chaotic] Name 3 things a best man could forget.
+R0270 [five_second_rule adult competitive] {player_name}, name 3 things {partner_name} does better than you.
+R0271 [five_second_rule adult competitive] {player_name} and {target_name}, take turns: name 3 better ways to split bills.
+R0272 [five_second_rule adult savage] Name 3 things {player_name} would do with a tiny bit of power.
+R0273 [five_second_rule adult savage] {player_name}, name 3 things {sibling_name} still blames you for.
+R0274 [five_second_rule adult reckless] Name 3 rules of this friend group you would happily break.
+R0275 [five_second_rule adult funny] {couple_1_player_1} versus {couple_2_player_2}: name 3 things your partner does while brushing teeth.
+R0276 [five_second_rule adult savage] Name 3 habits that make someone a painful travel buddy.
+R0277 [five_second_rule adult competitive] Name 3 ways to look busy that actually work.
+R0278 [five_second_rule adult reckless] Name 3 things you would change about how your family celebrates.
+R0279 [five_second_rule adult funny] {player_name}, name 3 noises you make when getting out of a chair.
+R0280 [five_second_rule adult icebreaker] {player_name}, name 3 small things that cheer you up.
+R0281 [five_second_rule adult competitive] {couple_1_player_1} and {couple_2_player_1}, name 3 things your partner dreamed of being as a child.
+R0282 [five_second_rule adult savage] Name 3 fashion choices {player_name} will one day regret.
+R0283 [five_second_rule adult funny] Name 3 things people claim they will start on Monday.
+R0284 [five_second_rule adult funny] Name 3 things couples say in company that mean something else at home.
+R0285 [five_second_rule adult competitive] {player_name}, name 3 things {partner_name} is secretly competitive about.
+R0286 [five_second_rule adult chaotic] Name 3 items in a suitcase packed in complete panic.
+R0287 [five_second_rule adult funny] {player_name}, name 3 things {partner_name} does in a completely different way from you.
+R0288 [five_second_rule adult icebreaker] Name 3 places you felt completely at home.
+R0289 [five_second_rule adult competitive] {partner_name}, name 3 things {player_name} would refuse to compromise on.
+R0290 [five_second_rule adult funny] Each couple, name 3 sounds your partner makes while concentrating hard.
+R0291 [five_second_rule adult competitive] {couple_1_player_2} and {couple_2_player_2}, name 3 things on your partner's wish list. Partner confirms.
+R0292 [five_second_rule adult chaotic] {player_name} and {partner_name}, name 3 silly contests you could hold at home.
+R0293 [five_second_rule adult chaotic] Name 3 things to shout when the pressure cooker hisses.
+R0294 [five_second_rule adult awkward] {player_name}, name 3 signs you have a crush on someone.
+R0295 [five_second_rule adult awkward] Name 3 things you never want to hear from the next cubicle.
+R0296 [five_second_rule adult awkward] Name 3 things that get weird when a friend starts dating your flatmate.
+R0297 [five_second_rule adult awkward] Name 3 things that are hard to explain to a date about your family.
+R0298 [five_second_rule adult competitive] Name 3 habits that would impress a first date without trying.
+R0299 [five_second_rule adult awkward] Name 3 things that ruin a first date in the opening minute.
+R0300 [five_second_rule adult reckless] Name 3 opinions that would start a debate at this table.
+R0301 [five_second_rule adult reckless] Name 3 invitations you would love to decline honestly.
+R0302 [five_second_rule adult chaotic] Name 3 ways to derail a serious family discussion.
+R0303 [five_second_rule adult competitive] Name 3 reasons you deserve the last piece of dessert.
+R0304 [five_second_rule adult funny] Name 3 signs someone started the diet this morning and is suffering.
+R0305 [five_second_rule adult icebreaker] Name 3 things you and your partner both dislike with equal passion.
+R0306 [five_second_rule adult icebreaker] Name 3 dreams you had for yourself at ten.
+R0307 [five_second_rule adult savage] {player_name}, name 3 things {target_name} is never early for.
+R0308 [five_second_rule adult competitive] Name 3 things people pretend to enjoy at work events.
+R0309 [five_second_rule adult savage] Name 3 things people here exaggerate every single time.
+R0310 [five_second_rule adult savage] Name 3 excuses {player_name} has for never hosting.
+R0311 [five_second_rule adult funny] Each couple, name 3 excuses one of you gives for running late.
+R0312 [five_second_rule adult funny] Name 3 ways your family says no without saying it.
+R0313 [five_second_rule adult competitive] {couple_1_player_2} and {couple_2_player_2}, name 3 snacks your partner would never share. Fastest wins.
+R0314 [five_second_rule adult competitive] Name 3 small wins that make you feel unstoppable.
+R0315 [five_second_rule adult competitive] Each couple, name 3 films you have watched together and actually finished.
+R0316 [five_second_rule adult competitive] {couple_1_player_2} versus {couple_2_player_1}: name 3 foods that upset your partner's stomach.
+R0317 [five_second_rule adult competitive] Name 3 things a great host never forgets.
+R0318 [five_second_rule adult funny] Name 3 gifts that say you forgot until this morning.
+R0319 [five_second_rule adult savage] {player_name}, name 3 ways your friends have mocked you for being in love.
+R0320 [five_second_rule adult funny] {player_name}, name 3 titles for your future motivational talk.
+R0321 [five_second_rule adult funny] Name 3 romantic gestures that would make you laugh instead.
+R0322 [five_second_rule adult competitive] Each couple, name 3 places you both want to visit before getting old.
+R0323 [five_second_rule adult competitive] Each couple, name 3 gifts you have given each other, taking turns.
+R0324 [five_second_rule adult awkward] {couple_1_player_1} versus {couple_2_player_2}: name 3 presents you regret giving each other.
+R0325 [five_second_rule adult awkward] Name 3 things that make a goodbye last twenty minutes.
+R0326 [five_second_rule adult awkward] Each couple, name 3 habits you tolerated in week one and now mock.
+R0327 [five_second_rule adult funny] Name 3 things that happen in the mind during a long toast.
+R0328 [five_second_rule adult awkward] Name 3 things people say when they hate a present.
+R0329 [five_second_rule adult chaotic] {player_name}, name 3 laws every group holiday needs.
+R0330 [five_second_rule adult icebreaker] {player_name}, name 3 things you can talk about for an hour.
+R0331 [five_second_rule adult funny] {player_name}, name 3 things that instantly ruin your mood.
+R0332 [five_second_rule adult competitive] Name 3 things that make someone instantly trustworthy.
+R0333 [five_second_rule adult funny] Name 3 purchases you justified as an investment.
+R0334 [five_second_rule adult savage] Name 3 topics that turn this group into judges.
+R0335 [five_second_rule adult savage] Name 3 phrases that mean your friend has stopped listening.
+R0336 [five_second_rule adult icebreaker] Name 3 things you loved before they were useful.
+R0337 [five_second_rule adult chaotic] {player_name}, name 3 purchases {partner_name} would question within one minute.
+R0338 [five_second_rule adult icebreaker] Quick, name 3 things that make you like someone within a minute.
+R0339 [five_second_rule adult competitive] Name 3 ways to win over a partner's mother.
+R0340 [five_second_rule adult awkward] Name 3 things you have nodded at without understanding.
+R0341 [five_second_rule adult awkward] Name 3 things you do when you wave at the wrong person.
+R0342 [five_second_rule adult icebreaker] Name 3 things you are weirdly picky about.
+R0343 [five_second_rule adult awkward] Name 3 times you have pretended to remember somebody.
+R0344 [five_second_rule adult competitive] {player_name}, name 3 things that prove you are the responsible one.
+R0345 [five_second_rule adult savage] {player_name}, name 3 reasons {partner_name} sighs at you.
+R0346 [five_second_rule adult competitive] Name 3 skills that should be taught before anyone turns twenty-five.
+R0347 [five_second_rule adult funny] Each couple, name 3 words only you two use and translate one.
+R0348 [five_second_rule adult chaotic] Name 3 ways a birthday surprise gets ruined.
+R0349 [five_second_rule adult awkward] {player_name}, name 3 things {partner_name} does at parties that you pretend not to see.
+R0350 [five_second_rule adult chaotic] {player_name}, name 3 friends your partner would call during a household crisis.
+R0351 [five_second_rule adult savage] Name 3 things your boss calls urgent that are not.
+R0352 [five_second_rule teen funny] Name 3 excuses a dragon might give for late homework.
+R0353 [five_second_rule adult competitive] {couple_1_player_2} versus {couple_2_player_1}: name 3 of your partner's school friends.
+R0354 [five_second_rule adult chaotic] Name 3 things that happen when friends try to agree on a film.
+R0355 [five_second_rule adult funny] {couple_1_player_1} and {couple_2_player_1}, name 3 lines your partner repeats during every film.
+R0356 [five_second_rule adult funny] In five seconds, name 3 lies people tell about their gym routine.
+R0357 [five_second_rule adult competitive] Each team must name 3 expensive things adults regret buying.
+R0358 [five_second_rule adult chaotic] Both couples race: name 3 things you have each lost on holiday.
+R0359 [five_second_rule adult awkward] Name 3 things that happen when two exes attend the same wedding.
+R0360 [five_second_rule adult competitive] Name 3 wedding traditions before the person beside you finishes counting.
+R0361 [five_second_rule adult savage] Name 3 reasons {player_name} would be removed from a wedding committee.
+R0362 [five_second_rule adult chaotic] Name 3 wedding disasters that would make a great story later.
+R0363 [hot_seat adult funny] {player_name}, what chore have you pretended not to know how to do?
+R0364 [hot_seat adult funny] {player_name}, what is your most dramatic overreaction to being left out of lunch?
+R0365 [hot_seat adult funny] {player_name}, what adult task do you still secretly ask a parent to help with?
+R0366 [hot_seat adult awkward] {player_name}, what is the most awkward thing a relative asked about your love life?
+R0367 [hot_seat adult awkward] {player_name}, what did your parents catch you exaggerating in front of relatives?
+R0368 [hot_seat adult deep] {player_name}, when did you realise your parents were just people figuring it out?
+R0369 [hot_seat adult awkward] {player_name}, what did you say to a partner's parent that you wish unsaid?
+R0370 [hot_seat adult awkward] {player_name}, how do you react when relatives praise {partner_name} more than you?
+R0371 [hot_seat adult savage] {player_name}, which of {partner_name}'s complaints about you is completely fair?
+R0372 [hot_seat adult romantic] {player_name}, what would you write on an anniversary card if you were brutally sincere?
+R0373 [hot_seat adult funny] {player_name}, describe the queue or waiting room moment where your patience died.
+R0374 [hot_seat adult savage] {player_name}, which person here would cope worst living with you, honestly?
+R0375 [hot_seat adult spicy] {player_name}, how would you set up the living room to surprise {partner_name}?
+R0376 [hot_seat adult reckless] {player_name}, who would you swap lives with here for one week, and what first?
+R0377 [hot_seat adult funny] {player_name}, what is the biggest thing you let {partner_name} believe about your cooking?
+R0378 [hot_seat adult funny] {player_name}, what made you the villain in a shared kitchen?
+R0379 [hot_seat adult deep] {player_name}, what did you have to learn the hard way about money?
+R0380 [hot_seat adult deep] {player_name}, when did you stay somewhere too long, and what finally moved you?
+R0381 [hot_seat adult spicy] {player_name}, which of your moves still works on {partner_name} every time?
+R0382 [hot_seat adult romantic] {player_name}, what song would you never admit reminds you of someone?
+R0383 [hot_seat adult funny] {player_name}, what is the longest you have avoided a neighbour, and how?
+R0384 [hot_seat adult funny] {player_name}, which argument did you pretend to lose just to get some sleep?
+R0385 [hot_seat adult spicy] {player_name}, which night out with {partner_name} do you still think about privately?
+R0386 [hot_seat adult spicy] {player_name}, describe your idea of a perfect night in with {partner_name}, politely.
+R0387 [hot_seat adult funny] {player_name}, what is your strangest method for surviving a boring meeting?
+R0388 [hot_seat adult mysterious] {player_name}, which chance meeting changed the direction of your life?
+R0389 [hot_seat adult deep] {player_name}, when did a colleague surprise you with kindness you have never forgotten?
+R0390 [hot_seat adult reckless] {player_name}, what would you say to your boss if there were no consequences?
+R0391 [hot_seat adult mysterious] {player_name}, what would surprise your coworkers most about your weekends?
+R0392 [hot_seat adult awkward] {player_name}, how did you handle meeting an ex when you looked your worst?
+R0393 [hot_seat adult awkward] {player_name}, when did meeting a relative of {partner_name} go hilariously sideways?
+R0394 [hot_seat adult reckless] {player_name}, what would you confess to your whole office on your final day?
+R0395 [hot_seat adult savage] {player_name}, what did your first boss probably tell people about you?
+R0396 [hot_seat adult deep] {player_name}, what compliment do you find hardest to believe?
+R0397 [hot_seat adult spicy] {player_name}, describe {partner_name}'s best kiss in three words, then survive their reaction.
+R0398 [hot_seat adult spicy] {player_name}, what compliment about your looks have you replayed for days?
+R0399 [hot_seat adult spicy] {player_name}, what is the riskiest compliment you have given to someone you liked?
+R0400 [hot_seat adult awkward] {player_name}, tell us about a wave, hug or handshake that still haunts you.
+R0401 [hot_seat adult spicy] {player_name}, what is the most memorable kiss you have had, without naming anyone?
+R0402 [hot_seat adult spicy] {player_name}, who started your first real kiss, and what nearly stopped it?
+R0403 [hot_seat adult savage] {player_name}, what romantic promise did {partner_name} make and quietly abandon?
+R0404 [hot_seat adult awkward] {player_name}, when did you accidentally insult someone while trying to be nice?
+R0405 [hot_seat adult spicy] {player_name}, how does {partner_name} get your attention from across a crowded room?
+R0406 [hot_seat adult savage] {player_name}, what behaviour of yours would get the loudest groan if acted out?
+R0407 [hot_seat adult spicy] {player_name}, when have you acted completely uninterested because you were very interested?
+R0408 [hot_seat adult reckless] {player_name}, what would you admit if the whole table promised to clap?
+R0409 [hot_seat adult mysterious] {player_name}, what habit did you copy from someone and never admit it?
+R0410 [hot_seat adult funny] {player_name}, what did you genuinely believe about adult life that was nonsense?
+R0411 [hot_seat adult deep] {player_name}, which choice made you feel like an adult for the first time?
+R0412 [hot_seat adult savage] {player_name}, whose career advice here would you politely ignore?
+R0413 [hot_seat adult awkward] {player_name}, when did you give advice and then learn you were the problem?
+R0414 [hot_seat adult deep] {player_name}, what did {partner_name} say that you pretended did not affect you?
+R0415 [hot_seat adult romantic] {player_name}, what kind of affection from {partner_name} do you wish happened more?
+R0416 [hot_seat adult funny] {player_name}, what object in your home would testify against you?
+R0417 [hot_seat adult reckless] {player_name}, what have you been wanting to ask someone here for ages?
+R0418 [hot_seat adult reckless] {player_name}, what are you tired of pretending to agree with in your family?
+R0419 [hot_seat adult funny] {player_name}, what is your real tactic for getting {partner_name} to agree?
+R0420 [hot_seat adult deep] {player_name}, what does success look like if nobody is allowed to see it?
+R0421 [hot_seat adult deep] {player_name}, when did you almost give up on a point and choose {partner_name} instead?
+R0422 [hot_seat adult reckless] {player_name}, which tradition would you cancel if the choice were yours alone?
+R0423 [hot_seat adult spicy] {player_name}, what were you really hoping would happen the first evening you were alone together?
+R0424 [hot_seat adult savage] {player_name}, what do your friends always forgive that others would not?
+R0425 [hot_seat adult romantic] {player_name}, plan your dream anniversary with {partner_name} on a tiny budget, now.
+R0426 [hot_seat adult romantic] {player_name}, what proves you and {partner_name} work better together than apart?
+R0427 [hot_seat adult deep] {player_name}, what do you want {partner_name} to stop apologising for?
+R0428 [hot_seat adult deep] {player_name}, what apology do you still owe and keep postponing?
+R0429 [hot_seat adult deep] {player_name}, whose approval still matters to you more than it should?
+R0430 [hot_seat adult savage] {player_name}, which person here argues best when they are completely wrong?
+R0431 [hot_seat adult savage] {player_name}, what would the last person you argued with say you got wrong?
+R0432 [hot_seat adult spicy] {player_name}, who is harder to resist after an argument, you or {partner_name}?
+R0433 [hot_seat adult deep] {player_name}, what have you outgrown that the people around you have not noticed?
+R0434 [hot_seat adult savage] {player_name}, which friend did you neglect most when {partner_name} arrived?
+R0435 [hot_seat adult funny] {player_name}, what do you secretly believe you would be brilliant at if anyone asked?
+R0436 [hot_seat adult reckless] {player_name}, what would you ask your best friend if the answer had to be true?
+R0437 [hot_seat adult awkward] {player_name}, when did you brag about something and get asked to prove it?
+R0438 [hot_seat adult deep] {player_name}, which family expectation do you quietly carry even though nobody asks?
+R0439 [hot_seat adult funny] {player_name}, what face does {partner_name} make just before asking a favour?
+R0440 [hot_seat adult deep] {player_name}, what do you fear {partner_name} would say if you asked what is missing?
+R0441 [hot_seat adult deep] {player_name}, when did you last need help and refuse to ask for it?
+R0442 [hot_seat adult mysterious] {player_name}, what do people here assume about you that is completely wrong?
+R0443 [hot_seat adult awkward] {player_name}, what was your worst attempt at impressing someone you liked?
+R0444 [hot_seat adult spicy] {player_name}, what do you find unfairly attractive even though you know better?
+R0445 [hot_seat adult spicy] {player_name}, what do you do when someone attractive praises you?
+R0446 [hot_seat adult funny] {player_name}, what is the most ridiculous thing you have done to avoid splitting a bill?
+R0447 [hot_seat adult mysterious] {player_name}, is there a place you avoid because of one memory?
+R0448 [hot_seat adult savage] {player_name}, which of your siblings got away with most while you took notes?
+R0449 [hot_seat adult savage] {player_name}, how insufferable were you to friends when {partner_name} first liked you back?
+R0450 [hot_seat adult awkward] {player_name}, what did you do to impress {partner_name} that backfired loudly?
+R0451 [hot_seat adult romantic] {player_name}, what would you want a future partner to know about your bad days?
+R0452 [hot_seat adult savage] {player_name}, how badly would you and {partner_name} lose a teamwork challenge today?
+R0453 [hot_seat adult savage] {player_name}, which of your charms has {partner_name} become completely immune to?
+R0454 [hot_seat adult awkward] {player_name}, who do you become when {partner_name} is mildly disappointed in you?
+R0455 [hot_seat adult awkward] {player_name}, when did your jealousy over something tiny become obvious to everyone?
+R0456 [hot_seat adult deep] {player_name}, what are you scared of becoming at work?
+R0457 [hot_seat adult funny] {player_name}, how many times have you said on my way while still in bed?
+R0458 [hot_seat adult deep] {player_name}, what do you bend on for {partner_name} that surprises your friends?
+R0459 [hot_seat adult romantic] {player_name}, when did you feel most at ease being completely yourself beside someone?
+R0460 [hot_seat adult spicy] {player_name}, who made the first move in your best date, and how?
+R0461 [hot_seat adult deep] {player_name}, when did {partner_name} change your mind about something big?
+R0462 [hot_seat adult romantic] {player_name}, what did your last big crush never find out?
+R0463 [hot_seat adult awkward] {player_name}, have you ever fought for a bill and then regretted winning?
+R0464 [hot_seat adult spicy] {player_name}, what would make you blush right now if someone here said it?
+R0465 [hot_seat adult spicy] {player_name}, what is something bold you secretly wish someone would do for you?
+R0466 [hot_seat adult spicy] {player_name}, when did {partner_name} last surprise you by being very bold?
+R0467 [hot_seat adult deep] {player_name}, what boundary took you the longest to set?
+R0468 [hot_seat adult spicy] {player_name}, what outfit on someone makes your brain stop working?
+R0469 [hot_seat adult spicy] {player_name}, what is your type, and when did you break your own rule?
+R0470 [hot_seat adult funny] {player_name}, what would {partner_name} say you are impossible about before breakfast?
+R0471 [hot_seat adult funny] {player_name}, what travel moment proved you are not a calm person?
+R0472 [hot_seat adult funny] {player_name}, which of your life skills came entirely from guesswork?
+R0473 [hot_seat adult mysterious] {player_name}, what did someone predict about you that came strangely true?
+R0474 [hot_seat adult deep] {player_name}, what do you pretend not to care about but actually care about deeply?
+R0475 [hot_seat adult deep] {player_name}, what would you finally start if failing carried no embarrassment?
+R0476 [hot_seat adult awkward] {player_name}, have you ever been caught practising a conversation before it happened?
+R0477 [hot_seat adult awkward] {player_name}, when did you pretend to have plans and get caught at home?
+R0478 [hot_seat adult awkward] {player_name}, what was the longest silence you have caused at a family table?
+R0479 [hot_seat adult romantic] {player_name}, which of {partner_name}'s smiles is your favourite, and what causes it?
+R0480 [hot_seat adult funny] {player_name}, what did {partner_name} get hilariously wrong on your first celebration together?
+R0481 [hot_seat adult awkward] {player_name}, how many chances did you miss before finally kissing {partner_name}?
+R0482 [hot_seat adult romantic] {player_name}, when did somebody's effort change how you felt about them?
+R0483 [hot_seat adult funny] {player_name}, what would your friends say changed first once you met {partner_name}?
+R0484 [hot_seat adult romantic] {player_name}, what would you never change about how {partner_name} loves you?
+R0485 [hot_seat adult deep] {player_name}, how has being loved by {partner_name} changed how you treat yourself?
+R0486 [hot_seat adult deep] {player_name}, who changed your mind about something you were sure of?
+R0487 [hot_seat adult spicy] {player_name}, what did {partner_name} do recently that you found dangerously charming?
+R0488 [hot_seat adult funny] {player_name}, what is the cheapest thing you have proudly passed off as expensive?
+R0489 [hot_seat adult savage] {player_name}, which friend's choices do you defend in public and question in private?
+R0490 [hot_seat adult romantic] {player_name}, what would make you feel truly chosen?
+R0491 [hot_seat adult funny] {player_name}, which skill did you claim on a form and then have to learn overnight?
+R0492 [hot_seat adult mysterious] {player_name}, what warning sign did you ignore that you now see clearly?
+R0493 [hot_seat adult mysterious] {player_name}, what feeling do you have trouble explaining to the people close to you?
+R0494 [hot_seat adult spicy] {player_name}, where does your mind go when someone you like stands very close?
+R0495 [hot_seat adult awkward] {player_name}, when did your competitive side make {partner_name} stop playing?
+R0496 [hot_seat adult savage] {player_name}, which person here gives compliments that sound like complaints?
+R0497 [hot_seat adult funny] {player_name}, what is your flatmate or family's most justified complaint about you?
+R0498 [hot_seat adult funny] {player_name}, what is the worst gift you and {partner_name} exchanged with total confidence?
+R0499 [hot_seat adult spicy] {player_name}, what does {partner_name} do that makes self-control very difficult?
+R0500 [hot_seat adult deep] {player_name}, when did being the strong one cost you something?
+R0501 [hot_seat adult reckless] {player_name}, give this room your honest opinion on who wears the planning crown at home.
+R0502 [hot_seat adult romantic] {player_name}, who was your first crush, and what on earth did you like?
+R0503 [hot_seat adult spicy] {player_name}, how do you signal to {partner_name} that you want a cuddle right now?
+R0504 [hot_seat adult savage] {player_name}, which of your exes would be least surprised by your current habits?
+R0505 [hot_seat adult mysterious] {player_name}, what would you investigate in your own family if you dared?
+R0506 [hot_seat adult spicy] {player_name}, what would your perfect goodbye at the door look like after a great date?
+R0507 [hot_seat adult reckless] {player_name}, pick someone here to run your life for a day and explain.
+R0508 [hot_seat adult deep] {player_name}, when did staying feel like a decision rather than a feeling?
+R0509 [hot_seat adult mysterious] {player_name}, what decision did you make for reasons you never told anyone?
+R0510 [hot_seat adult deep] {player_name}, what would your younger self be disappointed by, and what would delight them?
+R0511 [hot_seat adult funny] {player_name}, what is your most unreasonable demand as a house guest?
+R0512 [hot_seat adult reckless] {player_name}, which rule at work do you think deserves to be ignored forever?
+R0513 [hot_seat adult funny] {player_name}, how did you talk your way out of something you fully deserved?
+R0514 [hot_seat adult funny] {player_name}, what is the grandest title you deserve for your least useful talent?
+R0515 [hot_seat adult savage] {player_name}, what have you been most smug about, and was it deserved?
+R0516 [hot_seat adult spicy] {player_name}, what is the difference between how you flirt and how you think you flirt?
+R0517 [hot_seat adult deep] {player_name}, what would you do differently if your family never found out?
+R0518 [hot_seat adult deep] {player_name}, where do you and {partner_name} still see the future differently?
+R0519 [hot_seat adult mysterious] {player_name}, what do you do differently when you think nobody is judging?
+R0520 [hot_seat adult savage] {player_name}, when have you been the difficult one on a group trip?
+R0521 [hot_seat adult awkward] {player_name}, what is the worst way you have found out someone disliked you?
+R0522 [hot_seat adult funny] {player_name}, when {partner_name} tells a long story, what are you really doing?
+R0523 [hot_seat adult savage] {player_name}, what is {partner_name} most dramatically wrong about regarding themselves?
+R0524 [hot_seat adult mysterious] {player_name}, what is one dream you have had more than once?
+R0525 [hot_seat adult romantic] {player_name}, what did {partner_name} say early on that you still think about?
+R0526 [hot_seat adult deep] {player_name}, what did {partner_name} do that earned your family's trust for good?
+R0527 [hot_seat adult spicy] {player_name}, what makes you lose interest faster than anything else?
+R0528 [hot_seat adult spicy] {player_name}, have you ever liked two people at once, and how did it end?
+R0529 [hot_seat adult deep] {player_name}, when have you envied a friend, and what exactly did they have?
+R0530 [hot_seat adult romantic] {player_name}, what would your perfect slow evening with someone look like?
+R0531 [hot_seat adult spicy] {player_name}, what would someone need to do to win you over in one evening?
+R0532 [hot_seat adult romantic] {player_name}, how did your family shape what you expect from a partner?
+R0533 [hot_seat adult savage] {player_name}, which of your opinions does this group secretly roll their eyes at?
+R0534 [hot_seat adult spicy] {player_name}, do you fall for personality slowly or faces instantly, and give proof?
+R0535 [hot_seat adult spicy] {player_name}, what is the flirtiest thing you have ever said with a straight face?
+R0536 [hot_seat adult funny] {player_name}, which couple here would you hate to face in a quiz, and why?
+R0537 [hot_seat adult funny] {player_name}, which habit of {partner_name} did you vow to fix and fail?
+R0538 [hot_seat adult funny] {player_name}, what is your family's favourite story about you that you want retired?
+R0539 [hot_seat adult funny] {player_name}, what does your family say about {partner_name} when they leave the room?
+R0540 [hot_seat adult spicy] {player_name}, what did someone do that made you fancy them on the spot?
+R0541 [hot_seat adult romantic] {player_name}, what is your favourite memory of being looked after when you were low?
+R0542 [hot_seat adult deep] {player_name}, what goal have you stopped mentioning because you fear it will not happen?
+R0543 [hot_seat adult reckless] {player_name}, who at this table would you want a week of honest feedback from?
+R0544 [hot_seat adult spicy] {player_name}, when did a friendship start feeling like something more?
+R0545 [hot_seat adult mysterious] {player_name}, what did you want for years and then feel nothing about?
+R0546 [hot_seat adult romantic] {player_name}, what does a partner do that makes an ordinary weekday feel special?
+R0547 [hot_seat adult romantic] {player_name}, when did you realise your feelings for {partner_name} were serious?
+R0548 [hot_seat adult spicy] {player_name}, how do you like to be kissed, and has {partner_name} figured it out?
+R0549 [hot_seat adult awkward] {player_name}, what did you think {partner_name} would never find out about your habits?
+R0550 [hot_seat adult deep] {player_name}, how does {partner_name} know you are pretending to be fine?
+R0551 [hot_seat adult savage] {player_name}, what would your flatmate say is your most irritating talent?
+R0552 [hot_seat adult spicy] {player_name}, rate your own flirting when you were trying to win {partner_name}.
+R0553 [hot_seat adult romantic] {player_name}, what would you risk looking foolish to do for {partner_name}?
+R0554 [hot_seat adult spicy] {player_name}, what does {partner_name} do that makes you forget what you were saying?
+R0555 [hot_seat adult funny] {player_name}, what is the longest you have kept talking after forgetting your point?
+R0556 [hot_seat adult savage] {player_name}, which of your friends would be the worst in-law, and why?
+R0557 [hot_seat adult romantic] {player_name}, what did your longest relationship or friendship teach you about patience?
+R0558 [hot_seat adult deep] {player_name}, which friendship did you nearly lose, and what saved it?
+R0559 [hot_seat adult awkward] {player_name}, which of your couple habits do you tone down in front of this group?
+R0560 [hot_seat adult awkward] {player_name}, when did you laugh at something that was not meant to be funny?
+R0561 [hot_seat adult awkward] {player_name}, when did you have to keep smiling while furious inside?
+R0562 [hot_seat adult spicy] {player_name}, which gesture from someone you liked did you overthink for a week?
+R0563 [hot_seat adult spicy] {player_name}, has anyone here ever given you a wrong idea that they liked you?
+R0564 [hot_seat adult awkward] {player_name}, what is the worst interview answer you have ever given?
+R0565 [hot_seat adult deep] {player_name}, what did you have to unlearn to be a good partner?
+R0566 [hot_seat adult reckless] {player_name}, give your honest review of this group's planning skills.
+R0567 [hot_seat adult romantic] {player_name}, what tiny habit of someone you love would you miss first?
+R0568 [hot_seat adult mysterious] {player_name}, what have you and {partner_name} been keeping from this group, happily?
+R0569 [hot_seat adult spicy] {player_name}, what would you happily do all weekend with {partner_name} if nobody needed you?
+R0570 [hot_seat adult romantic] {player_name}, what were you thinking the first time {partner_name} held on tighter?
+R0571 [hot_seat adult funny] {player_name}, which purchase do you still hide from the person who questions your spending?
+R0572 [hot_seat adult funny] {player_name}, what hobby have you pitched to {partner_name} that got an instant no?
+R0573 [hot_seat adult awkward] {player_name}, whose standards rule your home, yours or {partner_name}'s?
+R0574 [hot_seat adult spicy] {player_name}, what is your honest opinion on making the first move as a test?
+R0575 [hot_seat adult savage] {player_name}, what would a rival at work honestly say about you?
+R0576 [hot_seat adult deep] {player_name}, what do you hope someone says about you when you are not there?
+R0577 [hot_seat adult deep] {player_name}, what do you owe to a person who has no idea?
+R0578 [hot_seat adult funny] {player_name}, what is your proudest victory over someone who has no idea?
+R0579 [hot_seat adult deep] {player_name}, what did {partner_name} say when you were ready to quit something important?
+R0580 [hot_seat adult reckless] {player_name}, propose one rule you would impose on {partner_name} for a whole week.
+R0581 [hot_seat adult reckless] {player_name}, which person here intimidated you at first, and why?
+R0582 [hot_seat adult spicy] {player_name}, what is your silent invitation that {partner_name} never misreads?
+R0583 [hot_seat adult deep] {player_name}, what part of your job would you miss if you left tomorrow?
+R0584 [hot_seat adult funny] {player_name}, what is your silliest rule for judging a new person?
+R0585 [hot_seat adult savage] {player_name}, what do you judge others for and then do yourself?
+R0586 [hot_seat adult savage] {player_name}, rank the people here by how likely they are to keep your secret.
+R0587 [hot_seat adult romantic] {player_name}, what is one promise from someone that was actually kept?
+R0588 [hot_seat adult romantic] {player_name}, what have you kept because it reminds you of {partner_name}?
+R0589 [hot_seat adult romantic] {player_name}, take us to the exact second you knew about {partner_name}.
+R0590 [hot_seat adult funny] {player_name}, what did you think of {partner_name} before you actually knew them?
+R0591 [hot_seat adult mysterious] {player_name}, is there a part of your life this group knows nothing about?
+R0592 [hot_seat adult mysterious] {player_name}, what do you think {partner_name} has been quietly planning lately?
+R0593 [hot_seat adult romantic] {player_name}, have you ever let someone go and wondered about it since?
+R0594 [hot_seat adult mysterious] {player_name}, which version of your life do you sometimes wonder about?
+R0595 [hot_seat adult spicy] {player_name}, what did you notice first about how {partner_name} looks?
+R0596 [hot_seat adult deep] {player_name}, what did losing something teach you to value?
+R0597 [hot_seat adult romantic] {player_name}, when did you want to say I love you and lose your nerve?
+R0598 [hot_seat adult romantic] {player_name}, what would you want someone to understand about loving you well?
+R0599 [hot_seat adult romantic] {player_name}, who do you want to make proud with your own love story?
+R0600 [hot_seat adult mysterious] {player_name}, what have you noticed about {partner_name} that you have never mentioned?
+R0601 [hot_seat adult spicy] {player_name}, what do you miss most about the very start of a romance?
+R0602 [hot_seat adult awkward] {player_name}, when were you mistaken for someone's partner, and how did you react?
+R0603 [hot_seat adult spicy] {player_name}, what were you thinking right before your first move on {partner_name}?
+R0604 [hot_seat adult deep] {player_name}, what scares you most about how much you need {partner_name}?
+R0605 [hot_seat adult romantic] {player_name}, what made you sure {partner_name} was not just a nice phase?
+R0606 [hot_seat adult deep] {player_name}, who here would notice first if you and {partner_name} were struggling?
+R0607 [hot_seat adult romantic] {player_name}, what is something {partner_name} does that they think you never notice?
+R0608 [hot_seat adult spicy] {player_name}, what is your most shamelessly obvious sign that you like someone?
+R0609 [hot_seat adult awkward] {player_name}, when has someone overheard you talking about them?
+R0610 [hot_seat adult deep] {player_name}, what would you protect about your relationship from everyone in this room?
+R0611 [hot_seat adult deep] {player_name}, what are you still trying to prove, and to whom?
+R0612 [hot_seat adult savage] {player_name}, which quality in yourself would you return for a refund?
+R0613 [hot_seat adult awkward] {player_name}, when did you realise you were the only one not in on it?
+R0614 [hot_seat adult deep] {player_name}, what have you been stubborn about that {partner_name} was right on?
+R0615 [hot_seat adult deep] {player_name}, what risk did you not take that still visits you?
+R0616 [hot_seat adult spicy] {player_name}, what is one thing about romance you want more of this year?
+R0617 [hot_seat adult deep] {player_name}, what does {partner_name} see in you that you struggle to see?
+R0618 [hot_seat adult spicy] {player_name}, what is your weakness that {partner_name} uses shamelessly?
+R0619 [hot_seat adult savage] {player_name}, where does {partner_name} think they are smoother than they are?
+R0620 [hot_seat adult romantic] {player_name}, what is the last thing {partner_name} did that made you stare?
+R0621 [hot_seat adult spicy] {player_name}, what do you and {partner_name} get teased about for being too sweet?
+R0622 [hot_seat adult deep] {player_name}, what did you think you wanted until you actually got it?
+R0623 [hot_seat adult romantic] {player_name}, what would your partner say you did that won them over?
+R0624 [hot_seat adult mysterious] {player_name}, what lie about yourself has become too old to correct?
+R0625 [hot_seat adult awkward] {player_name}, what excuse have you invented just to sit closer to {partner_name}?
+R0626 [hot_seat adult reckless] {player_name}, which decision of yours would your family vote against today?
+R0627 [hot_seat adult funny] {player_name}, what is the pettiest thing you have kept score of?
+R0628 [hot_seat adult spicy] {player_name}, what outfit of {partner_name} would you vote to see again tonight?
+R0629 [hot_seat adult funny] {player_name}, which fitness goal did you announce loudly and abandon quietly?
+R0630 [hot_seat adult romantic] {player_name}, what small act of kindness from a partner still stays with you?
+R0631 [hot_seat adult awkward] {player_name}, when did a first impression of you go badly wrong?
+R0632 [hot_seat adult spicy] {player_name}, what is your most hopeless flirting move, demonstrated if you dare?
+R0633 [hot_seat adult spicy] {player_name}, what makes someone's voice or way of speaking get under your skin?
+R0634 [hot_seat adult savage] {player_name}, how would {sibling_name} describe your behaviour when you were losing?
+R0635 [hot_seat adult reckless] {player_name}, tell us the promise you would like to break politely.
+R0636 [hot_seat adult savage] {player_name}, which family member would you never share a honeymoon budget with?
+R0637 [hot_seat adult reckless] {player_name}, tell the group one change you would make to each friendship here.
+R0638 [hot_seat adult spicy] {player_name}, describe the date you secretly want but think sounds too cheesy.
+R0639 [hot_seat adult reckless] {player_name}, confess one thing you want {partner_name} to do more often, right now.
+R0640 [hot_seat adult romantic] {player_name}, how would you describe {partner_name} to your future grandchildren?
+R0641 [hot_seat adult funny] {player_name}, tell the story of the meal that made everyone lose faith in you.
+R0642 [hot_seat adult deep] {player_name}, when did you last feel truly proud of yourself and tell nobody?
+R0643 [hot_seat adult awkward] {player_name}, have you ever been jealous of a friend's new friend? Tell it.
+R0644 [hot_seat adult deep] {player_name}, what would you tell someone starting the job you have now?
+R0645 [hot_seat adult reckless] {player_name}, tell the group the soppiest thing you have ever said to {partner_name}.
+R0646 [hot_seat adult spicy] {player_name}, what compliment would make {partner_name} drag you out of this party?
+R0647 [hot_seat adult romantic] {player_name}, which birthday did {partner_name} rescue from being completely forgettable?
+R0648 [hot_seat adult savage] {player_name}, which person here would you never let plan your birthday, and why?
+R0649 [hot_seat adult savage] {player_name}, what does {partner_name} call romantic that is really just convenient?
+R0650 [hot_seat adult romantic] {player_name}, what future moment with {partner_name} do you picture most?
+R0651 [hot_seat adult romantic] {player_name}, show us your proudest story about {partner_name}, bragging fully permitted.
+R0652 [hot_seat adult spicy] {player_name}, what would your dating life be called if it were a film?
+R0653 [hot_seat adult romantic] {player_name}, who showed you that love could be quiet and still be real?
+R0654 [hot_seat adult funny] {player_name}, what gym moment made you consider never returning?
+R0655 [hot_seat adult savage] {player_name}, which romantic skill of {partner_name} needs serious training?
+R0656 [hot_seat adult savage] {player_name}, which of us would you trust least with a wedding toast about you?
+R0657 [hot_seat adult awkward] {player_name}, which moment at a wedding made you want to vanish?
+R0658 [most_likely_to teen mysterious] Who is most likely to give a present with a trail of clues attached?
+R0659 [most_likely_to teen wholesome] Who is most likely to make a chore fun for everyone stuck doing it?
+R0660 [most_likely_to teen wholesome] Who is most likely to do a sibling's chore as a surprise?
+R0661 [most_likely_to adult reckless] Who is most likely to declare love loudly across a crowded family dinner?
+R0662 [most_likely_to adult wholesome] Who is most likely to drive across town because their partner forgot lunch?
+R0663 [most_likely_to adult romantic] Who is most likely to turn a cancelled dinner into the best date of the month?
+R0664 [most_likely_to teen savage] Who is most likely to take a lunch break ten minutes after starting work?
+R0665 [most_likely_to adult wholesome] Who is most likely to be adored by their partner's grandparents within an hour?
+R0666 [most_likely_to teen funny] Who is most likely to need a parade after emptying one bin?
+R0667 [most_likely_to teen funny] Who is most likely to treat their stage entrance like a world tour?
+R0668 [most_likely_to teen wholesome] Who is most likely to step in when someone on stage freezes?
+R0669 [most_likely_to teen competitive] Who is most likely to draw up a points table for a car journey game?
+R0670 [most_likely_to teen competitive] Who is most likely to remember the score from a game played months ago?
+R0671 [most_likely_to teen savage] Who is most likely to make an alliance in a board game and betray it immediately?
+R0672 [most_likely_to teen funny] Who is most likely to talk to the video game screen as if it can apologise?
+R0673 [most_likely_to teen funny] Who is most likely to get emotionally attached to a game piece?
+R0674 [most_likely_to teen reckless] Who is most likely to bet their biscuit on a game they do not understand?
+R0675 [most_likely_to teen mysterious] Who is most likely to win a board game without anyone noticing how?
+R0676 [most_likely_to teen savage] Who is most likely to "forget" the game where they came last?
+R0677 [most_likely_to teen savage] Who is most likely to change their dream career again before this game ends?
+R0678 [most_likely_to teen competitive] Who is most likely to stretch like a professional before a very casual game?
+R0679 [most_likely_to teen competitive] Who is most likely to turn a simple introduction game into a memory contest?
+R0680 [most_likely_to teen competitive] Who is most likely to demand a video replay for a game of tag?
+R0681 [most_likely_to teen awkward] Who is most likely to drop all their coins while the whole queue waits?
+R0682 [most_likely_to adult savage] Who is most likely to veto a sofa their partner already loves?
+R0683 [most_likely_to teen chaotic] Who is most likely to invent a recipe that needs every bowl in the house?
+R0684 [most_likely_to adult competitive] Who is most likely to insist their partner is the best cook and defend it fiercely?
+R0685 [most_likely_to adult romantic] Who is most likely to learn a whole recipe to cheer their partner up?
+R0686 [most_likely_to adult spicy] Who is most likely to flirt with their own partner until everyone leaves the kitchen?
+R0687 [most_likely_to teen competitive] Who is most likely to haggle until the seller gives up?
+R0688 [most_likely_to adult chaotic] Who is most likely to buy supplies for a joint hobby that never begins?
+R0689 [most_likely_to adult chaotic] Who is most likely to buy a sofa while their partner thinks they are buying bread?
+R0690 [most_likely_to teen funny] Who is most likely to save for a year and then buy something completely strange?
+R0691 [most_likely_to adult romantic] Who is most likely to still get nervous buying their partner a present?
+R0692 [most_likely_to teen chaotic] Who is most likely to set up a lemonade stall and lose money on it?
+R0693 [most_likely_to teen savage] Who is most likely to shake every wrapped box and guess correctly?
+R0694 [most_likely_to teen mysterious] Who is most likely to notice the one thing that has been moved in a room?
+R0695 [most_likely_to teen reckless] Who is most likely to break an awkward silence by singing?
+R0696 [most_likely_to teen savage] Who is most likely to take credit for introducing you to your own favourite song?
+R0697 [most_likely_to teen wholesome] Who is most likely to get the grandparents up and dancing?
+R0698 [most_likely_to teen reckless] Who is most likely to start dancing when the whole room is sitting still?
+R0699 [most_likely_to adult funny] Who is most likely to have their partner finish packing while they pick music?
+R0700 [most_likely_to teen funny] Who is most likely to invent a victory dance before they have ever won?
+R0701 [most_likely_to teen savage] Who is most likely to rate everyone's singing while refusing to sing?
+R0702 [most_likely_to teen funny] Who is most likely to overpack for one night and forget the toothbrush?
+R0703 [most_likely_to teen funny] Who is most likely to become a boss who holds meetings about snacks?
+R0704 [most_likely_to teen funny] Who is most likely to be best friends with every grandparent they meet?
+R0705 [most_likely_to teen chaotic] Who is most likely to send the whole office home by pressing the wrong button?
+R0706 [most_likely_to teen chaotic] Who is most likely to join four clubs that all meet at the same time?
+R0707 [most_likely_to teen savage] Who is most likely to be the boss who says "quick favour" and means all day?
+R0708 [most_likely_to adult funny] Who is most likely to retell the meeting story with themselves as the hero?
+R0709 [most_likely_to teen awkward] Who is most likely to meet their hero and only talk about the weather?
+R0710 [most_likely_to teen awkward] Who is most likely to mistake a compliment for a complaint and apologise?
+R0711 [most_likely_to adult competitive] Who is most likely to turn a partner's compliment into a ranking of everyone?
+R0712 [most_likely_to teen funny] Who is most likely to thank a vending machine after it finally drops the snack?
+R0713 [most_likely_to teen wholesome] Who is most likely to write a thank-you note that someone keeps for years?
+R0714 [most_likely_to teen chaotic] Who is most likely to build something brilliant out of pure mess?
+R0715 [most_likely_to teen chaotic] Who is most likely to begin a pillow battle and then claim to be asleep?
+R0716 [most_likely_to teen competitive] Who is most likely to declare their sandwich the best and demand a vote?
+R0717 [most_likely_to teen reckless] Who is most likely to put themselves forward for a vote and campaign loudly?
+R0718 [most_likely_to adult savage] Who is most likely to give their own partner the lowest score?
+R0719 [most_likely_to teen funny] Who is most likely to guess charades correctly from one raised eyebrow?
+R0720 [most_likely_to adult mysterious] Who is most likely to be far more romantic at home than we would guess?
+R0721 [most_likely_to teen funny] Who is most likely to announce they are not tired and then start snoring?
+R0722 [most_likely_to teen funny] Who is most likely to invent a new house rule whenever it suits them?
+R0723 [most_likely_to teen funny] Who is most likely to make friends with the tour guide and abandon the group?
+R0724 [most_likely_to teen chaotic] Who is most likely to move abroad with no plan and somehow be fine?
+R0725 [most_likely_to teen funny] Who is most likely to begin holiday countdowns absurdly early?
+R0726 [most_likely_to adult chaotic] Who is most likely to adopt their partner's accent after one family visit?
+R0727 [most_likely_to teen funny] Who is most likely to have a longer warm-up routine than actual playing time?
+R0728 [most_likely_to adult romantic] Who is most likely to adjust their whole routine for their partner's new job?
+R0729 [most_likely_to teen funny] Who is most likely to adopt a new friend without asking their opinion?
+R0730 [most_likely_to teen funny] Who is most likely to adopt a new personality after one holiday?
+R0731 [most_likely_to teen chaotic] Who is most likely to agree to three plans and arrive at none on time?
+R0732 [most_likely_to adult chaotic] Who is most likely to agree to weekend plans without asking their partner?
+R0733 [most_likely_to teen reckless] Who is most likely to wear fancy dress when nobody else agreed to?
+R0734 [most_likely_to adult chaotic] Who is most likely to agree to help friends move and volunteer their partner?
+R0735 [most_likely_to teen awkward] Who is most likely to high-five the air after being left hanging?
+R0736 [most_likely_to adult funny] Who is most likely to check with their partner and then pretend they decided alone?
+R0737 [most_likely_to teen wholesome] Who is most likely to invite the person standing alone to join in?
+R0738 [most_likely_to teen awkward] Who is most likely to ask where your top is from while already owning it?
+R0739 [most_likely_to teen mysterious] Who is most likely to turn out to be an amazing singer?
+R0740 [most_likely_to teen savage] Who is most likely to appear only for the group project presentation and take a bow?
+R0741 [most_likely_to teen savage] Who is most likely to pretend they cannot hear until the word "food" appears?
+R0742 [most_likely_to adult awkward] Who is most likely to start a couple's argument by saying they are not arguing?
+R0743 [most_likely_to adult competitive] Who is most likely to claim their partner could beat anyone here at arguing?
+R0744 [most_likely_to teen competitive] Who is most likely to argue they are the favourite child and bring evidence?
+R0745 [most_likely_to teen awkward] Who is most likely to argue about an answer and then find it in their own notes?
+R0746 [most_likely_to teen reckless] Who is most likely to argue a house rule with a prepared speech?
+R0747 [most_likely_to teen awkward] Who is most likely to be caught rehearsing an argument to an empty chair?
+R0748 [most_likely_to teen competitive] Who is most likely to turn charades into a serious argument about gestures?
+R0749 [most_likely_to teen reckless] Who is most likely to say a much loved food is overrated just for the argument?
+R0750 [most_likely_to teen savage] Who is most likely to criticise your food and then ask for some?
+R0751 [most_likely_to teen reckless] Who is most likely to ask for a raise on their second day?
+R0752 [most_likely_to teen wholesome] Who is most likely to notice your new drawing and ask real questions about it?
+R0753 [most_likely_to teen savage] Who is most likely to forget your name straight after asking for it?
+R0754 [most_likely_to teen awkward] Who is most likely to open a present and ask who it is from, in front of them?
+R0755 [most_likely_to teen savage] Who is most likely to sigh loudly until someone asks what is wrong?
+R0756 [most_likely_to adult funny] Who is most likely to say "we" when asked what they personally think?
+R0757 [most_likely_to adult funny] Who is most likely to fall asleep mid-sentence while their partner is pouring out feelings?
+R0758 [most_likely_to teen mysterious] Who is most likely to stay awake at a sleepover collecting everyone's secrets?
+R0759 [most_likely_to adult mysterious] Who is most likely to plan a proposal so secretly that nothing gives it away?
+R0760 [most_likely_to teen mysterious] Who is most likely to disappear for years and come back as something impressive?
+R0761 [most_likely_to teen savage] Who is most likely to say "I will pay you back" with a suspicious smile?
+R0762 [most_likely_to teen competitive] Who is most likely to collect every badge a club offers?
+R0763 [most_likely_to teen savage] Who is most likely to say "I let you win" after losing badly?
+R0764 [most_likely_to teen chaotic] Who is most likely to upset the rules so badly that nobody can finish?
+R0765 [most_likely_to teen competitive] Who is most likely to be furious about coming second in a baking contest?
+R0766 [most_likely_to teen chaotic] Who is most likely to start a bake and end with an entire flour cloud?
+R0767 [most_likely_to teen funny] Who is most likely to become the unofficial spokesperson for a hobby?
+R0768 [most_likely_to teen funny] Who is most likely to make a slideshow to get a later bedtime?
+R0769 [most_likely_to adult wholesome] Who is most likely to talk about their partner until we beg them to stop?
+R0770 [most_likely_to teen awkward] Who is most likely to do a full greeting to someone who was waving behind them?
+R0771 [most_likely_to teen wholesome] Who is most likely to stay behind to help someone who keeps missing?
+R0772 [most_likely_to teen competitive] Who is most likely to check who did better before celebrating their own mark?
+R0773 [most_likely_to teen funny] Who is most likely to use big words slightly wrong and keep going?
+R0774 [most_likely_to teen chaotic] Who is most likely to make the panic much bigger while trying to help?
+R0775 [most_likely_to teen chaotic] Who is most likely to be locked out and blame everyone else?
+R0776 [most_likely_to teen savage] Who is most likely to blame their shoes for every missed goal?
+R0777 [most_likely_to teen savage] Who is most likely to say "nearly done" without having opened the book?
+R0778 [most_likely_to teen chaotic] Who is most likely to borrow something, lose it and find it a year later?
+R0779 [most_likely_to teen chaotic] Who is most likely to start a water bottle flipping contest that gets out of hand?
+R0780 [most_likely_to teen savage] Who is most likely to say your outfit is "brave" and mean something else?
+R0781 [most_likely_to teen competitive] Who is most likely to coordinate outfits and be upset when someone breaks the plan?
+R0782 [most_likely_to teen wholesome] Who is most likely to make breakfast for everyone after a sleepover?
+R0783 [most_likely_to adult funny] Who is most likely to bring their partner up during a conversation about tyres?
+R0784 [most_likely_to teen funny] Who is most likely to bring a full presentation to a friendly disagreement?
+R0785 [most_likely_to teen chaotic] Who is most likely to bring a very large, very unnecessary item on a trip?
+R0786 [most_likely_to teen savage] Who is most likely to promise to bring the snacks and bring one packet?
+R0787 [most_likely_to adult chaotic] Who is most likely to suggest building a shed after watching one video with their partner?
+R0788 [most_likely_to teen chaotic] Who is most likely to press every button and somehow win?
+R0789 [most_likely_to teen wholesome] Who is most likely to stay calm when the whole group is panicking?
+R0790 [most_likely_to teen competitive] Who is most likely to read the rulebook just to catch someone out?
+R0791 [most_likely_to teen funny] Who is most likely to celebrate a lucky fluke as pure skill?
+R0792 [most_likely_to teen savage] Who is most likely to give a wrong quiz answer with total certainty?
+R0793 [most_likely_to teen competitive] Who is most likely to win a staring contest and demand a certificate?
+R0794 [most_likely_to teen chaotic] Who is most likely to set off a chain of giggles during a silent moment?
+R0795 [most_likely_to teen reckless] Who is most likely to challenge the judges' decision out loud?
+R0796 [most_likely_to teen competitive] Who is most likely to challenge a grown-up and be shocked when they lose?
+R0797 [most_likely_to teen competitive] Who is most likely to turn packing a suitcase into a timed challenge?
+R0798 [most_likely_to adult savage] Who is most likely to be officially in charge and secretly overruled?
+R0799 [most_likely_to teen competitive] Who is most likely to turn a charity walk into a personal victory lap?
+R0800 [most_likely_to teen wholesome] Who is most likely to check that the quiet one is having fun?
+R0801 [most_likely_to adult chaotic] Who is most likely to invite everyone home before checking with their partner?
+R0802 [most_likely_to teen wholesome] Who is most likely to cheer you up with something completely silly?
+R0803 [most_likely_to teen awkward] Who is most likely to cheer before realising they have lost?
+R0804 [most_likely_to teen wholesome] Who is most likely to keep a drawing a little child gave them?
+R0805 [most_likely_to teen wholesome] Who is most likely to lose on purpose so a little kid can smile?
+R0806 [most_likely_to teen funny] Who is most likely to treat choosing socks like a major life decision?
+R0807 [most_likely_to teen wholesome] Who is most likely to give you honest help choosing what to wear?
+R0808 [most_likely_to adult savage] Who is most likely to forget a date their partner circled in red?
+R0809 [most_likely_to teen funny] Who is most likely to claim a random tree stick as a treasured collection?
+R0810 [most_likely_to adult funny] Who is most likely to claim their partner's correct answer as their own?
+R0811 [most_likely_to teen competitive] Who is most likely to claim the question was unfair only when they get it wrong?
+R0812 [most_likely_to teen wholesome] Who is most likely to clap the loudest for a friend who is nervous?
+R0813 [most_likely_to teen mysterious] Who is most likely to disappear exactly when the table needs clearing?
+R0814 [most_likely_to adult wholesome] Who is most likely to defend their partner even when the partner is clearly wrong?
+R0815 [most_likely_to adult awkward] Who is most likely to say "I am fine" while loudly closing cupboards?
+R0816 [most_likely_to teen mysterious] Who is most likely to own an item of clothing nobody has ever seen?
+R0817 [most_likely_to teen funny] Who is most likely to start a club and be its only member for a year?
+R0818 [most_likely_to teen mysterious] Who is most likely to be secretly rich from saving every coin?
+R0819 [most_likely_to teen wholesome] Who is most likely to lend you their jumper the second you look cold?
+R0820 [most_likely_to teen competitive] Who is most likely to run their own company and still compete with staff?
+R0821 [most_likely_to teen competitive] Who is most likely to secretly compare your group with every other group?
+R0822 [most_likely_to teen mysterious] Who is most likely to have a second hobby that completely contradicts the first?
+R0823 [most_likely_to adult funny] Who is most likely to be completely lost when their partner leaves for two days?
+R0824 [most_likely_to teen chaotic] Who is most likely to leave home with two completely different shoes?
+R0825 [most_likely_to teen awkward] Who is most likely to forget the words and hum very confidently?
+R0826 [most_likely_to adult savage] Who is most likely to promise "we will be there" without consulting anyone?
+R0827 [most_likely_to teen chaotic] Who is most likely to save the only copy of the work somewhere nobody can find?
+R0828 [most_likely_to teen savage] Who is most likely to copy your style and say they thought of it first?
+R0829 [most_likely_to teen competitive] Who is most likely to insist their costume should have won the prize?
+R0830 [most_likely_to teen competitive] Who is most likely to count how many times they got picked before others?
+R0831 [most_likely_to teen chaotic] Who is most likely to get glitter on people who never went near the craft table?
+R0832 [most_likely_to adult funny] Who is most likely to redo their partner's half of a shared craft?
+R0833 [most_likely_to teen funny] Who is most likely to have five half-finished hobbies in one cupboard?
+R0834 [most_likely_to adult funny] Who is most likely to reorganise the cupboards while their partner is out?
+R0835 [most_likely_to teen competitive] Who is most likely to go quiet and dangerous when a quiz starts?
+R0836 [most_likely_to teen reckless] Who is most likely to try the hardest move on their first day of anything?
+R0837 [most_likely_to teen funny] Who is most likely to negotiate their pay on the first day of their first job?
+R0838 [most_likely_to teen competitive] Who is most likely to keep playing after everyone else has declared it over?
+R0839 [most_likely_to teen wholesome] Who is most likely to defend you when you are not in the room?
+R0840 [most_likely_to teen savage] Who is most likely to disagree just because someone else said it first?
+R0841 [most_likely_to teen wholesome] Who is most likely to end up doing a job that helps lots of people?
+R0842 [most_likely_to teen reckless] Who is most likely to risk everything on the final turn for the drama?
+R0843 [most_likely_to adult funny] Who is most likely to be taken home early by a partner's single raised eyebrow?
+R0844 [most_likely_to teen wholesome] Who is most likely to notice you have not eaten and quietly sort it out?
+R0845 [most_likely_to teen awkward] Who is most likely to laugh at a sad part because of something else entirely?
+R0846 [most_likely_to teen awkward] Who is most likely to get excited about a surprise meant for someone else?
+R0847 [most_likely_to teen savage] Who is most likely to leave the hardest puzzle pieces for everyone else?
+R0848 [most_likely_to teen chaotic] Who is most likely to get everyone else in trouble while staying invisible?
+R0849 [most_likely_to teen wholesome] Who is most likely to let someone else answer the one question they know well?
+R0850 [most_likely_to teen competitive] Who is most likely to be unable to let someone else have the last word?
+R0851 [most_likely_to teen wholesome] Who is most likely to notice one teammate is struggling before anyone else?
+R0852 [most_likely_to teen competitive] Who is most likely to make employee of the month and mention it forever?
+R0853 [most_likely_to teen mysterious] Who is most likely to end up with a job nobody here has ever heard of?
+R0854 [most_likely_to teen funny] Who is most likely to write a to-do list just to enjoy ticking it?
+R0855 [most_likely_to teen chaotic] Who is most likely to run the wrong way with enormous enthusiasm?
+R0856 [most_likely_to adult mysterious] Who is most likely to have an entire private language with their partner?
+R0857 [most_likely_to teen funny] Who is most likely to give a project update that is entirely optimism?
+R0858 [most_likely_to teen competitive] Who is most likely to keep a mental ranking of everyone's gifts?
+R0859 [most_likely_to teen wholesome] Who is most likely to explain the rules again without making you feel silly?
+R0860 [most_likely_to teen awkward] Who is most likely to stay on the job an extra hour because nobody said leave?
+R0861 [most_likely_to teen competitive] Who is most likely to make their whole family practise for a holiday quiz?
+R0862 [most_likely_to teen awkward] Who is most likely to wave to their family in the middle of a performance?
+R0863 [most_likely_to teen reckless] Who is most likely to reorder the family seating and dare anyone to object?
+R0864 [most_likely_to teen funny] Who is most likely to get a standing ovation for finally finding their keys?
+R0865 [most_likely_to teen competitive] Who is most likely to insist on a rematch until they finally win?
+R0866 [most_likely_to teen awkward] Who is most likely to praise a meal before finding out nobody at home made it?
+R0867 [most_likely_to teen chaotic] Who is most likely to shout the answer before the question is finished?
+R0868 [most_likely_to teen awkward] Who is most likely to trip over nothing and then stare at the floor?
+R0869 [most_likely_to adult wholesome] Who is most likely to know their partner needs food before they do?
+R0870 [most_likely_to teen awkward] Who is most likely to introduce two people and forget both names?
+R0871 [most_likely_to teen mysterious] Who is most likely to keep a secret so well they forget it themselves?
+R0872 [most_likely_to teen wholesome] Who is most likely to patch up two friends who are not speaking?
+R0873 [most_likely_to teen reckless] Who is most likely to suggest a ghost story and then need the light on?
+R0874 [most_likely_to teen competitive] Who is most likely to keep a winning streak going by refusing to play again?
+R0875 [most_likely_to teen awkward] Who is most likely to say goodbye four times before actually leaving?
+R0876 [most_likely_to teen wholesome] Who is most likely to make a handmade present that makes someone tear up?
+R0877 [most_likely_to teen awkward] Who is most likely to start a handshake when the other person wants a wave?
+R0878 [most_likely_to teen competitive] Who is most likely to practise their handshake to seem stronger than a rival?
+R0879 [most_likely_to teen reckless] Who is most likely to say yes before hearing what the plan is?
+R0880 [most_likely_to teen competitive] Who is most likely to refuse help with a puzzle for a whole weekend?
+R0881 [most_likely_to teen mysterious] Who is most likely to know every hiding place in their own house?
+R0882 [most_likely_to teen mysterious] Who is most likely to have snacks hidden somewhere right now?
+R0883 [most_likely_to teen mysterious] Who is most likely to vanish on a trip and return holding a strange souvenir?
+R0884 [most_likely_to teen chaotic] Who is most likely to lose the thing they are holding during the search?
+R0885 [most_likely_to adult savage] Who is most likely to get lectured by their partner on the way home tonight?
+R0886 [most_likely_to teen savage] Who is most likely to say "that was my idea" about your idea?
+R0887 [most_likely_to teen mysterious] Who is most likely to be spotted somewhere and insist it was not them?
+R0888 [most_likely_to teen reckless] Who is most likely to interrupt a serious moment with a terrible joke?
+R0889 [most_likely_to teen funny] Who is most likely to name their savings jar and speak to it kindly?
+R0890 [most_likely_to teen mysterious] Who is most likely to be keeping a notebook about all of us?
+R0891 [most_likely_to teen competitive] Who is most likely to keep a secret tally of who tidied more?
+R0892 [most_likely_to teen funny] Who is most likely to know the whole room's names within five minutes?
+R0893 [most_likely_to teen mysterious] Who is most likely to finish all their work before anyone knows it was set?
+R0894 [most_likely_to teen mysterious] Who is most likely to know something is wrong before you say a word?
+R0895 [most_likely_to teen mysterious] Who is most likely to secretly understand every language being whispered nearby?
+R0896 [most_likely_to teen mysterious] Who is most likely to have a surprising second language up their sleeve?
+R0897 [most_likely_to teen awkward] Who is most likely to sit through the wrong lesson rather than walk out?
+R0898 [most_likely_to adult chaotic] Who is most likely to lock themselves and their partner out in pyjamas?
+R0899 [most_likely_to teen competitive] Who is most likely to stay up longest purely so they can say they won?
+R0900 [most_likely_to adult spicy] Who is most likely to give their partner a look that the whole room understands?
+R0901 [most_likely_to adult competitive] Who is most likely to sulk if their couple loses tonight?
+R0902 [most_likely_to adult awkward] Who is most likely to mix up a memory with one their partner was not in?
+R0903 [most_likely_to teen wholesome] Who is most likely to save a seat for someone they have only just met?
+R0904 [most_likely_to teen reckless] Who is most likely to take the microphone when nobody has offered it?
+R0905 [most_likely_to teen chaotic] Who is most likely to spill something on a new outfit within minutes?
+R0906 [most_likely_to teen savage] Who is most likely to remind you of an old mistake at the perfect moment?
+R0907 [most_likely_to teen reckless] Who is most likely to volunteer to go first at something nobody understands?
+R0908 [most_likely_to teen awkward] Who is most likely to read out the notes to themselves during a presentation?
+R0909 [most_likely_to teen wholesome] Who is most likely to still organise our reunions when we are old?
+R0910 [most_likely_to adult funny] Who is most likely to be their partner's unpaid and unwilling tech support?
+R0911 [most_likely_to teen funny] Who is most likely to say their room is tidy while standing on a pile?
+R0912 [most_likely_to teen wholesome] Who is most likely to swap places so a friend can sit with someone they like talking to?
+R0913 [most_likely_to adult mysterious] Who is most likely to have a secret savings pot for their partner?
+R0914 [most_likely_to teen competitive] Who is most likely to practise in secret and then say they are just winging it?
+R0915 [most_likely_to teen competitive] Who is most likely to turn washing up into a speed record?
+R0916 [most_likely_to teen awkward] Who is most likely to answer the register for the wrong name?
+R0917 [most_likely_to teen mysterious] Who is most likely to turn out to be related to someone surprising?
+R0918 [most_likely_to teen funny] Who is most likely to give a very serious speech about the right way to make toast?
+R0919 [most_likely_to teen mysterious] Who is most likely to have a secret winning strategy written down somewhere?
+R0920 [most_likely_to teen reckless] Who is most likely to perform an accent in front of someone who actually has it?
+R0921 [most_likely_to teen savage] Who is most likely to critique a talent act they could never attempt?
+R0922 [most_likely_to adult savage] Who is most likely to act tough here and use a baby voice at home?
+R0923 [most_likely_to teen awkward] Who is most likely to act out the answer in charades by saying it?
+R0924 [most_likely_to teen savage] Who is most likely to act surprised that the shared snacks are suddenly gone?
+R0925 [most_likely_to teen savage] Who is most likely to get grounded and act like a wronged hero?
+R0926 [most_likely_to adult wholesome] Who is most likely to recreate an old date without telling their partner why?
+R0927 [most_likely_to teen funny] Who is most likely to narrate their own life while doing something ordinary?
+R0928 [most_likely_to adult spicy] Who is most likely to whisper something that makes their partner want to leave immediately?
+R0929 [most_likely_to teen reckless] Who is most likely to tell an adult they are wrong, politely but firmly?
+R0930 [most_likely_to teen reckless] Who is most likely to tell the truth when everyone agreed to keep it polite?
+R0931 [most_likely_to teen awkward] Who is most likely to tell a joke, miss the ending and explain it anyway?
+R0932 [most_likely_to teen wholesome] Who is most likely to remember your big test and ask how it went?
+R0933 [most_likely_to adult funny] Who is most likely to end every story with "ask my partner, they remember"?
+R0934 [most_likely_to teen wholesome] Who is most likely to share their last snack without being asked?
+R0935 [most_likely_to adult savage] Who is most likely to tell their partner's story better than the partner can?
+R0936 [most_likely_to teen chaotic] Who is most likely to tell a new person their most bizarre story first?
+R0937 [most_likely_to teen reckless] Who is most likely to tell the family their holiday plan is boring?
+R0938 [most_likely_to teen wholesome] Who is most likely to share credit even when they did most of the work?
+R0939 [most_likely_to adult romantic] Who is most likely to remember exactly what their partner wore on day one?
+R0940 [most_likely_to teen chaotic] Who is most likely to plan a day out and forget to tell anyone the time?
+R0941 [most_likely_to adult chaotic] Who is most likely to tell their partner about tonight's plans at the doorstep?
+R0942 [most_likely_to teen savage] Who is most likely to tell on a sibling with dramatic sound effects?
+R0943 [most_likely_to teen awkward] Who is most likely to share gossip with the very person it is about?
+R0944 [most_likely_to teen mysterious] Who is most likely to reveal a skill nobody knew about at the last second?
+R0945 [most_likely_to adult awkward] Who is most likely to tell the group something their partner labelled private?
+R0946 [most_likely_to teen wholesome] Who is most likely to remember a small thing you mentioned once?
+R0947 [most_likely_to adult romantic] Who is most likely to leave the party early just to have their partner alone?
+R0948 [most_likely_to teen reckless] Who is most likely to spend their birthday money before it arrives?
+R0949 [most_likely_to adult wholesome] Who is most likely to make their partner a birthday cake from scratch and nearly succeed?
+R0950 [most_likely_to teen competitive] Who is most likely to measure the cake slices to check they are equal?
+R0951 [most_likely_to teen competitive] Who is most likely to secretly practise a party game before coming?
+R0952 [most_likely_to teen funny] Who is most likely to greet a dog before greeting the humans?
+R0953 [most_likely_to teen savage] Who is most likely to take the best bed and call it first come first served?
+R0954 [most_likely_to teen funny] Who is most likely to defend an outfit by calling it a future trend?
+R0955 [most_likely_to teen savage] Who is most likely to call themselves an expert after one video tutorial?
+R0956 [most_likely_to teen reckless] Who is most likely to ask the head teacher the question everyone is whispering?
+R0957 [most_likely_to teen mysterious] Who is most likely to have a survival kit in their school bag?
+R0958 [most_likely_to adult funny] Who is most likely to take a friendly evening class far too seriously beside their partner?
+R0959 [most_likely_to teen awkward] Who is most likely to call a teacher by the name they use at home?
+R0960 [most_likely_to teen chaotic] Who is most likely to reorganise the whole room instead of doing homework?
+R0961 [most_likely_to teen mysterious] Who is most likely to know exactly who started a harmless school rumour?
+R0962 [most_likely_to teen competitive] Who is most likely to start a long-running feud over a school raffle?
+R0963 [most_likely_to teen funny] Who is most likely to give the class pet a full life story?
+R0964 [most_likely_to teen competitive] Who is most likely to need to be first out of the classroom?
+R0965 [most_likely_to teen funny] Who is most likely to retell a small event until it sounds like an adventure film?
+R0966 [most_likely_to adult romantic] Who is most likely to keep a cinema ticket from an early date for decades?
+R0967 [most_likely_to teen chaotic] Who is most likely to knock over a holiday decoration while showing it off?
+R0968 [most_likely_to teen mysterious] Who is most likely to have solved the ending halfway through the film?
+R0969 [most_likely_to teen reckless] Who is most likely to sign up for a talent show on a sudden feeling?
+R0970 [most_likely_to teen savage] Who is most likely to spoil a film while promising not to?
+R0971 [most_likely_to teen competitive] Who is most likely to race a sibling for the front seat before anyone speaks?
+R0972 [most_likely_to teen competitive] Who is most likely to make walking to class into a race?
+R0973 [most_likely_to teen competitive] Who is most likely to race you up the stairs without telling you it started?
+R0974 [most_likely_to teen funny] Who is most likely to become team leader and then delegate absolutely everything?
+R0975 [most_likely_to teen mysterious] Who is most likely to have been secretly good at sport all along?
+R0976 [most_likely_to adult funny] Who is most likely to blame their partner the moment the team falls behind?
+R0977 [most_likely_to teen wholesome] Who is most likely to make the newest team member feel like they belong?
+R0978 [most_likely_to teen wholesome] Who is most likely to cheer for the other team when they do something brilliant?
+R0979 [most_likely_to adult savage] Who is most likely to coach their partner loudly and help nobody?
+R0980 [most_likely_to adult funny] Who is most likely to switch sides if the other team offers snacks?
+R0981 [most_likely_to teen awkward] Who is most likely to fall asleep on the bus with their mouth wide open?
+R0982 [most_likely_to teen competitive] Who is most likely to train for a game that is pure luck?
+R0983 [most_likely_to teen funny] Who is most likely to turn up to a casual day dressed for a wedding?
+R0984 [most_likely_to adult romantic] Who is most likely to cry harder than their partner at their own wedding?
+R0985 [never_have_i_ever teen nostalgic] Never have I ever lost a soft toy and mourned it properly.
+R0986 [never_have_i_ever adult reckless] Never have I ever bet a week of dishes on something I could not win.
+R0987 [never_have_i_ever teen funny] Never have I ever swapped rooms, chairs or chores by clever trickery.
+R0988 [never_have_i_ever teen savage] Never have I ever pretended not to hear my name when a chore was coming.
+R0989 [never_have_i_ever adult spicy] Never have I ever flirted with my partner to get out of a chore.
+R0990 [never_have_i_ever teen funny] Never have I ever cleaned by shoving everything into one cupboard.
+R0991 [never_have_i_ever teen nostalgic] Never have I ever eaten my whole packed lunch before the trip even arrived.
+R0992 [never_have_i_ever adult romantic] Never have I ever planned our future house while my partner discussed dinner.
+R0993 [never_have_i_ever teen funny] Never have I ever sent a relative's gift list back with extra items added.
+R0994 [never_have_i_ever adult reckless] Never have I ever blurted out a marriage hint in front of relatives.
+R0995 [never_have_i_ever teen icebreaker] Never have I ever been mistaken for a sibling or cousin.
+R0996 [never_have_i_ever teen savage] Never have I ever used a younger relative as my excuse to leave early.
+R0997 [never_have_i_ever teen savage] Never have I ever faked joy over socks from a relative.
+R0998 [never_have_i_ever teen reckless] Never have I ever tried to sell something I made to a relative at full price.
+R0999 [never_have_i_ever teen funny] Never have I ever performed a concert using a hairbrush and a very serious face.
+R1000 [never_have_i_ever teen savage] Never have I ever been the reason a group game had to add a new rule.
+R1001 [never_have_i_ever teen funny] Never have I ever taken a game far too seriously with a child half my age.
+R1002 [never_have_i_ever teen savage] Never have I ever pretended to be busy to avoid playing a sibling's game.
+R1003 [never_have_i_ever teen funny] Never have I ever flipped a board or scattered pieces when a game went badly.
+R1004 [never_have_i_ever teen savage] Never have I ever taken the best item in a game and played innocent.
+R1005 [never_have_i_ever teen icebreaker] Never have I ever been far better at a game than people expected.
+R1006 [never_have_i_ever teen mysterious] Never have I ever discovered a hidden bit of a game and told nobody.
+R1007 [never_have_i_ever teen awkward] Never have I ever celebrated too early and lost the game right after.
+R1008 [never_have_i_ever teen reckless] Never have I ever challenged an expert at a game just to see what happened.
+R1009 [never_have_i_ever teen nostalgic] Never have I ever talked to the characters in a game as if they could hear.
+R1010 [never_have_i_ever teen funny] Never have I ever named a game character something I later regretted.
+R1011 [never_have_i_ever teen mysterious] Never have I ever read the answers to a puzzle game and claimed genius.
+R1012 [never_have_i_ever teen funny] Never have I ever been so competitive about a tiny game that others stopped playing.
+R1013 [never_have_i_ever teen reckless] Never have I ever paused a game at the exact moment someone else was winning.
+R1014 [never_have_i_ever adult spicy] Never have I ever whispered something to my partner that would end this game.
+R1015 [never_have_i_ever teen savage] Never have I ever rigged a family holiday game in my own favour.
+R1016 [never_have_i_ever teen deep] Never have I ever quit a game because losing made me really upset.
+R1017 [never_have_i_ever teen funny] Never have I ever given a plant a pep talk so it would not die.
+R1018 [never_have_i_ever teen funny] Never have I ever agreed to a chore and waited until someone else did it.
+R1019 [never_have_i_ever teen savage] Never have I ever doubted a friend's holiday story and waited for it to fall apart.
+R1020 [never_have_i_ever teen nostalgic] Never have I ever waited by the window for a holiday visitor to arrive.
+R1021 [never_have_i_ever teen deep] Never have I ever missed home on a holiday I had been waiting months for.
+R1022 [never_have_i_ever teen icebreaker] Never have I ever lived somewhere that people here have never heard of.
+R1023 [never_have_i_ever teen funny] Never have I ever helped ruin a festive meal and blamed the oven.
+R1024 [never_have_i_ever teen reckless] Never have I ever told a family cook the truth about their new recipe.
+R1025 [never_have_i_ever teen funny] Never have I ever finished something from the fridge that had a name on it.
+R1026 [never_have_i_ever teen awkward] Never have I ever had to put items back because I counted my money wrong.
+R1027 [never_have_i_ever teen savage] Never have I ever borrowed money from a sibling and waited for them to forget.
+R1028 [never_have_i_ever teen funny] Never have I ever bought something useless in a gift shop just to feel included.
+R1029 [never_have_i_ever teen deep] Never have I ever felt guilty after buying something I really wanted.
+R1030 [never_have_i_ever teen mysterious] Never have I ever found forgotten money and felt like a genius.
+R1031 [never_have_i_ever teen funny] Never have I ever lost money and found it in the washing.
+R1032 [never_have_i_ever teen mysterious] Never have I ever had a secret stash of money for one very specific thing.
+R1033 [never_have_i_ever teen funny] Never have I ever run a pretend shop and refused to give refunds.
+R1034 [never_have_i_ever teen mysterious] Never have I ever moved the biscuit tin so only I knew where it was.
+R1035 [never_have_i_ever teen mysterious] Never have I ever woken to find that someone had moved me or my things.
+R1036 [never_have_i_ever adult funny] Never have I ever claimed to love my partner's dancing to protect their pride.
+R1037 [never_have_i_ever teen reckless] Never have I ever started a sing-along on a trip and been left singing alone.
+R1038 [never_have_i_ever teen savage] Never have I ever watched a friend sing badly and told them to go again.
+R1039 [never_have_i_ever teen funny] Never have I ever set off a kitchen alarm while making something simple.
+R1040 [never_have_i_ever adult awkward] Never have I ever pretended to sleep to avoid finishing a relationship talk.
+R1041 [never_have_i_ever teen mysterious] Never have I ever heard a noise at night and blamed the fridge to feel brave.
+R1042 [never_have_i_ever teen funny] Never have I ever had a conversation in my sleep that others still quote.
+R1043 [never_have_i_ever teen funny] Never have I ever turned a quiet sleepover into a midnight redecoration.
+R1044 [never_have_i_ever teen reckless] Never have I ever stayed up all night just to say that I had.
+R1045 [never_have_i_ever teen funny] Never have I ever taken a club meeting completely off topic on purpose.
+R1046 [never_have_i_ever adult spicy] Never have I ever used a kiss to win an argument I was losing.
+R1047 [never_have_i_ever adult spicy] Never have I ever replayed a kiss in my head during a serious conversation.
+R1048 [never_have_i_ever adult romantic] Never have I ever delayed leaving just to get one more goodbye kiss.
+R1049 [never_have_i_ever adult awkward] Never have I ever gone in for a kiss while they went for a hug.
+R1050 [never_have_i_ever teen funny] Never have I ever invented a sleepover rule that only benefited me.
+R1051 [never_have_i_ever adult nostalgic] Never have I ever invented an errand just to bump into my partner.
+R1052 [never_have_i_ever teen awkward] Never have I ever forgotten my lines and invented completely new ones.
+R1053 [never_have_i_ever teen funny] Never have I ever given a fake reason for laughing because the real one was silly.
+R1054 [never_have_i_ever teen funny] Never have I ever "accidentally" given a sibling the controller that was not connected.
+R1055 [never_have_i_ever teen deep] Never have I ever acted annoyed when I was actually feeling left out.
+R1056 [never_have_i_ever teen mysterious] Never have I ever worked out a surprise and then acted shocked anyway.
+R1057 [never_have_i_ever teen funny] Never have I ever acted deeply tired to get out of the last drill.
+R1058 [never_have_i_ever adult deep] Never have I ever acted unbothered while desperately wanting my partner to fuss over me.
+R1059 [never_have_i_ever teen icebreaker] Never have I ever won a prize purely by luck and acted skilled.
+R1060 [never_have_i_ever adult spicy] Never have I ever made the first move and acted as if they had.
+R1061 [never_have_i_ever teen funny] Never have I ever added a detail to a silly rumour just to improve it.
+R1062 [never_have_i_ever teen awkward] Never have I ever had to admit that my exciting news was not actually true.
+R1063 [never_have_i_ever teen awkward] Never have I ever hidden vegetables somewhere instead of admitting I did not want them.
+R1064 [never_have_i_ever teen reckless] Never have I ever asked an adult to prove why their rule made sense.
+R1065 [never_have_i_ever teen funny] Never have I ever caused a laughing fit that woke an adult at a sleepover.
+R1066 [never_have_i_ever teen deep] Never have I ever said I did not want to go because I could not afford it.
+R1067 [never_have_i_ever teen deep] Never have I ever been afraid of the dark at an age when I claimed not to be.
+R1068 [never_have_i_ever teen deep] Never have I ever been afraid that my friends and I will drift apart.
+R1069 [never_have_i_ever teen reckless] Never have I ever said "I know how to do that" and learnt it in secret afterwards.
+R1070 [never_have_i_ever adult awkward] Never have I ever agreed with another couple against my own partner.
+R1071 [never_have_i_ever teen funny] Never have I ever talked to someone at a sleepover for ages after they fell asleep.
+R1072 [never_have_i_ever teen awkward] Never have I ever stood in the wrong group for ages before anyone told me.
+R1073 [never_have_i_ever adult deep] Never have I ever realised mid-argument that we actually agreed.
+R1074 [never_have_i_ever adult funny] Never have I ever agreed to plans hoping my partner would cancel first.
+R1075 [never_have_i_ever teen funny] Never have I ever agreed to lead a group project by being too slow to say no.
+R1076 [never_have_i_ever teen funny] Never have I ever been the subject of a rumour and helped it along.
+R1077 [never_have_i_ever adult funny] Never have I ever let my partner teach me something I already knew.
+R1078 [never_have_i_ever adult deep] Never have I ever stayed angry only because I was too proud to cuddle.
+R1079 [never_have_i_ever adult mysterious] Never have I ever guessed a couple's news before they announced it.
+R1080 [never_have_i_ever teen icebreaker] Never have I ever answered to the wrong name because correcting them felt rude.
+R1081 [never_have_i_ever teen deep] Never have I ever wanted to be noticed for a talent but hid it anyway.
+R1082 [never_have_i_ever teen funny] Never have I ever had a costume come apart while everyone was watching.
+R1083 [never_have_i_ever teen funny] Never have I ever argued that a house rule did not apply to me on a technicality.
+R1084 [never_have_i_ever teen funny] Never have I ever had a full argument with someone only inside my head.
+R1085 [never_have_i_ever teen reckless] Never have I ever changed a clock to get around a time rule at home.
+R1086 [never_have_i_ever teen funny] Never have I ever arrived at practice on the completely wrong day.
+R1087 [never_have_i_ever adult mysterious] Never have I ever hidden a purchase until the right mood arrived.
+R1088 [never_have_i_ever adult nostalgic] Never have I ever asked a friend to decode something my partner once said.
+R1089 [never_have_i_ever adult deep] Never have I ever worried our futures were different before asking.
+R1090 [never_have_i_ever teen funny] Never have I ever exaggerated a hobby so much that I was asked to teach it.
+R1091 [never_have_i_ever teen savage] Never have I ever repeated a friend's funny mistake long after they asked me to stop.
+R1092 [never_have_i_ever teen awkward] Never have I ever asked for more at a friend's house and there was none.
+R1093 [never_have_i_ever teen reckless] Never have I ever asked for something huge so the smaller thing would sound reasonable.
+R1094 [never_have_i_ever adult deep] Never have I ever asked for reassurance by pretending to joke.
+R1095 [never_have_i_ever teen funny] Never have I ever been the first asleep and paid for it.
+R1096 [never_have_i_ever teen funny] Never have I ever treated a club fee as a reason to attend exactly twice.
+R1097 [never_have_i_ever teen awkward] Never have I ever bowed at the wrong time in front of an audience.
+R1098 [never_have_i_ever adult romantic] Never have I ever smelled my partner's clothes while they were away.
+R1099 [never_have_i_ever teen mysterious] Never have I ever sneaked away from a tour to look at something on my own.
+R1100 [never_have_i_ever teen funny] Never have I ever sent a ball somewhere it took a long time to get back from.

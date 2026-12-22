@@ -1,30 +1,18 @@
-"""Local concept registry for authored cards: build, search, check and audit.
+"""Concept overlap between cards: IDF-weighted word overlap plus coarse setting and action signatures.
 
-No model or network calls. It reads the database read-only and writes only the
-registry file and audit reports. Detection is lexical plus coarse setting/action
-signatures, so a pure paraphrase can still pass; editorial review stays required.
-
-    python content/authored/concepts.py build
-    python content/authored/concepts.py search "seagull steals chips on a ferry"
-    python content/authored/concepts.py check path/to/shard.jsonl [more.jsonl]
-    python content/authored/concepts.py audit
+No model or network calls, and the database is only read. Detection is lexical, so a
+pure paraphrase can still pass; editorial review stays required.
 """
 
 from __future__ import annotations
 
-import argparse
 from collections import Counter, defaultdict
-import json
 import math
 from pathlib import Path
 import re
 import sqlite3
-import sys
 
-ROOT = Path(__file__).resolve().parent
-DB = ROOT.parent.parent / "backend" / "db.sqlite3"
-REGISTRY = ROOT / "registry" / "concepts.sqlite"
-REPORTS = ROOT / "reports"
+DB = Path(__file__).resolve().parent.parent.parent / "backend" / "db.sqlite3"
 
 STOP = set("""a an the and or but if to of in on at for with without your you yours they them their theirs he she
 his her its it is are am was were be been being do does did done who whom which what when where why how that
@@ -189,143 +177,13 @@ class Index:
         return best
 
 
-def is_concept_hit(score: float, shared: int) -> bool:
-    return (score >= 0.40 and shared >= 2) or (score >= 0.30 and shared >= 3)
-
-
-def parts(key: str) -> tuple[str, str, int]:
-    match = re.match(r"(ag\d?_w\d+)_([a-z]+)_(\d+)$", key)
-    return (match.group(1), match.group(2), int(match.group(3))) if match else ("other", "", 0)
-
-
 def library_cards() -> list[dict]:
-    with sqlite3.connect(f"file:{DB.as_posix()}?mode=ro", uri=True) as db:
-        rows = db.execute(
-            "select t.canonical_key, t.game_id, t.maturity_bucket, t.targeting_type, t.primary_mood, l.prompt_text "
-            "from content_questiontemplate t join content_questionlocalization l on l.template_id = t.id "
-            "where l.locale = 'en' and l.is_archived = 0 and t.review_status != 'rejected' order by t.canonical_key"
-        ).fetchall()
-    return [dict(zip(("key", "game", "bucket", "targeting", "mood", "text"), row)) for row in rows]
-
-
-def shard_cards(paths) -> list[dict]:
-    cards = []
-    for path in paths:
-        for line in Path(path).read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                r = json.loads(line)
-                cards.append({"key": r["canonical_key"], "game": r["game_id"], "bucket": r["maturity_bucket"],
-                              "targeting": r["targeting_type"], "mood": r["primary_mood"],
-                              "text": r["localizations"]["en"]})
-    return cards
-
-
-def build(extra=()) -> int:
-    cards = library_cards() + shard_cards(extra)
-    Index(cards)
-    REGISTRY.parent.mkdir(exist_ok=True)
-    db = sqlite3.connect(REGISTRY)
-    with db:
-        db.execute("drop table if exists concepts")
-        db.execute("create virtual table concepts using fts5(key unindexed, game unindexed, setting, action, text, "
-                   "tokenize='porter unicode61')")
-        db.executemany("insert into concepts values (?,?,?,?,?)",
-                       [(c["key"], c["game"], c["setting"], c["action"], c["text"]) for c in cards])
+    """English cards already in the live database."""
+    db = sqlite3.connect(f"file:{DB.as_posix()}?mode=ro", uri=True)
+    rows = db.execute(
+        "select t.canonical_key, t.game_id, t.maturity_bucket, l.prompt_text "
+        "from content_questiontemplate t join content_questionlocalization l on l.template_id = t.id "
+        "where l.locale = 'en' and l.is_archived = 0 and t.review_status != 'rejected' order by t.canonical_key"
+    ).fetchall()
     db.close()
-    return len(cards)
-
-
-def search(query: str, limit: int = 5) -> list[tuple]:
-    words = [w for w in re.findall(r"[a-z]+", query.lower()) if w not in STOP and len(w) > 2]
-    if not words or not REGISTRY.is_file():
-        return []
-    db = sqlite3.connect(REGISTRY)
-    try:
-        return db.execute("select key, setting, action, text from concepts where concepts match ? order by rank limit ?",
-                          (" OR ".join(words), limit)).fetchall()
-    finally:
-        db.close()
-
-
-def collisions(new: list[dict], library: list[dict]) -> list[dict]:
-    index = Index(library + new)  # word weights must come from everything being compared
-    index.cards, index.postings = [], defaultdict(list)
-    for card in library:
-        index.add(card)
-    hits = []
-    for card in new:
-        score, shared, other = index.nearest(card)
-        if other and is_concept_hit(score, shared):
-            hits.append({"key": card["key"], "text": card["text"], "score": round(score, 2),
-                         "near_key": other["key"], "near_text": other["text"]})
-        index.add(card)
-    return hits
-
-
-def check(paths) -> list[dict]:
-    new = shard_cards(paths)
-    keys = {c["key"] for c in new}
-    return collisions(new, [c for c in library_cards() if c["key"] not in keys])
-
-
-def frame(text: str) -> str:
-    text = re.sub(r"\{[a-z0-9_]+\}", "{x}", text.lower())
-    return " ".join(re.findall(r"[a-z{}0-9']+", text)[:4])
-
-
-def audit() -> None:
-    cards = [c for c in library_cards() if c["key"].startswith("ag")]
-    cards.sort(key=lambda c: (parts(c["key"])[0], c["key"]))
-    hits = collisions(cards, [])
-    by_key = {parts(c["key"]): c for c in cards}
-    slot: Counter = Counter()
-    slot_total: Counter = Counter()
-    for (wave, role, number), card in by_key.items():
-        prefix, _, n = wave.rpartition("_w")
-        earlier = by_key.get((f"{prefix}_w{int(n) - 1:02d}", role, number)) if n.isdigit() else None
-        if earlier:
-            slot_total[wave] += 1
-            a, b = card["stems"], earlier["stems"]
-            if a and b and len(a & b) / len(a | b) >= 0.18 and card["game"] == earlier["game"]:
-                slot[wave] += 1
-    frames = Counter(frame(c["text"]) for c in cards)
-    words = Counter(w for c in cards for w in c["stems"])
-    wave_total = Counter(parts(c["key"])[0] for c in cards)
-    wave_hits = Counter(parts(h["key"])[0] for h in hits)
-    summary = {
-        "cards": len(cards),
-        "concept_hits": len(hits),
-        "concept_hits_by_wave": {w: [wave_hits[w], wave_total[w]] for w in sorted(wave_total)},
-        "same_slot_echo_by_wave": {w: [slot[w], slot_total[w]] for w in sorted(slot_total)},
-        "cards_opening_with_a_frame_used_10_times_or_more": sum(n for n in frames.values() if n >= 10),
-        "top_opening_frames": frames.most_common(20),
-        "top_words": words.most_common(40),
-    }
-    REPORTS.mkdir(exist_ok=True)
-    (REPORTS / "concept_audit.json").write_text(
-        json.dumps({"summary": summary, "hits": hits}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(summary, ensure_ascii=False))
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["build", "search", "check", "audit"])
-    parser.add_argument("values", nargs="*")
-    args = parser.parse_args()
-    sys.stdout.reconfigure(encoding="utf-8")
-    if args.command == "build":
-        print(f"{build(args.values):,} concepts in {REGISTRY}")
-    elif args.command == "search":
-        for key, setting, action, text in search(" ".join(args.values)):
-            print(f"{key} [{setting}/{action}] {text}")
-    elif args.command == "check":
-        hits = check(args.values)
-        for h in hits:
-            print(f"{h['key']} {h['score']}: {h['text']}\n    ~ {h['near_key']}: {h['near_text']}")
-        print(f"{len(hits)} concept collisions")
-    else:
-        audit()
-
-
-if __name__ == "__main__":
-    main()
+    return [dict(zip(("key", "game", "bucket", "text"), row)) for row in rows]

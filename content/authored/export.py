@@ -38,7 +38,7 @@ def database_metadata() -> dict[str, dict]:
 def staged() -> list[dict]:
     database = database_metadata()
     wave6 = {}
-    for path in library.stage5_checkpoint.SHARDS.glob("w06_*.jsonl"):
+    for path in library.SHARDS.glob("w06_*.jsonl"):
         for line in path.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 row = json.loads(line)

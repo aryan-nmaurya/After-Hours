@@ -16,15 +16,20 @@ The bucket comes from the file name: normal_*, teen_*, adult_*, rel_*.
 from __future__ import annotations
 
 from collections import Counter, defaultdict
+from functools import cache
 from hashlib import sha256
 import json
+import os
+from pathlib import Path
 import re
 import sys
 
 import concepts
-import stage5_checkpoint
 
-STAGING = stage5_checkpoint.ROOT.parent / "staging"
+ROOT = Path(__file__).resolve().parent
+BACKEND = ROOT.parent.parent / "backend"
+SHARDS = ROOT / "batches" / "stage5_25000"  # wave 6 cards that the judged pool can still refer to
+STAGING = ROOT.parent / "staging"
 NEW, REVIEW, OUT = STAGING / "new", STAGING / "review", STAGING / "library"
 BUCKETS = {"normal": 2400, "teen": 4800, "adult": 4800, "rel": 3000}
 FRAME_LIMIT = 4  # cards allowed to open with the same five words
@@ -49,6 +54,27 @@ CONTACT = {"light": "light", "hug": "hug", "cheek": "forehead_cheek_kiss", "lip"
 COUPLE_TARGETING = {"MULTI_PAIR", "COUPLE_VS_COUPLE"}
 
 
+def write_json(path: Path, value) -> None:
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temp.replace(path)
+
+
+def setup_django() -> None:
+    """Load the backend so the live import rules check the cards."""
+    sys.path.insert(0, str(BACKEND))
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "afterhours.settings")
+    os.chdir(BACKEND)
+    import django
+
+    django.setup()
+    from apps.content import validators
+
+    # Cache pure string normalisation only; every comparison still happens.
+    for name in ("normalize_stem", "_tokenize_content", "_core_stemmed_tokens", "_strip_dedup_boilerplate"):
+        setattr(validators, name, cache(getattr(validators, name)))
+
+
 def record(key: str, bucket: str, game_code: str, category: str, line: str) -> dict:
     """Turn one authored line into an import record. Metadata only; the wording is untouched."""
     from apps.content.eligibility import ROMANTIC_WORDING
@@ -59,8 +85,9 @@ def record(key: str, bucket: str, game_code: str, category: str, line: str) -> d
     flags = [f for f in re.split(r"[\s,]+", cells[4].lower()) if f] if len(cells) > 4 else []
     game, kind = GAMES[game_code]
     names = set(re.findall(r"\{([a-z0-9_]+)\}", text))
-    if mood == "competitive" and game == "truth_or_dare":
-        mood = "chaotic"  # not an allowed mood for this game; only the tag changes, never the wording
+    # A mood the game does not allow is retagged; the wording never changes.
+    mood = {("truth_or_dare", "competitive"): "chaotic", ("never_have_i_ever", "chaotic"): "funny"}.get(
+        (game, mood), mood)
     contact = next((CONTACT[f] for f in flags if f in CONTACT), "none")
     relation = next((RELATIONS[f] for f in flags if f in RELATIONS), None)
 
@@ -193,7 +220,7 @@ def new_rows() -> list[dict]:
 
 
 def build() -> None:
-    stage5_checkpoint.setup_django()
+    setup_django()
     from apps.content.readability import reading_report
     from apps.content.validators import game_shape_problem, normalize_stem
     from apps.intelligence.agent_authoring import AuthoredTemplateRecord, _validate_record_deterministically
@@ -244,7 +271,10 @@ def build() -> None:
     seen = {normalize_stem(c["text"]) for c in index_cards}
     frames: Counter = Counter()
     accepted = []
-    for row, card in zip(checked, fresh_cards, strict=True):
+    # Cards a reviewer already kept go first, so a later batch can never push one out as a repeat.
+    _, kept = reviewed()
+    pairs = sorted(zip(checked, fresh_cards, strict=True), key=lambda pair: fingerprint(pair[0]) not in kept)
+    for row, card in pairs:
         stem = normalize_stem(card["text"])
         opener = re.sub(r"^(never have i ever|would you rather|who is most likely to|wrong answers only|"
                         r"two truths and a lie)\W*", "", row["localizations"]["en"].lower())
@@ -263,7 +293,7 @@ def build() -> None:
 
     (OUT / "new_checked.jsonl").write_text(
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in accepted), encoding="utf-8")
-    stage5_checkpoint.write_json(OUT / "retained.json", old)
+    write_json(OUT / "retained.json", old)
     (OUT / "rejected.txt").write_text("".join(f"{k}|{why}\n" for k, why in problems), encoding="utf-8")
     print(f"retained {len(old):,}; new authored {len(new):,}, passed checks {len(accepted):,}, "
           f"failed {len(problems):,}")
@@ -294,7 +324,7 @@ def review(per_file: int) -> None:
             lines.append(f'{short} [{row["game_id"]} {row["maturity_bucket"]} {row["primary_mood"]}] '
                          f'{row["localizations"]["en"]}{options}')
         (REVIEW / f"cards_{number:03d}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
-        stage5_checkpoint.write_json(REVIEW / f"index_{number:03d}.json", mapping)
+        write_json(REVIEW / f"index_{number:03d}.json", mapping)
         print(f"review/cards_{number:03d}.txt: {len(chunk)} cards")
 
 

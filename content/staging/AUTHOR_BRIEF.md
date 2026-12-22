@@ -19,6 +19,22 @@ Good: "Who is most likely to wave back at someone who was not waving at them?" /
 pretended to know a song and sung the wrong words loudly." / "Would you rather have your laugh sound like a
 goat, or sneeze glitter?" / "{player_name}, what lie did you keep up for far too long?"
 
+## What reviewers have been rejecting (about half of all cards)
+- Two flat preferences: "Swings or slides?", "Crusts on or off?", "remembered for cooking or jokes?".
+- Random fantasy with nothing to argue about: "spaghetti for hair or marshmallows for toes?".
+- Bland virtues and compliments: "make one person very happy or many people a little?".
+- `mlt` that is a plain skill or habit: "Who is most likely to win sports day?".
+What gets kept: something at stake between people at the table (pride, a small embarrassment, a friendship, a
+partner, a parent), or a picture so specific that someone at the table is instantly named.
+- wyr: "lose every board game or every argument to your partner?", "have your parents join your dance trend, or
+  your slang?"
+- tot: "Is a loud chewer worse than a slow walker?", "{player_name}, would {partner_name} say dishes tonight or
+  dishes tomorrow?"
+- mlt: "Who is most likely to give a perfect alibi before anyone accuses them?"
+
+A script also rejects a card that opens with the same five words as four earlier cards, and near-repeats of
+cards other writers made. Vary your openings and prefer unusual, specific ideas over the first one you think of.
+
 ## File format
 A section header, then one card per line: `mood|intensity|text|optionA;optionB|flags`
 Leave trailing fields off. A card with flags but no options is `mood|intensity|text||flags`.
