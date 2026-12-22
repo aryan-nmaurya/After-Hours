@@ -1,0 +1,1100 @@
+R0001 [this_or_that teen competitive] Would a secret code or a secret whistle keep your plans safer? (Code; Whistle)
+R0002 [this_or_that adult romantic] What says love more: warming your cold feet, or killing the spider? (Cold feet; Spider duty)
+R0003 [this_or_that teen wholesome] Get a friend's honest opinion before, or their comfort after? (Honesty before; Comfort after)
+R0004 [this_or_that normal funny] Elbows on the table: serious crime or comfortable rest? (Serious crime; Comfy rest)
+R0005 [this_or_that adult chaotic] A sneeze in a silent room: hold it in or commit completely? (Hold it in; Commit completely)
+R0006 [this_or_that adult chaotic] Cuddling in a heatwave: romantic commitment or plain madness? (Commitment; Madness)
+R0007 [this_or_that adult competitive] Harder to keep for a week: no complaining or no "I told you so"? (No complaining; No told-you-so)
+R0008 [this_or_that normal wholesome] Do family traditions matter most when they are sensible or completely silly? (Sensible; Silly)
+R0009 [this_or_that teen competitive] Quiet strategy or loud confidence: which scares your opponents more? (Quiet strategy; Loud confidence)
+R0010 [this_or_that adult icebreaker] Would you rate yourself a confident waver or a panicked half-nod? (Confident wave; Half-nod)
+R0011 [this_or_that teen funny] Worse seatmate: the elbow spreader or the constant leg jiggler? (Elbow spreader; Leg jiggler)
+R0012 [this_or_that adult spicy] Which is riskier on a first date, too much eye contact or too little? (Too much; Too little)
+R0013 [this_or_that adult competitive] In your couple, who would win a patience contest? (Me; My partner)
+R0014 [this_or_that adult competitive] Which gets fiercer at your table, Sunday seating or the remote control? (Seating; Remote)
+R0015 [this_or_that teen funny] Is a slow reply in a conversation worse than a fast interruption? (Slow reply; Interruption)
+R0016 [this_or_that adult chaotic] Which should be an emergency, an empty biscuit tin or a dead kettle? (Empty tin; Dead kettle)
+R0017 [this_or_that normal funny] {player_name}, would {partner_name} hide a biscuit for later or eat it at once? (Hide it; Eat it)
+R0018 [this_or_that adult funny] Which deserves a medal, restraining yourself from correcting or from laughing? (Not correcting; Not laughing)
+R0019 [this_or_that normal funny] Worse secret signal: a wink everyone sees or a cough nobody notices? (Obvious wink; Lost cough)
+R0020 [this_or_that normal funny] Should a fib to protect a surprise count as a fib at all? (Still a fib; Does not count)
+R0021 [this_or_that adult funny] Couples choose together: the spider gets a glass or gets the house? (Glass; Keeps house)
+R0022 [this_or_that adult wholesome] Is your couple's secret glue laughter or routine? (Laughter; Routine)
+R0023 [this_or_that adult funny] Couples choose: who gets the last word, the right one or the tired one? (Right one; Tired one)
+R0024 [this_or_that adult funny] Which deserves a fine, loud keyboard typing or loud crisp eating in quiet places? (Typing; Crisp eating)
+R0025 [this_or_that adult wholesome] {player_name}, does {partner_name} want cuddles first or space first after work? (Cuddles; Space)
+R0026 [this_or_that teen competitive] Memory games or reaction games: where is {player_name} more dangerous? (Memory; Reaction)
+R0027 [this_or_that normal funny] {player_name}, would {sibling_name} rather be a giant for a day or tiny for a day? (Giant; Tiny)
+R0028 [this_or_that teen wholesome] Would a great day need a plan, or a friend with no plan? (A plan; Just a friend)
+R0029 [this_or_that teen competitive] Would you pick luck or practice for one important raffle-and-riddle day? (Luck; Practice)
+R0030 [this_or_that normal chaotic] Rather deal with a robot that forgets or one that remembers everything you said? (Forgets; Remembers)
+R0031 [this_or_that adult wholesome] Pairs decide: more romantic, growing old noisily or growing old peacefully? (Noisily; Peacefully)
+R0032 [this_or_that adult wholesome] Table decides: is it sweeter to sit together or split up and reunite? (Together; Reunite)
+R0033 [this_or_that teen competitive] Who deserves more glory: the quiz genius or the lucky guesser? (Genius; Lucky guesser)
+R0034 [this_or_that adult romantic] Sharing one pair of earphones or sharing one dessert spoon? (Earphones; Spoon)
+R0035 [this_or_that adult romantic] Which says "I fancy you" louder, remembering details or inventing reasons to stay? (Remembering details; Reasons to stay)
+R0036 [this_or_that adult competitive] Whose directions would you trust: {couple_1_player_1}'s duo or {couple_2_player_1}'s? (First duo; Second duo)
+R0037 [this_or_that adult funny] Directions row: which of you insists they know a shortcut? (Me; My partner)
+R0038 [this_or_that adult funny] Worse to hear, "we need to talk" or "don't be mad, but"? (We need to talk; Don't be mad)
+R0039 [this_or_that adult competitive] Who would last longer in a polite-off, you or the person holding the door? (Me; Door holder)
+R0040 [this_or_that adult wholesome] Which friend is more precious, the one who drags you out or lets you stay in? (Drags me out; Lets me stay)
+R0041 [this_or_that adult romantic] Which would you frame, the first ticket stub or the first silly drawing? (Ticket stub; Silly drawing)
+R0042 [this_or_that adult chaotic] Would {player_name} rather start a neighbourhood rumour about ducks or gnomes? (Ducks; Gnomes)
+R0043 [this_or_that normal nostalgic] Were your earliest memories things that happened, or things you were told? (Happened; Was told)
+R0044 [this_or_that normal icebreaker] Do you want to know the end of a story early or be surprised? (Know early; Surprise)
+R0045 [this_or_that adult icebreaker] Early for everything or theatrically late? (Early; Theatrically late)
+R0046 [this_or_that teen chaotic] Is one late friend more stressful than three early ones? (One late; Three early)
+R0047 [this_or_that normal funny] Table manners judge: who is stricter in this family, the eldest woman or eldest man? (Eldest woman; Eldest man)
+R0048 [this_or_that adult nostalgic] Which friendship glue was stronger, a shared walk home or a shared enemy? (Walk home; Shared enemy)
+R0049 [this_or_that normal funny] A story grows each time: is that lying or good entertainment? (Lying; Entertainment)
+R0050 [this_or_that adult competitive] Harder to master, the graceful goodbye or the graceful entrance? (Goodbye; Entrance)
+R0051 [this_or_that teen icebreaker] Do secrets excite you, or make you nervous? (Excite; Nervous)
+R0052 [this_or_that adult icebreaker] Are you a plan-the-exit person or a last-to-leave person? (Plan the exit; Last to leave)
+R0053 [this_or_that teen icebreaker] Are you more likely to overshare or to under-explain? (Overshare; Under-explain)
+R0054 [this_or_that adult funny] Silent treatment or over-explaining: which is worse to receive from your partner? (Silence; Over-explaining)
+R0055 [this_or_that normal funny] Which is harder to hide: a giggle or a guilty face? (Giggle; Guilty face)
+R0056 [this_or_that adult nostalgic] Which did your family fight over more, the last yoghurt or the good seat? (Last yoghurt; Good seat)
+R0057 [this_or_that normal nostalgic] Old-fashioned manners: lovely things to keep or too much fuss? (Keep them; Too much fuss)
+R0058 [this_or_that teen icebreaker] New group: do you learn names fast or nod and hope? (Learn fast; Nod and hope)
+R0059 [this_or_that teen competitive] Would you rank being the fastest over being the sneakiest? (Fastest; Sneakiest)
+R0060 [this_or_that teen chaotic] Trust the friend with a map, or the friend with "a feeling"? (The map; The feeling)
+R0061 [this_or_that normal wholesome] Which feels nicer: being remembered for your name or for what you like? (My name; What I like)
+R0062 [this_or_that teen funny] Is "I'm on my way" a promise or just a feeling? (A promise; A feeling)
+R0063 [this_or_that adult romantic] Which would you miss first, their terrible jokes or their warm feet? (Terrible jokes; Warm feet)
+R0064 [this_or_that teen chaotic] Honest friend with no filter, or kind friend who fibs a little? (No filter; Kind fibs)
+R0065 [this_or_that adult funny] Which is worse to find, one wet teaspoon or one wet towel? (Wet teaspoon; Wet towel)
+R0066 [this_or_that adult wholesome] Love you more: the one who listens or the one who fixes it? (Listener; Fixer)
+R0067 [this_or_that teen funny] Would you hire a very honest robot or a very flattering parrot? (Honest robot; Flattering parrot)
+R0068 [this_or_that teen chaotic] Friend with twelve ideas and no plan, or one plan and no flexibility? (Twelve ideas; One strict plan)
+R0069 [this_or_that normal competitive] On a treasure hunt, do you follow the map reader or the lucky guesser? (Map reader; Lucky guesser)
+R0070 [this_or_that adult wholesome] Which would you keep forever, the handwriting of someone or their laugh? (Handwriting; Laugh)
+R0071 [this_or_that teen competitive] Is second place more painful than fourth? (Second; Fourth)
+R0072 [this_or_that teen wholesome] Would you keep one friend's secret hideout or your own? (Theirs; Mine)
+R0073 [this_or_that teen wholesome] In ten years, same friends and new town, or same town and new friends? (Same friends; Same town)
+R0074 [this_or_that teen chaotic] Would you rather referee your siblings or your friends? (Siblings; Friends)
+R0075 [this_or_that teen funny] Is a frog's opinion of you worth more than a squirrel's? (Frog; Squirrel)
+R0076 [this_or_that teen funny] Who should get the last slice: the hungriest or the funniest? (Hungriest; Funniest)
+R0077 [this_or_that teen nostalgic] Scooter or skates: which gave you your proudest wobble? (Scooter; Skates)
+R0078 [this_or_that adult spicy] Playing hard to get with your own partner: genius or pointless? (Genius; Pointless)
+R0079 [this_or_that adult chaotic] Greater household mystery, the lone glove or the lidless tub? (Lone glove; Lidless tub)
+R0080 [this_or_that teen funny] Would a goat or a magpie be worse to lend things to? (Goat; Magpie)
+R0081 [this_or_that teen wholesome] Be the one who starts traditions, or the one who keeps them going? (Start them; Keep them)
+R0082 [this_or_that teen competitive] Would you trade all your good luck for one unbeatable skill? (Keep the luck; Take the skill)
+R0083 [this_or_that adult romantic] Which would you choose, being missed after an hour or greeted like a week? (Missed after an hour; Huge welcome)
+R0084 [this_or_that adult icebreaker] Do you finish other people's sentences or lose your own halfway? (Finish theirs; Lose mine)
+R0085 [this_or_that teen icebreaker] Do you hum when happy, or go suspiciously organised? (Hum; Organise)
+R0086 [this_or_that adult spicy] Which is more tempting, someone who plays hard to get or plainly says they like you? (Hard to get; Says it plainly)
+R0087 [this_or_that adult funny] Who has the harder job, the romantic one or the practical one? (Romantic one; Practical one)
+R0088 [this_or_that teen nostalgic] Did you miss naps more than you ever hated them? (Miss naps; Still hate them)
+R0089 [this_or_that adult romantic] Which would melt you, hearing your name said softly or your silly nickname said loudly? (Soft name; Loud nickname)
+R0090 [this_or_that normal wholesome] Which is kinder: laughing at a joke you've heard, or saying you've heard it? (Laugh anyway; Admit it)
+R0091 [this_or_that adult romantic] Sweeter: being introduced proudly or being held quietly under the table? (Proud introduction; Quiet hand)
+R0092 [this_or_that adult funny] Stealing the hoodie or stealing the warm spot: which is true love? (Hoodie; Warm spot)
+R0093 [this_or_that adult funny] A wink at the wrong person: laugh it off or move house? (Laugh it off; Move house)
+R0094 [this_or_that adult funny] Worse houseguest: the one who tidies or the one who sprawls? (The tidier; The sprawler)
+R0095 [this_or_that teen competitive] Is it worse to lose by one point, or lose by a hundred? (By one; By a hundred)
+R0096 [this_or_that teen wholesome] A friend who laughs at your jokes, or one who improves them? (Laughs; Improves them)
+R0097 [this_or_that adult chaotic] Is your shared wardrobe a treaty or an ongoing invasion? (Treaty; Invasion)
+R0098 [this_or_that teen nostalgic] Magic tricks you learnt, or jokes you told over and over? (Magic tricks; Same jokes)
+R0099 [this_or_that teen funny] Which is more judgemental, a swan or a llama? (Swan; Llama)
+R0100 [this_or_that normal funny] {player_name}, would {target_name} last longer as a lighthouse keeper or a zoo keeper? (Lighthouse; Zoo)
+R0101 [this_or_that adult competitive] {player_name}, who would {target_name} trust with their spare key: you or a rival friend? (Me; Rival)
+R0102 [this_or_that teen competitive] Would you want a rival who is kind, or one you can't stand? (Kind rival; Annoying rival)
+R0103 [this_or_that normal icebreaker] First thing to notice about someone: how they laugh or how they listen? (Laugh; Listen)
+R0104 [this_or_that teen funny] Lending rules: can a friend lend your thing to another friend? (Totally fine; Absolutely not)
+R0105 [this_or_that teen funny] Sorry with a snack, or sorry with a long speech? (Snack; Speech)
+R0106 [this_or_that teen funny] Loud sneeze that stops the room, or tiny squeak sneeze that gets mocked? (Loud; Squeaky)
+R0107 [this_or_that adult funny] More suspicious: a person who loves small talk or one who has no small talk at all? (Loves small talk; Has none)
+R0108 [this_or_that adult funny] Mug rules: any mug will do or that one is mine? (Any mug; That one is mine)
+R0109 [this_or_that teen funny] More suspicious: a sibling being very nice, or very quiet? (Very nice; Very quiet)
+R0110 [this_or_that teen funny] Do pigeons respect you, or just tolerate you? (Respect; Tolerate)
+R0111 [this_or_that teen chaotic] Friend who reorders your room, or one who rearranges your plans? (Reorders room; Rearranges plans)
+R0112 [this_or_that adult wholesome] Who is more romantic, the one who plans or the one who says yes? (Planner; Yes-sayer)
+R0113 [this_or_that adult romantic] More romantic: warming your towel or saving you the window seat? (Warm towel; Window seat)
+R0114 [this_or_that teen chaotic] Is it worse to sit on a warm seat or a wobbly one? (Warm; Wobbly)
+R0115 [this_or_that adult funny] Who sulks with more style in your couple? (Me; My partner)
+R0116 [this_or_that teen competitive] Which wins more respect: perfect aim with a paper ball, or a perfect bottle flip? (Paper ball; Bottle flip)
+R0117 [this_or_that adult competitive] Which wins an argument, facts delivered calmly or nonsense delivered loudly? (Calm facts; Loud nonsense)
+R0118 [this_or_that teen competitive] Which wins a family argument: facts or stamina? (Facts; Stamina)
+R0119 [this_or_that adult competitive] Table vote: who would assemble a shed faster, these two or those two? (These two; Those two)
+R0120 [this_or_that adult competitive] Which pair bickers better: {couple_1_player_1}'s or {couple_2_player_1}'s? Vote. (Couple one; Couple two)
+R0121 [this_or_that adult wholesome] Which cosy object wins, the bobbly old jumper or the flattened favourite pillow? (Old jumper; Flat pillow)
+R0122 [this_or_that adult spicy] Which wins you over faster, a slow smile or a cheeky comeback? (Slow smile; Cheeky comeback)
+R0123 [this_or_that adult competitive] Which wins couple contests more: reading minds or shouting instructions? (Mind reading; Shouting)
+R0124 [this_or_that teen competitive] A tie: should you share the win or play until someone cries foul? (Share it; Play on)
+R0125 [this_or_that adult competitive] Who wins: the person who loads the dishwasher or the person who reloads it? (Loader; Reloader)
+R0126 [this_or_that adult spicy] A partner who smells wonderful or one who dresses wonderfully: which wins? (Smells; Dresses)
+R0127 [this_or_that adult funny] Group vote: is finishing your partner's story helpful or rude? (Helpful; Rude)
+R0128 [this_or_that teen icebreaker] Guess first and check later, or stay silent until certain? (Guess; Stay silent)
+R0129 [this_or_that normal icebreaker] Easier to guess about a new friend: their dream job or old hiding place? (Dream job; Hiding place)
+R0130 [this_or_that teen icebreaker] Pick your entrance: slip in quietly or announce yourself? (Slip in; Announce)
+R0131 [this_or_that adult funny] {player_name}, does {partner_name} return things to their place or create new places? (Returns; Invents)
+R0132 [this_or_that normal competitive] Smarter strategy: act clueless and surprise everyone, or boast and scare them? (Act clueless; Boast)
+R0133 [this_or_that normal competitive] What wins more arguments here: a calm voice or a very long memory? (Calm voice; Long memory)
+R0134 [this_or_that adult spicy] What gives you butterflies more, a lowered voice or a raised eyebrow? (Lowered voice; Raised eyebrow)
+R0135 [this_or_that teen chaotic] Group decisions by loudest voice, or by rock, paper, scissors? (Loudest voice; Rock paper scissors)
+R0136 [this_or_that normal funny] Which friend is harder to live with: one who hums or one who narrates? (Hummer; Narrator)
+R0137 [this_or_that adult spicy] Better way to end a kiss: a whisper or a grin? (Whisper; Grin)
+R0138 [this_or_that adult spicy] Which leaves you weaker, a kiss on the shoulder or a whisper by the ear? (Shoulder kiss; Ear whisper)
+R0139 [this_or_that adult wholesome] Would {sibling_name} rather be praised in public or thanked privately, {player_name}? (Public praise; Private thanks)
+R0140 [this_or_that teen chaotic] Should the lender have to ask for it back, or should you remember? (Lender asks; Borrower remembers)
+R0141 [this_or_that normal funny] {player_name}, would {sibling_name} confess first or blame you first? (Confess; Blame me)
+R0142 [this_or_that adult icebreaker] Would you describe your humour as dry toast or a confetti cannon? (Dry toast; Confetti cannon)
+R0143 [this_or_that adult icebreaker] Do you remember faces and forget names, or names and forget faces? (Faces; Names)
+R0144 [this_or_that teen chaotic] Share a locker with a hoarder or a neat freak? (Hoarder; Neat freak)
+R0145 [this_or_that normal icebreaker] Is it friendlier to remember someone's story or to share your own? (Remember theirs; Share mine)
+R0146 [this_or_that adult competitive] Bigger flex: never losing your keys or always remembering birthdays? (Keys; Birthdays)
+R0147 [this_or_that adult chaotic] Surprise party: joyful gift or an ambush with cake? (Joyful gift; Cake ambush)
+R0148 [this_or_that teen nostalgic] Water balloons or a really good game of tag? (Water balloons; Tag)
+R0149 [this_or_that adult funny] The office birthday cake: polite sliver or shameless slab? (Sliver; Slab)
+R0150 [this_or_that adult nostalgic] Which birthday moment mattered more, the candles or the card from one special person? (Candles; The card)
+R0151 [this_or_that teen nostalgic] Waiting for your birthday, or waiting for the last day of term? (Birthday; Last day)
+R0152 [this_or_that adult wholesome] Birthdays for your partner: a fuss or a quiet treat? (Fuss; Quiet treat)
+R0153 [this_or_that adult chaotic] Which would you legalise, pyjamas at dinner or cake for breakfast? (Pyjama dinners; Cake breakfasts)
+R0154 [this_or_that adult icebreaker] Party position: guarding the snacks or drifting from corner to corner? (Guard the snacks; Drift)
+R0155 [this_or_that teen chaotic] Which is worse at a party game, the rule inventor or the rule forgetter? (Inventor; Forgetter)
+R0156 [this_or_that normal chaotic] If animals could talk, would the dog or the cat embarrass your family more? (Dog; Cat)
+R0157 [this_or_that teen funny] Which animal would give you worse reviews, a cat or a goose? (A cat; A goose)
+R0158 [this_or_that adult icebreaker] Small talk rescue: ask about pets or complain about the chairs? (Pets; Chairs)
+R0159 [this_or_that adult funny] Pet names in front of friends: charming or must be banned? (Charming; Ban it)
+R0160 [this_or_that normal chaotic] Is a shrinking family or a growing pet the bigger emergency? (Shrinking family; Growing pet)
+R0161 [this_or_that teen funny] Which would survive longer in your care, a cactus or a goldfish? (Cactus; Goldfish)
+R0162 [this_or_that normal funny] Sharper detective: a nosy goose or a sleepy cat? (Nosy goose; Sleepy cat)
+R0163 [this_or_that normal wholesome] Who gives softer comfort: a grandparent's words or a pet's quiet company? (Words; Company)
+R0164 [this_or_that normal competitive] In a biscuit-guarding contest, would a grandparent or the dog win? (Grandparent; Dog)
+R0165 [this_or_that normal chaotic] Which would wreck a spaceship faster: a curious toddler or a curious puppy? (Toddler; Puppy)
+R0166 [this_or_that adult funny] Do you greet dogs before people, or people before dogs? (Dogs first; People first)
+R0167 [this_or_that teen nostalgic] Losing marbles under the sofa, or puzzle pieces to the dog? (Marbles; Puzzle pieces)
+R0168 [this_or_that teen funny] Name your future pet after food, or after a very serious person? (Food name; Serious name)
+R0169 [this_or_that adult chaotic] Would {player_name} fake a call of nature or fake a sneeze to escape small talk? (Loo escape; Sneeze escape)
+R0170 [this_or_that adult wholesome] Falling asleep mid-chat: adorable or insulting? (Adorable; Insulting)
+R0171 [this_or_that adult nostalgic] Which should come back, long landline chats or unannounced visits? (Long chats; Surprise visits)
+R0172 [this_or_that teen funny] Would your house plant call you loving or forgetful? (Loving; Forgetful)
+R0173 [this_or_that teen chaotic] Family car: whoever calls it gets the front, or oldest always wins? (Whoever calls it; Oldest wins)
+R0174 [this_or_that teen funny] Sillier school club: professional queueing or advanced yawning? (Queueing; Yawning)
+R0175 [this_or_that teen competitive] {player_name} and {target_name}: whose excuse would a teacher believe first? ({player_name}; {target_name})
+R0176 [this_or_that teen nostalgic] Being chosen to feed the class pet, or to ring the bell? (Feed the pet; Ring the bell)
+R0177 [this_or_that normal funny] Stranger new school subject: whale conversation or dragon care? (Whale talk; Dragon care)
+R0178 [this_or_that teen funny] Would you rather be trusted by the class hamster or the school cat? (Hamster; School cat)
+R0179 [this_or_that teen nostalgic] Would you replay your first school play, or delete it from history? (Replay; Delete)
+R0180 [this_or_that teen nostalgic] Which did you fear more, losing your parent in a shop or the school nurse? (Lost in a shop; The nurse)
+R0181 [this_or_that adult nostalgic] School memory that stings more, picked last or laughing when you should not have? (Picked last; Giggling disaster)
+R0182 [this_or_that teen funny] Bigger betrayal: a friend watching ahead in your show, or spoiling it? (Watching ahead; Spoiling)
+R0183 [this_or_that adult chaotic] Which is a greater betrayal, watching ahead in a series or eating the saved leftovers? (Watching ahead; Eating leftovers)
+R0184 [this_or_that adult nostalgic] Better old ritual, staying up for a film or a Sunday drive with songs? (Late film; Sunday songs)
+R0185 [this_or_that adult nostalgic] Which was the greater childhood victory, licking the spoon or choosing the film? (Licking the spoon; Choosing the film)
+R0186 [this_or_that adult funny] Same film twice: comforting habit or waste of an evening? (Comforting; Waste)
+R0187 [this_or_that adult funny] Film night: your partner picks in one minute or forty? (One minute; Forty)
+R0188 [this_or_that adult funny] Worse habit: narrating the film or asking who everyone is every five minutes? (Narrating; Asking who's who)
+R0189 [this_or_that teen nostalgic] Show and tell: bringing something amazing, or something weird? (Amazing; Weird)
+R0190 [this_or_that teen funny] Tortoise as your life coach, or a hamster as your alarm? (Tortoise coach; Hamster alarm)
+R0191 [this_or_that teen funny] Worse team mate: the one who argues or the one who wanders off? (Arguer; Wanderer)
+R0192 [this_or_that teen nostalgic] Primary school trip on the coach: back seats or right behind the driver? (Back seats; Behind the driver)
+R0193 [this_or_that adult competitive] Who throws the better dinner party, {couple_1_player_2}'s team or {couple_2_player_2}'s? (Team one; Team two)
+R0194 [this_or_that adult romantic] Which matches you two better, a waltz or a kitchen wiggle? (Waltz; Wiggle)
+R0195 [this_or_that adult romantic] Friends decide: matching jumpers, bold love or a cry for help? (Bold love; Cry for help)
+R0196 [this_or_that teen wholesome] Inside jokes or matching friendship bracelets: which shows real loyalty? (Inside jokes; Bracelets)
+R0197 [this_or_that teen competitive] Which bragging right lasts longer, a sports medal or a spelling win? (Sports medal; Spelling win)
+R0198 [this_or_that teen competitive] Is it fair to celebrate when the other team messes up? (Fair; Not fair)
+R0199 [this_or_that adult romantic] Each pair: matching mugs, cute tradition or first sign of giving up? (Cute; Giving up)
+R0200 [this_or_that adult competitive] Who would survive a silent staring match, your grandmother or your sharpest friend? (Grandmother; Sharpest friend)
+R0201 [this_or_that teen competitive] Is being last in a race worse if someone cheers for you? (Worse with cheers; Better with cheers)
+R0202 [this_or_that normal competitive] Which team wins a quiz: all the grown-ups or all the children? (Grown-ups; Children)
+R0203 [this_or_that normal chaotic] More ridiculous headline: "Goose elected mayor" or "Sofa wins race"? (Goose mayor; Racing sofa)
+R0204 [this_or_that teen competitive] Speed or style: which matters more when you race up the stairs? (Speed; Style)
+R0205 [this_or_that teen competitive] Who would win a race: you in slippers or {target_name} in wellies? (Slippers; Wellies)
+R0206 [this_or_that adult funny] Which is the superior seat, aisle for escape or window for drama? (Aisle; Window)
+R0207 [this_or_that adult funny] Worse queue neighbour: the trolley nudger or the life-story sharer? (Trolley nudger; Story sharer)
+R0208 [this_or_that adult funny] Self-checkout voice: helpful assistant or your greatest enemy? (Helpful assistant; Greatest enemy)
+R0209 [this_or_that teen funny] Better excuse for being late: the bus or a family member? (The bus; Family member)
+R0210 [this_or_that adult funny] Which person tests your patience more, the umbrella poker or the backpack swinger? (Umbrella poker; Backpack swinger)
+R0211 [this_or_that adult nostalgic] Better memory to replay, a summer evening or a snow day? (Summer evening; Snow day)
+R0212 [this_or_that teen icebreaker] Favourite weather for doing nothing: storm or heavy snow? (Storm; Snow)
+R0213 [truth_or_dare adult chaotic] {player_name}, confess undying love to {partner_name} while acting out rowing a boat.
+R0214 [truth_or_dare normal chaotic] Act as a whale trying to order at a tiny cafe.
+R0215 [truth_or_dare adult chaotic] Couples, improvise a tent-building scene where nobody reads the instructions.
+R0216 [truth_or_dare adult funny] Pairs, act the car singalong: who leads and who refuses.
+R0217 [truth_or_dare normal nostalgic] Where was your best childhood hiding place, and who finally found it?
+R0218 [truth_or_dare normal mysterious] Which place from your childhood felt magical or secret to you?
+R0219 [truth_or_dare normal nostalgic] Tell a story about your childhood in the voice of a nature documentary.
+R0220 [truth_or_dare normal nostalgic] Do the voice you gave your favourite childhood friend who was not real.
+R0221 [truth_or_dare adult wholesome] {player_name}, thank {partner_name} for one chore with a dramatic award speech.
+R0222 [truth_or_dare adult funny] Table auction: each couple bids chores to prove who is more devoted.
+R0223 [truth_or_dare normal funny] What is your sneakiest way of avoiding a chore?
+R0224 [truth_or_dare adult funny] Pair against pair, mime one household chore; opponents guess fastest to score.
+R0225 [truth_or_dare normal funny] Pretend your fingers are a tiny family having an argument at dinner.
+R0226 [truth_or_dare normal chaotic] Be a penguin waiter and take one person's dinner order.
+R0227 [truth_or_dare normal savage] Which of your parent's or elder's claims about the past do you doubt?
+R0228 [truth_or_dare adult awkward] Which of your couple habits would your parents find strange?
+R0229 [truth_or_dare adult wholesome] Which friend or relative first noticed how smitten you were, and how?
+R0230 [truth_or_dare normal wholesome] Ask a grandparent or elder for one rule from their childhood and act obeying it.
+R0231 [truth_or_dare normal wholesome] Copy a grandparent's favourite saying in your warmest voice.
+R0232 [truth_or_dare adult funny] Couples, stage your typical morning in thirty seconds with sound effects.
+R0233 [truth_or_dare normal chaotic] Stage a tiny space launch using only your hands and mouth noises.
+R0234 [truth_or_dare normal nostalgic] Ask an older player to teach you a clapping game, then try it.
+R0235 [truth_or_dare adult funny] Rival pairs act "we got lost"; funniest blame game wins the round.
+R0236 [truth_or_dare adult funny] Each couple, demonstrate how a plant dies in your care and who mourns.
+R0237 [truth_or_dare normal awkward] Tell {target_name} a joke and keep waiting until they react.
+R0238 [truth_or_dare adult chaotic] Each couple, carry an invisible sofa up invisible stairs, commentary required.
+R0239 [truth_or_dare adult chaotic] One partner describes, one draws your dream sofa; most recognisable couple wins.
+R0240 [truth_or_dare adult chaotic] Act your living room evening; rival couple must narrate it correctly to score.
+R0241 [truth_or_dare adult wholesome] Together, plan a date using only things already in your kitchen.
+R0242 [truth_or_dare adult romantic] What did your partner cook, however badly, that you still think about fondly?
+R0243 [truth_or_dare adult wholesome] Write a shared three-line recipe for a perfect evening, one line each plus one.
+R0244 [truth_or_dare normal chaotic] Give a toast to the fridge as if it is retiring after years of service.
+R0245 [truth_or_dare adult funny] Which couple in this room would survive a week sharing your kitchen?
+R0246 [truth_or_dare adult romantic] Compliment volley: couples take turns praising partners until one pair stalls.
+R0247 [truth_or_dare normal chaotic] Run a ten-second shop that sells only different kinds of silence.
+R0248 [truth_or_dare normal funny] Pitch a brand new job for a hedgehog and explain the salary.
+R0249 [truth_or_dare adult funny] Both couples, perform an infomercial for your partner's best talent; table buys one.
+R0250 [truth_or_dare adult romantic] Each rival pair writes an imaginary anniversary toast aloud; most moving wins.
+R0251 [truth_or_dare normal funny] Be a statue in a fountain who is trying not to sneeze.
+R0252 [truth_or_dare normal funny] Become a museum guide and describe {player_name} as a rare exhibit.
+R0253 [truth_or_dare adult romantic] Which song turns you two soppy, even in the middle of chores?
+R0254 [truth_or_dare adult romantic] Both couples invent a two-line love song; the other table members judge.
+R0255 [truth_or_dare normal nostalgic] Sing the first song you remember loving, with full actions.
+R0256 [truth_or_dare adult romantic] {player_name}, ask {partner_name} to dance for twenty seconds, or skip.
+R0257 [truth_or_dare adult chaotic] {player_name}, do a tiny victory dance because {partner_name} chose you.
+R0258 [truth_or_dare adult chaotic] One couple invents a dance move; rivals must copy it perfectly to score.
+R0259 [truth_or_dare normal savage] Mimic {target_name}'s victory dance, then judge your own performance.
+R0260 [truth_or_dare adult romantic] Each couple, slow dance with just your shoulders for ten seconds, optional.
+R0261 [truth_or_dare adult funny] Each couple, give your relationship a jingle and sing it proudly.
+R0262 [truth_or_dare adult romantic] {player_name}, sing {partner_name}'s name to any lullaby tune.
+R0263 [truth_or_dare normal funny] Turn your name into a sea shanty and sing one verse.
+R0264 [truth_or_dare normal wholesome] Give your seat neighbour a title that celebrates something they are proud of.
+R0265 [truth_or_dare adult funny] Both pairs, act a delivery arriving while you are cuddling; best chaos wins.
+R0266 [truth_or_dare normal chaotic] Act as a snail delivering an extremely urgent parcel.
+R0267 [truth_or_dare normal funny] Walk across the room as if you are on the Moon.
+R0268 [truth_or_dare normal chaotic] Play a family member's alarm clock that has had enough.
+R0269 [truth_or_dare normal funny] Argue as the Moon that you are better than the Sun.
+R0270 [truth_or_dare adult wholesome] Every pair invents a three-move handshake and must use it all night.
+R0271 [truth_or_dare adult funny] Silent charades of "our first meeting"; the couple guessed quickest takes it.
+R0272 [truth_or_dare adult funny] Which of you is the unofficial manager, and does the other know?
+R0273 [truth_or_dare teen nostalgic] Act like you are meeting a favourite childhood character for the first time.
+R0274 [truth_or_dare adult chaotic] Couples, tell your meeting story alternating one word at a time.
+R0275 [truth_or_dare adult chaotic] Couples swap storytellers: friends tell your meeting story, you fix errors.
+R0276 [truth_or_dare normal awkward] Accept an imaginary award and thank three very strange helpers.
+R0277 [truth_or_dare adult romantic] Rivals, hold hands and agree on three shared favourites quickest, optional.
+R0278 [truth_or_dare adult romantic] What kind of hug from your partner can fix almost any day?
+R0279 [truth_or_dare adult romantic] Optional: {player_name}, give {partner_name} the kiss you would give after a week apart.
+R0280 [truth_or_dare adult romantic] {player_name}, give {partner_name} a ten-second hug, or pass with optional applause.
+R0281 [truth_or_dare adult romantic] {player_name}, ask "may I?" and, only on a yes, kiss {partner_name}; optional.
+R0282 [truth_or_dare adult romantic] {player_name}, give {partner_name} the hug you save for bad days, or skip.
+R0283 [truth_or_dare adult romantic] {player_name}, hug {partner_name} from behind while naming one thing you love, optional.
+R0284 [truth_or_dare adult romantic] Optional duel: couples each give a cheek kiss with flair; table scores elegance.
+R0285 [truth_or_dare adult romantic] Couples, each try a nose-rub kiss followed by a cheek one, optional.
+R0286 [truth_or_dare adult romantic] Optional round: each couple trades one cheek kiss with a sound effect.
+R0287 [truth_or_dare adult romantic] Optional: {player_name}, kiss both of {partner_name}'s cheeks like a fond farewell.
+R0288 [truth_or_dare adult romantic] {player_name}, give {partner_name} a cheek kiss that lasts three whole seconds, optional.
+R0289 [truth_or_dare adult spicy] {player_name}, share the slowest cheek kiss you can without laughing, optional.
+R0290 [truth_or_dare adult romantic] Optional: {player_name}, leave one cheek kiss wherever {partner_name} points.
+R0291 [truth_or_dare adult romantic] {player_name}, kiss {partner_name} on the cheek like you are very proud, optional.
+R0292 [truth_or_dare adult romantic] {player_name}, kiss {partner_name}'s cheek and make a wish on it, optional.
+R0293 [truth_or_dare adult romantic] Optional: each of you close your eyes, {player_name} and {partner_name}, then kiss.
+R0294 [truth_or_dare adult wholesome] {player_name}, give {partner_name} a comfy cushion throne and serve a compliment.
+R0295 [truth_or_dare adult romantic] {player_name}, give {partner_name} a compliment using only food words.
+R0296 [truth_or_dare adult awkward] What compliment from your partner do you still have no idea how to take?
+R0297 [truth_or_dare adult spicy] {player_name}, pay {partner_name} a compliment you would normally save for private.
+R0298 [truth_or_dare adult romantic] {player_name}, count to three with {partner_name}, then share one soft kiss, optional.
+R0299 [truth_or_dare adult wholesome] Couples, thank another couple for something they quietly taught you two.
+R0300 [truth_or_dare adult romantic] Make a two-person handshake that ends in a tiny hug, optional.
+R0301 [truth_or_dare adult wholesome] {player_name}, give {partner_name} your "it will be fine" hug, or skip.
+R0302 [truth_or_dare adult romantic] {player_name}, kiss {partner_name} once for hello and once for goodnight, or skip.
+R0303 [truth_or_dare adult funny] {player_name}, rehearse welcoming {partner_name} home from space, hug optional.
+R0304 [truth_or_dare adult romantic] {player_name}, hug {partner_name} until one of you laughs, or pass; optional.
+R0305 [truth_or_dare adult romantic] {player_name}, how did you know {partner_name} was about to kiss you first?
+R0306 [truth_or_dare adult romantic] {player_name}, let {partner_name} choose: a quick peck, a long kiss, or skip.
+R0307 [truth_or_dare adult romantic] Optional: {player_name}, give {partner_name} the softest kiss you can manage.
+R0308 [truth_or_dare adult romantic] {player_name}, kiss {partner_name}'s temple and tell them what it means, optional.
+R0309 [truth_or_dare adult romantic] Where was your most memorable kiss together, and why does it win?
+R0310 [truth_or_dare adult romantic] {player_name}, kiss {partner_name} the way you wish your first one went, optional.
+R0311 [truth_or_dare adult funny] {player_name}, let another couple give you one marriage tip and thank them lavishly.
+R0312 [truth_or_dare normal wholesome] Thank someone here for a tiny thing they do that they think nobody sees.
+R0313 [truth_or_dare adult wholesome] Partners, each couple trades one sincere thank you for something tiny.
+R0314 [truth_or_dare adult chaotic] {player_name}, woo {partner_name} with only animal noises until they accept.
+R0315 [truth_or_dare adult romantic] What is the best thing your partner has ever said by complete accident?
+R0316 [truth_or_dare adult funny] What did you once do to look accidentally gorgeous for your partner?
+R0317 [truth_or_dare normal mysterious] Creep across the room like you are hiding a very large secret.
+R0318 [truth_or_dare adult funny] Which of your partner's "helpful" acts made things worse but melted you anyway?
+R0319 [truth_or_dare adult romantic] {player_name}, pour your partner an imaginary tea and add one sweet truth.
+R0320 [truth_or_dare adult wholesome] {player_name}, check {partner_name}'s comfort: adjust their cushion, ask one kind question.
+R0321 [truth_or_dare adult spicy] {player_name}, wink at {partner_name} until they admit it still works.
+R0322 [truth_or_dare adult funny] Ask the group: what did everyone notice before you two admitted anything?
+R0323 [truth_or_dare adult romantic] {player_name}, what does {partner_name} do half asleep that you secretly adore?
+R0324 [truth_or_dare adult mysterious] What does your partner still do that you cannot quite figure out, and adore?
+R0325 [truth_or_dare adult wholesome] {player_name}, squeeze {partner_name}'s hand once for each thing you adore, or skip.
+R0326 [truth_or_dare adult funny] Parody contest: each couple performs their own perfume advert for love.
+R0327 [truth_or_dare adult funny] {player_name}, do an advert selling {partner_name}'s hugs to the whole table.
+R0328 [truth_or_dare adult deep] What advice would your couple give the newest couple at this table?
+R0329 [truth_or_dare adult funny] Against the other pair, list each other's snacks alternately until someone hesitates.
+R0330 [truth_or_dare adult chaotic] Against the clock: each couple arranges the table by height, without talking.
+R0331 [truth_or_dare adult chaotic] {couple_2_player_1} and {couple_2_player_2}, duet against the rival pair; table picks winners.
+R0332 [truth_or_dare normal deep] What matters to you now that did not matter a year ago?
+R0333 [truth_or_dare adult chaotic] Couples, clap once if you agree who snores; argue until you clap.
+R0334 [truth_or_dare adult funny] For newer friends here: who chased whom, and do you both agree?
+R0335 [truth_or_dare adult romantic] Each couple holds hands and agrees on one sweet memory in ten seconds, optional.
+R0336 [truth_or_dare adult wholesome] Each couple, agree on a secret word for "I am proud of you".
+R0337 [truth_or_dare adult chaotic] Partners, back to back: each couple draws "our home" in the air together.
+R0338 [truth_or_dare adult deep] What did you almost give up on together, and why are you glad?
+R0339 [truth_or_dare adult chaotic] Each pair passes a secret by eyebrow alone; the other couple checks it.
+R0340 [truth_or_dare adult romantic] {player_name}, which of your partner's habits would you miss first on a trip alone?
+R0341 [truth_or_dare normal funny] What would the walls of your room say you do when alone?
+R0342 [truth_or_dare adult deep] {player_name}, what did you stop worrying about once {partner_name} came along?
+R0343 [truth_or_dare adult wholesome] Each couple plans a perfect rainy day aloud in exactly four steps.
+R0344 [truth_or_dare normal funny] Say the alphabet as if each letter is terrible gossip.
+R0345 [truth_or_dare adult chaotic] Tongue-twister relay between couples: alternate words, first slip loses.
+R0346 [truth_or_dare adult funny] When your partner tells a story, which part do they always inflate?
+R0347 [truth_or_dare adult spicy] {player_name}, say {partner_name}'s name the way that always works on them.
+R0348 [truth_or_dare normal funny] Which animal would get your job or schoolwork done better than you?
+R0349 [truth_or_dare adult chaotic] Sculpt your partner's favourite animal from a napkin while they sculpt yours.
+R0350 [truth_or_dare adult romantic] Couples, choreograph a two-step entrance you would use at your anniversary.
+R0351 [truth_or_dare adult spicy] What is your partner's most dangerous move when you are trying to stay annoyed?
+R0352 [truth_or_dare normal awkward] Give a heartfelt apology to a cushion for sitting on it.
+R0353 [truth_or_dare adult deep] {player_name}, which apology from {partner_name} mattered more than they realise?
+R0354 [truth_or_dare adult deep] {player_name}, what would you change about how you two argue?
+R0355 [truth_or_dare adult funny] Each couple, re-enact your last argument about directions in twenty seconds.
+R0356 [truth_or_dare adult funny] {player_name}, fall slowly into {partner_name}'s arms like a fainting duchess, or skip.
+R0357 [truth_or_dare adult romantic] Each couple links arms and reveals one plan you are excited about, optional.
+R0358 [truth_or_dare adult romantic] {player_name}, tuck your arm through {partner_name}'s and stroll two imaginary steps, optional.
+R0359 [truth_or_dare normal icebreaker] What tiny thing can turn your whole day around?
+R0360 [truth_or_dare adult awkward] What gift from your partner have you quietly arranged to "forget" somewhere?
+R0361 [truth_or_dare adult romantic] {player_name}, what do you do to get {partner_name}'s attention without asking?
+R0362 [truth_or_dare adult wholesome] {player_name}, ask {partner_name} what they need tonight and repeat it back warmly.
+R0363 [truth_or_dare adult funny] Each friend asks {player_name} one question about {partner_name}; answer in one breath.
+R0364 [truth_or_dare normal funny] Ask for the salt as though you are in a very old royal court.
+R0365 [truth_or_dare adult spicy] {player_name}, give {partner_name} a look, then explain exactly what it asked.
+R0366 [truth_or_dare adult funny] {player_name}, kneel and ask {partner_name} for their hand in washing up.
+R0367 [truth_or_dare normal awkward] Try to look mysterious while {player_name} asks you about socks.
+R0368 [truth_or_dare adult romantic] {player_name}, pretend you just met and ask {partner_name} out, nervously.
+R0369 [truth_or_dare adult deep] {player_name}, what do you need more of from {partner_name} but rarely ask for?
+R0370 [truth_or_dare adult romantic] Every duo recreates the cosiest position you have ever fallen asleep in.
+R0371 [truth_or_dare adult funny] {player_name}, assemble an imaginary bouquet for {partner_name}, naming every ridiculous flower.
+R0372 [truth_or_dare adult funny] {player_name}, attempt a suave hair flip to seduce {partner_name}, bald or not.
+R0373 [truth_or_dare adult awkward] What is the most embarrassing way you tried to get your partner's attention?
+R0374 [truth_or_dare adult funny] {player_name}, audition for the role of {partner_name}'s partner all over again.
+R0375 [truth_or_dare normal icebreaker] Name your own autobiography and read its dramatic first line.
+R0376 [truth_or_dare adult romantic] Each couple presents an award to your partner with a tiny speech.
+R0377 [truth_or_dare adult chaotic] Couples, wrap an imaginary awkward gift together using four hands.
+R0378 [truth_or_dare adult awkward] What was the most awkward moment introducing your partner to your friends?
+R0379 [truth_or_dare normal funny] Give a safety briefing for riding on the back of a turtle.
+R0380 [truth_or_dare adult deep] Which hard week do you look back on and feel proud of you both?
+R0381 [truth_or_dare normal nostalgic] What sound instantly takes you back to being little?
+R0382 [truth_or_dare adult wholesome] {player_name}, pat {partner_name}'s back and say "you did well today", or skip.
+R0383 [truth_or_dare adult awkward] Who made the first move, and how badly did the other one miss the hints?
+R0384 [truth_or_dare adult chaotic] Group picks a household problem; {player_name} and {partner_name} solve it live, badly.
+R0385 [truth_or_dare adult funny] Each pair imitates how your partner tells you a story badly.
+R0386 [truth_or_dare adult funny] {player_name}, what is the sweetest thing {partner_name} has done badly?
+R0387 [truth_or_dare normal funny] Balance a napkin on your head until your next turn without mentioning it.
+R0388 [truth_or_dare adult chaotic] Whichever couple can talk in perfect unison longest beats the other.
+R0389 [truth_or_dare normal funny] Become a talking door and refuse to let someone pass without a riddle.
+R0390 [truth_or_dare adult funny] Who takes up more of the bed, and what is their defence?
+R0391 [truth_or_dare normal funny] Hum a well-known tune like a very nervous bee until someone names it.
+R0392 [truth_or_dare adult wholesome] Each couple, pick another couple's best habit to borrow, and say why.
+R0393 [truth_or_dare adult spicy] Give your partner your best "come here" look from your seat.
+R0394 [truth_or_dare adult funny] {couple_1_player_2} versus {couple_2_player_1}, propose using a spoon; table crowns the best.
+R0395 [truth_or_dare adult wholesome] {player_name}, hand {partner_name} the best seat and tuck them in, or skip.
+R0396 [truth_or_dare adult romantic] {player_name}, what would you write on {partner_name}'s trophy for best partner moment?
+R0397 [truth_or_dare adult wholesome] What is your couple's official comfort food, and who makes it better?
+R0398 [truth_or_dare adult deep] {player_name}, what future plan excites you but feels slightly too big to say?
+R0399 [truth_or_dare adult mysterious] Which coincidence between you two still feels a bit suspicious?
+R0400 [truth_or_dare adult funny] Which of you two gets blamed by friends when you cancel?
+R0401 [truth_or_dare adult wholesome] Which friend deserves credit, or blame, for you two being together?
+R0402 [truth_or_dare adult awkward] What have you blamed on your partner that was definitely you?
+R0403 [truth_or_dare adult funny] Draft three clauses of a peace treaty for your blanket disputes.
+R0404 [truth_or_dare adult funny] {player_name}, make {partner_name} a solemn promise about never sharing the blanket fairly.
+R0405 [truth_or_dare adult chaotic] One blind, one guide: walk a finger maze drawn on a napkin; fastest pair.
+R0406 [truth_or_dare adult romantic] Each couple, take turns completing "you make me feel" until someone blushes.
+R0407 [truth_or_dare adult funny] {player_name}, try to make {partner_name} blush using only your eyebrows.
+R0408 [truth_or_dare adult spicy] Who made the boldest first move in your story, and what was it?
+R0409 [truth_or_dare normal funny] Play a lighthouse that is bored of its job.
+R0410 [truth_or_dare normal deep] Whose kind of courage would you like to borrow from your family?
+R0411 [truth_or_dare adult nostalgic] What was the first thing your partner ever borrowed and never returned?
+R0412 [truth_or_dare normal chaotic] Do a weather report from the bottom of the sea.
+R0413 [truth_or_dare adult deep] What boundary did your partner respect that made you trust them more?
+R0414 [truth_or_dare adult romantic] {player_name}, bow and offer {partner_name} something from the table as treasure.
+R0415 [truth_or_dare normal chaotic] Present the table with a brand new use for your own ears.
+R0416 [truth_or_dare adult chaotic] Both duos pat heads and rub tummies in sync; first to break loses.
+R0417 [truth_or_dare adult wholesome] Which power cut, breakdown or delay turned into a favourite memory together?
+R0418 [truth_or_dare adult romantic] {player_name}, hold your partner's gaze and say your favourite memory in one breath.
+R0419 [truth_or_dare normal funny] What invention did you dream up that still sounds brilliant to you?
+R0420 [truth_or_dare adult nostalgic] What was the first meal you shared that you both still bring up?
+R0421 [truth_or_dare normal chaotic] Have you ever broken something and rebuilt the scene to hide it, and how?
+R0422 [truth_or_dare adult awkward] What did your brother or sister say when you first described your partner?
+R0423 [truth_or_dare adult romantic] {player_name}, button, zip or straighten something for {partner_name} very tenderly, optional.
+R0424 [truth_or_dare adult funny] What did your friends predict about you two that came hilariously true?
+R0425 [truth_or_dare adult spicy] What did your partner wear once that you still campaign to see again?
+R0426 [truth_or_dare adult romantic] What is one thing your partner does while concentrating that you cannot resist?
+R0427 [truth_or_dare normal mysterious] What is something odd that happened to you that you still cannot explain?
+R0428 [truth_or_dare adult wholesome] {player_name}, when {partner_name} is ill, what care do they secretly expect from you?
+R0429 [truth_or_dare adult deep] {player_name}, what scares you a little about how much you care for {partner_name}?
+R0430 [truth_or_dare adult romantic] {player_name}, what did {partner_name} carry, fix or save for you that stuck with you?
+R0431 [truth_or_dare adult romantic] {player_name}, name a star on the ceiling after {partner_name} with a speech.
+R0432 [truth_or_dare normal funny] Speak as a grumpy chair who has been sat on all day.
+R0433 [truth_or_dare normal wholesome] Swap seats with someone and praise the view from their chair.
+R0434 [truth_or_dare adult funny] {player_name}, court {partner_name} like a very polite character from an old novel.
+R0435 [truth_or_dare adult funny] Which couple here would you least like to face in charades, and why?
+R0436 [truth_or_dare adult funny] What has your partner done that proves they would cheat at mini golf?
+R0437 [truth_or_dare adult romantic] {player_name}, peck {partner_name}'s cheek, then pretend it never happened; optional.
+R0438 [truth_or_dare normal mysterious] Open an imaginary chest that has been shut for a hundred years and react.
+R0439 [truth_or_dare normal mysterious] What did you hide as a child that was never discovered?
+R0440 [truth_or_dare adult funny] Group, choose a sound effect for each couple and defend your choice.
+R0441 [truth_or_dare normal funny] Which talent do you claim to have without much evidence?
+R0442 [truth_or_dare adult funny] Which couple here gives the clearest "we are leaving now" signal?
+R0443 [truth_or_dare normal funny] Pretend to be tiny and climb an enormous invisible sandwich.
+R0444 [truth_or_dare adult romantic] {player_name}, sit as close to {partner_name} as possible until your turn, optional.
+R0445 [truth_or_dare normal funny] What have you been saving for a special day that never comes?
+R0446 [truth_or_dare adult wholesome] In turn, each pair names the couple comfort food and defends it.
+R0447 [truth_or_dare adult romantic] Couples compete to make each other smile without speaking or touching.
+R0448 [truth_or_dare normal funny] Speak as the oldest fish in the sea complaining about young fish.
+R0449 [truth_or_dare adult wholesome] {player_name}, hold {partner_name} while they complain about one tiny thing, or skip.
+R0450 [truth_or_dare normal funny] If your shoes could report on your week, what would they complain about?
+R0451 [truth_or_dare normal awkward] When did you answer very confidently and turn out completely wrong?
+R0452 [truth_or_dare adult romantic] {player_name}, what tiny thing did {partner_name} do that completely melted you?
+R0453 [truth_or_dare adult deep] What do people get completely wrong about how you two work?
+R0454 [truth_or_dare adult romantic] Couples, hold one long stare; first pair to laugh serves the others compliments.
+R0455 [truth_or_dare normal awkward] Keep eye contact with {target_name} while naming five sea creatures.
+R0456 [truth_or_dare adult romantic] Which pair can maintain eye contact while the other couple tries jokes?
+R0457 [truth_or_dare adult spicy] Which part of your partner do your eyes drift to during serious conversations?
+R0458 [truth_or_dare normal awkward] Hold a serious conversation with a spoon for twenty seconds.
+R0459 [truth_or_dare adult chaotic] Rival duos, move an imaginary piano; the table picks the most convincing crew.
+R0460 [truth_or_dare normal chaotic] Be a news reporter covering a missing biscuit at this very table.
+R0461 [truth_or_dare normal funny] Hide in plain sight by copying an object in the room until someone guesses it.
+R0462 [truth_or_dare adult romantic] {player_name}, retell how you got together while {partner_name} corrects you by coughing.
+R0463 [truth_or_dare adult romantic] Every pair: forehead to forehead, count to five without giggling, optional.
+R0464 [truth_or_dare adult funny] Couples, give a ten-second news report on your most recent household crisis.
+R0465 [truth_or_dare adult chaotic] Couples, one feeds lines, one lip-syncs: propose to each other again.
+R0466 [truth_or_dare adult funny] {couple_1_player_1} and {couple_1_player_2}, outdo the other couple's goodbye performance, or forfeit.
+R0467 [truth_or_dare adult romantic] Two couples, one gaze-off each; the pair that laughs first loses.
+R0468 [truth_or_dare adult romantic] Couples, say goodnight to each other the way you truly do.
+R0469 [truth_or_dare adult wholesome] Couples, in turn, hand out one "you were right" you have been withholding.
+R0470 [truth_or_dare adult wholesome] Couples, take turns naming the exact moment your partner looked happiest lately.
+R0471 [truth_or_dare adult chaotic] Couples, say the same takeaway order together on three, no planning.
+R0472 [truth_or_dare adult funny] Couples, reproduce your partner's sneeze while they reproduce yours.
+R0473 [truth_or_dare adult wholesome] {player_name}, give {partner_name} one coupon for a favour they can use tonight.
+R0474 [truth_or_dare adult spicy] {player_name}, give {partner_name} your smoulder until one of you cracks.
+R0475 [truth_or_dare normal chaotic] What is the most creative excuse you have ever actually used?
+R0476 [truth_or_dare adult wholesome] {player_name}, straighten an invisible crown on {partner_name} and say why they earned it.
+R0477 [truth_or_dare adult romantic] {player_name}, give {partner_name} a title, a crown gesture and one royal privilege.
+R0478 [truth_or_dare adult romantic] {player_name}, toast your partner with any cup and a very soppy sentence.
+R0479 [truth_or_dare adult funny] {player_name}, guard {partner_name} from all harm with a cushion for one round.
+R0480 [truth_or_dare adult nostalgic] {player_name}, which of your early dates was secretly a disaster you now love?
+R0481 [truth_or_dare adult romantic] Which errand feels like a date only because you do it together?
+R0482 [truth_or_dare adult nostalgic] Which food still tastes like the early days of you two?
+R0483 [truth_or_dare adult nostalgic] What silly object from your early days would you never let go?
+R0484 [truth_or_dare adult romantic] {player_name}, what did {partner_name} do the day you thought "keep this one"?
+R0485 [truth_or_dare adult funny] How do you two decide who gets up to deal with a spider?
+R0486 [truth_or_dare adult wholesome] What habit did you two merge into without anyone deciding?
+R0487 [truth_or_dare adult funny] Which look from your partner do you decode wrong every single time?
+R0488 [truth_or_dare adult romantic] {player_name}, dedicate your next win or loss to {partner_name}, hand on heart.
+R0489 [truth_or_dare normal funny] Report the last minute at this table like a deep sea documentary.
+R0490 [truth_or_dare normal awkward] Say "good evening" in five moods, ending with deeply offended.
+R0491 [truth_or_dare normal savage] Imitate how {target_name} tells a story, including the long detour.
+R0492 [truth_or_dare adult awkward] Which couple story of yours do your friends refuse to let die?
+R0493 [truth_or_dare adult deep] Which difference between you has turned out to be your greatest strength?
+R0494 [truth_or_dare adult deep] What did you once disagree on that you now see their way?
+R0495 [truth_or_dare adult funny] Each couple: what is your most ridiculous ongoing disagreement, and who leads?
+R0496 [truth_or_dare adult spicy] What is the most distracting thing your partner does while you pretend to work?
+R0497 [truth_or_dare normal wholesome] What would you like your family to still be doing in thirty years?
+R0498 [truth_or_dare normal wholesome] What do you hope {player_name} never stops doing?
+R0499 [truth_or_dare adult savage] Which of your partner's skills do you praise mostly so they keep doing it?
+R0500 [truth_or_dare adult romantic] {player_name}, spell something lovely to {partner_name} one dramatic letter at a time.
+R0501 [truth_or_dare adult chaotic] Each duo, sell your relationship to the room like a limited-time offer.
+R0502 [truth_or_dare adult nostalgic] {player_name}, what did {partner_name} say early on that you replayed all week?
+R0503 [truth_or_dare adult deep] What did your partner forgive so easily that you were surprised?
+R0504 [truth_or_dare normal wholesome] Make {player_name} a promise that is small, real and easy to keep.
+R0505 [truth_or_dare adult deep] {player_name}, what do you hope {partner_name} still does when you are both eighty?
+R0506 [truth_or_dare normal funny] Make your elbow the star of a short, emotional speech.
+R0507 [truth_or_dare normal funny] Imitate three ways an elephant might say sorry.
+R0508 [truth_or_dare normal awkward] Who did you last mistake for someone else, and what did you say?
+R0509 [truth_or_dare normal awkward] What is your most embarrassing moment involving good manners?
+R0510 [truth_or_dare normal nostalgic] Re-enact your proudest moment from when you were very small, slow motion.
+R0511 [truth_or_dare normal nostalgic] Say goodnight to the table exactly the way someone used to say it to you.
+R0512 [truth_or_dare normal icebreaker] What is something you know far more about than people expect?
+R0513 [truth_or_dare adult romantic] {player_name}, hand {partner_name} an invisible ring and explain the invisible stone.
+R0514 [truth_or_dare normal wholesome] Give {player_name} a made-up medal and explain what it honours.
+R0515 [truth_or_dare normal icebreaker] Introduce the person on your left as a world-famous explorer.
+R0516 [truth_or_dare adult funny] {player_name}, flirt with {partner_name} as if you are both extremely old.
+R0517 [truth_or_dare adult romantic] {player_name}, make up a haiku about {partner_name}'s morning face.
+R0518 [truth_or_dare normal awkward] Keep a perfectly straight face while the table tries to make you smile for twenty seconds.
+R0519 [truth_or_dare normal mysterious] Signal a secret plan to your teammate using only your face.
+R0520 [truth_or_dare normal wholesome] What small family habit would you miss the most if it stopped?
+R0521 [truth_or_dare adult awkward] Which family member of yours did your partner take longest to win over?
+R0522 [truth_or_dare adult awkward] What happened the first time one of you said goodnight far too formally?
+R0523 [truth_or_dare adult spicy] What would you like your partner to initiate far more than they do?
+R0524 [truth_or_dare adult romantic] {couple_1_player_1} versus {couple_2_player_1}: who can make your partner smile faster?
+R0525 [truth_or_dare normal wholesome] What is your favourite thing about how this group spends time together?
+R0526 [truth_or_dare adult deep] What fear about relationships did your partner quietly prove wrong?
+R0527 [truth_or_dare adult funny] {player_name}, try to hand-feed {partner_name} an imaginary grape, very seriously.
+R0528 [truth_or_dare normal deep] When did you feel very small, in a good way?
+R0529 [truth_or_dare adult romantic] {player_name}, what would you name the feeling when {partner_name} reaches for your hand?
+R0530 [truth_or_dare adult deep] {player_name}, which part of your life feels lighter because {partner_name} shares it?
+R0531 [truth_or_dare adult romantic] When did you last look at your partner and feel properly starstruck?
+R0532 [truth_or_dare adult funny] {player_name}, what totally unromantic sentence from {partner_name} makes you feel loved?
+R0533 [truth_or_dare adult romantic] What is the least romantic moment when you suddenly felt very in love?
+R0534 [truth_or_dare adult awkward] {player_name}, what harmless fib have you told {partner_name} more than once?
+R0535 [truth_or_dare adult chaotic] Each couple, mirror each other's movements for fifteen seconds without smiling.
+R0536 [truth_or_dare adult awkward] What did your friend say about your partner that you finally repeated to them?
+R0537 [truth_or_dare normal mysterious] Hide an imaginary jewel somewhere and give one riddle to find it.
+R0538 [truth_or_dare adult spicy] {player_name}, when do you find {partner_name} most irresistible, honestly?
+R0539 [truth_or_dare adult romantic] {player_name}, link little fingers with {partner_name} and swear one sweet oath, optional.
+R0540 [truth_or_dare adult wholesome] {player_name}, fix {partner_name}'s hair the way you secretly like it, optional.
+R0541 [truth_or_dare adult funny] {player_name}, speak only in rhyming flattery to {partner_name} until your next turn.
+R0542 [truth_or_dare adult spicy] {player_name}, what do you wish {partner_name} flirted with you about more often?
+R0543 [truth_or_dare adult romantic] {player_name}, foreheads together with {partner_name} for five quiet seconds, or skip.
+R0544 [truth_or_dare adult funny] {player_name}, what would {partner_name} have to do to win instant forgiveness today?
+R0545 [truth_or_dare adult romantic] {player_name}, rock {partner_name} gently side to side while humming, optional.
+R0546 [truth_or_dare adult awkward] Which of your partner's outfits have you tried gently to retire?
+R0547 [truth_or_dare adult romantic] {player_name}, when does {partner_name} look unfairly good without even trying?
+R0548 [truth_or_dare adult nostalgic] What did you two do the first time neither wanted to say goodbye?
+R0549 [truth_or_dare normal savage] Whose stories here grow the most each time, and what's your proof?
+R0550 [truth_or_dare adult awkward] Which of your partner's habits did you nearly raise at month one, and never did?
+R0551 [truth_or_dare adult romantic] {player_name}, hold {partner_name}'s hand until your next turn, or skip.
+R0552 [truth_or_dare adult romantic] {player_name}, hold both of {partner_name}'s hands and make one small promise, optional.
+R0553 [truth_or_dare normal awkward] Introduce your right hand to your left as if they have never met.
+R0554 [truth_or_dare adult wholesome] {player_name}, warm {partner_name}'s hands between yours and name a wish, or skip.
+R0555 [truth_or_dare normal icebreaker] What question could you happily answer for an hour?
+R0556 [truth_or_dare normal savage] Who here would you trust least with your hiding place, and why?
+R0557 [truth_or_dare teen mysterious] {sibling_name} has a secret hiding place; where would you search first?
+R0558 [truth_or_dare adult funny] {player_name}, what went hilariously wrong during a romantic moment with {partner_name}?
+R0559 [truth_or_dare adult awkward] Who said "trust me" during a home project and should not have?
+R0560 [truth_or_dare normal chaotic] Sell {player_name} a seat on your homemade rocket.
+R0561 [truth_or_dare adult romantic] {player_name}, give {partner_name} your most hopeless lovesick sigh.
+R0562 [truth_or_dare teen mysterious] What secret did you keep so well that everyone still has no idea?
+R0563 [truth_or_dare adult spicy] {player_name}, what did you first imagine about kissing {partner_name}?
+R0564 [truth_or_dare adult funny] {player_name}, imitate how your partner introduces you to people.
+R0565 [truth_or_dare adult wholesome] Which friend of your partner's did you worry about impressing most?
+R0566 [truth_or_dare adult savage] What would your partner's performance review say under "needs improvement"?
+R0567 [truth_or_dare normal funny] Interview a sock about its new job as a puppet.
+R0568 [truth_or_dare adult funny] {player_name}, interview {partner_name} about what it is like to be so kissable.
+R0569 [truth_or_dare adult romantic] {player_name}, introduce {partner_name} to the table as if they are royalty.
+R0570 [truth_or_dare normal funny] Sell an invisible invention to the table in thirty seconds.
+R0571 [truth_or_dare normal chaotic] Play tug of war with an invisible sea serpent.
+R0572 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2}, outbrag each other about your partners; table judges.
+R0573 [truth_or_dare adult deep] What is a talk you two keep postponing, and could schedule tonight?
+R0574 [truth_or_dare adult romantic] {player_name}, what would you rescue first from your shared keepsakes, and why?
+R0575 [truth_or_dare normal mysterious] Is there a small thing you have kept that nobody here knows about?
+R0576 [truth_or_dare adult deep] {player_name}, what promise has {partner_name} kept without ever making it out loud?
+R0577 [truth_or_dare normal funny] Laugh like a king, then a mouse, then a kettle.
+R0578 [truth_or_dare adult deep] {player_name}, what kind of old couple do you secretly want you two to be?
+R0579 [truth_or_dare adult mysterious] {player_name}, what did you know about {partner_name} before they told you?
+R0580 [truth_or_dare adult deep] {player_name}, which worry of yours does {partner_name} know how to shrink?
+R0581 [truth_or_dare normal wholesome] Who at this table has taught you something without knowing it?
+R0582 [truth_or_dare normal icebreaker] What would a friend warn us about after knowing you a week?
+R0583 [truth_or_dare adult nostalgic] What did your partner's laugh sound like to you the very first time?
+R0584 [truth_or_dare adult funny] What do you secretly do your way after your partner leaves the room?
+R0585 [truth_or_dare adult funny] {player_name}, serenade {partner_name} with one made-up line about their socks.
+R0586 [truth_or_dare adult wholesome] {player_name}, list three things you will do for {partner_name} when they are old.
+R0587 [truth_or_dare normal funny] What do you do to seem like you were listening?
+R0588 [truth_or_dare adult romantic] {player_name}, toast the couple here who have been together longest, warmly.
+R0589 [truth_or_dare adult romantic] {player_name}, which look from {partner_name} means "I love you" without a word?
+R0590 [truth_or_dare adult romantic] {player_name}, what were you wearing when {partner_name} could not stop looking?
+R0591 [truth_or_dare adult wholesome] What do you two do that would look very strange to any visitor?
+R0592 [truth_or_dare adult romantic] {player_name}, salute {partner_name} and report your love like urgent news.
+R0593 [truth_or_dare adult wholesome] What is your partner's quiet way of making up after a squabble?
+R0594 [truth_or_dare normal chaotic] Speak only in questions while ordering a ticket to Mars.
+R0595 [truth_or_dare adult deep] When did your partner take your side and it really mattered to you?
+R0596 [truth_or_dare normal wholesome] What did a friend do for you that was small but mattered?
+R0597 [truth_or_dare normal wholesome] What is one thing you are proud of that you rarely mention?
+R0598 [truth_or_dare normal chaotic] What plan of yours seemed perfect until the very first minute?
+R0599 [truth_or_dare adult funny] Partners swap roles: each couple replays this morning as each other.
+R0600 [truth_or_dare adult funny] {player_name}, do your most romantic slow-motion walk toward {partner_name}.
+R0601 [truth_or_dare normal funny] What object do you secretly talk to most, and what about?
+R0602 [truth_or_dare normal awkward] What name did you once get wrong again and again?
+R0603 [truth_or_dare normal deep] What did someone once say to you that you still think about?
+R0604 [truth_or_dare adult savage] {player_name}, what does {partner_name} overestimate about their own talents?
+R0605 [truth_or_dare normal funny] Answer every question as a pirate parrot until your next turn.
+R0606 [truth_or_dare adult wholesome] {player_name}, which of {partner_name}'s weird phrases have you started saying yourself?
+R0607 [truth_or_dare adult romantic] What would you two make together if time and skill were no problem?
+R0608 [truth_or_dare adult deep] {player_name}, when were you wrong and too proud to say it quickly?
+R0609 [truth_or_dare adult romantic] Each couple gives each other a quick squeeze and names one win this week, optional.
+R0610 [truth_or_dare adult wholesome] Name one thing the rival couple does well that you quietly want.
+R0611 [truth_or_dare normal funny] Walk like a sailor who has just stepped off a rocking ship.
+R0612 [truth_or_dare normal icebreaker] What skill would you trade with someone at this table?
+R0613 [truth_or_dare adult wholesome] Which pair in this room taught you something about being together?
+R0614 [truth_or_dare adult deep] {player_name}, when did you first think this one might actually last?
+R0615 [truth_or_dare adult funny] Which of your partner's jokes have you been fake-laughing at for ages?
+R0616 [truth_or_dare adult chaotic] Each couple, tell a lie about your weekend together and keep it consistent.
+R0617 [truth_or_dare normal icebreaker] Teach the group a greeting from a country you just invented.
+R0618 [truth_or_dare adult chaotic] Draw a map of your relationship on a napkin, taking turns adding landmarks.
+R0619 [truth_or_dare normal savage] Draw up a job advert to replace {target_name} as family joke teller and read it.
+R0620 [truth_or_dare normal mysterious] Draw an invisible treasure map in the air and explain each clue.
+R0621 [truth_or_dare normal wholesome] Draw a portrait of the person on your right using one finger in the air, then explain it.
+R0622 [truth_or_dare adult wholesome] Each of you sketch a future front door; merge the best bits aloud.
+R0623 [truth_or_dare adult romantic] Build a sentence-by-sentence vow for ordinary Tuesdays, alternating lines.
+R0624 [truth_or_dare adult chaotic] Couples compete: tell the other pair how to fold a napkin, hands behind back.
+R0625 [truth_or_dare adult romantic] Couples, build a tiny table-top monument to your love from nearby things.
+R0626 [truth_or_dare adult wholesome] Draw each other's ideal reading chair and compare the differences.
+R0627 [truth_or_dare adult chaotic] Shoulder to shoulder, pairs draw a house together; rival couple marks it.
+R0628 [truth_or_dare adult chaotic] Both members, each couple: draw one shared portrait, taking turns per line.
+R0629 [truth_or_dare adult romantic] {player_name}, fold a napkin into any gift and present it to {partner_name}.
+R0630 [truth_or_dare adult chaotic] Rival pairs, spell your partner's full name backwards, alternating letters; fastest wins.
+R0631 [truth_or_dare adult chaotic] Couples, keep a napkin floating with alternating breaths; longest float wins.
+R0632 [truth_or_dare adult funny] Both couples, share one memory in alternating words; smoothest pair wins.
+R0633 [truth_or_dare adult chaotic] Winner is the couple who can count to twenty alternately without overlapping.
+R0634 [truth_or_dare adult chaotic] Both pairs balance a cushion between shoulders; longest without dropping wins.
+R0635 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_1}, each draw your partner's hair; best likeness wins.
+R0636 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1}, say something sweet without "love"; better line wins.
+R0637 [truth_or_dare adult chaotic] Everyone, give one couple a celebrity-style nickname and vote for the winner.
+R0638 [truth_or_dare adult funny] Twenty-second rule: each couple teaches the table your private word, clearest wins.
+R0639 [truth_or_dare adult chaotic] Draw your partner with eyes closed; the kinder likeness wins the duel.
+R0640 [truth_or_dare adult funny] Sixty seconds, rival couples: most compliments exchanged without repeating wins.
+R0641 [truth_or_dare adult funny] Contest of looks: send your partner "save me"; faster decoding couple wins.
+R0642 [truth_or_dare adult romantic] Face-off between pairs: describe your partner's smile, most vivid description wins.
+R0643 [truth_or_dare adult funny] Partner translator: one speaks gibberish, the other interprets; funnier couple wins.
+R0644 [truth_or_dare adult funny] Each couple stacks spoons, taking turns; the taller, steadier tower wins.
+R0645 [truth_or_dare adult romantic] Couple challenge: one says a memory, rivals guess which holiday it was.
+R0646 [truth_or_dare adult chaotic] Head to head, both couples hum your partner's choice; first correct guess wins.
+R0647 [truth_or_dare adult funny] Both couples, describe a spider to your partner without the word; quickest guess wins.
+R0648 [truth_or_dare adult romantic] Rival couples each design a coat of arms aloud; table picks royalty.
+R0649 [truth_or_dare normal funny] Announce the next player like the final contestant in a grand tournament.
+R0650 [truth_or_dare normal funny] Waddle in, announce you are from the future and give one useless warning.
+R0651 [truth_or_dare adult chaotic] Couple duel: invent a secret handshake in ten seconds, best one wins.
+R0652 [truth_or_dare adult funny] Couple-off: sell your partner to the room as a flatmate, best pitch wins.
+R0653 [truth_or_dare normal wholesome] Invent a cheer for the person who has been quietest so far.
+R0654 [truth_or_dare adult wholesome] {player_name}, clink knuckles with {partner_name} and invent a couple victory move, optional.
+R0655 [truth_or_dare adult funny] Design your couple's flag out loud, with one colour each and a motto.
+R0656 [truth_or_dare adult romantic] Create a silent look that means "I love you, stop talking", and practise it.
+R0657 [truth_or_dare normal funny] Invent a new polite custom and make everyone try it once.
+R0658 [truth_or_dare normal icebreaker] Invent a nickname for yourself and defend why it suits you.
+R0659 [truth_or_dare normal mysterious] Invent a secret family signal and teach it to everyone once.
+R0660 [truth_or_dare normal savage] Which of your sibling's habits would you invent a machine to stop?
+R0661 [truth_or_dare normal icebreaker] Invent a handshake with the person you know least here.
+R0662 [truth_or_dare adult funny] Pitch a sitcom about your home, including the recurring joke.
+R0663 [truth_or_dare normal funny] Let {player_name} invent your invention, then you must sell it.
+R0664 [truth_or_dare adult funny] {player_name}, win {partner_name} over with the worst pick-up line you can invent.
+R0665 [truth_or_dare normal funny] Invent the worst possible secret signal and use it twice.
+R0666 [truth_or_dare normal chaotic] Let the group name three animals, then become all three at once.
+R0667 [truth_or_dare adult funny] {couple_2_player_2} and {couple_1_player_2}, impersonate your partners arguing; most accurate wins.
+R0668 [truth_or_dare adult funny] Competing couples, act your silliest argument; the table awards the best performance.
+R0669 [truth_or_dare adult funny] Both of you, act out your first awkward goodbye, hug optional.
+R0670 [truth_or_dare adult funny] Every couple, act how you each behave with a very small cold.
+R0671 [truth_or_dare adult funny] {player_name}, act jealous of the blanket that gets to hold {partner_name}.
+R0672 [truth_or_dare adult funny] Couples, act out the discovery of a spider and who does what.
+R0673 [truth_or_dare adult wholesome] Couples in turn, which small act from your partner do you still mention?
+R0674 [truth_or_dare normal funny] Act like a giant trying to pick up a tiny cup.
+R0675 [truth_or_dare adult funny] Each couple, act the moment one of you says "I'm fine" unconvincingly.
+R0676 [truth_or_dare normal chaotic] Act like gravity has switched off while you try to put on a jacket.
+R0677 [truth_or_dare adult funny] {player_name}, act out how {partner_name} looks when they want a kiss.
+R0678 [truth_or_dare normal nostalgic] Act out how you used to say a word wrong when you were little.
+R0679 [truth_or_dare normal chaotic] Act out being shrunk, lost in a pocket, then rescued.
+R0680 [truth_or_dare adult funny] {couple_1_player_1} against {couple_2_player_2}: best impression of your own partner sneezing wins.
+R0681 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_1_player_2} against {couple_2_player_1} and {couple_2_player_2}: cutest pose wins.
+R0682 [truth_or_dare normal funny] Demonstrate how an alien would try to use a comb.
+R0683 [truth_or_dare adult chaotic] Couples, pack an imaginary suitcase together, narrating every disagreement aloud.
+R0684 [truth_or_dare adult funny] Each pair, demonstrate the argument over which way to hang something.
+R0685 [truth_or_dare adult romantic] {player_name}, ask {partner_name} "still mine?" in your most hopeful voice.
+R0686 [truth_or_dare adult chaotic] All couples, mime assembling a wardrobe until one of you quits.
+R0687 [truth_or_dare adult funny] Each couple, demonstrate the thermostat battle with full villain speeches.
+R0688 [truth_or_dare adult chaotic] Tell a bedtime story about yourselves, swapping narrator at every "suddenly".
+R0689 [truth_or_dare adult funny] Couples take turns impersonating their partner ordering food; best impression scores.
+R0690 [truth_or_dare adult romantic] Each couple, demonstrate your best "I missed you" greeting, optional hug.
+R0691 [truth_or_dare adult funny] Couples, demonstrate your blanket tug-of-war with a napkin, very dramatically.
+R0692 [truth_or_dare normal mysterious] Whisper a prophecy about tomorrow's breakfast in your spookiest voice.
+R0693 [truth_or_dare adult awkward] What was your brutally honest first impression of your partner, before it changed?
+R0694 [truth_or_dare adult funny] Couples, perform your snooze-button negotiations like a courtroom drama.
+R0695 [truth_or_dare adult funny] Challenge the rivals to name your partner's sneeze style, then perform both.
+R0696 [truth_or_dare adult chaotic] Each pair, demonstrate the duvet cover change as a wrestling commentary.
+R0697 [truth_or_dare normal funny] Perform as a clam who has finally decided to share a secret.
+R0698 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1}, mime your partner's morning; table picks the clearest.
+R0699 [truth_or_dare adult spicy] {player_name}, lean close to {partner_name} and order dessert in your flirtiest voice.
+R0700 [truth_or_dare normal funny] Demonstrate the secret knock of a club that only has one member.
+R0701 [truth_or_dare normal funny] Demonstrate the correct way for a dragon to eat soup.
+R0702 [truth_or_dare adult romantic] Couples, recreate your first hello, lines and nervous faces included.
+R0703 [truth_or_dare adult funny] {player_name}, demonstrate your "I want a cuddle" hints while {partner_name} scores them.
+R0704 [truth_or_dare adult funny] {player_name}, mime the moment you realised {partner_name} was cute.
+R0705 [truth_or_dare adult romantic] {player_name}, recreate {partner_name}'s expression on your happiest day together.
+R0706 [truth_or_dare normal icebreaker] Mime your idea of a perfect day while others shout guesses.
+R0707 [truth_or_dare adult funny] {player_name}, declare your love to {partner_name} in an opera voice.
+R0708 [truth_or_dare normal chaotic] Be an inventor whose gadget goes wrong while you proudly demonstrate it.
+R0709 [truth_or_dare normal mysterious] Put on a detective voice and find out who last laughed, and why.
+R0710 [truth_or_dare adult funny] Pairs, mime loading a dishwasher while one of you supervises and sighs.
+R0711 [truth_or_dare normal savage] Narrate {player_name} doing nothing as if it is extremely suspicious.
+R0712 [truth_or_dare adult funny] Each couple, perform the "where shall we eat?" scene as a tragedy.
+R0713 [truth_or_dare adult funny] {player_name}, recreate the face you made before your first kiss.
+R0714 [truth_or_dare adult funny] Pairs, mime untangling fairy lights while staying polite, for as long as possible.
+R0715 [truth_or_dare adult spicy] {player_name}, let the group vote which of you flirts first, then reenact it.
+R0716 [truth_or_dare adult funny] {player_name}, impersonate any couple here saying goodbye; group guesses who.
+R0717 [truth_or_dare adult funny] Rivalry round: recreate how you greet each other; laziest couple loses.
+R0718 [truth_or_dare adult romantic] {player_name}, let {partner_name} pick your next pose together and hold it, optional.
+R0719 [truth_or_dare adult spicy] {player_name}, lower your voice and read the nearest label to {partner_name}.
+R0720 [truth_or_dare adult funny] {player_name}, narrate {partner_name}'s next movement like a swooning wildlife presenter.
+R0721 [truth_or_dare adult awkward] Every couple, perform your reaction to running into each other while sulking.
+R0722 [truth_or_dare adult nostalgic] {player_name}, repeat the first thing you remember {partner_name} saying, in their voice.
+R0723 [truth_or_dare adult spicy] {player_name}, whisper where your next kiss should land; {partner_name} decides, optional.
+R0724 [truth_or_dare adult romantic] {player_name}, describe {partner_name}'s hands as if selling a rare antique.
+R0725 [truth_or_dare adult deep] What did you worry your partner would think, then tell them anyway?
+R0726 [truth_or_dare normal wholesome] Tell a one-minute bedtime story starring everyone at the table.
+R0727 [truth_or_dare normal mysterious] Use only nods and blinks to tell {player_name} where to find imaginary treasure.
+R0728 [truth_or_dare adult wholesome] {player_name}, promise {partner_name} one breakfast and describe it lovingly.
+R0729 [truth_or_dare adult wholesome] {player_name}, tell the group one brilliant thing about {partner_name} they might miss.
+R0730 [truth_or_dare normal mysterious] Choose an object nearby and reveal its dark past as a ship's captain's treasure.
+R0731 [truth_or_dare normal funny] Pretend a talking clock and tell everyone what you have witnessed today.
+R0732 [truth_or_dare adult spicy] {player_name}, tell {partner_name} the thing they wear that ruins your concentration.
+R0733 [truth_or_dare adult romantic] {player_name}, lean your head on {partner_name} and confess today's softest thought, optional.
+R0734 [truth_or_dare normal savage] Describe {player_name}'s morning face like a wildlife expert.
+R0735 [truth_or_dare adult romantic] {player_name}, look at {partner_name} and describe their eyes like a poet.
+R0736 [truth_or_dare normal icebreaker] Describe yourself as a gadget, including what often goes wrong.
+R0737 [truth_or_dare normal nostalgic] Describe a smell from when you were little as if selling it.
+R0738 [truth_or_dare adult mysterious] {player_name}, what has {partner_name} done in one of your dreams that you still remember?
+R0739 [truth_or_dare normal nostalgic] What is the earliest trick you remember playing on anyone?
+R0740 [truth_or_dare adult wholesome] {player_name}, tell {partner_name} one way they made your week easier.
+R0741 [truth_or_dare adult spicy] {player_name}, tell {partner_name} what you would do with one free evening together.
+R0742 [truth_or_dare normal chaotic] Tell a fish story and make the fish grow with every sentence.
+R0743 [truth_or_dare adult wholesome] {player_name}, what did {partner_name} remember that you thought they had totally forgotten?
+R0744 [truth_or_dare normal mysterious] Tell the group your fortune as if a very old turtle told you.
+R0745 [truth_or_dare normal mysterious] Tell a three-sentence ghost story where the ghost is very shy.
+R0746 [truth_or_dare normal wholesome] Tell the oldest person here one thing you want to learn from them.
+R0747 [truth_or_dare adult romantic] {player_name}, tell {partner_name} about them as if they were not listening.
+R0748 [truth_or_dare adult romantic] {player_name}, tell the table how {partner_name} looked the first morning you noticed.
+R0749 [truth_or_dare adult romantic] {player_name}, how can you tell {partner_name} missed you without them saying it?
+R0750 [truth_or_dare adult romantic] {player_name}, tell {partner_name} one thing you want to do together this month.
+R0751 [truth_or_dare adult spicy] {player_name}, tell {partner_name} which part of their smile gets you.
+R0752 [truth_or_dare adult romantic] Which birthday surprise between you two went beautifully wrong?
+R0753 [truth_or_dare adult funny] Each pair performs how you say goodbye at parties, all nine times.
+R0754 [truth_or_dare adult romantic] Choose a new secret phrase for "leave this party with me", optional wink.
+R0755 [truth_or_dare adult funny] Who in your relationship is the translator for the other one at parties?
+R0756 [truth_or_dare adult funny] Each pair stages the fake "we should get going" performance for leaving a party.
+R0757 [truth_or_dare adult funny] {player_name}, act your partner arriving at this party; {partner_name} acts you.
+R0758 [truth_or_dare adult funny] {player_name}, demonstrate your couple's party exit while the group blocks the door.
+R0759 [truth_or_dare adult funny] Battle of the pet names: couples alternate, first to repeat or blush loses.
+R0760 [truth_or_dare adult romantic] {player_name}, invent a new pet name for {partner_name} and use it all round.
+R0761 [truth_or_dare adult funny] Every couple reveals your pet voice by ordering one thing in it.
+R0762 [truth_or_dare adult wholesome] Each couple agrees on what friends call you two, or invents it now.
+R0763 [truth_or_dare normal funny] Become an astronaut calling home to report that space smells of soup.
+R0764 [truth_or_dare adult funny] What do your friends call you two, and is it deserved?
+R0765 [truth_or_dare adult romantic] {player_name}, mouth a secret message to {partner_name} and let them guess.
+R0766 [truth_or_dare adult awkward] {player_name}, when did you act asleep to avoid a chat or chore?
+R0767 [truth_or_dare adult chaotic] Couples, invent a dance called after your pet names and teach it.
+R0768 [truth_or_dare adult romantic] {player_name}, what is your clearest picture of {partner_name} looking utterly happy?
+R0769 [truth_or_dare adult romantic] Which photo-free memory of your partner's face do you keep in your head?
+R0770 [truth_or_dare adult wholesome] What could you two teach a class on, purely from living together?
+R0771 [truth_or_dare normal nostalgic] Act out your first day of school as remembered by your shoes.
+R0772 [truth_or_dare adult romantic] {player_name}, show how you would greet {partner_name} at an airport, optional hug.
+R0773 [truth_or_dare adult funny] {player_name}, show how you sneak a hug while {partner_name} is busy, optional.
+R0774 [truth_or_dare adult funny] Each duo shows how one of you wakes the other, with full acting.
+R0775 [truth_or_dare adult chaotic] Improvise a cooking show as a couple, one chops air, one explains.
+R0776 [truth_or_dare normal nostalgic] Show how {player_name} used to ask for something when they were little.
+R0777 [truth_or_dare normal nostalgic] Show the face you made as a child when told it was bedtime.
+R0778 [truth_or_dare normal funny] Show your best royal table manners while drinking a glass of water.
+R0779 [truth_or_dare adult funny] Couple skit-off: show the last time you both laughed until breathless.
+R0780 [truth_or_dare adult funny] Couples, show the sleepy negotiation about who gets up to check that noise.
+R0781 [truth_or_dare adult romantic] {player_name}, show {partner_name} your "come here" face and see what happens, optional.
+R0782 [truth_or_dare adult funny] Winning couple is whoever names your partner's comfort film first, both directions.
+R0783 [truth_or_dare adult funny] Pairs, show the face each of you makes when the other says "we need talk".
+R0784 [truth_or_dare adult funny] {player_name}, fan {partner_name} like a film star and praise their hard work.
+R0785 [truth_or_dare adult spicy] Each couple, show your flirting styles: one tries, the other reacts.
+R0786 [truth_or_dare adult funny] Each couple, show the walk you do when sneaking to the fridge.
+R0787 [truth_or_dare adult funny] Each couple, show the reunion after one of you was gone five minutes.
+R0788 [truth_or_dare adult wholesome] Show us, couple by couple, how you sit on your sofa at home.
+R0789 [truth_or_dare adult spicy] {player_name}, show the table the exact look that means "later" to {partner_name}.
+R0790 [truth_or_dare adult deep] How do you each show you are upset before saying anything?
+R0791 [truth_or_dare adult funny] Each couple, show how you split the last slice of anything.
+R0792 [truth_or_dare normal wholesome] Invent a secret handshake with {target_name} and show it twice.
+R0793 [truth_or_dare normal wholesome] Recall something kind {player_name} did and act it out as a film scene.
+R0794 [truth_or_dare normal nostalgic] Show the dance you thought was brilliant when you were small.
+R0795 [truth_or_dare adult chaotic] {player_name}, recreate a romantic film scene with {partner_name} using a spoon.
+R0796 [truth_or_dare adult funny] Who here would your partner team up with against you, and at what?
+R0797 [truth_or_dare adult chaotic] Both couples, pick a number one to five with your partner; matching pair scores.
+R0798 [truth_or_dare normal funny] Show how a crab would do your favourite sport.
+R0799 [truth_or_dare adult funny] Team challenge: each couple acts a spider rescue, and bravest duo wins.
+R0800 [truth_or_dare adult funny] Each team acts its partner discovering an empty snack cupboard; most tragic wins.
+R0801 [truth_or_dare adult chaotic] Couples race to hum your shared song in perfect unison.
+R0802 [truth_or_dare adult chaotic] Two teams of lovers: pass a spoon using only elbows, fastest return wins.
+R0803 [truth_or_dare adult romantic] One partner hums their "love theme"; rivals and partner race to name it.
+R0804 [truth_or_dare adult funny] Teams of two, each partner gives one clue about your comfort food; rivals guess.
+R0805 [truth_or_dare adult funny] {couple_1_player_1} and {couple_2_player_2}, coach your partners through a pose; best statue wins.
+R0806 [truth_or_dare normal icebreaker] Share your best hiding spot strategy like a serious sports coach.
+R0807 [truth_or_dare adult funny] Each couple, show who steers the trolley and who sneaks things in.
+R0808 [truth_or_dare adult spicy] {player_name}, ask {partner_name} for a kiss rain check using your smoothest words.
+R0809 [truth_or_dare adult romantic] {player_name}, recite a two-line wedding vow about the washing up.
+R0810 [two_truths_and_a_lie adult chaotic] Parking history time. Share two truths and slip in one lie.
+R0811 [two_truths_and_a_lie normal nostalgic] Childhood beliefs you had: name two real ones and one lie.
+R0812 [two_truths_and_a_lie adult nostalgic] Holidays from childhood: two truths and one lie, detailed ones.
+R0813 [two_truths_and_a_lie adult nostalgic] Favourite childhood smells: two truths and one lie.
+R0814 [two_truths_and_a_lie teen funny] Childhood misunderstandings: share two real ones plus one lie.
+R0815 [two_truths_and_a_lie teen nostalgic] Share three memories of a favourite toy, sneaking in one lie.
+R0816 [two_truths_and_a_lie normal nostalgic] Toys you loved and what happened to them: two truths, one lie.
+R0817 [two_truths_and_a_lie normal icebreaker] First jobs, chores or duties: two truths, one lie, spot it.
+R0818 [two_truths_and_a_lie adult funny] Fake a little: two truths and one lie about your cleaning.
+R0819 [two_truths_and_a_lie teen awkward] Embarrassing moments with other people's parents: two truths and one lie.
+R0820 [two_truths_and_a_lie adult nostalgic] Give the table two truths and a lie about your grandparents.
+R0821 [two_truths_and_a_lie teen funny] Board game behaviour: admit two real crimes and invent a lie.
+R0822 [two_truths_and_a_lie adult awkward] Waiting room moments deserve two truths and one lie from you.
+R0823 [two_truths_and_a_lie adult chaotic] Bathroom queue standoffs: two truths and one lie, please.
+R0824 [two_truths_and_a_lie adult nostalgic] Your childhood bedroom: two truths, one lie. We vote.
+R0825 [two_truths_and_a_lie teen icebreaker] Offer three facts about your bedroom. One must be a clever lie.
+R0826 [two_truths_and_a_lie adult funny] Sofa behaviour confession: two truths and one lie from {player_name}.
+R0827 [two_truths_and_a_lie adult chaotic] {player_name}, confess two truths and a lie about kitchen catastrophes.
+R0828 [two_truths_and_a_lie adult funny] Challenge us with two truths and one lie about your cooking.
+R0829 [two_truths_and_a_lie adult mysterious] Keys, drawers and locked boxes: two truths and one lie.
+R0830 [two_truths_and_a_lie adult funny] Describe your dancing career in two truths and one lie.
+R0831 [two_truths_and_a_lie adult awkward] Times you were caught singing: two truths and a lie.
+R0832 [two_truths_and_a_lie teen nostalgic] Songs you sang wrong for years: two true, one lie.
+R0833 [two_truths_and_a_lie adult mysterious] About your neighbours, offer two truths and one convincing lie.
+R0834 [two_truths_and_a_lie normal funny] Act very serious and give two truths and a lie about sleeping habits.
+R0835 [two_truths_and_a_lie teen mysterious] Night-time adventures indoors: two truths and one lie, told quietly.
+R0836 [two_truths_and_a_lie adult funny] {player_name}, produce two truths and one lie about your sleeping habits.
+R0837 [two_truths_and_a_lie adult awkward] Meeting someone's parents, two truths and one lie from your memory.
+R0838 [two_truths_and_a_lie adult funny] {player_name}, about {partner_name}: two truths and one lie.
+R0839 [two_truths_and_a_lie teen icebreaker] Your first ever friend: give two truths and a lie.
+R0840 [two_truths_and_a_lie adult chaotic] Times your luck turned absurd: two truths and one lie.
+R0841 [two_truths_and_a_lie teen chaotic] Accidental rule-breaking at home: confess two real cases and one lie.
+R0842 [two_truths_and_a_lie adult icebreaker] Brag gently: two truths and one lie about tiny achievements.
+R0843 [two_truths_and_a_lie teen funny] Weird habits you admit to: state three, keeping one a lie.
+R0844 [two_truths_and_a_lie teen deep] Something adults don't know about your generation: two truths, a lie.
+R0845 [two_truths_and_a_lie normal chaotic] Sea adventures, big or bathtub-sized: tell two truths and a lie.
+R0846 [two_truths_and_a_lie adult deep] Advice you actually followed: two truths, one lie.
+R0847 [two_truths_and_a_lie adult mysterious] Messing with us is allowed: two truths, one lie, about dreams.
+R0848 [two_truths_and_a_lie adult funny] Unhinged things you do alone: two truths and one lie.
+R0849 [two_truths_and_a_lie teen icebreaker] Seats you always choose and why: give two truths and one lie.
+R0850 [two_truths_and_a_lie adult funny] Make {target_name} spot the lie among two truths about your pettiness.
+R0851 [two_truths_and_a_lie teen funny] Things you believed about animals: two embarrassing truths and one lie.
+R0852 [two_truths_and_a_lie normal chaotic] Improbable things you have seen an animal do: two truths and a lie.
+R0853 [two_truths_and_a_lie teen funny] Animals that have judged you: tell two true tales and one lie.
+R0854 [two_truths_and_a_lie teen deep] Goals for the next year: announce three, with one secret lie.
+R0855 [two_truths_and_a_lie adult funny] What annoys you in public? Two truths, one lie, full drama.
+R0856 [two_truths_and_a_lie adult funny] Items you've apologised to: two truths and a lie.
+R0857 [two_truths_and_a_lie adult chaotic] Your history with appliances: two truths and one lie.
+R0858 [two_truths_and_a_lie adult chaotic] The neighbourhood feud archive needs two truths and one lie from you.
+R0859 [two_truths_and_a_lie teen chaotic] Ridiculous things you've argued about: two real, one lie.
+R0860 [two_truths_and_a_lie adult funny] Deliver two truths and one lie about how you win arguments.
+R0861 [two_truths_and_a_lie adult deep] A goodbye you remember: build two truths and one lie around it.
+R0862 [two_truths_and_a_lie teen funny] Art projects that went wrong: describe two real ones and one lie.
+R0863 [two_truths_and_a_lie adult funny] Give two truths and a lie about your own attempts at being romantic.
+R0864 [two_truths_and_a_lie adult chaotic] What have you done to avoid someone? Two truths, one lie.
+R0865 [two_truths_and_a_lie adult icebreaker] Objects you can't throw away: two truths and one lie, please.
+R0866 [two_truths_and_a_lie adult nostalgic] Bring back your first crush with two truths and one lie.
+R0867 [two_truths_and_a_lie teen mysterious] Lost things that came back strangely: two truths and one lie.
+R0868 [two_truths_and_a_lie adult awkward] Romantic gestures that backfired: two truths and one lie.
+R0869 [two_truths_and_a_lie teen deep] Fears you have beaten, big or small: two truths, one lie.
+R0870 [two_truths_and_a_lie adult awkward] Sharing a bed with others on trips: two truths and one lie.
+R0871 [two_truths_and_a_lie normal nostalgic] Bedtime tricks you tried: two that are true and one lie.
+R0872 [two_truths_and_a_lie adult mysterious] Odd things you believe: two truths plus one lie.
+R0873 [two_truths_and_a_lie teen deep] About the friend who knows you best: two truths, one lie.
+R0874 [two_truths_and_a_lie adult icebreaker] Before we know you better, two truths and one lie about hobbies.
+R0875 [two_truths_and_a_lie teen awkward] Borrowing gone wrong: tell two real stories and slip in a lie.
+R0876 [two_truths_and_a_lie teen chaotic] Break unwritten friendship rules? Confess two real times and one lie.
+R0877 [two_truths_and_a_lie adult awkward] Spills and breakages at other homes: two truths and one lie.
+R0878 [two_truths_and_a_lie normal funny] Your inventions or bright ideas: two that happened and one lie.
+R0879 [two_truths_and_a_lie normal chaotic] Something you broke: two honest stories and one lie.
+R0880 [two_truths_and_a_lie adult chaotic] Rules you broke at someone's table: two truths, one lie.
+R0881 [two_truths_and_a_lie adult mysterious] Invent carefully: two truths and one lie about a near miss.
+R0882 [two_truths_and_a_lie normal awkward] Mix two truths with one lie about times you were caught out.
+R0883 [two_truths_and_a_lie adult chaotic] Lost property you've caused: state two truths and one lie.
+R0884 [two_truths_and_a_lie teen deep] Things you've changed your mind about: two real, one lie.
+R0885 [two_truths_and_a_lie adult deep] Offer two truths and one lie about people who changed you.
+R0886 [two_truths_and_a_lie normal mysterious] Secrets you kept as a child: share two truths and hide one lie.
+R0887 [two_truths_and_a_lie adult nostalgic] Your teenage fashion choices, two truths and one lie.
+R0888 [two_truths_and_a_lie teen icebreaker] Talk about things you collect or collected. One claim is a lie.
+R0889 [two_truths_and_a_lie normal funny] Make two honest claims and one lie about what you can do with your face.
+R0890 [two_truths_and_a_lie normal funny] Famous or odd people you resemble: two honest claims and a lie.
+R0891 [two_truths_and_a_lie normal funny] Claim three records you hold at home: two truths and one lie.
+R0892 [two_truths_and_a_lie adult icebreaker] Unusual skills you claim: two truths and one lie to unmask.
+R0893 [two_truths_and_a_lie teen chaotic] Secret codes or signals you've used: two real, one complete lie.
+R0894 [two_truths_and_a_lie normal mysterious] Coincidences in your life: two that are true and one lie.
+R0895 [two_truths_and_a_lie teen mysterious] Coincidences from your life: tell three, make one a lie.
+R0896 [two_truths_and_a_lie adult mysterious] Strange coincidences in your life: serve two truths and a lie.
+R0897 [two_truths_and_a_lie teen chaotic] Plans with friends that collapsed: two true disasters, one lie.
+R0898 [two_truths_and_a_lie adult icebreaker] Secret food combinations: state two truths and a lie.
+R0899 [two_truths_and_a_lie adult icebreaker] Your comfort objects get introduced with two truths and a lie.
+R0900 [two_truths_and_a_lie adult nostalgic] Siblings compare: two truths and one lie about shared rooms.
+R0901 [two_truths_and_a_lie teen funny] Competitions you've won, however tiny. Include two truths and one lie.
+R0902 [two_truths_and_a_lie normal mysterious] Your hiding places: offer two true ones and one complete lie.
+R0903 [two_truths_and_a_lie adult awkward] Compliments you handled terribly: two truths and one lie.
+R0904 [two_truths_and_a_lie adult funny] Mild obsessions, confessed as two truths and one lie.
+R0905 [two_truths_and_a_lie teen awkward] Wrong answers you gave with total confidence: two real, one lie.
+R0906 [two_truths_and_a_lie normal awkward] Things you were convinced of and got wrong: two truths, one lie.
+R0907 [two_truths_and_a_lie teen nostalgic] Family holidays: recall two strange moments and invent one convincing lie.
+R0908 [two_truths_and_a_lie normal funny] Encounters with insects or small creatures: two truths, one lie.
+R0909 [two_truths_and_a_lie adult funny] {player_name}, give two truths and a lie about {partner_name}'s daily habits.
+R0910 [two_truths_and_a_lie adult nostalgic] {player_name}, two truths and one lie about your earliest dates.
+R0911 [two_truths_and_a_lie adult awkward] On first dates, what happened? Two truths, one lie.
+R0912 [two_truths_and_a_lie adult awkward] Your flirting record: two truths and one lie. Judges decide.
+R0913 [two_truths_and_a_lie adult icebreaker] Food you defend fiercely: two truths, one lie, no hesitation.
+R0914 [two_truths_and_a_lie teen funny] Nicknames you have had: two true, one a lie. Defend all.
+R0915 [two_truths_and_a_lie teen icebreaker] Hidden skills time. Two genuine, one lie, then demonstrate on request.
+R0916 [two_truths_and_a_lie teen chaotic] Think of games you invented. Describe three, but one is a lie.
+R0917 [two_truths_and_a_lie teen nostalgic] Imaginary worlds you made up: describe two real, one lie.
+R0918 [two_truths_and_a_lie adult mysterious] Your handbag, desk or glovebox holds two truths and one lie.
+R0919 [two_truths_and_a_lie adult awkward] Kisses that didn't go to plan: two truths, one lie.
+R0920 [two_truths_and_a_lie normal awkward] Table manners disasters: tell two true ones and one lie.
+R0921 [two_truths_and_a_lie teen chaotic] Sell us three disasters from your week, one of them a lie.
+R0922 [two_truths_and_a_lie adult funny] Your most dramatic exits, told as two truths and a lie.
+R0923 [two_truths_and_a_lie normal mysterious] Dreams from this year: tell two real ones and one lie.
+R0924 [two_truths_and_a_lie teen mysterious] Dreams you've had: two real and one lie. Make them weird.
+R0925 [two_truths_and_a_lie normal nostalgic] Things you used to say as a toddler: an elder gives two truths and one lie about you.
+R0926 [two_truths_and_a_lie adult funny] Spin us two truths and a lie about your worst haircut era.
+R0927 [two_truths_and_a_lie normal mysterious] Lucky escapes from trouble: share two truths and one lie.
+R0928 [two_truths_and_a_lie teen funny] Excuses you have really used for lateness: mix two with one lie.
+R0929 [two_truths_and_a_lie normal icebreaker] Favourite things nobody expects: offer two truths plus one lie.
+R0930 [two_truths_and_a_lie teen mysterious] Give three things you can't explain about yourself, one a lie.
+R0931 [two_truths_and_a_lie adult awkward] Jealous moments, two truths and one lie. Keep a straight face.
+R0932 [two_truths_and_a_lie teen nostalgic] The oldest thing you still own, plus two facts and one lie.
+R0933 [two_truths_and_a_lie teen icebreaker] Famous family sayings: quote two real ones and one lie.
+R0934 [two_truths_and_a_lie teen funny] Food rules in your family: two honest ones and one total lie.
+R0935 [two_truths_and_a_lie normal funny] Special powers your family thinks you have: two truths and a lie.
+R0936 [two_truths_and_a_lie adult mysterious] {player_name}, two truths and a lie about what your partner fears.
+R0937 [two_truths_and_a_lie adult deep] Fears you've quietly outgrown: two truths and one lie.
+R0938 [two_truths_and_a_lie teen mysterious] Places that gave you a funny feeling: two true, one lie.
+R0939 [two_truths_and_a_lie teen deep] Moments you felt proud: two that happened and one lie.
+R0940 [two_truths_and_a_lie adult deep] Moments you felt truly proud: two truths and one lie.
+R0941 [two_truths_and_a_lie teen mysterious] Superstitions you secretly follow: two real ones and one lie.
+R0942 [two_truths_and_a_lie normal funny] Food you refused when small: give two truths and one lie.
+R0943 [two_truths_and_a_lie adult awkward] Your history of forgetting names: two truths, one lie.
+R0944 [two_truths_and_a_lie teen mysterious] Things you've found in odd places at home, two truths, one lie.
+R0945 [two_truths_and_a_lie adult mysterious] Things you've found in pockets: two truths, one lie.
+R0946 [two_truths_and_a_lie normal mysterious] Strange things you have found: two are true, one is a lie.
+R0947 [two_truths_and_a_lie adult deep] A friendship that surprised you: two truths, one lie.
+R0948 [two_truths_and_a_lie teen icebreaker] Morning routine secrets: reveal two genuine ones and one lie.
+R0949 [two_truths_and_a_lie normal nostalgic] Presents you remember getting: two truths and one lie.
+R0950 [two_truths_and_a_lie teen mysterious] Ghostly goings-on you've noticed: give two truthful ones and one lie.
+R0951 [two_truths_and_a_lie teen awkward] Gifts and your reactions to them: two honest stories, one lie.
+R0952 [two_truths_and_a_lie normal awkward] Greetings gone wrong: your two truths and one lie.
+R0953 [two_truths_and_a_lie teen deep] What are you quietly good at? Give two truths and one lie.
+R0954 [two_truths_and_a_lie adult mysterious] {player_name}, weave two truths and a lie about a secret habit.
+R0955 [two_truths_and_a_lie adult chaotic] Your shopping habits on trial: two truths and one lie.
+R0956 [two_truths_and_a_lie teen icebreaker] Tell us about your hands: two things they can do, one lie.
+R0957 [two_truths_and_a_lie teen awkward] Waving mistakes, three of them: two happened, one is a lie.
+R0958 [two_truths_and_a_lie adult mysterious] Something odd happened once, or twice: two truths, one lie.
+R0959 [two_truths_and_a_lie normal awkward] Times you said the wrong word: two really happened, one is a lie.
+R0960 [two_truths_and_a_lie adult deep] Lessons you learned the hard way: two truths and one lie.
+R0961 [two_truths_and_a_lie teen mysterious] Strange sounds you've heard at home: two real, one a lie.
+R0962 [two_truths_and_a_lie adult funny] Your most heroic household rescue: two truths and one lie.
+R0963 [two_truths_and_a_lie adult mysterious] Places you've hidden things: two truths and one lie.
+R0964 [two_truths_and_a_lie normal icebreaker] Tell us two real hidden talents and slip in one lie.
+R0965 [two_truths_and_a_lie adult mysterious] Hidden talents on trial: two truths and one lie from {player_name}.
+R0966 [two_truths_and_a_lie teen icebreaker] Where could you be in ten years? Two real hopes, one lie.
+R0967 [two_truths_and_a_lie adult awkward] Love notes, spoken or imagined: two truths and one lie.
+R0968 [two_truths_and_a_lie normal deep] People who inspired you: give two truths and one lie about why.
+R0969 [two_truths_and_a_lie teen funny] Pretend you're interviewed about snacks. Answer three times, lie once.
+R0970 [two_truths_and_a_lie adult icebreaker] Introduce your manners using two truths and one lie.
+R0971 [two_truths_and_a_lie normal chaotic] Journeys with problems: two real troubles and one lie.
+R0972 [two_truths_and_a_lie normal deep] Kind things someone did for you: two truths and one lie.
+R0973 [two_truths_and_a_lie adult deep] Kindness from someone unexpected: two truths and one lie about it.
+R0974 [two_truths_and_a_lie teen deep] Small kindnesses you remember receiving: two real, one a lie.
+R0975 [two_truths_and_a_lie adult icebreaker] Get to know your weekends through two truths and one lie.
+R0976 [two_truths_and_a_lie adult chaotic] {player_name}, list two truths and a lie about being late.
+R0977 [two_truths_and_a_lie teen awkward] Times you laughed when you shouldn't have: two truths, a lie.
+R0978 [two_truths_and_a_lie normal icebreaker] Things you are learning or want to learn: two truths and a lie.
+R0979 [two_truths_and_a_lie adult nostalgic] {player_name}, two truths and a lie about your first week of liking each other.
+R0980 [two_truths_and_a_lie adult deep] Traditions you secretly love: two truths and one lie.
+R0981 [two_truths_and_a_lie teen awkward] Being picked first or last: two real memories and one lie.
+R0982 [two_truths_and_a_lie normal chaotic] About messes you have made, two truths and one lie, please.
+R0983 [two_truths_and_a_lie adult mysterious] Who were you before we met? Two truths and a lie.
+R0984 [two_truths_and_a_lie adult nostalgic] Summers you still miss: two truths and one lie.
+R0985 [two_truths_and_a_lie adult funny] Sleepy mistakes you've made: offer two truths and a lie.
+R0986 [two_truths_and_a_lie adult awkward] Moments you pretended to understand: two truths and a lie.
+R0987 [two_truths_and_a_lie normal deep] Proud moments, two truthful and one lie. Make the lie sweet.
+R0988 [two_truths_and_a_lie adult icebreaker] Morning rituals are next: two truths and one lie.
+R0989 [two_truths_and_a_lie normal icebreaker] Your morning routine, told as two truths and one lie.
+R0990 [two_truths_and_a_lie adult icebreaker] Nicknames you've had: two truths and one lie.
+R0991 [two_truths_and_a_lie adult mysterious] Things nobody here saw you do: two truths, one lie.
+R0992 [two_truths_and_a_lie normal mysterious] Objects you own with a story: two true stories and one lie.
+R0993 [two_truths_and_a_lie teen funny] Your sibling is the theme. Two truths, one lie, sibling may object.
+R0994 [two_truths_and_a_lie adult icebreaker] Each couple offers two truths and a lie about your first year.
+R0995 [two_truths_and_a_lie adult mysterious] Old rumours about you: two truths and one lie. Which spread?
+R0996 [two_truths_and_a_lie teen funny] Silly talents you are proud of: two real ones and a lie.
+R0997 [two_truths_and_a_lie teen icebreaker] Your unpopular opinions: state three, but one is a lie.
+R0998 [two_truths_and_a_lie adult awkward] Times you waved at the wrong person: two truths, one lie.
+R0999 [two_truths_and_a_lie teen awkward] Times you sat in the wrong place: two truths, one lie.
+R1000 [two_truths_and_a_lie normal icebreaker] Surprise the table with two truths and one lie about places you have been.
+R1001 [two_truths_and_a_lie adult deep] Promises you made to yourself: two truths and one lie.
+R1002 [two_truths_and_a_lie adult funny] Queues have tested you: give two truths and one lie about it.
+R1003 [two_truths_and_a_lie adult funny] Small talk you regret: two truths and one lie.
+R1004 [two_truths_and_a_lie adult funny] Times you got your way shamelessly: two truths, one lie.
+R1005 [two_truths_and_a_lie adult chaotic] Tell us two truths and one lie about surprising a partner.
+R1006 [two_truths_and_a_lie teen nostalgic] Best birthday moments: share two that happened and one lie.
+R1007 [two_truths_and_a_lie normal chaotic] Wildest birthday moments: two truths and a lie.
+R1008 [two_truths_and_a_lie adult chaotic] Birthdays that went sideways: two truths and one lie.
+R1009 [two_truths_and_a_lie adult chaotic] Dinner party disasters: two truths and one lie. Make us doubt.
+R1010 [two_truths_and_a_lie teen chaotic] Pets you've known and their crimes: two facts, one lie.
+R1011 [two_truths_and_a_lie adult funny] Pets, plants or toys you named: two truths and a lie.
+R1012 [two_truths_and_a_lie normal funny] Your pet, or the pet you pretended to have: two truths and a lie.
+R1013 [two_truths_and_a_lie teen awkward] Accidental nonsense you've said to teachers: two truths, one lie.
+R1014 [two_truths_and_a_lie teen nostalgic] Primary school fame: claim three achievements, including exactly one lie.
+R1015 [two_truths_and_a_lie normal nostalgic] Old school days: two truths, one lie, and the elders judge.
+R1016 [two_truths_and_a_lie teen nostalgic] Playground legends from your school: two real rumours, one lie.
+R1017 [two_truths_and_a_lie adult nostalgic] Recall school lunches with two truths and a single lie.
+R1018 [two_truths_and_a_lie normal awkward] Mistakes made while showing off: confess two truths and one lie.
+R1019 [two_truths_and_a_lie teen chaotic] Teams you've been on: tell two chaotic moments and one lie.
+R1020 [two_truths_and_a_lie normal chaotic] Sports day memories, two truths and one lie, with commentary.
+R1021 [two_truths_and_a_lie adult funny] Couples, give rivals two truths and a lie about your worst team effort.
+R1022 [two_truths_and_a_lie adult chaotic] As a team, give two truths and a lie about a holiday disaster.
+R1023 [two_truths_and_a_lie normal funny] Team up and give two truths and one lie about your teammate.
+R1024 [would_you_rather adult romantic] Would you rather have one dramatic airport reunion, or a kettle put on every time you arrive? (Airport drama; Kettle ritual)
+R1025 [would_you_rather normal funny] Would you rather captain a ship where nobody listens, or scrub the deck for a very kind captain? (Ignored captain; Happy deck scrubber)
+R1026 [would_you_rather adult deep] Would you rather outlive your favourite cafe, or have it change into something fancy and cold? (It closes; It changes)
+R1027 [would_you_rather normal mysterious] Would you rather follow footprints that stop suddenly, or a trail of buttons that never ends? (Vanishing footprints; Endless buttons)
+R1028 [would_you_rather adult funny] Would you rather get a parking ticket for bad manners, or a medal for letting others go? (Manners ticket; Courtesy medal)
+R1029 [would_you_rather adult chaotic] Would you rather everyone clapped when you parked, or booed when you took too long? (Applause; Booing)
+R1030 [would_you_rather adult funny] Would you rather have to bow to anyone who parks well, or salute anyone who queues politely? (Bow to parkers; Salute queuers)
+R1031 [would_you_rather teen funny] Would you rather your future car be a talking van, or a very slow golf cart? (Talking van; Slow cart)
+R1032 [would_you_rather adult chaotic] Would you rather have to clap when anyone finishes parking, or cheer when anyone finds keys? (Clap for parkers; Cheer for keys)
+R1033 [would_you_rather adult savage] Would you rather hear your friends rank your parking, or rank your small talk? (Rank my parking; Rank my small talk)
+R1034 [would_you_rather adult chaotic] Would you rather park wherever your friends choose, or walk whichever way they choose? (They pick parking; They pick my route)
+R1035 [would_you_rather adult savage] Would you rather perform your worst parallel park for a crowd, or for friends who never forget? (Crowd watches; Friends never forget)
+R1036 [would_you_rather adult funny] Would you rather your love story became a soap opera or a cartoon? (Soap opera; Cartoon)
+R1037 [would_you_rather teen deep] Would you rather keep one childhood memory perfectly, or a hundred of them blurry? (One sharp; A hundred blurry)
+R1038 [would_you_rather teen wholesome] Would you rather your childhood stuffed toy had a great life, or remembers you fondly? (A great life; Remembers me)
+R1039 [would_you_rather adult spicy] Would you rather enjoy a slow, teasing evening, or a sudden kiss in the middle of chores? (Slow tease; Sudden kiss)
+R1040 [would_you_rather adult chaotic] Would you rather your laundry dried in public colours, or announced who borrowed whose clothes? (Loud colours; Borrowing alarm)
+R1041 [would_you_rather normal chaotic] Would you rather own a robot that does chores badly, or one that does them well and brags nonstop? (Bad but quiet; Good but bragging)
+R1042 [would_you_rather teen funny] Would you rather wear a cape to chores, or a crown to practice? (Cape for chores; Crown at practice)
+R1043 [would_you_rather adult romantic] Would you rather get flowers for no reason, or your partner taking your worst chore forever? (Random flowers; Chore gone)
+R1044 [would_you_rather adult chaotic] Would you rather swap chores for a month or swap morning routines, each couple? (Chores; Routines)
+R1045 [would_you_rather adult spicy] Would you rather get teased by your partner in public, or get that look across dinner? (Public teasing; That look)
+R1046 [would_you_rather adult wholesome] Would you rather host Sunday lunch every week, or be the guest who always washes up? (Host weekly; Eternal washer)
+R1047 [would_you_rather adult chaotic] Would you rather plan a dinner where everyone arrives early, or one where nobody leaves? (All early; Nobody leaves)
+R1048 [would_you_rather normal funny] Would you rather have astronaut food for every family dinner, or family dinner on a very slow spaceship? (Astronaut food; Slow spaceship dinners)
+R1049 [would_you_rather adult savage] Would you rather be everyone's backup plan for Friday, or never be invited to brunch? (Backup plan; No brunch)
+R1050 [would_you_rather normal chaotic] Would you rather be the size of a pea at dinner, or the size of a house at bedtime? (Pea at dinner; House at bedtime)
+R1051 [would_you_rather adult spicy] Would you rather see your partner in your shirt, or hear them book dinner under your name? (Wear my shirt; Use my name)
+R1052 [would_you_rather adult chaotic] Would you rather host every couple's dinner or plan every couple's holiday? (Host dinners; Plan holidays)
+R1053 [would_you_rather teen chaotic] Would you rather run the school for a day, or run the school dinner menu forever? (Run the school; Run the menu)
+R1054 [would_you_rather normal funny] Would you rather eat dinner with a knight's manners, or a puppy's manners? (Knight manners; Puppy manners)
+R1055 [would_you_rather adult awkward] Would you rather be praised loudly at dinner or quietly squeezed under the table? (Loud praise; Quiet squeeze)
+R1056 [would_you_rather adult awkward] Would you rather say "you too" to every waiter, or wave at people who are not waving? (Say you too; Wave at nobody)
+R1057 [would_you_rather adult romantic] Would you rather your partner guess your mood perfectly or your dinner order? (Mood; Dinner order)
+R1058 [would_you_rather adult funny] Would you rather have everyone hear your inner voice in queues, or at family dinners? (In queues; At dinners)
+R1059 [would_you_rather teen savage] Would you rather your friends imitate your voice, or your walk, for one whole lunch? (My voice; My walk)
+R1060 [would_you_rather normal chaotic] Would you rather your dinner plate give compliments too loudly, or your glass whisper complaints? (Loud compliments; Whispered complaints)
+R1061 [would_you_rather normal awkward] Would you rather wave at the wrong grandma, or hug the wrong grandpa at a big gathering? (Wrong wave; Wrong hug)
+R1062 [would_you_rather normal wholesome] Would you rather build a fort with your grandparents as children, or with them today? (With young them; With them now)
+R1063 [would_you_rather adult wholesome] Would you rather borrow a grandparent's advice on love, or their tricks for winning arguments? (Love advice; Argument advice)
+R1064 [would_you_rather adult savage] Would you rather take fashion advice from your dad, or flirting advice from your sibling? (Dad's fashion; Sibling's flirting)
+R1065 [would_you_rather normal mysterious] Would you rather read what Grandma wrote at your age, or write what she will read next? (Read her words; Write for her)
+R1066 [would_you_rather normal wholesome] Would you rather spend an evening where Grandma asks you everything, or you ask her everything? (She asks me; I ask her)
+R1067 [would_you_rather normal chaotic] Would you rather swap voices with Grandma for a day, or swap bedtimes with the baby? (Grandma's voice; Baby's bedtime)
+R1068 [would_you_rather normal savage] Would you rather be beaten at hide and seek by Grandpa, or at video games by Grandma? (Grandpa hides better; Grandma plays better)
+R1069 [would_you_rather teen savage] Would you rather have your best joke stolen by a parent, or by your rival? (A parent; My rival)
+R1070 [would_you_rather adult savage] Would you rather let your mum or your biggest rival write your yearbook quote? (Mum writes it; Rival writes it)
+R1071 [would_you_rather teen savage] Would you rather have your excuses checked by a parent, or graded by your friends? (Parent checks; Friends grade)
+R1072 [would_you_rather normal deep] Would you rather see your parents as children, or let them see you as a grandparent? (See them young; They see me old)
+R1073 [would_you_rather teen funny] Would you rather your parents learn your secret codes, or start inventing their own? (Learn mine; Invent their own)
+R1074 [would_you_rather adult savage] Would you rather be roasted as a couple or compared with your own parents? (Roasted; Compared)
+R1075 [would_you_rather normal savage] Would you rather a robot grade your manners at dinner, or your little cousin do it with stickers? (Robot grades; Cousin with stickers)
+R1076 [would_you_rather teen chaotic] Would you rather a parrot repeats your excuses, or your little cousin does? (The parrot; The cousin)
+R1077 [would_you_rather normal wholesome] Would you rather name a new planet after your mum, or a new sea creature after your dad? (Planet for mum; Creature for dad)
+R1078 [would_you_rather normal wholesome] Would you rather be there the day your grandparents met as kids, or the day your parents learned to walk? (Grandparents as kids; Parents' first steps)
+R1079 [would_you_rather normal wholesome] Would you rather get one letter from your future self, or send one to Grandma when she was eight? (Letter from future me; Letter to young Grandma)
+R1080 [would_you_rather teen deep] Would you rather have more time with your grandparents as kids, or your future grandchildren? (Grandparents as kids; Future grandchildren)
+R1081 [would_you_rather normal wholesome] Would you rather have a secret handshake with Grandpa, or a secret whistle with Grandma? (Handshake; Whistle)
+R1082 [would_you_rather teen funny] Would you rather lose at hide and seek to a toddler, or to your grandma? (A toddler; Grandma)
+R1083 [would_you_rather teen wholesome] Would you rather have a secret handshake with your dad, or a secret word with your mum? (Handshake; Secret word)
+R1084 [would_you_rather adult mysterious] Would you rather learn what your parents whispered about your first partner, or about you? (About my partner; About me)
+R1085 [would_you_rather normal wholesome] Would you rather invent something that helps Grandpa find his glasses, or remember every name? (Find the glasses; Remember names)
+R1086 [would_you_rather adult awkward] Would you rather your parents narrated your first date, or your best friend directed it? (Parents narrate; Friend directs)
+R1087 [would_you_rather adult savage] Would you rather your flirting style was described by your sibling, or demonstrated by your parent? (Sibling describes; Parent demonstrates)
+R1088 [would_you_rather adult chaotic] Would you rather stage a two-person play or run a tiny home restaurant? (Play; Restaurant)
+R1089 [would_you_rather normal funny] Would you rather play chess against a squirrel that hides pieces, or cards against a peeking giraffe? (Sneaky squirrel; Peeking giraffe)
+R1090 [would_you_rather teen wholesome] Would you rather get your old lunchtime game back, or your old lunchtime friends? (The game; The friends)
+R1091 [would_you_rather adult chaotic] Would you rather have dinner guests rate you on a card, or rearrange your cupboards honestly? (Score card; Cupboard makeover)
+R1092 [would_you_rather adult savage] Would you rather get feedback cards after every date, or give them face to face? (Receive cards; Deliver in person)
+R1093 [would_you_rather teen awkward] Would you rather forget the rules mid-game, or realise you have been cheating by mistake? (Forget the rules; Cheated by mistake)
+R1094 [would_you_rather teen chaotic] Would you rather only move like a chess knight, or only talk in questions? (Knight moves; Only questions)
+R1095 [would_you_rather teen wholesome] Would you rather play your favourite childhood game once more, or teach it to someone new? (Play it again; Teach it)
+R1096 [would_you_rather normal funny] Would you rather hide somewhere so good nobody finds you, or get found first but laugh all game? (Never found; Found first, laughing)
+R1097 [would_you_rather normal wholesome] Would you rather teach Grandma to skateboard in a video game, or let her teach you to knit? (She skates on screen; I learn knitting)
+R1098 [would_you_rather normal savage] Would you rather be out first in every game, or be the last one who understands the rules? (Out first; Slowest to understand)
+R1099 [would_you_rather teen savage] Would you rather be out first in every game, or survive and be targeted by everyone? (Out first; Targeted)
+R1100 [would_you_rather teen reckless] Would you rather admit you never understood a game, or keep playing and guess? (Admit it; Keep guessing)

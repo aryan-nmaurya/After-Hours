@@ -1,0 +1,1100 @@
+R0001 [hot_seat teen awkward] {player_name}, have you ever waved goodbye to someone who wasn't leaving?
+R0002 [hot_seat adult deep] Which goodbye do you wish you had done properly?
+R0003 [hot_seat normal funny] {player_name}, what is the grand plan you have told nobody about, like a tree palace?
+R0004 [hot_seat adult awkward] When did you last pretend to know the person greeting you warmly?
+R0005 [hot_seat adult deep] Which ordinary habit of yours did you learn from someone you miss?
+R0006 [hot_seat adult mysterious] What's the oddest thing you keep, and what would happen if it vanished?
+R0007 [hot_seat teen savage] Who here would you never lend anything to again, and what happened?
+R0008 [hot_seat normal deep] {player_name}, what did you learn the hard way that you'd happily pass on?
+R0009 [hot_seat adult mysterious] What's something in your home that you'd hate anyone to move an inch?
+R0010 [hot_seat adult romantic] What did your heart do the last time someone saved you a seat?
+R0011 [hot_seat teen awkward] {player_name}, what's the worst time you've had to hold in a laugh?
+R0012 [hot_seat adult funny] {player_name}, give the group your honest review of {partner_name}'s storytelling.
+R0013 [hot_seat normal funny] If you ruled this house from tomorrow, what would be your first strange law?
+R0014 [hot_seat normal mysterious] {player_name}, have you ever sensed something in an old house or place?
+R0015 [hot_seat adult funny] Which household sound do you imitate without realising?
+R0016 [hot_seat adult savage] What's the most predictable thing you do when hungry?
+R0017 [hot_seat adult deep] When did being ignored by a particular person teach you something?
+R0018 [hot_seat teen deep] {player_name}, who taught you something important without knowing it?
+R0019 [hot_seat normal funny] {player_name}, if your laugh had a job, what would it be?
+R0020 [hot_seat normal funny] {player_name}, which job would you give each person on your spaceship?
+R0021 [hot_seat adult awkward] What did you once laugh at loudly before realising it wasn't a joke?
+R0022 [hot_seat teen awkward] When did you laugh at a joke, then realise it was not a joke?
+R0023 [hot_seat normal savage] {player_name}, who here is the worst at keeping your secret signals?
+R0024 [hot_seat adult romantic] What's the most thoughtful thing you've done that nobody knew was you?
+R0025 [hot_seat teen deep] {player_name}, what do you wish people here knew without you saying it?
+R0026 [hot_seat adult mysterious] What's one thing about you that would surprise people who think they know you?
+R0027 [hot_seat teen deep] What do you think will make you laugh about this year later?
+R0028 [hot_seat adult romantic] What's one memory of someone's laugh you never want to lose?
+R0029 [hot_seat adult romantic] What would you want someone to learn about you without being told?
+R0030 [hot_seat adult savage] {player_name}, how has your couple life made you a worse friend, specifically?
+R0031 [hot_seat teen savage] {player_name}, how long could you go without being right about something?
+R0032 [hot_seat adult awkward] What's the longest you've pretended to read something while watching someone?
+R0033 [hot_seat teen mysterious] {player_name}, what's your most unexplained memory from being very small?
+R0034 [hot_seat adult deep] {player_name}, what do you most want your partner to be less modest about?
+R0035 [hot_seat adult awkward] What's your most painfully polite moment that you still regret?
+R0036 [hot_seat teen deep] What's a tiny moment with a friend you still think about?
+R0037 [hot_seat teen funny] What name did you give something that did not need a name?
+R0038 [hot_seat normal awkward] {player_name}, what did you do the last time you thought nobody was watching?
+R0039 [hot_seat adult savage] Which person here would you never trust to order for you, and why?
+R0040 [hot_seat adult deep] What small thing do you do for others that you wish someone did for you?
+R0041 [hot_seat adult reckless] What rule would you pass tonight that would personally punish someone here?
+R0042 [hot_seat adult mysterious] What name would you secretly give yourself, and what would that person do?
+R0043 [hot_seat teen awkward] {player_name}, when were you picked last and how did you style it out?
+R0044 [hot_seat normal mysterious] {player_name}, what do you think will be in your pockets in twenty years?
+R0045 [hot_seat adult deep] {player_name}, what have you never properly thanked {partner_name} for?
+R0046 [hot_seat adult savage] {player_name}, which trait would your rival put at the top of your reference?
+R0047 [hot_seat teen funny] {player_name}, what secrets would your socks report about you?
+R0048 [hot_seat teen mysterious] {player_name}, what secret talent would surprise this table the most?
+R0049 [hot_seat adult spicy] {player_name}, what does {partner_name} do that turns you shy again?
+R0050 [hot_seat adult romantic] {player_name}, when did {partner_name} last surprise you into total silence?
+R0051 [hot_seat teen deep] {player_name}, what small thing could someone do that would make your week?
+R0052 [hot_seat teen mysterious] What's something you've never told anyone because it sounds too strange?
+R0053 [hot_seat teen deep] {player_name}, when did you stand up for someone, or wish you had?
+R0054 [hot_seat normal savage] {player_name}, which of your own stories have you stretched the most?
+R0055 [hot_seat normal mysterious] {player_name}, what is something about you that would surprise everyone here?
+R0056 [hot_seat adult mysterious] {player_name}, what did you wish for before {partner_name} that they turned out to be?
+R0057 [hot_seat adult spicy] {player_name}, what is your weakness that {partner_name} uses to get their way?
+R0058 [hot_seat adult awkward] What's the most elaborate lie you've told to leave a conversation politely?
+R0059 [hot_seat adult spicy] {player_name}, rate your own flirting with {partner_name} lately, then defend the score.
+R0060 [hot_seat adult mysterious] {player_name}, what does your couple argue about that friends would never guess?
+R0061 [hot_seat teen funny] What tradition did your family invent by accident and now can't stop?
+R0062 [hot_seat teen reckless] Announce your boldest prediction about one person here in ten years.
+R0063 [hot_seat adult funny] {player_name}, pitch your partner to the group as emergency spider remover.
+R0064 [hot_seat adult spicy] Which type of person turns your confident act into nonsense?
+R0065 [hot_seat teen funny] What would animals at a zoo probably whisper as you walked by?
+R0066 [hot_seat adult romantic] {player_name}, tell us the sweetest thought you have never said aloud to {partner_name}.
+R0067 [hot_seat adult spicy] {player_name}, describe the moment you decided {partner_name} was seriously attractive.
+R0068 [hot_seat teen savage] {player_name}, confess a time you let someone take the blame.
+R0069 [hot_seat normal savage] {player_name}, tell us which grown-up here was most likely a naughty child.
+R0070 [hot_seat adult reckless] Which person here would you nominate to confess something next, and what?
+R0071 [hot_seat adult mysterious] Which dream about someone here would you never describe in full?
+R0072 [hot_seat adult romantic] {player_name}, describe the face {partner_name} makes right before saying something sweet.
+R0073 [hot_seat normal deep] {player_name}, what do you want the youngest people here to remember about you?
+R0074 [hot_seat teen deep] What would you tell someone who is picked last every time?
+R0075 [hot_seat adult reckless] What's your most scandalous confession involving a dinner party?
+R0076 [hot_seat adult deep] What would you say to the younger you who hid in the loo at parties?
+R0077 [hot_seat normal funny] {player_name}, what would you never admit to the dog?
+R0078 [hot_seat adult awkward] {player_name}, when did you pretend not to be jealous of the pet's cuddles?
+R0079 [hot_seat normal funny] {player_name}, what would your pet tell us if it could talk tonight?
+R0080 [hot_seat teen awkward] {player_name}, what's the most you've done to avoid a small awkward chat?
+R0081 [hot_seat adult savage] {player_name}, what do you insist is "character" that others call chaos?
+R0082 [hot_seat adult deep] Who would you call a quiet hero in your everyday life?
+R0083 [hot_seat teen funny] {player_name}, what did you call something wrongly until someone laughed?
+R0084 [hot_seat teen funny] {player_name}, what's your plan if you were made class president by accident?
+R0085 [hot_seat teen funny] {player_name}, how would you run a school for one very chaotic week?
+R0086 [hot_seat teen funny] Which school rule would you secretly keep if you were in charge?
+R0087 [hot_seat normal awkward] {player_name}, what thing do you still find hard to say out loud to a dentist, teacher or boss?
+R0088 [hot_seat teen awkward] {player_name}, which teacher moment would you erase from everyone's memory?
+R0089 [hot_seat teen reckless] {player_name}, tell each person here which school club they should be banned from.
+R0090 [hot_seat teen reckless] Tell us who you'd swap brains with here for one exam, and risks.
+R0091 [hot_seat teen reckless] Describe this table as characters in a school play, casting everyone.
+R0092 [hot_seat teen deep] Which childhood object would you want to show your future kids?
+R0093 [hot_seat adult savage] {player_name}, which of your manners is secretly just showing off?
+R0094 [hot_seat adult funny] {player_name}, which of your habits has {partner_name} quietly trained out of you?
+R0095 [most_likely_to normal funny] Who is most likely to wave to passing boats and be upset if nobody waves back?
+R0096 [most_likely_to normal wholesome] Who is most likely to draw a map to help a lost toy get home?
+R0097 [most_likely_to normal mysterious] Who is most likely to look up from a book and predict what happens at dinner?
+R0098 [most_likely_to normal chaotic] Who is most likely to turn a calm dinner into a debate about whales?
+R0099 [most_likely_to normal funny] Who is most likely to get so deep into a story that dinner goes cold?
+R0100 [most_likely_to normal funny] Who is most likely to get the giggles at a dinner where everyone must be polite?
+R0101 [most_likely_to normal wholesome] Who is most likely to become the grandparent who always has sweets in their pocket?
+R0102 [most_likely_to normal savage] Who is most likely to give their sibling the job of asking Mum for them?
+R0103 [most_likely_to normal wholesome] Who is most likely to make Grandma laugh until she has to take her glasses off?
+R0104 [most_likely_to normal wholesome] Who is most likely to remember exactly how Grandma likes her cushion?
+R0105 [most_likely_to normal chaotic] Who is most likely to shrink to ant size and immediately start a parade?
+R0106 [most_likely_to normal competitive] Who is most likely to guess the secret signal before the game even starts?
+R0107 [most_likely_to adult competitive] Which couple is most likely to argue over the rules mid-game?
+R0108 [most_likely_to normal competitive] Who is most likely to need to be first to open the new board game?
+R0109 [most_likely_to normal competitive] Who is most likely to celebrate so hard that the game has to stop?
+R0110 [most_likely_to normal wholesome] Who is most likely to stick up for the smallest player in the game?
+R0111 [most_likely_to normal funny] Who is most likely to give a plant a pep talk before going away?
+R0112 [most_likely_to normal funny] Who is most likely to practise a winner's speech in the bathroom?
+R0113 [most_likely_to normal funny] Who is most likely to argue with a talking lift and lose?
+R0114 [most_likely_to normal funny] Who is most likely to ask a shop mannequin where the toilets are?
+R0115 [most_likely_to normal mysterious] Who is most likely to have a treasure box with something very odd inside?
+R0116 [most_likely_to normal mysterious] Who is most likely to notice that one small thing on the shelf has moved?
+R0117 [most_likely_to normal funny] Who is most likely to become best friends with a museum dinosaur?
+R0118 [most_likely_to normal awkward] Who is most likely to be caught dancing with their reflection in a shop window?
+R0119 [most_likely_to normal chaotic] Who is most likely to invent something at midnight and wake everyone to see it?
+R0120 [most_likely_to normal funny] Who is most likely to sleep through an alien landing in the garden?
+R0121 [most_likely_to normal funny] Who is most likely to volunteer for a Moon trip and then ask about snacks?
+R0122 [most_likely_to normal competitive] Who is most likely to keep a secret score of who has washed up most?
+R0123 [most_likely_to normal funny] Who is most likely to be asked for directions by a lost alien and confidently guess?
+R0124 [most_likely_to normal chaotic] Who is most likely to make a potion out of bath bubbles and announce it is magic?
+R0125 [most_likely_to normal funny] Who is most likely to invent a secret code and then forget what it means?
+R0126 [most_likely_to normal chaotic] Who is most likely to invent a machine that is harder to use than the job itself?
+R0127 [most_likely_to normal chaotic] Who is most likely to accidentally start a pillow fight with a very innocent stretch?
+R0128 [most_likely_to normal savage] Who is most likely to add a dragon to a perfectly ordinary story?
+R0129 [most_likely_to normal funny] Who is most likely to stop mid-story to admire a passing cloud?
+R0130 [most_likely_to normal savage] Who is most likely to give advice on something they have never once done?
+R0131 [most_likely_to normal mysterious] Who is most likely to be a secret agent who is very bad at hiding it?
+R0132 [most_likely_to normal chaotic] Who is most likely to shout "land ahoy" when the journey is only halfway?
+R0133 [most_likely_to normal savage] Who is most likely to say they can keep a secret while already telling it?
+R0134 [most_likely_to normal awkward] Who is most likely to trip on nothing and then look back at it angrily?
+R0135 [most_likely_to adult funny] Who is most likely to check with their partner before answering anything?
+R0136 [most_likely_to normal mysterious] Who is most likely to hide a present so well that it appears next year?
+R0137 [most_likely_to normal competitive] Who is most likely to win an argument just by refusing to get tired?
+R0138 [most_likely_to normal funny] Who is most likely to ask the astronaut the one question nobody else dared?
+R0139 [most_likely_to normal funny] Who is most likely to ask if fish get thirsty and refuse to drop it?
+R0140 [most_likely_to normal awkward] Who is most likely to answer a question that was asked to someone else?
+R0141 [most_likely_to normal awkward] Who is most likely to pretend they understood Grandpa's joke and then get asked about it?
+R0142 [most_likely_to normal savage] Who is most likely to claim they never fall asleep, then snore mid-sentence?
+R0143 [most_likely_to normal chaotic] Who is most likely to teach a parrot the one word the family was avoiding?
+R0144 [most_likely_to normal funny] Who is most likely to say "back in my day" before they are even old?
+R0145 [most_likely_to normal savage] Who is most likely to say their memory is perfect and get the year badly wrong?
+R0146 [most_likely_to normal funny] Who is most likely to pack a huge bag for a very tiny trip?
+R0147 [most_likely_to normal chaotic] Who is most likely to start building a raft during a slightly long bath?
+R0148 [most_likely_to normal wholesome] Who is most likely to make a tiny bed for an injured teddy bear?
+R0149 [most_likely_to normal mysterious] Who is most likely to be found reading under a blanket long after bedtime?
+R0150 [most_likely_to normal savage] Who is most likely to leave one crumb behind so the packet is not technically empty?
+R0151 [most_likely_to normal competitive] Who is most likely to count the points again because they do not believe them?
+R0152 [most_likely_to normal funny] Who is most likely to believe a squirrel is following them personally?
+R0153 [most_likely_to normal savage] Who is most likely to blame a strange noise on the youngest person in the room?
+R0154 [most_likely_to adult wholesome] Who is most likely to brag about their partner to a total expert?
+R0155 [most_likely_to normal competitive] Who is most likely to read all the rules just to catch someone breaking one?
+R0156 [most_likely_to normal savage] Who is most likely to be the reason a two-minute story needs a toilet break?
+R0157 [most_likely_to normal chaotic] Who is most likely to bring an imaginary friend and insist it needs a chair?
+R0158 [most_likely_to normal chaotic] Who is most likely to bring home a very strange rock and demand it gets a room?
+R0159 [most_likely_to normal chaotic] Who is most likely to press every button on a spaceship just to see?
+R0160 [most_likely_to normal funny] Who is most likely to laugh so hard at their own joke they cannot finish it?
+R0161 [most_likely_to teen awkward] Who is most likely to get caught practising a humble face?
+R0162 [most_likely_to normal chaotic] Who is most likely to cause the most noise while trying to be quiet?
+R0163 [most_likely_to normal competitive] Who is most likely to cheat at hide and seek by saying "warmer" to themselves?
+R0164 [most_likely_to normal savage] Who is most likely to say the story is true while clearly making it up right now?
+R0165 [most_likely_to normal mysterious] Who is most likely to leave little clues instead of just saying what they want?
+R0166 [most_likely_to normal mysterious] Who is most likely to leave a room and return with a completely different mood?
+R0167 [most_likely_to normal savage] Who is most likely to "improve" your invention until it is completely theirs?
+R0168 [most_likely_to normal competitive] Who is most likely to count their sweets twice and then count everyone else's?
+R0169 [most_likely_to normal wholesome] Who is most likely to cry happy tears over a drawing from a little one?
+R0170 [most_likely_to normal mysterious] Who is most likely to have been a detective, a pirate or a wizard in a past life?
+R0171 [most_likely_to normal chaotic] Who is most likely to get the whole family doing a silly walk?
+R0172 [most_likely_to normal funny] Who is most likely to try talking to dolphins and expect an answer?
+R0173 [most_likely_to normal mysterious] Who is most likely to know where the spare key is, the good scissors and everything else?
+R0174 [most_likely_to normal chaotic] Who is most likely to open the wrong end of every packet and scatter everything?
+R0175 [most_likely_to normal mysterious] Who is most likely to know exactly what you did just by looking at your face?
+R0176 [most_likely_to normal savage] Who is most likely to "find" something exactly where they swore they never put it?
+R0177 [most_likely_to normal mysterious] Who is most likely to know a family secret and pretend they do not?
+R0178 [most_likely_to normal chaotic] Who is most likely to try feeding a pretend meal to a real guest?
+R0179 [most_likely_to normal awkward] Who is most likely to walk into the wrong room and stay because leaving feels rude?
+R0180 [most_likely_to normal wholesome] Who is most likely to fix something for you and never mention it?
+R0181 [most_likely_to normal awkward] Who is most likely to forget a new friend's name while introducing them?
+R0182 [most_likely_to adult funny] Which couple is most likely to form a secret strategy in whispers?
+R0183 [most_likely_to normal mysterious] Who is most likely to have a secret hiding place nobody has found yet?
+R0184 [most_likely_to normal wholesome] Who is most likely to listen to the same old story and still gasp?
+R0185 [most_likely_to normal chaotic] Who is most likely to try all the hats in the house at once?
+R0186 [most_likely_to normal savage] Who is most likely to "help" with a puzzle by taking the last piece?
+R0187 [most_likely_to normal funny] Who is most likely to get stuck in a hiding place they were very proud of?
+R0188 [most_likely_to normal funny] Who is most likely to reply to a joke three minutes later with huge laughter?
+R0189 [most_likely_to normal competitive] Who is most likely to insist they let you win on purpose?
+R0190 [most_likely_to normal funny] Who is most likely to be voted leader by a group of penguins?
+R0191 [most_likely_to normal wholesome] Who is most likely to save the last piece for someone who is not there?
+R0192 [most_likely_to normal savage] Who is most likely to act innocent with crumbs still on their chin?
+R0193 [most_likely_to normal funny] Who is most likely to do a perfect impression of someone at this table?
+R0194 [most_likely_to normal savage] Who is most likely to tell you the ending while saying "I will not spoil it"?
+R0195 [most_likely_to normal wholesome] Who is most likely to grow up and tell these exact stories to their own grandchildren?
+R0196 [most_likely_to normal savage] Who is most likely to tell your story as if it happened to them?
+R0197 [most_likely_to normal competitive] Who is most likely to secretly practise a party game before guests arrive?
+R0198 [most_likely_to normal funny] Who is most likely to use their best table manners only when there is cake?
+R0199 [most_likely_to normal funny] Who is most likely to hold a serious meeting with the dog about behaviour?
+R0200 [most_likely_to normal funny] Who is most likely to greet every dog by name and forget the owner's?
+R0201 [most_likely_to normal funny] Who is most likely to narrate what the pet is thinking, in a silly voice?
+R0202 [most_likely_to teen competitive] Who is most likely to secretly practise for a game they call "just for fun"?
+R0203 [most_likely_to normal funny] Who is most likely to wear their new pyjamas to show guests?
+R0204 [most_likely_to normal funny] Who is most likely to copy a film hero's voice for the whole following day?
+R0205 [most_likely_to adult funny] Who is most likely to celebrate a team point with a kiss?
+R0206 [most_likely_to normal competitive] Who is most likely to turn a walk to the table into a race?
+R0207 [most_likely_to normal competitive] Who is most likely to whisper the answers to their own team far too loudly?
+R0208 [most_likely_to normal competitive] Who is most likely to train in secret to beat Grandpa at his own game?
+R0209 [most_likely_to normal savage] Who is most likely to make a fish they saw sound as big as a bus?
+R0210 [never_have_i_ever normal funny] Never have I ever wanted to shrink and ride on a paper boat.
+R0211 [never_have_i_ever normal awkward] Never have I ever mistaken a stuffed toy for a real animal.
+R0212 [never_have_i_ever normal nostalgic] Never have I ever believed a toy was sad because I played with another one.
+R0213 [never_have_i_ever normal deep] Never have I ever missed a sound from childhood that I cannot find again.
+R0214 [never_have_i_ever normal deep] Never have I ever changed my mind about someone after hearing their childhood story.
+R0215 [never_have_i_ever normal nostalgic] Never have I ever lined up toys and taught them a very strict lesson.
+R0216 [never_have_i_ever adult spicy] Never have I ever flirted with my partner to get out of chores.
+R0217 [never_have_i_ever normal deep] Never have I ever felt proud of a relative for a story from before I was born.
+R0218 [never_have_i_ever normal nostalgic] Never have I ever copied how a grandparent does something without noticing.
+R0219 [never_have_i_ever normal mysterious] Never have I ever searched a grandparent's drawer and found a puzzle.
+R0220 [never_have_i_ever normal deep] Never have I ever learned something about my parents that made them seem new.
+R0221 [never_have_i_ever normal savage] Never have I ever "lost" a game piece right when I was losing.
+R0222 [never_have_i_ever normal funny] Never have I ever whispered "sorry" to a plant I forgot to water.
+R0223 [never_have_i_ever normal awkward] Never have I ever waited for an automatic door that was only a window.
+R0224 [never_have_i_ever normal funny] Never have I ever talked to an object and waited politely for it to answer.
+R0225 [never_have_i_ever normal nostalgic] Never have I ever thought the people in old stories lived in black and white.
+R0226 [never_have_i_ever normal funny] Never have I ever steered a sofa as if it were a ship.
+R0227 [never_have_i_ever normal funny] Never have I ever pretended to be an astronaut while wearing a bucket or box.
+R0228 [never_have_i_ever normal nostalgic] Never have I ever treated a big cardboard box as a time machine.
+R0229 [never_have_i_ever normal mysterious] Never have I ever kept a tiny secret box that nobody else may open.
+R0230 [never_have_i_ever normal savage] Never have I ever watched someone search for something I knew I had moved.
+R0231 [never_have_i_ever normal mysterious] Never have I ever been sure something moved when nobody touched it.
+R0232 [never_have_i_ever adult awkward] Never have I ever agreed my partner was right just to go to sleep.
+R0233 [never_have_i_ever normal nostalgic] Never have I ever tucked a toy into bed with a serious good night speech.
+R0234 [never_have_i_ever normal nostalgic] Never have I ever set a trap to catch a visitor at night.
+R0235 [never_have_i_ever normal funny] Never have I ever wondered what my shoes say about me at night.
+R0236 [never_have_i_ever adult romantic] Never have I ever reenacted our first meeting in my head to cheer up.
+R0237 [never_have_i_ever adult spicy] Never have I ever delayed leaving home because one kiss turned into several.
+R0238 [never_have_i_ever adult spicy] Never have I ever replayed a kiss in my head during something important.
+R0239 [never_have_i_ever adult awkward] Never have I ever leaned in for a kiss while they were reaching for snacks.
+R0240 [never_have_i_ever adult spicy] Never have I ever stopped my partner mid-sentence with a kiss.
+R0241 [never_have_i_ever normal mysterious] Never have I ever found a note or coin and invented who left it.
+R0242 [never_have_i_ever adult funny] Never have I ever invented a partner's headache so we could leave early.
+R0243 [never_have_i_ever normal icebreaker] Never have I ever been able to make an animal sound that fooled someone.
+R0244 [never_have_i_ever normal nostalgic] Never have I ever believed grown-ups knew absolutely everything.
+R0245 [never_have_i_ever normal nostalgic] Never have I ever drawn my family with someone accidentally much too tall.
+R0246 [never_have_i_ever normal funny] Never have I ever acted out a whole adventure using only the salt and pepper.
+R0247 [never_have_i_ever adult funny] Never have I ever acted brave about a spider to look impressive.
+R0248 [never_have_i_ever normal savage] Never have I ever added a brave part to a story where I actually hid.
+R0249 [never_have_i_ever normal deep] Never have I ever realised a family saying was good advice after all.
+R0250 [never_have_i_ever adult funny] Never have I ever rehearsed an alibi with my partner to skip a gathering.
+R0251 [never_have_i_ever normal funny] Never have I ever rehearsed what I would say to a friendly alien.
+R0252 [never_have_i_ever adult spicy] Never have I ever made up an excuse to get my partner alone.
+R0253 [never_have_i_ever normal funny] Never have I ever given a wild animal a job in my head.
+R0254 [never_have_i_ever normal funny] Never have I ever run like an animal when I thought nobody was looking.
+R0255 [never_have_i_ever normal awkward] Never have I ever got lost in my own story and ended with "anyway".
+R0256 [never_have_i_ever normal funny] Never have I ever checked a shell to hear the sea and argued about what I heard.
+R0257 [never_have_i_ever adult savage] Never have I ever judged another couple's argument and then had it myself.
+R0258 [never_have_i_ever adult awkward] Never have I ever had a whole argument with my partner in my head.
+R0259 [never_have_i_ever normal awkward] Never have I ever asked who ate something and then remembered it was me.
+R0260 [never_have_i_ever normal mysterious] Never have I ever pretended to be asleep to hear what people said.
+R0261 [never_have_i_ever normal funny] Never have I ever bowed to an audience that was only my mirror.
+R0262 [never_have_i_ever normal mysterious] Never have I ever been sure a room looked different when I came back.
+R0263 [never_have_i_ever normal awkward] Never have I ever explained something confidently and then discovered it was backwards.
+R0264 [never_have_i_ever normal funny] Never have I ever worn something backwards all day and nobody told me.
+R0265 [never_have_i_ever normal awkward] Never have I ever laughed at a joke and then had to explain it, badly.
+R0266 [never_have_i_ever normal funny] Never have I ever tried to copy a dolphin noise in the bath.
+R0267 [never_have_i_ever normal nostalgic] Never have I ever cried because a story had to stop at bedtime.
+R0268 [never_have_i_ever normal mysterious] Never have I ever noticed something odd that nobody else believed.
+R0269 [never_have_i_ever normal nostalgic] Never have I ever believed that a shooting star could hear me.
+R0270 [never_have_i_ever normal funny] Never have I ever been outsmarted by a bird.
+R0271 [never_have_i_ever normal funny] Never have I ever been convinced I would make a brilliant pirate.
+R0272 [never_have_i_ever normal funny] Never have I ever built a gadget from a cardboard tube and tape.
+R0273 [never_have_i_ever adult deep] Never have I ever been jealous of how calm my partner stays.
+R0274 [never_have_i_ever normal mysterious] Never have I ever made a wish and felt sure it came true.
+R0275 [never_have_i_ever adult romantic] Never have I ever cancelled other plans just to stay in with my partner.
+R0276 [never_have_i_ever normal mysterious] Never have I ever been certain someone was hiding a surprise for me.
+R0277 [never_have_i_ever normal icebreaker] Never have I ever travelled somewhere that changed what I thought was normal.
+R0278 [never_have_i_ever normal funny] Never have I ever pretended my hand was a talking character at the table.
+R0279 [never_have_i_ever adult awkward] Never have I ever checked whether my partner was still cross by offering tea.
+R0280 [never_have_i_ever adult funny] Never have I ever missed my partner's lips and kissed their chin or nose.
+R0281 [never_have_i_ever adult funny] Never have I ever claimed to be fine while slamming cupboards.
+R0282 [never_have_i_ever normal savage] Never have I ever retold someone's joke and claimed the laugh.
+R0283 [never_have_i_ever adult funny] Never have I ever eaten the thing my partner was clearly saving.
+R0284 [never_have_i_ever normal mysterious] Never have I ever opened something I was told to leave closed.
+R0285 [never_have_i_ever normal funny] Never have I ever thought a cloud looked exactly like someone at this table.
+R0286 [never_have_i_ever normal funny] Never have I ever given a secret code name to a grown-up.
+R0287 [never_have_i_ever adult romantic] Never have I ever pretended to be cold just to get a cuddle.
+R0288 [never_have_i_ever normal icebreaker] Never have I ever kept a collection that other people thought was odd.
+R0289 [never_have_i_ever adult awkward] Never have I ever complained about my partner and then defended them fiercely.
+R0290 [never_have_i_ever adult awkward] Never have I ever remembered an important moment completely differently from my partner.
+R0291 [never_have_i_ever normal awkward] Never have I ever finished someone's sentence completely wrongly.
+R0292 [never_have_i_ever normal awkward] Never have I ever said "I know" to news that completely shocked me.
+R0293 [never_have_i_ever normal awkward] Never have I ever said a long word wrongly with total confidence.
+R0294 [never_have_i_ever adult romantic] Never have I ever envied another couple's handshake enough to copy it.
+R0295 [never_have_i_ever normal savage] Never have I ever corrected a detail in another person's story just to be right.
+R0296 [never_have_i_ever normal awkward] Never have I ever pretended to know a sea creature that does not exist.
+R0297 [never_have_i_ever adult savage] Never have I ever secretly thought we were cuter than another couple here.
+R0298 [never_have_i_ever normal deep] Never have I ever wished an ordinary day could just keep going.
+R0299 [never_have_i_ever normal awkward] Never have I ever decided my laugh was odd and tried out a new one.
+R0300 [never_have_i_ever adult reckless] Never have I ever declared my feelings before knowing they were returned.
+R0301 [never_have_i_ever normal nostalgic] Never have I ever made a den so good I wanted to move in.
+R0302 [never_have_i_ever adult savage] Never have I ever diagnosed my partner's mood as plain hunger, out loud.
+R0303 [never_have_i_ever adult mysterious] Never have I ever planned a surprise my partner nearly discovered twice.
+R0304 [never_have_i_ever normal funny] Never have I ever imagined being tiny enough to live inside a dolls' house.
+R0305 [never_have_i_ever normal funny] Never have I ever drawn an invention I was sure would make me rich.
+R0306 [never_have_i_ever normal mysterious] Never have I ever had a dream that someone else here would want to hear.
+R0307 [never_have_i_ever normal deep] Never have I ever kept quiet so someone else could enjoy telling their story.
+R0308 [never_have_i_ever adult funny] Never have I ever started a squabble just to enjoy making up.
+R0309 [never_have_i_ever normal funny] Never have I ever used my fanciest manners and still spilled everything.
+R0310 [never_have_i_ever adult savage] Never have I ever rolled my eyes while my partner told that story again.
+R0311 [never_have_i_ever normal icebreaker] Never have I ever met someone and instantly guessed their favourite thing.
+R0312 [never_have_i_ever adult deep] Never have I ever feared my partner would tire of my worrying.
+R0313 [never_have_i_ever normal mysterious] Never have I ever felt I had seen this exact moment before.
+R0314 [never_have_i_ever normal funny] Never have I ever pretended the floor was a shark-filled ocean.
+R0315 [never_have_i_ever normal funny] Never have I ever imagined what the fish think of us.
+R0316 [never_have_i_ever normal savage] Never have I ever "forgotten" a rule that did not suit me.
+R0317 [never_have_i_ever normal awkward] Never have I ever been found hiding by someone who was not even playing.
+R0318 [never_have_i_ever adult awkward] Never have I ever told friends a kinder version of one of our rows.
+R0319 [never_have_i_ever normal icebreaker] Never have I ever had the same silly habit since I was tiny.
+R0320 [never_have_i_ever adult awkward] Never have I ever said "I love it" about a haircut I regretted for them.
+R0321 [never_have_i_ever normal savage] Never have I ever let a little one do all the hard searching while I "supervised".
+R0322 [never_have_i_ever normal icebreaker] Never have I ever had a surprising hidden talent nobody at this table knows.
+R0323 [never_have_i_ever normal savage] Never have I ever smiled politely at a present and planned its new home.
+R0324 [never_have_i_ever teen mysterious] Never have I ever had a lucky object that I honestly think works.
+R0325 [never_have_i_ever normal savage] Never have I ever told someone their idea was silly, then quietly used it.
+R0326 [never_have_i_ever normal funny] Never have I ever promised a snail I would keep it safe.
+R0327 [never_have_i_ever normal icebreaker] Never have I ever made up a secret language with someone.
+R0328 [never_have_i_ever normal awkward] Never have I ever started laughing during a quiet moment and could not stop.
+R0329 [never_have_i_ever normal savage] Never have I ever nodded through a long story and remembered none of it.
+R0330 [never_have_i_ever normal mysterious] Never have I ever had a lucky object I secretly still trust.
+R0331 [never_have_i_ever normal funny] Never have I ever treated a spoon as a microphone during a serious meal.
+R0332 [never_have_i_ever normal funny] Never have I ever stuck a spoon on my nose during a polite meal.
+R0333 [never_have_i_ever normal funny] Never have I ever tried to move an object with only my mind.
+R0334 [never_have_i_ever normal funny] Never have I ever negotiated with a sibling using something they really wanted.
+R0335 [never_have_i_ever adult reckless] Never have I ever been the first to suggest we get serious.
+R0336 [never_have_i_ever adult awkward] Never have I ever teared up at something my partner did that was tiny.
+R0337 [never_have_i_ever normal awkward] Never have I ever been told to lower my voice while trying to whisper.
+R0338 [never_have_i_ever adult funny] Never have I ever pretended to share a hobby to seem compatible.
+R0339 [never_have_i_ever normal icebreaker] Never have I ever shared a birthday, name or story with a surprising person.
+R0340 [never_have_i_ever normal nostalgic] Never have I ever asked an older relative whether they had dinosaurs as pets.
+R0341 [never_have_i_ever normal savage] Never have I ever blamed the pet for something with no evidence at all.
+R0342 [never_have_i_ever normal mysterious] Never have I ever used a secret signal to escape a boring chat.
+R0343 [never_have_i_ever adult funny] Never have I ever hidden a purchase and called it "that old thing".
+R0344 [never_have_i_ever adult awkward] Never have I ever called my partner the wrong pet name and panicked.
+R0345 [never_have_i_ever normal nostalgic] Never have I ever wished my old school desk could tell what I hid there.
+R0346 [never_have_i_ever normal awkward] Never have I ever answered a knock in a film by saying "coming".
+R0347 [never_have_i_ever normal funny] Never have I ever hummed a space film tune while doing something very ordinary.
+R0348 [never_have_i_ever adult funny] Never have I ever blamed my partner for losing a team game.
+R0349 [never_have_i_ever normal savage] Never have I ever been the reason the rest of my team lost points.
+R0350 [never_have_i_ever adult romantic] Never have I ever imagined our wedding or future home suspiciously early on.
+R0351 [rapid_fire normal chaotic] Five seconds to decide which animal drives, which navigates and which complains.
+R0352 [rapid_fire adult savage] Snap judgement: whose car boot would frighten a mechanic?
+R0353 [rapid_fire adult reckless] Fast: the most dramatic thing you'd do over a lost parking space.
+R0354 [rapid_fire teen funny] Three fast noises your sibling makes that drive you mad.
+R0355 [rapid_fire adult competitive] Both write it in your head and say it: who drives the other mad?
+R0356 [rapid_fire adult chaotic] Each couple, point together: who drives, who navigates, who sulks?
+R0357 [rapid_fire adult funny] Quickly, what did your childhood self hide in the drawer?
+R0358 [rapid_fire teen icebreaker] No pauses: a word for your childhood, a word for now.
+R0359 [rapid_fire adult reckless] Short and sharp: which household chore do you fake incompetence at?
+R0360 [rapid_fire normal funny] Instantly: which sound would you use to warn your family that a bill of chores is coming?
+R0361 [rapid_fire adult funny] Couples, on three, name the chore that causes the most sighing.
+R0362 [rapid_fire adult savage] {player_name}, fast: which of us would survive one day doing your chores?
+R0363 [rapid_fire teen icebreaker] Snap answers: a chore you don't mind, a sound you hate, a word you overuse.
+R0364 [rapid_fire adult chaotic] Every pair, both answer: whose turn is it to clean, honestly?
+R0365 [rapid_fire adult competitive] Couples, ten seconds: agree on one dinner or lose your turn.
+R0366 [rapid_fire teen savage] Blurt out who would take the longest to choose from a two-item menu.
+R0367 [rapid_fire adult reckless] Fast confession: a rule you break at every dinner table.
+R0368 [rapid_fire normal icebreaker] Lightning pick: a dinner guest from the past, present or storybook.
+R0369 [rapid_fire adult savage] Speed vote: whose opinion on restaurants should be legally ignored?
+R0370 [rapid_fire adult chaotic] Pick instantly: your wake-up soundtrack is applause, opera or your mum.
+R0371 [rapid_fire teen funny] No pausing: your parents' most repeated sentence, your reply, their comeback.
+R0372 [rapid_fire teen funny] Three seconds: your parent's face when you say "I forgot."
+R0373 [rapid_fire normal funny] Name, quickly, your royal title, your pirate title and your grandparent title.
+R0374 [rapid_fire adult funny] No thinking allowed: a fair punishment for people who spoil endings.
+R0375 [rapid_fire adult funny] Quickly list your three stages of looking for your keys.
+R0376 [rapid_fire teen competitive] Fast three: a game you rule, one you fake, one you fear.
+R0377 [rapid_fire normal savage] Name fast who will ask how long this game lasts.
+R0378 [rapid_fire teen savage] Fast, who would leave a game early and still claim victory?
+R0379 [rapid_fire teen competitive] {player_name} versus {target_name}: each name four board games. Fastest wins.
+R0380 [rapid_fire teen icebreaker] Speedy one: the first game you remember and who always won.
+R0381 [rapid_fire teen icebreaker] Tell us instantly: the game you still play when nobody is judging.
+R0382 [rapid_fire adult funny] Hurry, name your house plant after a relative and defend it.
+R0383 [rapid_fire adult icebreaker] Jump in: one rule you'd add to every waiting room.
+R0384 [rapid_fire normal funny] Without stopping, give a tiny person three tips for surviving your bedroom.
+R0385 [rapid_fire adult funny] Three blurts: your dentist chair thought, haircut chair thought, lift thought.
+R0386 [rapid_fire adult icebreaker] Easy ones: your favourite stair, chair and hour of the day.
+R0387 [rapid_fire adult icebreaker] Say together what your partner does for a living, in kid words.
+R0388 [rapid_fire teen funny] Speed round for {player_name}: sofa spot, mug, pillow side. Defend each.
+R0389 [rapid_fire adult icebreaker] No thinking: your queue personality, your lift face and your waiting room hobby.
+R0390 [rapid_fire adult icebreaker] Quick: window seat, middle of the sofa, or the floor by the snacks?
+R0391 [rapid_fire normal funny] Answer in one second: what has a sofa seen that it wishes it hadn't? Keep it silly.
+R0392 [rapid_fire adult icebreaker] Rapid and gentle: who taught you to whistle, cook or argue?
+R0393 [rapid_fire normal funny] Choose fast who should be captain, cook and lookout from the people here.
+R0394 [rapid_fire adult savage] Instant roast: {player_name}'s cooking in exactly four words.
+R0395 [rapid_fire adult funny] Speed round for {player_name}: rate {partner_name}'s flirting, cooking and listening.
+R0396 [rapid_fire adult funny] No delay: the worst thing to hear from your own kitchen.
+R0397 [rapid_fire adult chaotic] One law for lifts, one for queues, one for shared fridges. Go.
+R0398 [rapid_fire adult funny] Rivals, answer on three: your partner's most used kitchen gadget?
+R0399 [rapid_fire adult competitive] Mirror answers: point to the better cook, no hard feelings.
+R0400 [rapid_fire adult funny] Both answer together: ideal room temperature. No bargaining.
+R0401 [rapid_fire normal competitive] Go clockwise naming hiding spots no one may repeat. Stall and you lose the round.
+R0402 [rapid_fire adult savage] Don't stall: name who here would win worst excuse of the year.
+R0403 [rapid_fire adult competitive] On three, both say who is better with money in this couple.
+R0404 [rapid_fire normal savage] Point fast: who would get lost inside a treasure map shop?
+R0405 [rapid_fire adult chaotic] Three seconds: accuse someone of moving the remote and give your evidence.
+R0406 [rapid_fire adult funny] No pausing, {player_name}: {partner_name} as a season, a pudding, a piece of furniture.
+R0407 [rapid_fire adult chaotic] Sudden rule: name your museum exhibit, its label and its visitor warning.
+R0408 [rapid_fire teen savage] Instant ranking: your patience, your cooking, your singing, from bad to worse.
+R0409 [rapid_fire teen funny] Pick a theme song for brushing your teeth. Hum it now.
+R0410 [rapid_fire adult romantic] Three fast: a song for waking, a song for cooking, a song for missing someone.
+R0411 [rapid_fire adult romantic] In five seconds each: a song, a meal and a corner that mean love.
+R0412 [rapid_fire teen savage] No mercy round: rate your own dancing and pick who rates lower.
+R0413 [rapid_fire adult chaotic] Fast forward: your funeral playlist opener, middle and grand finale.
+R0414 [rapid_fire teen icebreaker] Rapid: a smell, a song and a sound that mean holidays to you.
+R0415 [rapid_fire adult competitive] Couple quiz sprint: partner's favourite season, sandwich and song. Most right wins.
+R0416 [rapid_fire adult savage] {player_name}, one word each for how you park, apologise and dance.
+R0417 [rapid_fire adult spicy] Don't think: rank a forehead kiss, a neck kiss and a slow dance.
+R0418 [rapid_fire adult romantic] Fast favourites: morning face, sleepy voice or happy dance, pick theirs.
+R0419 [rapid_fire normal funny] No delays: name the planet each of your neighbours clearly came from.
+R0420 [rapid_fire teen icebreaker] Name your mood as a colour, then your neighbour's. No debating yet.
+R0421 [rapid_fire adult funny] Shout it: the most suspicious thing about your neighbours, real or imagined.
+R0422 [rapid_fire adult icebreaker] Speed dating style: your dealbreaker snack habit, your hidden talent, your alarm count.
+R0423 [rapid_fire normal funny] Go: the worst thing to say to a whale, a queen and a sleeping baby.
+R0424 [rapid_fire normal funny] One breath only: what would you pack for a picnic on the Moon?
+R0425 [rapid_fire normal chaotic] Ready, go: the moon sends a complaint. What are its three points?
+R0426 [rapid_fire adult romantic] Quickly, both of you: what's your silliest ritual before sleeping?
+R0427 [rapid_fire normal savage] No mercy, quick vote: whose singing would wake a sleeping dragon?
+R0428 [rapid_fire normal competitive] First to touch their nose gets to name the next animal boss and its job.
+R0429 [rapid_fire teen reckless] You get ten seconds to thank everyone as if you just won an award.
+R0430 [rapid_fire adult competitive] Countdown from five: {player_name}, outdo {target_name}'s best compliment.
+R0431 [rapid_fire adult romantic] Snap answers: first date memory, best hug spot, silliest shared joke.
+R0432 [rapid_fire adult romantic] Go: your partner's best kiss moment, best hug moment, best look.
+R0433 [rapid_fire adult spicy] No time to blush: describe your ideal kiss in two words.
+R0434 [rapid_fire adult spicy] Quick: would you rather be kissed first, or kiss first? Explain briefly.
+R0435 [rapid_fire adult reckless] Spit it out: which compliment here do you fish for most?
+R0436 [rapid_fire adult spicy] Fast one, {player_name}: a kiss that surprised you, described in three words.
+R0437 [rapid_fire adult romantic] Together on three: where did your first hug happen?
+R0438 [rapid_fire adult reckless] Right away: the white lie you'd happily tell again tonight.
+R0439 [rapid_fire teen icebreaker] Speed intro: your name, a fake fact and the face that goes with it.
+R0440 [rapid_fire teen competitive] Three seconds each: your strongest skill, your weakest, your most fake.
+R0441 [rapid_fire teen competitive] Say a lie, a truth and a guess in under ten seconds.
+R0442 [rapid_fire teen competitive] Go! Say three things that are round before {target_name} says two.
+R0443 [rapid_fire adult spicy] Pick fast: a long glance across the room or a note under your mug?
+R0444 [rapid_fire normal competitive] Twenty seconds: go round and each add one word to a secret code.
+R0445 [rapid_fire adult spicy] Quick choice and reason: the shy admirer or the bold one?
+R0446 [rapid_fire adult romantic] Quick heart check: the last thing that made you feel adored.
+R0447 [rapid_fire teen funny] Speed truth: what age did you stop believing adults knew everything?
+R0448 [rapid_fire adult funny] Both at once: who cries at adverts in this house?
+R0449 [rapid_fire teen savage] Choose instantly who would cry first in a sad advert.
+R0450 [rapid_fire normal icebreaker] Short answers: the best advice, worst advice and oddest advice you've had.
+R0451 [rapid_fire adult reckless] Gut answer: who here gives advice they never follow?
+R0452 [rapid_fire teen reckless] Invite the room to applaud you, then give a reason afterwards.
+R0453 [rapid_fire adult funny] Couples, point fast: who reads instructions, who finds spare screws afterwards?
+R0454 [rapid_fire adult competitive] {couple_1_player_1} against {couple_2_player_1}: partner's eye colour, first job, favourite biscuit.
+R0455 [rapid_fire teen competitive] Predict your place in a quiz against this table, then justify it quickly.
+R0456 [rapid_fire teen icebreaker] Fast: the age you'd revisit, the age you'd skip, and one reason.
+R0457 [rapid_fire teen savage] Fast verdict: who here would forget where they sat two minutes ago?
+R0458 [rapid_fire adult competitive] Answer together, couples: who spends longer getting ready? Points for agreeing.
+R0459 [rapid_fire normal funny] Do not think: which of your habits would confuse an alien most?
+R0460 [rapid_fire normal chaotic] No stopping: greet a king, an alien and a jellyfish, one after another.
+R0461 [rapid_fire teen chaotic] List the first three things you'd teach a visiting alien at this table.
+R0462 [rapid_fire adult chaotic] Point, everyone: the couple most alike, then the couple most opposite.
+R0463 [rapid_fire teen competitive] Say the alphabet backwards from M as fast as you can.
+R0464 [rapid_fire teen icebreaker] Lightning round: one thing you always lend, one you never lend.
+R0465 [rapid_fire teen funny] Without thinking, which word did your younger self always say wrong?
+R0466 [rapid_fire teen competitive] Beat the table: say a country, an animal and a name, all with "M".
+R0467 [rapid_fire teen funny] Quick: which animal likes you most, which one definitely does not, and why?
+R0468 [rapid_fire adult competitive] Both partners shout your anniversary month, one couple at a time.
+R0469 [rapid_fire adult reckless] Blurt it: the pettiest thing that annoyed you this week.
+R0470 [rapid_fire adult savage] Fast: give {sibling_name} a title for their most annoying skill.
+R0471 [rapid_fire normal funny] Without a pause, give three things a ghost might find annoying.
+R0472 [rapid_fire teen savage] No time to be kind: which of your own habits is most annoying?
+R0473 [rapid_fire adult funny] Fast as you can: an apology to a chair you just bumped.
+R0474 [rapid_fire adult chaotic] Without blinking: which appliance would betray you first, and why?
+R0475 [rapid_fire teen savage] One second: who here would argue with a vending machine?
+R0476 [rapid_fire adult reckless] Blurt a ranking: the three people here you'd want in a queue argument.
+R0477 [rapid_fire adult competitive] Who's first: touch your ear if you've ever won an argument you were wrong in.
+R0478 [rapid_fire adult reckless] Instantly: name the person here you'd follow into a pointless argument.
+R0479 [rapid_fire adult competitive] Beat the clock: {player_name}, list the group by how late they arrive.
+R0480 [rapid_fire normal funny] Hurry: a talking fish asks you one thing. What is it?
+R0481 [rapid_fire adult spicy] Instantly: the sweetest way someone could ask you out.
+R0482 [rapid_fire teen icebreaker] Hurry: one thing people assume about you, one thing that's actually true.
+R0483 [rapid_fire teen savage] Be honest fast: whose secret handshake attempt would be the clumsiest?
+R0484 [rapid_fire adult spicy] Instant: the most attractive thing someone has done without knowing it.
+R0485 [rapid_fire teen funny] Give three titles your autobiography should definitely not have.
+R0486 [rapid_fire adult icebreaker] Quickly: a word you overuse, a word you avoid, a word you love.
+R0487 [rapid_fire teen savage] Instant award time: hand out "Most Likely to Overpack" and explain.
+R0488 [rapid_fire teen icebreaker] Answer at once: front seat, back seat or "whatever, I'm easy"?
+R0489 [rapid_fire adult spicy] Fast and honest: where do you most like being touched: hair, hands or back?
+R0490 [rapid_fire adult romantic] Flash round: the gesture, the word and the meal that fix a bad day.
+R0491 [rapid_fire adult romantic] Flash answer: who said "I like you" first, and how badly?
+R0492 [rapid_fire teen funny] Don't think: what's in your bag that would confuse a historian?
+R0493 [rapid_fire normal chaotic] Rattle off what a mermaid keeps in her bag, three items only.
+R0494 [rapid_fire teen chaotic] Think fast and name your pretend bakery, its worst seller and its motto.
+R0495 [rapid_fire adult chaotic] No hesitating: you're mayor for a day. First ban, first prize, first holiday.
+R0496 [rapid_fire adult chaotic] Choose instantly: ban whistling, ban pointing with forks, or ban "just saying"?
+R0497 [rapid_fire teen chaotic] Say yes, no or "banana" to the next three questions from the group.
+R0498 [rapid_fire teen icebreaker] Quick one: the nickname you like, the one you tolerate, the banned one.
+R0499 [rapid_fire normal chaotic] Quick, translate these: a meow, a bark and a very long moo.
+R0500 [rapid_fire adult competitive] Beat the other pair, state your partner's dream holiday in one breath.
+R0501 [rapid_fire normal competitive] Beat the count of five: a rhyme for your own name.
+R0502 [rapid_fire normal funny] Now, what's the first law when you become ruler of the sea?
+R0503 [rapid_fire adult funny] Couples, answer at once: whose side of the bed is the better one?
+R0504 [rapid_fire adult chaotic] Instant verdicts: cold pizza breakfast, socks in bed, clapping at landings.
+R0505 [rapid_fire teen funny] Instant answer: what would your bed say about you?
+R0506 [rapid_fire teen reckless] Do your best "I'm not late" face, then give the excuse in one breath.
+R0507 [rapid_fire normal funny] Speed round for {player_name}: best crown, best cape, best royal snack.
+R0508 [rapid_fire teen funny] Rapid: best smell, worst smell, most confusing smell.
+R0509 [rapid_fire adult funny] Lightning round: best biscuit, worst biscuit, biscuit you defend unreasonably.
+R0510 [rapid_fire adult romantic] One word each for your first date, your best date, your next date.
+R0511 [rapid_fire teen icebreaker] Lightning: favourite day, worst hour, best five minutes of any week.
+R0512 [rapid_fire adult reckless] Say it fast: the best thing you've ever eaten from someone else's plate.
+R0513 [rapid_fire adult funny] Fill the silence: your best small talk line, your worst, your escape line.
+R0514 [rapid_fire normal funny] Hands up fast: who has the best "I did nothing" face?
+R0515 [rapid_fire adult romantic] Quick, {player_name}: {partner_name}'s best feature, their sweetest habit, their funniest face.
+R0516 [rapid_fire teen savage] Quick: which grown-up in your family sulks the best?
+R0517 [rapid_fire normal funny] Three snap answers: best hiding place, worst hiding place, most obvious one.
+R0518 [rapid_fire normal competitive] Each player in turn, give a reason you are the best secret keeper. Five seconds each.
+R0519 [rapid_fire adult romantic] Snap answers: your partner's best word, best noise and best silly walk.
+R0520 [rapid_fire adult romantic] Every couple, both say your partner's best smile trigger at once.
+R0521 [rapid_fire teen funny] Quickly: which vegetable has the best personality, and which is shady?
+R0522 [rapid_fire adult funny] Together, on three: who is the bigger blanket thief?
+R0523 [rapid_fire adult funny] Quick household census: who steals blankets, who steals chargers, who denies it?
+R0524 [rapid_fire adult romantic] {player_name}, quick: {partner_name}'s happy snack, grumpy sound and favourite blanket.
+R0525 [rapid_fire normal savage] Pick in a blink: whose secret hiding place would be the easiest to find?
+R0526 [rapid_fire adult icebreaker] Answer in one blink: tidy guest, helpful guest or snack-hunting guest?
+R0527 [rapid_fire teen savage] Say who would be voted off your island first, without blinking.
+R0528 [rapid_fire teen competitive] Who blinks first? Pick an opponent within three seconds.
+R0529 [rapid_fire adult chaotic] Instant invention: a new rule for people who block doorways.
+R0530 [rapid_fire normal competitive] Point quickly to whoever would win at hiding, guessing and bluffing.
+R0531 [rapid_fire teen icebreaker] Blurt it: the thing you collected, the thing you lost, the thing you kept.
+R0532 [rapid_fire normal funny] Blurt it: three rules your own planet would definitely have.
+R0533 [rapid_fire teen funny] Blurt the most dramatic thing you've said about a minor inconvenience.
+R0534 [rapid_fire adult romantic] Heart speed round: the last time someone made you blush, where and why.
+R0535 [rapid_fire teen competitive] Three quick boasts, each smaller than the last.
+R0536 [rapid_fire teen savage] Name, without pausing, the friend who never returns borrowed things.
+R0537 [rapid_fire normal funny] Answer at once: the funniest word, the softest word and the bossiest word.
+R0538 [rapid_fire adult competitive] Fastest couple: who bought the last toothpaste and who noticed?
+R0539 [rapid_fire adult reckless] Right now: a brag you've been holding in all evening.
+R0540 [rapid_fire adult chaotic] Pick without breathing: chaos with snacks or order with nothing to eat?
+R0541 [rapid_fire normal competitive] Buzz in: the player who laughs least chooses a category for everyone else.
+R0542 [rapid_fire adult competitive] Couples, same moment: say what your partner orders at a café.
+R0543 [rapid_fire teen competitive] Decide in two seconds: captain yourself or hand it to {target_name}?
+R0544 [rapid_fire normal chaotic] Very fast, name the captain's parrot, the parrot's parrot and its favourite word.
+R0545 [rapid_fire teen funny] Speed pick: which chair in this room has seen the most drama?
+R0546 [rapid_fire teen competitive] Who can sit completely still longest? Choose your champion now.
+R0547 [rapid_fire teen chaotic] Turn your name into a sneeze, a chant and a yawn.
+R0548 [rapid_fire adult romantic] Quick love test: {partner_name}'s favourite way to be cheered up.
+R0549 [rapid_fire teen funny] {player_name}, three rules your future children will definitely ignore.
+R0550 [rapid_fire teen savage] Snap choice: whose "trust me" should never be trusted?
+R0551 [rapid_fire teen competitive] Who can list three uses for a paper clip first? Go together.
+R0552 [rapid_fire normal funny] Fast answers: what would a clock, a shoe and a spoon complain about?
+R0553 [rapid_fire teen savage] Gut answer: who here would take a secret code too seriously?
+R0554 [rapid_fire adult spicy] First word that comes: kissing, cuddling, teasing, winking.
+R0555 [rapid_fire normal chaotic] Instant invention: combine the nearest object with a creature and name it.
+R0556 [rapid_fire adult icebreaker] Speedy intro: your name, your comfort object and your minor enemy.
+R0557 [rapid_fire teen competitive] In order, fast: who here is luckiest, sneakiest and most likely to complain.
+R0558 [rapid_fire teen funny] Answer now: what would your shoes complain about?
+R0559 [rapid_fire normal icebreaker] Quickly complete: you'll know we're friends when I start...
+R0560 [rapid_fire adult savage] Don't hesitate: who here takes compliments the worst?
+R0561 [rapid_fire adult icebreaker] Both say the weather on the day you met, no conferring.
+R0562 [rapid_fire adult romantic] Three quick confessions of fondness, one for anyone at this table.
+R0563 [rapid_fire teen icebreaker] Three rapid confessions of harmless things you were wrong about for years.
+R0564 [rapid_fire normal savage] Snap judgement: whose invention would explode into confetti, whose would actually work?
+R0565 [rapid_fire teen reckless] {player_name}, give a confident weather forecast for this room's mood.
+R0566 [rapid_fire adult spicy] Finish in a flash: a green flag, a red flag, a confusing flag.
+R0567 [rapid_fire teen savage] Fast, who would lose a staring contest to their own reflection?
+R0568 [rapid_fire teen competitive] Copy the last three gestures {target_name} made, in order.
+R0569 [rapid_fire adult romantic] Each pair: say each other's love language on the count of three.
+R0570 [rapid_fire adult competitive] Couples, shout together: who is messier? Three seconds, no discussion.
+R0571 [rapid_fire adult funny] Couples, swap answers: whose family story has each of you heard most?
+R0572 [rapid_fire adult funny] Couples answer at once: who would name the houseplant?
+R0573 [rapid_fire adult romantic] Couples, together: the last thing one of you laughed at, go.
+R0574 [rapid_fire adult chaotic] Rapid court: guilty or innocent of reheating fish at work, explain in five words.
+R0575 [rapid_fire teen savage] Quickly name whose laugh you'd recognise in a crowded hall, and imitate it.
+R0576 [rapid_fire adult romantic] Quick wish: one date you want to repeat exactly, and why.
+R0577 [rapid_fire adult competitive] Faster than your partner: name the day you two first kissed.
+R0578 [rapid_fire adult romantic] Say quickly: one habit of {partner_name} you'd miss within a day.
+R0579 [rapid_fire teen savage] Snap decision: who at this table would get lost in their own house?
+R0580 [rapid_fire teen funny] You have five seconds to defend your most mocked opinion.
+R0581 [rapid_fire teen competitive] Predict {target_name}'s next word. Three tries, no delays.
+R0582 [rapid_fire adult romantic] Under ten seconds: your ideal Sunday with someone, three details.
+R0583 [rapid_fire adult icebreaker] Lightning: your hill to die on about toast, towels or tea towels.
+R0584 [rapid_fire teen chaotic] Make three wildly different excuses for one missing sock.
+R0585 [rapid_fire teen funny] Say goodbye in three different styles without stopping.
+R0586 [rapid_fire teen chaotic] Speak gibberish as if giving important directions, then translate it.
+R0587 [rapid_fire adult spicy] Fast: name your flirting disaster, flirting triumph and flirting mystery.
+R0588 [rapid_fire teen chaotic] Quick pick: your future house gets a slide, a secret door or a moat?
+R0589 [rapid_fire adult savage] Rapid verdict: your most dramatic friend, your most forgetful, your most smug.
+R0590 [rapid_fire teen funny] Say the first name you'd give a dramatic goat.
+R0591 [rapid_fire teen savage] Quickly, who's most dramatic about being one minute hungry?
+R0592 [rapid_fire adult competitive] Quickfire duel: each couple says where you met and what one wore.
+R0593 [rapid_fire teen funny] Sum up your sibling in one sound effect. They may reply with one.
+R0594 [rapid_fire normal chaotic] Flash round: give your elbow, knee and nose new jobs.
+R0595 [rapid_fire adult savage] Point fast: worst singer, worst liar, worst at ending a goodbye.
+R0596 [rapid_fire teen competitive] No hesitating: whose loss would you enjoy most tonight?
+R0597 [rapid_fire normal icebreaker] One word each for your morning self, your evening self and your hungry self.
+R0598 [rapid_fire teen icebreaker] Quick round: morning mood, evening mood and the thing that switches them.
+R0599 [rapid_fire teen funny] Snap: would a horse trust you? Give two pieces of evidence.
+R0600 [rapid_fire normal savage] Three fingers, three people: who exaggerates, who interrupts, who nods off?
+R0601 [rapid_fire adult spicy] Quickly, {player_name}: favourite kissing spot, favourite kissing time, favourite excuse.
+R0602 [rapid_fire normal competitive] Take turns naming inventions that do not exist yet. Hesitate and you're out.
+R0603 [rapid_fire normal savage] Shout the person most likely to still be explaining the rules next week.
+R0604 [rapid_fire teen competitive] {player_name}, rank yourself, then {target_name}, at keeping a straight face. Go.
+R0605 [rapid_fire adult savage] Fast finger: who here would fail at whispering?
+R0606 [rapid_fire teen funny] {player_name}, three words your family would use for you when you're hungry.
+R0607 [rapid_fire adult funny] Quick family one: who says "in a minute" and means next week?
+R0608 [rapid_fire teen funny] Three fast reasons you should be first to choose seats forever.
+R0609 [rapid_fire adult savage] {player_name}, fast: one thing your friends are tired of hearing you say.
+R0610 [rapid_fire teen funny] Fast, three things your future self will laugh about.
+R0611 [rapid_fire adult spicy] Rank fast: a good jawline, a good memory, a good laugh.
+R0612 [rapid_fire adult icebreaker] Fast one for newcomers: a talent, a grudge and a soft spot.
+R0613 [rapid_fire normal chaotic] Think fast: the house is a ship. Who steers, who naps, who panics?
+R0614 [rapid_fire adult savage] Fast verdict, {player_name}: who is the worst at keeping secrets here?
+R0615 [rapid_fire normal funny] Fast as you can, give your sneeze, laugh and yawn a name each.
+R0616 [rapid_fire adult romantic] Finish fast: love is a warm ___, a shared ___, a quiet ___.
+R0617 [rapid_fire adult spicy] Truthfully and fast: are you a teaser, a melter or a runner?
+R0618 [rapid_fire normal funny] Finish fast: a polite person never..., but {player_name} sometimes...
+R0619 [rapid_fire adult chaotic] Sprint round for rivals: finish your partner's favourite saying first.
+R0620 [rapid_fire adult competitive] Siblings, go: who was the favourite, the sneaky one, the tattletale?
+R0621 [rapid_fire adult romantic] Without thinking: the moment, the sound and the smell that feel romantic.
+R0622 [rapid_fire adult romantic] Three words each for how your partner makes you feel, no repeats.
+R0623 [rapid_fire adult reckless] Now: what's one opinion that would start a fight at this table?
+R0624 [rapid_fire adult reckless] No filter: a trend you secretly think everyone here got wrong.
+R0625 [rapid_fire adult funny] Answer immediately: your sneeze style, your laugh style, your "I'm fine" style.
+R0626 [rapid_fire adult funny] Three taps: who worries more, who forgets more, who snacks more?
+R0627 [rapid_fire adult icebreaker] Speed round: the last thing you lost, found and pretended never to lose.
+R0628 [rapid_fire adult funny] Instant ruling: who gets the window seat in a lifelong friendship, and why?
+R0629 [rapid_fire teen funny] No thinking: the funniest word you know, then use it in a sentence.
+R0630 [rapid_fire teen competitive] Everyone answers together on three: who here runs funniest?
+R0631 [rapid_fire adult funny] Make it quick: the noise you make getting up, and a name for it.
+R0632 [rapid_fire normal icebreaker] Quick trio: what relaxes you, what thrills you, what makes you giggle?
+R0633 [rapid_fire normal funny] Quick: name the job you'd give a giraffe, a mole and a swan.
+R0634 [rapid_fire normal chaotic] Lightning round: what goes in your pockets if you shrink, grow or vanish?
+R0635 [rapid_fire adult icebreaker] Snappy: what are you weirdly good at before nine in the morning?
+R0636 [rapid_fire normal icebreaker] Quickly give your hidden talent a grand title.
+R0637 [rapid_fire teen reckless] Choose someone and give them a grand title in under five seconds.
+R0638 [rapid_fire adult savage] Quickly now: the friend most likely to ruin a surprise by grinning.
+R0639 [rapid_fire teen funny] {player_name}, three words {sibling_name} would hate to hear you say about them.
+R0640 [rapid_fire adult romantic] In one go: the nickname you secretly like and the one you pretend to hate.
+R0641 [rapid_fire normal savage] Top of your head: what phrase will {sibling_name} say at least once today?
+R0642 [rapid_fire normal chaotic] Read out three headlines about today's meal, each wilder than the last.
+R0643 [rapid_fire adult spicy] Immediate answer: a place on your partner you can't help kissing.
+R0644 [rapid_fire teen icebreaker] Short and sharp: a place you miss that's inside your own home.
+R0645 [rapid_fire normal funny] Three hops of the mind: a vegetable superhero, villain and sidekick.
+R0646 [rapid_fire adult romantic] Each couple, five seconds: name the hour you love each other most.
+R0647 [rapid_fire teen icebreaker] Quick picks about you: list-maker or wing-it, hugger or waver, talker or listener?
+R0648 [rapid_fire adult funny] Three quick ones: who here hums, who sighs, who taps their pen?
+R0649 [rapid_fire adult funny] Say immediately: the object you'd rescue first that has no value at all.
+R0650 [rapid_fire teen reckless] {player_name}, sell us your least impressive talent in ten seconds.
+R0651 [rapid_fire adult funny] Instant: the sock, spoon or pen you secretly love most.
+R0652 [rapid_fire normal savage] Instantly name the person who would read the treasure map upside down.
+R0653 [rapid_fire teen funny] Answer instantly: what noise sums up your morning?
+R0654 [rapid_fire adult spicy] Each couple, say together who kisses first after a squabble.
+R0655 [rapid_fire adult competitive] Ready, steady: whoever laughs last during this round picks the next victim.
+R0656 [rapid_fire teen icebreaker] Say your name like a superhero, then name your least useful power.
+R0657 [rapid_fire teen reckless] Right now, give a standing speech thanking your left shoe.
+R0658 [rapid_fire normal funny] Quick as a wink, sell us your left sock in one sentence.
+R0659 [rapid_fire adult chaotic] Lightning round, rivals: who said "I love you" first in your couple?
+R0660 [rapid_fire normal competitive] You have ten seconds to list the sneakiest people at this table, in order.
+R0661 [rapid_fire normal savage] Quickly now: who here tells the longest stories, the loudest and the most made-up?
+R0662 [rapid_fire adult funny] Snap answer: the sound that makes you lose all patience.
+R0663 [rapid_fire adult funny] Point together: who is messier, who is louder, who is nosier?
+R0664 [rapid_fire teen reckless] Give your loudest "objection!" and object to something tiny in the room.
+R0665 [rapid_fire adult competitive] Both pairs: how many minutes does your partner take to get ready?
+R0666 [rapid_fire adult romantic] Snappy memories: one smell, one place, one silly word from your relationship.
+R0667 [rapid_fire adult savage] No mercy round: what's {player_name}'s most predictable reaction?
+R0668 [rapid_fire teen reckless] Give a five-second motivational speech to the quietest object in the room.
+R0669 [rapid_fire normal funny] Three in a row: a rude noise, a polite one and a mysterious one.
+R0670 [rapid_fire adult icebreaker] In five seconds, say what you noticed first about your partner.
+R0671 [rapid_fire normal chaotic] Right now, pick a secret signal for yes, no and rescue me.
+R0672 [rapid_fire normal chaotic] No thinking: which object in this room talks first, and what does it say?
+R0673 [rapid_fire normal icebreaker] Without pausing, choose: a teammate for space, one for sea, one for quizzes.
+R0674 [rapid_fire adult funny] Without pausing, what would your slippers say about you?
+R0675 [rapid_fire normal icebreaker] Snap answer: what do people get wrong about you at first?
+R0676 [rapid_fire teen icebreaker] Go: a thing you're weirdly picky about, and since when.
+R0677 [rapid_fire adult reckless] Swiftly: the most ridiculous thing you've pretended to understand.
+R0678 [rapid_fire teen funny] Spit out your wizard name, your wizard weakness and your wizard snack.
+R0679 [rapid_fire adult icebreaker] Speed round for the table: what was your first ever tiny victory today?
+R0680 [rapid_fire adult competitive] {player_name} versus {target_name}: quickest to admit being wrong today wins.
+R0681 [rapid_fire normal competitive] Count down and all point to the family's best finder of lost things.
+R0682 [rapid_fire adult spicy] Each couple, both point to the bigger tease, no discussion.
+R0683 [rapid_fire normal savage] Rapid vote: who fibs worst, who giggles first and who confesses fastest?
+R0684 [rapid_fire normal savage] Vote now: who would sell the family map for one biscuit?
+R0685 [rapid_fire adult chaotic] Couples, both point to whoever says "where did you put it?" more.
+R0686 [rapid_fire adult competitive] First to finish wins: five seconds to describe your rival without naming them.
+R0687 [rapid_fire adult chaotic] Emergency vote: keep the group's loudest, funniest or snackiest member?
+R0688 [rapid_fire normal competitive] Fastest wins: give an excuse no grown-up has ever heard.
+R0689 [rapid_fire adult competitive] Fingers on lips: first to mimic the person on their left wins.
+R0690 [rapid_fire teen competitive] First to touch something older than them wins. Name its story.
+R0691 [rapid_fire teen savage] Point at the person most likely to say "I wasn't ready".
+R0692 [rapid_fire normal icebreaker] Speedy: something you are good at that nobody would guess from looking.
+R0693 [rapid_fire teen competitive] Guess how many people here can whistle, then make them prove it.
+R0694 [rapid_fire teen chaotic] Ring a pretend bell and announce today's most important family news.
+R0695 [rapid_fire teen chaotic] Quick: you're headteacher for one minute. Announce two changes.
+R0696 [rapid_fire normal chaotic] Hurry, announce who turns into a giant first and what they step over.
+R0697 [rapid_fire adult funny] Quick: rename your kettle, your front door and your most annoying chair.
+R0698 [rapid_fire normal chaotic] Three seconds: invent a name, a sound and a use for a brand new gadget.
+R0699 [rapid_fire teen chaotic] {player_name}, rename everyone's chair in ten seconds.
+R0700 [rapid_fire normal chaotic] Double quick, design a flag for the tiniest country in this room.
+R0701 [rapid_fire teen chaotic] Give a slogan for your friendship group in seven words or fewer.
+R0702 [rapid_fire teen chaotic] Invent tonight's headline about someone at the table. Keep it kind-ish.
+R0703 [rapid_fire adult chaotic] Simultaneously say what you would rename your home.
+R0704 [rapid_fire teen chaotic] Invent a rule that starts now and lasts until your next turn.
+R0705 [rapid_fire adult competitive] Speed: fastest to name three things their partner always loses wins.
+R0706 [rapid_fire normal chaotic] No time: your ship is sinking in a bathtub sea. Name three things to save.
+R0707 [rapid_fire teen savage] Quickly tell us what your best friend always says, in their voice.
+R0708 [rapid_fire adult spicy] Right now: your best flirting move, demonstrated with only your eyebrows.
+R0709 [rapid_fire teen reckless] Perform a tiny victory celebration you have been saving for years.
+R0710 [rapid_fire adult spicy] Quick {player_name}: compliment your date's voice without saying "nice".
+R0711 [rapid_fire adult spicy] No pausing: eyes, voice, hands or humour, rank what gets you.
+R0712 [rapid_fire teen chaotic] Narrate the last thirty seconds like a tense nature programme.
+R0713 [rapid_fire teen reckless] Say something very ordinary in the most villainous voice you own.
+R0714 [rapid_fire adult spicy] Fast: best thing to be whispered, worst thing to be whispered, your whisper back.
+R0715 [rapid_fire normal icebreaker] Tell quickly which season, animal and sound describe you today.
+R0716 [rapid_fire normal icebreaker] Quick swap: tell us a thing you love, avoid and secretly copy from someone.
+R0717 [rapid_fire normal funny] Straight away, describe your shadow's personality in three words.
+R0718 [rapid_fire adult savage] One word each, friends: describe {player_name} before and after coupling up.
+R0719 [rapid_fire adult savage] Fast and cruel but kind: describe {target_name}'s sock situation.
+R0720 [rapid_fire adult romantic] Without planning: describe the perfect goodbye at the door.
+R0721 [rapid_fire adult competitive] Ten seconds each: who can describe a queue the most dramatically?
+R0722 [rapid_fire adult icebreaker] Each couple, one word each to describe how you met.
+R0723 [rapid_fire normal funny] Speak up fast: what would your left shoe tell your right shoe?
+R0724 [rapid_fire adult romantic] Hurry, tell us the last small thing someone did that felt like love.
+R0725 [rapid_fire normal funny] Say immediately what your tummy is trying to tell us.
+R0726 [rapid_fire teen icebreaker] Quick swap: tell {target_name} one thing you'd like to learn from them.
+R0727 [rapid_fire teen icebreaker] Quickly share your "weirdly specific" talent and your weirdly specific weakness.
+R0728 [rapid_fire normal chaotic] Switch quickly: say goodbye as a balloon, a brick and a butterfly.
+R0729 [rapid_fire adult competitive] Both at once: {player_name} and {target_name}, say who remembers birthdays better.
+R0730 [rapid_fire adult competitive] Buzzer round for both couples: your partner's shoe size, birthday month, middle name.
+R0731 [rapid_fire teen icebreaker] 3 quick ones: your seat, your snack, your escape plan at parties.
+R0732 [rapid_fire teen chaotic] One breath: design your dream birthday, including the worst possible guest animal.
+R0733 [rapid_fire teen chaotic] Fast forward ten years: your job, your pet and your biggest complaint.
+R0734 [rapid_fire normal chaotic] Zoom through: your giant snack, your tiny car and your invisible pet.
+R0735 [rapid_fire adult funny] Rapid ruling: is a hot dog queue jumper forgivable with a good joke?
+R0736 [rapid_fire normal funny] Say the first thing: what is your dog's, or a dog's, real opinion of you?
+R0737 [rapid_fire teen competitive] Quick ranking: you, {target_name} and a goldfish, by memory.
+R0738 [rapid_fire normal icebreaker] Three quick ones: your space name, your ship's name, your pet robot's name.
+R0739 [rapid_fire teen funny] Without stopping, mime three animals that would refuse to be your pet.
+R0740 [rapid_fire normal icebreaker] Tell us in one breath your first pet, pretend pet or wished-for pet.
+R0741 [rapid_fire teen funny] First thought only: what do crows call you behind your back?
+R0742 [rapid_fire normal funny] Say without thinking what Grandma, a pirate and a robot call dinner.
+R0743 [rapid_fire teen funny] Call out your spirit furniture and two reasons.
+R0744 [rapid_fire normal funny] Pronto: what do you call a group of grandparents telling stories?
+R0745 [rapid_fire adult funny] One, two, three: name the thing your partner calls "a project".
+R0746 [rapid_fire adult funny] Answer before them: what does your partner call the remote?
+R0747 [rapid_fire adult funny] Alternate words to name your duo's band, album and first single.
+R0748 [rapid_fire teen chaotic] Name your band, your first album and why it broke up.
+R0749 [rapid_fire adult chaotic] Decide now: the fridge gets a lock, a camera guard or a sworn oath?
+R0750 [rapid_fire normal funny] Say fast which animal would do your homework best, and worst.
+R0751 [rapid_fire normal funny] Without blinking, pick an animal to sit your exams for you.
+R0752 [rapid_fire normal funny] Without overthinking, which grown-up here was surely a trouble-maker at school?
+R0753 [rapid_fire normal savage] At top speed: who here would make the strictest head teacher?
+R0754 [rapid_fire teen chaotic] Invent a school club in five words. No pauses allowed.
+R0755 [rapid_fire normal funny] Spit it out: the name of the film about this afternoon.
+R0756 [rapid_fire normal icebreaker] Jump in: one thing you'd happily be asked to show a child how to do.
+R0757 [rapid_fire adult chaotic] Blurt a title for the film of your most recent waiting room visit.
+R0758 [rapid_fire normal icebreaker] Hurry through: a place in a book, film or dream you would visit first.
+R0759 [rapid_fire adult icebreaker] Off the top of your head: your comfort film, food and fleece.
+R0760 [rapid_fire adult funny] Fast, {player_name}: {partner_name}'s romance style in three film genres.
+R0761 [rapid_fire adult competitive] Which pair recalls first: the last film you watched together?
+R0762 [rapid_fire teen chaotic] Shout the first title for a film about your last weekend.
+R0763 [rapid_fire teen icebreaker] In one breath, tell us your comfort food, comfort film and comfort spot.
+R0764 [rapid_fire normal competitive] Everyone shout a job for an octopus. Matching answers are cancelled.
+R0765 [rapid_fire normal competitive] Pick your dream team of two for a treasure hunt, and leave no time to be polite.
+R0766 [rapid_fire teen competitive] Point fast at the person you would pick first for your team, then last.
+R0767 [rapid_fire adult savage] No thinking, {player_name}: whose small talk here needs a rescue team?
+R0768 [rapid_fire teen icebreaker] Race through it: one worry you had at eight that now seems silly.
+R0769 [rapid_fire adult competitive] Both pairs, race: partner's favourite takeaway order, every single item.
+R0770 [rapid_fire adult competitive] {player_name} and {target_name}, race to name each other's favourite mug.
+R0771 [rapid_fire normal competitive] Race your neighbour: first to name five things smaller than a thumb.
+R0772 [rapid_fire normal competitive] Race round the table: each shout one sea word before anyone repeats.
+R0773 [rapid_fire teen chaotic] Pitch a new sport using only things within arm's reach.
+R0774 [rapid_fire adult icebreaker] Three in a breath: morning person, window person, aisle person?
+R0775 [rapid_fire adult chaotic] Shout your emergency plan for running into the same person three aisles running.
+R0776 [rapid_fire normal chaotic] Speedy choices: who at this table is the sun, the storm and the fog?
+R0777 [this_or_that adult funny] The person who reclines on a short flight: monster or realist? (Monster; Realist)
+R0778 [this_or_that adult romantic] What beats flowers, them filling the kettle unasked or saving your parking spot? (Filled kettle; Saved spot)
+R0779 [this_or_that adult funny] Parking behaviour: circle for the perfect space or take the far one and suffer? (Circle; Far space)
+R0780 [this_or_that adult chaotic] Would {player_name} start a petition or start a feud over a stolen parking space? (Petition; Feud)
+R0781 [this_or_that adult nostalgic] The thing you were more attached to, a soft toy or a lucky object? (Soft toy; Lucky object)
+R0782 [this_or_that normal nostalgic] Which childhood belief was sweeter: toys wake at night or clouds are soft beds? (Toys wake; Cloud beds)
+R0783 [this_or_that adult nostalgic] Better childhood throne: the front seat or the top bunk? (Front seat; Top bunk)
+R0784 [this_or_that teen nostalgic] Which was the bigger childhood power: the front seat or the TV remote? (Front seat; Remote)
+R0785 [this_or_that teen nostalgic] Old cartoons on a sick day, or colouring books on a rainy one? (Sick-day cartoons; Rainy colouring)
+R0786 [this_or_that normal nostalgic] Are childhood hiding places magical or just dusty? (Magical; Dusty)
+R0787 [this_or_that teen wholesome] Would you keep a silly childhood name, or retire it forever? (Keep it; Retire it)
+R0788 [this_or_that adult chaotic] Which starts a bigger family war, the good scissors or the last clean towel? (Good scissors; Clean towel)
+R0789 [this_or_that normal funny] Scarier job: cleaning a shark's teeth or cutting a lion's hair? (Shark teeth; Lion haircut)
+R0790 [this_or_that adult funny] The clap when a waiter drops plates: acceptable or a war crime? (Acceptable; War crime)
+R0791 [this_or_that normal chaotic] Which would cause more fuss at dinner: an invisible guest or an invisible chair? (Invisible guest; Invisible chair)
+R0792 [this_or_that adult competitive] Who has the harder job at dinner, the one choosing or the one vetoing? (Chooser; Vetoer)
+R0793 [this_or_that adult romantic] Surprise visit at lunch or surprise clean house after work? (Lunch visit; Clean house)
+R0794 [this_or_that normal chaotic] Would a house run by the youngest last a day or collapse by lunch? (Last a day; Collapse)
+R0795 [this_or_that adult wholesome] Double date ideal: games at home or a long loud dinner? (Games; Long dinner)
+R0796 [this_or_that normal chaotic] Worse dinner guest: a polite dragon or a rude hamster? (Polite dragon; Rude hamster)
+R0797 [this_or_that normal wholesome] What makes a house feel loved: noisy dinners or quiet evenings together? (Noisy dinners; Quiet evenings)
+R0798 [this_or_that normal funny] Fancy restaurant manners at home: hilarious fun or exhausting? (Hilarious; Exhausting)
+R0799 [this_or_that normal nostalgic] Who had better adventures as a child: your parents or you? (My parents; Me)
+R0800 [this_or_that teen competitive] Which is harder to win, an argument with a parent or a toddler? (Parent; Toddler)
+R0801 [this_or_that normal wholesome] Better gift from a grandparent: a story about them or something they once used? (The story; The object)
+R0802 [this_or_that normal wholesome] Who needs more patience: a child learning or a grandparent learning a gadget? (Child; Grandparent)
+R0803 [this_or_that normal nostalgic] Would you trade one of today's gadgets for one summer in your grandparents' childhood? (Trade it; Keep it)
+R0804 [this_or_that normal nostalgic] Would grandparents say children now have it easier, or just different? (Easier; Different)
+R0805 [this_or_that teen funny] More dramatic: a parent saying your full name, or going completely silent? (Full name; Silence)
+R0806 [this_or_that adult nostalgic] Better rainy afternoon: a board game feud or a blanket film marathon? (Board game feud; Film marathon)
+R0807 [this_or_that adult nostalgic] Which did you hide better, broken things or bad report cards? (Broken things; Report cards)
+R0808 [this_or_that teen competitive] Lose your lucky item before a big game, or forget the rules? (Lose the charm; Forget rules)
+R0809 [this_or_that teen wholesome] A grandparent's story for the tenth time, or their old board game? (The story; The game)
+R0810 [this_or_that normal competitive] Toughest opponent at a board game: the rule reader or the rule inventor? (Rule reader; Rule inventor)
+R0811 [this_or_that teen chaotic] Who is scarier in a board game, the quiet one or the loud one? (Quiet one; Loud one)
+R0812 [this_or_that teen nostalgic] Swapping collector cards or trading stickers in the corner? (Cards; Stickers)
+R0813 [this_or_that normal competitive] Fiercer at cards in this family: the grandparents or the grandchildren? (Grandparents; Grandchildren)
+R0814 [this_or_that teen competitive] Would {player_name} rather be feared at card games or trusted at them? (Feared; Trusted)
+R0815 [this_or_that teen nostalgic] Losing your first tooth, or your first game of musical chairs? (First tooth; Musical chairs)
+R0816 [this_or_that teen competitive] Win a game by clever cheating rules, or lose it fair and square? (Clever loophole; Fair loss)
+R0817 [this_or_that teen competitive] Win the whole game once, or place top three every time? (One big win; Always top three)
+R0818 [this_or_that normal competitive] Which ruins a game more: a gloating winner or a sulking opponent? (Gloating winner; Sulking opponent)
+R0819 [this_or_that adult competitive] Settle the rivalry: which pair would keep a plant alive longer? (Couple one; Couple two)
+R0820 [this_or_that adult icebreaker] Do you name your plants and cars, or refuse to get attached? (Name them; Stay detached)
+R0821 [this_or_that adult funny] Who is the plant parent, and who just nods at the leaves? (Parent; Nodder)
+R0822 [this_or_that teen wholesome] A friend who waits with you, or one who runs ahead to save places? (Waits; Saves places)
+R0823 [this_or_that adult wholesome] Nicer surprise: a mug already made or the blanket already waiting? (Mug ready; Blanket ready)
+R0824 [this_or_that adult funny] Every pair chooses: arrive early and wait, or arrive late and apologise? (Early; Late)
+R0825 [this_or_that teen icebreaker] Do you arrive with a story, or wait for someone else to start? (Arrive with one; Wait)
+R0826 [this_or_that adult funny] Waiting room behaviour: stare at the floor or read every poster twice? (Stare at floor; Read the posters)
+R0827 [this_or_that teen icebreaker] First to clap, or waiting to see if others clap? (Clap first; Wait and see)
+R0828 [this_or_that adult funny] Ruder: whistling in a waiting room or sighing loudly in a queue? (Waiting room whistle; Queue sigh)
+R0829 [this_or_that adult romantic] Which promise matters more, "I will wait up" or "I saved you some"? (I will wait up; I saved you some)
+R0830 [this_or_that adult wholesome] Bigger act of love: waiting up for them or leaving a light on? (Waiting up; Light left on)
+R0831 [this_or_that adult chaotic] Lift etiquette: face the doors in silence, or turn around and greet everyone? (Face the doors; Greet everyone)
+R0832 [this_or_that teen nostalgic] The floor is lava, or a sofa cushion fort? (Floor is lava; Cushion fort)
+R0833 [this_or_that adult funny] What is worse in a lift, a surprise hum or a surprise "lovely day"? (Surprise hum; Lovely day)
+R0834 [this_or_that adult chaotic] Law you would pass first, no humming on stairs or no sighing near kettles? (No stair humming; No kettle sighing)
+R0835 [this_or_that adult spicy] More attractive: someone who parks perfectly or someone who cooks without a recipe? (Perfect parker; Recipe-free cook)
+R0836 [this_or_that adult wholesome] Best kind of quiet, reading side by side or cooking without talking? (Reading together; Silent cooking)
+R0837 [this_or_that adult wholesome] Recipe followed exactly or "a bit of this" cooking together? (Exactly; A bit of this)
+R0838 [this_or_that adult funny] Who keeps the household memory: your partner's brain or a fridge note? (Brain; Fridge note)
+R0839 [this_or_that adult chaotic] Sticky note wars or silent dramatic cleaning: which is scarier in a shared kitchen? (Sticky notes; Dramatic cleaning)
+R0840 [this_or_that normal funny] Which is ruder: slurping soup happily or sighing at someone's cooking? (Slurping; Sighing)
+R0841 [this_or_that adult funny] Worse shared fridge villain: the milk sipper or the label ignorer? (Milk sipper; Label ignorer)
+R0842 [this_or_that adult icebreaker] First thing you judge in a new kitchen, the knives or the fridge magnets? (Knives; Fridge magnets)
+R0843 [this_or_that adult wholesome] Which apology wins you over, a cooked dinner or an honest sentence? (Dinner; Sentence)
+R0844 [this_or_that adult competitive] Harder to win: an argument with a parking attendant or with a librarian? (Parking attendant; Librarian)
+R0845 [this_or_that normal chaotic] Would a penguin or an ostrich make a more terrible librarian? (Penguin; Ostrich)
+R0846 [this_or_that adult romantic] What feels more like a date, cooking badly together or walking around a market? (Cooking badly; Market stroll)
+R0847 [this_or_that adult wholesome] Which keepsake beats money, a recipe in their handwriting or their favourite jumper? (Recipe; Jumper)
+R0848 [this_or_that teen nostalgic] Did you prefer being the shopkeeper or the customer in pretend shop? (Shopkeeper; Customer)
+R0849 [this_or_that teen chaotic] Should the person who is late buy snacks, or tell the best story? (Buy snacks; Tell a story)
+R0850 [this_or_that adult chaotic] Your couple style when flat-hunting for furniture: measure twice or hope? (Measure; Hope)
+R0851 [this_or_that teen nostalgic] Cardboard box spaceship or bedsheet ghost costume? (Box spaceship; Sheet ghost)
+R0852 [this_or_that adult chaotic] Couples, decide: follow the furniture instructions or trust your hearts? (Instructions; Instinct)
+R0853 [this_or_that adult nostalgic] {player_name}, would {partner_name} rewatch your first trip or your moving-in day? (First trip; Moving day)
+R0854 [this_or_that adult funny] Your car boot: organised system or travelling museum? (Organised; Museum)
+R0855 [this_or_that teen icebreaker] When nervous, do you talk too much or go statue? (Talk too much; Go statue)
+R0856 [this_or_that adult icebreaker] Worse to be caught doing: dancing alone or chatting with yourself? (Dancing alone; Talking to myself)
+R0857 [this_or_that adult chaotic] Your funeral: tearful silence or everyone arguing about the playlist? (Silence; Playlist row)
+R0858 [this_or_that normal funny] Is singing at the table joyful or bad manners? (Joyful; Bad manners)
+R0859 [this_or_that teen nostalgic] The smell of new crayons or the sound of a music box? (Crayons; Music box)
+R0860 [this_or_that teen nostalgic] Paper fortune tellers or hand-clapping songs? (Fortune tellers; Clapping songs)
+R0861 [this_or_that teen funny] Would a dog rate your singing higher than your dancing? (Singing; Dancing)
+R0862 [this_or_that teen funny] Parent dancing in the kitchen, or parent singing with the wrong words? (Dancing; Wrong lyrics)
+R0863 [this_or_that adult spicy] Lights low and slow music, or laughing so much you forget to be smooth? (Low lights; Helpless laughing)
+R0864 [this_or_that teen funny] Make your own theme song, or let your friends write it? (Write my own; Friends write it)
+R0865 [this_or_that teen wholesome] One handwritten note from a friend, or a song made up for you? (A note; A silly song)
+R0866 [this_or_that adult nostalgic] Stronger memory trigger: an old song or an old smell? (Song; Smell)
+R0867 [this_or_that adult funny] {player_name}, pick the better apology from {partner_name}: dessert or a silly dance? (Dessert; Silly dance)
+R0868 [this_or_that normal funny] Better invention to banish forever: squeaky shoes or whistling kettles that sing? (Squeaky shoes; Singing kettle)
+R0869 [this_or_that teen chaotic] Is it braver to sing first or to sing right after someone brilliant? (Sing first; Follow the star)
+R0870 [this_or_that adult funny] The "no, you go first" dance: give in quickly or fight to the end? (Give in; Fight)
+R0871 [this_or_that normal nostalgic] Better way to hear news long ago: a handwritten letter or a neighbour's knock? (Letter; Knock)
+R0872 [this_or_that adult wholesome] Better neighbour: waves every morning or takes your bins in without being asked? (Morning waver; Bin hero)
+R0873 [this_or_that adult funny] Harder to leave: a chatty hairdresser or a chatty neighbour on the stairs? (Hairdresser; Neighbour)
+R0874 [this_or_that adult spicy] Compliment your brain or compliment your face: which wins the night? (My brain; My face)
+R0875 [this_or_that adult spicy] Morning affection or late-night affection: where is your partner strongest? (Morning; Late night)
+R0876 [this_or_that adult wholesome] Each couple agrees: lazy brunch or late-night toast, which is more "us"? (Brunch; Late toast)
+R0877 [this_or_that normal chaotic] Better alarm clock for this family: a rooster indoors or Grandpa singing? (Rooster; Grandpa singing)
+R0878 [this_or_that adult chaotic] Couples who say "we" for everything: sweet or slightly alarming? (Sweet; Alarming)
+R0879 [this_or_that adult nostalgic] Which did you believe longer, swallowed gum stays forever or your toys woke at night? (Swallowed gum; Waking toys)
+R0880 [this_or_that adult romantic] Couples pick together: a night in with board games or a night dancing? (Board games; Dancing)
+R0881 [this_or_that adult funny] Is bringing your partner to every friends' night devotion or a hostage situation? (Devotion; Hostage)
+R0882 [this_or_that normal funny] Is a snorer or a sleep talker the worse cabin mate on a ship? (Snorer; Sleep talker)
+R0883 [this_or_that teen funny] Snoring friend or sleep-talking friend on a long car ride? (Snorer; Sleep talker)
+R0884 [this_or_that adult competitive] Losers choose your poison: cook for the winners or host games night? (Cook; Host)
+R0885 [this_or_that teen funny] More mysterious, an owl at night or a cow staring at you? (Night owl; Staring cow)
+R0886 [this_or_that adult funny] Couple craft night: pottery mess or puzzle silence? (Pottery; Puzzle)
+R0887 [this_or_that adult chaotic] At midnight, who is more dangerous, the furniture mover or the life planner? (Furniture mover; Life planner)
+R0888 [this_or_that teen nostalgic] Glow-in-the-dark stars or a night light shaped like something odd? (Ceiling stars; Odd night light)
+R0889 [this_or_that adult romantic] Which would you two nail, a homemade dinner date or a homemade spa night? (Dinner; Spa night)
+R0890 [this_or_that adult romantic] Would {partner_name} choose a quiet night in or a fancy night out, {player_name}? (Quiet night in; Fancy night out)
+R0891 [this_or_that adult wholesome] What makes a home: the noise in the mornings or the quiet at night? (Morning noise; Night quiet)
+R0892 [this_or_that adult wholesome] Problems at home: talk them out at once or sleep first? (At once; Sleep first)
+R0893 [this_or_that adult funny] Sneaky snack at night: tiptoe like a spy or switch on every light? (Spy tiptoe; Lights blazing)
+R0894 [this_or_that adult nostalgic] Which memory wins between you two: the grand day or the silly night? (Grand day; Silly night)
+R0895 [this_or_that normal funny] A dolphin and a crow apply to run the post office. Who gets it? (Dolphin; Crow)
+R0896 [this_or_that adult romantic] Stronger spark, a rival you keep meeting or a friend who suddenly looks different? (Rival; Friend)
+R0897 [this_or_that teen icebreaker] Early to a meeting spot: hide nearby or stand there proudly? (Hide nearby; Stand proudly)
+R0898 [this_or_that adult romantic] Better ambush: a kiss at the sink or a hug in the hallway? (Sink kiss; Hallway hug)
+R0899 [this_or_that adult icebreaker] Greeting a near stranger-friend: awkward hug or enthusiastic elbow bump? (Awkward hug; Elbow bump)
+R0900 [this_or_that adult competitive] Tie-breaker vote: a staring contest or a compliment battle between couples? (Staring; Compliments)
+R0901 [this_or_that normal wholesome] Is the best hug the quick squeeze or the one that will not let go? (Quick squeeze; Long one)
+R0902 [this_or_that teen wholesome] Better compliment from a friend: "you're funny" or "you get me"? (You're funny; You get me)
+R0903 [this_or_that adult spicy] What works better on you, a whispered compliment or a slow smile? (Whisper; Smile)
+R0904 [this_or_that adult romantic] Which is better, a forehead kiss or your hand being grabbed without looking? (Forehead kiss; Hand grab)
+R0905 [this_or_that adult romantic] A kiss on the hand: charming or a bit much? (Charming; A bit much)
+R0906 [this_or_that adult funny] A kiss with garlic breath or a kiss with a very cold nose? (Garlic; Cold nose)
+R0907 [this_or_that adult romantic] Candlelit kiss planned for days or a clumsy one in pyjamas? (Candlelit; Pyjamas)
+R0908 [this_or_that adult funny] Thank-you wave from a driver: required by law or optional decoration? (Required by law; Optional)
+R0909 [this_or_that adult spicy] Which wins, a kiss that starts gently or one that interrupts a sentence? (Gentle start; Mid-sentence)
+R0910 [this_or_that adult romantic] Goodbye kiss in a rush or no kiss but a proper long hug? (Rushed kiss; Long hug)
+R0911 [this_or_that adult nostalgic] {player_name}, would {partner_name} replay the first hello or the first kiss? (First hello; First kiss)
+R0912 [this_or_that adult spicy] Each couple picks: kiss and make up, or talk first and kiss later? (Kiss first; Talk first)
+R0913 [this_or_that adult funny] Bigger lie: "I'm five minutes away" or "no, honestly, I love it"? (Five minutes away; I love it)
+R0914 [this_or_that teen chaotic] Is a friend who lies badly better than one who lies well? (Bad liar; Good liar)
+R0915 [this_or_that adult competitive] Who tells the better white lie at your table, {player_name} or {target_name}? (The first; The second)
+R0916 [this_or_that adult funny] In your home, is a lie-in sacred or a waste of daylight? (Sacred; Waste)
+R0917 [this_or_that adult funny] Pairs settle it: is "five more minutes" a promise or a lie? (Promise; Lie)
+R0918 [this_or_that normal competitive] Which is the sneakier move: fake yawn or fake surprise? (Fake yawn; Fake surprise)
+R0919 [this_or_that adult funny] {player_name}, is {partner_name} a fold-it-now or a chair-pile person? (Fold now; Chair pile)
+R0920 [this_or_that teen icebreaker] Compliments: do you accept them or argue with them? (Accept; Argue)
+R0921 [this_or_that normal funny] Worse at the table: talking with a full mouth or reaching across everyone? (Full mouth; Reaching across)
+R0922 [this_or_that adult spicy] What would you notice first across a room, the laugh or the hands? (Laugh; Hands)
+R0923 [this_or_that teen wholesome] Keep the group exactly as it is, or add one brilliant new person? (Keep it; Add someone)
+R0924 [this_or_that teen wholesome] Big cheer from a crowd, or a quiet nod from one person you admire? (Crowd cheer; Quiet nod)
+R0925 [this_or_that adult romantic] Is being missed or being admired more romantic? (Being missed; Being admired)
+R0926 [this_or_that teen icebreaker] Would you admit you forgot their name, or talk around it for weeks? (Admit it; Talk around it)
+R0927 [this_or_that adult romantic] Who fell first in your story, and will the other admit it? (Me; My partner)
+R0928 [this_or_that normal wholesome] A grown-up admitting they were wrong: brave or about time? (Brave; About time)
+R0929 [this_or_that adult competitive] Which victory tastes sweeter, proving someone wrong or them admitting it first? (Proving it; Their admission)
+R0930 [this_or_that adult funny] Which is the true sign of adulthood, owning a ladle or having a favourite sponge? (Ladle; Favourite sponge)
+R0931 [this_or_that adult competitive] Bigger advantage in couple games: ten years together or brand-new enthusiasm? (Ten years; Enthusiasm)
+R0932 [this_or_that teen funny] Better life advisor: a sleepy bear or a gossiping magpie? (Sleepy bear; Gossipy magpie)
+R0933 [this_or_that normal icebreaker] Nicknames: affectionate or a life sentence? (Affectionate; Life sentence)
+R0934 [this_or_that adult nostalgic] Which was stronger, the dread of Sunday evening or the thrill of Friday afternoon? (Sunday dread; Friday thrill)
+R0935 [this_or_that teen funny] Friend who laughs before the joke ends, or explains it afterwards? (Early laugher; Explainer)
+R0936 [this_or_that normal nostalgic] Is "when I was your age" helpful wisdom or a warning of a long story? (Wisdom; Long story)
+R0937 [this_or_that teen wholesome] Would you keep a promise made at age seven? (Keep it; Let it go)
+R0938 [this_or_that normal nostalgic] Is a memory better when you all agree on it or when everyone argues? (All agree; Big argument)
+R0939 [this_or_that teen chaotic] Surprise plan in ten minutes, or plans made three weeks ahead? (Ten-minute plan; Three weeks ahead)
+R0940 [this_or_that normal funny] {player_name}, would {target_name} befriend the alien or interview it? (Befriend; Interview)
+R0941 [this_or_that normal funny] Harder to explain to an alien: queuing or wrapping presents? (Queuing; Wrapping)
+R0942 [this_or_that adult competitive] Each couple votes: map reader or driver, who is allowed to be annoyed? (Map reader; Driver)
+R0943 [this_or_that teen funny] Choose your sidekick: a nervous alpaca or a cocky ferret? (Nervous alpaca; Cocky ferret)
+R0944 [this_or_that adult funny] An elevator with one button already lit: press it again or trust fate? (Press again; Trust fate)
+R0945 [this_or_that adult wholesome] Better friend trait: always has a snack or always has a plaster? (Snack; Plaster)
+R0946 [this_or_that teen funny] Friend who always says "I told you so" or "it'll be fine"? (Told you so; It'll be fine)
+R0947 [this_or_that adult icebreaker] Queue chatter: a welcome little friendship or an ambush? (Little friendship; Ambush)
+R0948 [this_or_that teen nostalgic] Imaginary friend or stuffed animal with a full backstory? (Imaginary friend; Toy with a backstory)
+R0949 [this_or_that adult funny] Elevator companions: the full-length mirror checker or the floor announcer? (Mirror checker; Floor announcer)
+R0950 [this_or_that normal chaotic] More annoying in a story: endless detours or a ruined ending? (Detours; Ruined ending)
+R0951 [this_or_that teen funny] Who is more annoying, the reminder friend or the forgetful friend? (Reminder; Forgetful)
+R0952 [this_or_that teen funny] Seat-stealer who apologises, or seat-stealer who stares you down? (Apologiser; Starer)
+R0953 [this_or_that adult competitive] {player_name}, would {target_name} apologise first or win first? (Apologise first; Win first)
+R0954 [this_or_that normal funny] Should whoever finds the missing thing get a prize or an apology for doubting them? (Prize; Apology)
+R0955 [this_or_that adult romantic] Cuter: arguing over what to watch or falling asleep before it starts? (Arguing; Falling asleep)
+R0956 [this_or_that normal wholesome] Would a family be better with one family storyteller or many arguing versions? (One teller; Many versions)
+R0957 [this_or_that teen chaotic] Argue about who sits where, or who holds the remote? (The seats; The remote)
+R0958 [this_or_that adult funny] Is a couple that never argues impressive or suspicious to the table? (Impressive; Suspicious)
+R0959 [this_or_that normal funny] Better excuse for being late: a helpful tortoise or an argument with a door? (Tortoise; Door)
+R0960 [this_or_that adult chaotic] Deadlier weapon in an argument: a long pause or "as you wish"? (Long pause; "As you wish")
+R0961 [this_or_that adult chaotic] Each couple: sort the argument now or snack first and forget it? (Sort now; Snack first)
+R0962 [this_or_that adult spicy] Hands in your back pocket or an arm round your waist: which says more? (Back pocket; Round the waist)
+R0963 [this_or_that teen competitive] Thumb war champion or arm-crossing sulk champion: which suits {player_name}? (Thumb war; Sulking)
+R0964 [this_or_that adult wholesome] Better object to inherit, the worn armchair or the chipped serving bowl? (Armchair; Serving bowl)
+R0965 [this_or_that teen icebreaker] Tidy desk, messy mind, or the other way around? (Tidy desk; Tidy mind)
+R0966 [this_or_that adult funny] When the bill arrives: exact splitting or one grand confident gesture? (Exact split; Grand gesture)
+R0967 [this_or_that adult funny] {player_name}, does {partner_name} plan the trip or merely arrive on it? (Plans; Arrives)
+R0968 [this_or_that adult chaotic] Creating something together: who is the artist and who is the critic? (I am artist; My partner is)
+R0969 [this_or_that normal icebreaker] Asking "why" forever: clever curiosity or a test of patience? (Curiosity; Patience test)
+R0970 [this_or_that teen icebreaker] Which is easier, asking for help or giving directions confidently wrong? (Asking; Confidently wrong)
+R0971 [this_or_that teen wholesome] Old friend who knows everything, or new friend who asks everything? (Old friend; New friend)
+R0972 [this_or_that adult funny] The last slice: ask everyone, or take it fast and feel nothing? (Ask everyone; Take it fast)
+R0973 [this_or_that normal chaotic] Stuck in a small submarine with someone who hums or someone who asks questions? (Hummer; Question asker)
+R0974 [this_or_that normal funny] Is asking for the last piece polite, or should you just offer it to others? (Ask for it; Offer it)
+R0975 [this_or_that adult spicy] A confident walk or a shy smile: which gets your attention first? (Confident walk; Shy smile)
+R0976 [this_or_that adult romantic] For your partner, is love mostly attention or mostly effort? (Attention; Effort)
+R0977 [this_or_that teen competitive] Puzzles under a timer, or charades with a hostile audience? (Timed puzzle; Tough charades)
+R0978 [this_or_that teen chaotic] Friend who says "five minutes away" from bed, or from the shower? (From bed; From the shower)
+R0979 [this_or_that adult spicy] Which gives more away, lingering at the door or finding excuses to sit closer? (Lingering; Sitting closer)
+R0980 [this_or_that adult funny] Holding the door from twenty steps away: kindness or hostage situation? (Kindness; Hostage situation)
+R0981 [this_or_that teen icebreaker] Handshake, wave or awkward nod: which is your natural greeting? (Wave; Awkward nod)
+R0982 [this_or_that teen icebreaker] Say the awkward thing out loud, or let everyone suffer quietly? (Say it; Stay quiet)
+R0983 [this_or_that adult romantic] Were your early days more butterflies or more nervous babbling? (Butterflies; Babbling)
+R0984 [this_or_that teen icebreaker] Front row and keen, or back corner and mysterious? (Front row; Back corner)
+R0985 [this_or_that teen funny] More embarrassing: waving back wrongly, or walking the wrong way and turning round? (Wrong wave; Sudden U-turn)
+R0986 [this_or_that adult romantic] Hand on the back or head on the shoulder: which melts you faster? (Hand; Head)
+R0987 [this_or_that adult wholesome] Would {partner_name} want comfort or solutions after a bad day, {player_name}? (Comfort; Solutions)
+R0988 [this_or_that normal chaotic] A genie listens badly: is that worse than a robot that listens too well? (Bad genie; Keen robot)
+R0989 [this_or_that normal chaotic] A louder problem: a whale in the bath or a frog in your bag? (Whale; Frog)
+R0990 [this_or_that teen icebreaker] Do you name your bags and bikes, or think that is odd? (I name them; That is odd)
+R0991 [this_or_that teen competitive] Quickest at tying laces or quickest at packing a bag? (Laces; Packing)
+R0992 [this_or_that adult competitive] Whose bragging is more bearable, the early riser or the home baker? (Early riser; Home baker)
+R0993 [this_or_that teen competitive] Longest staring champion or longest one-leg balancer: which earns more fame? (Staring; Balancing)
+R0994 [this_or_that adult chaotic] Ruling on socks with sandals: lifetime ban or cultural heritage? (Ban; Heritage)
+R0995 [this_or_that adult chaotic] Which household item deserves to be banned, the whistling kettle or the beeping microwave? (Whistling kettle; Beeping microwave)
+R0996 [this_or_that adult spicy] What gets you more, confidence or a bashful little smile from your partner? (Confidence; Bashful smile)
+R0997 [this_or_that teen competitive] Is beating your best friend sweeter than beating your sibling? (Best friend; Sibling)
+R0998 [this_or_that normal competitive] What beats a good bluffer: a good listener or a good guesser? (Listener; Guesser)
+R0999 [this_or_that adult competitive] Harder rival to beat: the calm planners or the noisy improvisers? (Planners; Improvisers)
+R1000 [this_or_that teen competitive] Who is harder to beat: someone who tries hard or someone who doesn't care? (The try-hard; The relaxed one)
+R1001 [this_or_that adult competitive] Would {player_name} beat {target_name} at keeping a straight face or keeping a secret? (Straight face; Secret)
+R1002 [this_or_that normal competitive] Harder to beat at hide and seek: someone tiny or someone very patient? (Tiny; Patient)
+R1003 [this_or_that adult competitive] Which rival is worse, the one who beats you or the one who does not notice you? (Beats you; Never notices)
+R1004 [this_or_that normal funny] Which talking object would be unbearable: a chatty mirror or a chatty bed? (Mirror; Bed)
+R1005 [this_or_that normal funny] More suspicious behaviour: sudden helpfulness or sudden silence? (Helpfulness; Silence)
+R1006 [this_or_that normal competitive] Hide and seek genius: squeezing somewhere odd or following behind the seeker? (Odd spot; Follow the seeker)
+R1007 [this_or_that teen wholesome] Best kind of quiet: with a book or beside a friend doing nothing? (A book; A friend)
+R1008 [this_or_that normal funny] Which is worse to sit beside: a leg jiggler or a pen clicker? (Leg jiggler; Pen clicker)
+R1009 [this_or_that teen icebreaker] Pick your power seat: beside the snacks or beside the door? (Snacks; Door)
+R1010 [this_or_that teen funny] Who is more dangerous, a bored sibling or a bored best friend? (Sibling; Best friend)
+R1011 [this_or_that adult romantic] Best way to be woken: gentle fingers in your hair or breakfast smells? (Fingers in hair; Breakfast smells)
+R1012 [this_or_that adult spicy] The better tease: stealing their hoodie or stealing the last bite while staring? (Stealing the hoodie; Stealing the bite)
+R1013 [this_or_that teen wholesome] {player_name}, is {target_name} better at cheering you up or calming you down? (Cheering up; Calming down)
+R1014 [this_or_that normal nostalgic] Was it better when everyone watched the same programme together, or now with choices? (Same programme; Choices)
+R1015 [this_or_that adult icebreaker] Which describes you two better, a comedy or a slow drama? (Comedy; Drama)
+R1016 [this_or_that adult spicy] Would a nervous confession or a confident one work better on you? (Nervous; Confident)
+R1017 [this_or_that normal nostalgic] Which memory sticks better: a proud moment or a silly disaster? (Proud moment; Silly disaster)
+R1018 [this_or_that normal wholesome] Better way to say sorry: with words or by doing something helpful? (Words; Helpful action)
+R1019 [this_or_that normal wholesome] Is it better to be told the truth about your drawing, or be praised? (Truth; Praise)
+R1020 [this_or_that adult competitive] Who tells it better, the person who was there or the one exaggerating it? (Witness; Exaggerator)
+R1021 [this_or_that adult wholesome] Better sign of friendship: they know your order or they know your silences? (Your order; Your silences)
+R1022 [this_or_that normal competitive] Guessing games: better to be quick and wrong or slow and right? (Quick and wrong; Slow and right)
+R1023 [this_or_that adult competitive] Every pair picks: who packs better, the list maker or the last-minute genius? (List maker; Genius)
+R1024 [this_or_that normal icebreaker] Is a new friend better won with a great joke or a great question? (Joke; Question)
+R1025 [this_or_that adult romantic] Better gift: the thing you mentioned once, or something you never imagined? (Mentioned once; Never imagined)
+R1026 [this_or_that normal competitive] Who keeps a secret better: the oldest here or the youngest here? (Oldest; Youngest)
+R1027 [this_or_that adult icebreaker] Are your stories better short and punchy or long and wandering? (Short; Long and wandering)
+R1028 [this_or_that adult competitive] Couple showdown: who packs better, who navigates better? Pick your partner's strength. (Packing; Navigating)
+R1029 [this_or_that adult chaotic] Is a tiny bit of bickering spicy or just tiring? (Spicy; Tiring)
+R1030 [this_or_that adult romantic] Big spoon or little spoon: which one is secretly in charge? (Big; Little)
+R1031 [this_or_that normal wholesome] What deserves more thanks: the big favour or the tiny daily one? (Big favour; Daily one)
+R1032 [this_or_that normal chaotic] Bigger shock at breakfast: a talking egg cup or a polite crocodile? (Egg cup; Crocodile)
+R1033 [this_or_that adult nostalgic] What was the bigger deal, staying up late or choosing your own clothes? (Late nights; Own clothes)
+R1034 [this_or_that teen funny] Bigger crime: taking the last biscuit, or leaving one tiny crumb in the packet? (Last biscuit; One crumb)
+R1035 [this_or_that adult funny] Which is the bigger crime, standing on the left or stopping dead at the top? (Standing on the left; Stopping at the top)
+R1036 [this_or_that normal funny] Bigger disaster in space: losing your spoon or losing your socks? (Spoon; Socks)
+R1037 [this_or_that adult spicy] Who is the bigger flirt in private, honestly: you or your partner? (Me; My partner)
+R1038 [this_or_that teen funny] Bigger mystery: where hair ties go, or where lids go? (Hair ties; Lids)
+R1039 [this_or_that adult romantic] Which is the stronger love language, doing the bins or remembering the story? (Doing the bins; Remembering the story)
+R1040 [this_or_that teen chaotic] Is it worse to start the chaos, or be blamed for it? (Start it; Get blamed)
+R1041 [this_or_that adult wholesome] Thanked with a speech or with a freshly boiled kettle: which counts more? (Speech; Kettle)
+R1042 [this_or_that adult nostalgic] Which sound takes you home faster, a squeaky gate or a boiling kettle? (Squeaky gate; Boiling kettle)
+R1043 [this_or_that adult romantic] A bold public declaration or a shy private one from your partner? (Public; Private)
+R1044 [this_or_that adult icebreaker] Holiday couple type: spreadsheets and bookings or wander and see? (Spreadsheet; Wander)
+R1045 [this_or_that teen icebreaker] Are you the one who says "I'm bored" or the one who fixes it? (Says it; Fixes it)
+R1046 [this_or_that normal nostalgic] Which teaches more: playing made-up games or being properly bored? (Made-up games; Being bored)
+R1047 [this_or_that adult competitive] Which grudge lasts longer at home, a borrowed charger or a borrowed jumper? (Charger; Jumper)
+R1048 [this_or_that teen funny] Ruder: borrowing a pen forever, or returning it chewed? (Keeping it; Chewing it)
+R1049 [this_or_that teen competitive] Would you brag about a narrow win or stay coolly silent? (Brag; Stay cool)
+R1050 [this_or_that adult romantic] Each duo picks your next date: something brand new or an old favourite? (New; Old favourite)
+R1051 [this_or_that adult funny] Couples, debate: is telling your partner "calm down" brave or foolish? (Brave; Foolish)
+R1052 [this_or_that adult spicy] Who makes the first move tonight, the brave one or the obvious one? (Brave one; Obvious one)
+R1053 [this_or_that adult icebreaker] Talk about the weather bravely or let the silence win? (Weather; Silence)
+R1054 [this_or_that teen funny] Who breaks a silence worse: the joke teller or the fact sharer? (Bad joke; Random fact)
+R1055 [this_or_that adult funny] Dreaming your partner was rude: forgive them at breakfast, or stay cross? (Forgive; Stay cross)
+R1056 [this_or_that normal icebreaker] A quiet new person: probably shy or probably planning something brilliant? (Shy; Planning)
+R1057 [this_or_that adult chaotic] Host's worst nightmare: guests who bring extra guests or guests who bring opinions? (Extra guests; Opinions)
+R1058 [this_or_that adult icebreaker] At a buffet, strategic planner or delighted chaos? (Planner; Delighted chaos)
+R1059 [this_or_that teen nostalgic] Tree houses you wanted or secret dens you actually built? (Dream tree house; Real den)
+R1060 [this_or_that adult spicy] Is your chemistry more slow burner or instant spark these days? (Slow burner; Spark)
+R1061 [this_or_that normal chaotic] More dangerous invention for siblings: a shrinking torch or a freeze-time button? (Shrinking torch; Time button)
+R1062 [this_or_that adult chaotic] Which is more unhinged, saving every jar or keeping every spare button? (Saving jars; Keeping buttons)
+R1063 [this_or_that adult chaotic] Messy wardrobe or a drawer of tangled cables: which reveals the darker soul? (Messy wardrobe; Cable drawer)
+R1064 [this_or_that adult chaotic] In a crisis, who leads, the calm one or the loud one? (Calm; Loud)
+R1065 [this_or_that adult spicy] Sexier skill: fixing things calmly or laughing at themselves? (Calm fixing; Laughing at themselves)
+R1066 [this_or_that adult icebreaker] Cancelled plans: secret joy or real sorrow? (Secret joy; Real sorrow)
+R1067 [this_or_that normal chaotic] Who causes more trouble if shrunk: the curious one or the hungry one? (Curious; Hungry)
+R1068 [this_or_that teen chaotic] Which friend causes more trouble: "watch this" or "trust me"? (Watch this; Trust me)
+R1069 [this_or_that teen wholesome] Would you celebrate a friend's win louder than your own? (Theirs louder; Mine louder)
+R1070 [this_or_that adult competitive] Fiercer household rival: the one who claims the good chair or the good mug? (Chair claimer; Mug claimer)
+R1071 [this_or_that adult funny] The worst sound in a quiet room, a clicking pen or a swinging chair squeak? (Clicking pen; Squeaky chair)
+R1072 [this_or_that adult romantic] Which counts as flirting: saving them a seat or stealing their chair? (Saving a seat; Stealing a chair)
+R1073 [this_or_that normal funny] Which is weirder: a fish with a job or a chair with opinions? (Working fish; Opinionated chair)
+R1074 [this_or_that teen nostalgic] Chalk drawings or making potions from leaves and water? (Chalk art; Leaf potions)
+R1075 [this_or_that adult competitive] Family champion of excuses: {player_name} or {sibling_name}? (First one; Sibling)
+R1076 [this_or_that adult competitive] Predict the champion at karaoke: {couple_1_player_1}'s side or {couple_2_player_1}'s? (Side one; Side two)
+R1077 [this_or_that normal funny] Should a story be stopped when it changes for the third time? (Stop it; Let it grow)
+R1078 [this_or_that normal chaotic] More chaos as a house helper: a monkey or a goat? (Monkey; Goat)
+R1079 [this_or_that adult spicy] Would {player_name} rather be chased a little or do the chasing tonight? (Be chased; Do the chasing)
+R1080 [this_or_that adult romantic] Do you two feel closer chatting or comfortably saying nothing? (Chatting; Quiet)
+R1081 [this_or_that adult competitive] Harder contest: never saying "um" for an hour or never checking a mirror? (No "um"; No mirror)
+R1082 [this_or_that adult wholesome] As a pair, are you more cosy hermits or cheerful hosts? (Hermits; Hosts)
+R1083 [this_or_that normal icebreaker] Morning people: cheerful heroes or a danger to everyone else? (Heroes; Danger)
+R1084 [this_or_that normal icebreaker] Are you more likely to trust someone who is very neat or very cheerful? (Neat; Cheerful)
+R1085 [this_or_that normal competitive] Which takes more skill: winning kindly or losing cheerfully? (Winning kindly; Losing cheerfully)
+R1086 [this_or_that normal funny] More convincing while completely wrong: a confident child or a confident grown-up? (Child; Grown-up)
+R1087 [this_or_that teen nostalgic] Which felt scarier as a kid, the dark hallway or the deep end? (Dark hallway; Deep end)
+R1088 [this_or_that teen competitive] Would you let a little kid win, or teach them what defeat feels like? (Let them win; Play properly)
+R1089 [this_or_that teen chaotic] Who would you pick for a last-minute project: the panicker or the chilled one? (Panicker; Chilled one)
+R1090 [this_or_that adult funny] Ruder: finishing someone's chips or finishing their story? (Chips; Story)
+R1091 [this_or_that adult icebreaker] Which gets your loyalty first, someone who shares chips or shares gossip? (Chips; Gossip)
+R1092 [this_or_that adult funny] Who starts more cuddles but claims the other one did? (I do; They do)
+R1093 [this_or_that teen icebreaker] Do you claim the same seat every time, or roam free? (Same seat; Roam)
+R1094 [this_or_that teen funny] Laugh like a seal or clap like one: which would {player_name} choose? (Laugh; Clap)
+R1095 [this_or_that normal chaotic] Which would take over the house first: ducklings or a single very clever parrot? (Ducklings; Clever parrot)
+R1096 [this_or_that teen icebreaker] Are you the group's clock, compass or comedian? (Clock or compass; Comedian)
+R1097 [this_or_that adult chaotic] Queue closing: sprint to the new till or stay loyal to the old one? (Sprint; Stay loyal)
+R1098 [this_or_that adult spicy] Harder to resist, someone who smells wonderful or someone who listens closely? (Smells wonderful; Listens closely)
+R1099 [this_or_that adult competitive] Which pair would win an escape room: the leaders or the clue finders? (Leaders; Clue finders)
+R1100 [this_or_that normal competitive] Who cracks a secret code faster: a pair of siblings or a pair of old friends? (Siblings; Old friends)

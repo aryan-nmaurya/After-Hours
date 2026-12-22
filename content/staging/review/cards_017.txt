@@ -1,0 +1,1100 @@
+R0001 [finish_the_sentence adult chaotic] If I were queen or king of the car park, everyone would ___
+R0002 [finish_the_sentence teen nostalgic] The adult who made my childhood more magical is ___ because ___
+R0003 [finish_the_sentence adult nostalgic] The longest afternoon of my childhood was spent ___
+R0004 [finish_the_sentence teen nostalgic] The toy that definitely had a life of its own was ___
+R0005 [finish_the_sentence adult nostalgic] The toy I'd still protect with my whole life is ___
+R0006 [finish_the_sentence adult funny] The one chore division that keeps our peace is ___
+R0007 [finish_the_sentence normal deep] I did not understand my parents until I ___
+R0008 [finish_the_sentence adult nostalgic] The game we invented on long boring days was ___
+R0009 [finish_the_sentence teen chaotic] The rule I'd add to every board game is ___
+R0010 [finish_the_sentence teen nostalgic] The game we played that had far too many rules was ___
+R0011 [finish_the_sentence adult funny] My plant's opinion of me, if it had one, is ___
+R0012 [finish_the_sentence adult funny] The only queue I would happily wait hours in is for ___
+R0013 [finish_the_sentence adult savage] If {player_name} ran the lift, the first thing banned would be ___
+R0014 [finish_the_sentence adult funny] The person who decided lifts should have mirrors clearly ___
+R0015 [finish_the_sentence adult chaotic] My plan if the lift stopped with these people is to ___
+R0016 [finish_the_sentence normal chaotic] The talking fridge finally lost patience and announced that ___
+R0017 [finish_the_sentence adult romantic] The most attractive thing someone can do in a kitchen is ___
+R0018 [finish_the_sentence adult chaotic] Take turns, couples: our kitchen becomes dangerous when ___
+R0019 [finish_the_sentence adult nostalgic] The sound of my childhood kitchen was mostly ___
+R0020 [finish_the_sentence adult funny] If we opened a shop together, it would sell mainly ___
+R0021 [finish_the_sentence teen funny] If a ghost moved into my room, it would complain about ___
+R0022 [finish_the_sentence adult funny] My funeral playlist would open with a song that says ___
+R0023 [finish_the_sentence adult chaotic] My secret rival is the neighbour who always ___
+R0024 [finish_the_sentence adult wholesome] The nicest thing a neighbour could do for me would be ___
+R0025 [finish_the_sentence adult wholesome] The thing I most love about how my partner sleeps is ___
+R0026 [finish_the_sentence adult funny] I love you more than sleep, but slightly less than ___
+R0027 [finish_the_sentence adult chaotic] Once I start reorganising something at midnight, I ___
+R0028 [finish_the_sentence normal funny] Somewhere on the Moon there should be a statue of me ___
+R0029 [finish_the_sentence teen chaotic] A secret club I'd start at lunchtime would meet to ___
+R0030 [finish_the_sentence normal funny] A goose would be an excellent boss if only it ___
+R0031 [finish_the_sentence adult funny] If my stomach could talk in meetings, it would announce ___
+R0032 [finish_the_sentence adult romantic] The kind of kiss I'd happily be late for is ___
+R0033 [finish_the_sentence adult romantic] The hug I need most from you is the one after ___
+R0034 [finish_the_sentence adult wholesome] Each couple finishes: the tradition we accidentally invented is ___
+R0035 [finish_the_sentence adult wholesome] Whoever invented warm towels deserves ___
+R0036 [finish_the_sentence teen awkward] The polite lie I tell most often is ___
+R0037 [finish_the_sentence adult savage] The person here most likely to fake a sneeze is ___
+R0038 [finish_the_sentence normal awkward] The most polite thing I have ever done by accident is ___
+R0039 [finish_the_sentence adult romantic] If {player_name} looked at me slowly across a crowded room, I'd ___
+R0040 [finish_the_sentence adult awkward] I'd rather move house than admit I ___
+R0041 [finish_the_sentence adult awkward] I have never admitted that your habit of ___ is slowly defeating me.
+R0042 [finish_the_sentence adult nostalgic] The adult I wanted to impress most was always ___
+R0043 [finish_the_sentence teen awkward] When an adult asks "what's so funny?", I usually ___
+R0044 [finish_the_sentence teen chaotic] If I were invisible to adults for a day, my first rule would be ___
+R0045 [finish_the_sentence adult chaotic] The unfair advantage our couple has over everyone here is ___
+R0046 [finish_the_sentence teen wholesome] The best kind of afternoon with my family includes ___
+R0047 [finish_the_sentence adult romantic] Each couple agrees aloud: we are at our cutest when ___
+R0048 [finish_the_sentence adult funny] Couples, finish together: the thing we will never agree on is ___
+R0049 [finish_the_sentence adult chaotic] Nobody in my house is allowed to touch my ___ because ___
+R0050 [finish_the_sentence teen funny] I'll lend you almost anything, except my ___
+R0051 [finish_the_sentence adult nostalgic] Before bedtime as a child, I always insisted on ___
+R0052 [finish_the_sentence teen savage] The thing {sibling_name} always "borrows" forever is my ___
+R0053 [finish_the_sentence adult deep] We work because one of us always ___ when the other cannot.
+R0054 [finish_the_sentence normal savage] {player_name}'s stories always get dramatic right when ___
+R0055 [finish_the_sentence adult awkward] I always end up saying "you too" when someone says ___
+R0056 [finish_the_sentence adult savage] {player_name}'s most famous last words before being late are always ___
+R0057 [finish_the_sentence adult romantic] Our funniest holiday moment will always be ___
+R0058 [finish_the_sentence teen nostalgic] When the power went out at home, we always ___
+R0059 [finish_the_sentence adult funny] The animal we become together on a lazy Sunday is ___
+R0060 [finish_the_sentence teen funny] If animals voted on me, the hedgehogs would say ___
+R0061 [finish_the_sentence adult romantic] Our relationship, described as a household appliance, is a ___
+R0062 [finish_the_sentence teen funny] The thing crows in my area have definitely noticed about me is ___
+R0063 [finish_the_sentence teen deep] I hope my friends and I are still arguing about ___ when we're old
+R0064 [finish_the_sentence adult funny] Our friends know we have argued when ___
+R0065 [finish_the_sentence adult chaotic] The strangest thing I've done to win a household argument is ___
+R0066 [finish_the_sentence adult deep] Around you I no longer have to pretend that ___
+R0067 [finish_the_sentence teen awkward] If I arrive late, the face I put on says ___
+R0068 [finish_the_sentence adult awkward] When a child asks me a hard question in public, I ___
+R0069 [finish_the_sentence adult wholesome] I never have to ask you to ___ and that means everything.
+R0070 [finish_the_sentence adult romantic] Something I'd love someone to ask me to do again is ___
+R0071 [finish_the_sentence adult wholesome] Something I'd save for someone without them asking is ___
+R0072 [finish_the_sentence adult romantic] The most attractive boring thing you do is ___
+R0073 [finish_the_sentence teen savage] {player_name}'s autobiography would open with the words ___
+R0074 [finish_the_sentence teen nostalgic] I still can't throw away my old ___
+R0075 [finish_the_sentence teen awkward] The most awkward thing about being picked last is ___
+R0076 [finish_the_sentence adult nostalgic] Something we did when we were new that we should bring back is ___
+R0077 [finish_the_sentence adult romantic] I knew you liked me back when you ___
+R0078 [finish_the_sentence adult nostalgic] Every time I smell that particular soap, I'm back ___
+R0079 [finish_the_sentence teen savage] The only person who saves seats badly here is ___ because ___
+R0080 [finish_the_sentence adult funny] We will beat the other couple because my partner can ___
+R0081 [finish_the_sentence adult funny] If the other pair beats us, I will blame my partner's ___
+R0082 [finish_the_sentence adult savage] My partner becomes a completely different person in company when ___
+R0083 [finish_the_sentence teen savage] The most dramatic sigh in this room belongs to ___
+R0084 [finish_the_sentence normal wholesome] The best thing {player_name} brings to a room is ___
+R0085 [finish_the_sentence adult wholesome] The best part of an evening with people I love is ___
+R0086 [finish_the_sentence teen wholesome] The best thing my sibling ever lent me was ___
+R0087 [finish_the_sentence teen wholesome] The person I'd save the best snack for is ___ because ___
+R0088 [finish_the_sentence adult wholesome] You make the dull parts of life better by ___
+R0089 [finish_the_sentence teen nostalgic] Nothing felt bigger than ___ when I was six
+R0090 [finish_the_sentence adult savage] If {sibling_name} wrote my biography, chapter one would be ___
+R0091 [finish_the_sentence teen funny] The bird outside my window clearly thinks I should ___
+R0092 [finish_the_sentence adult chaotic] My official rules for sharing a blanket are ___
+R0093 [finish_the_sentence adult awkward] The fastest way to see me blush is to ___
+R0094 [finish_the_sentence adult romantic] The boldest thing I have done for love is ___
+R0095 [finish_the_sentence teen savage] The friend most likely to forget they borrowed something is ___
+R0096 [finish_the_sentence adult romantic] If I could bottle one moment with you, it would be ___
+R0097 [finish_the_sentence adult nostalgic] The first home thing we bought together was a sign that ___
+R0098 [finish_the_sentence adult funny] I'm irrationally loyal to a particular brand of ___
+R0099 [finish_the_sentence adult deep] I wish we were braver about ___
+R0100 [finish_the_sentence adult deep] The thing I'd like to be braver about this year is ___
+R0101 [finish_the_sentence normal chaotic] The first thing I would break on a spaceship is definitely ___
+R0102 [finish_the_sentence teen savage] The unwritten rule {target_name} breaks the most is ___
+R0103 [finish_the_sentence adult deep] The version of me you bring out is ___
+R0104 [finish_the_sentence normal nostalgic] The grown-up rule I secretly broke as a child was ___
+R0105 [finish_the_sentence teen awkward] The most confusing unwritten rule I've ever broken was ___
+R0106 [finish_the_sentence teen awkward] My face when someone returns my thing broken says ___
+R0107 [finish_the_sentence adult wholesome] My partner is the calm one until ___
+R0108 [finish_the_sentence adult romantic] The thing that would make me cancel any plan is someone saying ___
+R0109 [finish_the_sentence adult deep] The thing I pretend not to care about but truly do is ___
+R0110 [finish_the_sentence adult wholesome] You take care of me in a sneaky way when you ___
+R0111 [finish_the_sentence teen chaotic] The emergency item every friendship group should carry is ___
+R0112 [finish_the_sentence normal awkward] Whenever someone catches me talking to myself, I ___
+R0113 [finish_the_sentence adult chaotic] If this group made a sitcom, our couple's catchphrase would be ___
+R0114 [finish_the_sentence adult funny] Our victory celebration as a couple definitely involves ___
+R0115 [finish_the_sentence adult savage] The one thing my friends would engrave on my chair is ___
+R0116 [finish_the_sentence adult deep] The goodbye that changed how I say all the others was ___
+R0117 [finish_the_sentence teen deep] One thing I hope never changes about home is ___
+R0118 [finish_the_sentence teen wholesome] One thing this group does that I'd never want to change is ___
+R0119 [finish_the_sentence adult funny] I fell for your charm and stayed for your ___
+R0120 [finish_the_sentence normal nostalgic] The hiding place I was proudest of as a child was ___
+R0121 [finish_the_sentence teen funny] The weirdest rule my imagination made up as a child was ___
+R0122 [finish_the_sentence teen chaotic] A magic rule I'd use for choosing seats is ___
+R0123 [finish_the_sentence teen funny] My secret strategy for being chosen first is ___
+R0124 [finish_the_sentence teen funny] You'd know I'd been replaced by a clone if I suddenly ___
+R0125 [finish_the_sentence teen funny] My secret code for "I want to go home" would be ___
+R0126 [finish_the_sentence adult funny] At gatherings, my partner and I secretly communicate by ___
+R0127 [finish_the_sentence teen chaotic] The most ridiculous thing I've ever turned into a competition is ___
+R0128 [finish_the_sentence adult funny] All couples complete: we know it is time to leave when ___
+R0129 [finish_the_sentence adult deep] I trust you completely with everything, including my ___
+R0130 [finish_the_sentence normal nostalgic] When I was small, I was completely sure that the sea ___
+R0131 [finish_the_sentence adult funny] My signature exit from a long conversation is ___
+R0132 [finish_the_sentence adult funny] The title of our couple cookbook would be ___
+R0133 [finish_the_sentence normal chaotic] A robot that copied me exactly would spend all day ___
+R0134 [finish_the_sentence adult romantic] Couples, finish for each other: the moment you got me was ___
+R0135 [finish_the_sentence teen funny] A cow looking at me probably thinks ___
+R0136 [finish_the_sentence adult romantic] The moment I'd replay from any date is the one when ___
+R0137 [finish_the_sentence adult romantic] The place on your face I could look at all day is ___
+R0138 [finish_the_sentence adult romantic] I knew I wanted forever the day you ___
+R0139 [finish_the_sentence adult deep] I still haven't forgiven myself for the day I ___
+R0140 [finish_the_sentence teen wholesome] I knew we were real friends the day ___
+R0141 [finish_the_sentence adult funny] My love for you survived even the day you ___
+R0142 [finish_the_sentence normal wholesome] If I could give everyone here one ordinary-day treat, it would be ___
+R0143 [finish_the_sentence adult wholesome] On a terrible day, the first thing I want from you is ___
+R0144 [finish_the_sentence adult awkward] My default move when two people want the same door is ___
+R0145 [finish_the_sentence teen savage] The seat I will defend with all my strength is ___ because ___
+R0146 [finish_the_sentence teen funny] My future house will definitely have a room just for ___
+R0147 [finish_the_sentence adult funny] My relationship with my favourite pillow can only be described as ___
+R0148 [finish_the_sentence adult deep] The kindness I didn't deserve but still got was ___
+R0149 [finish_the_sentence adult savage] The habit of mine that deserves a written warning is ___
+R0150 [finish_the_sentence teen funny] The job my younger self was weirdly desperate to do was ___
+R0151 [finish_the_sentence adult awkward] The quietest room I've ever disgraced myself in was ___
+R0152 [finish_the_sentence adult deep] The thing I never want us to stop doing is ___
+R0153 [finish_the_sentence teen awkward] When everyone else gets a joke and I don't, I ___
+R0154 [finish_the_sentence adult funny] The most dramatic thing about my morning routine is ___
+R0155 [finish_the_sentence adult chaotic] If my sock drawer could testify, it would say ___
+R0156 [finish_the_sentence adult awkward] The real reason I offered to help you early on was ___
+R0157 [finish_the_sentence adult romantic] My heart does something embarrassing whenever you ___
+R0158 [finish_the_sentence adult chaotic] My emergency response to unexpected guests is to ___
+R0159 [finish_the_sentence teen savage] If {target_name} planned our trip, we'd end up ___
+R0160 [finish_the_sentence adult wholesome] An ordinary object that I'd miss enormously is ___
+R0161 [finish_the_sentence adult romantic] I'd fall for anyone who could turn an ordinary errand into ___
+R0162 [finish_the_sentence normal wholesome] The sound that tells me everything is fine is ___
+R0163 [finish_the_sentence adult deep] Being truly listened to feels exactly like ___
+R0164 [finish_the_sentence adult savage] I'd trust my friends with anything except ___
+R0165 [finish_the_sentence teen savage] If there were medals for excuses, {player_name} would win one for ___
+R0166 [finish_the_sentence adult romantic] If we had one extra hour today, I would spend it ___
+R0167 [finish_the_sentence adult awkward] My face does a terrible job of hiding it whenever ___
+R0168 [finish_the_sentence normal deep] One thing I hope our family never forgets is ___
+R0169 [finish_the_sentence normal wholesome] I know someone in this family loves me when they ___
+R0170 [finish_the_sentence normal savage] If this family had a warning label, it would read ___
+R0171 [finish_the_sentence adult savage] The most overrated thing my family treats like treasure is ___
+R0172 [finish_the_sentence adult awkward] My family thinks our relationship runs on ___
+R0173 [finish_the_sentence adult nostalgic] The family saying that still makes no sense to me is ___
+R0174 [finish_the_sentence teen chaotic] Our group would be famous worldwide if we ___
+R0175 [finish_the_sentence adult awkward] The fastest way to ruin our teamwork is to ___
+R0176 [finish_the_sentence adult funny] The other couple should fear us whenever we ___
+R0177 [finish_the_sentence adult wholesome] Our home feels like ours mainly because of ___
+R0178 [finish_the_sentence teen deep] A small thing that made me feel really included was ___
+R0179 [finish_the_sentence adult nostalgic] My first feeling of real independence was when I ___
+R0180 [finish_the_sentence teen wholesome] I feel most like myself when I'm ___
+R0181 [finish_the_sentence adult deep] I feel most like myself when I'm quietly ___
+R0182 [finish_the_sentence teen deep] The thing that would make next year feel like a win is ___
+R0183 [finish_the_sentence teen chaotic] Our secret handshake is missing a final move where we ___
+R0184 [finish_the_sentence adult deep] What I actually need when I say "I'm fine" is ___
+R0185 [finish_the_sentence adult romantic] If your hugs had a flavour, they would taste like ___
+R0186 [finish_the_sentence adult romantic] The most flirtatious thing I've done without words is ___
+R0187 [finish_the_sentence adult deep] What I hope our future selves say about these years is ___
+R0188 [finish_the_sentence adult romantic] What made me keep the first thing they ever gave me was ___
+R0189 [finish_the_sentence normal chaotic] If I woke up as a giant tomorrow, I would immediately ___
+R0190 [finish_the_sentence normal awkward] The worst time to get the giggles was when ___
+R0191 [finish_the_sentence adult wholesome] A good friend is the person who will happily ___
+R0192 [finish_the_sentence adult deep] What I wish I'd said at that last goodbye was ___
+R0193 [finish_the_sentence adult wholesome] The way you say goodnight makes me ___
+R0194 [finish_the_sentence adult awkward] The greeting I've never mastered is the ___
+R0195 [finish_the_sentence teen deep] Growing up sounds less scary if ___
+R0196 [finish_the_sentence teen deep] The kind of grown-up I never want to turn into is ___
+R0197 [finish_the_sentence adult funny] The last thing I want to hear from a hairdresser is ___
+R0198 [finish_the_sentence adult deep] The thing I need to hear from you more often is ___
+R0199 [finish_the_sentence adult funny] My kettle has heard more of my secrets than ___
+R0200 [finish_the_sentence adult wholesome] If kindness had a smell, in our home it would be ___
+R0201 [finish_the_sentence adult wholesome] Home, to me, starts the moment someone ___
+R0202 [finish_the_sentence teen funny] The most mysterious object in my home is ___
+R0203 [finish_the_sentence adult chaotic] When nobody is home, I turn into the sort of person who ___
+R0204 [finish_the_sentence adult deep] The version of me that nobody at work or home sees is ___
+R0205 [finish_the_sentence adult funny] The most romantic thing you could do this week, honestly, is ___
+R0206 [finish_the_sentence adult awkward] I still think about the time I hugged someone who ___
+R0207 [finish_the_sentence adult awkward] The longest I've laughed at something inappropriate was during ___
+R0208 [finish_the_sentence adult awkward] I will never understand why my partner insists on ___
+R0209 [finish_the_sentence normal funny] The invention this table needs most urgently is a ___
+R0210 [finish_the_sentence adult savage] My most smug moment ever involved proving that ___
+R0211 [finish_the_sentence adult savage] My most petty victory over a queue jumper was ___
+R0212 [finish_the_sentence adult funny] The exact moment I knew I was stuck with you was ___
+R0213 [finish_the_sentence adult romantic] I knew I was in trouble when they smiled and ___
+R0214 [finish_the_sentence teen savage] You know {player_name} is about to be late when ___
+R0215 [finish_the_sentence adult deep] Before you, I did not know that love could ___
+R0216 [finish_the_sentence adult funny] Pairs, one sentence each: the warning label on our relationship says ___
+R0217 [finish_the_sentence adult romantic] When you laugh that particular laugh, I want to ___
+R0218 [finish_the_sentence adult funny] Every couple in this room should learn from us how to ___
+R0219 [finish_the_sentence adult deep] I learned what patience really means from watching ___
+R0220 [finish_the_sentence adult savage] The least trustworthy thing about {target_name} is how they ___
+R0221 [finish_the_sentence adult romantic] If {partner_name} ever left me one note, I'd want it to say ___
+R0222 [finish_the_sentence teen savage] I would trust {target_name} with my life, but never with my ___
+R0223 [finish_the_sentence adult romantic] I melt a little whenever someone remembers that I ___
+R0224 [finish_the_sentence normal deep] A small moment I wish I could live again is ___
+R0225 [finish_the_sentence adult romantic] You look most like yourself when you are ___
+R0226 [finish_the_sentence teen funny] My signature move when I'm losing is ___
+R0227 [finish_the_sentence adult savage] Loving you is wonderful, but your ___ should be studied.
+R0228 [finish_the_sentence adult funny] The most suspicious thing about people who love mornings is ___
+R0229 [finish_the_sentence adult wholesome] A new weekly ritual I would love us to try is ___
+R0230 [finish_the_sentence adult romantic] The quietest way I say I love you is ___
+R0231 [finish_the_sentence teen funny] The strangest thing I still do "for luck" is ___
+R0232 [finish_the_sentence adult funny] I would marry you all over again, but not your ___
+R0233 [finish_the_sentence teen chaotic] The worst possible mascot for our group would be ___
+R0234 [finish_the_sentence adult romantic] The next memory I want us to make is ___
+R0235 [finish_the_sentence adult deep] Something I've outgrown but still miss is ___
+R0236 [finish_the_sentence teen awkward] The worst moment to realise you're in the wrong seat is ___
+R0237 [finish_the_sentence adult savage] If I could mute one thing you do, it would be ___
+R0238 [finish_the_sentence adult deep] I still get nervous about telling you ___
+R0239 [finish_the_sentence teen wholesome] A nice thing I'd like to do for a friend without telling them is ___
+R0240 [finish_the_sentence teen awkward] The last time I waved at nobody, I quickly ___
+R0241 [finish_the_sentence adult awkward] I pretended not to notice when you ___
+R0242 [finish_the_sentence adult wholesome] A perfect Sunday smells like ___ and sounds like ___
+R0243 [finish_the_sentence teen nostalgic] I still play ___ and I'm not sorry, because ___
+R0244 [finish_the_sentence normal funny] My secret signal for "please save me" should really be ___
+R0245 [finish_the_sentence adult nostalgic] The first gift I got from you still makes me ___
+R0246 [finish_the_sentence adult nostalgic] The first time I saw your room, I thought ___
+R0247 [finish_the_sentence teen deep] A time I wished I'd spoken up for someone was ___
+R0248 [finish_the_sentence teen savage] The friend most likely to vanish when there's tidying to do is ___ because ___
+R0249 [finish_the_sentence adult funny] The object I'd take to a custody battle is ___
+R0250 [finish_the_sentence normal savage] The real reason {target_name} wins so often is ___
+R0251 [finish_the_sentence teen awkward] When someone says "guess who this is" from behind me, I ___
+R0252 [finish_the_sentence teen chaotic] The next family tradition I'd like to invent is ___
+R0253 [finish_the_sentence adult awkward] I act annoyed, but I actually love it when you ___
+R0254 [finish_the_sentence teen deep] Something I act relaxed about but secretly care a lot about is ___
+R0255 [finish_the_sentence normal nostalgic] Grandma's voice still comes into my head whenever I ___
+R0256 [finish_the_sentence teen deep] The advice I'd whisper to myself at seven is ___
+R0257 [finish_the_sentence adult nostalgic] The rainy day treasure I remember best was ___
+R0258 [finish_the_sentence normal funny] If my chair could talk, it would tell everyone that I ___
+R0259 [finish_the_sentence normal wholesome] When I am old, I will tell every child about the day ___
+R0260 [finish_the_sentence adult funny] Every pair completes it: our friends would describe us two as ___
+R0261 [finish_the_sentence normal funny] You can tell I am hiding something because I start ___
+R0262 [finish_the_sentence adult awkward] The worst moment to remember a joke is ___
+R0263 [finish_the_sentence adult savage] The kindest way to tell {player_name} they're wrong is ___
+R0264 [finish_the_sentence teen awkward] The longest I've ever pretended to remember someone was ___
+R0265 [finish_the_sentence teen nostalgic] The first friend I remember making won me over by ___
+R0266 [finish_the_sentence normal funny] By the tenth time I tell this story, there will be ___
+R0267 [finish_the_sentence adult awkward] When someone says "guess who I am" at a party, I ___
+R0268 [finish_the_sentence teen funny] If my pet wrote a review of me, the title would be ___
+R0269 [finish_the_sentence adult nostalgic] I'd give a lot to hear ___ call my name once more.
+R0270 [finish_the_sentence adult wholesome] The couple here I would call at midnight for help, because ___
+R0271 [finish_the_sentence adult romantic] Our love story would be called ___
+R0272 [finish_the_sentence adult romantic] I still smile about the first time you called me ___
+R0273 [finish_the_sentence adult chaotic] If I could rename one annoying household sound, I'd call it ___
+R0274 [finish_the_sentence teen funny] If I could rename one day of the week, it'd be called ___
+R0275 [finish_the_sentence teen funny] The school club nobody asked for but I'd totally run is ___
+R0276 [finish_the_sentence teen nostalgic] The sound that takes me straight back to primary school is ___
+R0277 [finish_the_sentence teen chaotic] If I ran a school club, the first thing we'd ban is ___
+R0278 [finish_the_sentence teen funny] The worst name for a school chess club would be ___
+R0279 [finish_the_sentence adult nostalgic] The school corridor memory I can't delete involves ___
+R0280 [finish_the_sentence teen chaotic] If school had a boss level, it would be ___
+R0281 [finish_the_sentence teen wholesome] Lending {target_name} my favourite thing shows that ___
+R0282 [finish_the_sentence adult wholesome] I show people I love them mostly by ___
+R0283 [finish_the_sentence adult romantic] I secretly show you off whenever people mention ___
+R0284 [finish_the_sentence teen wholesome] A friend shows they saved me a seat when they ___
+R0285 [finish_the_sentence adult romantic] Our rhythms match best on days when we ___
+R0286 [finish_the_sentence adult chaotic] If our couple team had a war cry, it would be ___
+R0287 [finish_the_sentence teen wholesome] A great team-mate makes me feel ___
+R0288 [finish_the_sentence adult chaotic] The law I'd pass for people who block the aisle is ___
+R0289 [finish_the_sentence adult nostalgic] Whenever it rains like that day, I remember ___
+R0290 [five_second_rule adult chaotic] Couple against the clock: name 3 names for your future imaginary boat or cottage.
+R0291 [five_second_rule normal competitive] Name 3 things that float, apart from boats.
+R0292 [five_second_rule adult chaotic] Name 3 ways to win back a parking space using manners alone.
+R0293 [five_second_rule normal competitive] Name 3 inventions that have wheels but are not cars.
+R0294 [five_second_rule teen awkward] Name 3 lines that rescue a silent car ride.
+R0295 [five_second_rule adult savage] Name 3 reasons {target_name} would be voted off a long car ride.
+R0296 [five_second_rule adult funny] Name 3 titles for a documentary about your parking.
+R0297 [five_second_rule adult competitive] {couple_2_player_1}, name 3 of {couple_2_player_2}'s childhood stories; fail, rivals score.
+R0298 [five_second_rule adult funny] Name 3 rules your childhood home had that made no sense.
+R0299 [five_second_rule normal savage] Name 3 chores {sibling_name} mysteriously cannot do.
+R0300 [five_second_rule adult reckless] Name 3 white lies that keep family dinners peaceful.
+R0301 [five_second_rule adult savage] Name 3 opinions that should get someone banned from choosing dinner.
+R0302 [five_second_rule adult chaotic] Couples, name 3 dinners that became emergencies.
+R0303 [five_second_rule normal funny] Name 3 things a ghost cannot do at dinner.
+R0304 [five_second_rule adult reckless] Name 3 ways to flirt while pretending to read a menu.
+R0305 [five_second_rule adult funny] Name 3 noises that belong to a grandparent.
+R0306 [five_second_rule normal funny] Name 3 sounds your grandparents make getting out of a chair.
+R0307 [five_second_rule teen competitive] Name 3 games where your grandparents could destroy you.
+R0308 [five_second_rule normal competitive] Name 3 gadgets that did not exist when your parents were small.
+R0309 [five_second_rule teen funny] Name 3 things your parents did before you existed, guessing wildly.
+R0310 [five_second_rule normal competitive] Name 3 games your grandparents might have played.
+R0311 [five_second_rule adult awkward] Name 3 things you'd never want your partner's parents to hear you say.
+R0312 [five_second_rule adult savage] Name 3 things that prove you're turning into your parent.
+R0313 [five_second_rule adult chaotic] Name 3 ways to start a rumour about a garden gnome.
+R0314 [five_second_rule adult funny] Name 3 things a waiting room fish probably thinks about you.
+R0315 [five_second_rule normal funny] Name 3 inventions every lazy person is waiting for.
+R0316 [five_second_rule adult funny] Name 3 things people do while waiting for a kettle.
+R0317 [five_second_rule teen icebreaker] Name 3 things from your childhood bedroom you still remember clearly.
+R0318 [five_second_rule teen chaotic] On the spot, name 3 unusual weather warnings for your bedroom.
+R0319 [five_second_rule adult savage] Name 3 signs that someone is a terrible lift companion.
+R0320 [five_second_rule adult reckless] {player_name}, name 3 things you'd confess only to a stuck lift.
+R0321 [five_second_rule adult funny] Name 3 reasons to take the stairs that have nothing to do with health.
+R0322 [five_second_rule adult chaotic] Name 3 things you could do to make a lift ride unforgettable.
+R0323 [five_second_rule adult savage] Name 3 things {player_name} would say if the lift stopped.
+R0324 [five_second_rule adult competitive] Name 3 rules of sofa ownership that nobody ever wrote down.
+R0325 [five_second_rule teen funny] Name 3 noises a haunted fridge might make.
+R0326 [five_second_rule adult competitive] Every couple, name 3 bargains one of you was far too proud of.
+R0327 [five_second_rule adult icebreaker] Name 3 objects that have moved home with you more than once.
+R0328 [five_second_rule adult icebreaker] Name 3 things you'd put in a museum of your week.
+R0329 [five_second_rule adult awkward] Name 3 things worse than singing alone when the music suddenly stops.
+R0330 [five_second_rule adult reckless] Name 3 bold ways to ask someone to dance with no music.
+R0331 [five_second_rule adult reckless] Name 3 bets you'd happily lose to see someone here dance.
+R0332 [five_second_rule teen icebreaker] Name 3 childhood songs you could still sing word for word.
+R0333 [five_second_rule adult competitive] Take turns, couples: name 3 songs you could duet right now.
+R0334 [five_second_rule teen reckless] Name 3 dance moves and do them as you say them.
+R0335 [five_second_rule adult funny] {player_name}, name 3 songs that must never play at your funeral.
+R0336 [five_second_rule teen awkward] Name 3 ways to recover after singing the wrong line loudly.
+R0337 [five_second_rule adult competitive] Which pair can name 3 songs from your shared year the quickest?
+R0338 [five_second_rule adult chaotic] Name 3 new holidays the neighbours would absolutely hate.
+R0339 [five_second_rule adult funny] Name 3 reasons your neighbour might think you're in a secret band.
+R0340 [five_second_rule normal chaotic] Name 3 strange deliveries an octopus might make.
+R0341 [five_second_rule adult funny] Couples, name 3 things your partner says in their sleep or half asleep.
+R0342 [five_second_rule adult reckless] Name 3 things you'd rather eat cold at midnight than warm at noon.
+R0343 [five_second_rule normal competitive] Name 3 words that rhyme with moon before anyone else.
+R0344 [five_second_rule adult funny] Name 3 sounds a happy home makes after nine at night.
+R0345 [five_second_rule teen icebreaker] Name 3 noises in your home that sound spooky at night.
+R0346 [five_second_rule normal chaotic] Name 3 uses for a spoon on the Moon.
+R0347 [five_second_rule normal chaotic] Name 3 noises a robot should never make at night.
+R0348 [five_second_rule normal icebreaker] Name 3 people, real or fictional, you would love to meet.
+R0349 [five_second_rule teen chaotic] Name 3 ways to start a meeting of professional procrastinators.
+R0350 [five_second_rule adult chaotic] Name 3 house rules your couple invented and already broke.
+R0351 [five_second_rule teen icebreaker] Name 3 collections you started and quietly abandoned.
+R0352 [five_second_rule teen icebreaker] Name 3 things you want to be able to say in ten years.
+R0353 [five_second_rule teen savage] Name 3 kinds of "I'm fine" and act them out.
+R0354 [five_second_rule teen competitive] Name 3 things {target_name} is better at than you. Admit it.
+R0355 [five_second_rule teen awkward] Name 3 things adults say when they are trying to be cool.
+R0356 [five_second_rule adult reckless] Name 3 bold pieces of love advice you would give this table.
+R0357 [five_second_rule adult chaotic] Name 3 battles you've fought against packaging.
+R0358 [five_second_rule adult icebreaker] Couples, name 3 places you want to visit, agreeing on each.
+R0359 [five_second_rule teen savage] Name 3 ways a friend can tell you're only pretending to agree.
+R0360 [five_second_rule teen awkward] Name 3 things to do when two people both say "go ahead".
+R0361 [five_second_rule teen awkward] Name 3 things you only do when you think you're alone, harmless ones.
+R0362 [five_second_rule adult awkward] Name 3 things to say after you've already said goodbye twice.
+R0363 [five_second_rule adult icebreaker] Every couple: name 3 things you both love, alternating, no repeats.
+R0364 [five_second_rule teen savage] Name 3 things your best friend always forgets to return.
+R0365 [five_second_rule adult icebreaker] Name 3 free things that always cheer you up.
+R0366 [five_second_rule adult funny] Name 3 things that should always be warm, never cold.
+R0367 [five_second_rule adult competitive] {couple_1_player_1}, name 3 things {couple_1_player_2} always forgets; then rivals go.
+R0368 [five_second_rule adult competitive] {player_name}, name 3 places {partner_name} always leaves their keys.
+R0369 [five_second_rule adult reckless] Name 3 things you'd say to the person who always takes your seat.
+R0370 [five_second_rule adult funny] Name 3 animals that would be awful at queuing.
+R0371 [five_second_rule normal competitive] Name 3 animals in order from smallest to biggest.
+R0372 [five_second_rule adult competitive] Point each: name 3 animals your partner could imitate convincingly.
+R0373 [five_second_rule adult funny] Each couple, name 3 animals your partner resembles during a single day.
+R0374 [five_second_rule teen competitive] Name 3 animals faster than your walking pace on a Monday.
+R0375 [five_second_rule normal competitive] Name 3 quiet animals, very loudly.
+R0376 [five_second_rule teen funny] Name 3 animals you'd trust with a secret.
+R0377 [five_second_rule adult savage] {player_name}, name 3 ways {target_name} announces they've arrived.
+R0378 [five_second_rule adult chaotic] Name 3 dramatic ways to announce that the milk has gone off.
+R0379 [five_second_rule teen reckless] Name 3 things you'd announce through a megaphone to this room.
+R0380 [five_second_rule adult chaotic] Name 3 things your future ghost will do to annoy the next tenants.
+R0381 [five_second_rule teen funny] Name 3 ways your future house will annoy visitors.
+R0382 [five_second_rule adult savage] {player_name}, name 3 habits of your own that would annoy you in others.
+R0383 [five_second_rule adult icebreaker] Name 3 nicknames you've answered to, proudly or not.
+R0384 [five_second_rule normal funny] Name 3 ways an ant could cross this table.
+R0385 [five_second_rule adult funny] Name 3 things a clumsy butler would do at your flat.
+R0386 [five_second_rule adult awkward] {player_name}, name 3 things you've apologised to by mistake.
+R0387 [five_second_rule normal funny] Name 3 reasons a fish might apply for another job.
+R0388 [five_second_rule adult competitive] Name 3 things your couple argues about weekly. Fastest pair wins.
+R0389 [five_second_rule adult chaotic] Name 3 ways friends can tell two people are secretly arguing.
+R0390 [five_second_rule adult icebreaker] Name 3 things every couple here has probably argued about.
+R0391 [five_second_rule teen competitive] Name 3 things that decide who wins an argument between siblings.
+R0392 [five_second_rule adult competitive] Name 3 sounds that instantly start an argument at home.
+R0393 [five_second_rule teen savage] Name 3 sentences that start every argument at your house.
+R0394 [five_second_rule adult savage] Name 3 lines {player_name} uses when losing an argument.
+R0395 [five_second_rule normal savage] Name 3 phrases {player_name} uses to win arguments.
+R0396 [five_second_rule adult savage] {player_name}, name 3 ways {target_name} wins arguments unfairly.
+R0397 [five_second_rule adult savage] Name 3 habits that should lose someone their armchair privileges.
+R0398 [five_second_rule adult funny] Name 3 things that go missing exactly when guests arrive.
+R0399 [five_second_rule teen funny] Name 3 reasons to arrive late that involve a squirrel.
+R0400 [five_second_rule teen icebreaker] Name 3 questions you'd love to ask your future self.
+R0401 [five_second_rule teen funny] Name 3 polite ways a ghost could ask you to move.
+R0402 [five_second_rule normal icebreaker] Name 3 questions you like being asked.
+R0403 [five_second_rule adult competitive] One couple at a time, name 3 films you have both fallen asleep during.
+R0404 [five_second_rule normal competitive] Name 3 things astronauts must miss about Earth.
+R0405 [five_second_rule adult reckless] Name 3 ways to make washing up look unbearably attractive.
+R0406 [five_second_rule adult chaotic] Name 3 uses for a lidless container besides throwing it away.
+R0407 [five_second_rule adult competitive] Siblings: name 3 things the other got away with. Loudest list wins.
+R0408 [five_second_rule adult funny] Name 3 things that live in the back of every freezer.
+R0409 [five_second_rule adult awkward] Name 3 ways to recover from waving back at nobody.
+R0410 [five_second_rule adult funny] Couples in turn, name 3 foods that fix your partner's bad mood.
+R0411 [five_second_rule teen chaotic] Name 3 things to hide in a time capsule that would baffle everyone.
+R0412 [five_second_rule adult competitive] One partner each, name 3 things in the other's work bag or coat.
+R0413 [five_second_rule normal competitive] Name 3 round things that are not food or balls.
+R0414 [five_second_rule teen chaotic] Name 3 things you'd ban if you ran the house for a day.
+R0415 [five_second_rule adult chaotic] Name 3 things you'd ban from a family holiday table.
+R0416 [five_second_rule adult competitive] Couples battle: name 3 things that live on your bedside tables, faster pair wins.
+R0417 [five_second_rule adult funny] Beat them: name 3 things your partner says to other drivers.
+R0418 [five_second_rule normal savage] Name 3 reasons your invention would beat {target_name}'s.
+R0419 [five_second_rule adult funny] Beat the rivals: name 3 words your partner overuses.
+R0420 [five_second_rule adult competitive] {player_name}, name 3 things on {partner_name}'s side of the bed.
+R0421 [five_second_rule adult reckless] Name 3 ways to subtly tell a guest it's bedtime.
+R0422 [five_second_rule adult chaotic] Duel of duos: name 3 spots your partner leaves mugs behind.
+R0423 [five_second_rule teen icebreaker] Name 3 things you believed about teenagers when you were little.
+R0424 [five_second_rule teen savage] Name 3 habits that would make someone a nightmare to sit beside.
+R0425 [five_second_rule teen reckless] Name 3 cheers for someone here, then lead the best one.
+R0426 [five_second_rule teen competitive] In five seconds, name 3 ways to claim the best seat.
+R0427 [five_second_rule teen icebreaker] Name 3 places at home where you do your best thinking.
+R0428 [five_second_rule adult competitive] Versus: name 3 things your partner is better at than the rival partner claims.
+R0429 [five_second_rule adult competitive] Name 3 things that get better when eaten straight from the pot.
+R0430 [five_second_rule normal savage] Name 3 things {player_name} has lost and blamed on others.
+R0431 [five_second_rule adult awkward] Name 3 noises your body makes at the worst possible time.
+R0432 [five_second_rule normal awkward] Name 3 noises your body makes in quiet rooms.
+R0433 [five_second_rule adult reckless] Name 3 compliments bold enough to silence this table.
+R0434 [five_second_rule adult savage] Name 3 phrases that guarantee you're about to be boring.
+R0435 [five_second_rule normal funny] Name 3 things a lighthouse keeper does when bored.
+R0436 [five_second_rule teen funny] Name 3 things a fox would borrow and never return.
+R0437 [five_second_rule adult savage] {player_name}, name 3 things {sibling_name} "borrowed" and never returned.
+R0438 [five_second_rule teen funny] Name 3 things that live at the bottom of a schoolbag.
+R0439 [five_second_rule teen reckless] Name 3 things to chant while {player_name} takes a bow.
+R0440 [five_second_rule adult competitive] Winner takes bragging rights: name 3 things your partner collects or hoards.
+R0441 [five_second_rule adult reckless] {player_name}, name 3 rules you break when nobody is watching the biscuit tin.
+R0442 [five_second_rule adult icebreaker] Quickly, couples, name 3 firsts you shared, one breath each.
+R0443 [five_second_rule adult competitive] Name 3 ways to outcharm everyone at a buffet.
+R0444 [five_second_rule normal chaotic] Name 3 items you would grab to build a robot right now.
+R0445 [five_second_rule adult funny] Together, name 3 business ideas you two would be terrible at.
+R0446 [five_second_rule teen competitive] Name 3 people here who'd survive a week without a calendar.
+R0447 [five_second_rule adult funny] Quick: name 3 things your partner cannot relax without.
+R0448 [five_second_rule normal competitive] Name 3 capital cities under pressure.
+R0449 [five_second_rule adult competitive] Name 3 things people hoard "just in case".
+R0450 [five_second_rule teen icebreaker] Name 3 things you keep "just in case".
+R0451 [five_second_rule adult reckless] Name 3 things your date should never catch you rehearsing.
+R0452 [five_second_rule adult awkward] Pairs, name 3 times your partner caught you being very odd.
+R0453 [five_second_rule adult chaotic] Name 3 reasons a chair could file a complaint about you.
+R0454 [five_second_rule normal funny] Name 3 complaints from a very tired chair.
+R0455 [five_second_rule adult funny] Name 3 things you'd put on a plaque for your favourite chair.
+R0456 [five_second_rule teen awkward] Name 3 sounds chairs make at the worst time.
+R0457 [five_second_rule adult awkward] Name 3 things to do while someone slowly counts exact change.
+R0458 [five_second_rule adult competitive] Name 3 ways you two would cheat politely; rivals judge the sneakiest.
+R0459 [five_second_rule adult funny] Name 3 excuses for not sharing your chips.
+R0460 [five_second_rule adult competitive] Couples, name 3 films you both pretend the other chose.
+R0461 [five_second_rule teen savage] Name 3 things {sibling_name} claims to own but definitely doesn't.
+R0462 [five_second_rule teen icebreaker] Name 3 things you'd want a new classmate to know early.
+R0463 [five_second_rule normal funny] Name 3 things clouds might be thinking.
+R0464 [five_second_rule normal chaotic] Name 3 rules for a club only tiny people can join.
+R0465 [five_second_rule teen savage] Name 3 reasons {target_name} would be voted out of a club.
+R0466 [five_second_rule teen chaotic] Quick, name 3 code words that mean "save me from this conversation".
+R0467 [five_second_rule adult chaotic] Each couple, name 3 weekend plans that collapsed into napping.
+R0468 [five_second_rule adult icebreaker] Name 3 things you collected without ever meaning to.
+R0469 [five_second_rule adult competitive] Friends versus partner: who can name 3 of {player_name}'s comfort foods first?
+R0470 [five_second_rule adult icebreaker] Name 3 things you two have in common that surprised you.
+R0471 [five_second_rule teen reckless] Name 3 compliments for this table, one per person, super fast.
+R0472 [five_second_rule teen awkward] Name 3 compliments that somehow sound like insults.
+R0473 [five_second_rule adult reckless] Name 3 compliments you'd give a rival while meaning none.
+R0474 [five_second_rule adult awkward] Name 3 replies to a compliment that make it worse.
+R0475 [five_second_rule teen chaotic] For your new secret society, name 3 compulsory hats.
+R0476 [five_second_rule teen savage] Name 3 things {target_name} would lend you only with a contract.
+R0477 [five_second_rule adult chaotic] Each pair, name 3 places your remote control has turned up.
+R0478 [five_second_rule adult awkward] Name 3 sentences that have ever killed a conversation in front of you.
+R0479 [five_second_rule teen awkward] {player_name}, name 3 ways to leave a conversation without saying goodbye.
+R0480 [five_second_rule teen competitive] Name 3 sounds you can copy well enough to fool someone.
+R0481 [five_second_rule teen competitive] Name 3 things you were picked first for. Small ones count.
+R0482 [five_second_rule teen chaotic] {target_name} counts down while you name 3 wrong ways to sit.
+R0483 [five_second_rule adult competitive] Couples: name 3 things your partner does that nobody else notices.
+R0484 [five_second_rule adult competitive] Both couples, name 3 gifts you gave each other; fewest wins an eye-roll.
+R0485 [five_second_rule adult chaotic] Name 3 couples from films that remind you of pairs here.
+R0486 [five_second_rule adult funny] Couples, name 3 signs that your partner is secretly hungry.
+R0487 [five_second_rule adult funny] Couples, name 3 noises your partner makes that nobody warned you about.
+R0488 [five_second_rule normal competitive] Name 3 creatures with more than four legs.
+R0489 [five_second_rule teen chaotic] Name 3 things you could use as a crown right now.
+R0490 [five_second_rule adult awkward] Name 3 things you'd hate to hear from the next cubicle.
+R0491 [five_second_rule adult chaotic] Name 3 things you'd shout to stop a guest rearranging your cupboard.
+R0492 [five_second_rule adult funny] Name 3 things that went wrong on dates you still laugh about.
+R0493 [five_second_rule adult awkward] Name 3 things you hope your date didn't notice.
+R0494 [five_second_rule teen icebreaker] Name 3 words that describe your perfect do-nothing day.
+R0495 [five_second_rule adult icebreaker] Name 3 hours of the day and what you're like in each.
+R0496 [five_second_rule teen funny] Name 3 things a pigeon would do with a day as you.
+R0497 [five_second_rule normal icebreaker] Name 3 places you have daydreamed about.
+R0498 [five_second_rule teen savage] Name 3 things that take your family forever to decide.
+R0499 [five_second_rule teen savage] Name 3 excuses {target_name} has definitely used before.
+R0500 [five_second_rule adult awkward] Name 3 moments when you should not laugh but definitely would.
+R0501 [five_second_rule teen reckless] Name 3 ways to make an entrance, and demonstrate your favourite.
+R0502 [five_second_rule teen funny] Name 3 moods that deserve their own flag.
+R0503 [five_second_rule adult funny] Name 3 foods that deserve their own theme tune.
+R0504 [five_second_rule teen funny] Name 3 job titles your sibling deserves.
+R0505 [five_second_rule teen competitive] Name 3 reasons you deserve the last turn.
+R0506 [five_second_rule teen chaotic] Name 3 gadgets your house desperately needs, with silly names.
+R0507 [five_second_rule adult funny] Name 3 titles your friends would give your relationship documentary.
+R0508 [five_second_rule teen funny] Name 3 things your shadow is probably tired of doing.
+R0509 [five_second_rule normal funny] Name 3 things dolphins might laugh about.
+R0510 [five_second_rule adult funny] Name 3 moods your front door has witnessed.
+R0511 [five_second_rule adult funny] Name 3 names for a very dramatic houseplant.
+R0512 [five_second_rule teen funny] Name 3 mysterious objects from your family's junk drawer.
+R0513 [five_second_rule adult chaotic] First couple to name 3 things in their junk drawer wins.
+R0514 [five_second_rule teen chaotic] Name 3 rooms your dream house has that make no sense.
+R0515 [five_second_rule normal funny] Name 3 rules for eating with a queen.
+R0516 [five_second_rule adult chaotic] Name 3 emergencies that only a teaspoon can solve.
+R0517 [five_second_rule teen icebreaker] Before five seconds end, name 3 things you're surprisingly loyal to.
+R0518 [five_second_rule adult awkward] {player_name}, name 3 things you've pretended to enjoy for someone's sake.
+R0519 [five_second_rule teen chaotic] Name 3 events for an Olympics held entirely indoors.
+R0520 [five_second_rule teen icebreaker] Name 3 phrases that instantly tell you a friend is excited.
+R0521 [five_second_rule teen chaotic] Name 3 ingredients for the perfect excuse.
+R0522 [five_second_rule teen funny] Name 3 excuses a snail would use for being late.
+R0523 [five_second_rule adult savage] Name 3 excuses {player_name} has used to skip washing up.
+R0524 [five_second_rule adult icebreaker] Name 3 things you're the unofficial expert on at home.
+R0525 [five_second_rule normal competitive] Name 3 famous explorers or make them sound real.
+R0526 [five_second_rule adult funny] Both partners, name 3 faces your other half makes while reading labels.
+R0527 [five_second_rule normal savage] Name 3 faces {player_name} pulls when losing.
+R0528 [five_second_rule adult funny] For the point, name 3 faces your partner pulls when thinking.
+R0529 [five_second_rule adult competitive] Every pair, name 3 of your partner's friends and one fact about each.
+R0530 [five_second_rule adult icebreaker] Name 3 small talk topics that have never once failed you.
+R0531 [five_second_rule normal icebreaker] Name 3 habits you picked up from your family.
+R0532 [five_second_rule normal savage] Name 3 ways this family can tell you are sulking.
+R0533 [five_second_rule normal funny] Name 3 things a snail would find far too fast.
+R0534 [five_second_rule adult competitive] Faster couple wins: name 3 things your partner can fix.
+R0535 [five_second_rule adult icebreaker] Name 3 things that instantly make a room feel friendly.
+R0536 [five_second_rule adult icebreaker] Name 3 objects in your home you'd feel guilty replacing.
+R0537 [five_second_rule adult icebreaker] Name 3 tiny things that make a Tuesday feel lucky.
+R0538 [five_second_rule normal funny] Name 3 planets you just made up, with feeling.
+R0539 [five_second_rule adult funny] Name 3 things that squeak and how they make you feel.
+R0540 [five_second_rule adult funny] Who is quicker? Name 3 films your partner has pretended to understand.
+R0541 [five_second_rule normal funny] Name 3 words you find impossible to spell.
+R0542 [five_second_rule normal chaotic] Name 3 surprises you might find in a time machine.
+R0543 [five_second_rule adult competitive] Name 3 ways to flirt using only a tea towel.
+R0544 [five_second_rule teen competitive] Name 3 unwritten rules every good friend follows.
+R0545 [five_second_rule teen reckless] Name 3 ridiculous rules, then make someone follow one for a turn.
+R0546 [five_second_rule normal chaotic] Name 3 foods that would be a nightmare without gravity.
+R0547 [five_second_rule teen funny] Name 3 foods with suspicious personalities.
+R0548 [five_second_rule adult savage] Name 3 ways your friends can tell you are pretending to listen.
+R0549 [five_second_rule teen savage] Name 3 things your friends would put on your warning sign.
+R0550 [five_second_rule adult awkward] {player_name}, name 3 times your friends witnessed a couple squabble of yours.
+R0551 [five_second_rule teen savage] {player_name}, name 3 things your friends tease you about.
+R0552 [five_second_rule normal funny] Name 3 words a monster would use to sound friendly.
+R0553 [five_second_rule teen chaotic] Name 3 laws your friendship group would pass tomorrow.
+R0554 [five_second_rule teen competitive] Name 3 words longer than "friendship" without stopping.
+R0555 [five_second_rule adult funny] Name 3 ways to greet someone when both your hands are full.
+R0556 [five_second_rule teen competitive] Hurry and name 3 games played with only your hands.
+R0557 [five_second_rule teen icebreaker] Name 3 games you would still play if nobody was watching.
+R0558 [five_second_rule normal chaotic] Name 3 items a giant would use yours as.
+R0559 [five_second_rule normal chaotic] Name 3 ways to wake a giant politely.
+R0560 [five_second_rule adult awkward] In pairs, name 3 gifts that did not land the way you hoped.
+R0561 [five_second_rule adult awkward] Name 3 places it's hardest to stop giggling.
+R0562 [five_second_rule normal awkward] Name 3 moments when a giggle must be held in.
+R0563 [five_second_rule normal funny] Name 3 jobs a goat would be terrible at.
+R0564 [five_second_rule normal awkward] Name 3 times a wave goes wrong.
+R0565 [five_second_rule teen awkward] Name 3 ways to pretend you know what's going on.
+R0566 [five_second_rule adult competitive] Name 3 things that can ruin a good nap.
+R0567 [five_second_rule adult competitive] Name 3 things that a good queue never does.
+R0568 [five_second_rule normal chaotic] Name 3 ways to use a shrinking ray for good.
+R0569 [five_second_rule adult chaotic] Before your rivals can, name 3 ways your partner says goodbye.
+R0570 [five_second_rule teen funny] Can you name 3 jobs a goose could actually do?
+R0571 [five_second_rule normal funny] Name 3 objects that would gossip if they could.
+R0572 [five_second_rule adult chaotic] Lovers' relay: name 3 things you would grab to host surprise guests.
+R0573 [five_second_rule normal funny] Name 3 titles for Grandpa's longest story.
+R0574 [five_second_rule teen reckless] Name 3 ways to greet royalty, performing each one.
+R0575 [five_second_rule teen competitive] Name 3 things that only the group's winners may do.
+R0576 [five_second_rule normal funny] Name 3 signs a grown-up is about to tell that story again.
+R0577 [five_second_rule adult icebreaker] Name 3 habits you picked up from someone you love.
+R0578 [five_second_rule teen funny] Name 3 warning signs that a hamster is plotting something.
+R0579 [five_second_rule teen icebreaker] Name 3 talents you'd happily swap with someone here.
+R0580 [five_second_rule adult reckless] Name 3 harmless revenges for someone leaving one sheet on the roll.
+R0581 [five_second_rule normal funny] Name 3 hats that would make anyone look important.
+R0582 [five_second_rule adult awkward] Every couple, name 3 things you pretend not to hear each other say.
+R0583 [five_second_rule adult awkward] Name 3 ways to pretend you heard the last sentence.
+R0584 [five_second_rule normal funny] Name 3 polite ways to refuse a second helping.
+R0585 [five_second_rule normal funny] Name 3 hiding places that only work if the seeker is very kind.
+R0586 [five_second_rule adult funny] Couple by couple, name 3 sayings your partner gets hilariously wrong.
+R0587 [five_second_rule adult competitive] Versus round: name 3 places you have kissed on holiday, most specific wins.
+R0588 [five_second_rule adult chaotic] Each couple, name 3 items in your home that neither of you understands.
+R0589 [five_second_rule normal chaotic] Name 3 things a parrot should never overhear at home.
+R0590 [five_second_rule teen funny] Name 3 things a parrot would repeat from your house.
+R0591 [five_second_rule teen icebreaker] Name 3 rituals you do before something important.
+R0592 [five_second_rule teen awkward] Name 3 moments when it's impossible to stop laughing.
+R0593 [five_second_rule teen reckless] Name 3 titles for yourself and insist someone uses one.
+R0594 [five_second_rule normal icebreaker] Name 3 things that instantly make you like someone.
+R0595 [five_second_rule teen icebreaker] Name 3 sounds that mean someone's about to interrupt your peace.
+R0596 [five_second_rule adult funny] Name 3 inventions that would save your mornings.
+R0597 [five_second_rule adult funny] {player_name}, name 3 things this group should know before inviting you two.
+R0598 [five_second_rule teen funny] Name 3 items a very old wizard would keep in his pockets.
+R0599 [five_second_rule adult chaotic] Name 3 new jobs for people who love telling others what to do.
+R0600 [five_second_rule normal funny] Name 3 jobs only a very small person could do.
+R0601 [five_second_rule normal funny] Name 3 kinds of laugh you can do right now.
+R0602 [five_second_rule normal competitive] Name 3 knots, sails or ship parts.
+R0603 [five_second_rule adult funny] Name 3 things your pillow knows about you.
+R0604 [five_second_rule adult chaotic] Name 3 rivals you've had without them ever knowing.
+R0605 [five_second_rule adult chaotic] Couple showdown, name 3 reasons you have been late together.
+R0606 [five_second_rule adult awkward] Name 3 things to say when you wake someone by laughing.
+R0607 [five_second_rule normal awkward] Name 3 ways to leave a room without anyone noticing.
+R0608 [five_second_rule teen savage] Name 3 phrases that prove someone wasn't listening.
+R0609 [five_second_rule adult savage] Name 3 signs a friend did not listen to your story.
+R0610 [five_second_rule normal competitive] Name 3 things that live in the sea and sting or pinch.
+R0611 [five_second_rule normal funny] Name 3 sayings that older people use a lot.
+R0612 [five_second_rule adult competitive] {player_name} and {target_name}, take turns: name 3 things the other loves.
+R0613 [five_second_rule adult icebreaker] Name 3 ways you can tell someone had a lovely weekend.
+R0614 [five_second_rule normal funny] Name 3 signs that someone is making their story up.
+R0615 [five_second_rule adult funny] Both of you, name 3 phrases that mean "I'm not ready yet".
+R0616 [five_second_rule normal competitive] Name 3 words that sound like what they mean.
+R0617 [five_second_rule normal funny] Name 3 messes a robot would refuse to tidy.
+R0618 [five_second_rule adult funny] {player_name}, name 3 couple things you once mocked and now do.
+R0619 [five_second_rule teen awkward] Name 3 moments that make time slow right down.
+R0620 [five_second_rule normal awkward] Name 3 things that squeak at the worst moment.
+R0621 [five_second_rule adult chaotic] Name 3 ways a sock can ruin a morning.
+R0622 [five_second_rule normal competitive] Name 3 secret signals without using your mouth.
+R0623 [five_second_rule teen chaotic] Name 3 new uses for an odd sock.
+R0624 [five_second_rule adult funny] Each couple names 3 nicknames you have used, even the retired ones.
+R0625 [five_second_rule adult reckless] Name 3 things you'd do if nobody remembered tonight tomorrow.
+R0626 [five_second_rule teen awkward] Name 3 things you nod at without understanding.
+R0627 [five_second_rule normal funny] Name 3 odd places a sock can turn up.
+R0628 [five_second_rule adult savage] Name 3 sayings the oldest person here repeats until you could recite them.
+R0629 [five_second_rule adult competitive] {partner_name}, name 3 ways {player_name} is your total opposite.
+R0630 [five_second_rule teen icebreaker] Name 3 smells that remind you of a particular person.
+R0631 [five_second_rule normal funny] Name 3 rude things a polite person still does.
+R0632 [five_second_rule teen competitive] Name 3 strategies to get picked first next time.
+R0633 [five_second_rule teen reckless] Name 3 voices, then tell us your plan for tomorrow using them.
+R0634 [five_second_rule teen savage] Name 3 types of friend every group has, pointing at them.
+R0635 [five_second_rule adult competitive] Name 3 ways to win at "no, you first" politeness.
+R0636 [five_second_rule teen savage] Name 3 reasons this group would never finish a project on time.
+R0637 [five_second_rule adult chaotic] Name 3 ways your partner reacts to a spider, each couple separately.
+R0638 [five_second_rule teen icebreaker] Name 3 reasons someone should sit next to you.
+R0639 [five_second_rule adult awkward] Name 3 situations where "you too" is the wrong reply.
+R0640 [five_second_rule adult reckless] Name 3 sweet things to whisper that would sound ridiculous shouted.
+R0641 [five_second_rule adult chaotic] Name 3 rules for a truce over who sits where.
+R0642 [five_second_rule teen competitive] Name 3 ways to stop a sibling from taking your seat.
+R0643 [five_second_rule normal savage] Name 3 things {target_name} is weirdly serious about.
+R0644 [five_second_rule teen savage] Name 3 signs your sibling has been in your room.
+R0645 [five_second_rule normal savage] Name 3 things {target_name} says in every single story.
+R0646 [five_second_rule teen awkward] Name 3 situations where "you too" is the worst answer.
+R0647 [five_second_rule teen chaotic] Name 3 snacks as if they were villains.
+R0648 [five_second_rule adult funny] Name 3 things you talk to that can't answer.
+R0649 [five_second_rule normal icebreaker] Name 3 things you could teach everyone here.
+R0650 [five_second_rule normal chaotic] Name 3 things a volcano might say when it wakes.
+R0651 [five_second_rule adult awkward] Name 3 birthday presents that are hard to react to.
+R0652 [five_second_rule adult awkward] Name 3 reasons someone might leave a party without a single goodbye.
+R0653 [five_second_rule normal funny] Name 3 table manners dogs would add.
+R0654 [five_second_rule normal funny] Name 3 talents a secret agent cat must have.
+R0655 [five_second_rule adult competitive] Name 3 pet names that would start a real argument.
+R0656 [five_second_rule adult chaotic] Name 3 things that could reasonably be blamed on the cat.
+R0657 [five_second_rule teen funny] Name 3 things a cat thinks while staring at you.
+R0658 [five_second_rule teen chaotic] Name 3 names for a pet rock with a difficult personality.
+R0659 [five_second_rule teen funny] {player_name}, name 3 titles a dog would give you.
+R0660 [five_second_rule adult competitive] Outlast the other pair: name 3 pet names, then 3 more, without repeats.
+R0661 [five_second_rule adult funny] {couple_2_player_1}, name 3 household items {couple_2_player_2} calls by the wrong name.
+R0662 [five_second_rule teen chaotic] Name 3 creatures that should be allowed to vote in class.
+R0663 [five_second_rule teen chaotic] {player_name}, name 3 ridiculous clubs this school desperately needs.
+R0664 [five_second_rule normal funny] Name 3 excuses a mermaid gives for missing school.
+R0665 [five_second_rule teen competitive] Name 3 fictional schools you'd choose over yours.
+R0666 [five_second_rule teen funny] Name 3 secrets a school vending machine has probably heard.
+R0667 [five_second_rule adult competitive] Couples alternate: name 3 shows you binged together, no hesitating.
+R0668 [five_second_rule teen reckless] Name 3 things to say in a deep, dramatic movie voice.
+R0669 [five_second_rule adult competitive] Name 3 chores that could become Olympic sports.
+R0670 [five_second_rule normal competitive] Name 3 things your team does better than theirs.
+R0671 [five_second_rule adult chaotic] Each couple in turn: name 3 things you have broken as a team.
+R0672 [five_second_rule adult competitive] Race the other pair: name 3 meals your partner cooks without looking it up.
+R0673 [five_second_rule teen chaotic] Name 3 sports that could be played entirely while lying down.
+R0674 [five_second_rule adult competitive] Group race: name 3 facts about how this couple met before they do.
+R0675 [five_second_rule adult chaotic] Matching round: both partners name 3 toppings; most overlap wins.
+R0676 [five_second_rule teen competitive] Name 3 things with wheels that you would race.
+R0677 [five_second_rule adult funny] Name 3 ways a shopping trolley can betray you.
+R0678 [five_second_rule adult funny] Name 3 creatures that should never run a self-checkout.
+R0679 [five_second_rule teen chaotic] Name 3 things you'd shout to stop a runaway shopping trolley indoors.
+R0680 [five_second_rule adult competitive] Alternate with your partner and name 3 wedding songs before the other couple.
+R0681 [friendship_test teen nostalgic] Which childhood fear would {player_name} admit to? (Dark stairs; The vacuum cleaner; Costume mascots; The bath drain)
+R0682 [friendship_test teen nostalgic] What would {player_name} take back from childhood if allowed? (A friend who moved; A free summer; A lost toy; A wild imagination)
+R0683 [friendship_test normal nostalgic] Which would {player_name} bring back from their early childhood? (A toy; A place; A smell; A person's song)
+R0684 [friendship_test normal nostalgic] Pick the childhood treasure {player_name} would have guarded. (Smooth stones; Stickers; A soft toy; Bottle caps)
+R0685 [friendship_test normal savage] Which chore would {player_name} invent a machine to escape? (Washing up; Tidying; Folding; Waking up)
+R0686 [friendship_test normal wholesome] What would {player_name} most want to hear about from a grandparent? (Their school days; Their first job; Their biggest mischief; How they met friends)
+R0687 [friendship_test normal awkward] A relative tells {player_name} the same story again. Reaction? (Act surprised; Finish it for them; Ask a new question; Quietly escape)
+R0688 [friendship_test normal icebreaker] How does {player_name} join a game already started? (Jumps right in; Watches first; Asks the rules; Takes the snacks)
+R0689 [friendship_test teen savage] Which rule would {player_name} break at a sleep-deprived board game? (Turn order; Money handling; Peeking; All of them)
+R0690 [friendship_test normal nostalgic] Which childhood game would {player_name} still play tonight? (Hide and seek; Tag; A board game; Make-believe)
+R0691 [friendship_test teen icebreaker] Would {player_name} rather start, watch or referee a new game? (Start; Watch; Referee)
+R0692 [friendship_test teen awkward] A friend's cooking is terrible. How does {player_name} react? (Honest; Polite lie; Eats slowly and smiles; Changes subject)
+R0693 [friendship_test normal funny] Which invention would {player_name} buy first? (Sock finder; Bedtime delayer; Excuse generator; Snack summoner)
+R0694 [friendship_test teen wholesome] Choose a gift {player_name} would make, not buy. (A card; A cake; A playlist of hummed songs; A tiny model)
+R0695 [friendship_test teen nostalgic] Which would {player_name} rescue from a box of old things? (A soft toy; A drawing; A school medal; A strange rock)
+R0696 [friendship_test normal awkward] Someone sings to {player_name} at a big meal. What do they do? (Join in; Hide their face; Conduct; Freeze)
+R0697 [friendship_test teen awkward] Everyone sings and {player_name} doesn't know the words. What happens? (Mouths along; Invents lyrics; Claps instead)
+R0698 [friendship_test normal wholesome] Which small job would {player_name} happily do for a neighbour at this table? (Fetch a drink; Find their glasses; Save their seat; Laugh at their joke)
+R0699 [friendship_test teen funny] Guess the sound {player_name}'s alarm should really be. (Goat; Gentle harp; Parent shouting; Victory trumpet)
+R0700 [friendship_test normal savage] Which title fits {player_name} on game night? (Rule lawyer; Sneaky winner; Dramatic sulker; Snack guard)
+R0701 [friendship_test normal funny] What would {player_name} sell at a market on the Moon? (Jumping lessons; Warm socks; Hand-drawn views of Earth; Dust in jars)
+R0702 [friendship_test normal funny] {player_name} meets their eight-year-old self. What happens? (They get along; They argue; They share sweets; They compare jokes)
+R0703 [friendship_test normal funny] Where would {player_name} build a secret base? (A tree; Under stairs; A cave; Behind the sofa)
+R0704 [friendship_test teen nostalgic] What did {player_name} most likely build as a child? (Forts; Towers; Potions; Excuses)
+R0705 [friendship_test normal wholesome] What would {player_name} build for a little one? (A fort; A puppet; A treasure map; A very tall tower)
+R0706 [friendship_test normal funny] Guess the job {player_name} would give a very clever pig. (Accountant; Chef; Detective; Head teacher)
+R0707 [friendship_test teen funny] Guess the strangest thing {player_name} would collect. (Bottle caps; Odd stones; Receipts; Tiny spoons)
+R0708 [friendship_test teen funny] Guess where {player_name} sits if every seat is free. (Window; Corner; Near the snacks; Near the exit)
+R0709 [friendship_test teen icebreaker] Guess how {player_name} packs for a trip. (A week early; Night before; Ten minutes before; A parent does it)
+R0710 [friendship_test normal nostalgic] What did {player_name} want to invent as a child? (A flying bed; A homework machine; A sweet tap; A talking pet collar)
+R0711 [friendship_test normal funny] Which would {player_name} invent for a space family? (Floating soup cup; Anti-snore helmet; Homework jet; Window wiper for stars)
+R0712 [friendship_test normal funny] If {player_name} could rename the sea, it would be? (After themselves; After a pet; Something poetic; Big Puddle)
+R0713 [friendship_test teen funny] A crow offers {player_name} one gift. Which do they accept? (A shiny button; A key; A chip; A warning)
+R0714 [friendship_test teen nostalgic] Pick {player_name}'s old favourite way to waste an afternoon. (Drawing; Building; Make-believe; Annoying a sibling)
+R0715 [friendship_test normal icebreaker] What would {player_name} do with a free afternoon? (Make something; Visit someone; Read or watch; Sleep)
+R0716 [friendship_test normal funny] Which alien would {player_name} get along with? (The chatty one; The sleepy one; The one who collects spoons; The very serious one)
+R0717 [friendship_test normal awkward] {player_name} gets a present they already have. What now? (Say it is perfect; Admit it; Ask to swap; Act thrilled, then forget)
+R0718 [friendship_test teen nostalgic] Which story does {player_name}'s family always retell? (A toddler disaster; A lost moment; A brilliant mistake; A weird phrase)
+R0719 [friendship_test teen funny] Which animal would {player_name} most want approval from? (A crow; A cat; A horse; An octopus)
+R0720 [friendship_test normal funny] Which animal would {player_name} trust as a babysitter? (Elephant; Sheepdog; Gorilla; Penguin)
+R0721 [friendship_test normal savage] Which animal's manners are closest to {player_name}'s? (Puppy; Cat; Seagull; Sloth)
+R0722 [friendship_test normal funny] Which talking object would {player_name} argue with most? (Alarm clock; Mirror; Fridge; Chair)
+R0723 [friendship_test teen funny] What is {player_name}'s weapon in a pillow-free argument? (Facts; Volume; Puppy eyes; Silence)
+R0724 [friendship_test teen awkward] {player_name} is first to arrive. What are they doing? (Pretending to be busy; Chatting to the parent; Hiding nearby; Making friends with the dog)
+R0725 [friendship_test normal icebreaker] Which would {player_name} rather be asked about? (Their ideas; Their childhood; Their hobby; Their dreams at night)
+R0726 [friendship_test teen funny] If a friend asks to borrow their favourite thing, {player_name} says what? (Sure; Over my body; Only supervised; Gets suddenly busy)
+R0727 [friendship_test teen awkward] Two friends ask {player_name} to take sides. What happens? (Picks one; Stays neutral; Makes a joke; Leaves for snacks)
+R0728 [friendship_test normal awkward] {player_name} is asked to give a toast without warning. What happens? (A grand speech; Three words; Tell a joke; Pass it on)
+R0729 [friendship_test normal savage] When asked to help, {player_name} usually... (Appears at once; Says in a minute; Vanishes; Supervises)
+R0730 [friendship_test normal wholesome] What would {player_name} ask a wise old tree? (About the past; About the future; About their family; Whether it gets bored)
+R0731 [friendship_test teen savage] Which friend habit would {player_name} ban first? (Lateness; Interrupting; Spoilers; Borrowing)
+R0732 [friendship_test normal nostalgic] What was bedtime like for little {player_name}? (One more story; A long argument; Instant sleep; Secret playing)
+R0733 [friendship_test teen icebreaker] How does {player_name} behave in a room full of new people? (Finds one person; Jokes with everyone; Watches quietly)
+R0734 [friendship_test normal nostalgic] What made little {player_name} instantly behave? (A certain look; Counting to three; Promise of sweets; Nothing ever did)
+R0735 [friendship_test teen icebreaker] How does {player_name} make a big decision? (Asks friends; Makes a list; Flips a coin; Panics then chooses)
+R0736 [friendship_test normal savage] When {player_name} tells a story, what gets bigger first? (The animal; The danger; Their bravery; The number of people)
+R0737 [friendship_test teen savage] Who would {player_name} blame for a mysterious mess? ({sibling_name}; The pet; A ghost; Themselves)
+R0738 [friendship_test teen icebreaker] Pick {player_name}'s role on a rainy, boring day. (Game inventor; Napper; Tidier; Complainer)
+R0739 [friendship_test teen savage] Where does a borrowed item go once {player_name} has it? (Back quickly; Under the bed; Lent to someone else; Another dimension)
+R0740 [friendship_test teen savage] If {player_name} ran the family for a day, what breaks first? (The budget; Bedtime; Dinner; Everyone's patience)
+R0741 [friendship_test teen funny] The last chair is broken. What is {player_name}'s plan? (Sit anyway; Fight for a good one; Sit on the floor proudly; Share)
+R0742 [friendship_test normal wholesome] What would {player_name} save for a time capsule? (A drawing; A recipe; A joke; A ticket stub)
+R0743 [friendship_test normal savage] If caught with the last biscuit, what is {player_name}'s defence? (It was stale; I was checking it; Someone gave it to me; What biscuit?)
+R0744 [friendship_test normal awkward] {player_name} is caught talking to themselves. Excuse? (Practising; Talking to the pet; Singing; No excuse at all)
+R0745 [friendship_test teen wholesome] What would make {player_name} feel most celebrated? (A surprise; A handmade card; A day together; Favourite food)
+R0746 [friendship_test teen savage] How long can {player_name} keep quiet in a silent challenge? (Ten seconds; One minute; Five minutes; Forever, suspiciously)
+R0747 [friendship_test normal wholesome] What family rule would {player_name} make if in charge for a day? (Longer meals together; No chores; Story time daily; Everyone says thank you)
+R0748 [friendship_test teen wholesome] How would {player_name} cheer up {target_name} without saying anything? (Sit nearby; Make a silly face; Bring food)
+R0749 [friendship_test normal nostalgic] As a little child, where did {player_name} probably hide? (Under a bed; Behind curtains; In a cupboard; In plain sight)
+R0750 [friendship_test teen awkward] A gift is clearly re-wrapped. What does {player_name} say? (Nothing; Love it; Is this familiar?)
+R0751 [friendship_test normal awkward] {player_name} walks into a glass door. What comes first? (Check who saw; Apologise to it; Rub nose; Laugh)
+R0752 [friendship_test teen awkward] The group goes quiet and looks at {player_name}. What comes out? (A fact; A joke; A weird noise; Nothing)
+R0753 [friendship_test teen savage] Which of these is {player_name} secretly most competitive about? (Being right; Being funny; Being liked; Being first)
+R0754 [friendship_test teen awkward] A secret slips from {player_name}. What's the cover story? (It was a joke; Different person; Sudden coughing fit)
+R0755 [friendship_test normal funny] {player_name} can talk to one creature. Which? (A whale; An owl; The family dog; An ant)
+R0756 [friendship_test normal funny] Which would {player_name} be, if this table were a ship's crew? (Bossy captain; Cheerful cook; Sleepy lookout; Ship's cat)
+R0757 [friendship_test normal funny] Given a day as a giant, what would {player_name} do? (Carry the family; Paddle in the sea; Rearrange houses; Nap across a field)
+R0758 [friendship_test normal wholesome] What helps {player_name} most after a rotten day? (Company; Quiet; A laugh; Something tasty)
+R0759 [friendship_test teen wholesome] {target_name} has had a rough day. What would {player_name} offer first? (A snack; A joke; A listening ear; Some space)
+R0760 [friendship_test normal icebreaker] Which would {player_name} choose on a ship's first day? (Steer; Cook; Climb the mast; Nap)
+R0761 [friendship_test teen wholesome] {player_name} gets a free Saturday with {sibling_name}. Who decides the plan? ({player_name}; {sibling_name}; A coin; Nobody, they argue)
+R0762 [friendship_test teen funny] Which unwritten rule would {player_name} defend to the end? (Call the front seat; No spoilers; Last biscuit goes halves; Finders keepers)
+R0763 [friendship_test teen funny] Choose the lock for {player_name}'s secret diary. (Tiny padlock; Riddle; Guard dog; No lock, just bad handwriting)
+R0764 [friendship_test normal nostalgic] Which old-fashioned thing would {player_name} enjoy? (Writing letters; Board games by lamplight; Making jam; Telling long tales)
+R0765 [friendship_test normal savage] What would {player_name}'s sibling say they exaggerate? (Their scores; Their tiredness; Their helpfulness; Their stories)
+R0766 [friendship_test normal wholesome] Faced with a sad friend, what would {player_name} try? (Make them laugh; Just listen; Bring food; Plan a distraction)
+R0767 [friendship_test normal awkward] {player_name} spills water at a fancy table. First reaction? (Apologise lots; Blame the table; Quietly cover it; Burst out laughing)
+R0768 [friendship_test normal funny] {player_name} finds a talking suitcase. What do they do first? (Interview it; Close it fast; Teach it jokes; Sell it to a museum)
+R0769 [friendship_test normal icebreaker] What would {player_name} put on a flag about themselves? (An animal; A food; A tool; A star)
+R0770 [friendship_test teen nostalgic] Which superstition did little {player_name} probably follow? (Cracks in paving; Lucky socks; Counting stairs; Holding breath)
+R0771 [friendship_test teen nostalgic] Which would {player_name} watch again forever? (An old cartoon; A family video; A school play; A childhood film)
+R0772 [friendship_test teen icebreaker] Which would {player_name} choose for a secret friendship signal? (Ear tug; Cough; Eyebrow; Code word)
+R0773 [friendship_test teen savage] {player_name} loses three games in a row. What now? (Demands a rematch; Blames luck; Changes the rules; Laughs it off)
+R0774 [friendship_test normal funny] If {player_name} ran a zoo, what goes wrong first? (Penguins escape; They name everyone; Gift shop takes over; They adopt a goat)
+R0775 [friendship_test normal wholesome] Who would {player_name} go to first with good news? (A parent; A sibling; A grandparent; A friend)
+R0776 [friendship_test teen wholesome] What would {player_name} save from their own life for a grandchild? (A story; A recipe; A game; A piece of advice)
+R0777 [friendship_test normal funny] How would {player_name} greet royalty? (A deep bow; A handshake; Total silence; A nervous joke)
+R0778 [friendship_test teen funny] Pick the job {player_name} gets in the group's secret society. (Code maker; Snack guard; Lookout; Dramatic narrator)
+R0779 [friendship_test teen awkward] Someone waves at {player_name}, but maybe not at them. What happens? (Waves big; Tiny wave; Fixes hair instead)
+R0780 [friendship_test normal funny] Which hat would {player_name} wear to run the world? (Crown; Chef hat; Explorer hat; Sleeping cap)
+R0781 [friendship_test teen awkward] {player_name} hears their own name from another room. What do they do? (Go and ask; Listen secretly; Assume trouble)
+R0782 [friendship_test normal savage] How long would {player_name} keep a secret hiding place secret? (Forever; One day; Until asked; They would show it off)
+R0783 [friendship_test normal funny] How does {player_name} hide something precious? (Inside a sock; In a book; Under the mattress; Somewhere they forget)
+R0784 [friendship_test teen icebreaker] Which would {player_name} choose as a secret hideout? (Attic; Library corner; Tree house; Under the stairs)
+R0785 [friendship_test teen wholesome] Which keepsake from the group would {player_name} hold on to longest? (A silly drawing; A shared ticket; A bracelet; An inside joke)
+R0786 [friendship_test teen icebreaker] What gets {player_name} talking for an hour? (A theory; Animals; A game; Something from childhood)
+R0787 [friendship_test normal funny] Pick the role {player_name} would take in a treasure hunt. (Map holder; Digger; Snack carrier; The one who wanders off)
+R0788 [friendship_test teen nostalgic] What would {player_name} put in a memory jar from this year? (A joke; A song; A ticket; A crumb of chaos)
+R0789 [friendship_test normal funny] Which space job would {player_name} take? (Pilot; Alien greeter; Moon gardener; Snack officer)
+R0790 [friendship_test normal awkward] {player_name} laughs at a joke they did not get. Then? (Explain it wrongly; Change subject; Confess; Laugh more)
+R0791 [friendship_test teen savage] How late will {player_name} really be when they say "two minutes"? (Actually two; Ten; Forty; Never arrives)
+R0792 [friendship_test teen funny] Choose the most likely reason {player_name} starts laughing in silence. (A memory; Someone's face; A squeaky chair; No reason at all)
+R0793 [friendship_test teen wholesome] What does {player_name} do when a friend is left out? (Invites them in; Sits with them; Cracks a joke; Waits and checks later)
+R0794 [friendship_test normal icebreaker] Which story would {player_name} rather listen to? (A mystery; A comedy; A true family tale; A space adventure)
+R0795 [friendship_test teen nostalgic] What did little {player_name} most want to be? (Vet; Astronaut; Performer; Something unexpected)
+R0796 [friendship_test teen wholesome] What does {player_name} need after a long week? (Quiet; Laughter; A proper talk; Snacks)
+R0797 [friendship_test teen nostalgic] Which tradition would {player_name} be sad to lose? (Birthday rituals; Holiday games; Sunday food; Bedtime sayings)
+R0798 [friendship_test teen wholesome] Which would mean more to {player_name}? (Friend remembers a detail; Friend defends them; Friend saves them a place)
+R0799 [friendship_test teen funny] If {player_name} vanished for ten minutes, where would they be? (Raiding the kitchen; Petting an animal; Lost; Plotting something)
+R0800 [friendship_test teen savage] Which would {player_name} miss most from {sibling_name}? (Their jokes; Their things; Their chaos; Honestly nothing)
+R0801 [friendship_test teen nostalgic] Which part of being small does {player_name} miss most? (Naps; Imaginary games; No homework; Being carried)
+R0802 [friendship_test normal nostalgic] What would {player_name} miss most about being six? (No worries; Naps; Big birthdays; Believing in magic)
+R0803 [friendship_test teen savage] In a group project, {player_name} is mostly which person? (The boss; The quiet worker; The late hero; The snack break)
+R0804 [friendship_test teen savage] Which role would {player_name} get in a mystery story? (Detective; Suspect; Witness who saw nothing; First to scream)
+R0805 [friendship_test teen funny] Ten years from now, what will {player_name} still be saying? ("Five more minutes"; "Trust me"; "I knew that"; "Wait, what?")
+R0806 [friendship_test teen wholesome] Choose what {player_name} would plan for the whole group. (Picnic indoors; Game night; Film marathon; Craft chaos)
+R0807 [friendship_test teen wholesome] If {target_name} won a prize, what would {player_name} do? (Cheer loudly; Make a banner; Tell everyone; Ask to borrow it)
+R0808 [friendship_test teen savage] How does {player_name} react to being proved wrong? (Gracefully; Argues anyway; Changes the story; Sudden silence)
+R0809 [friendship_test normal funny] What would {player_name}'s robot twin get wrong? (The laugh; The bedtime; The manners; The snack choice)
+R0810 [friendship_test normal funny] In a silent room, {player_name}'s tummy rumbles. What then? (Blame the chair; Announce lunch; Cough loudly; Laugh first)
+R0811 [friendship_test normal funny] Choose {player_name}'s signature secret signal. (A nose tap; An owl hoot; A raised eyebrow; A very fake sneeze)
+R0812 [friendship_test normal funny] If shrunk to thumb size, where would {player_name} go first? (The biscuit tin; A dolls' house; Someone's pocket; The bathroom sink)
+R0813 [friendship_test normal icebreaker] What makes {player_name} warm up to someone? (Kindness to animals; A silly joke; Good listening; Shared snacks)
+R0814 [friendship_test normal awkward] {player_name} waves at someone who was not waving. What next? (Pretend to stretch; Keep waving; Laugh; Walk away fast)
+R0815 [friendship_test normal nostalgic] Which story about {player_name} do the elders tell most? (A funny mistake; A clever saying; A big mess; A brave moment)
+R0816 [friendship_test teen funny] What would a fortune teller tell {player_name}? (Great fame; Many pets; A lost sock returns; Beware of stairs)
+R0817 [friendship_test teen wholesome] Which quality does {player_name} want friends to remember them for? (Loyal; Funny; Brave; Calm)
+R0818 [friendship_test teen icebreaker] Guess {player_name}'s party position. (Beside the food; In the middle of games; With the family pet; Planning the exit)
+R0819 [friendship_test normal nostalgic] Ask little {player_name} what they wanted for a birthday. Which answer? (A real pony; A huge cake; Staying up late; A secret den)
+R0820 [friendship_test normal funny] What would {player_name} name a pet octopus? (Something royal; A food name; A person's name; A silly noise)
+R0821 [friendship_test normal wholesome] What would {player_name} want their grandchildren to call them? (A classic name; A silly name; Their first name; Something invented by a toddler)
+R0822 [friendship_test normal awkward] {player_name} forgets a name mid-chat. What is their move? (Say "my friend"; Ask straight out; Wait for someone else; Guess bravely)
+R0823 [friendship_test teen awkward] {player_name} forgets a name mid-chat. What's the move? (Ask again; Avoid using names; Guess wildly)
+R0824 [friendship_test teen icebreaker] Ten years on, where does {player_name} picture themselves? (Big city; Quiet village; Travelling; Still in their room)
+R0825 [friendship_test teen awkward] When a teacher asks for volunteers, {player_name} becomes what? (Invisible; Eager; Very interested in shoes)
+R0826 [friendship_test teen icebreaker] What would {player_name} change about school tomorrow? (Start time; Seating; Lunch; Homework)
+R0827 [friendship_test teen icebreaker] Which school club would {player_name} secretly join? (Cloud watching; Competitive baking; Mystery solving; Nap society)
+R0828 [friendship_test teen savage] Which excuse would {player_name} use for unfinished homework? (Lost it; Misheard; Family chaos; Honest confession)
+R0829 [friendship_test teen funny] What would {player_name} rule first if made head of school? (Longer lunch; No early starts; Class pets; Nap room)
+R0830 [friendship_test teen nostalgic] Which old school moment would {player_name} replay? (Sports day; A play; A class pet visit; Last day of term)
+R0831 [friendship_test normal wholesome] How does {player_name} show they care? (Doing jobs; Saying it; Giving things; Spending time)
+R0832 [friendship_test teen funny] Which title suits a film about {player_name}'s week? (The Missing Pen; Late Again; Snack Wars; The Quiet Plot)
+R0833 [friendship_test normal icebreaker] Which sea creature matches {player_name} best? (Dolphin; Crab; Jellyfish; Sea turtle)
+R0834 [friendship_test teen savage] Picking teams: when does {player_name} expect to be chosen? (First; Middle; Last; They pick themselves)
+R0835 [friendship_test teen icebreaker] Where would {player_name} rather be on a school trip coach? (Front; Middle; Back; Asleep anywhere)
+R0836 [friendship_test teen funny] Which strange pet matches {player_name}'s personality? (Sleepy sloth; Nosy goose; Dramatic goat; Shy gecko)
+R0837 [friendship_test normal savage] What would {player_name} be worst at on a space station? (Staying quiet; Tidying; Sharing; Following rules)
+R0838 [hot_seat teen reckless] {player_name}, hand out seats on a rescue boat and explain who rows.
+R0839 [hot_seat teen mysterious] What childhood rumour did you fully believe and spread proudly?
+R0840 [hot_seat adult mysterious] What's an unsolved mystery from your childhood that still bothers you?
+R0841 [hot_seat normal mysterious] {player_name}, which childhood memory are you no longer sure really happened?
+R0842 [hot_seat teen deep] {player_name}, which "last time" from childhood did you not notice happening?
+R0843 [hot_seat adult funny] Which childhood object did you treat like a person, and what was its job?
+R0844 [hot_seat normal funny] {player_name}, you have a time machine for one childhood moment. Which one gets a redo?
+R0845 [hot_seat teen mysterious] What's the creepiest toy you ever owned, and where is it now?
+R0846 [hot_seat teen mysterious] If an old tree near your childhood home could talk, what would it remember?
+R0847 [hot_seat teen funny] {player_name}, which chore would you invent a fake illness for?
+R0848 [hot_seat adult savage] Which of your opinions about food would get you voted out of dinner?
+R0849 [hot_seat normal deep] {player_name}, what did your grandparents or elders give you that is not a thing?
+R0850 [hot_seat adult deep] What's something about your parents that only made sense when you grew up?
+R0851 [hot_seat teen savage] {player_name}, tell us your least fair advantage and why you keep using it.
+R0852 [hot_seat teen savage] {player_name}, admit which game you only win because the rules are yours.
+R0853 [hot_seat teen savage] Who here talks a big game and vanishes when it starts?
+R0854 [hot_seat teen savage] {player_name}, what's your most dramatic overreaction to losing a board game?
+R0855 [hot_seat teen funny] Which childhood game would you still play with total, serious commitment?
+R0856 [hot_seat teen funny] What was your signature move in a game everyone now forbids?
+R0857 [hot_seat teen funny] What rule did you invent mid-game just to stop yourself losing?
+R0858 [hot_seat adult deep] Which apology did you wait for and then realise you no longer needed?
+R0859 [hot_seat teen reckless] {player_name}, give a brutally honest review of your own bedroom.
+R0860 [hot_seat adult awkward] What's the strangest thing you've said to fill a silence in a lift?
+R0861 [hot_seat adult funny] {player_name}, what would a manual for living with {partner_name} say on page one?
+R0862 [hot_seat adult savage] {player_name}, how would a stuck lift reveal your true personality?
+R0863 [hot_seat adult deep] What do you hope people say about you in a kitchen afterwards?
+R0864 [hot_seat adult savage] {player_name}, what would your exes agree on about your cooking?
+R0865 [hot_seat adult funny] What do you do when you think nobody can hear you in the kitchen?
+R0866 [hot_seat adult funny] {player_name}, which couple here would you pick to assemble your furniture?
+R0867 [hot_seat teen mysterious] {player_name}, what would be in the locked box of your deepest hobby?
+R0868 [hot_seat adult funny] What would the museum of your childhood put in its main glass case?
+R0869 [hot_seat teen mysterious] Is there a number, song or sign you treat as lucky? Explain yourself.
+R0870 [hot_seat adult romantic] Which song makes you think of someone you'd rather not mention?
+R0871 [hot_seat adult funny] What would your funeral playlist accidentally reveal about you?
+R0872 [hot_seat adult reckless] What would you loudly confess if the music suddenly stopped right now?
+R0873 [hot_seat adult mysterious] What's a theory about a neighbour you've never dared to test?
+R0874 [hot_seat teen mysterious] What did the dark corner of your old bedroom turn into at night?
+R0875 [hot_seat teen mysterious] What's a sound you heard at night that you still can't explain?
+R0876 [hot_seat normal awkward] {player_name}, what tiny mistake still pops into your head at night?
+R0877 [hot_seat normal deep] {player_name}, which person from your family's past would you most like to meet?
+R0878 [hot_seat normal awkward] {player_name}, have you ever been very wrong about someone at first meeting?
+R0879 [hot_seat adult awkward] {player_name}, tell the group about your worst moment meeting your partner's people.
+R0880 [hot_seat adult savage] {player_name}, which compliment would you disbelieve completely, coming from us?
+R0881 [hot_seat adult spicy] {player_name}, what compliment about {partner_name}'s looks do you not say enough?
+R0882 [hot_seat adult awkward] {player_name}, whose compliment left you unable to form a sentence?
+R0883 [hot_seat adult reckless] Which compliment do you secretly want from someone at this table?
+R0884 [hot_seat adult deep] {player_name}, what do you owe your partner an honest "thank you" for enduring?
+R0885 [hot_seat adult romantic] {player_name}, take us through the minute before your first kiss.
+R0886 [hot_seat adult romantic] {partner_name} is listening: what would you thank them for that they never notice?
+R0887 [hot_seat normal awkward] {player_name}, when did your best manners completely abandon you?
+R0888 [hot_seat teen reckless] {player_name}, crown the funniest person here and accept the consequences.
+R0889 [hot_seat teen awkward] {player_name}, what praise did you accept for something you didn't do?
+R0890 [hot_seat teen awkward] What have you apologised to by accident, like a chair?
+R0891 [hot_seat adult spicy] {player_name}, what's something you like that {partner_name} discovered by accident?
+R0892 [hot_seat adult funny] {player_name}, what was your most ridiculous attempt to bump into {partner_name} "accidentally"?
+R0893 [hot_seat adult savage] What's your worst habit as a guest, according to you, honestly?
+R0894 [hot_seat teen savage] {player_name}, what's your friends' most accurate complaint about you?
+R0895 [hot_seat normal savage] {player_name}, rank us from best to worst at acting surprised.
+R0896 [hot_seat teen awkward] {player_name}, what present did you react to with truly terrible acting?
+R0897 [hot_seat teen deep] {player_name}, which person your age do you quietly admire?
+R0898 [hot_seat teen savage] {player_name}, admit which hobby you quit because you weren't instantly brilliant.
+R0899 [hot_seat teen savage] {player_name}, which friend takes the longest to admit defeat, and prove it.
+R0900 [hot_seat teen savage] {player_name}, who do you copy without admitting it?
+R0901 [hot_seat adult spicy] What's a harmless fantasy date you've never admitted wanting?
+R0902 [hot_seat adult romantic] {player_name}, what's something {partner_name} does that you still find adorable?
+R0903 [hot_seat teen deep] {player_name}, what's one thing you wish adults asked you about more?
+R0904 [hot_seat teen deep] What scares you a little and excites you about being an adult?
+R0905 [hot_seat teen mysterious] If your reflection gave one piece of advice, what would worry you?
+R0906 [hot_seat normal mysterious] {player_name}, what secret would you happily keep from an alien?
+R0907 [hot_seat adult reckless] {player_name}, deliver your most dramatic declaration of love, no laughing allowed.
+R0908 [hot_seat adult mysterious] What's something you've never been caught doing, but almost were?
+R0909 [hot_seat adult deep] What's a fear of being a burden that you've never said aloud?
+R0910 [hot_seat teen funny] {player_name}, which animal do you secretly think disapproves of you?
+R0911 [hot_seat teen funny] {player_name}, who's your unofficial enemy in the animal kingdom?
+R0912 [hot_seat teen deep] Which grown-up saying turned out to be annoyingly correct?
+R0913 [hot_seat teen savage] {player_name}, what would your sibling say is your most annoying power?
+R0914 [hot_seat adult savage] {player_name}, when did you lose an argument and keep arguing anyway?
+R0915 [hot_seat adult funny] {player_name}, when did you try to be smooth and completely fall apart?
+R0916 [hot_seat adult savage] {player_name}, rate your partner's flat-pack temper out of ten and explain.
+R0917 [hot_seat adult funny] {player_name}, what nonsense do you say to your own appliances?
+R0918 [hot_seat teen funny] {player_name}, which fictional world would reject your application, and why?
+R0919 [hot_seat adult savage] {player_name}, which habit of yours would a future archaeologist find baffling?
+R0920 [hot_seat adult funny] {player_name}, how do you argue about directions, and who is usually lost?
+R0921 [hot_seat teen funny] Who did you have imaginary arguments with as a child, and did you win?
+R0922 [hot_seat adult deep] {player_name}, which argument ended up making you feel closer than before?
+R0923 [hot_seat adult funny] {player_name}, which argument did you continue only because you were hungry?
+R0924 [hot_seat adult awkward] {player_name}, how hard did you try to seem relaxed around {partner_name} early on?
+R0925 [hot_seat adult funny] What's a skill you pretend not to have, to avoid being asked?
+R0926 [hot_seat normal deep] {player_name}, what would you like to be asked about more often?
+R0927 [hot_seat adult awkward] {player_name}, what did you assume you two shared, until you found out?
+R0928 [hot_seat adult awkward] Which of your flirting attempts would you like struck from the record?
+R0929 [hot_seat adult spicy] What kind of attention makes you go quiet and a bit warm?
+R0930 [hot_seat adult spicy] Which phrase, said quietly, would get your complete attention?
+R0931 [hot_seat adult spicy] What's the sweetest way someone ever tried to get your attention?
+R0932 [hot_seat adult spicy] What did you notice first about the last person you found attractive?
+R0933 [hot_seat adult spicy] What makes someone instantly more attractive, even if it sounds ridiculous?
+R0934 [hot_seat adult funny] {player_name}, what's your most elaborate way of avoiding small talk?
+R0935 [hot_seat adult deep] {player_name}, what has {partner_name} taught you to enjoy that you once avoided?
+R0936 [hot_seat normal funny] {player_name}, which sea creature is your true self, and what gives it away?
+R0937 [hot_seat teen mysterious] What object of yours do you feel weirdly unable to throw away?
+R0938 [hot_seat adult reckless] {player_name}, what's the most outrageous flirting you got away with?
+R0939 [hot_seat teen mysterious] Which dream keeps coming back, and what do you think it wants?
+R0940 [hot_seat adult awkward] When did you last walk confidently the wrong way and refuse to turn back?
+R0941 [hot_seat teen deep] What's a friendship you miss, and would you want it back?
+R0942 [hot_seat teen awkward] {player_name}, what thing do you do badly but insist you're great at?
+R0943 [hot_seat adult awkward] When did you hold a door so long that it became a commitment?
+R0944 [hot_seat teen mysterious] Have you ever felt sure someone was behind you? What did you do?
+R0945 [hot_seat normal savage] {player_name}, whose excuses in this family do you never believe?
+R0946 [hot_seat teen mysterious] Do you believe any "if you do that, something happens" warnings still?
+R0947 [hot_seat adult deep] What did you believe about love at nineteen that now makes you smile?
+R0948 [hot_seat adult funny] What's your least reasonable demand of people who sit beside you?
+R0949 [hot_seat adult savage] {player_name}, which of your excuses has the best track record?
+R0950 [hot_seat teen savage] {player_name}, what's your sneakiest trick for getting the best portion?
+R0951 [hot_seat normal funny] {player_name}, which object in your room knows your best secrets?
+R0952 [hot_seat teen deep] {player_name}, what would you want your best friend to say about you?
+R0953 [hot_seat teen deep] {player_name}, what's something you're better at than you let people see?
+R0954 [hot_seat adult savage] {player_name}, name one thing you are objectively better at, with {partner_name} listening.
+R0955 [hot_seat adult romantic] Who was your first big crush, and what did you do about it?
+R0956 [hot_seat teen mysterious] Which place in your home still makes you walk a bit faster?
+R0957 [hot_seat adult awkward] What's the worst timing your body has ever had?
+R0958 [hot_seat adult reckless] {player_name}, make one bold promise to {partner_name} with witnesses present.
+R0959 [hot_seat adult reckless] What's the boldest thing you'd say to a queue jumper with no consequences?
+R0960 [hot_seat adult reckless] {player_name}, what's the boldest thing you've said to someone you fancied?
+R0961 [hot_seat teen savage] {player_name}, which opinion would you defend even if everyone here booed?
+R0962 [hot_seat adult mysterious] Which friend's life would you secretly read a whole book about?
+R0963 [hot_seat adult reckless] What's a trick you use to get out of boring conversations?
+R0964 [hot_seat teen awkward] {player_name}, what's the longest you've kept something borrowed without mentioning it?
+R0965 [hot_seat adult romantic] {player_name}, what do you brag about when {partner_name} is out of the room?
+R0966 [hot_seat normal deep] {player_name}, who made you feel brave when you needed it?
+R0967 [hot_seat adult awkward] {player_name}, which of your couple rules do you secretly break?
+R0968 [hot_seat normal mysterious] {player_name}, what strange little ritual brings you luck?
+R0969 [hot_seat adult awkward] Which silence in your life was the longest, and who broke it?
+R0970 [hot_seat teen savage] Which friendship rule have you definitely broken, {player_name}?
+R0971 [hot_seat adult reckless] {player_name}, which house rule have you broken most shamelessly?
+R0972 [hot_seat teen mysterious] Have you ever had a dream that came oddly close to true? Spill.
+R0973 [hot_seat adult spicy] What kind of date would make you cancel everything else for another one?
+R0974 [hot_seat teen deep] What are you pretending not to care about right now, {player_name}?
+R0975 [hot_seat teen awkward] Which grown-up caught you doing something embarrassing but harmless?
+R0976 [hot_seat adult awkward] When were you caught mid-performance by someone who never mentioned it?
+R0977 [hot_seat adult spicy] What's your weakness: a slow touch, a clever line or a certain smile?
+R0978 [hot_seat adult funny] If your chair could talk, what would it say you do too much?
+R0979 [hot_seat teen funny] What would the chair you're sitting on say about your posture today?
+R0980 [hot_seat adult reckless] Who here would you challenge to a duel of compliments, and why?
+R0981 [hot_seat teen reckless] Give your honest ranking of everyone's chances in a silent competition.
+R0982 [hot_seat teen deep] {player_name}, when did someone being kind completely change your mood?
+R0983 [hot_seat teen mysterious] Which family story changes slightly every time someone tells it?
+R0984 [hot_seat adult deep] When did somebody's tiny kindness change your whole week?
+R0985 [hot_seat normal deep] {player_name}, what have you changed your mind about since you were little?
+R0986 [hot_seat adult savage] {player_name}, which household crime would you charge {partner_name} with today?
+R0987 [hot_seat adult mysterious] {player_name}, which of your partner's secrets of charm have you still not cracked?
+R0988 [hot_seat adult awkward] {player_name}, what is the cheesiest thing you have honestly meant?
+R0989 [hot_seat adult romantic] When did you feel most chosen by someone?
+R0990 [hot_seat teen reckless] {player_name}, deliver your honest closing speech if this group disbanded tonight.
+R0991 [hot_seat teen funny] Which secret code or made-up word did you once think was genius?
+R0992 [hot_seat adult mysterious] Which coincidence in your life still feels suspiciously well planned?
+R0993 [hot_seat adult awkward] Who did you once mistake for someone else and fully commit to?
+R0994 [hot_seat adult deep] {player_name}, what does commitment look like to you now, in one example?
+R0995 [hot_seat adult funny] Who is your longest-running rival who has no idea you're competing?
+R0996 [hot_seat adult savage] {player_name}, which friend here do you secretly compete with, and at what?
+R0997 [hot_seat teen funny] Which tiny thing makes you irrationally competitive, {player_name}?
+R0998 [hot_seat teen awkward] What's the most confident you've ever been while completely wrong, {player_name}?
+R0999 [hot_seat teen awkward] {player_name}, when did you confidently sit in completely the wrong place?
+R1000 [hot_seat adult reckless] Which social rule do you find completely pointless and happily ignore?
+R1001 [hot_seat adult romantic] What small thing could someone do that would completely win you over?
+R1002 [hot_seat adult spicy] {player_name}, are you more dangerous when shy or when confident? Explain.
+R1003 [hot_seat adult savage] {player_name}, which part of your routine would confuse a visiting scientist?
+R1004 [hot_seat adult savage] {player_name}, which habit would make your partner lose a couples contest instantly?
+R1005 [hot_seat adult funny] Who in your life would win a contest for most exhausting goodbyes?
+R1006 [hot_seat teen awkward] What's the longest you've continued a mistake because correcting it felt weird?
+R1007 [hot_seat adult deep] What conversation do you keep rehearsing but never start?
+R1008 [hot_seat adult savage] What's the fussiest thing about you that you defend with total conviction?
+R1009 [hot_seat adult funny] What's your relationship with the last biscuit, really?
+R1010 [hot_seat teen funny] {player_name}, what would your ten-year-old self think is cool about you now?
+R1011 [hot_seat normal savage] {player_name}, who copies your jokes and gets more laughs?
+R1012 [hot_seat teen mysterious] What strange little rule do you follow when walking or counting things?
+R1013 [hot_seat adult funny] {player_name}, rank both couples' teamwork out loud, yours included, honestly.
+R1014 [hot_seat normal savage] {player_name}, which of us would be the first you'd leave on Mars, kindly of course?
+R1015 [hot_seat teen reckless] Pick one person to defend you in court over eating the last slice.
+R1016 [hot_seat adult funny] {player_name}, which object in your home would you defend in court?
+R1017 [hot_seat teen savage] {player_name}, what do you criticise others for but do yourself?
+R1018 [hot_seat adult awkward] What's your most memorable moment of crying over something ridiculous?
+R1019 [hot_seat adult funny] What's the most unreasonable thing you demand of a perfect cup of tea?
+R1020 [hot_seat adult mysterious] What's the most curious thing you've overheard and never followed up?
+R1021 [hot_seat adult deep] What part of your daily routine would you be heartbroken to lose?
+R1022 [hot_seat normal funny] {player_name}, how would you survive one day as a tiny person in this house?
+R1023 [hot_seat normal mysterious] {player_name}, if you vanished for a day, where would we look last?
+R1024 [hot_seat adult romantic] What did someone say to you that you still replay on slow days?
+R1025 [hot_seat normal mysterious] {player_name}, what do you daydream about when someone is telling a long story?
+R1026 [hot_seat adult deep] What small decision unexpectedly shaped who is in your life now?
+R1027 [hot_seat adult funny] Which person at a queue have you silently declared your enemy, and why?
+R1028 [hot_seat normal funny] {player_name}, defend your most ridiculous habit to the jury.
+R1029 [hot_seat teen deep] What's a family habit you'll definitely keep when you're older?
+R1030 [hot_seat adult funny] Which of your inventions, habits or rules deserves its own instruction manual?
+R1031 [hot_seat adult deep] {player_name}, where do you two differ most, and why does it work?
+R1032 [hot_seat adult spicy] What's the difference between someone being nice and you being smitten?
+R1033 [hot_seat teen deep] {player_name}, what would ten-year-old you be disappointed you stopped doing?
+R1034 [hot_seat teen deep] What's something you've forgiven that the other person doesn't know about?
+R1035 [hot_seat adult reckless] What's one thing you flirt with the idea of doing but keep postponing?
+R1036 [hot_seat adult savage] {player_name}, what did you stop doing with friends and pretend you outgrew?
+R1037 [hot_seat teen funny] {player_name}, what superstition do you follow while pretending you don't?
+R1038 [hot_seat adult funny] What's the most dramatic thing you've done over a very small inconvenience?
+R1039 [hot_seat teen mysterious] {player_name}, which of your own old drawings or stories puzzles you now?
+R1040 [hot_seat adult mysterious] If one locked drawer of yours opened tonight, what would raise questions?
+R1041 [hot_seat adult romantic] What's a dream evening you'd plan if nothing could possibly go wrong?
+R1042 [hot_seat adult deep] {player_name}, have you ever nearly said "I love you" too early? Explain.
+R1043 [hot_seat teen deep] {player_name}, whose laugh do you try hardest to earn?
+R1044 [hot_seat adult funny] {player_name}, which of your friends did {partner_name} win over too easily?
+R1045 [hot_seat adult romantic] {player_name}, what made you sure {partner_name} was worth the effort?
+R1046 [hot_seat teen funny] {player_name}, what's the most elaborate plan you made for something tiny?
+R1047 [hot_seat adult deep] {player_name}, which memory would you give {partner_name} if they forgot everything else?
+R1048 [hot_seat adult romantic] {player_name}, explain to the group why nobody else could handle you like {partner_name}.
+R1049 [hot_seat normal savage] {player_name}, whose hiding places are frankly embarrassing?
+R1050 [hot_seat adult funny] Which household item do you have a genuine emotional relationship with?
+R1051 [hot_seat adult funny] What's the weirdest rule you silently enforce on visitors?
+R1052 [hot_seat adult reckless] What's a grudge you're enjoying far too much to give up?
+R1053 [hot_seat normal funny] {player_name}, what would the title of this evening's family legend be?
+R1054 [hot_seat adult funny] Which everyday thing do you take far too seriously, and since when?
+R1055 [hot_seat teen savage] {player_name}, which of your excuses has been used so often it's retired?
+R1056 [hot_seat adult reckless] What's the most shameless thing you've done for a free extra portion?
+R1057 [hot_seat teen awkward] What's your go-to face when someone tells you a story you've heard?
+R1058 [hot_seat adult mysterious] What do you suspect your family tells guests about you?
+R1059 [hot_seat teen mysterious] {player_name}, what do you suspect your family hides from you, like snacks?
+R1060 [hot_seat adult funny] {player_name}, which person in your family likes {partner_name} more than you?
+R1061 [hot_seat teen deep] Who in your family understands you without many words, and how?
+R1062 [hot_seat adult funny] What would a sitcom version of you be famous for yelling?
+R1063 [hot_seat adult spicy] What did someone do with their hands that you noticed far too much?
+R1064 [hot_seat adult romantic] What moment made you realise you liked someone far more than planned?
+R1065 [hot_seat teen awkward] {player_name}, when did you pretend to understand something for far too long?
+R1066 [hot_seat adult spicy] {player_name}, which outfit of your partner's should be worn far more often?
+R1067 [hot_seat adult romantic] What's your favourite ordinary moment with someone you love?
+R1068 [hot_seat adult funny] What's the pettiest thing you've done to protect your favourite seat?
+R1069 [hot_seat adult romantic] Who taught you what being looked after feels like?
+R1070 [hot_seat teen deep] What made you feel properly proud this year, even if nobody noticed?
+R1071 [hot_seat adult mysterious] {player_name}, what do you think {partner_name} has never realised about your feelings?
+R1072 [hot_seat adult romantic] What's your idea of being swept off your feet on an ordinary Wednesday?
+R1073 [hot_seat adult deep] When have you felt most at home somewhere that wasn't yours?
+R1074 [hot_seat adult awkward] {player_name}, what did you hide about yourself for the first few months?
+R1075 [hot_seat teen savage] {player_name}, whose style of losing do you find funniest here?
+R1076 [hot_seat teen mysterious] {player_name}, what would you rather not find out about your own future?
+R1077 [hot_seat adult spicy] What's a tiny gesture that you find wildly intimate?
+R1078 [hot_seat teen savage] Which of your "nearly finished" projects will never be finished, {player_name}?
+R1079 [hot_seat normal funny] {player_name}, what invention would fix your mornings?
+R1080 [hot_seat adult romantic] {player_name}, which moment made your stomach flip long after you got together?
+R1081 [hot_seat adult reckless] Who here would you pick to help you flirt, and why not yourself?
+R1082 [hot_seat adult spicy] What do people misread about you when you are actually flirting?
+R1083 [hot_seat adult mysterious] What did you once suspect was haunted, hidden or following you?
+R1084 [hot_seat normal mysterious] {player_name}, is there a rule you still follow without knowing why?
+R1085 [hot_seat teen reckless] Say which person here you'd follow as a leader, and why not the others.
+R1086 [hot_seat teen funny] Which food did you hate passionately and now secretly love?
+R1087 [hot_seat teen funny] Which nickname have you worked hardest to make people forget, {player_name}?
+R1088 [hot_seat teen awkward] {player_name}, what's your strategy when someone forgets you were talking?
+R1089 [hot_seat adult deep] What are you learning, slowly, to forgive yourself for?
+R1090 [hot_seat adult romantic] {player_name}, what has another couple here done that you found genuinely sweet?
+R1091 [hot_seat adult mysterious] What's something you found once and still wonder who left it there?
+R1092 [hot_seat teen funny] Which of your friends would you let pick your future home, and why not?
+R1093 [hot_seat adult awkward] {player_name}, what did your friends have to hear about before you two got together?
+R1094 [hot_seat adult deep] {player_name}, what do you hope your friends see when they watch you two?
+R1095 [hot_seat teen funny] What would your friendship group's official secret signal actually be, {player_name}?
+R1096 [hot_seat adult romantic] {player_name}, why {partner_name}? Answer without "nice", "funny" or "kind".
+R1097 [hot_seat adult deep] {player_name}, when did {partner_name} see you at your worst and stay gentle?
+R1098 [hot_seat adult awkward] What's the longest you've let a wrong name stand before giving up?
+R1099 [hot_seat teen deep] What's a risk you're glad you took, even a small social one?
+R1100 [hot_seat teen funny] What's your most ridiculous theory about where the other sock goes?

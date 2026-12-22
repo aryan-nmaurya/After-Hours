@@ -1,0 +1,1492 @@
+## truth cat=couple_romantic_questions
+romantic|2|{player_name}, what tiny thing did {partner_name} do that completely melted you?||couple
+romantic|2|{player_name}, which look from {partner_name} means "I love you" without a word?||couple
+deep|3|{player_name}, when did you first think this one might actually last?||couple
+romantic|2|{player_name}, what does {partner_name} do half asleep that you secretly adore?||couple
+wholesome|2|{player_name}, what ordinary day with {partner_name} would you happily live twice?||couple
+mysterious|2|{player_name}, what has {partner_name} done in one of your dreams that you still remember?||couple
+romantic|2|{player_name}, which sound in your home tells you {partner_name} is in a good mood?||couple
+deep|3|{player_name}, what did you stop worrying about once {partner_name} came along?||couple
+romantic|2|What is the least romantic moment when you suddenly felt very in love?||couple
+wholesome|2|{player_name}, what does {partner_name} do for you that nobody else would think of?||couple
+awkward|3|What did you pretend to enjoy early on, just to keep them interested?||couple
+romantic|3|{player_name}, what were you wearing when {partner_name} could not stop looking?||couple
+deep|3|{player_name}, which worry of yours does {partner_name} know how to shrink?||couple
+nostalgic|2|{player_name}, what did {partner_name} say early on that you replayed all week?||couple
+romantic|2|{player_name}, which of your partner's habits would you miss first on a trip alone?||couple
+funny|2|{player_name}, what is the sweetest thing {partner_name} has done badly?||couple
+romantic|2|Which song turns you two soppy, even in the middle of chores?||couple
+wholesome|2|{player_name}, what did {partner_name} remember that you thought they had totally forgotten?||couple
+deep|3|{player_name}, how has {partner_name} changed the way you treat yourself?||couple
+romantic|2|What is one thing your partner does while concentrating that you cannot resist?||couple
+funny|2|{player_name}, what nickname from {partner_name} do you pretend to hate but love?||couple
+mysterious|3|{player_name}, what did you know about {partner_name} before they told you?||couple
+romantic|2|{player_name}, which small ritual of yours would you fight to keep forever?||couple
+deep|3|What did your partner forgive so easily that you were surprised?||couple
+wholesome|2|{player_name}, when {partner_name} is ill, what care do they secretly expect from you?||couple
+romantic|2|Which errand feels like a date only because you do it together?||couple
+spicy|3|{player_name}, what does {partner_name} do with their voice that gets your attention?||couple
+romantic|2|What is the best thing your partner has ever said by complete accident?||couple
+deep|3|{player_name}, what do you hope {partner_name} still does when you are both eighty?||couple
+awkward|2|What compliment from your partner do you still have no idea how to take?||couple
+romantic|2|{player_name}, what did {partner_name} carry, fix or save for you that stuck with you?||couple
+nostalgic|2|{player_name}, which of your early dates was secretly a disaster you now love?||couple
+wholesome|2|What do you two do that would look very strange to any visitor?||couple
+romantic|2|{player_name}, how can you tell {partner_name} missed you without them saying it?||couple
+deep|3|When did your partner take your side and it really mattered to you?||couple
+funny|2|{player_name}, what would {partner_name} have to do to win instant forgiveness today?||couple
+
+## finish cat=couple_romantic_questions
+romantic|2|I knew you liked me back when you ___||couple
+romantic|2|The most attractive boring thing you do is ___||couple
+wholesome|2|Our home feels like ours mainly because of ___||couple
+deep|3|Around you I no longer have to pretend that ___||couple
+romantic|2|If I could bottle one moment with you, it would be ___||couple
+funny|2|I would marry you all over again, but not your ___||couple
+wholesome|2|The way you say goodnight makes me ___||couple
+nostalgic|2|The first time I saw your room, I thought ___||couple
+romantic|2|You look most like yourself when you are ___||couple
+funny|2|I fell for your charm and stayed for your ___||couple
+deep|3|The thing I never want us to stop doing is ___||couple
+romantic|3|My heart does something embarrassing whenever you ___||couple
+wholesome|2|On a terrible day, the first thing I want from you is ___||couple
+awkward|2|I act annoyed, but I actually love it when you ___||couple
+romantic|2|Our love story would be called ___||couple
+funny|2|The most romantic thing you could do this week, honestly, is ___||couple
+deep|3|Before you, I did not know that love could ___||couple
+nostalgic|2|The smell that takes me straight back to our beginning is ___||couple
+romantic|2|I secretly show you off whenever people mention ___||couple
+wholesome|2|You make the dull parts of life better by ___||couple
+funny|2|The animal we become together on a lazy Sunday is ___||couple
+romantic|2|When you laugh that particular laugh, I want to ___||couple
+deep|3|I trust you completely with everything, including my ___||couple
+
+## wyr cat=couple_romantic_questions
+romantic|2|Would you rather get breakfast in bed or find dinner cooked after a long day?|Breakfast in bed;Dinner ready|couple
+funny|2|Would you rather be serenaded badly or danced for badly by your partner?|Bad serenade;Bad dance|couple
+romantic|2|Would you rather relive your first date or jump ahead to your fiftieth anniversary?|First date;Fiftieth|couple
+wholesome|2|Would you rather have a partner who warms your side of the bed or your towel?|Warm bed;Warm towel|couple
+funny|2|Would you rather get a love poem that rhymes terribly or a very serious speech?|Terrible poem;Serious speech|couple
+romantic|3|Would you rather slow dance in the kitchen or stay under one blanket till noon?|Kitchen dance;Blanket till noon|couple
+deep|3|Would you rather always know when your partner is sad, or exactly why?|Know when;Know why|couple
+romantic|2|Would you rather be surprised with a weekend away or a whole weekend doing nothing?|Weekend away;Doing nothing|couple
+funny|2|Would you rather share one tiny blanket forever or one very small umbrella?|Tiny blanket;Small umbrella|couple
+wholesome|2|Would you rather grow old running a little shop together or a messy garden?|Little shop;Messy garden|couple
+mysterious|3|Would you rather dream about your partner every night or have them dream of you?|I dream of them;They dream of me|couple
+romantic|2|Would you rather hear "I am proud of you" or "I missed you" tonight?|Proud of you;Missed you|couple
+funny|2|Would you rather your love story became a soap opera or a cartoon?|Soap opera;Cartoon|couple
+romantic|2|Would you rather receive one grand gesture a year or a tiny one daily?|One grand;Tiny daily|couple
+deep|3|Would you rather your partner always cheer you up or always sit with you in it?|Cheer me up;Sit with me|couple
+spicy|3|Would you rather be woken by forehead kisses or by someone whispering compliments?|Forehead kisses;Whispered compliments|couple
+wholesome|2|Would you rather inherit your partner's patience or their confidence?|Patience;Confidence|couple
+romantic|2|Would you rather find little notes in your pockets or snacks in your bag?|Love notes;Secret snacks|couple
+funny|2|Would you rather your partner narrate your whole morning or sing all their replies?|Narrate;Sing|couple
+romantic|2|Would you rather have your partner's full attention for an hour or company all day?|Full attention;All day|couple
+awkward|2|Would you rather be praised loudly at dinner or quietly squeezed under the table?|Loud praise;Quiet squeeze|couple
+romantic|2|Would you rather renew your vows on a beach or at your own kitchen table?|Beach;Kitchen table|couple
+
+## tot cat=couple_romantic_questions
+romantic|2|Which is sweeter: saving you the last bite, or cooking your comfort food?|Last bite;Comfort food|couple
+romantic|2|What says love more: warming your cold feet, or killing the spider?|Cold feet;Spider duty|couple
+funny|2|{player_name}, pick the better apology from {partner_name}: dessert or a silly dance?|Dessert;Silly dance|couple
+wholesome|2|Falling asleep mid-chat: adorable or insulting?|Adorable;Insulting|couple
+romantic|2|Is being missed or being admired more romantic?|Being missed;Being admired|couple
+funny|2|Stealing the hoodie or stealing the warm spot: which is true love?|Hoodie;Warm spot|couple
+romantic|2|Waiting up for you, or leaving the light on and a snack?|Waiting up;Light and snack|couple
+wholesome|2|Love you more: the one who listens or the one who fixes it?|Listener;Fixer|couple
+spicy|3|A long stare across a room or a whisper in the ear?|Long stare;Whisper|couple
+romantic|2|Surprise visit at lunch or surprise clean house after work?|Lunch visit;Clean house|couple
+wholesome|2|Holding hands on the sofa or feet in each other's lap?|Hands;Feet in lap|couple
+funny|2|Who has the harder job, the romantic one or the practical one?|Romantic one;Practical one|couple
+
+## rapid cat=couple_romantic_questions
+romantic|2|Quick, {player_name}: {partner_name}'s best feature, their sweetest habit, their funniest face.||couple
+romantic|2|Three words each for how your partner makes you feel, no repeats.||couple
+funny|2|No pausing, {player_name}: {partner_name} as a season, a pudding, a piece of furniture.||couple
+romantic|3|Go: your partner's best kiss moment, best hug moment, best look.||couple
+wholesome|2|Name your partner's comfort food, comfort show and comfort spot, quickly.||couple
+icebreaker|1|In five seconds, say what you noticed first about your partner.||couple
+romantic|2|Finish fast: love is a warm ___, a shared ___, a quiet ___.||couple
+funny|2|Speed round for {player_name}: rate {partner_name}'s flirting, cooking and listening.||couple
+romantic|2|One word each for your first date, your best date, your next date.||couple
+wholesome|2|Point fast, both of you: who says sorry first, who hugs longer?||couple
+
+## hot cat=couple_romantic_questions
+romantic|2|{player_name}, what made you sure {partner_name} was worth the effort?||couple
+deep|3|{player_name}, what have you never properly thanked {partner_name} for?||couple
+romantic|3|{player_name}, which moment made your stomach flip long after you got together?||couple
+funny|2|{player_name}, how hard did you try to seem cool around {partner_name}?||couple
+deep|4|{player_name}, when did {partner_name} see you at your worst and stay gentle?||couple
+romantic|2|{player_name}, what do you brag about when {partner_name} is out of the room?||couple
+awkward|3|{player_name}, what is the cheesiest thing you have honestly meant?||couple
+spicy|3|{player_name}, what does {partner_name} do that turns you shy again?||couple
+mysterious|3|{player_name}, what did you wish for before {partner_name} that they turned out to be?||couple
+
+## ttl cat=couple_romantic_questions
+romantic|2|{player_name}, tell two truths and one lie about how you fell for {partner_name}.||couple
+funny|2|Give two truths and a lie about your own attempts at being romantic.||couple
+mysterious|2|Two truths and one lie about dreams you have had about your partner.||couple
+nostalgic|2|{player_name}, two truths and a lie about your first week of liking each other.||couple
+
+## nhie cat=couple_romantic_questions
+romantic|2|Never have I ever watched my partner sleep and felt ridiculously soft about it.||couple
+romantic|2|Never have I ever rehearsed something sweet to say and then chickened out.||couple
+awkward|2|Never have I ever teared up at something my partner did that was tiny.||couple
+funny|2|Never have I ever smelled my partner's clothes because I missed them.||couple
+romantic|2|Never have I ever cancelled other plans just to stay in with my partner.||couple
+
+## wyr cat=couple_romantic_questions
+romantic|2|Would you rather your partner guess your mood perfectly or your dinner order?|Mood;Dinner order|couple
+wholesome|2|Would you rather have matching cosy slippers or a secret handshake?|Slippers;Secret handshake|couple
+funny|2|Would you rather be carried to bed or tucked in with a dramatic bedtime story?|Carried;Bedtime story|couple
+romantic|3|Would you rather get a kiss every time you leave a room or return?|Leaving;Returning|couple
+deep|3|Would you rather remember every happy day together or relive one perfectly?|Remember all;Relive one|couple
+
+## truth cat=couple_romantic_questions
+romantic|2|What did your partner do on a journey that made you feel looked after?||couple
+wholesome|2|{player_name}, which of {partner_name}'s weird phrases have you started saying yourself?||couple
+romantic|3|{player_name}, when does {partner_name} look unfairly good without even trying?||couple
+deep|3|What fear about relationships did your partner quietly prove wrong?||couple
+funny|2|Which of your partner's "helpful" acts made things worse but melted you anyway?||couple
+romantic|2|{player_name}, what would you name the feeling when {partner_name} reaches for your hand?||couple
+nostalgic|2|What silly object from your early days would you never let go?||couple
+romantic|2|{player_name}, what do you do to get {partner_name}'s attention without asking?||couple
+wholesome|2|Which friend or relative first noticed how smitten you were, and how?||couple
+deep|3|{player_name}, what kind of old couple do you secretly want you two to be?||couple
+romantic|2|What did your partner cook, however badly, that you still think about fondly?||couple
+spicy|3|What is the most distracting thing your partner does while you pretend to work?||couple
+romantic|2|{player_name}, what would you write on {partner_name}'s trophy for best partner moment?||couple
+mysterious|2|Which coincidence between you two still feels a bit suspicious?||couple
+funny|2|{player_name}, what totally unromantic sentence from {partner_name} makes you feel loved?||couple
+wholesome|2|What does your partner do in the last five minutes before sleep?||couple
+
+## finish cat=couple_romantic_questions
+funny|2|The exact moment I knew I was stuck with you was ___||couple
+romantic|2|If we had one extra hour today, I would spend it ___||couple
+wholesome|2|You take care of me in a sneaky way when you ___||couple
+romantic|2|The hug I need most from you is the one after ___||couple
+deep|3|What I hope our future selves say about these years is ___||couple
+funny|2|I love you more than sleep, but slightly less than ___||couple
+romantic|2|The place on your face I could look at all day is ___||couple
+nostalgic|2|Something we did when we were new that we should bring back is ___||couple
+
+## tot cat=couple_romantic_questions
+funny|2|Dreaming your partner was rude: forgive them at breakfast, or stay cross?|Forgive;Stay cross|couple
+romantic|2|Better gift: the thing you mentioned once, or something you never imagined?|Mentioned once;Never imagined|couple
+wholesome|2|Who is more romantic, the one who plans or the one who says yes?|Planner;Yes-sayer|couple
+romantic|2|Sharing one pair of earphones or sharing one dessert spoon?|Earphones;Spoon|couple
+nostalgic|2|{player_name}, would {partner_name} replay the first hello or the first kiss?|First hello;First kiss|couple
+
+## truth cat=couple_romantic_questions
+romantic|2|{player_name}, what did {partner_name} do the day you thought "keep this one"?||couple
+wholesome|2|What is your partner's quiet way of making up after a squabble?||couple
+deep|3|{player_name}, which part of your life feels lighter because {partner_name} shares it?||couple
+funny|2|What did you once do to look accidentally gorgeous for your partner?||couple
+romantic|2|Which expression of your partner's do you keep replaying in your head?||couple
+mysterious|3|What does your partner still do that you cannot quite figure out, and adore?||couple
+deep|3|{player_name}, what promise has {partner_name} kept without ever making it out loud?||couple
+nostalgic|2|Which food still tastes like the early days of you two?||couple
+romantic|2|{player_name}, what would you rescue first from your shared keepsakes, and why?||couple
+
+## wyr cat=couple_romantic_questions
+funny|2|Would you rather have your dreams about each other shown at breakfast or kept secret?|Shown;Secret|couple
+romantic|2|Would you rather your first meeting happen again in summer rain or winter snow?|Summer rain;Winter snow|couple
+wholesome|2|Would you rather nap tangled together or wake early for a slow breakfast?|Tangled nap;Slow breakfast|couple
+romantic|2|Would you rather be the one who falls first or the one who falls harder?|First;Harder|couple
+deep|3|Would you rather hear your partner's first impression of you or their latest one?|First impression;Latest one|couple
+
+## hot cat=couple_romantic_questions
+romantic|2|{player_name}, describe the face {partner_name} makes right before saying something sweet.||couple
+deep|3|{player_name}, which argument ended up making you feel closer than before?||couple
+spicy|3|{player_name}, which outfit of your partner's should be worn far more often?||couple
+funny|2|{player_name}, when did you try to be smooth and completely fall apart?||couple
+
+## finish cat=couple_romantic_questions
+romantic|2|The quietest way I say I love you is ___||couple
+wholesome|2|It means everything that I never have to ask you to ___||couple
+funny|2|My love for you survived even the day you ___||couple
+romantic|2|If your hugs had a flavour, they would taste like ___||couple
+deep|3|The version of me you bring out is ___||couple
+romantic|2|The next memory I want us to make is ___||couple
+
+## rapid cat=couple_romantic_questions
+romantic|2|Snap answers: your partner's best word, best noise and best silly walk.||couple
+funny|2|Fast, {player_name}: {partner_name}'s romance style in three film genres.||couple
+
+## dare cat=romantic_dares_kissing
+romantic|2|{player_name}, hold {partner_name}'s hand until your next turn, or skip.||couple light
+romantic|2|{player_name}, give {partner_name} a ten-second hug, or pass with optional applause.||couple hug
+romantic|4|{player_name}, kiss {partner_name} on the cheek like you are very proud, optional.||couple cheek
+romantic|5|Optional: {player_name}, give {partner_name} the kiss you would give after a week apart.||couple lip
+wholesome|2|{player_name}, rest your head on {partner_name}'s shoulder for one round, or skip.||couple light
+romantic|2|{player_name}, look at {partner_name} and describe their eyes like a poet.||couple
+funny|2|{player_name}, propose to {partner_name} again using only objects on the table.||couple
+romantic|2|{player_name}, ask {partner_name} to dance for twenty seconds, or skip.||couple hug
+spicy|3|{player_name}, whisper to {partner_name} what you noticed about them tonight.||couple
+funny|2|{player_name}, flirt with {partner_name} as if you are both extremely old.||couple
+romantic|4|{player_name}, plant three tiny cheek kisses on {partner_name}, or skip them.||couple cheek
+wholesome|2|{player_name}, trace a secret word on {partner_name}'s palm; they guess, optional.||couple light
+romantic|2|{player_name}, invent a new pet name for {partner_name} and use it all round.||couple
+funny|2|{player_name}, serenade {partner_name} with one made-up line about their socks.||couple
+romantic|2|{player_name}, give {partner_name} your most hopeless lovesick sigh.||couple
+spicy|3|{player_name}, give {partner_name} your smoulder until one of you cracks.||couple
+romantic|2|{player_name}, bow and offer {partner_name} something from the table as treasure.||couple
+wholesome|2|{player_name}, fix {partner_name}'s hair the way you secretly like it, optional.||couple light
+romantic|5|{player_name}, count to three with {partner_name}, then share one soft kiss, optional.||couple lip
+funny|2|{player_name}, act out how {partner_name} looks when they want a kiss.||couple
+romantic|4|{player_name}, kiss the back of {partner_name}'s hand, then their cheek, or skip.||couple cheek
+romantic|2|{player_name}, hug {partner_name} from behind while naming one thing you love, optional.||couple hug
+funny|2|{player_name}, win {partner_name} over with the worst pick-up line you can invent.||couple
+wholesome|2|{player_name}, squeeze {partner_name}'s hand once for each thing you adore, or skip.||couple light
+romantic|2|{player_name}, tell {partner_name} one thing you want to do together this month.||couple
+spicy|3|{player_name}, say {partner_name}'s name the way that always works on them.||couple
+romantic|2|{player_name}, introduce {partner_name} to the table as if they are royalty.||couple
+funny|3|{player_name}, recreate the face you made before your first kiss.||couple
+romantic|5|Optional: {player_name}, kiss {partner_name} like the credits are about to roll.||couple lip
+wholesome|2|{player_name}, give {partner_name} a ten-second shoulder rub, or skip it.||couple light
+romantic|2|{player_name}, give {partner_name} a compliment using only food words.||couple
+funny|2|{player_name}, fan {partner_name} like a film star and praise their hard work.||couple
+romantic|4|Optional: {player_name}, leave one cheek kiss wherever {partner_name} points.||couple cheek
+romantic|2|{player_name}, foreheads together with {partner_name} for five quiet seconds, or skip.||couple light
+spicy|3|{player_name}, wink at {partner_name} until they admit it still works.||couple
+romantic|2|{player_name}, recite a two-line wedding vow about the washing up.||couple
+funny|2|{player_name}, mime the moment you realised {partner_name} was cute.||couple
+wholesome|2|{player_name}, thank {partner_name} for one chore with a dramatic award speech.||couple
+romantic|2|{player_name}, give {partner_name} the hug you save for bad days, or skip.||couple hug
+romantic|2|{player_name}, hum your couple song and pull {partner_name} close, optional.||couple hug
+funny|2|{player_name}, try to make {partner_name} blush using only your eyebrows.||couple
+romantic|4|{player_name}, give {partner_name} a slow cheek kiss and a fast one; optional.||couple cheek
+romantic|5|{player_name}, let {partner_name} choose: a quick peck, a long kiss, or skip.||couple lip
+wholesome|2|{player_name}, draw a heart on {partner_name}'s wrist with one finger, or skip.||couple light
+spicy|3|{player_name}, tell {partner_name} which part of their smile gets you.||couple
+romantic|2|{player_name}, pretend you just met and ask {partner_name} out, nervously.||couple
+funny|2|{player_name}, narrate {partner_name}'s next movement like a swooning wildlife presenter.||couple
+romantic|2|{player_name}, hold both of {partner_name}'s hands and make one small promise, optional.||couple light
+funny|2|{player_name}, declare your love to {partner_name} in an opera voice.||couple
+romantic|4|Optional, {player_name}: kiss {partner_name}'s forehead, nose and cheek in order.||couple cheek
+wholesome|2|{player_name}, ask {partner_name} what they need tonight and repeat it back warmly.||couple
+romantic|2|{player_name}, sit as close to {partner_name} as possible until your turn, optional.||couple light
+spicy|3|{player_name}, give {partner_name} one sentence that would make them leave the party early.||couple
+romantic|2|{player_name}, toast your partner with any cup and a very soppy sentence.||couple
+funny|2|{player_name}, kneel and ask {partner_name} for their hand in washing up.||couple
+romantic|5|Optional: each of you close your eyes, {player_name} and {partner_name}, then kiss.||couple lip
+wholesome|2|{player_name}, hold {partner_name} while they complain about one tiny thing, or skip.||couple hug
+romantic|2|{player_name}, mouth a secret message to {partner_name} and let them guess.||couple
+spicy|3|{player_name}, show the table the exact look that means "later" to {partner_name}.||couple
+funny|2|{player_name}, do your most romantic slow-motion walk toward {partner_name}.||couple
+romantic|2|{player_name}, describe {partner_name}'s hands as if selling a rare antique.||couple
+romantic|4|{player_name}, kiss {partner_name}'s cheek mid-sentence while they talk, or skip.||couple cheek
+wholesome|2|{player_name}, give {partner_name} a comfy cushion throne and serve a compliment.||couple
+romantic|2|{player_name}, link little fingers with {partner_name} and swear one sweet oath, optional.||couple light
+funny|2|{player_name}, fall slowly into {partner_name}'s arms like a fainting duchess, or skip.||couple hug
+romantic|2|{player_name}, make up a haiku about {partner_name}'s morning face.||couple
+spicy|4|{player_name}, whisper where your next kiss should land; {partner_name} decides, optional.||couple cheek
+romantic|2|{player_name}, gaze at {partner_name} without speaking while the table counts ten.||couple
+funny|2|{player_name}, give {partner_name} a weather forecast for tonight's romance.||couple
+romantic|5|{player_name}, kiss {partner_name} the way you wish your first one went, optional.||couple lip
+wholesome|2|{player_name}, warm {partner_name}'s hands between yours and name a wish, or skip.||couple light
+romantic|2|{player_name}, hand {partner_name} an invisible ring and explain the invisible stone.||couple
+funny|2|{player_name}, speak only in rhyming flattery to {partner_name} until your next turn.||couple
+romantic|2|{player_name}, hug {partner_name} until one of you laughs, or pass; optional.||couple hug
+spicy|3|{player_name}, lean close to {partner_name} and order dessert in your flirtiest voice.||couple
+romantic|2|{player_name}, tell {partner_name} about them as if they were not listening.||couple
+wholesome|2|{player_name}, give {partner_name} one coupon for a favour they can use tonight.||couple
+romantic|4|{player_name}, kiss {partner_name} on whichever cheek they offer first, or skip.||couple cheek
+funny|2|{player_name}, show how you sneak a hug while {partner_name} is busy, optional.||couple hug
+romantic|2|{player_name}, salute {partner_name} and report your love like urgent news.||couple
+funny|2|{player_name}, assemble an imaginary bouquet for {partner_name}, naming every ridiculous flower.||couple
+romantic|2|{player_name}, button, zip or straighten something for {partner_name} very tenderly, optional.||couple light
+spicy|3|{player_name}, tell {partner_name} the thing they wear that ruins your concentration.||couple
+wholesome|2|{player_name}, promise {partner_name} one breakfast and describe it lovingly.||couple
+romantic|4|{player_name}, give {partner_name} a cheek kiss that lasts three whole seconds, optional.||couple cheek
+funny|2|{player_name}, court {partner_name} like a very polite character from an old novel.||couple
+romantic|2|{player_name}, lean your head on {partner_name} and confess today's softest thought, optional.||couple light
+chaotic|2|{player_name}, do a tiny victory dance because {partner_name} chose you.||couple
+romantic|2|{player_name}, ask {partner_name} for their autograph as your number one fan.||couple
+romantic|5|Optional: {player_name}, steal one quick kiss from {partner_name} with their yes.||couple lip
+funny|2|{player_name}, audition for the role of {partner_name}'s partner all over again.||couple
+wholesome|2|{player_name}, give {partner_name} your "it will be fine" hug, or skip.||couple hug
+spicy|3|{player_name}, lower your voice and read the nearest label to {partner_name}.||couple
+romantic|2|{player_name}, fold a napkin into any gift and present it to {partner_name}.||couple
+romantic|2|{player_name}, rock {partner_name} gently side to side while humming, optional.||couple hug
+funny|2|{player_name}, make {partner_name} a solemn promise about never sharing the blanket fairly.||couple
+romantic|4|{player_name}, kiss {partner_name}'s temple and tell them what it means, optional.||couple cheek
+wholesome|2|{player_name}, clink knuckles with {partner_name} and invent a couple victory move, optional.||couple light
+romantic|2|{player_name}, tell the table how {partner_name} looked the first morning you noticed.||couple
+funny|2|{player_name}, interview {partner_name} about what it is like to be so kissable.||couple
+romantic|2|{player_name}, ask {partner_name} "still mine?" in your most hopeful voice.||couple
+spicy|4|{player_name}, share the slowest cheek kiss you can without laughing, optional.||couple cheek
+wholesome|2|{player_name}, list three things you will do for {partner_name} when they are old.||couple
+romantic|2|{player_name}, hold your partner's gaze and say your favourite memory in one breath.||couple
+funny|2|{player_name}, do an advert selling {partner_name}'s hugs to the whole table.||couple
+romantic|5|{player_name}, kiss {partner_name} once for hello and once for goodnight, or skip.||couple lip
+chaotic|2|{player_name}, recreate a romantic film scene with {partner_name} using a spoon.||couple
+romantic|2|{player_name}, let {partner_name} pick your next pose together and hold it, optional.||couple light
+wholesome|2|{player_name}, check {partner_name}'s comfort: adjust their cushion, ask one kind question.||couple
+spicy|3|{player_name}, pay {partner_name} a compliment you would normally save for private.||couple
+romantic|2|{player_name}, spell something lovely to {partner_name} one dramatic letter at a time.||couple
+funny|3|{player_name}, demonstrate your "I want a cuddle" hints while {partner_name} scores them.||couple
+romantic|4|{player_name}, peck {partner_name}'s cheek, then pretend it never happened; optional.||couple cheek
+wholesome|2|{player_name}, pat {partner_name}'s back and say "you did well today", or skip.||couple light
+romantic|2|{player_name}, show how you would greet {partner_name} at an airport, optional hug.||couple hug
+romantic|2|{player_name}, name a star on the ceiling after {partner_name} with a speech.||couple
+funny|2|{player_name}, act jealous of the blanket that gets to hold {partner_name}.||couple
+spicy|3|{player_name}, tell {partner_name} what you would do with one free evening together.||couple
+romantic|5|Optional: {player_name}, give {partner_name} the softest kiss you can manage.||couple lip
+wholesome|2|{player_name}, hand {partner_name} the best seat and tuck them in, or skip.||couple light
+romantic|2|{player_name}, sing {partner_name}'s name to any lullaby tune.||couple
+funny|2|{player_name}, attempt a suave hair flip to seduce {partner_name}, bald or not.||couple
+romantic|2|{player_name}, slow dance with {partner_name} to the table humming badly, or skip.||couple hug
+spicy|3|{player_name}, give {partner_name} a look, then explain exactly what it asked.||couple
+romantic|2|{player_name}, give {partner_name} a title, a crown gesture and one royal privilege.||couple
+wholesome|2|{player_name}, tell {partner_name} one way they made your week easier.||couple
+romantic|4|Optional: {player_name}, kiss both of {partner_name}'s cheeks like a fond farewell.||couple cheek
+funny|2|{player_name}, try to hand-feed {partner_name} an imaginary grape, very seriously.||couple
+romantic|2|{player_name}, tuck your arm through {partner_name}'s and stroll two imaginary steps, optional.||couple light
+chaotic|3|{player_name}, woo {partner_name} with only animal noises until they accept.||couple
+
+## wyr cat=romantic_dares_kissing
+romantic|3|Would you rather have one long kiss a day or twenty tiny ones?|One long;Twenty tiny|couple
+spicy|3|Would you rather be kissed when you least expect it or after a slow build-up?|Surprise;Build-up|couple
+funny|2|Would you rather sneeze right before a kiss or laugh right in the middle?|Sneeze;Laugh|couple
+romantic|2|Would you rather have a forehead kiss or a hug from behind right now?|Forehead kiss;Back hug|couple
+romantic|3|Would you rather kiss in a quiet kitchen or under one umbrella in rain?|Kitchen;Umbrella|couple
+funny|2|Would you rather kiss a partner with freezing hands or with icy feet?|Cold hands;Icy feet|couple
+spicy|3|Would you rather your partner flirt with words or with long looks all evening?|Words;Looks|couple
+romantic|2|Would you rather get a morning cuddle or a goodnight one, forever?|Morning;Night|couple
+funny|2|Would you rather have every kiss announced by a trumpet or applauded afterwards?|Trumpet;Applause|couple
+romantic|3|Would you rather replay your first kiss exactly or redo it with today's skill?|Replay;Redo|couple
+
+## tot cat=romantic_dares_kissing
+romantic|2|Big spoon or little spoon: which one is secretly in charge?|Big;Little|couple
+funny|2|A kiss with garlic breath or a kiss with a very cold nose?|Garlic;Cold nose|couple
+romantic|3|Better ambush: a kiss at the sink or a hug in the hallway?|Sink kiss;Hallway hug|couple
+wholesome|2|{player_name}, does {partner_name} want cuddles first or space first after work?|Cuddles;Space|couple
+spicy|3|What works better on you, a whispered compliment or a slow smile?|Whisper;Smile|couple
+romantic|2|Goodbye kiss in a rush or no kiss but a proper long hug?|Rushed kiss;Long hug|couple
+funny|2|Who starts more cuddles but claims the other one did?|I do;They do|couple
+romantic|2|Hand on the back or head on the shoulder: which melts you faster?|Hand;Head|couple
+romantic|3|Candlelit kiss planned for days or a clumsy one in pyjamas?|Candlelit;Pyjamas|couple
+chaotic|2|Cuddling in a heatwave: romantic commitment or plain madness?|Commitment;Madness|couple
+
+## truth cat=romantic_dares_kissing
+romantic|3|Where was your most memorable kiss together, and why does it win?||couple
+funny|2|{player_name}, what went hilariously wrong during a romantic moment with {partner_name}?||couple
+spicy|4|{player_name}, what kind of kiss from {partner_name} ends every argument?||couple
+romantic|3|{player_name}, how did you know {partner_name} was about to kiss you first?||couple
+awkward|3|Who made the first move, and how badly did the other one miss the hints?||couple
+romantic|2|What kind of hug from your partner can fix almost any day?||couple
+
+## nhie cat=romantic_dares_kissing
+romantic|3|Never have I ever pretended to be cold just to get a cuddle.||couple
+funny|2|Never have I ever missed my partner's lips and kissed their chin or nose.||couple
+spicy|4|Never have I ever delayed leaving home because one kiss turned into several.||couple
+awkward|3|Never have I ever leaned in for a kiss while they were reaching for snacks.||couple
+
+## dare cat=romantic_dares_kissing
+romantic|4|{player_name}, kiss {partner_name}'s cheek and make a wish on it, optional.||couple cheek
+funny|2|{player_name}, rehearse welcoming {partner_name} home from space, hug optional.||couple hug
+romantic|2|{player_name}, pour your partner an imaginary tea and add one sweet truth.||couple
+spicy|3|{player_name}, ask {partner_name} for a kiss rain check using your smoothest words.||couple
+romantic|5|{player_name}, ask "may I?" and, only on a yes, kiss {partner_name}; optional.||couple lip
+wholesome|2|{player_name}, straighten an invisible crown on {partner_name} and say why they earned it.||couple
+funny|2|{player_name}, guard {partner_name} from all harm with a cushion for one round.||couple
+romantic|2|{player_name}, show {partner_name} your "come here" face and see what happens, optional.||couple
+chaotic|2|{player_name}, confess undying love to {partner_name} while acting out rowing a boat.||couple
+romantic|2|{player_name}, dedicate your next win or loss to {partner_name}, hand on heart.||couple
+
+## dare cat=multi_couple_challenges
+funny|2|Each couple, re-enact your last argument about directions in twenty seconds.||couple multi
+funny|2|Every couple: invent a silent signal that means "rescue me from this chat".||couple multi
+chaotic|2|All couples, mime assembling a wardrobe until one of you quits.||couple multi
+romantic|2|One couple at a time, show the look that means "I adore you".||couple multi
+funny|2|Couples, act out finding one biscuit left and who gets it.||couple multi
+wholesome|2|In turn, each pair names the couple comfort food and defends it.||couple multi
+romantic|2|Each couple holds hands and agrees on one sweet memory in ten seconds, optional.||couple multi light
+funny|2|Each pair performs your reactions when someone spoils a show you share.||couple multi
+chaotic|2|Couples, say the same takeaway order together on three, no planning.||couple multi
+wholesome|2|Show us, couple by couple, how you sit on your sofa at home.||couple multi
+funny|2|Both partners: act out each other hunting for lost keys, each couple in turn.||couple multi
+romantic|4|Optional round: each couple trades one cheek kiss with a sound effect.||couple multi cheek
+funny|2|Each couple, give your relationship a jingle and sing it proudly.||couple multi
+chaotic|2|Partners, back to back: each couple draws "our home" in the air together.||couple multi
+romantic|2|Take turns, couples: finish your partner's favourite story in one breath.||couple multi
+funny|2|Couples, demonstrate your blanket tug-of-war with a napkin, very dramatically.||couple multi
+wholesome|2|Every pair invents a three-move handshake and must use it all night.||couple multi
+romantic|2|Each couple, slow dance with just your shoulders for ten seconds, optional.||couple multi light
+funny|2|Each duo shows how one of you wakes the other, with full acting.||couple multi
+chaotic|2|Couples, pack an imaginary suitcase together, narrating every disagreement aloud.||couple multi
+funny|2|Pairs, show the face each of you makes when the other says "we need talk".||couple multi
+romantic|5|Optional: each couple shares one kiss while everyone else looks politely away.||couple multi lip
+funny|2|Partners swap roles: each couple replays this morning as each other.||couple multi
+wholesome|2|Each couple, agree on a secret word for "I am proud of you".||couple multi
+chaotic|2|Couples race to hum your shared song in perfect unison.||couple multi
+funny|2|Each couple, perform the "where shall we eat?" scene as a tragedy.||couple multi
+romantic|2|Every couple strikes the pose you would want as a statue.||couple multi
+funny|2|Pairs, mime loading a dishwasher while one of you supervises and sighs.||couple multi
+romantic|2|Each couple gives each other a quick squeeze and names one win this week, optional.||couple multi hug
+funny|2|Each couple, act out parking the car with one very helpful passenger.||couple multi
+chaotic|2|Couples, clap once if you agree who snores; argue until you clap.||couple multi
+wholesome|2|Partners, each couple trades one sincere thank you for something tiny.||couple multi
+funny|2|Each couple, demonstrate how a plant dies in your care and who mourns.||couple multi
+romantic|2|Couples, recreate your first hello, lines and nervous faces included.||couple multi
+funny|2|Each pair stages the fake "we should get going" performance for leaving a party.||couple multi
+chaotic|2|Couples, wrap an imaginary awkward gift together using four hands.||couple multi
+spicy|3|Each couple, show your flirting styles: one tries, the other reacts.||couple multi
+funny|2|Couples, give a ten-second news report on your most recent household crisis.||couple multi
+wholesome|2|Each couple agrees which weather best describes your relationship this week.||couple multi
+romantic|2|Each couple: foreheads together, count to five without giggling, optional.||couple multi light
+funny|2|Each couple, show who steers the trolley and who sneaks things in.||couple multi
+chaotic|2|Couples, one feeds lines, one lip-syncs: propose to each other again.||couple multi
+romantic|2|Each couple, take turns completing "you make me feel" until someone blushes.||couple multi
+funny|2|Couples, perform your snooze-button negotiations like a courtroom drama.||couple multi
+wholesome|2|Each couple plans a perfect rainy day aloud in exactly four steps.||couple multi
+funny|2|Each couple, act the moment one of you says "I'm fine" unconvincingly.||couple multi
+romantic|3|Couples, hold one long stare; first pair to laugh serves the others compliments.||couple multi
+chaotic|2|Each couple, carry an invisible sofa up invisible stairs, commentary required.||couple multi
+funny|2|Every couple reveals your pet voice by ordering one thing in it.||couple multi
+
+## five cat=multi_couple_challenges
+competitive|2|Each couple, name 3 things you have argued about while assembling furniture.||couple multi
+funny|2|Couples in turn, name 3 foods that fix your partner's bad mood.||couple multi
+chaotic|2|Each pair, name 3 places your remote control has turned up.||couple multi
+funny|2|Both of you, name 3 phrases that mean "I'm not ready yet".||couple multi
+icebreaker|2|Every couple: name 3 things you both love, alternating, no repeats.||couple multi
+funny|2|Couples, name 3 noises your partner makes that nobody warned you about.||couple multi
+chaotic|2|Each couple, name 3 things currently waiting to be fixed at home.||couple multi
+competitive|2|One couple at a time, name 3 films you have both fallen asleep during.||couple multi
+funny|2|Partners, name 3 excuses your other half uses to skip chores.||couple multi
+awkward|2|In pairs, name 3 gifts that did not land the way you hoped.||couple multi
+funny|2|Each couple, name 3 things your partner refuses to throw away.||couple multi
+competitive|2|Couples, name 3 meals you can cook together without a fight.||couple multi
+chaotic|2|Name 3 ways your partner reacts to a spider, each couple separately.||couple multi
+funny|2|Each couple names 3 nicknames you have used, even the retired ones.||couple multi
+icebreaker|1|Quickly, couples, name 3 firsts you shared, one breath each.||couple multi
+funny|2|Couples, name 3 signs that your partner is secretly hungry.||couple multi
+competitive|2|Each pair must name 3 dates that cost almost nothing.||couple multi
+awkward|2|Every couple, name 3 things you pretend not to hear each other say.||couple multi
+chaotic|2|Each couple, name 3 weekend plans that collapsed into napping.||couple multi
+funny|2|Couple by couple, name 3 sayings your partner gets hilariously wrong.||couple multi
+
+## rapid cat=multi_couple_challenges
+chaotic|2|Each couple, point together: who drives, who navigates, who sulks?||couple multi
+funny|2|Couples, answer at once: whose side of the bed is the better one?||couple multi
+competitive|2|Both partners shout your anniversary month, one couple at a time.||couple multi
+romantic|2|Each pair: say each other's love language on the count of three.||couple multi
+funny|2|Couples, together now: who talks to the appliances in your home?||couple multi
+icebreaker|1|Each couple, one word each to describe how you met.||couple multi
+chaotic|2|Couples, both point to whoever says "where did you put it?" more.||couple multi
+spicy|3|Each couple, say together who kisses first after a squabble.||couple multi
+funny|2|Couples, on three, name the chore that causes the most sighing.||couple multi
+romantic|2|Every couple, both say your partner's best smile trigger at once.||couple multi
+funny|2|Each pair, answer together: who apologises to furniture after bumping into it?||couple multi
+competitive|2|Couples, ten seconds: agree on one dinner or lose your turn.||couple multi
+
+## wyr cat=multi_couple_challenges
+funny|2|Would you rather, as a couple, assemble a bed without instructions or cook without recipes?|Bed;Cooking|couple multi
+romantic|2|Would you rather, couples, redo your first date or your first holiday together?|First date;First holiday|couple multi
+chaotic|2|Would you rather swap chores for a month or swap morning routines, each couple?|Chores;Routines|couple multi
+wholesome|2|Would you rather each couple got a cooking class or a dance class together?|Cooking;Dancing|couple multi
+funny|2|Would you rather finish each other's sentences wrongly or not at all, couples?|Wrongly;Not at all|couple multi
+awkward|3|Would you rather reenact your first kiss or your first argument for everyone?|First kiss;First argument|couple multi
+funny|2|Would you rather navigate with a paper map or your partner's strong opinions?|Paper map;Partner opinions|couple multi
+romantic|2|Would you rather wear matching outfits for a week or hold hands all evening?|Matching outfits;Hand holding|couple multi
+chaotic|2|Would you rather host every couple's dinner or plan every couple's holiday?|Host dinners;Plan holidays|couple multi
+wholesome|2|Would you rather work the same job together or take the same long train daily?|Same job;Same train|couple multi
+funny|2|Would you rather lose the remote nightly or share it with no arguments ever?|Lose it;Share it|couple multi
+
+## tot cat=multi_couple_challenges
+funny|2|Couples, debate: is telling your partner "calm down" brave or foolish?|Brave;Foolish|couple multi
+competitive|2|Each couple votes: map reader or driver, who is allowed to be annoyed?|Map reader;Driver|couple multi
+romantic|2|Couples pick together: a night in with board games or a night dancing?|Board games;Dancing|couple multi
+funny|2|Every pair chooses: arrive early and wait, or arrive late and apologise?|Early;Late|couple multi
+wholesome|2|Each couple agrees: lazy brunch or late-night toast, which is more "us"?|Brunch;Late toast|couple multi
+chaotic|2|Couples, decide: follow the furniture instructions or trust your hearts?|Instructions;Instinct|couple multi
+funny|2|Pairs settle it: is "five more minutes" a promise or a lie?|Promise;Lie|couple multi
+spicy|3|Each couple picks: kiss and make up, or talk first and kiss later?|Kiss first;Talk first|couple multi
+funny|2|Couples choose: who gets the last word, the right one or the tired one?|Right one;Tired one|couple multi
+romantic|2|Each pair: matching mugs, cute tradition or first sign of giving up?|Cute;Giving up|couple multi
+
+## ft cat=multi_couple_challenges
+funny|2|Each couple guesses: partner's reaction to a surprise visit from your family?|Puts kettle on;Hides;Panic tidies|couple multi
+wholesome|2|Couples, guess what your partner wants after an awful day.|Silence;Food;A hug;A rant|couple multi
+funny|2|Guess, each pair: how would your partner handle a wasp at dinner?|Calm;Flap;Leave room;Blame you|couple multi
+icebreaker|1|Each partner guesses the other's ideal Sunday morning, couple by couple.|Lie in;Big breakfast;Get things done|couple multi
+nostalgic|2|Couples, guess which early memory your partner would frame first.|First date;First kiss;First trip|couple multi
+funny|2|Every couple: guess your partner's move when completely lost somewhere.|Asks for help;Pretends;Blames map|couple multi
+awkward|2|Guess how your partner reacts to a present they secretly dislike.|Acts thrilled;Goes quiet;Asks receipt|couple multi
+wholesome|2|Each couple guesses the other's favourite way to be cheered up.|Jokes;Snacks;Cuddles;Space|couple multi
+
+## finish cat=multi_couple_challenges
+funny|2|Couples, finish together: the thing we will never agree on is ___||couple multi
+romantic|2|Each couple agrees aloud: we are at our cutest when ___||couple multi
+funny|2|Every pair completes it: our friends would describe us two as ___||couple multi
+chaotic|2|Take turns, couples: our kitchen becomes dangerous when ___||couple multi
+wholesome|2|Each couple finishes: the tradition we accidentally invented is ___||couple multi
+funny|2|Pairs, one sentence each: the warning label on our relationship says ___||couple multi
+romantic|3|Couples, finish for each other: the moment you got me was ___||couple multi
+funny|2|All couples complete: we know it is time to leave when ___||couple multi
+
+## truth cat=multi_couple_challenges
+funny|2|Each couple: what is your most ridiculous ongoing disagreement, and who leads?||couple multi
+wholesome|2|Couples in turn, which small act from your partner do you still mention?||couple multi
+romantic|2|Each pair, what song or smell takes you both straight back?||couple multi
+
+## dare cat=multi_couple_challenges
+funny|2|Each couple, show how you split the last slice of anything.||couple multi
+chaotic|2|Couples, improvise a tent-building scene where nobody reads the instructions.||couple multi
+romantic|2|Every duo recreates the cosiest position you have ever fallen asleep in.||couple multi
+funny|2|Each couple, demonstrate the thermostat battle with full villain speeches.||couple multi
+wholesome|2|Couples, take turns naming the exact moment your partner looked happiest lately.||couple multi
+funny|2|Pairs, act the car singalong: who leads and who refuses.||couple multi
+chaotic|2|Each couple, mirror each other's movements for fifteen seconds without smiling.||couple multi
+romantic|2|Couples, choreograph a two-step entrance you would use at your anniversary.||couple multi
+funny|2|Each pair imitates how your partner tells you a story badly.||couple multi
+awkward|2|Every couple, perform your reaction to running into each other while sulking.||couple multi
+funny|2|Each couple, show the walk you do when sneaking to the fridge.||couple multi
+wholesome|2|Couples, invent your family motto and salute it together.||couple multi
+romantic|3|Each couple, demonstrate your best "I missed you" greeting, optional hug.||couple multi hug
+funny|2|Couples, stage your typical morning in thirty seconds with sound effects.||couple multi
+chaotic|2|Both members, each couple: draw one shared portrait, taking turns per line.||couple multi
+funny|2|Each couple, show what "I'll do it later" looks like three days on.||couple multi
+romantic|2|Couples, say goodnight to each other the way you truly do.||couple multi
+funny|2|Each pair, demonstrate the argument over which way to hang something.||couple multi
+chaotic|2|Couples, tell your meeting story alternating one word at a time.||couple multi
+wholesome|2|Each couple, pick another couple's best habit to borrow, and say why.||couple multi
+funny|2|Every couple, act how you each behave with a very small cold.||couple multi
+romantic|2|Each couple links arms and reveals one plan you are excited about, optional.||couple multi light
+funny|2|Couples, reproduce your partner's sneeze while they reproduce yours.||couple multi
+chaotic|2|Each duo, sell your relationship to the room like a limited-time offer.||couple multi
+funny|2|Couples, show the sleepy negotiation about who gets up to check that noise.||couple multi
+romantic|2|Each couple presents an award to your partner with a tiny speech.||couple multi
+funny|2|Pairs, mime untangling fairy lights while staying polite, for as long as possible.||couple multi
+chaotic|2|Each couple, tell a lie about your weekend together and keep it consistent.||couple multi
+wholesome|2|Couples, thank another couple for something they quietly taught you two.||couple multi
+romantic|4|Each couple, try a nose-rub kiss then a cheek one, optional.||couple multi cheek
+funny|2|Every pair shows how you pretend to agree on a paint colour.||couple multi
+
+## five cat=multi_couple_challenges
+funny|2|Each couple, name 3 things that start your silliest squabbles.||couple multi
+wholesome|2|Couples, name 3 small things your partner did this week that helped.||couple multi
+chaotic|2|Every pair, name 3 household jobs you both claim to do most.||couple multi
+competitive|2|Take turns, couples: name 3 songs you could duet right now.||couple multi
+funny|2|Each couple, name 3 animals your partner resembles during a single day.||couple multi
+awkward|2|Pairs, name 3 times your partner caught you being very odd.||couple multi
+icebreaker|2|Couples, name 3 places you want to visit, agreeing on each.||couple multi
+chaotic|2|Each couple, name 3 items in your home that neither of you understands.||couple multi
+funny|2|Couples, name 3 things your partner says in their sleep or half asleep.||couple multi
+competitive|2|Every couple, name 3 bargains one of you was far too proud of.||couple multi
+funny|2|Both partners, name 3 faces your other half makes while reading labels.||couple multi
+
+## rapid cat=multi_couple_challenges
+funny|2|Couples, point fast: who reads instructions, who finds spare screws afterwards?||couple multi
+romantic|2|Each couple, five seconds: name the hour you love each other most.||couple multi
+chaotic|2|Every pair, both answer: whose turn is it to clean, honestly?||couple multi
+competitive|2|Couples, same moment: say what your partner orders at a café.||couple multi
+wholesome|2|Each duo, shout together your most-used comfort sentence.||couple multi
+funny|2|Couples answer at once: who would name the houseplant?||couple multi
+spicy|3|Each couple, both point to the bigger tease, no discussion.||couple multi
+funny|2|Couples, swap answers: whose family story has each of you heard most?||couple multi
+
+## wyr cat=multi_couple_challenges
+funny|2|Would you rather your couple be known for late arrivals or very early exits?|Late arrivals;Early exits|couple multi
+chaotic|2|Would you rather, each pair, repaint a room together or plan a surprise party?|Repaint;Party|couple multi
+romantic|2|Would you rather couples kept one inside joke forever or made new ones weekly?|One forever;New weekly|couple multi
+wholesome|2|Would you rather grow vegetables together or adopt a very dramatic houseplant?|Vegetables;Dramatic plant|couple multi
+awkward|2|Would you rather each couple overheard their praise or their complaints?|Praise;Complaints|couple multi
+funny|2|Would you rather communicate only by looks or only by sound effects tonight?|Looks;Sound effects|couple multi
+spicy|3|Would you rather, as couples, flirt like beginners or like seasoned experts?|Beginners;Experts|couple multi
+
+## tot cat=multi_couple_challenges
+funny|2|Couples, vote: is leaving cupboard doors open a habit or a crime?|Habit;Crime|couple multi
+competitive|2|Every pair picks: who packs better, the list maker or the last-minute genius?|List maker;Genius|couple multi
+chaotic|2|Each couple: sort the argument now or snack first and forget it?|Sort now;Snack first|couple multi
+wholesome|2|Pairs decide: more romantic, growing old noisily or growing old peacefully?|Noisily;Peacefully|couple multi
+funny|2|Couples choose together: the spider gets a glass or gets the house?|Glass;Keeps house|couple multi
+romantic|2|Each duo picks your next date: something brand new or an old favourite?|New;Old favourite|couple multi
+
+## ft cat=multi_couple_challenges
+funny|2|Couples, guess: what would your partner do with a surprise free day?|Sleep;Fix things;See friends;Snack|couple multi
+wholesome|2|Each pair, guess which compliment your partner likes best.|Clever;Kind;Funny;Gorgeous|couple multi
+funny|2|Guess, couples: your partner loses a board game. What happens?|Rematch;Sulk;Blame dice;Laugh|couple multi
+nostalgic|2|Each couple, guess the childhood comfort your partner still loves.|A food;A show;A toy;A place|couple multi
+icebreaker|1|Couples, predict your partner's pick for a perfect night together.|Cook;Takeaway;Out;Blanket fort|couple multi
+
+## dare cat=multi_couple_challenges
+funny|2|Each couple, show the reunion after one of you was gone five minutes.||couple multi
+romantic|2|Couples, build a tiny table-top monument to your love from nearby things.||couple multi
+chaotic|2|Each pair, demonstrate the duvet cover change as a wrestling commentary.||couple multi
+wholesome|2|Couples, in turn, hand out one "you were right" you have been withholding.||couple multi
+
+## five cat=multi_couple_challenges
+funny|2|Each couple, name 3 things your partner swears they never do.||couple multi
+chaotic|2|Couples, name 3 dinners that became emergencies.||couple multi
+competitive|2|Every pair, name 3 of your partner's friends and one fact about each.||couple multi
+
+## rapid cat=multi_couple_challenges
+funny|2|Each couple, decide instantly who would survive longer without the other cooking.||couple multi
+romantic|2|Couples, together: the last thing one of you laughed at, go.||couple multi
+
+## ft cat=multi_couple_challenges
+funny|2|Couples, guess your partner's reaction when the furniture has one screw missing.|Improvises;Searches for help;Starts over;Ignores it|couple multi
+wholesome|2|Guess, each couple, which gesture of yours your partner treasures most.|Tea made;Door met;Back rub;Saved bite|couple multi
+
+## dare cat=couple_vs_couple_competitions
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, mime your partner's morning; table picks the clearest.||couple team
+funny|2|Both couples, share one memory in alternating words; smoothest pair wins.||couple team
+chaotic|2|Couple duel: invent a secret handshake in ten seconds, best one wins.||couple team
+funny|2|{couple_1_player_1} against {couple_2_player_2}: best impression of your own partner sneezing wins.||couple team
+romantic|2|Two couples, one gaze-off each; the pair that laughs first loses.||couple team
+chaotic|2|Couples compete: tell the other pair how to fold a napkin, hands behind back.||couple team
+funny|2|Rival pairs act "we got lost"; funniest blame game wins the round.||couple team
+chaotic|2|One partner describes, one draws your dream sofa; most recognisable couple wins.||couple team
+romantic|2|Compliment volley: couples take turns praising partners until one pair stalls.||couple team
+funny|2|{couple_1_player_2} versus {couple_2_player_1}, propose using a spoon; table crowns the best.||couple team
+funny|2|Team challenge: each couple acts escaping an endless goodbye; smoothest duo wins.||couple team
+chaotic|2|Head to head, both couples hum your partner's choice; first correct guess wins.||couple team
+funny|2|Pair against pair, mime one household chore; opponents guess fastest to score.||couple team
+romantic|2|{couple_1_player_1} and {couple_2_player_1}, say something sweet without "love"; better line wins.||couple team
+chaotic|2|Both pairs balance a cushion between shoulders; longest without dropping wins.||couple team
+funny|2|Battle of the pet names: couples alternate, first to repeat or blush loses.||couple team
+chaotic|2|Showdown: each couple builds a tower from table things, tallest after thirty seconds.||couple team
+funny|2|Competing couples, act your silliest argument; the table awards the best performance.||couple team
+romantic|2|{couple_1_player_1} and {couple_1_player_2} against {couple_2_player_1} and {couple_2_player_2}: cutest pose wins.||couple team
+chaotic|2|Name that tune: partners hum, only your own half may guess, fastest pair wins.||couple team
+funny|2|Silent charades of "our first meeting"; the couple guessed quickest takes it.||couple team
+chaotic|2|Winner is the couple who can count to twenty alternately without overlapping.||couple team
+funny|2|Couple-off: sell your partner to the room as a flatmate, best pitch wins.||couple team
+romantic|2|Face-off between pairs: describe your partner's smile, most vivid description wins.||couple team
+chaotic|2|Whichever couple can talk in perfect unison longest beats the other.||couple team
+funny|2|{couple_2_player_2} and {couple_1_player_2}, impersonate your partners arguing; most accurate wins.||couple team
+romantic|2|Both couples invent a two-line love song; the other table members judge.||couple team
+funny|2|Twenty-second rule: each couple teaches the table your private word, clearest wins.||couple team
+chaotic|2|Draw your partner with eyes closed; the kinder likeness wins the duel.||couple team
+funny|2|Rivalry round: recreate how you greet each other; laziest couple loses.||couple team
+romantic|4|Optional duel: couples each give a cheek kiss with flair; table scores elegance.||couple team cheek
+funny|2|Against the other pair, list each other's snacks alternately until someone hesitates.||couple team
+chaotic|2|Two teams of lovers: pass a spoon using only elbows, fastest return wins.||couple team
+funny|2|Couples take turns predicting each other's next word; more matches wins.||couple team
+romantic|2|{couple_1_player_1} versus {couple_2_player_1}: who can make your partner smile faster?||couple team
+
+## five cat=couple_vs_couple_competitions
+competitive|2|Couples battle: name 3 things that live on your bedside tables, faster pair wins.||couple team
+competitive|2|{couple_1_player_1}, name 3 things {couple_1_player_2} always forgets; then rivals go.||couple team
+competitive|2|Versus round: name 3 places you have kissed on holiday, most specific wins.||couple team
+competitive|2|Alternate with your partner and name 3 wedding songs before the other couple.||couple team
+chaotic|2|First couple to name 3 things in their junk drawer wins.||couple team
+competitive|2|Race the other pair: name 3 meals your partner cooks without looking it up.||couple team
+funny|2|Who is quicker? Name 3 films your partner has pretended to understand.||couple team
+competitive|2|{couple_2_player_1}, name 3 of {couple_2_player_2}'s childhood stories; fail, rivals score.||couple team
+chaotic|2|Couple showdown, name 3 reasons you have been late together.||couple team
+competitive|2|Both couples, name 3 gifts you gave each other; fewest wins an eye-roll.||couple team
+funny|2|Beat the rivals: name 3 words your partner overuses.||couple team
+competitive|2|One partner each, name 3 things in the other's work bag or coat.||couple team
+chaotic|2|Duel of duos: name 3 spots your partner leaves mugs behind.||couple team
+competitive|2|Which pair can name 3 songs from your shared year the quickest?||couple team
+funny|2|For the point, name 3 faces your partner pulls when thinking.||couple team
+competitive|2|{couple_1_player_2} and {couple_2_player_2} name 3 of your partner's proudest moments.||couple team
+chaotic|2|Lovers' relay: name 3 things you would grab to host surprise guests.||couple team
+competitive|2|Faster couple wins: name 3 things your partner can fix.||couple team
+
+## rapid cat=couple_vs_couple_competitions
+competitive|2|Buzzer round for both couples: your partner's shoe size, birthday month, middle name.||couple team
+competitive|2|{couple_1_player_1} against {couple_2_player_1}: partner's eye colour, first job, favourite biscuit.||couple team
+competitive|2|Quickfire duel: each couple says where you met and what one wore.||couple team
+competitive|2|Both pairs: how many minutes does your partner take to get ready?||couple team
+chaotic|2|Lightning round, rivals: who said "I love you" first in your couple?||couple team
+competitive|2|Couple quiz sprint: partner's favourite season, sandwich and song. Most right wins.||couple team
+competitive|2|Beat the other pair, state your partner's dream holiday in one breath.||couple team
+funny|2|Answer before them: what does your partner call the remote?||couple team
+
+## ft cat=couple_vs_couple_competitions
+funny|2|Rival couples, guess together: what does your partner do in a queue?|Chats;Huffs;Daydreams;Counts people|couple team
+wholesome|2|Point for a match: your partner's ideal birthday breakfast?|Pancakes;Fry-up;Fruit;Cake|couple team
+funny|2|Match to score: partner hears a noise at night, they will?|Investigate;Wake you;Sleep on;Hide|couple team
+icebreaker|1|Whichever couple matches wins: partner's favourite kind of day out?|Nature;Museum;Market;Sports|couple team
+funny|2|Couples compete to predict: partner with flat-pack furniture is the?|Boss;Helper;Critic;Snack bringer|couple team
+nostalgic|2|Matching pairs score: what did your partner want to be as a child?|Performer;Scientist;Athlete;Something odd|couple team
+funny|2|Score if you agree: your partner's worst hangry symptom?|Silence;Snapping;Drama;Grazing|couple team
+awkward|2|Point to the match: partner forgets someone's name, what happens?|Bluffs;Asks;Avoids it;Looks at you|couple team
+wholesome|2|Beat the rivals by guessing which room your partner loves most.|Kitchen;Bedroom;Living room;Bathroom|couple team
+funny|2|Couple points: your partner's natural role on a long journey?|Driver;DJ;Snack boss;Sleeper|couple team
+
+## tot cat=couple_vs_couple_competitions
+competitive|2|Which pair bickers better: {couple_1_player_1}'s or {couple_2_player_1}'s?|Couple one;Couple two|couple team
+competitive|2|Table vote: who would assemble a shed faster, these two or those two?|These two;Those two|couple team
+competitive|2|Whose directions would you trust: {couple_1_player_1}'s duo or {couple_2_player_1}'s?|First duo;Second duo|couple team
+competitive|2|Harder rival to beat: the calm planners or the noisy improvisers?|Planners;Improvisers|couple team
+competitive|2|Settle the rivalry: which pair would keep a plant alive longer?|Couple one;Couple two|couple team
+competitive|2|Who throws the better dinner party, {couple_1_player_2}'s team or {couple_2_player_2}'s?|Team one;Team two|couple team
+competitive|2|Losers choose your poison: cook for the winners or host games night?|Cook;Host|couple team
+competitive|2|Which wins couple contests more: reading minds or shouting instructions?|Mind reading;Shouting|couple team
+
+## wyr cat=couple_vs_couple_competitions
+funny|2|Would you rather beat the other couple at trivia or at dancing together?|Trivia;Dancing|couple team
+chaotic|2|Would you rather lose to your rivals with grace or win by arguing loudly?|Graceful loss;Loud win|couple team
+funny|2|Would you rather your partner was your teammate or your fiercest opponent tonight?|Teammate;Opponent|couple team
+romantic|2|Would you rather be voted cutest couple or funniest couple in this room?|Cutest;Funniest|couple team
+chaotic|2|Would you rather your partner brought a winning streak or excellent cooking?|Winning streak;Cooking|couple team
+funny|2|Would you rather challenge another couple to flat-pack building or to map reading?|Flat-pack;Map reading|couple team
+wholesome|2|Would you rather the other couple envy your teamwork or your inside jokes?|Teamwork;Inside jokes|couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Both couples, make your partner guess a shared memory from three words; quickest wins.||couple team
+chaotic|2|Rival duos, move an imaginary piano; the table picks the most convincing crew.||couple team
+funny|2|Couples take turns impersonating their partner ordering food; best impression scores.||couple team
+chaotic|2|One blind, one guide: walk a finger maze drawn on a napkin; fastest pair.||couple team
+romantic|2|Each rival pair writes an imaginary anniversary toast aloud; most moving wins.||couple team
+funny|2|{couple_1_player_1} and {couple_1_player_2}, outdo the other couple's goodbye performance, or forfeit.||couple team
+chaotic|2|Tongue-twister relay between couples: alternate words, first slip loses.||couple team
+funny|2|Contest of looks: send your partner "save me"; faster decoding couple wins.||couple team
+chaotic|2|Both couples, pick a number one to five with your partner; matching pair scores.||couple team
+romantic|2|Rivals, hold hands and agree on three shared favourites quickest, optional.||couple team light
+funny|2|Each couple stacks spoons, taking turns; the taller, steadier tower wins.||couple team
+chaotic|2|{couple_2_player_1} and {couple_2_player_2}, duet against the rival pair; table picks winners.||couple team
+funny|2|Both pairs, act a delivery arriving while you are cuddling; best chaos wins.||couple team
+romantic|2|Couple challenge: one says a memory, rivals guess which holiday it was.||couple team
+chaotic|2|Shoulder to shoulder, pairs draw a house together; rival couple marks it.||couple team
+funny|2|Parody contest: each couple performs their own perfume advert for love.||couple team
+chaotic|2|One couple invents a dance move; rivals must copy it perfectly to score.||couple team
+funny|2|Sixty seconds, rival couples: most compliments exchanged without repeating wins.||couple team
+romantic|2|Which pair can maintain eye contact while the other couple tries jokes?||couple team
+funny|2|Teams of two, each partner gives one clue about your comfort food; rivals guess.||couple team
+chaotic|2|Act your living room evening; rival couple must narrate it correctly to score.||couple team
+funny|2|{couple_1_player_2} and {couple_2_player_2}, outbrag each other about your partners; table judges.||couple team
+
+## truth cat=couple_vs_couple_competitions
+funny|2|Which couple here would you least like to face in charades, and why?||couple team
+funny|2|What secret weapon does your partner bring to any couples competition?||couple team
+awkward|2|Which of you two is the sore loser when another pair beats you?||couple team
+funny|2|What would the other couple say is your team's obvious weak spot?||couple team
+
+## mlt cat=couple_vs_couple_competitions
+competitive|2|Which couple is most likely to argue over the rules mid-game?||couple team
+funny|2|Which couple is most likely to form a secret strategy in whispers?||couple team
+
+## wrong cat=couple_vs_couple_competitions
+funny|2|Wrong answers only: why did your couple just lose to theirs?||couple team
+chaotic|2|Wrong answers only: the training routine for a championship couple.||couple team
+savage|2|Wrong answers only: what the rival couple whispers to each other.||couple team
+
+## finish cat=couple_vs_couple_competitions
+funny|2|We will beat the other couple because my partner can ___||couple team
+chaotic|2|If our couple team had a war cry, it would be ___||couple team
+funny|2|The other couple should fear us whenever we ___||couple team
+awkward|2|The fastest way to ruin our teamwork is to ___||couple team
+funny|2|Our victory celebration as a couple definitely involves ___||couple team
+
+## five cat=couple_vs_couple_competitions
+competitive|2|Name 3 ways you two would cheat politely; rivals judge the sneakiest.||couple team
+competitive|2|Versus: name 3 things your partner is better at than the rival partner claims.||couple team
+chaotic|2|Each couple in turn: name 3 things you have broken as a team.||couple team
+competitive|2|Point each: name 3 animals your partner could imitate convincingly.||couple team
+funny|2|{couple_2_player_1}, name 3 household items {couple_2_player_2} calls by the wrong name.||couple team
+competitive|2|Outlast the other pair: name 3 pet names, then 3 more, without repeats.||couple team
+chaotic|2|Matching round: both partners name 3 toppings; most overlap wins.||couple team
+competitive|2|Couples alternate: name 3 shows you binged together, no hesitating.||couple team
+funny|2|Beat them: name 3 things your partner says to other drivers.||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Table auction: each couple bids chores to prove who is more devoted.||couple team
+chaotic|2|Rival pairs, spell your partner's full name backwards, alternating letters; fastest wins.||couple team
+funny|2|Both couples, perform an infomercial for your partner's best talent; table buys one.||couple team
+romantic|2|One partner hums their "love theme"; rivals and partner race to name it.||couple team
+chaotic|2|Couples, keep a napkin floating with alternating breaths; longest float wins.||couple team
+funny|2|Each team acts its partner discovering an empty snack cupboard; most tragic wins.||couple team
+chaotic|2|Against the clock: each couple arranges the table by height, without talking.||couple team
+funny|2|{couple_1_player_1} and {couple_2_player_2}, coach your partners through a pose; best statue wins.||couple team
+romantic|2|Both couples recreate a famous film hug; judges score the drama, optional.||couple team hug
+funny|2|Winning couple is whoever names your partner's comfort film first, both directions.||couple team
+
+## tot cat=couple_vs_couple_competitions
+competitive|2|Tie-breaker vote: a staring contest or a compliment battle between couples?|Staring;Compliments|couple team
+competitive|2|Which pair would win an escape room: the leaders or the clue finders?|Leaders;Clue finders|couple team
+competitive|2|Predict the champion at karaoke: {couple_1_player_1}'s side or {couple_2_player_1}'s?|Side one;Side two|couple team
+competitive|2|Bigger advantage in couple games: ten years together or brand-new enthusiasm?|Ten years;Enthusiasm|couple team
+
+## nhie cat=couple_vs_couple_competitions
+funny|2|Never have I ever blamed my partner for losing a team game.||couple team
+savage|2|Never have I ever secretly thought we were cuter than another couple here.||couple team
+awkward|2|Never have I ever got far too competitive during a double date game.||couple team
+
+## hot cat=couple_vs_couple_competitions
+funny|2|{player_name}, rank both couples' teamwork out loud, yours included, honestly.||couple team
+savage|2|{player_name}, which habit would make your partner lose a couples contest instantly?||couple team
+
+## ttl cat=couple_vs_couple_competitions
+funny|2|Couples, give rivals two truths and a lie about your worst team effort.||couple team
+chaotic|2|Two truths and one lie about things you two won together; rivals guess.||couple team
+
+## rapid cat=couple_vs_couple_competitions
+competitive|2|Fastest couple: who bought the last toothpaste and who noticed?||couple team
+competitive|2|Both pairs, race: partner's favourite takeaway order, every single item.||couple team
+chaotic|2|Sprint round for rivals: finish your partner's favourite saying first.||couple team
+competitive|2|Which pair recalls first: the last film you watched together?||couple team
+funny|2|Rivals, answer on three: your partner's most used kitchen gadget?||couple team
+
+## dare cat=couple_vs_couple_competitions
+funny|2|Couple skit-off: show the last time you both laughed until breathless.||couple team
+chaotic|2|Both duos pat heads and rub tummies in sync; first to break loses.||couple team
+romantic|2|Rival couples each design a coat of arms aloud; table picks royalty.||couple team
+funny|2|Partner translator: one speaks gibberish, the other interprets; funnier couple wins.||couple team
+chaotic|2|Each pair passes a secret by eyebrow alone; the other couple checks it.||couple team
+funny|2|Challenge the rivals to name your partner's sneeze style, then perform both.||couple team
+romantic|2|Couples compete to make each other smile without speaking or touching.||couple team
+
+## ft cat=couple_vs_couple_competitions
+funny|2|Scoring round: partner wins a small prize at a fair and picks?|Giant toy;Snack;Gives it you;Swaps it|couple team
+wholesome|2|For the win, guess your partner's favourite chore, if one exists.|Cooking;Washing up;Laundry;None|couple team
+icebreaker|1|Match-up: which would your partner choose for a free class?|Pottery;Dance;Baking;Language|couple team
+funny|2|Rival guess-off: your partner's reaction to losing at cards?|Demands rematch;Quiet fury;Accuses;Shrugs|couple team
+awkward|2|Points if matched: partner waves at the wrong person, then?|Keeps waving;Fixes hair;Hides;Laughs|couple team
+nostalgic|2|Beat the pair: which school role did your partner play?|Joker;Swot;Sporty;Daydreamer|couple team
+
+## wyr cat=couple_vs_couple_competitions
+chaotic|2|Would you rather challenge rivals to a bake-off or a lip-sync duet?|Bake-off;Lip-sync|couple team
+funny|2|Would you rather the other couple judged your cooking or your parking?|Cooking;Parking|couple team
+spicy|3|Would you rather out-flirt the rival couple or out-cuddle them?|Out-flirt;Out-cuddle|couple team
+
+## mlt cat=couple_vs_couple_competitions
+competitive|2|Who is most likely to let their partner win on purpose?||couple team
+funny|2|Who is most likely to celebrate a team point with a kiss?||couple team
+
+## finish cat=couple_vs_couple_competitions
+funny|2|If the other pair beats us, I will blame my partner's ___||couple team
+chaotic|2|The unfair advantage our couple has over everyone here is ___||couple team
+
+## five cat=couple_vs_couple_competitions
+competitive|2|Winner takes bragging rights: name 3 things your partner collects or hoards.||couple team
+chaotic|2|Before your rivals can, name 3 ways your partner says goodbye.||couple team
+
+## truth cat=couple_vs_couple_competitions
+funny|2|What has your partner done that proves they would cheat at mini golf?||couple team
+wholesome|2|Name one thing the rival couple does well that you quietly want.||couple team
+
+## dare cat=couple_vs_couple_competitions
+chaotic|2|{couple_1_player_2} and {couple_2_player_1}, each draw your partner's hair; best likeness wins.||couple team
+
+## ft cat=relationship_compatibility
+funny|2|{player_name}, guess where {partner_name} stands: toilet roll over or under?|Over firmly;Under;Never noticed|couple
+wholesome|2|{player_name}, how does {partner_name} want you to react when they cry?|Hold them;Talk;Give room;Make them laugh|couple
+funny|2|Guess your partner's approach to a jar that will not open.|Hand it over;Tea towel trick;Rage;Give up|couple
+icebreaker|1|What would your partner do first in a new holiday room?|Unpack;Flop on bed;Check bathroom;Plan food|couple
+funny|2|Your partner is running late. What are they most likely doing?|Changing clothes;Snacking;Lost keys;Daydreaming|couple
+wholesome|2|Which way of saying sorry would your partner believe most?|Words;Doing something;A hug;Food|couple
+funny|2|Guess your partner's reaction to a surprise party thrown for them.|Delighted;Cries;Wants to flee;Saw it coming|couple
+nostalgic|2|Which meal from home would your partner request on a hard week?|Soup;Rice dish;Toasted sandwich;Something sweet|couple
+awkward|2|Your partner laughs at a serious moment. What do they do next?|Fakes a cough;Explains;Laughs more;Leaves|couple
+funny|2|How does your partner behave when asked to choose a restaurant?|Knows already;You pick;Reads reviews;Vetoes everything|couple
+wholesome|2|What would your partner secretly love you to organise?|Trip;Friends over;Quiet weekend;Treasure hunt|couple
+funny|2|Guess how your partner treats a houseplant that looks sad.|Waters it;Talks to it;Moves it;Declares it gone|couple
+icebreaker|1|Which pet would your partner bring home if you allowed it?|Puppy;Cat;Rabbit;Something scaly|couple
+funny|2|Your partner burns dinner. Which happens?|Blames recipe;Serves it anyway;Orders food;Goes silent|couple
+awkward|2|Guess your partner's move when your relatives ask about future plans.|Answers boldly;Looks at you;Changes topic;Gets tea|couple
+wholesome|2|What does your partner consider the best use of extra money?|Savings;Travel;Home treats;Gifts for others|couple
+funny|2|What is your partner's true reaction to "we have visitors in ten minutes"?|Cleans madly;Hides mess;Calm;Panics at you|couple
+savage|2|Which of these would your partner fail at first?|Silent hour;Early nights;No snacking;Being on time|couple
+nostalgic|2|Which childhood game would your partner still play to win?|Hide and seek;Cards;Tag;Board game|couple
+funny|2|When your partner says "nearly ready", what is the truth?|Shoes only;Still in towel;Truly ready;Just started|couple
+wholesome|2|Guess which habit of yours your partner has grown to love.|Humming;Over-planning;Sleep talk;Snack hoarding|couple
+awkward|2|If a waiter gets your partner's order wrong, they will?|Eat it;Ask politely;Make you ask;Sigh loudly|couple
+funny|2|Your partner hears their favourite song in a shop. What follows?|Full dance;Quiet hum;Pulls you in;Pretends nothing|couple
+icebreaker|1|Guess the household job your partner would pay any price to avoid.|Ironing;Oven;Windows;Bathroom|couple
+wholesome|2|What helps your partner most before something nerve-racking?|Pep talk;Distraction;Quiet;A squeeze|couple
+funny|2|Guess how your partner acts after winning an argument.|Gracious;Smug;Brings it up later;Feels guilty|couple
+awkward|2|At a party where they know nobody, your partner will?|Cling to you;Find food;Befriend all;Read the shelves|couple
+funny|2|What would your partner name a boat?|Something punny;Your name;A food;Something grand|couple
+wholesome|2|Which old-age hobby suits your partner best?|Gardening;Dancing;Puzzles;Complaining cheerfully|couple
+savage|2|In a zombie film, your partner is the one who?|Has a plan;Trips;Packs snacks;Befriends one|couple
+nostalgic|2|Which of your dates would your partner choose to repeat?|The first;The messiest;The fanciest;The laziest|couple
+funny|2|Guess your partner's strategy when you disagree about the route.|Insists;Sighs and follows;Asks someone;Goes quiet|couple
+wholesome|2|Which gift would your partner keep the longest?|Handmade;Practical;Sentimental;Surprising|couple
+funny|2|Your partner finds a spider in the shoe. The plan?|Scream;Rescue it;Call you;Abandon shoes|couple
+awkward|2|When your partner forgets an anniversary detail, they usually?|Confess;Bluff;Guess wildly;Turn it round|couple
+funny|2|What is your partner's sleeping style by three in the morning?|Starfish;Burrito;Edge clinger;Human radiator|couple
+wholesome|2|Which tradition would your partner most want your home to keep?|Weekly meal;Birthday ritual;Holiday walk;Game night|couple
+funny|2|Given a free hand to decorate, your partner would add?|Plants;Cushions;Posters;Nothing at all|couple
+
+## tot cat=relationship_compatibility
+funny|2|{player_name}, is {partner_name} a fold-it-now or a chair-pile person?|Fold now;Chair pile|couple
+competitive|2|Which of you two is right: windows open or windows shut?|Open;Shut|couple
+wholesome|2|As a pair, are you more cosy hermits or cheerful hosts?|Hermits;Hosts|couple
+funny|2|Who is the plant parent, and who just nods at the leaves?|Parent;Nodder|couple
+chaotic|2|Your couple style when flat-hunting for furniture: measure twice or hope?|Measure;Hope|couple
+romantic|2|For your partner, is love mostly attention or mostly effort?|Attention;Effort|couple
+funny|2|In your home, is a lie-in sacred or a waste of daylight?|Sacred;Waste|couple
+spicy|3|Is your chemistry more slow burner or instant spark these days?|Slow burner;Spark|couple
+wholesome|2|Problems at home: talk them out at once or sleep first?|At once;Sleep first|couple
+funny|2|{player_name}, does {partner_name} plan the trip or merely arrive on it?|Plans;Arrives|couple
+icebreaker|1|Which describes you two better, a comedy or a slow drama?|Comedy;Drama|couple
+funny|2|Who keeps the household memory: your partner's brain or a fridge note?|Brain;Fridge note|couple
+wholesome|2|Recipe followed exactly or "a bit of this" cooking together?|Exactly;A bit of this|couple
+competitive|2|In your couple, who would win a patience contest?|Me;My partner|couple
+funny|2|Film night: your partner picks in one minute or forty?|One minute;Forty|couple
+chaotic|2|Is your shared wardrobe a treaty or an ongoing invasion?|Treaty;Invasion|couple
+romantic|2|Do you two feel closer chatting or comfortably saying nothing?|Chatting;Quiet|couple
+
+## wyr cat=relationship_compatibility
+funny|2|Would you rather your partner loved mornings or loved your music?|Loves mornings;Loves my music|couple
+wholesome|2|Would you rather share every hobby or each keep one mysterious one?|Share all;Keep one|couple
+deep|3|Would you rather have a partner who plans ten years or enjoys today?|Ten years;Today|couple
+funny|2|Would you rather your partner over-packs or forgets their toothbrush every trip?|Over-packs;Forgets|couple
+wholesome|2|Would you rather have a small wedding-style party yearly or one huge holiday?|Yearly party;Huge holiday|couple
+deep|3|Would you rather be perfectly understood or endlessly surprised by each other?|Understood;Surprised|couple
+chaotic|2|Would you rather your home was spotless and tense or messy and merry?|Spotless;Merry mess|couple
+funny|2|Would you rather your partner hated your favourite food or your favourite film?|Food;Film|couple
+romantic|2|Would you rather retire together by the sea or above a busy bakery?|By the sea;Above bakery|couple
+wholesome|2|Would you rather have a partner who befriends your family or charms your friends?|Family;Friends|couple
+awkward|3|Would you rather your partner was brutally honest or kindly vague about your cooking?|Honest;Vague|couple
+
+## rapid cat=relationship_compatibility
+funny|2|Both answer together: ideal room temperature. No bargaining.||couple
+icebreaker|1|Same time, you two: early bird or night owl, for each other.||couple
+competitive|2|On three, both say who is better with money in this couple.||couple
+wholesome|2|Each name your dream weekend in four words, then compare.||couple
+funny|2|Point together: who is messier, who is louder, who is nosier?||couple
+chaotic|2|Simultaneously say what you would rename your home.||couple
+funny|2|Together, on three: who is the bigger blanket thief?||couple
+funny|2|Three taps: who worries more, who forgets more, who snacks more?||couple
+
+## five cat=relationship_compatibility
+funny|2|{player_name}, name 3 things you and {partner_name} will never agree on.||couple
+icebreaker|2|Name 3 things you two have in common that surprised you.||couple
+competitive|2|{partner_name}, name 3 ways {player_name} is your total opposite.||couple
+chaotic|2|Name 3 house rules your couple invented and already broke.||couple
+funny|2|Quick: name 3 things your partner cannot relax without.||couple||couple
+
+## hot cat=relationship_compatibility
+funny|2|{player_name}, how do you argue about directions, and who is usually lost?||couple
+deep|3|{player_name}, where do you two differ most, and why does it work?||couple
+funny|2|{player_name}, which of your habits has {partner_name} quietly trained out of you?||couple
+awkward|3|{player_name}, what did you assume you two shared, until you found out?||couple
+savage|2|{player_name}, rate your partner's flat-pack temper out of ten and explain.||couple
+
+## truth cat=relationship_compatibility
+funny|2|What do your friends call you two, and is it deserved?||couple
+deep|3|Which difference between you has turned out to be your greatest strength?||couple
+wholesome|2|What habit did you two merge into without anyone deciding?||couple
+funny|2|What is the signal for leaving a party, and who ignores it?||couple
+deep|3|What did you once disagree on that you now see their way?||couple
+awkward|3|Which of your couple habits would your parents find strange?||couple
+funny|2|Which of you is the unofficial manager, and does the other know?||couple
+
+## finish cat=relationship_compatibility
+funny|2|We are a perfect match except when it comes to ___||couple
+wholesome|2|My partner is the calm one until ___||couple
+deep|3|We work because when one of us cannot, the other will ___||couple
+
+## ft cat=relationship_compatibility
+funny|2|At a buffet, how does your partner operate?|Plans a route;Piles high;Small and often;Guards dessert|couple
+wholesome|2|What would your partner put first in a memory box?|Ticket stub;A note;Silly trinket;Something baked|couple
+icebreaker|1|Which season does your partner come alive in?|Spring;Summer;Autumn;Winter|couple
+funny|2|Your partner is asked to give a speech. They will?|Improvise;Write pages;Volunteer you;Cry early|couple
+awkward|2|How does your partner handle a neighbour who talks forever?|Stays politely;Invents errand;Calls you;Joins in|couple
+wholesome|2|What does your partner want most when they are very proud?|Big praise;Quiet hug;Celebration meal;To tell family|couple
+funny|2|Guess your partner's way of loading the dishwasher.|Precise grid;Chaos;Rearranges yours;Avoids it|couple
+savage|2|If your partner ran the house alone for a week, result?|Thriving;Cereal dinners;Lost socks;Calls you hourly|couple
+nostalgic|2|Which teenage phase would your partner least like you to hear about?|Haircut;Music;Poetry;Slang|couple
+funny|2|Guess what your partner does while waiting for the kettle.|Tidies;Stares;Dances;Eats something|couple
+wholesome|2|How would your partner choose to spend your anniversary?|Fancy dinner;Cook together;Old haunt;Stay in bed|couple
+funny|2|Your partner meets a very friendly dog. What happens to you?|Forgotten;Introduced;Asked to adopt;Nothing changes|couple
+
+## tot cat=relationship_compatibility
+funny|2|Directions row: which of you insists they know a shortcut?|Me;My partner|couple
+wholesome|2|Is your couple's secret glue laughter or routine?|Laughter;Routine|couple
+funny|2|{player_name}, does {partner_name} return things to their place or create new places?|Returns;Invents|couple
+icebreaker|1|Holiday couple type: spreadsheets and bookings or wander and see?|Spreadsheet;Wander|couple
+romantic|2|Which matches you two better, a waltz or a kitchen wiggle?|Waltz;Wiggle|couple
+chaotic|2|In a crisis, who leads, the calm one or the loud one?|Calm;Loud|couple
+spicy|3|Are you two more playful teasing or earnest sweet talk?|Teasing;Sweet talk|couple
+funny|2|Same film twice: comforting habit or waste of an evening?|Comforting;Waste|couple
+wholesome|2|Birthdays for your partner: a fuss or a quiet treat?|Fuss;Quiet treat|couple
+
+## wyr cat=relationship_compatibility
+funny|2|Would you rather your partner narrated films or asked questions throughout?|Narrates;Asks questions|couple
+chaotic|2|Would you rather swap your partner's sense of direction or their sense of time?|Direction;Time|couple
+wholesome|2|Would you rather your partner remembered every date or every little preference?|Dates;Preferences|couple
+deep|3|Would you rather argue often and mend fast or rarely and mend slowly?|Often and fast;Rare and slow|couple
+funny|2|Would you rather your partner labelled everything at home or nothing ever?|Everything;Nothing|couple
+romantic|2|Would you rather date someone identical to you or your delightful opposite?|Identical;Opposite|couple
+
+## rapid cat=relationship_compatibility
+funny|2|Both at once: who cries at adverts in this house?||couple
+icebreaker|1|Say together what your partner does for a living, in kid words.||couple
+competitive|2|Mirror answers: point to the better cook, no hard feelings.||couple
+funny|2|One, two, three: name the thing your partner calls "a project".||couple
+wholesome|2|Each whisper your favourite thing about your home, then reveal.||couple
+
+## hot cat=relationship_compatibility
+funny|2|{player_name}, what would a manual for living with {partner_name} say on page one?||couple
+deep|3|{player_name}, what has {partner_name} taught you to enjoy that you once avoided?||couple
+awkward|3|{player_name}, which of your couple rules do you secretly break?||couple
+
+## truth cat=relationship_compatibility
+funny|2|How do you two decide who gets up to deal with a spider?||couple
+wholesome|2|What is your couple's official comfort food, and who makes it better?||couple
+funny|2|Which look from your partner do you decode wrong every single time?||couple
+awkward|3|Who said "trust me" during a home project and should not have?||couple
+deep|3|How do you each show you are upset before saying anything?||couple
+
+## nhie cat=relationship_compatibility
+funny|2|Never have I ever pretended to share a hobby to seem compatible.||couple
+awkward|2|Never have I ever agreed to plans without hearing a word my partner said.||couple
+funny|2|Never have I ever redone a chore right after my partner finished it.||couple
+
+## ttl cat=relationship_compatibility
+funny|2|{player_name}, give two truths and a lie about {partner_name}'s daily habits.||couple
+icebreaker|2|Two truths and one lie about what you two have in common.||couple
+
+## finish cat=relationship_compatibility
+funny|2|The one chore division that keeps our peace is ___||couple
+romantic|2|Our rhythms match best on days when we ___||couple
+awkward|2|I will never understand why my partner insists on ___||couple
+
+## truth cat=bold_relationship_questions
+awkward|3|{player_name}, what harmless fib have you told {partner_name} more than once?||couple
+spicy|3|{player_name}, what do you wish {partner_name} flirted with you about more often?||couple
+awkward|3|Which of your partner's habits did you nearly raise at month one, and never did?||couple
+deep|4|{player_name}, what do you need more of from {partner_name} but rarely ask for?||couple
+spicy|4|{player_name}, when do you find {partner_name} most irresistible, honestly?||couple
+awkward|3|What was your brutally honest first impression of your partner, before it changed?||couple
+deep|4|What is a talk you two keep postponing, and could schedule tonight?||couple
+funny|3|Which of your partner's jokes have you been fake-laughing at for ages?||couple
+spicy|3|{player_name}, what did you first imagine about kissing {partner_name}?||couple
+deep|3|{player_name}, when were you wrong and too proud to say it quickly?||couple
+awkward|3|What have you blamed on your partner that was definitely you?||couple
+spicy|4|Which part of your partner do your eyes drift to during serious conversations?||couple
+deep|4|{player_name}, what scares you a little about how much you care for {partner_name}?||couple
+savage|3|Which of your partner's skills do you praise mostly so they keep doing it?||couple
+awkward|3|What gift from your partner have you quietly arranged to "forget" somewhere?||couple
+spicy|3|Who made the boldest first move in your story, and what was it?||couple
+deep|3|{player_name}, what would you change about how you two argue?||couple
+funny|3|What do you secretly do your way after your partner leaves the room?||couple
+awkward|3|{player_name}, when did you act asleep to avoid a chat or chore?||couple
+deep|4|What did you worry your partner would think, then tell them anyway?||couple
+
+## hot cat=bold_relationship_questions
+spicy|4|{player_name}, what is your weakness that {partner_name} uses to get their way?||couple
+spicy|3|{player_name}, describe the moment you decided {partner_name} was seriously attractive.||couple
+deep|4|{player_name}, have you ever nearly said "I love you" too early? Explain.||couple
+awkward|3|{player_name}, what did you hide about yourself for the first few months?||couple
+savage|3|{player_name}, which household crime would you charge {partner_name} with today?||couple
+deep|3|{player_name}, what do you most want your partner to be less modest about?||couple
+romantic|3|{player_name}, tell us the sweetest thought you have never said aloud to {partner_name}.||couple
+spicy|4|{player_name}, rate your own flirting with {partner_name} lately, then defend the score.||couple
+awkward|3|{player_name}, what did you do to impress {partner_name} that you could not sustain?||couple
+reckless|3|{player_name}, what bold promise would you make {partner_name} with witnesses present?||couple
+funny|3|{player_name}, which argument did you continue only because you were hungry?||couple
+mysterious|3|{player_name}, what do you think {partner_name} has never realised about your feelings?||couple
+
+## nhie cat=bold_relationship_questions
+awkward|3|Never have I ever said "I love it" about a haircut I regretted for them.||couple
+funny|3|Never have I ever started a squabble just to enjoy making up.||couple
+spicy|3|Never have I ever dressed up purely to watch my partner lose focus.||couple
+awkward|3|Never have I ever forgotten an important date and improvised like a professional.||couple
+spicy|4|Never have I ever flirted with my partner to get out of chores.||couple
+funny|3|Never have I ever eaten the thing my partner was clearly saving.||couple
+mysterious|3|Never have I ever planned a surprise my partner nearly discovered twice.||couple
+awkward|3|Never have I ever called my partner the wrong pet name and panicked.||couple
+savage|3|Never have I ever rolled my eyes while my partner told that story again.||couple
+deep|4|Never have I ever stayed quiet about being hurt, hoping they would notice.||couple
+spicy|3|Never have I ever replayed a kiss in my head during something important.||couple
+reckless|3|Never have I ever declared my feelings before knowing they were returned.||couple
+funny|3|Never have I ever claimed to be fine while slamming cupboards.||couple
+awkward|3|Never have I ever agreed my partner was right just to go to sleep.||couple
+
+## wyr cat=bold_relationship_questions
+spicy|4|Would you rather your partner said exactly what they want or made you guess?|Says it;I guess|couple
+deep|4|Would you rather hear your most annoying habit or your most lovable one first?|Annoying;Lovable|couple
+awkward|3|Would you rather your partner saw your teenage diary or heard your parents' stories?|Diary;Parent stories|couple
+spicy|3|Would you rather have your partner flirt boldly in company or secretly all night?|Boldly;Secretly|couple
+reckless|3|Would you rather propose in front of a crowd of friends or be proposed to?|Propose;Be proposed to|couple
+funny|3|Would you rather admit you were wrong daily or never win another argument?|Admit daily;Never win|couple
+deep|4|Would you rather know your partner's first doubt or their first moment of certainty?|First doubt;Certainty|couple
+spicy|4|Would you rather be chased a little again or be completely adored right now?|Chased;Adored|couple
+awkward|3|Would you rather tell your partner their cooking fails or their singing does?|Cooking;Singing|couple
+romantic|3|Would you rather get your partner's honest love letter or their honest complaint list?|Love letter;Complaint list|couple
+savage|3|Would you rather your partner imitated your walk or your crying face?|Walk;Crying face|couple
+deep|4|Would you rather be needed by your partner or simply chosen every day?|Needed;Chosen|couple
+
+## finish cat=bold_relationship_questions
+spicy|3|If you want something from me, the trick that always works is ___||couple
+awkward|3|I have never admitted that I am slowly being defeated by your ___||couple
+deep|4|I still get nervous about telling you ___||couple
+romantic|3|The boldest thing I have done for love is ___||couple
+spicy|4|I find it unfairly attractive when you ___||couple
+deep|4|I wish we were braver about ___||couple
+savage|3|Loving you is wonderful, but someone should seriously study your ___||couple
+awkward|3|The real reason I offered to help you early on was ___||couple
+
+## tot cat=bold_relationship_questions
+spicy|3|Who is the bigger flirt in private, honestly: you or your partner?|Me;My partner|couple
+spicy|3|What gets you more, confidence or a bashful little smile from your partner?|Confidence;Bashful smile|couple
+chaotic|3|Is a tiny bit of bickering spicy or just tiring?|Spicy;Tiring|couple
+romantic|3|Who fell first in your story, and will the other admit it?|Me;My partner|couple
+spicy|4|Morning affection or late-night affection: where is your partner strongest?|Morning;Late night|couple
+funny|3|Silent treatment or over-explaining: which is worse to receive from your partner?|Silence;Over-explaining|couple
+
+## truth cat=bold_relationship_questions
+spicy|3|What did your partner wear once that you still campaign to see again?||couple
+deep|4|{player_name}, which apology from {partner_name} mattered more than they realise?||couple
+awkward|3|What is the most embarrassing way you tried to get your partner's attention?||couple
+funny|3|Which of your partner's opinions do you pretend to share in front of others?||couple
+deep|4|{player_name}, what future plan excites you but feels slightly too big to say?||couple
+spicy|4|What is your partner's most dangerous move when you are trying to stay annoyed?||couple
+savage|3|What would your partner's performance review say under "needs improvement"?||couple
+romantic|3|When did you last look at your partner and feel properly starstruck?||couple
+awkward|3|Which family member of yours did your partner take longest to win over?||couple
+deep|3|What boundary did your partner respect that made you trust them more?||couple
+
+## hot cat=bold_relationship_questions
+spicy|3|{player_name}, what compliment about {partner_name}'s looks do you not say enough?||couple
+savage|3|{player_name}, name one thing you are objectively better at, with {partner_name} listening.||couple
+deep|4|{player_name}, what does commitment look like to you now, in one example?||couple
+funny|3|{player_name}, what is your most dramatic reaction to not getting a goodnight cuddle?||couple
+romantic|3|{player_name}, why {partner_name}? Answer without "nice", "funny" or "kind".||couple
+
+## nhie cat=bold_relationship_questions
+spicy|3|Never have I ever made up an excuse to get my partner alone.||couple
+funny|3|Never have I ever acted brave about a spider to look impressive.||couple
+awkward|3|Never have I ever had a whole argument with my partner in my head.||couple
+deep|3|Never have I ever been jealous of how calm my partner stays.||couple
+romantic|3|Never have I ever imagined our wedding or future home suspiciously early on.||couple
+awkward|3|Never have I ever stayed cross about something my partner did in a dream.||couple
+
+## wyr cat=bold_relationship_questions
+spicy|3|Would you rather get a surprising compliment or a surprising squeeze from your partner?|Compliment;Squeeze|couple
+deep|4|Would you rather have one hard truth tonight or ten gentle ones over time?|One hard;Ten gentle|couple
+awkward|3|Would you rather replay your clumsiest flirting or your most awkward silence together?|Flirting;Silence|couple
+reckless|3|Would you rather sing your feelings to your partner now or write a poem?|Sing;Poem|couple
+
+## truth cat=bold_relationship_questions
+spicy|4|What would you like your partner to initiate far more than they do?||couple
+awkward|3|Which of your partner's outfits have you tried gently to retire?||couple
+deep|4|When did you feel a bit lonely beside your partner, and what helped?||couple
+funny|3|Who takes up more of the bed, and what is their defence?||couple
+deep|4|What did you almost give up on together, and why are you glad?||couple
+savage|3|{player_name}, what does {partner_name} overestimate about their own talents?||couple
+
+## hot cat=bold_relationship_questions
+spicy|4|{player_name}, what is your signature move when you want {partner_name}'s affection?||couple
+deep|4|{player_name}, what do you owe your partner an honest "thank you" for enduring?||couple
+awkward|3|{player_name}, when did you pretend not to be jealous of the pet's cuddles?||couple
+mysterious|3|{player_name}, which of your partner's secrets of charm have you still not cracked?||couple
+reckless|3|{player_name}, what is the most dramatic thing you would declare about your love?||couple
+
+## finish cat=bold_relationship_questions
+spicy|4|The place I most like being kissed is ___||couple
+awkward|3|I pretended not to notice when you ___||couple
+deep|4|The thing I need to hear from you more often is ___||couple
+savage|3|If I could mute one thing you do, it would be ___||couple
+romantic|3|I knew I wanted forever the day you ___||couple
+
+## wyr cat=bold_relationship_questions
+spicy|4|Would you rather kiss your partner in front of your parents or slow dance for theirs?|Kiss;Slow dance|couple
+awkward|3|Would you rather your partner knew every white lie or every daydream of yours?|White lies;Daydreams|couple
+deep|3|Would you rather your partner doubted your cooking or your sense of direction?|Cooking;Direction|couple
+spicy|3|Would you rather be told you are gorgeous or brilliant by your partner tonight?|Gorgeous;Brilliant|couple
+savage|3|Would you rather your partner roasted you for a minute or praised you sarcastically?|Roast;Sarcastic praise|couple
+deep|4|Would you rather lead the big life decisions or follow your partner's brave ones?|Lead;Follow|couple
+
+## nhie cat=bold_relationship_questions
+spicy|4|Never have I ever stopped my partner mid-sentence with a kiss.||couple
+awkward|3|Never have I ever checked whether my partner was still cross by offering tea.||couple
+funny|3|Never have I ever hidden a purchase and called it "that old thing".||couple
+deep|4|Never have I ever feared my partner would tire of my worrying.||couple
+savage|3|Never have I ever diagnosed my partner's mood as plain hunger, out loud.||couple
+reckless|3|Never have I ever been the first to suggest we get serious.||couple
+
+## tot cat=bold_relationship_questions
+spicy|3|Playing hard to get with your own partner: genius or pointless?|Genius;Pointless|couple
+awkward|3|Which is harder to say to your partner, "I was wrong" or "I need you"?|I was wrong;I need you|couple
+romantic|3|A bold public declaration or a shy private one from your partner?|Public;Private|couple
+funny|3|Who sulks with more style in your couple?|Me;My partner|couple
+spicy|3|A partner who smells wonderful or one who dresses wonderfully: which wins?|Smells;Dresses|couple
+
+## mlt cat=mixed_group_relationship
+funny|2|Which couple is most likely to get lost while insisting they know the way?||couple
+wholesome|2|Which couple is most likely to still hold hands when they are ninety?||couple
+
+## hot cat=mixed_group_relationship
+funny|2|{player_name}, which couple here would you pick to assemble your furniture?||couple
+romantic|2|{player_name}, what has another couple here done that you found genuinely sweet?||couple
+funny|2|{player_name}, why should this group hire your partner as their holiday planner?||couple
+awkward|3|{player_name}, tell the group about your worst moment meeting your partner's people.||couple
+savage|2|{player_name}, which of your partner's habits needs a group vote to stop?||couple
+
+## mlt cat=mixed_group_relationship
+wholesome|2|Who is most likely to brag about their partner to a total expert?||couple
+funny|2|Who is most likely to check with their partner before answering anything?||couple
+
+## truth cat=mixed_group_relationship
+funny|2|Which couple here gives the clearest "we are leaving now" signal?||couple
+wholesome|2|Which pair in this room taught you something about being together?||couple
+funny|2|What did your friends predict about you two that came hilariously true?||couple
+awkward|3|Which couple story of yours do your friends refuse to let die?||couple
+funny|2|Ask the group: what did everyone notice before you two admitted anything?||couple bf
+wholesome|2|Which friend deserves credit, or blame, for you two being together?||couple bf
+awkward|3|What did your friend say about your partner that you finally repeated to them?||couple bf
+funny|2|When your partner tells a story, which part do they always inflate?||couple
+deep|3|What advice would your couple give the newest couple at this table?||couple
+funny|2|Who in your relationship is the translator for the other one at parties?||couple
+awkward|3|What was the most awkward moment introducing your partner to your friends?||couple bf
+funny|2|Which couple in this room would survive a week sharing your kitchen?||couple
+
+## hot cat=mixed_group_relationship
+funny|2|{player_name}, which of your friends did {partner_name} win over too easily?||couple bf
+savage|2|{player_name}, how has your couple life made you a worse friend, specifically?||couple bf
+funny|2|{player_name}, give the group your honest review of {partner_name}'s storytelling.||couple
+deep|3|{player_name}, what do you hope your friends see when they watch you two?||couple bf
+awkward|3|{player_name}, what did {partner_name} do at a gathering that made you cringe lovingly?||couple
+funny|2|{player_name}, defend your partner's strangest habit to this jury.||couple
+romantic|2|{player_name}, explain to the group why nobody else could handle you like {partner_name}.||couple
+mysterious|2|{player_name}, what does your couple argue about that friends would never guess?||couple
+
+## wrong cat=mixed_group_relationship
+funny|2|Wrong answers only: how did these two lovebirds first meet?||couple
+chaotic|2|Wrong answers only: what that couple does when the guests leave.||couple
+savage|2|Wrong answers only: why someone agreed to a second date with you.||couple
+funny|2|Wrong answers only: your partner's job, according to what you have gathered.||couple
+awkward|2|Wrong answers only: what to say when your partner's parents enter.||couple
+spicy|3|Wrong answers only: the most seductive sentence about household chores.||couple
+chaotic|2|Wrong answers only: the secret behind the longest relationship in this room.||couple
+reckless|2|Wrong answers only: wedding vows the group should never have to hear.||couple
+
+## dare cat=mixed_group_relationship
+funny|2|{player_name}, impersonate any couple here saying goodbye; group guesses who.||couple bf
+chaotic|2|Everyone, give one couple a celebrity-style nickname and vote for the winner.||couple
+wholesome|2|{player_name}, award another couple a prize for something sweet you noticed.||couple
+funny|2|Each friend asks {player_name} one question about {partner_name}; answer in one breath.||couple bf
+romantic|2|{player_name}, retell how you got together while {partner_name} corrects you by coughing.||couple
+funny|2|{player_name}, act your partner arriving at this party; {partner_name} acts you.||couple
+chaotic|2|Couples swap storytellers: friends tell your meeting story, you fix errors.||couple bf
+wholesome|2|{player_name}, tell the group one brilliant thing about {partner_name} they might miss.||couple
+funny|2|{player_name}, act how {partner_name} reacts when someone praises their cooking.||couple
+spicy|3|{player_name}, let the group vote which of you flirts first, then reenact it.||couple
+
+## five cat=mixed_group_relationship
+funny|2|{player_name}, name 3 things this group should know before inviting you two.||couple
+chaotic|2|Name 3 couples from films that remind you of pairs here.||couple
+competitive|2|Friends versus partner: who can name 3 of {player_name}'s comfort foods first?||couple bf
+funny|2|Name 3 titles your friends would give your relationship documentary.||couple bf
+awkward|2|{player_name}, name 3 times your friends witnessed a couple squabble of yours.||couple bf
+icebreaker|2|Name 3 things every couple here has probably argued about.||couple
+reckless|2|Name 3 bold pieces of love advice you would give this table.||couple
+
+## ft cat=mixed_group_relationship
+funny|2|Friends guess first: who does {player_name} say rules the house?|Themselves;Their partner;The pet;Nobody|couple bf
+wholesome|2|Group guess: what does {player_name} love most about couple evenings out?|The chat;The food;Going home;Showing off|couple
+savage|2|Everyone guess: which would {partner_name} say {player_name} exaggerates?|Tiredness;Illness;Hunger;Skill|couple
+funny|2|Friends, predict: what will {player_name} do when their partner is praised?|Agree loudly;Add a flaw;Blush;Take credit|couple bf
+
+## tot cat=mixed_group_relationship
+funny|2|Group vote: is finishing your partner's story helpful or rude?|Helpful;Rude|couple
+chaotic|2|Couples who say "we" for everything: sweet or slightly alarming?|Sweet;Alarming|couple
+romantic|2|Friends decide: matching jumpers, bold love or a cry for help?|Bold love;Cry for help|couple
+funny|2|Is a couple that never argues impressive or suspicious to the table?|Impressive;Suspicious|couple
+wholesome|2|Double date ideal: games at home or a long loud dinner?|Games;Long dinner|couple
+savage|2|Which is worse to sit beside, the cooing couple or the bickering one?|Cooing;Bickering|couple
+funny|2|Pet names in front of friends: charming or must be banned?|Charming;Ban it|couple
+
+## wyr cat=mixed_group_relationship
+funny|2|Would you rather your friends heard your baby voice or your bickering voice?|Baby voice;Bickering voice|couple bf
+chaotic|2|Would you rather let this group plan your date or choose your pet names?|Plan date;Pet names|couple bf
+awkward|3|Would you rather your partner charmed your friends or secretly tolerated them beautifully?|Charmed;Tolerated|couple bf
+funny|2|Would you rather live next door to the couple on your left or right?|Left;Right|couple
+wholesome|2|Would you rather be the couple everyone visits or the couple everyone invites?|Visited;Invited|couple
+savage|2|Would you rather be roasted as a couple or compared with your own parents?|Roasted;Compared|couple
+romantic|2|Would you rather your friends told your love story at a party or dinner?|Party;Dinner|couple bf
+
+## nhie cat=mixed_group_relationship
+funny|2|Never have I ever invented a partner's headache so we could leave early.||couple
+awkward|3|Never have I ever complained about my partner and then defended them fiercely.||couple bf
+savage|2|Never have I ever judged another couple's argument and then had it myself.||couple
+funny|2|Never have I ever kicked my partner under the table to stop a story.||couple
+romantic|2|Never have I ever envied another couple's handshake enough to copy it.||couple
+
+## finish cat=mixed_group_relationship
+funny|2|Our friends know we have argued when ___||couple bf
+wholesome|2|The couple here I would call at midnight for help, because ___||couple bf
+chaotic|2|If this group made a sitcom, our couple's catchphrase would be ___||couple
+savage|2|My partner becomes a completely different person in company when ___||couple
+funny|2|At gatherings, my partner and I secretly communicate by ___||couple
+
+## ttl cat=mixed_group_relationship
+funny|2|Tell two truths and a lie about your partner; friends spot the fake.||couple bf
+awkward|2|Two truths and one lie about meeting your partner's family.||couple
+chaotic|2|As a team, give two truths and a lie about a holiday disaster.||couple
+mysterious|2|{player_name}, two truths and a lie about what your partner fears.||couple
+
+## rapid cat=mixed_group_relationship
+funny|2|Friends fire questions: who cooks, who cries, who forgets? Answer instantly.||couple bf
+chaotic|2|Point, everyone: the couple most alike, then the couple most opposite.||couple
+savage|2|One word each, friends: describe {player_name} before and after coupling up.||couple bf
+icebreaker|1|Round the table: each couple's meeting place in three words.||couple
+
+## truth cat=mixed_group_relationship
+funny|2|Which of you two gets blamed by friends when you cancel?||couple bf
+wholesome|2|Which couple habit did you copy from your parents or swore you never would?||couple fam
+awkward|3|What did your brother or sister say when you first described your partner?||couple sib
+funny|2|Who here would your partner team up with against you, and at what?||couple
+deep|3|What do people get completely wrong about how you two work?||couple
+
+## hot cat=mixed_group_relationship
+funny|2|{player_name}, which person in your family likes {partner_name} more than you?||couple fam
+awkward|3|{player_name}, what did your friends have to hear about before you two got together?||couple bf
+savage|2|{player_name}, what did you stop doing with friends and pretend you outgrew?||couple bf
+
+## dare cat=mixed_group_relationship
+funny|2|{player_name}, let another couple give you one marriage tip and thank them lavishly.||couple
+chaotic|2|Group picks a household problem; {player_name} and {partner_name} solve it live, badly.||couple
+funny|2|{player_name}, imitate how your partner introduces you to people.||couple
+wholesome|2|Everyone, tell one couple what their best teamwork moment tonight was.||couple bf
+romantic|2|{player_name}, toast the couple here who have been together longest, warmly.||couple
+funny|2|Group, choose a sound effect for each couple and defend your choice.||couple acq
+chaotic|2|{player_name}, host a mock quiz about {partner_name} with friends as contestants.||couple bf
+
+## five cat=mixed_group_relationship
+funny|2|{player_name}, name 3 couple things you once mocked and now do.||couple bf
+chaotic|2|Name 3 ways friends can tell two people are secretly arguing.||couple
+competitive|2|Group race: name 3 facts about how this couple met before they do.||couple bf
+
+## tot cat=mixed_group_relationship
+funny|2|Is bringing your partner to every friends' night devotion or a hostage situation?|Devotion;Hostage|couple bf
+wholesome|2|Table decides: is it sweeter to sit together or split up and reunite?|Together;Reunite|couple
+awkward|2|Correcting your partner's story in public: accuracy or betrayal?|Accuracy;Betrayal|couple
+
+## wyr cat=mixed_group_relationship
+chaotic|2|Would you rather your couple's arguments had a live studio audience or commentators?|Audience;Commentators|couple
+funny|2|Would you rather share one group holiday with all couples or one flat?|Holiday;Flat|couple
+
+## finish cat=mixed_group_relationship
+funny|2|Every couple in this room should learn from us how to ___||couple
+awkward|2|My family thinks our relationship runs on ___||couple fam
+
+## ttl cat=mixed_group_relationship
+icebreaker|2|Each couple offers two truths and a lie about your first year.||couple acq
+
+## nhie cat=mixed_group_relationship
+funny|2|Never have I ever rehearsed an alibi with my partner to skip a gathering.||couple
+awkward|3|Never have I ever told friends a kinder version of one of our rows.||couple bf
+
+## truth cat=mixed_group_relationship
+funny|2|For newer friends here: who chased whom, and do you both agree?||couple acq
+wholesome|2|Which friend of your partner's did you worry about impressing most?||couple
+
+## truth cat=romantic_memories
+nostalgic|2|What was the first meal you shared that you both still bring up?||couple
+romantic|2|Which journey home together do you wish had taken longer?||couple
+nostalgic|2|What did your partner's laugh sound like to you the very first time?||couple
+wholesome|2|Which power cut, breakdown or delay turned into a favourite memory together?||couple
+nostalgic|2|What did you two do the first time neither wanted to say goodbye?||couple
+romantic|2|{player_name}, what is your clearest picture of {partner_name} looking utterly happy?||couple
+deep|3|Which hard week do you look back on and feel proud of you both?||couple
+nostalgic|2|What was the first thing your partner ever borrowed and never returned?||couple
+romantic|2|Which birthday surprise between you two went beautifully wrong?||couple
+awkward|3|What happened the first time one of you said goodnight far too formally?||couple
+
+## hot cat=romantic_memories
+romantic|2|{player_name}, take us through the minute before your first kiss.||couple
+funny|2|{player_name}, what was your most ridiculous attempt to bump into {partner_name} "accidentally"?||couple
+deep|3|{player_name}, which memory would you give {partner_name} if they forgot everything else?||couple
+romantic|2|{player_name}, when did an ordinary evening suddenly turn unforgettable?||couple
+
+## finish cat=romantic_memories
+nostalgic|2|The first gift I got from you still makes me ___||couple
+nostalgic|2|Whenever it rains like that day, I remember ___||couple
+romantic|2|Our funniest holiday moment will always be ___||couple
+nostalgic|2|The first home thing we bought together was a sign that ___||couple
+wholesome|2|The night we talked until morning, I learned ___||couple
+romantic|2|I still smile about the first time you called me ___||couple
+
+## wyr cat=romantic_memories
+romantic|3|Would you rather watch your first meeting from across the room or hear their thoughts?|Watch it;Hear thoughts|couple
+wholesome|2|Would you rather revisit your first tiny home or your first big adventure together?|Tiny home;Big adventure|couple
+romantic|2|Would you rather keep the memory of your first "I love you" or first trip?|First I love you;First trip|couple
+
+## tot cat=romantic_memories
+nostalgic|2|Which memory wins between you two: the grand day or the silly night?|Grand day;Silly night|couple
+nostalgic|2|{player_name}, would {partner_name} rewatch your first trip or your moving-in day?|First trip;Moving day|couple
+romantic|2|Were your early days more butterflies or more nervous babbling?|Butterflies;Babbling|couple
+
+## nhie cat=romantic_memories
+nostalgic|2|Never have I ever kept a tiny souvenir from a date without telling.||couple
+romantic|2|Never have I ever reenacted our first meeting in my head to cheer up.||couple
+awkward|2|Never have I ever remembered an important moment completely differently from my partner.||couple
+
+## ttl cat=romantic_memories
+nostalgic|2|Give two truths and a lie about your first trip together.||couple
+nostalgic|2|{player_name}, two truths and one lie about your earliest dates.||couple
+
+## dare cat=romantic_memories
+romantic|2|{player_name}, recreate {partner_name}'s expression on your happiest day together.||couple
+nostalgic|2|{player_name}, repeat the first thing you remember {partner_name} saying, in their voice.||couple
+funny|2|Both of you, act out your first awkward goodbye, hug optional.||couple hug
+
+## ft cat=romantic_memories
+nostalgic|2|Guess which detail of your first date your partner remembers best.|What you wore;The food;A joke;The goodbye|couple
+nostalgic|2|Which moment would your partner call your real beginning?|First chat;First kiss;First row;Meeting friends|couple
+
+## rapid cat=romantic_memories
+romantic|2|Together on three: where did your first hug happen?||couple
+icebreaker|1|Both say the weather on the day you met, no conferring.||couple
+
+## five cat=romantic_memories
+icebreaker|2|Name 3 places that hold a memory for you two.||couple
+funny|2|Name 3 things that went wrong on dates you still laugh about.||couple
+
+## dare cat=creative_couple_activities
+funny|2|{player_name} and {partner_name}, invent a holiday for just you two and name its ritual.||couple
+chaotic|2|Draw a map of your relationship on a napkin, taking turns adding landmarks.||couple
+wholesome|2|Write a shared three-line recipe for a perfect evening, one line each plus one.||couple
+romantic|2|{player_name}, compose a lullaby line for {partner_name}; they sing the reply.||couple
+funny|2|Design your couple's flag out loud, with one colour each and a motto.||couple
+chaotic|2|Tell a bedtime story about yourselves, swapping narrator at every "suddenly".||couple
+romantic|2|Create a silent look that means "I love you, stop talking", and practise it.||couple light
+funny|2|Invent the board game of your relationship and describe the worst square.||couple
+wholesome|2|Together, plan a date using only things already in your kitchen.||couple
+chaotic|2|Improvise a cooking show as a couple, one chops air, one explains.||couple
+romantic|2|Build a sentence-by-sentence vow for ordinary Tuesdays, alternating lines.||couple
+funny|2|Perform your love story as a movie trailer with both of you narrating.||couple
+wholesome|2|Draw each other's ideal reading chair and compare the differences.||couple
+chaotic|2|Couples, invent a dance called after your pet names and teach it.||couple multi
+romantic|2|Choose a new secret phrase for "leave this party with me", optional wink.||couple
+funny|2|Draft three clauses of a peace treaty for your blanket disputes.||couple
+wholesome|2|Each of you sketch a future front door; merge the best bits aloud.||couple
+romantic|2|Make a two-person handshake that ends in a tiny hug, optional.||couple hug
+funny|2|Pitch a sitcom about your home, including the recurring joke.||couple
+chaotic|2|Sculpt your partner's favourite animal from a napkin while they sculpt yours.||couple
+
+## finish cat=creative_couple_activities
+funny|2|If we opened a shop together, it would sell mainly ___||couple
+romantic|2|The date I want to invent for us involves ___||couple
+wholesome|2|A new weekly ritual I would love us to try is ___||couple
+funny|2|The title of our couple cookbook would be ___||couple
+
+## wyr cat=creative_couple_activities
+funny|2|Would you rather write a song together or paint portraits of each other?|Song;Portraits|couple
+wholesome|2|Would you rather build a birdhouse as a team or learn one dance properly?|Birdhouse;Dance|couple
+chaotic|2|Would you rather stage a two-person play or run a tiny home restaurant?|Play;Restaurant|couple
+romantic|2|Would you rather make a memory scrapbook or plant something that outlives the year?|Scrapbook;Plant|couple
+
+## truth cat=creative_couple_activities
+wholesome|2|What could you two teach a class on, purely from living together?||couple
+funny|2|What game, rule or ritual have you invented that nobody else understands?||couple
+romantic|2|What would you two make together if time and skill were no problem?||couple
+
+## tot cat=creative_couple_activities
+funny|2|Couple craft night: pottery mess or puzzle silence?|Pottery;Puzzle|couple
+romantic|2|Which would you two nail, a homemade dinner date or a homemade spa night?|Dinner;Spa night|couple
+chaotic|2|Creating something together: who is the artist and who is the critic?|I am artist;My partner is|couple
+
+## five cat=creative_couple_activities
+funny|2|Together, name 3 business ideas you two would be terrible at.||couple
+chaotic|2|Couple against the clock: name 3 names for your future imaginary boat or cottage.||couple
+
+## rapid cat=creative_couple_activities
+funny|2|Alternate words to name your duo's band, album and first single.||couple
+
+## dare cat=creative_couple_activities
+funny|2|Act as estate agents and give the table a tour of your dream home.||couple
+romantic|2|Agree on one tiny adventure for this month and give it a code name.||couple
+wholesome|2|Together, invent a festival your family would celebrate and its official snack.||couple
