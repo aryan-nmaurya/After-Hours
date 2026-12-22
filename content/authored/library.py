@@ -415,13 +415,16 @@ def pairs(per_file: int) -> None:
             if (score >= 0.50 and shared[j] >= 2) or (score >= 0.40 and shared[j] >= 3):
                 near[i].add(j)
                 near[j].add(i)
+    # A group made only of cards a repeat reviewer has already seen is not asked about again.
+    judged = {entry for index in REPEATS.glob("index_*.json")
+              for entry in json.loads(index.read_text(encoding="utf-8")).values()}
     taken: set[int] = set()
     groups = []
     for i in sorted(near, key=lambda n: (-len(near[n]), n)):
         if i in taken:
             continue
         group = [i, *sorted(j for j in near[i] if j not in taken)]
-        if len(group) > 1:
+        if len(group) > 1 and any(cards[position]["entry"] not in judged for position in group):
             taken.update(group)
             groups.append(group)
     batch, size = [], 0

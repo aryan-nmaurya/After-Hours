@@ -163,7 +163,7 @@ wholesome|1|Would you rather share first prize with your whole family or lose to
 funny|1|Would you rather your blanket could cook breakfast or your bath could tell stories?|Cooking blanket;Story bath
 awkward|2|Would you rather the island newspaper report your tantrum or your terrible haircut?|Tantrum;Haircut
 funny|1|Would you rather see your family as a box of chocolates or a drawer of odd socks?|Chocolates;Odd socks|fam
-mysterious|2|Would you rather be the detective who accuses Grandma or lets the thief escape?|Accuse Grandma;Let them escape|fam
+mysterious|2|Would you rather act as the detective who accuses Grandma or lets the thief escape?|Accuse Grandma;Let them escape|fam
 funny|1|Would you rather train as a pillow fort architect or a paper plane engineer with Dad?|Fort architect;Plane engineer|fam
 chaotic|1|Would you rather island sports include synchronised napping or competitive giggling?|Napping;Giggling
 savage|2|Would you rather see your uncle's jokes or his face on the island money?|His jokes;His face|fam
@@ -321,9 +321,9 @@ competitive|2|Should the family champion have to defend the title or retire smug
 chaotic|1|A talking mirror that praises or a talking fridge that judges?|Praising mirror;Judging fridge
 funny|1|Grandpa as a wise old owl or a cheeky old badger?|Wise owl;Cheeky badger|fam
 icebreaker|1|{player_name}, would your nickname on the island be about your laugh or your walk?|Laugh;Walk|acq
-funny|1|Harder job for your mum: professional game-loser or professional surprise keeper?|Losing games;Keeping surprises|fam
+funny|1|Harder job for your mum: professional at losing games or professional surprise keeper?|Losing games;Keeping surprises|fam
 competitive|1|Balloon keepy-up final: long arms or fierce determination?|Long arms;Determination
-funny|1|Who would a sniffer dog arrest first at the biscuit tin, a parent or a child?|Parent;Child|fam
+funny|1|Who would a sniffer dog catch first at the biscuit tin, a parent or a child?|Parent;Child|fam
 wholesome|1|A prize that lasts a day or a story that lasts for years?|Day prize;Lasting story|fam
 chaotic|2|One island wish: cancel all chores or cancel all bedtimes?|No chores;No bedtimes
 funny|1|A lasagne or a fruit salad: which is your family on holiday?|Lasagne;Fruit salad|fam
@@ -388,7 +388,7 @@ funny|1|Invent a job for Grandma and her very first rule, in five seconds.|fam
 chaotic|2|Quick, shout your island's first law, its snack and its silliest holiday.
 savage|2|Give your best friend a vegetable twin and one honest reason.|bf
 icebreaker|1|Point fast: who here is toast, who is jam, who is the crumbs?
-mysterious|1|A biscuit is gone. Point at your suspect and give the motive quickly.
+funny|1|A biscuit is gone. Point at your suspect and give the motive quickly.
 funny|1|Blurt it: Dad's animal, Mum's animal, and who chases whom.|fam
 competitive|1|Right now, choose the family champion of excuses and quote one.|fam
 funny|1|Three seconds each: sell us your new job as a professional sneezer.
@@ -398,8 +398,8 @@ savage|2|Speedy awards: who gets "Takes Forever" and who gets "Never Finished"?
 funny|1|{player_name}, turn {target_name} into a soup and name it now.
 competitive|1|Name your winning event, your rival and your victory noise.
 funny|1|Hurry, what would a scientist discover inside your sibling's brain?|sib
-wholesome|1|Quickly award Grandpa a medal for something he thinks nobody noticed.|fam
-mysterious|1|Ten seconds: give your alibi for the Great Missing Crayon Affair.
+icebreaker|1|Quickly award Grandpa a medal for something he thinks nobody noticed.|fam
+funny|1|Ten seconds: give your alibi for the Great Missing Crayon Affair.
 funny|1|Spin a finger: whoever it lands on gets an animal nickname from everyone.
 chaotic|1|Instant island: pick its shape, its king and its forbidden vegetable.
 competitive|2|Vote at once on who would cheat first at egg-and-spoon.
@@ -407,132 +407,132 @@ funny|1|Complete three blanks aloud: Mum is a fruit, Dad is a drink, I am...|fam
 icebreaker|1|Fast swap: tell us the weirdest job you would actually be good at.
 savage|2|Sum up {target_name}'s morning self as one animal sound, {player_name}.
 funny|1|Describe the family pet's secret job in exactly five words.|fam
-mysterious|1|Snap decision: was it the aunt, the uncle or the dog? Explain!|fam
+funny|1|Snap decision: was it the aunt, the uncle or the dog? Explain!|fam
 competitive|1|Lightning round: the best liar, giggler and hider at this table.
 funny|1|Give a new science law named after someone here.
-wholesome|1|Warm-up round: match one person here to a comfort food.
-chaotic|2|Shout three things your island would arrest a relative for.|fam
+icebreaker|1|Warm-up round: match one person here to a comfort food.
+chaotic|2|Shout three things your island would fine a relative for.|fam
 funny|1|Name your grandparent's wrestling name and signature move, go!|fam
 icebreaker|1|Each person: one animal you move like, demonstrate immediately.|acq
 competitive|1|Who would you draft first for a family quiz team, and who last?|fam,team
 funny|1|In one breath, list the ingredients needed to bake your mum.|fam
 savage|2|Roast recipe: describe your sibling as a failed cake, quickly.|sib
 funny|1|Zero planning: announce yourself like a zoo keeper announcing a new arrival.
-mysterious|2|Who has the face of a person who knows where the chocolate went?
+funny|2|Who has the face of a person who knows where the chocolate went?
 chaotic|1|Quick rename: give the salt, the sofa and your uncle island names.|fam
 competitive|1|Claim one title nobody here can take from you, and defend it.
 funny|1|Tell us fast: which relative would be the best dragon, and why?|fam
-wholesome|1|Name a prize for the person on your left that would make them beam.
+icebreaker|1|Name a prize for the person on your left that would make them beam.
 icebreaker|1|Speed intro: your name, your snack twin and your weekend animal.|acq
 funny|1|{player_name}, three jobs {target_name} should never be trusted with. Go!
 chaotic|2|Make up a sport for Grandma to win and state one rule.|fam
 competitive|2|Fingers out! Who celebrates the loudest when someone else drops a card?
 savage|1|Pick who would be kicked off the island first for singing.
 funny|1|What does your dad do all day as a "professional", according to you?|fam
-mysterious|1|Detective, state your prime suspect for the empty juice carton.
+funny|1|Detective, state your prime suspect for the empty juice carton.
 funny|1|Rank these three in seconds: your snore, your sneeze, your laugh.
 competitive|1|One breath challenge: brag about your greatest contest victory ever.
 chaotic|1|Invent new names for three weekdays on your island.
 icebreaker|1|Without pausing, say which fruit you are when tired and when happy.
 funny|2|Decide who is the sandwich filling in this family and who is crust.|fam
-wholesome|1|Quick thanks: invent a job title for something your mum does daily.|fam
+icebreaker|1|Quick thanks: invent a job title for something your mum does daily.|fam
 savage|2|Name the friend who would be a seagull at any picnic.|bf
 funny|1|Five-second science: explain why babies stare, with total confidence.
 competitive|1|Pick your family contest entry: talent, trick or sheer noise?|fam
-mysterious|1|Everyone close eyes, then point at whoever seems most like a secret agent.
+funny|1|Everyone close eyes, then point at whoever seems most like a secret agent.
 funny|1|Do your cousin's animal version with sound and walk, no hesitating.|fam
 chaotic|2|Quick court: accuse someone of a silly island crime and sentence them.
 icebreaker|1|Give us your emergency snack, your animal and your proudest useless skill.
 funny|1|Call out which person here is the kettle and which the freezer.
 competitive|1|Bid now! What is your trump card in a family showdown?|fam
 savage|2|Deliver a ten-word advert selling your brother or sister.|sib
-wholesome|1|Choose one relative's weird job you would proudly tell classmates about.|fam
+icebreaker|1|Choose one relative's weird job you would proudly tell classmates about.|fam
 funny|1|Instantly convert your best friend into a pizza topping and justify it.|bf
-mysterious|2|Sniff out the culprit: who most recently looked too innocent?
+funny|2|Sniff out the culprit: who most recently looked too innocent?
 chaotic|1|Quick physics: what falls faster, Dad's hopes or a dropped pancake?|fam
 funny|1|Pitch a museum about one person here in three exhibits.
 competitive|1|Who is your secret rival at this table? Point, then explain nicely.
 icebreaker|1|Two-second pick: are you the island's sunrise person or its moon person?
 funny|1|Speak as your auntie's job interviewer and ask her one question.|fam
 savage|2|Label each grown-up with a warning sign, quick as you can.|fam
-wholesome|1|Name the flower, the food and the animal your gran would be.|fam
+icebreaker|1|Name the flower, the food and the animal your gran would be.|fam
 funny|1|Finish fast: the family hamster would vote for...|fam
 chaotic|2|Set three island prices using only hugs, jokes and chores.
 competitive|1|Shout the winner of a longest-nap final before anyone else does.
 funny|1|What animal does {target_name} turn into when dinner is late?
-mysterious|1|Clue time: describe a suspect here without using their name.
+funny|1|Clue time: describe a suspect here without using their name.
 icebreaker|1|Choose your contest music, your cheer and your winning pose.
 funny|1|Turn this room into a jungle and say who is which creature.
 savage|2|Honest and fast: who gives the worst directions around their own kitchen?
 competitive|1|Settle it now: best memory, worst memory and most invented memory.
 chaotic|1|Appoint a minister of socks, a minister of noise and a minister of snacks.
-wholesome|1|Say which person here you would bottle and sell as sunshine.
+icebreaker|1|Say which person here you would bottle and sell as sunshine.
 funny|1|Describe your sleeping position as a new species of animal.
-mysterious|2|Somebody moved the good chair. Name them before the count of three.
+funny|2|Somebody moved the good chair. Name them before the count of three.
 icebreaker|1|What would your name badge say if your job were your habit?|acq
 funny|2|Quick casting: who plays the grumpy troll in our family fairy tale?|fam
 competitive|1|Predict the podium for a family hula-hoop final, gold to bronze.|fam
 savage|2|Your sibling is now a kitchen gadget. Which one, and what annoys?|sib
 funny|1|Invent the noise a proud grandpa makes and perform it now.|fam
 chaotic|1|Instantly combine yourself with the person opposite into one animal name.
-wholesome|1|Grant each parent a one-day island superjob, very quickly.|fam
+icebreaker|1|Grant each parent a one-day island superjob, very quickly.|fam
 funny|1|Nickname this whole group as if you were a box of biscuits.
-mysterious|1|Before anyone speaks, guess who scribbled on the family calendar.|fam
+funny|1|Before anyone speaks, guess who scribbled on the family calendar.|fam
 competitive|2|Demand a rematch for something you lost here, with full drama.
 icebreaker|1|Each share a food you are exactly like on a Friday.
 funny|1|{player_name}, hire {target_name} for any odd job. State the pay.
 savage|1|Name who would still be explaining the rules after the game ends.
 chaotic|2|Rewrite one family rule as if a monkey drafted it.|fam
-wholesome|1|Tell us the animal your best friend becomes when you need help.|bf
+icebreaker|1|Tell us the animal your best friend becomes when you need help.|bf
 funny|1|Seriously and quickly, what is the chemical formula for your dad?|fam
 competitive|1|Stake your honour: name one thing you can do faster than everyone.
-mysterious|1|Which two people here could pull off a cake heist together?
+funny|1|Which two people here could pull off a cake heist together?
 funny|1|Shout the dish that describes family dinner conversation tonight.|fam
 icebreaker|1|Tiny speech: why you deserve to be island mayor, five seconds only.
 chaotic|1|Point to the tornado, the umbrella and the puddle among us.
 funny|1|Name an exam your grandma would pass with full marks, no revision.|fam
 savage|2|Which animal best captures your uncle telling a story? Act it.|fam
 competitive|1|Choose your weapon for a duel: riddles, faces or tongue twisters.
-wholesome|1|Invent a trophy for the youngest player and present it grandly.|fam
+icebreaker|1|Invent a trophy for the youngest player and present it grandly.|fam
 funny|1|Quickly, give yourself a zoo name, a diet and visiting hours.
-mysterious|2|The prime witness is the teddy bear. What would it say?|fam
+funny|2|The prime witness is the teddy bear. What would it say?|fam
 funny|1|Choose who here would be a haunted teapot and make its noise.
 chaotic|1|Spot decision: who gets to drive the island's only giant snail?
 competitive|1|Loudest first: what contest would you win against a whole class?|acq
 icebreaker|1|Sum yourself up as a weather forecast for a food.
 funny|2|Name a relative's side business that would surely lose money.|fam
 savage|2|Hand out one consolation prize to the person who needs it most.
-wholesome|1|Which animal babysitter is each parent? Answer for both.|fam
+icebreaker|1|Which animal babysitter is each parent? Answer for both.|fam
 funny|1|Your mouth is a factory. What did it produce most today?
-mysterious|1|Guess quickly who here keeps a hidden sweet supply.
+funny|1|Guess quickly who here keeps a hidden sweet supply.
 chaotic|2|Declare war on a vegetable and name your general from the table.
 competitive|1|Forecast who will be sore about tonight's scores tomorrow.
 funny|1|Make up Latin science names for two people sitting together.
 icebreaker|1|No pausing: island name, animal companion and the thing you would miss.
 savage|1|Decide whose singing would power the island's foghorn.
-wholesome|1|Give the oldest person here an animal that shows their best side.|fam
+icebreaker|1|Give the oldest person here an animal that shows their best side.|fam
 funny|1|Mime the machine your sibling would invent to avoid chores.|sib
 competitive|1|Tap the table if you could beat Grandpa at anything, then name it.|fam
 chaotic|1|Order three relatives as starter, main and pudding.|fam
-mysterious|1|One word each for the suspect, the weapon of mess and the room.|team
+funny|1|One word each for the suspect, the weapon of mess and the room.|team
 funny|1|Sell your best friend to a zoo in one glowing sentence.|bf
 icebreaker|1|Reveal your inner farm animal and what it complains about.|acq
 competitive|2|Name the person you would least like to face in a staring final.
 funny|1|What award would your family give you that you would hide?|fam
 savage|2|Quick review: rate your dad's last joke like a restaurant critic.|fam
 chaotic|1|Pick a sound that now means "yes" on your island.
-wholesome|1|Name one tiny job you would pay your sibling to keep doing.|sib
+icebreaker|1|Name one tiny job you would pay your sibling to keep doing.|sib
 funny|1|Turn your grandparent into a superfood and list the benefits.|fam
 competitive|1|Claim the family record you secretly hold, in under five seconds.|fam
-mysterious|1|Who here would confess to anything for one extra biscuit?
+funny|1|Who here would confess to anything for one extra biscuit?
 funny|1|List your dream island pet's name, job and worst habit.
 competitive|1|Who is taking home the crown for most dramatic sigh? Point!
 chaotic|2|Improvise a news headline about your family at the zoo.|fam
 icebreaker|1|What sandwich would you be if this group packed your lunch?|acq
 savage|2|Count to three and accuse someone of being a secret crisp counter.
 funny|1|Name the organ your dad uses for finding the fridge. Invent it!|fam
-mysterious|1|A sock puppet saw everything. In its voice, name the guilty one.
-wholesome|1|Everyone choose one job this group could not survive without you doing.
+funny|1|A sock puppet saw everything. In its voice, name the guilty one.
+icebreaker|1|Everyone choose one job this group could not survive without you doing.
 funny|1|{player_name}, give {target_name} a title, a throne and a silly duty.
 competitive|2|State which grown-up you could beat today and at what.|fam
 chaotic|1|Scream-free emergency: the island has one spoon left. Who gets it?
@@ -540,7 +540,7 @@ funny|1|Demonstrate your animal waking up, then your animal hearing "homework".
 icebreaker|1|Give three words for your style as a detective.
 savage|2|Fill the job vacancy "Family Complainer" immediately and give reasons.|fam
 funny|1|Make up a scientific study about the person across from you.
-mysterious|1|Which person here would leave the neatest crime scene? Explain.
+funny|1|Which person here would leave the neatest crime scene? Explain.
 ## ft
 funny|1|{player_name}, which odd job would {target_name} accept first?|Cheese sniffer;Pillow tester;Duck walker
 icebreaker|1|Guess {target_name}'s island role: king, cook, spy or clown?|King;Cook;Spy;Clown|acq
@@ -560,7 +560,7 @@ awkward|2|When asked to give a winner's speech, what does {target_name} do?|Free
 wholesome|1|Which relative job suits {target_name} best?|Official comforter;Party planner;Story keeper|fam
 funny|1|{target_name} is in charge of island holidays. What gets celebrated first?|Nap Day;Pancake Day;Backwards Day
 icebreaker|1|In a family relay, which part would {target_name} want?|Starter;Big finish;Cheerleader|team,fam
-mysterious|1|{player_name}, where would {target_name} hide the evidence?|Under the bed;In a shoe;Behind a cushion
+funny|1|{player_name}, where would {target_name} hide the evidence?|Under the bed;In a shoe;Behind a cushion
 funny|1|Choose the job {target_name} would be fired from fastest.|Secret keeper;Quiet librarian;Cake guard
 savage|2|Which excuse would {target_name} use after a broken mug?|It slipped itself;The cat did it;It was already cracked|fam
 nostalgic|1|As a tiny child, {target_name} was most like which creature?|Puppy;Monkey;Kitten;Tiger cub|fam
@@ -570,7 +570,7 @@ funny|1|Guess which science experiment {target_name} would actually finish.|Grow
 icebreaker|1|How would {target_name} greet the people of a new island?|Big wave;Shy nod;Full speech
 savage|2|What animal does {target_name} become when someone takes their seat?|Angry goose;Sad puppy;Silent owl
 funny|1|{partner_name} is judging a cooking contest. What would {player_name} serve to win?|Family classic;Fancy experiment;Something burnt with love|couple
-mysterious|2|Suspect {target_name} is questioned. Which tell gives them away?|Giggling;Over-explaining;Suddenly helpful
+funny|2|Suspect {target_name} is questioned. Which tell gives them away?|Giggling;Over-explaining;Suddenly helpful
 wholesome|1|Which animal would {target_name} say their mum is like?|Lioness;Hen;Elephant;Dolphin|fam
 funny|1|{player_name}, pick the silly trophy {target_name} would display proudly.|Golden slipper;Giant spoon;Rubber duck crown
 awkward|2|Being cheered by the whole family, {target_name} will probably...|Hide their face;Take a bow;Ask them to stop|fam
@@ -582,7 +582,7 @@ wholesome|1|For a family statue, which pose would {target_name} choose?|Laughing
 savage|2|{player_name}, how long would {target_name} last as a silent statue?|Five seconds;One minute;Until someone smiles
 funny|1|A goose challenges {target_name} to a duel. What is their move?|Negotiate;Run;Honk back
 icebreaker|1|What snack would {target_name} be voted in this room?|Popcorn;Dumpling;Cracker;Ice lolly|acq
-mysterious|1|Which detective style fits {target_name}?|Notebook and nods;Wild accusations;Follow the crumbs
+funny|1|Which detective style fits {target_name}?|Notebook and nods;Wild accusations;Follow the crumbs
 funny|1|Grandma offers {target_name} a new job. Which would they say yes to?|Knitting model;Soup judge;Bingo bodyguard|fam
 wholesome|1|{player_name}, which kind of prize would {target_name} share instead of keep?|Chocolates;Money;Day off choice
 funny|1|If people were vegetables, {target_name} would nominate themselves as...|Proud broccoli;Cheerful carrot;Mysterious onion
@@ -590,7 +590,7 @@ savage|2|The family votes {target_name} "most dramatic". How do they react?|Dram
 nostalgic|1|What did {target_name} most likely collect as a kid?|Stickers;Stones;Bottle caps;Toy animals|fam
 funny|1|Island money is food. What would {target_name} save up?|Mangoes;Biscuits;Cheese
 icebreaker|1|{target_name} must teach one class. Guess the subject.|Napping;Jokes;Snack Studies|acq
-mysterious|2|Who would {target_name} suspect first if their dessert vanished?|A sibling;A parent;Themselves|fam
+funny|2|Who would {target_name} suspect first if their dessert vanished?|A sibling;A parent;Themselves|fam
 wholesome|1|Which superjob would {target_name} give their grandparent?|Time teller;Treasure finder;Hug doctor|fam
 funny|1|{player_name}, what noise would {target_name} choose to announce victory?|Trumpet;Moo;Evil laugh
 awkward|2|If a relative sang their praises loudly, {target_name} would rather...|Sing along;Vanish;Correct the details|fam
@@ -600,7 +600,7 @@ icebreaker|1|What would {target_name} do first as island mayor?|Longer weekends;
 nostalgic|1|Pick the bedtime trick young {target_name} likely used.|One more story;Need water;Fake snoring|fam
 funny|1|{sibling_name} opens a shop. What does it sell?|Excuses;Slime;Snacks at double price|sib
 wholesome|1|Guess how {player_name} would cheer up {target_name} with a silly job.|Personal jester;Toast chef;Compliment reader
-mysterious|1|The lights flicker and a cookie goes. What does {target_name} do?|Grab a torch;Grab a cookie;Call for Mum|fam
+funny|1|The lights flicker and a cookie goes. What does {target_name} do?|Grab a torch;Grab a cookie;Call for Mum|fam
 funny|1|Under pressure in a pie-naming contest, which would {target_name} invent?|Thunder Crumble;Sleepy Custard;Auntie's Surprise
 savage|2|{player_name}, which bad habit would get {target_name} exiled from the island?|Interrupting;Humming;Leaving lids off
 funny|1|An elephant, a mouse or a parrot: which would {target_name} hire as assistant?|Elephant;Mouse;Parrot
@@ -609,7 +609,7 @@ wholesome|1|Which family recipe would {target_name} want named after them?|A sou
 awkward|2|A toddler declares {target_name} smells like soup. Their reply?|Thank them;Sniff to check;Blame lunch
 funny|1|{player_name}, choose {target_name}'s wrestling entrance.|Glitter walk;Grandma's slippers;Kazoo march
 nostalgic|1|Which story about little {target_name} would the family retell to win laughs?|A food mess;A strange outfit;A big fib|fam
-mysterious|1|For a treasure hunt, what role would {target_name} grab?|Map reader;Digger;Treasure counter|team
+funny|1|For a treasure hunt, what role would {target_name} grab?|Map reader;Digger;Treasure counter|team
 savage|2|Which would {target_name} rather be caught doing as island royalty?|Talking to the mirror;Practising waves;Counting sweets
 funny|1|Three relatives want to adopt {target_name} as a mascot. Which animal suit?|Bee;Frog;Sheep|fam
 wholesome|1|What gift-like title would {target_name} give their best friend?|Loyal Otter;Sunshine Bean;Wise Owl|bf
@@ -619,7 +619,7 @@ funny|2|{player_name}, what would {target_name} do with a lie detector for one d
 savage|2|In a who-talks-most final, where would {target_name} finish?|Gold;Silver;Disqualified for bragging
 nostalgic|1|Which cartoon-like trouble did young {target_name} get into most?|Flour everywhere;Wall art;Missing shoes|fam
 wholesome|1|{target_name} may give one relative a medal. For what?|Patience;Cooking;Stories;Laughs|fam
-mysterious|2|Someone ate half the pie. What is {target_name}'s defence?|It was a test;I saved you half;What pie
+funny|2|Someone ate half the pie. What is {target_name}'s defence?|It was a test;I saved you half;What pie
 funny|1|Which island creature would follow {target_name} everywhere?|Nosy goat;Singing frog;Clingy turtle
 awkward|2|{player_name}, how does {target_name} react to losing to a five-year-old?|Claim they let them;Demand a rematch;Clap bravely|fam
 icebreaker|1|What would {target_name} put on a business card?|Professional Napper;Snack Consultant;Idea Machine
@@ -630,7 +630,7 @@ funny|1|{sibling_name} becomes a detective. What is their method?|Snooping;Bribe
 nostalgic|1|Which toy job would little {target_name} have done best?|Teddy doctor;Doll teacher;Car mechanic|fam
 funny|1|The royal chef is {target_name}. What is the island's sad dinner?|Cereal again;Toast tower;Mystery stew
 icebreaker|1|{player_name}, what contest would {target_name} secretly practise for?|Air guitar;Pancake flipping;Riddles
-mysterious|1|A note says "I know who did it." What does {target_name} do?|Investigate;Confess;Pretend not to see
+funny|1|A note says "I know who did it." What does {target_name} do?|Investigate;Confess;Pretend not to see
 wholesome|1|Choose the flower-like job {target_name} would grow into.|Cheer gardener;Calm maker;Laugh planter
 savage|2|What would {target_name}'s animal self do at a family meeting?|Sleep;Squawk;Hoard snacks|fam
 funny|1|A prize wheel offers weird rewards. Which would {target_name} hope for?|Lifetime of socks;A pet goose;One free excuse
@@ -639,7 +639,7 @@ funny|1|{player_name}, guess the fake job {target_name} could talk about for age
 icebreaker|1|Where would {target_name} stand in the island choir?|Front and loud;Back and mouthing;Conducting|acq
 wholesome|1|Grandpa or Grandma nominates {target_name} for something. What would they hope?|Most helpful;Most funny;Most curious|fam
 nostalgic|1|What did {target_name} do when a game went badly as a kid?|Cried;Flipped the board;Changed teams|fam
-mysterious|1|Which clue would {target_name} overlook completely?|The footprints;The crumbs;The guilty face
+funny|1|Which clue would {target_name} overlook completely?|The footprints;The crumbs;The guilty face
 savage|2|{player_name}, pick the food {target_name} acts like when tired.|Soggy cereal;Sour lemon;Melted cheese
 funny|1|Island sports day adds a new event just for {target_name}. Which?|Speed snacking seats;Sofa sprint;Remote finding
 wholesome|1|A certificate arrives for {target_name}. What should it honour?|Secret kindness;Brave tries;Good listening
@@ -649,7 +649,7 @@ awkward|2|A judge asks {target_name} why they deserve to win. They will...|Brag 
 savage|2|Which family member would {target_name} choose not to have on their quiz team?|Grandma;Dad;Youngest cousin|fam,team
 funny|1|{player_name}, what would {target_name} teach a parrot to say first?|Their own name;A silly rule;"I'm hungry"
 nostalgic|1|Which family myth does {target_name} believe the most?|Carrot eyesight;Swallowed seeds grow;Faces stay stuck|fam
-mysterious|2|Caught near the broken lamp, what does {target_name} do?|Tell the truth;Invent a ghost;Hum innocently|fam
+funny|2|Caught near the broken lamp, what does {target_name} do?|Tell the truth;Invent a ghost;Hum innocently|fam
 funny|1|Choose the superhero-style food {target_name} would be.|Captain Dumpling;The Mighty Mango;Silent Toast
 wholesome|1|What would {target_name} rather win for their whole table?|Dessert;A holiday;Bragging rights
 icebreaker|1|On a team in a raft-building contest, {target_name} will...|Lead;Build;Float ideas only|team
@@ -658,7 +658,7 @@ funny|1|What would {target_name} name a newly discovered bug?|After themselves;A
 awkward|2|{player_name}, if praised by the island king, {target_name} would...|Curtsy;Say "who, me?";Ask for a prize
 wholesome|1|Which small job would {target_name} happily do forever for this family?|Table setting;Story telling;Plant watering|fam
 funny|1|The dog can talk for one minute. What would {target_name} ask?|Do you love me;Who drops food;What did you see
-mysterious|1|Choose {target_name}'s secret identity.|Night-time snacker;Sock thief;Hidden singer
+funny|1|Choose {target_name}'s secret identity.|Night-time snacker;Sock thief;Hidden singer
 nostalgic|1|Which fancy-dress costume would young {target_name} refuse to take off?|Animal onesie;Cape;Crown|fam
 savage|2|Which animal contest would {target_name} lose, even against a tortoise?|Waking up;Deciding;Tidying
 funny|1|{player_name}, how would {target_name} cheat at a marshmallow counting game?|Peek;Bribe the counter;Add extra
@@ -670,7 +670,7 @@ wholesome|1|{player_name}, what would {target_name} build for the whole island?|
 icebreaker|1|Which animal would {target_name} want as their contest partner?|Dolphin;Monkey;Elephant;Fox|acq
 savage|2|What would finally make {target_name} accept they lost?|A video replay;Three witnesses;Nothing ever|bf
 funny|1|Served as a sandwich, what would {target_name} have inside?|Jam;Cheese;Something odd
-mysterious|2|Who would {target_name} team up with to solve a family mystery?|Grandma;A sibling;The pet|fam
+funny|2|Who would {target_name} team up with to solve a family mystery?|Grandma;A sibling;The pet|fam
 nostalgic|1|Which school prize did {target_name} most want as a child?|Best artist;Fastest runner;Star reader
 awkward|2|{player_name}, how does {target_name} behave when judging a relative's cooking?|Praises everything;Goes very quiet;Suggests salt|fam
 funny|1|Island punishment time: what would {target_name} find hardest?|No talking;No snacks;No sitting
@@ -678,7 +678,7 @@ wholesome|1|What would make {target_name} feel like the family champion?|Being a
 icebreaker|1|If each person were a season's food, {target_name} is...|Summer mango;Winter soup;Spring peas|acq
 savage|2|Which animal does {target_name} resemble while searching for something?|Confused hen;Frantic squirrel;Slow cow
 funny|1|{sibling_name} is made island ruler. What is the first ban?|Mornings;Vegetables;Sharing|sib
-mysterious|1|What would {target_name} do with a locked box found under the sofa?|Shake it;Pick a team;Guard it secretly
+funny|1|What would {target_name} do with a locked box found under the sofa?|Shake it;Pick a team;Guard it secretly
 funny|1|{player_name}, choose the weird prize {target_name} would secretly treasure.|A jar of buttons;A golden sock;A royal potato
 nostalgic|1|Which excuse did young {target_name} probably use at bedtime?|Not tired;Tummy hungry;Scary shadow|fam
 icebreaker|1|What would {target_name} bring to an island-wide picnic?|Fancy dish;Crisps;Only themselves|acq
@@ -687,7 +687,7 @@ funny|1|A robot copies {target_name}. What does it get right first?|The laugh;Th
 savage|2|What job would {target_name} claim to be good at, against all evidence?|Cooking;Directions;Singing;Fixing things
 awkward|2|{player_name}, when {target_name} is wrongly blamed, what happens?|Long speech;Hurt silence;Full investigation
 funny|1|Which contest would {target_name} start at a boring dinner?|Balancing peas;Funny voices;Not laughing
-mysterious|1|A secret island club invites {target_name}. Which one do they join?|Midnight Bakers;Puzzle Owls;Nap Society
+funny|1|A secret island club invites {target_name}. Which one do they join?|Midnight Bakers;Puzzle Owls;Nap Society
 wholesome|1|Pick the animal {target_name} would be to their friends.|Loyal dog;Wise tortoise;Funny otter|bf
 icebreaker|1|What might {target_name} name their island boat?|Snack Attack;Sleepy Sue;The Champion
 funny|1|How would {target_name} react to a pet becoming their boss?|Obey politely;Plot a takeover;Ask for treats
@@ -922,7 +922,7 @@ savage|2|Who is most likely to be a kettle: quiet, quiet, then suddenly very noi
 funny|1|Who is most likely to file a complaint with gravity after dropping ice cream?
 competitive|1|Who is most likely to win a contest they did not know they entered?
 mysterious|2|Who is most likely to keep a notebook of everyone's suspicious behaviour?
-funny|1|Who is most likely to marry the job of family storyteller and embellish everything?||fam
+funny|1|Who is most likely to take the job of family storyteller and embellish everything?||fam
 awkward|2|Who is most likely to mistake a serious prize ceremony for a joke?
 chaotic|1|Who is most likely to lead the island into war with pigeons over sandwiches?
 wholesome|1|Who is most likely to knit the trophies because buying them felt cold?
@@ -975,7 +975,7 @@ savage|2|Wrong answers only: why does {target_name} always get the biggest slice
 chaotic|2|Wrong answers only: your auntie's training routine for the gossip finals.||fam
 funny|1|Wrong answers only: what do fridges think about at night?
 funny|1|Wrong answers only: name the island's least successful tourist attraction.
-chaotic|1|Wrong answers only: the duck was arrested because it...
+chaotic|1|Wrong answers only: the duck was sent to court because it...
 funny|1|Wrong answers only: how is a grown-up different from a very tall child?
 savage|2|Wrong answers only: explain what {player_name}'s brain does during maths.
 funny|1|Wrong answers only: why do onions make people cry?
@@ -1092,7 +1092,7 @@ funny|1|Name 3 things a cat would put on its job application.
 savage|2|Name 3 noises {target_name} makes that could count as evidence.
 chaotic|1|Name 3 vegetables with the face of a villain.
 funny|1|Name 3 award categories for grandparents only.||fam
-competitive|1|Name 3 games where the youngest here would crush you.||fam
+competitive|1|Name 3 games where the youngest here would easily beat you.||fam
 icebreaker|1|Name 3 island jobs you'd apply for on day one.
 funny|1|Name 3 inventions that would save parents from repeating themselves.||fam
 chaotic|1|Name 3 animals that would be awful babysitters.
