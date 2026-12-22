@@ -4,7 +4,7 @@
 
 ## Stack
 - **Frontend:** Next.js (App Router, TypeScript), Tailwind CSS v4, Motion, Zustand, TanStack Query, React Hook Form + Zod, Vitest, Playwright
-- **Backend:** Django, Django REST Framework, Channels, Celery, Pydantic, Google Gen AI SDK (`google-genai`), PostgreSQL, Redis, Pytest
+- **Backend:** Django, Django REST Framework, Channels, Pydantic, PostgreSQL, Redis, Pytest
 - **Infrastructure:** Docker Compose (`infra/docker-compose.yml`), Nginx, GitHub Actions CI
 
 ## Quick Start (Local)

@@ -40,7 +40,6 @@ EXPANSION_5K_QUOTAS: dict[str, int] = {
 }
 
 LOCALES = ("en",)
-MATURITY_BUCKETS = ("normal", "teen", "adult")
 
 MOOD_TAGS = (
     "funny",

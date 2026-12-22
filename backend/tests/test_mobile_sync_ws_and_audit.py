@@ -10,8 +10,6 @@ from apps.content.management.commands.seed_pilot_content import seed_pilot_datab
 from apps.content.models import MaturityBucket, QuestionLocalization, QuestionTemplate, ReviewStatus
 from apps.content.validators import compute_canonical_hash
 from apps.game_sessions.services import create_session_draft
-from apps.intelligence.gateway import GeminiGateway, GeminiUnavailableError
-from apps.intelligence.models import AIUsageLog
 from apps.players.models import PlayerProfile
 
 
@@ -239,7 +237,7 @@ async def test_websocket_room_auth_and_snapshot():
 
 
 @pytest.mark.django_db
-def test_gemini_cost_estimator_usd_limit_and_cluster_resolve():
+def test_reviewer_cluster_resolve_retires_duplicates():
     reviewer = UserAccount.objects.create_user(
         username="rev2@afterhours.test",
         email="rev2@afterhours.test",
@@ -249,30 +247,6 @@ def test_gemini_cost_estimator_usd_limit_and_cluster_resolve():
     )
     client = APIClient()
     client.force_authenticate(user=reviewer)
-
-    est = client.get("/api/v1/admin/generation-estimate/")
-    assert est.status_code == 200
-    assert est.json()["combined_templates"] == 15000
-    assert est.json()["combined_localizations"] == 15000
-    assert est.json()["estimated_usd"] > 0
-
-    # USD budget limit check
-    AIUsageLog.objects.create(
-        model_name="gemini-2.5-flash",
-        prompt_tokens=1_000_000,
-        completion_tokens=1_000_000,
-        total_tokens=2_000_000,
-        estimated_cost_usd=5.0,
-        success=True,
-    )
-    gw = GeminiGateway(api_key="fake", daily_budget=10_000_000, daily_usd_limit=1.0)
-    with pytest.raises(GeminiUnavailableError, match="USD"):
-        gw.generate_batch(
-            game_id="truth_or_dare",
-            prompt_kind="truth",
-            maturity_bucket="normal",
-            batch_size=5,
-        )
 
     # Duplicate semantic cluster merge/retire
     t1 = QuestionTemplate.objects.create(

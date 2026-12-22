@@ -117,8 +117,6 @@ if REDIS_URL:
             "CONFIG": {"hosts": [REDIS_URL]},
         }
     }
-    CELERY_BROKER_URL = REDIS_URL
-    CELERY_RESULT_BACKEND = REDIS_URL
 else:
     CACHES = {
         "default": {
@@ -131,7 +129,6 @@ else:
             "BACKEND": "channels.layers.InMemoryChannelLayer",
         }
     }
-    CELERY_TASK_ALWAYS_EAGER = True
 
 AUTH_USER_MODEL = "accounts.UserAccount"
 
@@ -193,18 +190,3 @@ SPECTACULAR_SETTINGS = {
     "DESCRIPTION": "Relationship-aware social party gaming platform API",
     "VERSION": "1.0.0",
 }
-
-# Static question library authoring mode: "direct_agent" (default, zero external API calls) or "gemini"
-STATIC_GENERATION_MODE = os.environ.get("STATIC_GENERATION_MODE", "direct_agent").strip().lower()
-GEMINI_STATIC_GENERATION_ENABLED = False
-
-# Google AI Studio / Gemini runtime config (preserved as optional future expansion capability)
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite").strip()
-GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite").strip()
-GEMINI_EVALUATOR_MODEL = os.environ.get("GEMINI_EVALUATOR_MODEL", "gemini-3.1-flash-lite").strip()
-GEMINI_EDITOR_MODEL = os.environ.get("GEMINI_EDITOR_MODEL", "gemini-3.1-flash-lite").strip()
-GEMINI_TIMEOUT_SECONDS = int(os.environ.get("GEMINI_TIMEOUT_SECONDS", "30"))
-GEMINI_DAILY_TOKEN_BUDGET = int(os.environ.get("GEMINI_DAILY_TOKEN_BUDGET", "2000000"))
-GEMINI_MAX_DAILY_USD = float(os.environ.get("GEMINI_MAX_DAILY_USD", "10.0"))
-GEMINI_RPM_LIMIT = int(os.environ.get("GEMINI_RPM_LIMIT", "30"))

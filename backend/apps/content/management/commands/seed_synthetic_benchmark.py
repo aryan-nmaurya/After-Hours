@@ -11,11 +11,11 @@ from apps.content.models import (
     QuestionTemplate,
     ReviewStatus,
 )
-from apps.content.quotas import EXPANSION_5K_QUOTAS, QUOTA_MATRIX
+from apps.content.quotas import EXPANSION_5K_QUOTAS, QUOTA_MATRIX, total_quota_summary
 
 
 class Command(BaseCommand):
-    help = "Generate or remove isolated 25,000-template / 50,000-localization synthetic benchmark dataset (is_synthetic=True)."
+    help = "Generate or remove the isolated, library-sized synthetic benchmark dataset (is_synthetic=True)."
 
     def add_arguments(self, parser):
         parser.add_argument("--cleanup", action="store_true", help="Remove all synthetic benchmark templates.")
@@ -27,8 +27,9 @@ class Command(BaseCommand):
             self.stdout.write(self.style.SUCCESS(f"Cleaned up synthetic benchmark rows: {deleted}"))
             return
 
-        if QuestionTemplate.objects.filter(is_synthetic=True).count() >= 25000:
-            self.stdout.write("25,000 synthetic templates already exist.")
+        target = total_quota_summary()["combined"]["total"]
+        if QuestionTemplate.objects.filter(is_synthetic=True).count() >= target:
+            self.stdout.write(f"{target:,} synthetic templates already exist.")
             return
 
         QuestionTemplate.objects.filter(is_synthetic=True).delete()
@@ -43,18 +44,16 @@ class Command(BaseCommand):
                 return
             with transaction.atomic():
                 QuestionTemplate.objects.bulk_create(tpl_batch, batch_size=batch_size)
-                locs = []
-                for tpl, text in loc_pending:
-                    for loc_code in ("en",):
-                        locs.append(
-                            QuestionLocalization(
-                                template=tpl,
-                                locale=loc_code,
-                                prompt_text=f"[{loc_code}] {text}",
-                                review_status=ReviewStatus.APPROVED,
-                            )
-                        )
-                QuestionLocalization.objects.bulk_create(locs, batch_size=batch_size * 3)
+                locs = [
+                    QuestionLocalization(
+                        template=tpl,
+                        locale="en",
+                        prompt_text=text,
+                        review_status=ReviewStatus.APPROVED,
+                    )
+                    for tpl, text in loc_pending
+                ]
+                QuestionLocalization.objects.bulk_create(locs, batch_size=batch_size)
             created_total += len(tpl_batch)
             tpl_batch = []
             loc_pending = []
@@ -125,6 +124,6 @@ class Command(BaseCommand):
         flush()
         self.stdout.write(
             self.style.SUCCESS(
-                f"Seeded {created_total} synthetic templates and {created_total * 3} localizations (is_synthetic=True)."
+                f"Seeded {created_total} synthetic templates (is_synthetic=True)."
             )
         )

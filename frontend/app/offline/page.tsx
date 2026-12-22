@@ -14,12 +14,15 @@ export default function OfflineClassicPage() {
   const [session, setSession] = useState<GameSessionSnapshot | null>(null);
   const [scores, setScores] = useState<Record<string, number>>({});
 
+  const games = listOfflineGameDefinitions();
+  const names = playersInput
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const minPlayers = games.find((g) => g.slug === selectedGame)?.min_players ?? 2;
+
   const startOffline = () => {
-    const names = playersInput
-      .split(",")
-      .map((s) => s.trim())
-      .filter(Boolean);
-    if (names.length < 2) return;
+    if (names.length < minPlayers) return;
 
     const engine = getOfflineEngine(selectedGame);
     const playerObjs = names.map((name, idx) => ({
@@ -113,7 +116,6 @@ export default function OfflineClassicPage() {
     if (res.round_state.needs_prompt_kind || res.round_state.needs_next_prompt) {
       const pItem = pickOfflinePrompt(
         curRound.game_slug,
-        undefined,
         res.round_state.needs_prompt_kind || undefined
       );
       res.round_state.public_state.prompt = {
@@ -206,11 +208,39 @@ export default function OfflineClassicPage() {
         </div>
 
         <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
+          <label className="block space-y-1 text-sm font-medium">
+            <span>Players (comma separated)</span>
+            <input
+              value={playersInput}
+              onChange={(e) => setPlayersInput(e.target.value)}
+              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
+            />
+          </label>
+          <label className="block space-y-1 text-sm font-medium">
+            <span>Game</span>
+            <select
+              value={selectedGame}
+              onChange={(e) => setSelectedGame(e.target.value)}
+              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
+            >
+              {games.map((g) => (
+                <option key={g.slug} value={g.slug}>
+                  {g.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          {names.length < minPlayers && (
+            <p role="alert" className="text-xs text-amber-300">
+              Add at least {minPlayers} players for this game.
+            </p>
+          )}
 
           <button
             type="button"
             onClick={startOffline}
-            className="w-full min-h-[48px] rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm"
+            disabled={names.length < minPlayers}
+            className="w-full min-h-[48px] rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm disabled:opacity-40"
           >
             Start Offline Game
           </button>

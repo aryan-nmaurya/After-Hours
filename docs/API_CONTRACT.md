@@ -1,6 +1,6 @@
 # After Hours — API Contract (`/api/v1`)
 
-Session and player responses retain `locale` and `preferred_locale` as English compatibility fields. Older client requests may still send them. They have no effect on prompt selection. A saved group configuration that supplies a locale is stored as English. Offline result sync writes English session metadata.
+Session and player responses include `locale` and `preferred_locale`, which are always `en`.
 
 The playtest feedback endpoint accepts a template ID and an optional subset of the six boolean `entertainment_answers` fields, described in the studio and [editorial guidelines](QUESTION_QUALITY_SCORING_RUBRIC.md). Draft responses require reviewer access. Aggregate reporting counts only submitted answers per question.
 
@@ -21,11 +21,11 @@ Auth: HttpOnly session cookie (`ah_session`) + CSRF header (`X-CSRFToken`) for b
 
 ### Workspace & Auth (`/api/v1/auth/`)
 - `GET /me/` — Current account (auto-provisions guest workspace if absent) & CSRF bootstrap.
-- `POST /register/`, `POST /login/`, `POST /logout/`, `POST /export/`, `DELETE /account/`.
+- `POST /register/`, `POST /login/`, `POST /logout/`, `GET /export/`, `DELETE /account/`.
 
 ### Players & Relationships (`/api/v1/players/`, `/api/v1/relationships/`)
 - `GET/POST /players/`, `GET/PATCH/DELETE /players/{id}/`
-- `GET /relationships/`, `POST /relationships/bulk/` (upsert pairwise reciprocal/directional relationships).
+- `GET /relationships/`, `GET/DELETE /relationships/{id}/`, `POST /relationships/bulk/` (the only way to create or change pairwise reciprocal/directional relationships).
 
 ### Groups & Games (`/api/v1/groups/`, `/api/v1/games/`)
 - `GET/POST /groups/`, `GET/PATCH/DELETE /groups/{id}/`
@@ -47,8 +47,8 @@ Auth: HttpOnly session cookie (`ah_session`) + CSRF header (`X-CSRFToken`) for b
 
 ### Admin, Content & Moderation (`/api/v1/admin/`, `/api/v1/reports/`)
 - `POST /reports/` — Player flags unsafe/broken prompt during gameplay.
-- `GET /admin/coverage-matrix/` — Quota matrix (`game × maturity × locale` approved vs target).
-- `GET/POST /admin/generation-jobs/` — Trigger/resume Gemini batch generation jobs (or inspect status).
-- `GET /admin/templates/`, `POST /admin/templates/{id}/review/` (`approve|reject|retire`), `POST /admin/templates/bulk-review/`.
+- `GET /admin/coverage-matrix/` — Quota matrix (`game × maturity` approved vs target).
+- `GET /admin/quality-overview/`, `GET /admin/retrieval-metrics/`, `POST /admin/clusters/resolve/`.
+- `GET /admin/templates/`, `GET /admin/templates/playtest/`, `GET /admin/templates/{id}/history/`, `POST /admin/templates/{id}/review/` (`approved|rejected|retired|rewrite`), `POST /admin/templates/batch-review/`.
 - `GET /admin/reports/`, `POST /admin/reports/{id}/resolve/`.
 - `GET /api/schema/` — OpenAPI 3.0 schema.

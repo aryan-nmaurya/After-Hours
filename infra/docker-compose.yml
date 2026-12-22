@@ -43,22 +43,6 @@ services:
              python manage.py seed_pilot_content &&
              daphne -b 0.0.0.0 -p 8000 afterhours.asgi:application"
 
-  celery:
-    build:
-      context: ../backend
-      dockerfile: Dockerfile
-    env_file:
-      - ../.env
-    environment:
-      DATABASE_URL: postgres://afterhours:afterhours_dev_password@postgres:5432/afterhours
-      REDIS_URL: redis://redis:6379/0
-    depends_on:
-      postgres:
-        condition: service_healthy
-      redis:
-        condition: service_healthy
-    command: celery -A afterhours worker -l info
-
   frontend:
     build:
       context: ../frontend

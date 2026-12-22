@@ -90,34 +90,6 @@ services:
         max-size: "20m"
         max-file: "5"
 
-  celery:
-    build:
-      context: ../backend
-      dockerfile: Dockerfile
-    restart: unless-stopped
-    env_file:
-      - ../.env
-    environment:
-      DATABASE_URL: postgres://afterhours:${POSTGRES_PASSWORD}@postgres:5432/afterhours
-      REDIS_URL: redis://redis:6379/0
-      DJANGO_DEBUG: "false"
-    depends_on:
-      postgres:
-        condition: service_healthy
-      redis:
-        condition: service_healthy
-    command: celery -A afterhours worker --concurrency=2 --max-tasks-per-child=500 -l warning
-    deploy:
-      resources:
-        limits:
-          cpus: "0.5"
-          memory: 1024M
-    logging:
-      driver: json-file
-      options:
-        max-size: "10m"
-        max-file: "3"
-
   frontend:
     build:
       context: ../frontend

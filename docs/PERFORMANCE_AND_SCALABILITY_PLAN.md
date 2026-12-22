@@ -6,7 +6,7 @@
 - Next-round API response: `p95 < 200 ms`
 - Session candidate pool preparation: `p95 < 1 s`
 - Same-session master template & known semantic cluster repetition: `0`
-- Ordinary library-backed gameplay Gemini API calls: `0`
+- Ordinary library-backed gameplay external model API calls: `0`
 
 ## 2. Indexing Strategy (PostgreSQL)
 - Partial composite index on approved active templates: `(game_id, maturity_bucket, targeting_type, intensity) WHERE review_status = 'approved'`.

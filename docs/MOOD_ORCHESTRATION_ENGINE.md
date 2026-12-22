@@ -1,7 +1,7 @@
 # After Hours — Mood Orchestration Engine
 
 ## 1. Overview
-The `MoodOrchestrationEngine` (`backend/apps/content/mood_engine.py`) dynamically selects moods and non-linear intensity targets per round while remaining 100% deterministic when seeded (`GameSession.random_seed`) and executing with **zero Gemini API calls**.
+The `MoodOrchestrationEngine` (`backend/apps/content/mood_engine.py`) dynamically selects moods and non-linear intensity targets per round while remaining 100% deterministic when seeded (`GameSession.random_seed`) and executing with **no external model calls**.
 
 ## 2. Supported 13-Mood Catalogue
 Defined in `backend/apps/content/quotas.py` (`MOOD_TAGS` / `MOOD_DEFINITIONS`) and mirrored in `frontend/features/games/pilotPack.ts` (`MOOD_CATALOGUE`):

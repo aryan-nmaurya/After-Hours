@@ -17,7 +17,7 @@ import {
   Trophy,
 } from "lucide-react";
 import { motion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { GameEmblem, getGameArt } from "@/components/games/GameArtwork";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { GameSessionSnapshot, MoodMode, SessionPlayer } from "@/lib/types";
@@ -56,7 +56,7 @@ export function GameplayStage({
   isOffline = false,
 }: GameplayStageProps) {
   const round = session.current_round;
-  const players = session.players || [];
+  const players = useMemo(() => session.players || [], [session.players]);
   const playerMap: Record<string, SessionPlayer> = Object.fromEntries(
     players.map((p) => [p.id, p])
   );
@@ -78,34 +78,42 @@ export function GameplayStage({
   );
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
 
-  // Reset local turn form state whenever round changes
+  const roundKey = `${round?.id}:${round?.round_number}`;
+  const activePlayerId = round?.active_player_id;
+  const isSurpriseRound = Boolean(round?.rendered_payload?.is_surprise_round);
+  const resetRoundKey = useRef<string | null>(null);
+
+  // Reset local turn form state whenever round changes. Snapshot updates within a round
+  // (scores, votes) re-run this effect, so the ref keeps half-typed input from being cleared.
   useEffect(() => {
+    if (resetRoundKey.current === roundKey) return;
+    resetRoundKey.current = roundKey;
     setHandoffUnlocked(false);
     setStatements(["", "", ""]);
     setLieIndex(0);
     setSecretAnswer("");
     setGuessText("");
     setShortText("");
-    const nonActive = players.find((p) => p.id !== round?.active_player_id);
+    const nonActive = players.find((p) => p.id !== activePlayerId);
     setSelectedGuesserId(nonActive?.id || players[0]?.id || "");
-    if (round?.rendered_payload?.is_surprise_round && typeof navigator !== "undefined") {
+    if (isSurpriseRound && typeof navigator !== "undefined") {
       try {
         navigator.vibrate?.(40);
       } catch {
         // Ignore if unsupported
       }
     }
-  }, [round?.id, round?.round_number]);
+  }, [roundKey, activePlayerId, isSurpriseRound, players]);
 
   // Countdown timer for Rapid Fire / 5 Second Rule
+  const timerStarted = Boolean(round?.public_state?.timer_started);
+  const timerTotal = Number(round?.public_state?.timer_seconds || 0);
   useEffect(() => {
-    const started = Boolean(round?.public_state?.timer_started);
-    const total = Number(round?.public_state?.timer_seconds || 0);
-    if (!started || !total || round?.status !== "COLLECTING") {
+    if (!timerStarted || !timerTotal || round?.status !== "COLLECTING") {
       setSecondsLeft(null);
       return;
     }
-    setSecondsLeft(total);
+    setSecondsLeft(timerTotal);
     const interval = setInterval(() => {
       setSecondsLeft((prev) => {
         if (prev === null || prev <= 1) {
@@ -116,7 +124,7 @@ export function GameplayStage({
       });
     }, 1000);
     return () => clearInterval(interval);
-  }, [round?.id, round?.status, round?.public_state?.timer_started]);
+  }, [round?.id, round?.status, timerStarted, timerTotal]);
 
   // Completed / Results Screen
   if (session.status === "COMPLETED") {
@@ -228,7 +236,6 @@ export function GameplayStage({
     [];
   const relationshipBadge = round.rendered_payload?.relationship_badge as string | undefined;
   const currentMoodLabel = round.rendered_payload?.mood_label as string | undefined;
-  const isSurpriseRound = Boolean(round.rendered_payload?.is_surprise_round);
   const optionalContactNotice = round.rendered_payload?.optional_contact_notice as
     | string
     | undefined;

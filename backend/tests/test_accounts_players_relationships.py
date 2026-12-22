@@ -145,7 +145,7 @@ def test_saved_group_crud_and_account_export_delete_cascade():
         {
             "name": "College Crew",
             "player_ids": [p1["id"], p2["id"]],
-            "default_config": {"maturity_mode": "teen", "locale": "hinglish"},
+            "default_config": {"maturity_mode": "teen"},
         },
         format="json",
     )

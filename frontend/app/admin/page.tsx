@@ -1,8 +1,7 @@
 "use client";
 
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import { Activity, ShieldCheck, Sparkles } from "lucide-react";
-import { useState } from "react";
 import { DraftReviewStudio } from "@/components/admin/DraftReviewStudio";
 import { AppShell } from "@/components/layout/AppShell";
 import { apiFetch } from "@/lib/api";
@@ -58,14 +57,6 @@ interface RetrievalIntelligenceResponse {
 
 interface QualityOverviewResponse {
   lifecycle_counts: Record<string, number>;
-  evaluation_summary: {
-    total_evaluated: number;
-    passed_all_gates: number;
-    rejected_or_failed: number;
-    avg_overall_score: number;
-    min_overall_score: number;
-    min_dimension_score: number;
-  };
   playtesting_summary: {
     total_feedback: number;
     entertainment_answers: Record<string, { yes: number; no: number }>;
@@ -73,12 +64,6 @@ interface QualityOverviewResponse {
 }
 
 export default function AdminStudioPage() {
-  const qc = useQueryClient();
-  const [gameId, setGameId] = useState("truth_or_dare");
-  const [kind, setKind] = useState("truth");
-  const [bucket, setBucket] = useState("normal");
-  const [contentPack, setContentPack] = useState("core_20k");
-
   const { data: coverage, error: authErr } = useQuery({
     queryKey: ["admin-coverage"],
     queryFn: () => apiFetch<CoverageResponse>("/admin/coverage-matrix/"),
@@ -95,24 +80,6 @@ export default function AdminStudioPage() {
     queryKey: ["admin-quality-overview"],
     queryFn: () => apiFetch<QualityOverviewResponse>("/admin/quality-overview/"),
     enabled: !!coverage,
-  });
-
-  const triggerJob = useMutation({
-    mutationFn: () =>
-      apiFetch("/admin/generation-jobs/", {
-        method: "POST",
-        body: JSON.stringify({
-          game_id: gameId,
-          prompt_kind: kind,
-          maturity_bucket: bucket,
-          content_pack: contentPack,
-          target_count: 25,
-        }),
-      }),
-    onSuccess: () => {
-      qc.invalidateQueries({ queryKey: ["admin-coverage"] });
-      qc.invalidateQueries({ queryKey: ["admin-drafts"] });
-    },
   });
 
   return (
@@ -132,7 +99,7 @@ export default function AdminStudioPage() {
         {authErr ? (
           <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-6 text-sm text-amber-200">
             Reviewer or Staff permissions are required to access Content Operations. Sign in with a
-            reviewer account or run the CLI management command `generate_content_batches`.
+            reviewer account.
           </div>
         ) : coverage ? (
           <>
@@ -198,79 +165,18 @@ export default function AdminStudioPage() {
               </div>
             )}
 
-            {/* Batch Generator Trigger */}
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
-              <h2 className="font-bold text-base flex items-center gap-2">
-                <Sparkles className="h-4 w-4 text-pink-400" />
-                Run Gemini Batch Job (25 Drafts)
-              </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-5 gap-2">
-                <select
-                  value={contentPack}
-                  onChange={(e) => setContentPack(e.target.value)}
-                  className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                >
-                  <option value="core_20k">Core 20K</option>
-                  <option value="adult_relationship_5k">5K Adult Expansion</option>
-                </select>
-                <input
-                  value={gameId}
-                  onChange={(e) => setGameId(e.target.value)}
-                  className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                  placeholder="game_id"
-                />
-                <input
-                  value={kind}
-                  onChange={(e) => setKind(e.target.value)}
-                  className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                  placeholder="prompt_kind"
-                />
-                <select
-                  value={bucket}
-                  onChange={(e) => setBucket(e.target.value)}
-                  className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                >
-                  <option value="normal">Normal</option>
-                  <option value="teen">Teen</option>
-                  <option value="adult">Adult</option>
-                </select>
-                <button
-                  type="button"
-                  onClick={() => triggerJob.mutate()}
-                  className="min-h-[44px] rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-sm font-semibold"
-                >
-                  Generate Batch
-                </button>
-              </div>
-            </div>
-
             {/* Quality QA & Playtesting Calibration Panel */}
             {qualityOv && (
               <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
                 <h2 className="font-bold text-base flex items-center gap-2">
                   <Sparkles className="h-4 w-4 text-pink-400" />
-                  Content Intelligence &amp; Playtest Calibration
+                  Playtest Calibration
                 </h2>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">AI Critic Passed (9+/10)</p>
-                    <p className="font-bold text-base mt-0.5 text-teal-300">
-                      {qualityOv.evaluation_summary.passed_all_gates} /{" "}
-                      {qualityOv.evaluation_summary.total_evaluated}
-                    </p>
-                  </div>
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Critic Avg / Min</p>
-                    <p className="font-bold text-base mt-0.5">
-                      {qualityOv.evaluation_summary.avg_overall_score} /{" "}
-                      {qualityOv.evaluation_summary.min_dimension_score}
-                    </p>
-                  </div>
                   <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
                     <p className="text-[var(--text-secondary)]">Feedback submissions</p>
                     <p className="font-bold text-base mt-0.5">{qualityOv.playtesting_summary.total_feedback}</p>
                   </div>
-
                 </div>
                 <dl className="mt-3 grid gap-2 sm:grid-cols-2">
                   {Object.entries({
@@ -290,7 +196,6 @@ export default function AdminStudioPage() {
                     );
                   })}
                 </dl>
-
               </div>
             )}
 

@@ -18,7 +18,7 @@ Tracked independently (`content_pack = 'adult_relationship_5k'`):
 - Mixed-group relationship-aware questions: `360`
 - Romantic memories and experiences: `180`
 - Creative couple activities: `180`
-- **Total Combined Library:** **15,000 unique canonical templates in conversational English.** Hindi and Hinglish rows are archived (`is_archived=True`) and excluded from active quotas.
+- **Total Combined Library:** **15,000 unique canonical templates in conversational English.** The database accepts English localizations only.
 
 ## 2. Extended Metadata, Cross-Cutting Moods & Targeting Schema
 Fields include `content_pack`, `adult_category`, `primary_mood` (from the 13-mood `MOOD_TAGS` catalogue), `mood_tags`, `mood_weights`, `surprise_eligible`, `entertainment_style`, `targeting_type` (`INDIVIDUAL|PAIR|MULTI_PAIR|SUBGROUP|ALL_PLAYERS|TEAM|COUPLE_VS_COUPLE`), `min_eligible_pairs`, `physical_contact_type` (`none|light|forehead_cheek_kiss|lip_kiss|hug`), `romantic_contact` (bool), `requires_mutual_willingness` (bool), `privacy_level` (`public|private_handoff`), `canonical_hash`, `semantic_cluster_id`. Moods classify questions cross-cuttingly across existing quotas without duplicate inflation.

@@ -17,8 +17,9 @@ from apps.content.retrieval import (
     QuestionRetrievalEngine,
     invalidate_session_pools,
     parse_couple_vs_couple_meta,
+    session_profiles,
 )
-from apps.content.selector import compute_max_allowed_maturity
+from apps.content.selector import cap_maturity, compute_max_allowed_maturity
 from apps.game_sessions.models import (
     GameRound,
     GameSession,
@@ -32,44 +33,11 @@ from apps.history.models import QuestionExposure
 from apps.multiplayer.broadcast import broadcast_room_event
 from apps.players.models import PlayerProfile
 
-MODE_ORDER = [MaturityBucket.NORMAL, MaturityBucket.TEEN, MaturityBucket.ADULT]
-
-
-def _cap_maturity(requested: str, players: list[PlayerProfile]) -> str:
-    max_allowed = compute_max_allowed_maturity(players)
-    if requested not in MODE_ORDER:
-        return MaturityBucket.NORMAL
-    return (
-        requested
-        if MODE_ORDER.index(requested) <= MODE_ORDER.index(max_allowed)
-        else max_allowed
-    )
-
-
-def _session_profiles(session: GameSession) -> list[PlayerProfile]:
-    profiles: list[PlayerProfile] = []
-    for sp in session.players.filter(is_active=True).select_related("source_profile").order_by("seat_order"):
-        if sp.source_profile:
-            profiles.append(sp.source_profile)
-        else:
-            profiles.append(
-                PlayerProfile(
-                    id=sp.id,
-                    owner=session.owner,
-                    display_name=sp.display_name,
-                    age=sp.age_snapshot,
-                    age_band=sp.age_band_snapshot,
-                    adult_verified=sp.adult_confirmed,
-                    comfort_boundaries=sp.comfort_boundaries_snapshot or {},
-                )
-            )
-    return profiles
-
 
 def validate_session_eligibility(session: GameSession) -> list[dict]:
     players = list(session.players.filter(is_active=True).order_by("seat_order"))
     player_ids = [str(p.id) for p in players]
-    profiles = _session_profiles(session)
+    profiles = session_profiles(session)
     capped_mode = compute_max_allowed_maturity(profiles)
 
     results = []
@@ -160,7 +128,7 @@ def _bind_prompt_for_round(
     prompt_kind: str | None = None,
     rng: random.Random | None = None,
 ) -> tuple[QuestionTemplate | None, SessionPlayer | None, dict]:
-    profiles = _session_profiles(session)
+    profiles = session_profiles(session)
     active_profile = None
     if active_sp:
         active_profile = next(
@@ -315,14 +283,13 @@ def create_session_draft(owner, validated_data: dict) -> GameSession:
     ordered_profiles = [profile_map[str(pid)] for pid in dict.fromkeys(player_ids)]
 
     requested_mode = validated_data.get("maturity_mode", MaturityBucket.NORMAL)
-    effective_mode = _cap_maturity(requested_mode, ordered_profiles)
+    effective_mode = cap_maturity(requested_mode, ordered_profiles)
     if guest_names:
         # Ad-hoc guests without age verification cap mode to normal
         effective_mode = MaturityBucket.NORMAL
 
     selected_games = validated_data.get("selected_games") or ["truth_or_dare"]
     config = dict(validated_data.get("configuration") or {})
-    config.pop("locale", None)
     config["selected_games"] = selected_games
 
     mood_mode = validated_data.get("mood_mode") or ("surprise" if config.get("mood_mode") == "surprise" else "single")
@@ -393,11 +360,11 @@ def start_session(session: GameSession) -> GameSession:
     if session.status not in {SessionStatus.DRAFT, SessionStatus.READY}:
         raise DomainRuleError("Session has already started or completed.")
 
-    profiles = _session_profiles(session)
+    profiles = session_profiles(session)
     if len(profiles) < 2:
         raise DomainRuleError("At least 2 players are required to start a session.")
 
-    session.maturity_mode = _cap_maturity(session.maturity_mode, profiles)
+    session.maturity_mode = cap_maturity(session.maturity_mode, profiles)
     session.status = SessionStatus.ACTIVE
     session.started_at = timezone.now()
     session.save(update_fields=["maturity_mode", "status", "started_at", "updated_at"])
@@ -441,9 +408,6 @@ def apply_round_action(
     if expected_revision is not None and expected_revision != session.state_revision:
         raise RevisionConflictError()
 
-    retired_language = current_round.rendered_payload.get("retired_language")
-    if retired_language and action_type != "skip":
-        raise DomainRuleError("Skip the retired card to continue in English.")
     engine = get_engine(current_round.game_slug)
     round_state = RoundState(
         game_slug=current_round.game_slug,
@@ -491,7 +455,7 @@ def apply_round_action(
                 score=F("score") + delta
             )
 
-    if action_type == "skip" and current_round.template_id and not retired_language:
+    if action_type == "skip" and current_round.template_id:
         QuestionTemplate.objects.filter(pk=current_round.template_id).update(
             skip_count=F("skip_count") + 1
         )
@@ -573,8 +537,8 @@ def resume_session(session: GameSession) -> GameSession:
                     "comfort_boundaries_snapshot",
                 ]
             )
-    profiles = _session_profiles(session)
-    session.maturity_mode = _cap_maturity(session.maturity_mode, profiles)
+    profiles = session_profiles(session)
+    session.maturity_mode = cap_maturity(session.maturity_mode, profiles)
     invalidate_session_pools(str(session.id))
     session.status = SessionStatus.ACTIVE
     session.state_revision += 1
@@ -640,8 +604,8 @@ def add_player_to_session(session: GameSession, *, player_id: str) -> GameSessio
         comfort_boundaries_snapshot=profile.comfort_boundaries,
         seat_order=seat,
     )
-    profiles = _session_profiles(session)
-    new_mode = _cap_maturity(session.maturity_mode, profiles)
+    profiles = session_profiles(session)
+    new_mode = cap_maturity(session.maturity_mode, profiles)
     session.maturity_mode = new_mode
     session.state_revision += 1
     session.save(update_fields=["maturity_mode", "state_revision", "updated_at"])
@@ -813,7 +777,7 @@ def update_session_moods(
     session.save(
         update_fields=["mood_mode", "selected_moods", "configuration", "state_revision", "updated_at"]
     )
-    # Invalidate candidate pools & buffer so newly removed moods are respected immediately;
+    # Invalidate candidate pools so newly removed moods are respected immediately;
     # QuestionExposure table & cache stay completely intact!
     invalidate_session_pools(str(session.id), list(cfg.get("selected_games") or []))
     broadcast_room_event(session, "snapshot")
@@ -822,7 +786,7 @@ def update_session_moods(
 
 @transaction.atomic
 def replay_session(session: GameSession) -> GameSession:
-    profiles = _session_profiles(session)
+    profiles = session_profiles(session)
     source_ids = [str(sp.source_profile_id) for sp in session.players.all() if sp.source_profile_id]
     guest_names = [sp.display_name for sp in session.players.all() if not sp.source_profile_id]
     return create_session_draft(
@@ -832,8 +796,7 @@ def replay_session(session: GameSession) -> GameSession:
             "player_ids": source_ids,
             "guest_names": guest_names,
             "device_mode": session.device_mode,
-            "maturity_mode": _cap_maturity(session.maturity_mode, profiles),
-            "locale": session.locale,
+            "maturity_mode": cap_maturity(session.maturity_mode, profiles),
             "rotation_mode": session.rotation_mode,
             "round_limit": session.round_limit,
             "mood_mode": session.mood_mode,

@@ -3,7 +3,7 @@ import re
 from uuid import UUID
 
 from django.db import transaction
-from django.db.models import Avg, Count, Min
+from django.db.models import Avg, Count
 from rest_framework import permissions, status
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -32,14 +32,7 @@ from apps.content.selector import (
 from apps.content.validators import compute_canonical_hash, screen_template_content
 from apps.game_sessions.models import GameSession
 from apps.groups.models import SavedGroup
-from apps.intelligence.estimator import estimate_library_generation_cost
-from apps.intelligence.models import (
-    AIUsageLog,
-    ContentQualityEvaluation,
-    GenerationJob,
-    PlaytestFeedback,
-)
-from apps.intelligence.pipeline import run_generation_batch
+from apps.intelligence.models import PlaytestFeedback
 from apps.moderation.models import ContentReport, ReportStatus
 from apps.relationships.services import extract_confirmed_couples
 
@@ -123,81 +116,6 @@ class CoverageMatrixView(APIView):
                 },
                 "cells": list(by_cell.values()),
             }
-        )
-
-
-class GenerationJobListCreateView(APIView):
-    permission_classes = [IsReviewerOrStaff]
-
-    def get(self, request):
-        jobs = GenerationJob.objects.all()[:30]
-        usage = AIUsageLog.objects.all()[:20]
-        return Response(
-            {
-                "jobs": [
-                    {
-                        "id": str(j.id),
-                        "game_id": j.game_id,
-                        "prompt_kind": j.prompt_kind,
-                        "maturity_bucket": j.maturity_bucket,
-                        "target_count": j.target_count,
-                        "status": j.status,
-                        "created_drafts_count": j.created_drafts_count,
-                        "duplicate_count": j.duplicate_count,
-                        "rejected_count": j.rejected_count,
-                        "last_error": j.last_error,
-                        "created_at": j.created_at.isoformat(),
-                    }
-                    for j in jobs
-                ],
-                "recent_usage": [
-                    {
-                        "model_name": u.model_name,
-                        "total_tokens": u.total_tokens,
-                        "latency_ms": u.latency_ms,
-                        "success": u.success,
-                        "error_message": u.error_message,
-                        "created_at": u.created_at.isoformat(),
-                    }
-                    for u in usage
-                ],
-            }
-        )
-
-    def post(self, request):
-        from django.conf import settings
-
-        if not getattr(settings, "GEMINI_STATIC_GENERATION_ENABLED", False):
-            return Response(
-                {
-                    "error": "gemini_static_generation_disabled",
-                    "detail": (
-                        "External Gemini calls are disabled for static content generation "
-                        "(direct agent-based authoring is active). "
-                        "Use the English draft import workflow."
-                    ),
-                },
-                status=status.HTTP_409_CONFLICT,
-            )
-        job = GenerationJob.objects.create(
-            created_by=request.user,
-            game_id=request.data.get("game_id", "truth_or_dare"),
-            prompt_kind=request.data.get("prompt_kind", "truth"),
-            maturity_bucket=request.data.get("maturity_bucket", "normal"),
-            content_pack=request.data.get("content_pack", ContentPackChoices.CORE_20K),
-            adult_category=request.data.get("adult_category", ""),
-            target_count=min(100, int(request.data.get("target_count", 25))),
-            batch_size=min(50, int(request.data.get("batch_size", 25))),
-        )
-        updated = run_generation_batch(job)
-        return Response(
-            {
-                "id": str(updated.id),
-                "status": updated.status,
-                "created_drafts_count": updated.created_drafts_count,
-                "last_error": updated.last_error,
-            },
-            status=status.HTTP_201_CREATED,
         )
 
 
@@ -421,12 +339,20 @@ class AdminTemplateHistoryView(APIView):
         )
 
 
+REVIEW_DECISIONS = {
+    ReviewStatus.APPROVED: (ReviewStatus.APPROVED, LifecycleState.APPROVED),
+    ReviewStatus.REJECTED: (ReviewStatus.REJECTED, LifecycleState.REJECTED),
+    ReviewStatus.RETIRED: (ReviewStatus.RETIRED, LifecycleState.RETIRED),
+    "rewrite": (ReviewStatus.IN_REVIEW, LifecycleState.REVISION_REQUIRED),
+}
+
+
 class AdminTemplateReviewView(APIView):
     permission_classes = [IsReviewerOrStaff]
 
     def post(self, request, template_id):
         decision = request.data.get("decision")
-        if decision not in {ReviewStatus.APPROVED, ReviewStatus.REJECTED, ReviewStatus.RETIRED, "rewrite"}:
+        if decision not in REVIEW_DECISIONS:
             return Response({"detail": "Invalid decision."}, status=status.HTTP_400_BAD_REQUEST)
         tmpl = QuestionTemplate.objects.filter(id=template_id).first()
         if not tmpl:
@@ -452,16 +378,7 @@ class AdminTemplateReviewView(APIView):
             if not screen.passed:
                 return Response({"detail": " ".join(screen.reasons)}, status=status.HTTP_400_BAD_REQUEST)
 
-        target_status = ReviewStatus.IN_REVIEW if decision == "rewrite" else decision
-        target_lifecycle = (
-            LifecycleState.APPROVED
-            if decision == ReviewStatus.APPROVED
-            else LifecycleState.REVISION_REQUIRED
-            if decision == "rewrite"
-            else LifecycleState.REJECTED
-            if decision == ReviewStatus.REJECTED
-            else LifecycleState.RETIRED
-        )
+        target_status, target_lifecycle = REVIEW_DECISIONS[decision]
 
         with transaction.atomic():
             tmpl.review_status = target_status
@@ -471,9 +388,7 @@ class AdminTemplateReviewView(APIView):
                 en_clean = str(en_edit).strip()
                 tmpl.canonical_hash = compute_canonical_hash(tmpl.game_id, en_clean)
                 update_fields.append("canonical_hash")
-                QuestionLocalization.objects.filter(
-                    template=tmpl, locale="en", is_archived=False
-                ).update(prompt_text=en_clean, review_status=target_status)
+                tmpl.localizations.filter(locale="en", is_archived=False).update(prompt_text=en_clean)
             tmpl.save(update_fields=update_fields)
             tmpl.localizations.filter(locale="en", is_archived=False).update(review_status=target_status)
             ContentReview.objects.create(
@@ -496,7 +411,7 @@ class AdminTemplateBatchReviewView(APIView):
 
     def post(self, request):
         decision = request.data.get("decision")
-        if decision not in {ReviewStatus.APPROVED, ReviewStatus.REJECTED, ReviewStatus.RETIRED, "rewrite"}:
+        if decision not in REVIEW_DECISIONS:
             return Response({"detail": "Invalid decision."}, status=status.HTTP_400_BAD_REQUEST)
         template_ids = request.data.get("template_ids")
         if not isinstance(template_ids, list) or not template_ids or len(template_ids) > 100:
@@ -504,16 +419,7 @@ class AdminTemplateBatchReviewView(APIView):
                 {"detail": "Provide between 1 and 100 template_ids."},
                 status=status.HTTP_400_BAD_REQUEST,
             )
-        target_status = ReviewStatus.IN_REVIEW if decision == "rewrite" else decision
-        target_lifecycle = (
-            LifecycleState.APPROVED
-            if decision == ReviewStatus.APPROVED
-            else LifecycleState.REVISION_REQUIRED
-            if decision == "rewrite"
-            else LifecycleState.REJECTED
-            if decision == ReviewStatus.REJECTED
-            else LifecycleState.RETIRED
-        )
+        target_status, target_lifecycle = REVIEW_DECISIONS[decision]
         notes = str(request.data.get("notes", ""))[:500]
         updated_count = 0
         with transaction.atomic():
@@ -607,17 +513,6 @@ class RetrievalIntelligenceView(APIView):
         )
 
 
-class GenerationEstimateView(APIView):
-    permission_classes = [IsReviewerOrStaff]
-
-    def get(self, request):
-        model_name = request.query_params.get("model", "gemini-3.1-flash-lite")
-        batch_size = max(5, min(50, int(request.query_params.get("batch_size", 25))))
-        return Response(
-            estimate_library_generation_cost(model_name=model_name, batch_size=batch_size)
-        )
-
-
 class ClusterResolveView(APIView):
     permission_classes = [IsReviewerOrStaff]
 
@@ -698,15 +593,6 @@ class QualityOverviewView(APIView):
         )
         lifecycle_counts = {r["lifecycle_state"]: r["total"] for r in lifecycle_rows}
 
-        eval_qs = ContentQualityEvaluation.objects.all()
-        eval_agg = eval_qs.aggregate(
-            avg_overall=Avg("overall_score"),
-            min_overall=Min("overall_score"),
-            min_dimension=Min("min_dimension_score"),
-        )
-        passed_evals = eval_qs.filter(passed_all_gates=True).count()
-        total_evals = eval_qs.count()
-
         feedback = PlaytestFeedback.objects.filter(locale="en")
         fb_qs = feedback.filter(entertainment_answers={})
         fb_agg = fb_qs.aggregate(avg_score=Avg("entertaining_score"))
@@ -720,14 +606,6 @@ class QualityOverviewView(APIView):
         return Response(
             {
                 "lifecycle_counts": lifecycle_counts,
-                "evaluation_summary": {
-                    "total_evaluated": total_evals,
-                    "passed_all_gates": passed_evals,
-                    "rejected_or_failed": max(0, total_evals - passed_evals),
-                    "avg_overall_score": round(float(eval_agg["avg_overall"] or 0.0), 2),
-                    "min_overall_score": round(float(eval_agg["min_overall"] or 0.0), 2),
-                    "min_dimension_score": round(float(eval_agg["min_dimension"] or 0.0), 2),
-                },
                 "playtesting_summary": {
                     "total_feedback": feedback.count(),
                     "entertainment_answers": entertainment_counts,

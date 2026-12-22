@@ -1,4 +1,4 @@
-import { LocaleCode, MaturityMode, MoodMode } from "@/lib/types";
+import { MaturityMode, MoodMode } from "@/lib/types";
 
 export interface MoodDefinition {
   id: string;
@@ -150,7 +150,6 @@ export const OFFLINE_PILOT_PACK: OfflinePromptItem[] = [
 
 export interface OfflinePickOptions {
   gameId: string;
-  locale?: LocaleCode;
   kind?: string;
   maturityMode?: MaturityMode;
   moodMode?: MoodMode;
@@ -160,12 +159,11 @@ export interface OfflinePickOptions {
 
 export function pickOfflinePrompt(
   gameIdOrOpts: string | OfflinePickOptions,
-  localeArg?: LocaleCode,
   kindArg?: string
 ): OfflinePromptItem {
   const opts: OfflinePickOptions =
     typeof gameIdOrOpts === "string"
-      ? { gameId: gameIdOrOpts, locale: localeArg, kind: kindArg }
+      ? { gameId: gameIdOrOpts, kind: kindArg }
       : gameIdOrOpts;
 
   const allowedMaturity: MaturityMode[] =

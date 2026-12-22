@@ -13,4 +13,4 @@ Playtest feedback collects **structured entertainment signals only** — never i
 
 ## 2. UI Integration & Calibration Loop
 - **Gameplay Stage (`GameplayStage.tsx`):** Discreet optional 1-tap `ThumbsUp` reaction pulse alongside `Flag` (`Report prompt`) without interrupting flow.
-- **Reviewer Calibration (`GET /api/v1/admin/quality-overview/`):** Compares automated `ContentQualityEvaluation.overall_score` against real human `PlaytestFeedback.avg_entertaining_score`. Automated `9+/10` AI evaluations alone are never treated as proof of real-world entertainment until corroborated by human review and playtesting.
+- **Reviewer Calibration (`GET /api/v1/admin/quality-overview/`):** Summarizes lifecycle counts and human `PlaytestFeedback`. Entertainment is only established by human review and playtesting.

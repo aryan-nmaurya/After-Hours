@@ -10,41 +10,8 @@ from apps.content.models import (
     ReviewStatus,
 )
 from apps.content.retrieval import parse_couple_vs_couple_meta
-from apps.intelligence.blind_eval import serialize_template_for_blind_eval
 
 User = get_user_model()
-
-
-def test_blind_eval_serializer_includes_options_and_mechanics_without_leaking_key():
-    tmpl = QuestionTemplate(
-        canonical_key="ag_s3c1_013",
-        game_id="this_or_that",
-        prompt_kind="binary",
-        maturity_bucket="teen",
-        primary_mood="funny",
-        intensity=2,
-        targeting_type="COUPLE_VS_COUPLE",
-        timer_hint_seconds=15,
-        physical_contact_type="none",
-        requires_mutual_willingness=False,
-        option_schema={
-            "coordination_mode": "table_coordinated",
-            "cvc_meta": {"scoring_rule": "Match = 1 pt", "tie_breaker": "Crowd vote"},
-        },
-    )
-    payload = serialize_template_for_blind_eval(
-        tmpl,
-        en_text="Pick your hill to die on:",
-        en_options=["Maggi soupy", "Maggi dry"],
-    )
-    assert "canonical_key" not in payload
-    assert "provenance" not in payload
-    assert payload["options"]["en"] == ["Maggi soupy", "Maggi dry"]
-    assert set(payload["options"]) == {"en"}
-    assert payload["timer_hint_seconds"] == 15
-    assert payload["coord"] == "table_coordinated"
-    assert payload["cvc_meta"]["scoring_rule"] == "Match = 1 pt"
-    assert payload["prompt_kind"] == "binary"
 
 
 def test_parse_couple_vs_couple_meta_legacy_and_structured():
@@ -155,7 +122,6 @@ def test_restricted_review_mode_filters_rewrite_batch_history_and_playtest_auth(
             "decision": "rewrite",
             "notes": "Sharpen the punchline",
             "en": "{player_name}, expose the habit your friends roast you for every weekend.",
-            "hinglish": "{player_name}, apni woh aadat bataiye jiske liye dost har weekend taang kheenchtein hain.",
         },
         format="json",
     )

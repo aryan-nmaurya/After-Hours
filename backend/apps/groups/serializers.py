@@ -37,7 +37,7 @@ class SavedGroupSerializer(serializers.ModelSerializer):
     def validate_default_config(self, value):
         if not isinstance(value, dict):
             raise serializers.ValidationError("Expected a configuration object.")
-        return {**value, "locale": "en"} if "locale" in value else value
+        return value
 
     def validate_player_ids(self, value):
         request = self.context.get("request")

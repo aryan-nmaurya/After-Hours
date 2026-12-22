@@ -3,223 +3,156 @@ from rest_framework.test import APIClient
 
 from apps.accounts.models import UserAccount
 from apps.content.management.commands.seed_pilot_content import seed_pilot_database
-from apps.content.models import LifecycleState, QuestionTemplate, ReviewStatus
-from apps.intelligence.critic_pipeline import ContentIntelligencePipeline
-from apps.intelligence.estimator import estimate_library_generation_cost
-from apps.intelligence.models import ContentQualityEvaluation, GenerationJob, PlaytestFeedback
-from apps.intelligence.schemas import (
-    AdversarialCriticBatch,
-    AdversarialCriticItem,
-    ConceptBriefBatch,
-    ConceptBriefItem,
-    GeneratedPromptBatch,
-    GeneratedPromptItem,
-    IndependentCriticBatch,
-    IndependentCriticItem,
-    LocalizationEvalBatch,
-    LocalizationEvalItem,
-)
-from apps.intelligence.session_evaluator import run_session_simulations
-from apps.intelligence.taxonomy import (
-    CREATIVE_CONCEPT_TAXONOMY,
-    MOOD_GAME_COMPATIBILITY,
-    extract_opening_pattern,
-)
-
-
-def _perfect_score(idx: int, min_score: int = 9) -> IndependentCriticItem:
-    return IndependentCriticItem(
-        item_index=idx,
-        entertainment_value=min_score,
-        creativity=min_score,
-        originality=min_score,
-        mood_accuracy=min_score,
-        game_compatibility=min_score,
-        age_suitability=10,
-        relationship_relevance=min_score,
-        natural_wording=min_score,
-        cultural_relevance=min_score,
-        unpredictability=min_score,
-        social_interaction_potential=min_score,
-        replayability=min_score,
-        localization_quality=min_score,
-        instruction_clarity=min_score,
-        intensity_accuracy=min_score,
-        critique_note="Sharp social spark.",
-    )
+from apps.content.models import QuestionTemplate, ReviewStatus
+from apps.game_sessions.services import apply_round_action, create_session_draft, start_session
+from apps.intelligence.models import PlaytestFeedback
+from apps.intelligence.taxonomy import MOOD_GAME_COMPATIBILITY, extract_opening_pattern
+from apps.players.models import PlayerProfile
+from apps.relationships.models import ConfirmationState, PlayerRelationship, RelationshipType
 
 
 def test_taxonomy_and_mood_game_compatibility():
-    assert len(CREATIVE_CONCEPT_TAXONOMY) >= 26
     assert "spicy" not in MOOD_GAME_COMPATIBILITY["friendship_test"]
     assert "reckless" in MOOD_GAME_COMPATIBILITY["truth_or_dare"]
     assert extract_opening_pattern("Who in this circle would sneak extra dessert?") == "who in this circle"
 
 
-def test_multi_stage_cost_estimator_reflects_full_qa_workflow():
-    simple = estimate_library_generation_cost(include_full_qa_stages=False)
-    full_qa = estimate_library_generation_cost(include_full_qa_stages=True)
-    assert full_qa["estimated_usd"] > simple["estimated_usd"]
-    assert "stage_breakdown" in full_qa
-    for stage in (
-        "concept_generation",
-        "candidate_generation",
-        "independent_critic",
-        "adversarial_critic",
-        "revisions_and_localization_eval",
-        "final_evaluator",
-    ):
-        assert stage in full_qa["stage_breakdown"]
+SIMULATION_SCENARIOS = [
+    {
+        "name": "friends_single_game_mix_moods_en",
+        "maturity_mode": "teen",
+        "games": ["truth_or_dare"],
+        "rotation_mode": "single",
+        "mood_mode": "mix",
+        "moods": ["funny", "reckless", "savage", "chaotic"],
+        "group_type": "friends_4",
+    },
+    {
+        "name": "multi_couple_mixed_games_adult_english",
+        "maturity_mode": "adult",
+        "games": ["truth_or_dare", "never_have_i_ever", "most_likely_to", "would_you_rather"],
+        "rotation_mode": "random",
+        "mood_mode": "surprise",
+        "moods": [],
+        "group_type": "multi_couple_friends_6",
+    },
+    {
+        "name": "family_normal_surprise_english",
+        "maturity_mode": "normal",
+        "games": ["truth_or_dare", "most_likely_to", "would_you_rather", "this_or_that"],
+        "rotation_mode": "random",
+        "mood_mode": "surprise",
+        "moods": [],
+        "group_type": "family_4",
+    },
+]
 
 
-@pytest.mark.django_db
-def test_generator_critic_editor_pipeline_enforces_9_of_10_and_never_auto_approves():
-    class FakeStageGateway:
-        def __init__(self):
-            self.model_name = "fake-gen"
-            self.evaluator_model = "fake-eval"
-            self.editor_model = "fake-edit"
-            self.gen_calls = 0
-
-        def generate_concepts(self, **kwargs) -> ConceptBriefBatch:
-            return ConceptBriefBatch(
-                concepts=[
-                    ConceptBriefItem(
-                        concept_family="improvisation",
-                        premise="Mock courtroom trial over an absurd minor crime",
-                        target_mood="chaotic",
-                    ),
-                    ConceptBriefItem(
-                        concept_family="friendly_roasting",
-                        premise="Calling out a hyper-specific group habit",
-                        target_mood="savage",
-                    ),
-                ]
+def _simulate_session(scenario: dict, max_rounds: int) -> tuple[list[str], list[str]]:
+    """Play `max_rounds` rounds and return the template ids and moods presented."""
+    owner = UserAccount.objects.create_user(display_name=f"SimHost_{scenario['name']}")
+    if scenario["group_type"] == "multi_couple_friends_6":
+        p1 = PlayerProfile.objects.create(owner=owner, display_name="Aarav", age=25)
+        p2 = PlayerProfile.objects.create(owner=owner, display_name="Ananya", age=24)
+        p3 = PlayerProfile.objects.create(owner=owner, display_name="Rohan", age=26)
+        p4 = PlayerProfile.objects.create(owner=owner, display_name="Priya", age=24)
+        p5 = PlayerProfile.objects.create(owner=owner, display_name="Sneha", age=25)
+        p6 = PlayerProfile.objects.create(owner=owner, display_name="Karan", age=26)
+        for a, b in ((p1, p2), (p3, p4)):
+            PlayerRelationship.objects.create(
+                owner=owner,
+                player_a=a,
+                player_b=b,
+                label_a_to_b=RelationshipType.PARTNERS,
+                label_b_to_a=RelationshipType.PARTNERS,
+                confirmation_state=ConfirmationState.CONFIRMED,
             )
+        PlayerRelationship.objects.create(
+            owner=owner,
+            player_a=p1,
+            player_b=p3,
+            label_a_to_b=RelationshipType.SIBLINGS,
+            label_b_to_a=RelationshipType.SIBLINGS,
+            confirmation_state=ConfirmationState.CONFIRMED,
+        )
+        profiles = [p1, p2, p3, p4, p5, p6]
+    elif scenario["group_type"] == "family_4":
+        p1 = PlayerProfile.objects.create(owner=owner, display_name="Mom", age=48)
+        p2 = PlayerProfile.objects.create(owner=owner, display_name="Dad", age=50)
+        p3 = PlayerProfile.objects.create(owner=owner, display_name="SiblingA", age=16)
+        p4 = PlayerProfile.objects.create(owner=owner, display_name="SiblingB", age=14)
+        PlayerRelationship.objects.create(
+            owner=owner,
+            player_a=p3,
+            player_b=p4,
+            label_a_to_b=RelationshipType.SIBLINGS,
+            label_b_to_a=RelationshipType.SIBLINGS,
+            confirmation_state=ConfirmationState.CONFIRMED,
+        )
+        profiles = [p1, p2, p3, p4]
+    else:
+        profiles = [
+            PlayerProfile.objects.create(owner=owner, display_name=f"Friend{i}", age=17)
+            for i in range(1, 5)
+        ]
 
-        def generate_batch_from_concepts(self, **kwargs) -> GeneratedPromptBatch:
-            self.gen_calls += 1
-            if self.gen_calls > 1:
-                return GeneratedPromptBatch(items=[])
-            return GeneratedPromptBatch(
-                items=[
-                    # Item 0: Strong candidate that passes >= 9/10 across all stages -> HUMAN_REVIEW_PENDING (never APPROVED!)
-                    GeneratedPromptItem(
-                        en="Stand up and deliver a frantic 15-second closing defense arguing why {target_name} deserves immunity from washing dishes tonight.",
-                        hinglish="Khade hoke 15 second mein courtroom defense do ki aaj {target_name} ko bartan dhone se chhut kyun milni chahiye.",
-                        concept_family="improvisation",
-                        primary_mood="chaotic",
-                        mood_tags=["chaotic", "funny"],
-                        intensity=3,
-                        targeting_type="PAIR",
-                        allowed_relationships=["any"],
-                    ),
-                    # Item 1: Weak/boring AI-sounding item -> discarded by Adversarial Critic
-                    GeneratedPromptItem(
-                        en="What is your favourite snack to eat while watching a movie with friends?",
-                        hinglish="Doston ke saath movie dekhte waqt aapka favourite snack kya hai?",
-                        concept_family="friendly_roasting",
-                        primary_mood="funny",
-                        mood_tags=["funny"],
-                        intensity=1,
-                        targeting_type="ALL_PLAYERS",
-                        allowed_relationships=["any"],
-                    ),
-                ]
-            )
-
-        def evaluate_independent(self, *, items, **kwargs) -> IndependentCriticBatch:
-            return IndependentCriticBatch(
-                evaluations=[
-                    _perfect_score(0, min_score=9),
-                    _perfect_score(1, min_score=6),  # Fails < 9 gate
-                ]
-            )
-
-        def evaluate_adversarial(self, *, items, **kwargs) -> AdversarialCriticBatch:
-            return AdversarialCriticBatch(
-                reviews=[
-                    AdversarialCriticItem(
-                        item_index=0,
-                        would_players_enjoy=True,
-                        is_creative=True,
-                        mood_accurate=True,
-                        awkward_for_wrong_reasons=False,
-                        generates_interaction=True,
-                        is_predictable=False,
-                        is_effective_duplicate=False,
-                        sounds_ai_generated=False,
-                        practical_to_perform=True,
-                        group_suitable=True,
-                        verdict="accept",
-                    ),
-                    AdversarialCriticItem(
-                        item_index=1,
-                        would_players_enjoy=False,
-                        is_creative=False,
-                        mood_accurate=False,
-                        awkward_for_wrong_reasons=False,
-                        generates_interaction=False,
-                        is_predictable=True,
-                        is_effective_duplicate=False,
-                        sounds_ai_generated=True,
-                        practical_to_perform=True,
-                        group_suitable=True,
-                        verdict="discard",
-                        failure_reasons=["Generic interview trivia; boring concept."],
-                    ),
-                ]
-            )
-
-        def evaluate_localizations(self, *, items, **kwargs) -> LocalizationEvalBatch:
-            return LocalizationEvalBatch(
-                evaluations=[
-                    LocalizationEvalItem(
-                        item_index=i,
-                        en_naturalness=9,
-                        hinglish_naturalness=9,
-                        preserves_meaning_and_humor=True,
-                    )
-                    for i in range(len(items))
-                ]
-            )
-
-        def revise_item(self, *, item, guidance, **kwargs) -> GeneratedPromptItem:
-            return item
-
-    job = GenerationJob.objects.create(
-        game_id="truth_or_dare",
-        prompt_kind="dare",
-        maturity_bucket="normal",
-        target_count=1,
-        batch_size=2,
+    sess = create_session_draft(
+        owner,
+        {
+            "player_ids": [str(p.id) for p in profiles],
+            "maturity_mode": scenario["maturity_mode"],
+            "rotation_mode": scenario["rotation_mode"],
+            "selected_games": scenario["games"],
+            "mood_mode": scenario["mood_mode"],
+            "selected_moods": scenario["moods"],
+        },
     )
-    pipe = ContentIntelligencePipeline(gateway=FakeStageGateway())
-    summary = pipe.run_quality_job(job)
+    start_session(sess)
 
-    assert summary["human_review_pending"] == 1
-    assert summary["rejected"] >= 1
-    # Never auto-approved!
-    assert QuestionTemplate.objects.filter(provenance="gemini", review_status=ReviewStatus.APPROVED).count() == 0
+    seen_tpls: list[str] = []
+    moods_played: list[str] = []
 
-    accepted_cand = QuestionTemplate.objects.get(lifecycle_state=LifecycleState.HUMAN_REVIEW_PENDING)
-    assert accepted_cand.quality_score >= 9.0
-    assert accepted_cand.opening_pattern != ""
-    assert ContentQualityEvaluation.objects.filter(template=accepted_cand, passed_all_gates=True).exists()
+    for step in range(max_rounds):
+        sess.refresh_from_db()
+        rnd = sess.rounds.order_by("-round_number").first()
+        if rnd and rnd.game_slug == "truth_or_dare" and rnd.status == "SELECTING":
+            choice = "truth" if step % 2 == 0 else "dare"
+            sess = apply_round_action(
+                sess,
+                action_type="choose_kind",
+                actor_id=str(rnd.active_player_id) if rnd.active_player_id else None,
+                payload={"kind": choice},
+                expected_revision=sess.state_revision,
+                idempotency_key=f"sim-choose-{scenario['name']}-{max_rounds}-{step}",
+            )
+            sess.refresh_from_db()
+            rnd = sess.rounds.order_by("-round_number").first()
+        if rnd:
+            if rnd.template_id:
+                seen_tpls.append(str(rnd.template_id))
+            m = rnd.rendered_payload.get("selected_mood")
+            if m:
+                moods_played.append(str(m))
+        sess = apply_round_action(
+            sess,
+            action_type="skip",
+            actor_id=None,
+            payload={},
+            expected_revision=sess.state_revision,
+            idempotency_key=f"sim-{scenario['name']}-{max_rounds}-{step}",
+        )
 
-    rejected_cand = QuestionTemplate.objects.get(lifecycle_state=LifecycleState.REJECTED)
-    assert rejected_cand.review_status == ReviewStatus.REJECTED
+    return seen_tpls, moods_played
 
 
 @pytest.mark.django_db
-def test_session_simulator_verifies_30_50_100_round_entertainment():
+def test_session_simulator_verifies_30_round_variety():
     seed_pilot_database()
-    sims = run_session_simulations(round_targets=[30])
-    assert len(sims) >= 1
-    for s in sims:
-        assert s["duplicate_templates"] == 0
-        assert s["unique_moods_played"] >= 1
-        assert s["rounds_simulated"] > 0
+    for scenario in SIMULATION_SCENARIOS:
+        seen_templates, moods_played = _simulate_session(scenario, 30)
+        assert seen_templates, scenario["name"]
+        assert len(seen_templates) == len(set(seen_templates)), scenario["name"]
+        assert moods_played, scenario["name"]
 
 
 @pytest.mark.django_db
@@ -235,7 +168,6 @@ def test_playtest_feedback_and_admin_quality_overview():
         "/api/v1/playtesting/feedback/",
         {
             "template_id": str(tmpl.id),
-            "locale": "hinglish",
             "group_composition": "mixed_friends_couples",
             "entertaining_score": 9,
             "created_reaction": True,
@@ -273,8 +205,6 @@ def test_game_format_validation_and_database_english_constraint():
     from apps.content.models import QuestionLocalization
     from apps.content.retrieval import QuestionRetrievalEngine
     from apps.content.validators import validate_game_format
-    from apps.game_sessions.services import create_session_draft, start_session
-    from apps.players.models import PlayerProfile
 
     ok_tot, _ = validate_game_format("this_or_that", "Midnight chai or rooftop rain?", ["Chai", "Rain"])
     assert ok_tot is True
@@ -311,7 +241,6 @@ def test_game_format_validation_and_database_english_constraint():
         {
             "player_ids": [str(p1.id), str(p2.id), str(p3.id)],
             "maturity_mode": "normal",
-            "locale": "hinglish",
             "selected_games": ["truth_or_dare"],
         },
     )

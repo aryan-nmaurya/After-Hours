@@ -30,7 +30,7 @@ export default function GroupsPage() {
         body: JSON.stringify({
           name: name.trim(),
           player_ids: selectedIds,
-          default_config: { maturity_mode: "normal", locale: "en" },
+          default_config: { maturity_mode: "normal" },
         }),
       }),
     onSuccess: () => {

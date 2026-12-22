@@ -101,15 +101,7 @@ _BOILERPLATE_PREFIXES = (
     "never have i ever",
     "who is most likely to",
     "would you rather",
-    "maine kabhi",
     "theme",
-    "optional agar dono ka mann ho koi pressure nahi kabhi bhi skip kar sakte ho",
-    "optional kabhi bhi skip kar sakte ho koi pressure nahi",
-    "optional agar dono ka mann ho koi pressure nahi kabhi bhi skip kar sakte hain",
-    "optional kabhi bhi skip kar sakte hain koi pressure nahi",
-    "optional agar dono ka mann ho",
-    "optional agar dono chahein toh",
-    "optional sirf agar dono comfortable hon",
     "optional skip anytime zero penalty",
     "optional skip anytime",
     "optional",
@@ -125,11 +117,9 @@ def _stem_token(tok: str) -> str:
 
 _DEDUP_BOILERPLATE_RE = re.compile(
     r"\b("
-    r"koi pressure nahi|kabhi bhi skip kar sakte (?:ho|hain)|agar dono ka mann ho|"
-    r"agar dono chahein toh|agar dono raazi hon toh|sirf agar dono comfortable hon|"
     r"skip anytime zero penalty|skip anytime|zero penalty|only if both agree|if both want|"
-    r"match\s+1pt|trio\s+1pt|1pt|2pt|pts|tie\s+pe|each\s+name|name\s+\d+|"
-    r"batayein|batao|\d+s\s+mein|\d+s\s+each|\d+s"
+    r"match\s+1pt|trio\s+1pt|1pt|2pt|pts|each\s+name|name\s+\d+|"
+    r"\d+s\s+each|\d+s"
     r")\b"
 )
 

@@ -1,6 +1,6 @@
 """
 Reproducible local/CI & Postgres benchmark runner for After Hours.
-Tests 25,000-template / 75,000-localization dataset retrieval latency,
+Tests retrieval latency on a library-sized synthetic dataset, the
 EXPLAIN query plan, and multi-concurrency HTTP/retrieval throughput.
 """
 
@@ -41,7 +41,7 @@ def percentile(sorted_vals: list[float], pct: float) -> float:
 
 
 def run_benchmark() -> dict:
-    # Ensure isolated 25,000 synthetic templates & 75,000 localizations exist
+    # Ensure the isolated synthetic dataset exists
     t_seed0 = time.perf_counter()
     call_command("seed_synthetic_benchmark")
     seed_seconds = round(time.perf_counter() - t_seed0, 2)
@@ -76,7 +76,7 @@ def run_benchmark() -> dict:
             )
             explain_out = [list(row) for row in cursor.fetchall()]
 
-    # Temporarily test retrieval query performance directly on 25K synthetic dataset
+    # Temporarily test retrieval query performance directly on the synthetic dataset
     owner = UserAccount.objects.create_user(display_name="ScaleBenchHost")
     p1 = PlayerProfile.objects.create(owner=owner, display_name="A", age=24, adult_verified=True)
     p2 = PlayerProfile.objects.create(owner=owner, display_name="B", age=24, adult_verified=True)
@@ -90,7 +90,7 @@ def run_benchmark() -> dict:
         },
     )
 
-    # Measure bounded index-ordered slice query over 25K rows (simulating pool construction)
+    # Measure the bounded index-ordered slice query (simulating pool construction)
     pool_latencies = []
     query_counts = []
     for _ in range(30):
@@ -162,7 +162,7 @@ def run_benchmark() -> dict:
         "synthetic_localizations_tested": loc_count,
         "seed_seconds": seed_seconds,
         "explain_plan": explain_out,
-        "pool_query_500_over_25k": {
+        "pool_query_500": {
             "p50_ms": percentile(pool_latencies, 0.50),
             "p95_ms": percentile(pool_latencies, 0.95),
             "avg_queries": statistics.mean(query_counts),

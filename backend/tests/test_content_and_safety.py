@@ -8,13 +8,14 @@ from apps.content.models import (
     ReviewStatus,
 )
 from apps.content.quotas import QUOTA_MATRIX, total_quota_summary
-from apps.content.selector import render_prompt_text, select_eligible_template
+from apps.content.retrieval import QuestionRetrievalEngine, _render_with_vars
 from apps.content.validators import (
     compute_canonical_hash,
     compute_semantic_fingerprint,
     is_near_duplicate,
     screen_content_safety,
 )
+from apps.game_sessions.services import create_session_draft
 from apps.players.models import PlayerProfile
 from apps.relationships.models import ConfirmationState, PlayerRelationship
 
@@ -81,7 +82,7 @@ def test_semantic_deduplication_catches_paraphrase_and_slot_swaps():
 
 
 @pytest.mark.django_db
-def test_selector_enforces_quarantine_age_and_romantic_relationship_isolation():
+def test_retrieval_enforces_quarantine_age_and_romantic_relationship_isolation():
     owner = UserAccount.objects.create_user(display_name="Tester")
     sibling_a = PlayerProfile.objects.create(owner=owner, display_name="Rohan", age=24, adult_verified=True)
     sibling_b = PlayerProfile.objects.create(owner=owner, display_name="Ananya", age=22, adult_verified=True)
@@ -169,49 +170,31 @@ def test_selector_enforces_quarantine_age_and_romantic_relationship_isolation():
         review_status=ReviewStatus.APPROVED,
     )
 
+    def pick(game_id, prompt_kind, mode, players, active):
+        session = create_session_draft(owner, {
+            "player_ids": [str(p.id) for p in players], "maturity_mode": mode,
+            "selected_games": [game_id],
+        })
+        return QuestionRetrievalEngine(session).select_next_prompt(
+            game_id=game_id, prompt_kind=prompt_kind, active_player=active,
+        )
+
     # Siblings in adult mode: draft and romantic must both be excluded -> None
-    picked_tod = select_eligible_template(
-        owner=owner,
-        game_id="truth_or_dare",
-        prompt_kind="truth",
-        maturity_mode="adult",
-        locale="en",
-        players=[sibling_a, sibling_b],
-        active_player=sibling_a,
-    )
-    assert picked_tod is None
+    assert pick("truth_or_dare", "truth", "adult", [sibling_a, sibling_b], sibling_a) is None
 
     # Adult session playing friendship_test skips minor-only and selects compatible Normal card
-    picked_ft = select_eligible_template(
-        owner=owner,
-        game_id="friendship_test",
-        prompt_kind="preference",
-        maturity_mode="adult",
-        locale="en",
-        players=[sibling_a, sibling_b],
-        active_player=sibling_a,
-    )
+    picked_ft = pick("friendship_test", "preference", "adult", [sibling_a, sibling_b], sibling_a)
     assert picked_ft is not None
     assert picked_ft.template.canonical_key == "compat_ft_1"
 
     # Mixed teen + adult group never selects adult prompt
-    picked_teen = select_eligible_template(
-        owner=owner,
-        game_id="truth_or_dare",
-        prompt_kind="truth",
-        maturity_mode="teen",
-        locale="en",
-        players=[sibling_a, teen],
-        active_player=teen,
-    )
-    assert picked_teen is None
+    assert pick("truth_or_dare", "truth", "teen", [sibling_a, teen], teen) is None
 
 
 def test_placeholder_rendering_escapes_html_injection():
-    rendered = render_prompt_text(
+    rendered = _render_with_vars(
         "Tell {player_name} and {target_name} a secret.",
-        player_name="<script>alert(1)</script>",
-        target_name="Aarav",
+        {"player_name": "<script>alert(1)</script>", "target_name": "Aarav"},
     )
     assert "<script>" not in rendered
     assert "&lt;script&gt;alert(1)&lt;/script&gt;" in rendered

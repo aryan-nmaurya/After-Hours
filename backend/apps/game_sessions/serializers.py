@@ -42,9 +42,6 @@ class GameRoundPublicSerializer(serializers.ModelSerializer):
         ]
 
     def get_allowed_actions(self, obj):
-        if obj.rendered_payload.get("retired_language") and obj.status not in {"COMPLETED", "SKIPPED"}:
-            return ["skip"]
-
         engine = get_engine(obj.game_slug)
         rs = RoundState(
             game_slug=obj.game_slug,

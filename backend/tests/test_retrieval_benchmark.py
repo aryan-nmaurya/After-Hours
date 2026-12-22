@@ -71,10 +71,8 @@ def test_retrieval_benchmark_300_rounds_zero_repeats_and_sub_100ms_p95():
 
     for _ in range(250):
         t0 = time.perf_counter()
-        picked = engine.select_and_record_exposure(
-            game_id="never_have_i_ever",
-            prompt_kind="statement",
-        )
+        picked = engine.select_next_prompt(game_id="never_have_i_ever", prompt_kind="statement")
+        engine.record_exposure(picked)
         latencies_ms.append((time.perf_counter() - t0) * 1000.0)
         assert picked is not None
         assert str(picked.template.id) not in seen_ids

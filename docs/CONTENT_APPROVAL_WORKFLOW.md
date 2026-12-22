@@ -5,9 +5,8 @@
 
 ## 2. Production Visibility & Accounting Rules
 - Only `review_status = 'approved'` (and `is_synthetic = False`) templates are ever queried by `QuestionRetrievalEngine`.
-- Schema validation or AI critic passes **never** auto-approve a template (`review_status` stays `draft` under `lifecycle_state = 'human_review_pending'`).
+- Passing schema validation **never** auto-approves a template (`review_status` stays `draft` under `lifecycle_state = 'human_review_pending'`).
 - Reviewer actions (`POST /api/v1/admin/templates/{id}/review/`) create immutable `ContentReview` audit logs and update `review_status` + `lifecycle_state` atomically across `QuestionTemplate` and its active `QuestionLocalization` rows (active English rows).
-- Every template stores `ContentQualityEvaluation` history (`rubric_version`, `generator_model`, `evaluator_model`, `editor_model`, 15 `dimension_scores`, `adversarial_flags`, `localization_scores`, `revision_count`, `rejection_reasons`).
 - Quota dashboards (`GET /api/v1/admin/coverage-matrix/`) and `GET /api/v1/admin/quality-overview/` distinguish generated drafts, rejected items, pending human review, and approved production inventory independently.
 
 ## Facilitate a real group playtest

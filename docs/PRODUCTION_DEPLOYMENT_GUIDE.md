@@ -1,7 +1,7 @@
 # After Hours — Production Deployment Guide (Single-VPS 4 GB & 8 GB)
 
 ## 1. Architecture
-`Cloudflare (TLS/CDN/DDoS) -> Nginx (:80, gzip, rate limit, security headers) -> Next.js Standalone (:3000) + Django Daphne ASGI (:8000) <-> PostgreSQL 16 + Redis 7 + Celery Worker`.
+`Cloudflare (TLS/CDN/DDoS) -> Nginx (:80, gzip, rate limit, security headers) -> Next.js Standalone (:3000) + Django Daphne ASGI (:8000) <-> PostgreSQL 16 + Redis 7`.
 
 ## 2. Server Profiles
 | Resource | Minimum Profile (`infra/docker-compose.min.yml`) | Recommended Profile (`infra/docker-compose.rec.yml`) |
@@ -10,7 +10,6 @@
 | **PostgreSQL 16** | `shared_buffers=256MB`, `effective_cache_size=768MB`, `max_connections=80`, limit `1024M` | `shared_buffers=1GB`, `effective_cache_size=3GB`, `max_connections=200`, limit `2560M` |
 | **Redis 7** | `maxmemory 192mb` (`allkeys-lru`), limit `256M` | `maxmemory 512mb` (`allkeys-lru`), limit `640M` |
 | **Backend (Daphne)** | `0.60 CPU`, `1024M` | `1.0 CPU`, `2048M` |
-| **Celery Worker** | `--concurrency=1`, `512M` | `--concurrency=2`, `1024M` |
 | **Frontend (Next.js)** | `NODE_OPTIONS=--max-old-space-size=384`, `512M` | `NODE_OPTIONS=--max-old-space-size=768`, `1024M` |
 
 ## 3. Initial Deploy & Operations

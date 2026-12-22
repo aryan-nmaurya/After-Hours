@@ -27,7 +27,7 @@ from apps.content.quotas import LEGACY_MOOD_ALIASES
 from apps.content.selector import (
     _build_relationship_map,
     allowed_maturity_buckets,
-    compute_max_allowed_maturity,
+    cap_maturity,
 )
 from apps.history.models import QuestionExposure
 from apps.players.models import PlayerProfile
@@ -101,7 +101,6 @@ def get_retrieval_metrics() -> dict:
 
 
 def invalidate_session_pools(session_id: str, game_slugs: list[str] | None = None) -> None:
-    cache.delete(f"ah:buffer:{session_id}")
     for slug in game_slugs or [
         "truth_or_dare",
         "never_have_i_ever",
@@ -131,7 +130,7 @@ _CVC_PREFIX_RE = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 _CVC_SCORING_RE = re.compile(
-    r"\s*(?P<score>(?:match|trio|clean\s+win|cheer|zyada\s+taali|win|point|sync)[^.;!]*=\s*[^.;!]+)(?:[;,.]\s*(?:tie(?:\s+pe)?\s*:?\s*(?P<tie>[^!]+!?))?)?\s*$",
+    r"\s*(?P<score>(?:match|trio|clean\s+win|cheer|win|point|sync)[^.;!]*=\s*[^.;!]+)(?:[;,.]\s*(?:tie\s*:?\s*(?P<tie>[^!]+!?))?)?\s*$",
     re.IGNORECASE,
 )
 
@@ -196,37 +195,32 @@ def parse_couple_vs_couple_meta(
     }
 
 
+def session_profiles(session) -> list[PlayerProfile]:
+    """Active participants in seat order; guests without a saved profile are built from their snapshot."""
+    profiles: list[PlayerProfile] = []
+    for sp in session.players.filter(is_active=True).select_related("source_profile").order_by("seat_order"):
+        if sp.source_profile:
+            profiles.append(sp.source_profile)
+        else:
+            profiles.append(
+                PlayerProfile(
+                    id=sp.id,
+                    owner=session.owner,
+                    display_name=sp.display_name,
+                    age=sp.age_snapshot,
+                    age_band=sp.age_band_snapshot,
+                    adult_verified=sp.adult_confirmed,
+                    comfort_boundaries=sp.comfort_boundaries_snapshot or {},
+                )
+            )
+    return profiles
+
+
 class QuestionRetrievalEngine:
     """Centralized, deterministic, cache-backed question retrieval and anti-repetition engine."""
 
-    BUFFER_LOW_WATER = 5
-    BUFFER_SIZE = 16
-
     def __init__(self, session):
         self.session = session
-
-    def _active_profiles(self) -> list[PlayerProfile]:
-        profiles: list[PlayerProfile] = []
-        for sp in (
-            self.session.players.filter(is_active=True)
-            .select_related("source_profile")
-            .order_by("seat_order")
-        ):
-            if sp.source_profile:
-                profiles.append(sp.source_profile)
-            else:
-                profiles.append(
-                    PlayerProfile(
-                        id=sp.id,
-                        owner=self.session.owner,
-                        display_name=sp.display_name,
-                        age=sp.age_snapshot,
-                        age_band=sp.age_band_snapshot,
-                        adult_verified=sp.adult_confirmed,
-                        comfort_boundaries=sp.comfort_boundaries_snapshot or {},
-                    )
-                )
-        return profiles
 
     def _get_exposure_sets(self) -> tuple[set[str], set[str]]:
         tpl_key = f"ah:exp_tpl:{self.session.id}"
@@ -494,7 +488,7 @@ class QuestionRetrievalEngine:
     ) -> RetrievedPrompt | None:
         t_start = time.perf_counter()
         rng = rng or random.Random()
-        profiles = self._active_profiles()
+        profiles = session_profiles(self.session)
         self.target_counts = {
             profile_id or player_id: count for profile_id, player_id, count in
             self.session.players.filter(is_active=True).values_list("source_profile_id", "id", "targeted_count")
@@ -503,14 +497,7 @@ class QuestionRetrievalEngine:
             return None
 
         # Step 2-5: Age ceiling & safety profile
-        capped_mode = compute_max_allowed_maturity(profiles)
-        mode_order = [MaturityBucket.NORMAL, MaturityBucket.TEEN, MaturityBucket.ADULT]
-        requested_mode = self.session.maturity_mode or MaturityBucket.NORMAL
-        effective_mode = (
-            requested_mode
-            if mode_order.index(requested_mode) <= mode_order.index(capped_mode)
-            else capped_mode
-        )
+        effective_mode = cap_maturity(self.session.maturity_mode or MaturityBucket.NORMAL, profiles)
         known_ages = [p.age for p in profiles if p.age is not None]
         min_group_age = (
             min(known_ages)
@@ -740,10 +727,6 @@ class QuestionRetrievalEngine:
             top_slice, weights=weights, k=1,
         )[0]
 
-        # Replenish 10-20 item upcoming buffer key
-        buffer_ids = [str(item[1].id) for item in scored[: self.BUFFER_SIZE] if item[1].id != chosen_tmpl.id]
-        cache.set(f"ah:buffer:{self.session.id}", buffer_ids, timeout=1800)
-
         rendered_text = _render_with_vars(chosen_loc.prompt_text, vars_map)
         secondary_text = (
             _render_with_vars(chosen_loc.secondary_text, vars_map)
@@ -779,25 +762,6 @@ class QuestionRetrievalEngine:
             is_surprise_round=mood_plan.is_surprise_round,
             surprise_event=mood_plan.surprise_event,
         )
-
-    def select_and_record_exposure(
-        self,
-        *,
-        game_id: str,
-        prompt_kind: str | None = None,
-        active_player: PlayerProfile | None = None,
-        rng: random.Random | None = None,
-    ) -> RetrievedPrompt | None:
-        picked = self.select_next_prompt(
-            game_id=game_id,
-            prompt_kind=prompt_kind,
-            active_player=active_player,
-            rng=rng,
-        )
-        if not picked:
-            return None
-        self.record_exposure(picked, active_player=active_player)
-        return picked
 
     def record_exposure(
         self,

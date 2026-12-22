@@ -1,9 +1,7 @@
 import json
 
 import pytest
-from rest_framework.test import APIClient
 
-from apps.accounts.models import UserAccount
 from apps.content.models import (
     LifecycleState,
     ProvenanceChoices,
@@ -12,42 +10,6 @@ from apps.content.models import (
     ReviewStatus,
 )
 from apps.intelligence.agent_authoring import validate_and_import_authored_files
-from apps.intelligence.critic_pipeline import ContentIntelligencePipeline
-from apps.intelligence.models import GenerationJob
-from apps.intelligence.pipeline import run_generation_batch
-
-
-@pytest.mark.django_db
-def test_external_gemini_static_generation_is_disabled_by_default(settings):
-    settings.GEMINI_STATIC_GENERATION_ENABLED = False
-
-    job = GenerationJob.objects.create(
-        game_id="truth_or_dare",
-        prompt_kind="truth",
-        maturity_bucket="normal",
-        target_count=5,
-    )
-    updated = run_generation_batch(job)
-    assert updated.status == "paused"
-    assert "disabled" in updated.last_error.lower()
-
-    summary = ContentIntelligencePipeline().run_quality_job(job)
-    assert summary["human_review_pending"] == 0
-    job.refresh_from_db()
-    assert job.status == "paused"
-
-    reviewer = UserAccount.objects.create_user(
-        username="agent_rev@afterhours.test",
-        email="agent_rev@afterhours.test",
-        password="ReviewerPassword123!",
-        is_guest_account=False,
-        is_reviewer=True,
-    )
-    client = APIClient()
-    client.force_authenticate(user=reviewer)
-    resp = client.post("/api/v1/admin/generation-jobs/", {"game_id": "truth_or_dare"}, format="json")
-    assert resp.status_code == 409
-    assert resp.json()["error"] == "gemini_static_generation_disabled"
 
 
 @pytest.mark.django_db
@@ -66,7 +28,6 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
         "concept_family": "fictional_scenarios",
         "localizations": {
             "en": "Wrong answers only: Why does a ceiling fan always collect dust on exactly the side facing guests?",
-            "hinglish": "Wrong answers only: Ceiling fan pe hamesha guests waali side pe hi dhool kyun jamti hai?",
         },
     }
     dup_rec = {
@@ -74,7 +35,6 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
         "canonical_key": "ag_test_dup_02",
         "localizations": {
             "en": "Wrong answers only: Why does a ceiling fan collect dust on the exact side facing guests?",
-            "hinglish": "Wrong answers only: Fan ke guests side pe hi dhool kyun rehti hai?",
         },
     }
     devanagari_rec = {
@@ -91,7 +51,6 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
         "prompt_kind": "five_second",
         "localizations": {
             "en": "Act out a dramatic apology to your coffee mug.",
-            "hinglish": "Apne coffee mug ko dramatic sorry bolo.",
         },
     }
     missing_consent_rec = {
@@ -107,7 +66,6 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
         "requires_mutual_willingness": False,
         "localizations": {
             "en": "{player_name} gives {partner_name} a slow cheek kiss tonight.",
-            "hinglish": "{player_name} {partner_name} ko ek cheek kiss de.",
         },
     }
     spicy_non_adult_rec = {
@@ -120,7 +78,6 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
         "mood_tags": ["spicy"],
         "localizations": {
             "en": "What is your boldest romantic daydream this week?",
-            "hinglish": "Iss hafte ka sabse bold romantic thought kya tha?",
         },
     }
 
@@ -154,3 +111,43 @@ def test_agent_jsonl_importer_validates_dedupes_and_never_auto_approves(tmp_path
     mdata = json.loads(manifest.read_text(encoding="utf-8"))
     assert mdata["external_gemini_calls_used"] == 0
     assert mdata["progress"]["authored_approved_by_human"] == 0
+
+
+@pytest.mark.django_db
+def test_agent_jsonl_importer_rejects_partner_swaps_and_mismatched_placeholders(tmp_path):
+    base = {
+        "content_pack": "core_20k",
+        "game_id": "truth_or_dare",
+        "prompt_kind": "truth",
+        "maturity_bucket": "adult",
+        "primary_mood": "funny",
+        "mood_tags": ["funny"],
+        "intensity": 2,
+        "concept_family": "fictional_scenarios",
+    }
+    partner_swap = {
+        **base,
+        "canonical_key": "ag_test_swap_01",
+        "targeting_type": "COUPLE_VS_COUPLE",
+        "allowed_relationships": ["partners", "spouses"],
+        "prohibited_relationships": ["siblings", "parent_child", "child_parent", "relatives"],
+        "localizations": {"en": "Both couples switch partners and share one funny memory."},
+    }
+    wrong_placeholder = {
+        **base,
+        "canonical_key": "ag_test_slot_02",
+        "targeting_type": "INDIVIDUAL",
+        "allowed_relationships": ["any"],
+        "localizations": {"en": "Explain what {couple_2_player_1} hid in the fridge."},
+    }
+    batch = tmp_path / "unsafe.jsonl"
+    batch.write_text(
+        "\n".join(json.dumps(r) for r in [partner_swap, wrong_placeholder]) + "\n", encoding="utf-8"
+    )
+    summary = validate_and_import_authored_files([batch])
+
+    assert summary["rejected"] == 2
+    reasons = {f["key"]: " ".join(f["reasons"]) for f in summary["failures"]}
+    assert "never swap partners" in reasons["ag_test_swap_01"]
+    assert "Multi-couple placeholders" in reasons["ag_test_slot_02"]
+    assert not QuestionTemplate.objects.exists()

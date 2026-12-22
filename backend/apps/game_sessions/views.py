@@ -2,6 +2,8 @@ from rest_framework import status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 
+from apps.content.retrieval import session_profiles
+from apps.content.selector import cap_maturity
 from apps.game_sessions.models import GameSession, SessionStatus
 from apps.game_sessions.serializers import (
     CreateSessionSerializer,
@@ -9,8 +11,6 @@ from apps.game_sessions.serializers import (
     SessionActionSerializer,
 )
 from apps.game_sessions.services import (
-    _cap_maturity,
-    _session_profiles,
     add_player_to_session,
     apply_round_action,
     create_session_draft,
@@ -29,6 +29,8 @@ from apps.games.registry import list_game_definitions
 
 class GameSessionViewSet(viewsets.ModelViewSet):
     serializer_class = GameSessionSnapshotSerializer
+    # No PUT: a full replace would write status and maturity_mode without the eligibility checks.
+    http_method_names = ["get", "post", "patch", "delete", "head", "options"]
 
     def get_queryset(self):
         return GameSession.objects.filter(owner=self.request.user).prefetch_related(
@@ -67,7 +69,6 @@ class GameSessionViewSet(viewsets.ModelViewSet):
         if "configuration" in data and isinstance(data["configuration"], dict):
             cfg = dict(session.configuration or {})
             cfg.update(data["configuration"])
-            cfg.pop("locale", None)
             session.configuration = cfg
         if "selected_games" in data:
             valid_slugs = {g["slug"] for g in list_game_definitions()}
@@ -81,7 +82,7 @@ class GameSessionViewSet(viewsets.ModelViewSet):
             cfg["selected_games"] = sel
             session.configuration = cfg
         if "maturity_mode" in data:
-            session.maturity_mode = _cap_maturity(data["maturity_mode"], _session_profiles(session))
+            session.maturity_mode = cap_maturity(data["maturity_mode"], session_profiles(session))
         if "mood_mode" in data or "selected_moods" in data:
             update_session_moods(
                 session,

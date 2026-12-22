@@ -30,7 +30,6 @@ def test_session_setup_eligibility_and_age_capping():
         {
             "player_ids": [p1["id"], p2["id"]],
             "maturity_mode": "adult",
-            "locale": "hinglish",
             "selected_games": ["truth_or_dare", "most_likely_to"],
             "rotation_mode": "sequential",
         },

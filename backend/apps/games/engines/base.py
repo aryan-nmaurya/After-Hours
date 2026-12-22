@@ -128,14 +128,3 @@ class BaseGameEngine:
         if round_state is None:
             return True
         return round_state.status in {"COMPLETED", "SKIPPED"}
-
-    def results(self, engine_state: dict[str, Any], players: list[dict[str, Any]]) -> dict[str, Any]:
-        ranked = sorted(players, key=lambda p: (-int(p.get("score", 0)), p.get("seat_order", 0)))
-        return {
-            "game_slug": self.slug,
-            "rounds_played": engine_state.get("rounds_played", 0),
-            "leaderboard": [
-                {"player_id": p["id"], "display_name": p["display_name"], "score": p.get("score", 0)}
-                for p in ranked
-            ],
-        }

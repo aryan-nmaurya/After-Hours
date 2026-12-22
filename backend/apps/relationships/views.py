@@ -1,4 +1,4 @@
-from rest_framework import status, viewsets
+from rest_framework import mixins, status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 
@@ -7,7 +7,14 @@ from apps.relationships.serializers import BulkRelationshipSerializer, PlayerRel
 from apps.relationships.services import upsert_relationships_bulk
 
 
-class PlayerRelationshipViewSet(viewsets.ModelViewSet):
+class PlayerRelationshipViewSet(
+    mixins.ListModelMixin,
+    mixins.RetrieveModelMixin,
+    mixins.DestroyModelMixin,
+    viewsets.GenericViewSet,
+):
+    """Relationships are created and changed only through `bulk/`, which checks player ownership."""
+
     serializer_class = PlayerRelationshipSerializer
 
     def get_queryset(self):

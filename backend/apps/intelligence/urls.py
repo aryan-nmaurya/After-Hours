@@ -9,8 +9,6 @@ from apps.intelligence.views import (
     AdminTemplateReviewView,
     ClusterResolveView,
     CoverageMatrixView,
-    GenerationEstimateView,
-    GenerationJobListCreateView,
     QualityOverviewView,
     RetrievalIntelligenceView,
 )
@@ -18,10 +16,8 @@ from apps.intelligence.views import (
 urlpatterns = [
     path("coverage-matrix/", CoverageMatrixView.as_view(), name="admin-coverage-matrix"),
     path("retrieval-metrics/", RetrievalIntelligenceView.as_view(), name="admin-retrieval-metrics"),
-    path("generation-estimate/", GenerationEstimateView.as_view(), name="admin-generation-estimate"),
     path("clusters/resolve/", ClusterResolveView.as_view(), name="admin-cluster-resolve"),
     path("quality-overview/", QualityOverviewView.as_view(), name="admin-quality-overview"),
-    path("generation-jobs/", GenerationJobListCreateView.as_view(), name="admin-generation-jobs"),
     path("templates/", AdminTemplateListView.as_view(), name="admin-templates"),
     path("templates/playtest/", AdminDraftPlaytestPoolView.as_view(), name="admin-templates-playtest"),
     path("templates/batch-review/", AdminTemplateBatchReviewView.as_view(), name="admin-templates-batch-review"),

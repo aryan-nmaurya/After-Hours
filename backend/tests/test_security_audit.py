@@ -11,8 +11,6 @@ from apps.content.management.commands.seed_pilot_content import seed_pilot_datab
 from apps.content.models import MaturityBucket, QuestionTemplate, ReviewStatus
 from apps.game_sessions.services import create_session_draft, start_session
 from apps.groups.models import SavedGroup
-from apps.intelligence.gateway import GeminiGateway, GeminiUnavailableError
-from apps.intelligence.models import AIBudgetLedger
 from apps.multiplayer.models import Room, RoomParticipant
 from apps.players.models import PlayerProfile
 
@@ -205,31 +203,38 @@ def test_offline_sync_rejects_adult_synthetic_and_invalid_slugs():
     assert bad_game.status_code == 400
 
 
-@pytest.mark.django_db
-def test_gemini_atomic_budget_ledger_enforces_daily_limits_and_releases_on_failure():
-    gw = GeminiGateway(
-        api_key="",
-        daily_budget=1000,
-        daily_usd_limit=0.05,
-    )
-    gw._reserve_budget(est_tokens=600, est_usd=0.03)
-    with pytest.raises(GeminiUnavailableError):
-        gw._reserve_budget(est_tokens=500, est_usd=0.01)
-    with pytest.raises(GeminiUnavailableError):
-        gw._reserve_budget(est_tokens=100, est_usd=0.03)
-
-    ledger = AIBudgetLedger.objects.get(budget_date=timezone.now().date())
-    assert ledger.reserved_tokens == 600
-    assert ledger.reserved_usd == pytest.approx(0.03)
-
-    # Committing 0 actual usage (failure rollback) releases reservation
-    gw._commit_budget(est_tokens=600, est_usd=0.03, actual_tokens=0, actual_usd=0.0)
-    ledger.refresh_from_db()
-    assert ledger.reserved_tokens == 0
-    assert ledger.reserved_usd == pytest.approx(0.0)
-
-
 def test_rate_limiting_throttles_configured():
     rates = settings.REST_FRAMEWORK.get("DEFAULT_THROTTLE_RATES", {})
     assert "anon" in rates and "user" in rates
     assert len(settings.REST_FRAMEWORK.get("DEFAULT_THROTTLE_CLASSES", [])) >= 2
+
+
+@pytest.mark.django_db
+def test_generic_writes_cannot_bypass_relationship_ownership_or_session_eligibility():
+    owner = UserAccount.objects.create_user(display_name="Owner")
+    stranger = UserAccount.objects.create_user(display_name="Stranger")
+    child = PlayerProfile.objects.create(owner=owner, display_name="Child", age=10)
+    adult = PlayerProfile.objects.create(owner=owner, display_name="Adult", age=30)
+    foreign = PlayerProfile.objects.create(owner=stranger, display_name="Foreign", age=30)
+    client = APIClient()
+    client.force_authenticate(user=owner)
+
+    link = {"player_a": str(child.id), "player_b": str(adult.id), "label_a_to_b": "relatives"}
+    saved = client.post("/api/v1/relationships/bulk/", {"relationships": [link]}, format="json")
+    assert saved.status_code == 200
+    detail = f"/api/v1/relationships/{saved.json()[0]['id']}/"
+    hijack = {"player_a": str(foreign.id)}
+    assert client.patch(detail, hijack, format="json").status_code == 405
+    assert client.put(detail, {**link, **hijack}, format="json").status_code == 405
+    assert client.post("/api/v1/relationships/", link, format="json").status_code == 405
+    assert client.delete(detail).status_code == 204
+
+    session = create_session_draft(owner, {"player_ids": [str(child.id), str(adult.id)]})
+    response = client.put(
+        f"/api/v1/sessions/{session.id}/",
+        {"maturity_mode": "adult", "status": "ACTIVE"},
+        format="json",
+    )
+    assert response.status_code == 405
+    session.refresh_from_db()
+    assert (session.maturity_mode, session.status) == ("normal", "DRAFT")
