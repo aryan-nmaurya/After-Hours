@@ -5221,8 +5221,8 @@
         }
       }
     },
-    "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_comedy.jsonl": {
-      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_comedy.jsonl",
+    "content/authored/batches/stage5_25000/w05_comedy.jsonl": {
+      "batch_file": "content/authored/batches/stage5_25000/w05_comedy.jsonl",
       "sha256": "961382f5a11cc6ad0012995441b773ceab7f6f287d620c1d6e0ada6d4d00f2fb",
       "rows": 200,
       "valid": 200,
@@ -5272,8 +5272,8 @@
         }
       }
     },
-    "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_mechanics.jsonl": {
-      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_mechanics.jsonl",
+    "content/authored/batches/stage5_25000/w05_mechanics.jsonl": {
+      "batch_file": "content/authored/batches/stage5_25000/w05_mechanics.jsonl",
       "sha256": "b646d0a3a8ed56d7fda3fd4b4fe95fbf110850ac74fa13ad2b21b14060389939",
       "rows": 200,
       "valid": 200,
@@ -5334,8 +5334,8 @@
         }
       }
     },
-    "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_relationships.jsonl": {
-      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_relationships.jsonl",
+    "content/authored/batches/stage5_25000/w05_relationships.jsonl": {
+      "batch_file": "content/authored/batches/stage5_25000/w05_relationships.jsonl",
       "sha256": "3d5623c7b27d3efe450372e9ecccc481cb2ee78561580042960f4d4b9ecf40ff",
       "rows": 200,
       "valid": 200,
@@ -5390,8 +5390,8 @@
         }
       }
     },
-    "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_social.jsonl": {
-      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_social.jsonl",
+    "content/authored/batches/stage5_25000/w05_social.jsonl": {
+      "batch_file": "content/authored/batches/stage5_25000/w05_social.jsonl",
       "sha256": "3357214b209ee84ee0d1b7f6fb20dfb736bf69d1e1711ef325d853470d641f91",
       "rows": 200,
       "valid": 200,
@@ -5439,8 +5439,8 @@
         }
       }
     },
-    "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_thrill.jsonl": {
-      "batch_file": "C:/Users/aryan/Documents/AfterHours/content/authored/batches/stage5_25000/w05_thrill.jsonl",
+    "content/authored/batches/stage5_25000/w05_thrill.jsonl": {
+      "batch_file": "content/authored/batches/stage5_25000/w05_thrill.jsonl",
       "sha256": "473de2504a89a7316de452654ba70786deb37220b07fbf644bcc90b26649540c",
       "rows": 200,
       "valid": 200,

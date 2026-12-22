@@ -37,14 +37,7 @@ credentials*
 # Generated exports, indexes and caches (all rebuildable)
 content/exports/
 content/authored/registry/
-content/authored/reports/dryrun_*.json
-content/authored/reports/advisory_*.json
-content/authored/reports/concept_audit.json
-content/authored/reports/concepts_w06.txt
-content/authored/reports/library_*.json
-content/authored/reports/repetition_pairs*
-content/authored/reports/*_sample.txt
-content/authored/reports/repairs/candidates.jsonl
+content/staging/library/
 *.tsbuildinfo
 .ruff_cache/
 
