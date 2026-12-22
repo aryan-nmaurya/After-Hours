@@ -31,6 +31,7 @@ BACKEND = ROOT.parent.parent / "backend"
 SHARDS = ROOT / "batches" / "stage5_25000"  # wave 6 cards that the judged pool can still refer to
 STAGING = ROOT.parent / "staging"
 NEW, REVIEW, OUT = STAGING / "new", STAGING / "review", STAGING / "library"
+REPEATS = STAGING / "repeats"
 BUCKETS = {"normal": 2400, "teen": 4800, "adult": 4800, "rel": 3000}
 FRAME_LIMIT = 4  # cards allowed to open with the same five words
 
@@ -328,11 +329,121 @@ def review(per_file: int) -> None:
         print(f"review/cards_{number:03d}.txt: {len(chunk)} cards")
 
 
+def dropped() -> set[str]:
+    """Cards a repeat reviewer removed: `drop_NNN.txt` lists ids from `index_NNN.json`."""
+    out: set[str] = set()
+    for index in REPEATS.glob("index_*.json"):
+        answer = REPEATS / f"drop_{index.stem.split('_', 1)[1]}.txt"
+        if answer.is_file():
+            mapping = json.loads(index.read_text(encoding="utf-8"))
+            out |= {mapping[i] for i in re.findall(r"D\d{5}", answer.read_text(encoding="utf-8")) if i in mapping}
+    return out
+
+
+def kept_cards() -> list[dict]:
+    """The staged library: kept old cards plus reviewer-kept new ones, minus removed repeats."""
+    gone, cards = dropped(), []
+    for card in json.loads((OUT / "retained.json").read_text(encoding="utf-8")):
+        cards.append({"entry": card["key"], "game": card["game"], "text": card["text"], "options": card["options"],
+                      "old": card})
+    _, kept = reviewed()
+    for row in new_rows():
+        entry = fingerprint(row)
+        if entry in kept:
+            cards.append({"entry": entry, "game": row["game_id"], "text": row["localizations"]["en"],
+                          "options": row["options"]["en"], "row": row})
+    return [c for c in cards if c["entry"] not in gone]
+
+
+def shown(card: dict) -> str:
+    options = f' ({"; ".join(card["options"])})' if card["options"] else ""
+    return f'[{card["game"]}] {card["text"]}{options}'
+
+
+def write_repeat_file(cards: list[dict], blocks: list[list[int]], headers: bool) -> None:
+    REPEATS.mkdir(parents=True, exist_ok=True)
+    number = len(list(REPEATS.glob("index_*.json"))) + 1
+    mapping, lines = {}, []
+    for group, block in enumerate(blocks, 1):
+        if headers:
+            lines.append(f"# group {group}")
+        for position in block:
+            short = f"D{len(mapping) + 1:05d}"
+            mapping[short] = cards[position]["entry"]
+            lines.append(f"{short} {shown(cards[position])}")
+    (REPEATS / f"cards_{number:03d}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    write_json(REPEATS / f"index_{number:03d}.json", mapping)
+    print(f"repeats/cards_{number:03d}.txt: {len(mapping)} cards")
+
+
+def sweep(per_file: int) -> None:
+    """Every card once, look-alikes side by side: same game, then setting, then rarest shared word."""
+    cards = kept_cards()
+    signed = [concepts.signature(c["game"], " ".join([c["text"], *c["options"]])) for c in cards]
+    uses = Counter(word for _, _, stems in signed for word in stems)
+
+    def order(position):
+        setting, action, stems = signed[position]
+        rare = sorted((w for w in stems if uses[w] > 1), key=lambda w: (uses[w], w))
+        return (cards[position]["game"], setting, rare[:2], action)
+
+    positions = sorted(range(len(cards)), key=order)
+    for offset in range(0, len(positions), per_file):
+        write_repeat_file(cards, [positions[offset: offset + per_file]], headers=False)
+
+
+def pairs(per_file: int) -> None:
+    """Groups of cards that share distinctive words, across games and age groups."""
+    cards = kept_cards()
+    plain = [{"key": str(i), "game": c["game"], "text": " ".join([c["text"], *c["options"]])}
+             for i, c in enumerate(cards)]
+    index = concepts.Index([dict(c) for c in plain])
+    near: defaultdict[int, set[int]] = defaultdict(set)
+    for i, card in enumerate(index.cards):
+        dot: Counter = Counter()
+        shared: Counter = Counter()
+        for word in card["stems"]:
+            posting = index.postings[word]
+            if len(posting) > 150:
+                continue
+            for j in posting:
+                if j > i:
+                    dot[j] += index.weight(word) ** 2
+                    shared[j] += 1
+        for j, value in dot.items():
+            score = value / (card["norm"] * index.cards[j]["norm"])
+            if (score >= 0.50 and shared[j] >= 2) or (score >= 0.40 and shared[j] >= 3):
+                near[i].add(j)
+                near[j].add(i)
+    taken: set[int] = set()
+    groups = []
+    for i in sorted(near, key=lambda n: (-len(near[n]), n)):
+        if i in taken:
+            continue
+        group = [i, *sorted(j for j in near[i] if j not in taken)]
+        if len(group) > 1:
+            taken.update(group)
+            groups.append(group)
+    batch, size = [], 0
+    for group in groups:
+        batch.append(group)
+        size += len(group)
+        if size >= per_file:
+            write_repeat_file(cards, batch, headers=True)
+            batch, size = [], 0
+    if batch:
+        write_repeat_file(cards, batch, headers=True)
+    print(f"{len(groups)} groups, {sum(map(len, groups))} cards")
+
+
 def status() -> None:
     old = json.loads((OUT / "retained.json").read_text(encoding="utf-8"))
     rows = new_rows()
     seen, kept = reviewed()
-    good = [r for r in rows if fingerprint(r) in kept]
+    gone = dropped()
+    good = [r for r in rows if fingerprint(r) in kept and fingerprint(r) not in gone]
+    old = [c for c in old if c["key"] not in gone]
+    print(f"removed as repeats: {len(gone):,}")
     kept_old = Counter((c["origin"], c["bucket"]) for c in old)
     fresh = Counter("rel" if r["content_pack"] != "core_20k" else r["maturity_bucket"] for r in good)
     waiting = sum(1 for r in rows if fingerprint(r) not in seen)
@@ -353,5 +464,9 @@ if __name__ == "__main__":
         review(int(args[0]) if args else 800)
     elif command == "status":
         status()
+    elif command == "pairs":
+        pairs(int(args[0]) if args else 1200)
+    elif command == "sweep":
+        sweep(int(args[0]) if args else 1500)
     else:
         raise SystemExit(__doc__)

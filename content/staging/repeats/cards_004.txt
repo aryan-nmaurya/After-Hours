@@ -1,0 +1,1450 @@
+D00001 [finish_the_sentence] {player_name}, finish the sentence: If {partner_name} and I owned a very small boat, we'd name it ___ because...
+D00002 [finish_the_sentence] If I opened a cafe, the item nobody could refuse would be ___
+D00003 [finish_the_sentence] I feel most like my actual self when I am in a room where nobody cares about ___.
+D00004 [finish_the_sentence] I can tell {sibling_name} cares about me because they ___
+D00005 [finish_the_sentence] A small thing that makes me feel cared for at home is ___
+D00006 [finish_the_sentence] On long car journeys we always used to ___
+D00007 [finish_the_sentence] A car journey with my family is never complete without ___.
+D00008 [finish_the_sentence] As an adult I learned that being cared for often looks less like a big speech and more like...
+D00009 [finish_the_sentence] A road trip with this group would end the moment somebody ___
+D00010 [finish_the_sentence] Finish this about {target_name}: No road trip is officially complete until {target_name} demands we pull over for ___.
+D00011 [finish_the_sentence] The cartoon character I honestly tried to become was ___
+D00012 [finish_the_sentence] My best childhood costume made me feel like ___
+D00013 [finish_the_sentence] The toy that definitely had a life of its own was ___
+D00014 [finish_the_sentence] The childhood prize or gold star I was unreasonably proud of winning was ___.
+D00015 [finish_the_sentence] The adult who made my childhood more magical is ___ because ___
+D00016 [finish_the_sentence] The childhood fight my sibling and I still mention is ___
+D00017 [finish_the_sentence] The scent that immediately drops me back into childhood summer holidays is ___.
+D00018 [finish_the_sentence] The childhood victory I still feel smug about is ___
+D00019 [finish_the_sentence] The dish my partner and I should never attempt again is ___
+D00020 [finish_the_sentence] The dish I make when I want someone to feel loved is ___
+D00021 [finish_the_sentence] Guests assume I have my entire life together because I neatly hid three laundry baskets inside ...
+D00022 [finish_the_sentence] The excuse I save for serious chore emergencies is ___
+D00023 [finish_the_sentence] The biggest difference between our families at dinner is ___
+D00024 [finish_the_sentence] A restaurant inspired by {partner_name} would have a secret menu item called ___. Invent what comes with it.
+D00025 [finish_the_sentence] Finish the sentence: The kindest review of my last attempt at hosting dinner would be...
+D00026 [finish_the_sentence] The word that best describes {sibling_name} before lunch is ___
+D00027 [finish_the_sentence] You know the group dinner is about to get messy when someone pulls out a calculator and says ___.
+D00028 [finish_the_sentence] The quickest way to get everyone in this room laughing around the dinner table is to bring up ___.
+D00029 [finish_the_sentence] Finish this sentence about {target_name}: Nobody can keep a straight face at dinner once {target_name} starts telling the story about ___.
+D00030 [finish_the_sentence] The lunch I used to trade anything for was ___
+D00031 [finish_the_sentence] Something small my parents do that I'd never admit I love is ___
+D00032 [finish_the_sentence] If I were parent for one evening, my first command would be ___
+D00033 [finish_the_sentence] The habit I am glad I picked up from my parents is ___
+D00034 [finish_the_sentence] A thing my grandparents did that I now do is ___
+D00035 [finish_the_sentence] The thing my grandparents always said was ___
+D00036 [finish_the_sentence] {player_name}, your parents think you are revising hard, meanwhile you are actually ___.
+D00037 [finish_the_sentence] The invention my parents would pay anything for is ___
+D00038 [finish_the_sentence] I still do not know how to tell my parents that ___
+D00039 [finish_the_sentence] The moment I realised my parent had been listening the whole time was ___
+D00040 [finish_the_sentence] When a relative asks about marriage, I secretly want to say ___
+D00041 [finish_the_sentence] Something I got wrong about my own parents was ___
+D00042 [finish_the_sentence] {player_name}, finish this: The moment I realized my parents carry way more stress than they let me see was when ___.
+D00043 [finish_the_sentence] I recently caught myself doing something exactly the way an older relative did, which was...
+D00044 [finish_the_sentence] The thing my parents got right with me is ___
+D00045 [finish_the_sentence] My grandparents' house will always smell to me like ___
+D00046 [finish_the_sentence] My grandparents taught me to ___
+D00047 [finish_the_sentence] The funniest family truce {player_name} and {sibling_name} ever made was agreeing never to tell the parents about ___
+D00048 [finish_the_sentence] I did not understand my parents until I ___
+D00049 [finish_the_sentence] When relatives ask about my big plans, I usually ___
+D00050 [finish_the_sentence] {player_name}, every family sangeet rehearsal turns into pure comedy once ___ walks on stage.
+D00051 [finish_the_sentence] The festival I would invent would force everyone to ___
+D00052 [finish_the_sentence] My stage name would be ___
+D00053 [finish_the_sentence] The rule I'd add to every board game is ___
+D00054 [finish_the_sentence] The toy or game I was never allowed to have was ___
+D00055 [finish_the_sentence] The game we invented on long boring days was ___
+D00056 [finish_the_sentence] The game we played until someone cried was ___
+D00057 [finish_the_sentence] {player_name}, everyone enjoys board games with you right until ___ happens.
+D00058 [finish_the_sentence] The only way {target_name} wins this game is if ___
+D00059 [finish_the_sentence] Halfway through any board game, I usually ___
+D00060 [finish_the_sentence] The game we invented as kids had one important rule, which was ___
+D00061 [finish_the_sentence] The moment a board game turns personal for us is when ___
+D00062 [finish_the_sentence] The game I played until everyone was sick of it was ___
+D00063 [finish_the_sentence] When I am losing a board game, I suddenly ___.
+D00064 [finish_the_sentence] A childhood game I could still win on live television is ___
+D00065 [finish_the_sentence] The first time my partner saw my real bedroom, they ___
+D00066 [finish_the_sentence] My bedroom would describe me to strangers as ___
+D00067 [finish_the_sentence] If our living room couch could write an honest review of us as roommates, it would say ...
+D00068 [finish_the_sentence] The clothes resting on my bedroom chair are not messy; they are currently ...
+D00069 [finish_the_sentence] If a parrot lived with me for a week, it would keep repeating ___
+D00070 [finish_the_sentence] I did not realize we were living through the good old days until we stopped ___.
+D00071 [finish_the_sentence] The silence after I said ___ still lives in my head
+D00072 [finish_the_sentence] My plan if the lift stopped with these people is to ___
+D00073 [finish_the_sentence] Trapped in a lift with my crush, I would probably ___
+D00074 [finish_the_sentence] {player_name} would never admit that their cooking ___
+D00075 [finish_the_sentence] The first thing I ever cooked alone was ___ and it was ___
+D00076 [finish_the_sentence] The most attractive thing someone can do in a kitchen is ___
+D00077 [finish_the_sentence] I am not a bad cook, I just ___
+D00078 [finish_the_sentence] My friend thinks they are a great cook, but honestly ___
+D00079 [finish_the_sentence] {player_name}'s backup dinner plan when "I will cook something healthy" falls apart at 9 PM is reliably ___
+D00080 [finish_the_sentence] If I were left alone in the kitchen for one hour, you would find ___.
+D00081 [finish_the_sentence] I tell people I cook, but what I really mean is ___
+D00082 [finish_the_sentence] The sound of my childhood kitchen was mostly ___
+D00083 [finish_the_sentence] The secret recipe for keeping me happy is ___
+D00084 [finish_the_sentence] The first time you cooked for me, I remember ___
+D00085 [finish_the_sentence] The absurdly specific thing I bought with my very first real paycheck that felt like holding a trophy was ___.
+D00086 [finish_the_sentence] The thing I buy and never use is ___
+D00087 [finish_the_sentence] Before I earned money, the greatest luxury was ___
+D00088 [finish_the_sentence] Our early money-saving dates usually involved ___
+D00089 [finish_the_sentence] If we opened a shop together, it would sell mainly ___
+D00090 [finish_the_sentence] Each couple finishes this: when we say we're just popping into one shop, one of us comes out with ...
+D00091 [finish_the_sentence] The exact moment I realized I was truly an adult was not paying rent, it was ___.
+D00092 [finish_the_sentence] My first salary went mostly on ___
+D00093 [finish_the_sentence] If laziness paid a salary, I would earn it by ___
+D00094 [finish_the_sentence] My most ridiculous plan to save money involved ___
+D00095 [finish_the_sentence] Finish separately, then compare: the thing we always disagree about in shops is ___
+D00096 [finish_the_sentence] If this friend group had a complaint box, I would write about ___
+D00097 [finish_the_sentence] When I moved away from somewhere, the thing I missed that I never expected to was ___.
+D00098 [finish_the_sentence] We officially moved past the honeymoon phase the evening we argued about ___.
+D00099 [finish_the_sentence] The monster under my bed finally moved out because ___
+D00100 [finish_the_sentence] A museum about me would have one glass case containing ___
+D00101 [finish_the_sentence] My dating history in one exhibit would be titled ___
+D00102 [finish_the_sentence] If there were a museum of my bad ideas, the main exhibit would be ___
+D00103 [finish_the_sentence] {player_name}, finish this: the first exhibit in a museum about {partner_name} and me would be ___.
+D00104 [finish_the_sentence] A museum about {target_name} would need a whole room for ___
+D00105 [finish_the_sentence] The song I secretly treat as ours is ___
+D00106 [finish_the_sentence] {player_name}: I should confess that your "romantic" playlist makes me ___
+D00107 [finish_the_sentence] If I opened my oldest forgotten playlist from two years ago, the most embarrassing banger would be ___.
+D00108 [finish_the_sentence] The bedtime story or song I could still recite is ___
+D00109 [finish_the_sentence] The first time I saw my partner dance, I thought ___
+D00110 [finish_the_sentence] The worst thing to hear right after you start singing is ___
+D00111 [finish_the_sentence] The way you dance tells me that you ___
+D00112 [finish_the_sentence] When the whole room sings to me, I usually ___
+D00113 [finish_the_sentence] The song my house played on repeat when I was young was ___
+D00114 [finish_the_sentence] {player_name}, finish this: when {partner_name} and I are old, our neighbors will complain that we ___.
+D00115 [finish_the_sentence] Each couple agrees an ending: the neighbours probably think we ___
+D00116 [finish_the_sentence] The lie I tell my alarm every morning is ___
+D00117 [finish_the_sentence] My brain's favourite thing to replay at midnight is ___
+D00118 [finish_the_sentence] As a child, I was convinced that at night my toys ___
+D00119 [finish_the_sentence] The fastest way to ignite a 45-minute midnight debate between couples and singles at this table is mentioning...
+D00120 [finish_the_sentence] We proudly promised a wild Friday night out, and by 9:15 PM we were happily ...
+D00121 [finish_the_sentence] Our group deserves an award for the night we managed to ___
+D00122 [finish_the_sentence] Finish this about {target_name}: Getting a late-night meme from {target_name} basically translates to ___.
+D00123 [finish_the_sentence] The night we talked until morning started because ___
+D00124 [finish_the_sentence] {player_name} and {target_name} share one unspoken mutual agreement never to bring up the night when ___
+D00125 [finish_the_sentence] The night I did not want to end was the one when ___
+D00126 [finish_the_sentence] The elves who tidy at night have left a note saying ___
+D00127 [finish_the_sentence] True romance officially begins the night you stop caring that your partner ___.
+D00128 [finish_the_sentence] {player_name}, if friends overheard our weirdest late-night conversation with {partner_name}, they would totally assume ___.
+D00129 [finish_the_sentence] You think you sleep peacefully, but actually you ___
+D00130 [finish_the_sentence] I love you more than sleep, but slightly less than ___
+D00131 [finish_the_sentence] If I could slip a note to myself on my first night living away, it would say...
+D00132 [finish_the_sentence] In {player_name} and {partner_name}'s relationship, "we should really go to sleep early tonight" actually translates to ___
+D00133 [finish_the_sentence] One ridiculously unglamorous memory between {player_name} and {partner_name} that still beats every fancy date night is ___
+D00134 [finish_the_sentence] My boss once caught me ___
+D00135 [finish_the_sentence] The one meeting I would fake a cold to skip is ___
+D00136 [finish_the_sentence] Most people meet my loud, joking version first — what takes them a long time to notice is...
+D00137 [finish_the_sentence] Meeting my date's friends, the thing I overdid was ___
+D00138 [finish_the_sentence] Every time my partner meets my old friends, we end up hearing about ___
+D00139 [finish_the_sentence] {player_name} would be a perfect boss if it were not for ___
+D00140 [finish_the_sentence] My polite nod in a pointless afternoon meeting really translates to ___.
+D00141 [finish_the_sentence] If my stomach could talk in meetings, it would announce ___
+D00142 [finish_the_sentence] Without me, {player_name} would still be ___
+D00143 [finish_the_sentence] The one universally acceptable excuse to leave a terrible date before dessert even arrives is ___
+D00144 [finish_the_sentence] {player_name}'s acceptance speech would mostly be about ___
+D00145 [finish_the_sentence] I still laugh remembering the early date when {partner_name} and I accidentally ___.
+D00146 [finish_the_sentence] My catchphrase, according to everyone else, is ___
+D00147 [finish_the_sentence] My most charming quality, according to nobody but me, is ___
+D00148 [finish_the_sentence] I knew the date was beyond saving the very moment they looked across the table and said ...
+D00149 [finish_the_sentence] I once joined an activity to impress someone and ended up ___
+D00150 [finish_the_sentence] Each couple, finish: what we admire about the other couple here is ___
+D00151 [finish_the_sentence] A couple I admire taught me that love looks like ___
+D00152 [finish_the_sentence] The thing {sibling_name} will never admit to is ___.
+D00153 [finish_the_sentence] I'd rather move house than admit I ___
+D00154 [finish_the_sentence] I have never admitted that on our second date I ___
+D00155 [finish_the_sentence] The second the adults leave the room, we ___
+D00156 [finish_the_sentence] The rule I wish someone had told me before adulthood is ___
+D00157 [finish_the_sentence] Ten years from now, we will still be laughing about that one afternoon when...
+D00158 [finish_the_sentence] The compliment I needed years ago is ___
+D00159 [finish_the_sentence] Couples, finish together: the thing we will never agree on is ___
+D00160 [finish_the_sentence] My bed and I have an agreement that ___
+D00161 [finish_the_sentence] {player_name}, the one household debate with {partner_name} that always dissolves into laughter instead of agreement is ___.
+D00162 [finish_the_sentence] Aliens would be most confused to see us ___
+D00163 [finish_the_sentence] Nobody in my house is allowed to touch my ___ because ___
+D00164 [finish_the_sentence] One thing the people in this very room do better than almost anyone else I know is ___.
+D00165 [finish_the_sentence] The best thing about this group, although nobody says it, is ___
+D00166 [finish_the_sentence] My friends say my partner and I are the couple who always ___
+D00167 [finish_the_sentence] The one thing I can say that always gets my best friend laughing again is ___.
+D00168 [finish_the_sentence] Pair answers at once: the thing we are always "about to do" is ___
+D00169 [finish_the_sentence] Younger us would be amazed to learn that we now ___
+D00170 [finish_the_sentence] The ambition I rarely say out loud is ___
+D00171 [finish_the_sentence] Long ago, our ancestors became famous for ___
+D00172 [finish_the_sentence] I act annoyed, but I actually love it when you ___
+D00173 [finish_the_sentence] {player_name}, our society WhatsApp group instantly explodes the second anybody mentions ___.
+D00174 [finish_the_sentence] One thing I am learning not to apologise for is ___
+D00175 [finish_the_sentence] The thing I am still too proud to apologise for is ___
+D00176 [finish_the_sentence] My favourite version of you appears when ___
+D00177 [finish_the_sentence] Our relationship, described as a household appliance, is a ___
+D00178 [finish_the_sentence] {player_name}, finish this looking right at {partner_name}: Something I never fully appreciated about us until recently is ___.
+D00179 [finish_the_sentence] My sibling and I will always argue about who ___
+D00180 [finish_the_sentence] Our friends know we have argued when ___
+D00181 [finish_the_sentence] At the home I remember best, you could tell who had arrived just by the way they ___.
+D00182 [finish_the_sentence] {player_name}, finish this: People assume I am confident about ___, when inside I am still guessing my way through it.
+D00183 [finish_the_sentence] I wish people would stop assuming that I ___
+D00184 [finish_the_sentence] The most attractive boring thing you do is ___
+D00185 [finish_the_sentence] A person becomes ten times more attractive to me when they ___
+D00186 [finish_the_sentence] {player_name}, look at {partner_name}: the most attractive thing about you tonight is ___
+D00187 [finish_the_sentence] The most attractive thing you do without trying is ___
+D00188 [finish_the_sentence] {player_name}'s autobiography would open with the words ___
+D00189 [finish_the_sentence] If there were an award for my worst habit, I'd thank ___
+D00190 [finish_the_sentence] The weirdest harmless treasure ever pulled from my weekend backpack was ___.
+D00191 [finish_the_sentence] My backup plan whenever I wave at the wrong person in public is to immediately ___.
+D00192 [finish_the_sentence] I can tell my partner had a bad day when they ___
+D00193 [finish_the_sentence] I once laughed so badly at the wrong time that ___
+D00194 [finish_the_sentence] {player_name} should be banned by law from ever again ___
+D00195 [finish_the_sentence] Finish the sentence: The barber turned the mirror round, I said 'love it', and what I meant was...
+D00196 [finish_the_sentence] The first time {partner_name} and I laughed so hard we could barely finish a sentence happened when ___.
+D00197 [finish_the_sentence] My family's strangest saying basically means ___.
+D00198 [finish_the_sentence] {couple_1_player_1} and {couple_2_player_1}, finish it: my partner beats yours at ___
+D00199 [finish_the_sentence] Before bedtime as a child, I always insisted on ___
+D00200 [finish_the_sentence] {player_name}: our love story really began when ___
+D00201 [finish_the_sentence] My plan to become famous begins with ___
+D00202 [finish_the_sentence] The story we will never stop telling begins when you ___
+D00203 [finish_the_sentence] {player_name}, the silliest thing {partner_name} and I did while we were still on our best behaviour was...
+D00204 [finish_the_sentence] Before you, I never believed that ___
+D00205 [finish_the_sentence] The thing I made as a child and believed was a masterpiece was ___
+D00206 [finish_the_sentence] My sibling's favourite crime against my belongings is ___
+D00207 [finish_the_sentence] A hobby I would love to learn beside someone here is ___
+D00208 [finish_the_sentence] {player_name}, you're the person I'd want beside me when ___
+D00209 [finish_the_sentence] This table is at its best when we ___
+D00210 [finish_the_sentence] The best thing about the person next to me is ___
+D00211 [finish_the_sentence] I bet nobody here can guess that I secretly ___
+D00212 [finish_the_sentence] {player_name}'s dating bio is missing the warning about ___
+D00213 [finish_the_sentence] My official rules for sharing a blanket are ___
+D00214 [finish_the_sentence] A blind date with me comes with a free ___
+D00215 [finish_the_sentence] I know someone is completely bluffing on a first date the second they mention ___.
+D00216 [finish_the_sentence] The phrase I blurt out when I panic is ___
+D00217 [finish_the_sentence] My body now requires ___ before it agrees to do anything
+D00218 [finish_the_sentence] The boldest thing I have done for love is ___
+D00219 [finish_the_sentence] The boldest thing I ever did for this relationship was ___
+D00220 [finish_the_sentence] The best way to get out of my bad books is ___
+D00221 [finish_the_sentence] The one character I was born to play is ___
+D00222 [finish_the_sentence] To borrow my things, you first have to ___
+D00223 [finish_the_sentence] The thing {sibling_name} always "borrows" forever is my ___
+D00224 [finish_the_sentence] A kind habit I borrowed from a friend is ___
+D00225 [finish_the_sentence] I brag about my partner to other people when they ___
+D00226 [finish_the_sentence] Right before our first kiss, my brain was saying ___
+D00227 [finish_the_sentence] Loving you has made me braver about ___
+D00228 [finish_the_sentence] I wish I had been braver the time ___
+D00229 [finish_the_sentence] The thing I'd like to be braver about this year is ___
+D00230 [finish_the_sentence] The bravest polite face I have ever made was when someone served me ___
+D00231 [finish_the_sentence] The rule everyone breaks and nobody admits is ___
+D00232 [finish_the_sentence] {player_name}, finish this: the friend briefing my next date would warn them that I ___.
+D00233 [finish_the_sentence] Secretly, I think {sibling_name} is brilliant at ___.
+D00234 [finish_the_sentence] {sibling_name} thinks they are brilliant at something they really are not, namely ___
+D00235 [finish_the_sentence] The best thing {player_name} brings to a room is ___
+D00236 [finish_the_sentence] The grown-up rule I secretly broke as a child was ___
+D00237 [finish_the_sentence] {player_name}, you swear you are broke right until someone mentions ___.
+D00238 [finish_the_sentence] The thing I once built that should have won a prize was ___.
+D00239 [finish_the_sentence] The hero arrived too late because they were busy ___
+D00240 [finish_the_sentence] What I never want us to get too busy for is ___
+D00241 [finish_the_sentence] My partner is the calm one until ___
+D00242 [finish_the_sentence] I was praised for being calm, while inside I was ___
+D00243 [finish_the_sentence] I would be a calmer person if I could stop ___
+D00244 [finish_the_sentence] Each couple completes: the holiday we will never discuss calmly involved ___
+D00245 [finish_the_sentence] The one thing I always trust {target_name} to handle calmly when everyone else is panicking is...
+D00246 [finish_the_sentence] The thing that would make me cancel any plan is someone saying ___
+D00247 [finish_the_sentence] The first moment that unexpectedly made me feel like a capable person was when ___.
+D00248 [finish_the_sentence] If our friend group put together a time capsule from this year, the weirdest item inside would be ___.
+D00249 [finish_the_sentence] I acted like I did not care, but really I ___
+D00250 [finish_the_sentence] Something I pretend not to care about, but really do, is ___
+D00251 [finish_the_sentence] The thing I pretend not to care about but truly do is ___
+D00252 [finish_the_sentence] I have rehearsed an entire speech just in case ___
+D00253 [finish_the_sentence] I act casual, but inside I panic when someone asks me to ___
+D00254 [finish_the_sentence] I know {partner_name} is testing my patience when they casually say ___.
+D00255 [finish_the_sentence] {player_name}, tell {partner_name}: before we were a thing, the detail about you that kept catching my eye was...
+D00256 [finish_the_sentence] A celebration does not feel real to me until ___.
+D00257 [finish_the_sentence] I nearly ruined a celebration by ___
+D00258 [finish_the_sentence] The neighborhood hangout spot that felt like the center of the universe at fourteen was ___.
+D00259 [finish_the_sentence] If my chair could talk, it would ask me to stop ___
+D00260 [finish_the_sentence] I felt like a champion the day I ___
+D00261 [finish_the_sentence] {player_name}, the moment you start saying "___", this whole room politely nods and expects chaos.
+D00262 [finish_the_sentence] The most chaotic thing that happens at my house every morning is ___
+D00263 [finish_the_sentence] {player_name}: the chapter of our story I would reread is ___
+D00264 [finish_the_sentence] If I were in charge of bedtime, we would all ___
+D00265 [finish_the_sentence] {player_name} and {target_name} should never be left in charge of ___
+D00266 [finish_the_sentence] The person here who should never be left in charge of snacks is ___
+D00267 [finish_the_sentence] The cheesiest line I would secretly love to hear is ___
+D00268 [finish_the_sentence] When I am old, I will tell every child about the day ___
+D00269 [finish_the_sentence] Everyone swears they are super chill until someone casually suggests we play...
+D00270 [finish_the_sentence] The award for longest time choosing what to eat goes to ___
+D00271 [finish_the_sentence] I feel most chosen by you when you ___
+D00272 [finish_the_sentence] {player_name}, finish this: One small compliment I keep meaning to give someone in this circle is ___.
+D00273 [finish_the_sentence] {player_name}, finish this: The weirdest thing about reuniting with old friends after years in different cities is realizing ___.
+D00274 [finish_the_sentence] The thing {target_name} claims to be good at, but should not, is ___
+D00275 [finish_the_sentence] Sending my partner to the store with a clear written list still somehow ends with ...
+D00276 [finish_the_sentence] The first grown-up who made me feel clever managed it by...
+D00277 [finish_the_sentence] You'd know I'd been replaced by a clone if I suddenly ___
+D00278 [finish_the_sentence] I feel closest to my sibling when we ___
+D00279 [finish_the_sentence] My secret code for "I want to go home" would be ___
+D00280 [finish_the_sentence] If we ever run a business together, it will collapse because ___
+D00281 [finish_the_sentence] I can tell a kiss is coming because my partner ___
+D00282 [finish_the_sentence] The part of me that is still a little kid comes out when ___
+D00283 [finish_the_sentence] The most comforting thing you ever say to me is ___
+D00284 [finish_the_sentence] If tonight had a commentator, they would keep saying "and there goes {player_name} to ___
+D00285 [finish_the_sentence] Nothing says commitment to me like sharing ___
+D00286 [finish_the_sentence] My partner becomes a completely different person in company when ___
+D00287 [finish_the_sentence] Each partner completes, then compare: the story you tell about me too often is ___
+D00288 [finish_the_sentence] The strangest thing I am competitive about is ___
+D00289 [finish_the_sentence] If our home could talk, it would complain that ___
+D00290 [finish_the_sentence] If this group reviewed my relationship, the one-star complaint would be ___
+D00291 [finish_the_sentence] Each couple completes: our future children will complain that we ___
+D00292 [finish_the_sentence] All couples complete: we know it is time to leave when ___
+D00293 [finish_the_sentence] {player_name}, complete this honestly: The fastest way to get me to reply in under two seconds is ___.
+D00294 [finish_the_sentence] Each couple completes: when we host, one of us always ___ while the other ___
+D00295 [finish_the_sentence] Our best compromise ever was ___
+D00296 [finish_the_sentence] My most confident wrong answer ever was about ___
+D00297 [finish_the_sentence] The most confident I have ever been while completely wrong was ___
+D00298 [finish_the_sentence] In a job interview, I once confidently claimed that ___
+D00299 [finish_the_sentence] The group member whose plans never survive contact with reality is ___
+D00300 [finish_the_sentence] The worst contestant in this room for keeping a secret is ___
+D00301 [finish_the_sentence] We agreed everyone would share equal credit on the project, even though one teammate only contributed ...
+D00302 [finish_the_sentence] Early on, I was completely convinced that you ___
+D00303 [finish_the_sentence] {player_name}, something {sibling_name} did first, that I copied and never gave them credit for, is...
+D00304 [finish_the_sentence] A robot that copied me exactly would spend all day ___
+D00305 [finish_the_sentence] The moment I knew {target_name} was going to be in my corner for a long time was when...
+D00306 [finish_the_sentence] The best thing anyone ever gave me that couldn't be wrapped was...
+D00307 [finish_the_sentence] I cracked open my fortune cookie and it said, "The person across the table already knows about ..."
+D00308 [finish_the_sentence] Someone at this table deserves more credit for ___
+D00309 [finish_the_sentence] The friend most likely to take credit for my idea is ___
+D00310 [finish_the_sentence] I still cringe when I remember saying ___
+D00311 [finish_the_sentence] If everyone here shared a house, the first crisis would be ___
+D00312 [finish_the_sentence] The line I will not cross, even for a good friend, is ___
+D00313 [finish_the_sentence] You can tell my social battery just crossed into recharge mode the second I start ___.
+D00314 [finish_the_sentence] The animal that best explains my current fitness is ___
+D00315 [finish_the_sentence] {player_name}: you are lucky you are cute, because you ___
+D00316 [finish_the_sentence] The legend says that whoever sits in Dad's chair will ___
+D00317 [finish_the_sentence] The most dangerous thing my partner can do is look at me and ___
+D00318 [finish_the_sentence] You know you are officially an adult when you get dangerously excited about ___.
+D00319 [finish_the_sentence] When we are old, we will still be debating ___
+D00320 [finish_the_sentence] Everything was calm until Auntie decided to ___
+D00321 [finish_the_sentence] On a first date, I decide everything the moment they ___
+D00322 [finish_the_sentence] Every family decision in my house eventually comes down to ___
+D00323 [finish_the_sentence] The only thing that can defeat me is ___
+D00324 [finish_the_sentence] The food argument I will defend until I am very old is ___
+D00325 [finish_the_sentence] My future house will definitely have a room just for ___
+D00326 [finish_the_sentence] Being the dependable one is lovely until ___
+D00327 [finish_the_sentence] Our friends would describe us as the couple who ___
+D00328 [finish_the_sentence] The job my younger self was weirdly desperate to do was ___
+D00329 [finish_the_sentence] The invention this friend group needs most is a device that stops ___
+D00330 [finish_the_sentence] The kindness I didn't deserve but still got was ___
+D00331 [finish_the_sentence] The difference between us that I secretly love is ___
+D00332 [finish_the_sentence] The exact second during our early months when I knew {partner_name} was different from anyone else was ___.
+D00333 [finish_the_sentence] If I ever become a difficult old person, blame ___
+D00334 [finish_the_sentence] {player_name}, finish this: the most attractive thing someone can do during a disagreement is ___.
+D00335 [finish_the_sentence] A question about my future that I dodge every time is ___
+D00336 [finish_the_sentence] The thing I never want us to stop doing is ___
+D00337 [finish_the_sentence] I say "I don't mind" but my partner knows I mean ___
+D00338 [finish_the_sentence] The thing I most hope my partner never doubts is that ___
+D00339 [finish_the_sentence] {player_name}: something I want you to never doubt is ___
+D00340 [finish_the_sentence] The dragon agreed to leave us alone if we gave it ___
+D00341 [finish_the_sentence] The most dramatic I have ever been was over ___
+D00342 [finish_the_sentence] When couples get together, the conversation always drifts to ___
+D00343 [finish_the_sentence] {player_name}: our compatibility score drops sharply during ___
+D00344 [finish_the_sentence] A grudge I finally dropped was about ___
+D00345 [finish_the_sentence] You make the dull parts of life better by ___
+D00346 [finish_the_sentence] Something I do much more easily around the friends I trust is ___.
+D00347 [finish_the_sentence] The award nobody wants but I would easily win is ___
+D00348 [finish_the_sentence] {player_name}, finish this: when I'm eighty, I want someone beside me who still ___.
+D00349 [finish_the_sentence] What I want us to still be doing at eighty is ___
+D00350 [finish_the_sentence] Something my elders said that only now makes sense is ___.
+D00351 [finish_the_sentence] The only election I could ever win is for ___
+D00352 [finish_the_sentence] A thing I used to find embarrassing and now enjoy is ___
+D00353 [finish_the_sentence] When the emergency is real, the person I turn into is ___
+D00354 [finish_the_sentence] Something about this group that I do not say enough is ___
+D00355 [finish_the_sentence] {player_name}: you make boring errands better because you ___
+D00356 [finish_the_sentence] I knew I was too tired to run errands when I accidentally ___.
+D00357 [finish_the_sentence] My partner and I can turn anything into an argument, especially ___
+D00358 [finish_the_sentence] {player_name}: {partner_name} handles things I cannot, especially ___
+D00359 [finish_the_sentence] {sibling_name} got away with everything by ___
+D00360 [finish_the_sentence] Looking back, the moment that changed everything between us was ___
+D00361 [finish_the_sentence] It means everything that I never have to ask you to ___
+D00362 [finish_the_sentence] You know a friend is exaggerating the story the exact second they start with ...
+D00363 [finish_the_sentence] The most useless thing I have ever become excellent at is ___
+D00364 [finish_the_sentence] I am not competitive, except when it comes to ___
+D00365 [finish_the_sentence] The bravest knight in this house is {player_name}, except when ___
+D00366 [finish_the_sentence] I realised I was getting older the day I got excited about ___
+D00367 [finish_the_sentence] Someone at this table won me over faster than I expected when they...
+D00368 [finish_the_sentence] The friendship I never expected to last is the one with ___
+D00369 [finish_the_sentence] The thing I want my family to stop expecting from me is ___
+D00370 [finish_the_sentence] The one thing {player_name} would NEVER lend {sibling_name} — even under extreme family pressure — is ___
+D00371 [finish_the_sentence] Little me was extremely certain that one day I would ___
+D00372 [finish_the_sentence] A thing that looked like failure but led somewhere good is ___
+D00373 [finish_the_sentence] I fall a little for anyone who can ___
+D00374 [finish_the_sentence] Watching my partner with my friends, I quietly fall for the way they ___
+D00375 [finish_the_sentence] {player_name} will one day be famous for ___
+D00376 [finish_the_sentence] {player_name}'s most famous last words before being late are always ___
+D00377 [finish_the_sentence] Whenever {partner_name} says 'tiny favor,' I already know my evening now involves ___.
+D00378 [finish_the_sentence] A trip or chaotic afternoon with {partner_name} that felt stressful in the moment but became our favorite story to tell is ___.
+D00379 [finish_the_sentence] My first feeling of real independence was when I ___
+D00380 [finish_the_sentence] The thing that would make next year feel like a win is ___
+D00381 [finish_the_sentence] I fell for your charm and stayed for your ___
+D00382 [finish_the_sentence] The most adult I have ever felt was when I ___
+D00383 [finish_the_sentence] Couples take a turn: the moment we felt like "us" was ___
+D00384 [finish_the_sentence] {player_name}, finish this: As a kid, nothing felt more luxurious than ___.
+D00385 [finish_the_sentence] I need you to know that when we fight, I am really ___
+D00386 [finish_the_sentence] If our group kept score for things nobody else counts, I might finally win at ___.
+D00387 [finish_the_sentence] I was proud of myself the day I finally ___
+D00388 [finish_the_sentence] The one thing my partner does efficiently that I find horrifying is ___
+D00389 [finish_the_sentence] The sound that tells me everything is fine is ___
+D00390 [finish_the_sentence] What I actually need when I say "I'm fine" is ___
+D00391 [finish_the_sentence] I have been pretending to be fine about ___
+D00392 [finish_the_sentence] I used to think love was fireworks, and now it looks like ___
+D00393 [finish_the_sentence] My most ridiculous reason for being late, fit for a court, is ___
+D00394 [finish_the_sentence] One sentence from my partner that can fix a whole day is ___
+D00395 [finish_the_sentence] The fastest way to make me panic during a screen share is accidentally flashing ___.
+D00396 [finish_the_sentence] The politest way to describe my flatmate is ___
+D00397 [finish_the_sentence] My flatmate or family deserves a medal for ___
+D00398 [finish_the_sentence] The most flirtatious thing I can do without saying a word is ___
+D00399 [finish_the_sentence] The most flirtatious thing I've done without words is ___
+D00400 [finish_the_sentence] The moment I wanted the floor to swallow me was when ___
+D00401 [finish_the_sentence] The thing I would be forced to demonstrate at a talent contest is ___
+D00402 [finish_the_sentence] If {target_name} had a brutally honest warning label stuck to their forehead, it would read...
+D00403 [finish_the_sentence] I knew I wanted forever the day you ___
+D00404 [finish_the_sentence] I would forgive almost anything from someone who ___
+D00405 [finish_the_sentence] The thing my younger self would never forgive me for is ___
+D00406 [finish_the_sentence] Every January I tell myself I will become a 6 AM runner, yet by January fourth I am ...
+D00407 [finish_the_sentence] Friends, finish it: {player_name} and {partner_name} are the couple who ___
+D00408 [finish_the_sentence] Our funniest holiday moment will always be ___
+D00409 [finish_the_sentence] The rule I follow that nobody gave me is ___
+D00410 [finish_the_sentence] Table roast, gently: {player_name} fell in love and immediately stopped ___
+D00411 [finish_the_sentence] The most adorable unconscious habit {partner_name} has when they are genuinely excited is ___.
+D00412 [finish_the_sentence] You know {player_name} is genuinely flirting — and not just being polite — the moment they start ___
+D00413 [finish_the_sentence] If my twelve-year-old self watched me walk into a room today, the first thing that would genuinely shock them is ___.
+D00414 [finish_the_sentence] The thing I am quietly getting better at is ___
+D00415 [finish_the_sentence] The worst moment to get the giggles was when I ___
+D00416 [finish_the_sentence] The worst time to get the giggles was when ___
+D00417 [finish_the_sentence] {player_name}, fill this in honestly: The tiny giveaway that instantly exposes I like someone is ___.
+D00418 [finish_the_sentence] The best advice anyone here has given me is ___
+D00419 [finish_the_sentence] Saying no was hard, but I am glad I did when ___
+D00420 [finish_the_sentence] {player_name}, my brain refuses to memorize formulas but gladly recalls ___ from 2016.
+D00421 [finish_the_sentence] The least glamorous thing I adore about my partner is ___
+D00422 [finish_the_sentence] Across a loud crowded room, one quick glance from {partner_name} always tells me ___.
+D00423 [finish_the_sentence] The fairy godmother took one look at my room and ___
+D00424 [finish_the_sentence] Nobody warned me that ninety percent of being a confident adult is just Googling how to ...
+D00425 [finish_the_sentence] {player_name}: I did not fall in love gracefully, I ___
+D00426 [finish_the_sentence] A question I wish adults asked kids more often instead of asking about grades is ___.
+D00427 [finish_the_sentence] When my friends and I were completely broke in our early twenties, our grandest celebration meal was always ___.
+D00428 [finish_the_sentence] Grandma's voice still comes into my head whenever I ___
+D00429 [finish_the_sentence] You can tell I grew up in my house because I always ___.
+D00430 [finish_the_sentence] Growing up feels exciting, but I'm not ready to lose ___
+D00431 [finish_the_sentence] Nobody tells you that growing up means ___
+D00432 [finish_the_sentence] The adults here act very grown up until ___
+D00433 [finish_the_sentence] A grown-up habit I plan to never pick up is ___
+D00434 [finish_the_sentence] The animal I am sure has a grudge against me is ___.
+D00435 [finish_the_sentence] Finish this about {target_name}: The moment {target_name} joins a hangout, you can guarantee we will end up ___.
+D00436 [finish_the_sentence] I stopped guarding myself around you the day ___
+D00437 [finish_the_sentence] The house rule I would invent just for guests is ___
+D00438 [finish_the_sentence] The haircut a grown-up gave me on a stool at home can only be described as...
+D00439 [finish_the_sentence] The last thing I want to hear from a hairdresser is ___
+D00440 [finish_the_sentence] The talking mirror in our hallway would mostly say ___
+D00441 [finish_the_sentence] If my partner handled all our planning, every holiday would ___
+D00442 [finish_the_sentence] Each partner finishes secretly, then reveals: you look happiest when ___
+D00443 [finish_the_sentence] I know my partner is happy when they start ___
+D00444 [finish_the_sentence] One thing I've learned about friends the hard way is ___
+D00445 [finish_the_sentence] I once pretended to love a gift so hard that ___
+D00446 [finish_the_sentence] The hardest truth I ever told a friend was ___
+D00447 [finish_the_sentence] The thing couples do that I pretend to hate is ___
+D00448 [finish_the_sentence] A goal I haven't said out loud yet is ___
+D00449 [finish_the_sentence] The most overconfident sentence I hear from my friends is ___
+D00450 [finish_the_sentence] My heart does something embarrassing whenever you ___
+D00451 [finish_the_sentence] I tried to be helpful once and accidentally ___
+D00452 [finish_the_sentence] My most heroic act as an adult was ___
+D00453 [finish_the_sentence] The most heroic thing I have done for a snack is ___
+D00454 [finish_the_sentence] My most heroic act this week was ___
+D00455 [finish_the_sentence] I can always tell {player_name} is hiding something when ___
+D00456 [finish_the_sentence] You can tell I am hiding something because I start ___
+D00457 [finish_the_sentence] Each couple, finish: the hill one of us will not give up is ___
+D00458 [finish_the_sentence] The hill my whole family will watch me die on is ___
+D00459 [finish_the_sentence] My dating history can be summed up as ___
+D00460 [finish_the_sentence] My worst habit on holiday is ___
+D00461 [finish_the_sentence] Honestly, {target_name} gives advice like someone who ___
+D00462 [finish_the_sentence] The most romantic thing you could do this week, honestly, is ___
+D00463 [finish_the_sentence] {player_name}: when we first met, I secretly hoped you would not notice ___
+D00464 [finish_the_sentence] I hope my friends and I are still arguing about ___ when we're old
+D00465 [finish_the_sentence] One thing I hope never changes about home is ___
+D00466 [finish_the_sentence] One thing I hope our family never forgets is ___
+D00467 [finish_the_sentence] I hope {target_name} knows that they are very good at ___
+D00468 [finish_the_sentence] I hope that one day my family remembers me for ___.
+D00469 [finish_the_sentence] The thing I hope my partner never tells this group is ___
+D00470 [finish_the_sentence] Ten years from now, I hope this exact friend group still...
+D00471 [finish_the_sentence] {player_name}, finish this: The funniest thing that ever happened in our hostel or home during a sudden power cut was ___.
+D00472 [finish_the_sentence] The thing our household can never agree on is ___
+D00473 [finish_the_sentence] The hug I need most from you is the one after ___
+D00474 [finish_the_sentence] Looking back, the funniest thing I was convinced mattered hugely in my early twenties was ___.
+D00475 [finish_the_sentence] The argument I had a hundred times as a kid was about ___
+D00476 [finish_the_sentence] {sibling_name}'s idea of helping is ___
+D00477 [finish_the_sentence] The advice I ignored that turned out to be right was ___
+D00478 [finish_the_sentence] When I am ill, the thing I secretly want my partner to do is ___
+D00479 [finish_the_sentence] My worst first impression happened because I ___
+D00480 [finish_the_sentence] My flirting would improve dramatically if I could stop ___
+D00481 [finish_the_sentence] A small thing that made me feel really included was ___
+D00482 [finish_the_sentence] {player_name} acts innocent, but we all know they ___
+D00483 [finish_the_sentence] I will never understand why my partner insists on ___
+D00484 [finish_the_sentence] When I think of our first month, I instantly remember ___
+D00485 [finish_the_sentence] The interview question that would finish me off is ___
+D00486 [finish_the_sentence] Introducing my brand new invention, a machine that finally ___
+D00487 [finish_the_sentence] Our couple would beat yours at anything involving ___
+D00488 [finish_the_sentence] I will help with anything, as long as it does not involve ___
+D00489 [finish_the_sentence] Nobody warned me that being my age would involve so much ___
+D00490 [finish_the_sentence] I'm irrationally loyal to a particular brand of ___
+D00491 [finish_the_sentence] Jealousy once made me ___
+D00492 [finish_the_sentence] The job I am secretly overqualified for is ___
+D00493 [finish_the_sentence] The trip with my partner I would rewind is the one where ___
+D00494 [finish_the_sentence] The family trip everyone still talks about is the one where ___
+D00495 [finish_the_sentence] The job I would take if nobody judged me is ___
+D00496 [finish_the_sentence] If I were on the jury, I would find {target_name} guilty of ___
+D00497 [finish_the_sentence] {player_name} knew {partner_name} was a keeper when ___
+D00498 [finish_the_sentence] My unofficial job title at home is Keeper of the ___
+D00499 [finish_the_sentence] I have kept saying yes for years to ___
+D00500 [finish_the_sentence] My health kick usually ends the moment ___
+D00501 [finish_the_sentence] Finish this line about {target_name}: every family holiday officially kicks off the moment {target_name} asks ___.
+D00502 [finish_the_sentence] {player_name}, nothing kills your confidence faster than the auto driver answering your offer with ___.
+D00503 [finish_the_sentence] The kind of adult I never want to become is one who ___
+D00504 [finish_the_sentence] The kind of grown-up I never want to turn into is ___
+D00505 [finish_the_sentence] {player_name}, finish this: I'd know someone was my kind of person if they also ___.
+D00506 [finish_the_sentence] When nobody is watching, I am the kind of person who ___
+D00507 [finish_the_sentence] And the kingdom was saved, all thanks to Grandma's ___
+D00508 [finish_the_sentence] My partner's kisses would be perfect if they did not ___
+D00509 [finish_the_sentence] I knew {player_name} was a real friend when ___
+D00510 [finish_the_sentence] I knew a friend had my back when they ___
+D00511 [finish_the_sentence] I knew we were real friends the day ___
+D00512 [finish_the_sentence] I knew {player_name} was a good friend when they ___
+D00513 [finish_the_sentence] I knew these were my people when we ___
+D00514 [finish_the_sentence] The thing I want to be known for, more than marks, is ___
+D00515 [finish_the_sentence] If this family had a warning label, it would read ___
+D00516 [finish_the_sentence] If our love story had a warning label, it would say ___
+D00517 [finish_the_sentence] A perfect family gathering lasts exactly until someone ___
+D00518 [finish_the_sentence] The bravest small thing I've done lately is ___
+D00519 [finish_the_sentence] Only you can make me laugh just by ___
+D00520 [finish_the_sentence] {player_name}: I still laugh about the day we ___
+D00521 [finish_the_sentence] The laziest thing that still counts as a date for us is ___
+D00522 [finish_the_sentence] If {player_name}'s inner monologue played out loud during awkward small talk, the very first leaked sentence would be ___
+D00523 [finish_the_sentence] The least believable thing {player_name} has ever said is ___
+D00524 [finish_the_sentence] The lie I told to look cool that taught me a lesson was ___
+D00525 [finish_the_sentence] What I learned after letting a friend down is ___
+D00526 [finish_the_sentence] {target_name}, I never told you this, but I liked when you ___
+D00527 [finish_the_sentence] I knew I liked you more than I had planned when ___
+D00528 [finish_the_sentence] {player_name}: I only pretend to be listening when you explain ___
+D00529 [finish_the_sentence] I act like I am listening, but actually I am thinking about ___
+D00530 [finish_the_sentence] My partner believes they are a great listener, yet ___
+D00531 [finish_the_sentence] A small moment I wish I could live again is ___
+D00532 [finish_the_sentence] Around you I no longer have to pretend that ___
+D00533 [finish_the_sentence] The hobby my friends can no longer hear me talk about is ___
+D00534 [finish_the_sentence] The longest I have pretended to like something just to be polite is ___
+D00535 [finish_the_sentence] The thing you always lose, then blame on me, is ___
+D00536 [finish_the_sentence] My friends would be lost without me because nobody else can ___
+D00537 [finish_the_sentence] The most dramatic person in this family becomes even louder when ___
+D00538 [finish_the_sentence] I know someone in this family loves me when they ___
+D00539 [finish_the_sentence] My loyalty can be bought with exactly one ___
+D00540 [finish_the_sentence] A friend won my loyalty forever the day they ___
+D00541 [finish_the_sentence] The strangest thing I still do "for luck" is ___
+D00542 [finish_the_sentence] I know {player_name} is lying when they ___
+D00543 [finish_the_sentence] Our most chaotic trip is remembered mainly for ___
+D00544 [finish_the_sentence] {player_name} thinks they are low maintenance, but ___
+D00545 [finish_the_sentence] The first friend I remember making won me over by ___
+D00546 [finish_the_sentence] The instruction manual for loving me should begin with ___
+D00547 [finish_the_sentence] If my family wrote my manual, page one would say ___
+D00548 [finish_the_sentence] I knew I'd told the story too many times when ___
+D00549 [finish_the_sentence] I would marry you all over again, but not your ___
+D00550 [finish_the_sentence] The thing I wish I had said to someone when it mattered was ___
+D00551 [finish_the_sentence] The meal that takes me straight home is ___
+D00552 [finish_the_sentence] When my partner says five more minutes, what they really mean is ___
+D00553 [finish_the_sentence] Everyone here knows that "five minutes" from {player_name} really means ___
+D00554 [finish_the_sentence] The sound that means my sibling is up to something is ___
+D00555 [finish_the_sentence] Finish the sentence: When an adult at home said 'we'll see', I learned it really meant...
+D00556 [finish_the_sentence] If there were medals for excuses, {player_name} would win one for ___
+D00557 [finish_the_sentence] I melt a little whenever someone remembers that I ___
+D00558 [finish_the_sentence] {player_name}, I mentally cancelled the second date the instant they brought up ___.
+D00559 [finish_the_sentence] My best friend and I can never again mention ___.
+D00560 [finish_the_sentence] When I mess up, what I need most from people is ___
+D00561 [finish_the_sentence] Before I met my partner, I did not believe that ___
+D00562 [finish_the_sentence] The first time I met your friends, I secretly ___
+D00563 [finish_the_sentence] The little thing I would miss most about you is ___
+D00564 [finish_the_sentence] Something I used to mock and now secretly enjoy is ___
+D00565 [finish_the_sentence] I laughed at completely the wrong moment when ___
+D00566 [finish_the_sentence] If nobody needed anything from me for a month, I would ___
+D00567 [finish_the_sentence] Every monthly savings plan I build mysteriously collapses right when I notice ___.
+D00568 [finish_the_sentence] Nobody warned me that turning into a real adult mostly means arguing about...
+D00569 [finish_the_sentence] Mum's superhero name should be ___
+D00570 [finish_the_sentence] I was caught talking to myself about ___
+D00571 [finish_the_sentence] At an interview I once heard myself say ___
+D00572 [finish_the_sentence] The promise to myself that I actually kept is ___
+D00573 [finish_the_sentence] I knew I could be myself with {partner_name} when ___
+D00574 [finish_the_sentence] When someone tells me to "act natural", I immediately ___
+D00575 [finish_the_sentence] The excuse that nearly got me out of bedtime was ___.
+D00576 [finish_the_sentence] The sound that always meant we were nearly home was ___.
+D00577 [finish_the_sentence] What I needed from my friends, and never asked for, was ___
+D00578 [finish_the_sentence] If my partner wants a yes from me, they only need to ___
+D00579 [finish_the_sentence] The most nervous I have ever been around you was ___
+D00580 [finish_the_sentence] I still get nervous about telling you ___
+D00581 [finish_the_sentence] A newcomer to this group would soon learn that we always ___
+D00582 [finish_the_sentence] The newspaper headline about our family would read ___
+D00583 [finish_the_sentence] The nicest thing someone did without being asked was ___
+D00584 [finish_the_sentence] The nicest thing about getting older with these people is ___
+D00585 [finish_the_sentence] The ridiculous nickname {partner_name} and I still use without thinking accidentally started when ___.
+D00586 [finish_the_sentence] You know it is a normal day at our house when ___
+D00587 [finish_the_sentence] Nothing made me laugh as a child more than ___
+D00588 [finish_the_sentence] I pretend not to notice, but I always notice when someone ___
+D00589 [finish_the_sentence] I pretend not to notice when you ___
+D00590 [finish_the_sentence] I pretended not to notice when you ___
+D00591 [finish_the_sentence] {player_name}: years from now I still want us to ___
+D00592 [finish_the_sentence] My most ridiculous rule, which everyone must obey, is ___
+D00593 [finish_the_sentence] The one object that explains my whole family is ___
+D00594 [finish_the_sentence] The time I was most obviously jealous, I ___
+D00595 [finish_the_sentence] The moment my partner's family decided I was odd was when I ___
+D00596 [finish_the_sentence] Before we were official, I used to find excuses to ___
+D00597 [finish_the_sentence] The thing I need to hear from you more often is ___
+D00598 [finish_the_sentence] The polite lie I tell most often is ___
+D00599 [finish_the_sentence] My oldest friend and I can go months apart and still ___
+D00600 [finish_the_sentence] The most romantic thing that looks completely ordinary is ___
+D00601 [finish_the_sentence] If {player_name} ever stopped organising us, we would ___
+D00602 [finish_the_sentence] My villain origin story started the day someone...
+D00603 [finish_the_sentence] A Sunday is not really ours until someone ___
+D00604 [finish_the_sentence] Something I've outgrown but still miss is ___
+D00605 [finish_the_sentence] I act completely calm on the outside, yet inside I instantly judge anyone who...
+D00606 [finish_the_sentence] The most overrated thing about {player_name} is ___
+D00607 [finish_the_sentence] The most overrated food that everyone here pretends to enjoy is ___
+D00608 [finish_the_sentence] The most overrated thing my family treats like treasure is ___
+D00609 [finish_the_sentence] {player_name}'s most overused move in any argument is ___
+D00610 [finish_the_sentence] Our family handbook would have a warning on page one that says: Never ask ___ to carry ___.
+D00611 [finish_the_sentence] If I could be paid to do one silly job, it would be ___.
+D00612 [finish_the_sentence] When guests are ten minutes away, I panic and ___
+D00613 [finish_the_sentence] When I was little, the best part of the week was ___
+D00614 [finish_the_sentence] Every pair finishes: our partnership runs entirely on ___
+D00615 [finish_the_sentence] In {player_name}'s flat, peace immediately ends the second somebody casually announces, "By the way, ___"
+D00616 [finish_the_sentence] I have finally made peace with never becoming ___
+D00617 [finish_the_sentence] The thing people get wrong about me is ___
+D00618 [finish_the_sentence] My weekend was going perfectly until ___.
+D00619 [finish_the_sentence] The person who never gives up on me is ___
+D00620 [finish_the_sentence] The moment our awkward phase ended was when we ___
+D00621 [finish_the_sentence] The fashion phase I defended with my whole heart was ___
+D00622 [finish_the_sentence] If {target_name} planned our trip, we'd end up ___
+D00623 [finish_the_sentence] Complete this playfully about {target_name}: One guaranteed way to make {target_name} blush without even trying is ___.
+D00624 [finish_the_sentence] {player_name}: please never stop, even though I pretend to hate when you ___
+D00625 [finish_the_sentence] Before speaking to me in the morning, please ___
+D00626 [finish_the_sentence] When the power went out at home, we always ___
+D00627 [finish_the_sentence] The most powerful I have ever felt as an adult was the day I said "no" to ...
+D00628 [finish_the_sentence] {player_name}, {partner_name} thinks it was just practical, but I found it very romantic when they...
+D00629 [finish_the_sentence] When I first introduced my partner to friends, I was praying they would not ___
+D00630 [finish_the_sentence] The one thing I could talk about without any preparation is ___
+D00631 [finish_the_sentence] I feel pressure to be good at ___
+D00632 [finish_the_sentence] The first prize I ever won was for ___
+D00633 [finish_the_sentence] My family's loudest argument of all time was probably about ___
+D00634 [finish_the_sentence] {player_name}: if I proposed again today, I would promise to ___
+D00635 [finish_the_sentence] If {player_name} ran a country, the first protest would be about ___
+D00636 [finish_the_sentence] The day I felt really proud of a friend was when ___
+D00637 [finish_the_sentence] I knew my family was proud of me when ___
+D00638 [finish_the_sentence] I'm quietly proud of my friend {player_name} for ___
+D00639 [finish_the_sentence] When a child asks me a hard question in public, I ___
+D00640 [finish_the_sentence] The punishment for spoiling a story should be ___
+D00641 [finish_the_sentence] My partner deserves an award for putting up with ___
+D00642 [finish_the_sentence] The quickest way to get my full attention is to ___
+D00643 [finish_the_sentence] The quietest a room has ever gone was right after I ___
+D00644 [finish_the_sentence] The quietest way I say I love you is ___
+D00645 [finish_the_sentence] Something a stranger once said that I still quote as if I thought of it myself is ___.
+D00646 [finish_the_sentence] If I ran this house for one day, the first new law would be ___
+D00647 [finish_the_sentence] My family would rank me last at ___
+D00648 [finish_the_sentence] My favourite thing about {sibling_name}, which I rarely say, is ___
+D00649 [finish_the_sentence] The thing I want from my partner but rarely ask for is ___
+D00650 [finish_the_sentence] The person here whose "almost ready" means nothing is ___
+D00651 [finish_the_sentence] The moment I realised everyone could hear me was when I ___
+D00652 [finish_the_sentence] The moment I realised I was completely in the wrong, I ___
+D00653 [finish_the_sentence] From across the room, I could recognise my partner just by ___
+D00654 [finish_the_sentence] I have never recovered from the day I confidently ___
+D00655 [finish_the_sentence] If I could redo one choice from this year, I would ___
+D00656 [finish_the_sentence] I still wish I could redo the day I ___
+D00657 [finish_the_sentence] A regular bit of advice that sounded annoying until I found myself saying it to someone else was ___.
+D00658 [finish_the_sentence] The speech I have rehearsed in my head but never given is about ___
+D00659 [finish_the_sentence] {player_name}: the first thing I ever remember you saying to me was ___
+D00660 [finish_the_sentence] A tiny thing a friend did that I still remember is ___
+D00661 [finish_the_sentence] I still keep ___ because it reminds me of ___
+D00662 [finish_the_sentence] A small thing that can rescue my whole day is ___
+D00663 [finish_the_sentence] One thing my sibling does better than me, and I respect, is ___
+D00664 [finish_the_sentence] My emergency response to unexpected guests is to ___
+D00665 [finish_the_sentence] I knew I was officially the responsible one when ___
+D00666 [finish_the_sentence] The hobby I loved as a child that I would secretly restart is ___
+D00667 [finish_the_sentence] The excuse I have retired because it stopped working is ___
+D00668 [finish_the_sentence] The excuse I have used so often it deserves retirement is ___
+D00669 [finish_the_sentence] My revenge on whoever finished the last biscuit would be ___
+D00670 [finish_the_sentence] The review my last crush would give me says ___
+D00671 [finish_the_sentence] For us to feel rich, we would only need ___
+D00672 [finish_the_sentence] You can tell I am trying to look rich when I ___
+D00673 [finish_the_sentence] I refuse to get rid of ___ even though ___
+D00674 [finish_the_sentence] The most ridiculous plan we ever agreed on was ___
+D00675 [finish_the_sentence] Finish this playfully about {target_name}: If {target_name} were the main character in a teen rom-com, their signature scene would be ___.
+D00676 [finish_the_sentence] My partner is very romantic, right up until ___
+D00677 [finish_the_sentence] My morning routine would look impressive if you ignored ___
+D00678 [finish_the_sentence] Pick any couple and finish: their home is secretly run by ___
+D00679 [finish_the_sentence] Our old friend group was never the same after ___
+D00680 [finish_the_sentence] The person I'd save the best snack for is ___ because ___
+D00681 [finish_the_sentence] The first time I saw you, I honestly thought ___
+D00682 [finish_the_sentence] The first time I saw your room, I thought ___
+D00683 [finish_the_sentence] I always end up saying "you too" when someone says ___
+D00684 [finish_the_sentence] A thing I can now do alone that used to scare me is ___
+D00685 [finish_the_sentence] Scientists should really study why I ___
+D00686 [finish_the_sentence] The moment I would replay on a big screen for our anniversary is ___
+D00687 [finish_the_sentence] The family function went completely off script when ___
+D00688 [finish_the_sentence] My love story would be cancelled after one season because ___
+D00689 [finish_the_sentence] I still secretly know all the words to ___
+D00690 [finish_the_sentence] {player_name} would sell the whole group for ___
+D00691 [finish_the_sentence] If friends had full control of my senior yearbook quote, they would definitely write ___.
+D00692 [finish_the_sentence] The family saying that still makes no sense to me is ___
+D00693 [finish_the_sentence] The advice I'd whisper to myself at seven is ___
+D00694 [finish_the_sentence] The most shameless way I have asked for attention was ___
+D00695 [finish_the_sentence] Our friend group says 'we will leave by 9 AM sharp', which legally translates to ...
+D00696 [finish_the_sentence] The dream I quietly put on a shelf was ___
+D00697 [finish_the_sentence] Refusing to pay five dollars for shipping somehow always ends with my cart holding ...
+D00698 [finish_the_sentence] The group would be shocked to learn that at home my partner ___
+D00699 [finish_the_sentence] I invented a shortcut once, and it ended with ___
+D00700 [finish_the_sentence] The talent {player_name} claims to have but has never shown is ___
+D00701 [finish_the_sentence] A compliment I pretended to shrug off but secretly loved was ___
+D00702 [finish_the_sentence] {player_name}: I am still a little shy to admit that I need ___
+D00703 [finish_the_sentence] The title of my sibling's life story should be ___
+D00704 [finish_the_sentence] The phrase I am sick of hearing from this group is ___
+D00705 [finish_the_sentence] Nobody performs a dramatic sigh like ___
+D00706 [finish_the_sentence] My secret sign that guests have stayed too long is ___
+D00707 [finish_the_sentence] My signature move when I'm losing is ___
+D00708 [finish_the_sentence] If this group made a sitcom, our couple's catchphrase would be ___
+D00709 [finish_the_sentence] Nothing felt bigger than ___ when I was six
+D00710 [finish_the_sentence] When my partner gets sleepy and honest, they usually ___
+D00711 [finish_the_sentence] The face I make when someone else gets the bigger slice says ___
+D00712 [finish_the_sentence] When we are old and slow, I still want us to ___
+D00713 [finish_the_sentence] The first job I ever held taught me a street-smart lesson I still use today, which is ___.
+D00714 [finish_the_sentence] {player_name}: a smell that takes me back to our early days is ___
+D00715 [finish_the_sentence] Holidays when I was small always smelled like ___
+D00716 [finish_the_sentence] Home used to smell like ___ and now it smells like ___
+D00717 [finish_the_sentence] I still smile about the time you tried so hard to ___
+D00718 [finish_the_sentence] I still smile when I remember my partner trying to ___
+D00719 [finish_the_sentence] {player_name}, finish the sentence: {partner_name} thinks our first big day out went smoothly, but what I remember is...
+D00720 [finish_the_sentence] My most smug moment ever involved proving that ___
+D00721 [finish_the_sentence] {sibling_name} thinks they're sneaky, but everyone knows they ___
+D00722 [finish_the_sentence] The condiment that deserves to be banned from polite society is ___
+D00723 [finish_the_sentence] {target_name} can somehow take three times longer than anyone else to ___
+D00724 [finish_the_sentence] Finish this about {target_name}: Next time we go somewhere together, I know I can count on them to bring an extra ___.
+D00725 [finish_the_sentence] I still play ___ and I'm not sorry, because ___
+D00726 [finish_the_sentence] When nobody is home, I turn into the sort of person who ___
+D00727 [finish_the_sentence] My hero costume would have a special pocket for ___
+D00728 [finish_the_sentence] {player_name}, one small thing I do differently now because I have spent so much time with {partner_name} is ___.
+D00729 [finish_the_sentence] Every "just one quick chai" plan between {player_name} and {target_name} somehow spirals straight into ___
+D00730 [finish_the_sentence] My idea of being spoiled by a partner is ___
+D00731 [finish_the_sentence] A time I wished I'd spoken up for someone was ___
+D00732 [finish_the_sentence] Looking back, the boldest spontaneous trip or move I made in my early adulthood was ___.
+D00733 [finish_the_sentence] Something I would stand up for even if I stood alone is ___
+D00734 [finish_the_sentence] The moment I wanted time to stop was ___
+D00735 [finish_the_sentence] On our first date, the thing I could not stop noticing was ___
+D00736 [finish_the_sentence] I would age far better if people stopped ___
+D00737 [finish_the_sentence] The excuse my friends have stopped believing is ___
+D00738 [finish_the_sentence] I knew I had changed when I stopped ___
+D00739 [finish_the_sentence] When my partner is away, I strangely start to ___
+D00740 [finish_the_sentence] I still feel strangely shy telling you that ___
+D00741 [finish_the_sentence] The most useless skill I'm strangely proud of is ___
+D00742 [finish_the_sentence] The strangest thing my family has walked in on me doing is ___
+D00743 [finish_the_sentence] The strangest thing I've done to win a household argument is ___
+D00744 [finish_the_sentence] The seat I will defend with all my strength is ___ because ___
+D00745 [finish_the_sentence] An opinion I held strongly a year ago that I completely changed my mind on is ___.
+D00746 [finish_the_sentence] The criticism that stung but turned out to be useful was ___
+D00747 [finish_the_sentence] My partner thinks they are being subtle when they want attention, but they ___
+D00748 [finish_the_sentence] Summer never felt complete until ___
+D00749 [finish_the_sentence] Summer holidays always meant ___
+D00750 [finish_the_sentence] A perfect Sunday smells like ___ and sounds like ___
+D00751 [finish_the_sentence] My superfan club would mostly celebrate my ___
+D00752 [finish_the_sentence] As a couple, our undefeated household superpower nobody notices is ___.
+D00753 [finish_the_sentence] My personal superstition before anything important is ___
+D00754 [finish_the_sentence] As a child I was sure that by this age I would ___
+D00755 [finish_the_sentence] As a little kid, I was completely sure that ___
+D00756 [finish_the_sentence] Each couple, agree on this: the couple to our right would survive anything because ___
+D00757 [finish_the_sentence] Our couple deserves to win tonight because we have already survived ___
+D00758 [finish_the_sentence] My love for you survived even the day you ___
+D00759 [finish_the_sentence] I would not have survived last year without ___
+D00760 [finish_the_sentence] In a survival group, I am the one who brings ___
+D00761 [finish_the_sentence] The most suspicious sentence in our house is ___
+D00762 [finish_the_sentence] The most suspicious thing about people who love mornings is ___
+D00763 [finish_the_sentence] If we swapped jobs at home for a week, the first disaster would be ___
+D00764 [finish_the_sentence] My friends will know I've been swapped for a robot copy the day I ...
+D00765 [finish_the_sentence] The couple habit I swore I would never copy, and now do, is ___
+D00766 [finish_the_sentence] I swore I was going to bed early, and then suddenly at 2 AM I was ___.
+D00767 [finish_the_sentence] The biggest thing this year taught me about people is ___
+D00768 [finish_the_sentence] The first holiday with my partner taught me that they ___
+D00769 [finish_the_sentence] Our last group trip taught me never to ___
+D00770 [finish_the_sentence] The sound that tells me someone I love is home is ___
+D00771 [finish_the_sentence] The best thing about being ten was ___
+D00772 [finish_the_sentence] By the tenth time I tell this story, there will be ___
+D00773 [finish_the_sentence] On a terrible day, the first thing I want from you is ___
+D00774 [finish_the_sentence] Nothing tests a grown-up friendship faster than ___.
+D00775 [finish_the_sentence] {player_name}, finish this to {partner_name}: thank you for never ___
+D00776 [finish_the_sentence] Thank you for always being the one who ___
+D00777 [finish_the_sentence] Someone at this table deserves thanks for ___
+D00778 [finish_the_sentence] A small thing I want to thank someone here for is ___
+D00779 [finish_the_sentence] {player_name}, finish this: Something I rarely tell the people at this table out loud is how thankful I am for ___.
+D00780 [finish_the_sentence] This year I am thankful I did not give up on ___
+D00781 [finish_the_sentence] I once laughed at your joke even though ___
+D00782 [finish_the_sentence] {player_name}: before {partner_name}, I never thought I would ___
+D00783 [finish_the_sentence] The survival tip everyone needs when stuck with {player_name} is ___
+D00784 [finish_the_sentence] {player_name}, finish this: When I say 'I am just tired', half the time I actually mean ___.
+D00785 [finish_the_sentence] The title of our couple cookbook would be ___
+D00786 [finish_the_sentence] I will never trust a person who puts ___ on their toast.
+D00787 [finish_the_sentence] The word I used to say wrong as a toddler was ___
+D00788 [finish_the_sentence] A random compliment someone tossed out in a hallway once that still pops into my head months later was ___.
+D00789 [finish_the_sentence] The surest way to make the entire family group go totally silent for twenty minutes is to send ___.
+D00790 [finish_the_sentence] The holiday tradition I would fight to keep is ___
+D00791 [finish_the_sentence] Each couple finishes: the tradition we accidentally invented is ___
+D00792 [finish_the_sentence] {player_name}: the trailer for our relationship ends with someone shouting ___
+D00793 [finish_the_sentence] Finish the sentence: The personal trainer stopped smiling the moment I told them that...
+D00794 [finish_the_sentence] The polite translation of {player_name}'s "haha maybe next time!" is actually ___
+D00795 [finish_the_sentence] The only survival rule for travelling with me is ___
+D00796 [finish_the_sentence] {player_name}: I knew I was in trouble when {partner_name} ___
+D00797 [finish_the_sentence] The opinion I kept to myself to avoid trouble was ___
+D00798 [finish_the_sentence] I felt truly yours for the first time when ___
+D00799 [finish_the_sentence] I would trust {target_name} with my life, but never with my ___
+D00800 [finish_the_sentence] I love my friends, but I will never again trust them with ___
+D00801 [finish_the_sentence] What {partner_name} does best without trying is ___
+D00802 [finish_the_sentence] I pretend to stay unbothered, yet I completely melt whenever someone looks at me and says ___.
+D00803 [finish_the_sentence] {player_name} acts completely unbothered on the outside, but secretly takes ___ way more seriously than people realize...
+D00804 [finish_the_sentence] A person I underestimated completely surprised me by ___
+D00805 [finish_the_sentence] The most underrated thing my partner does for us every week is ___
+D00806 [finish_the_sentence] Something you understand about me that nobody else does is ___
+D00807 [finish_the_sentence] I once pretended to understand ___
+D00808 [finish_the_sentence] I wish people understood that when I go quiet, I ___
+D00809 [finish_the_sentence] {player_name}, complete this out loud: 'The most unexpectedly romantic thing {partner_name} ever did — probably without even trying — was...'
+D00810 [finish_the_sentence] The unfair advantage our couple has over everyone here is ___
+D00811 [finish_the_sentence] Couples in unison, finish: nobody should let us organise ___
+D00812 [finish_the_sentence] The unmistakable warning sign that one of us needs snacks within ten minutes is ...
+D00813 [finish_the_sentence] In this house the unofficial champion of losing things is ___
+D00814 [finish_the_sentence] The most unromantic moment that somehow made me love them more was ___
+D00815 [finish_the_sentence] The unwritten rule {target_name} breaks the most is ___
+D00816 [finish_the_sentence] Every friend group secretly has that one unwritten rule nobody says out loud — ours is ___
+D00817 [finish_the_sentence] Finish this: When I was little, the grown-ups insisted it was a blanket, but to me it was ___.
+D00818 [finish_the_sentence] The first time I hosted a big celebration myself, I finally understood why the grown-ups used to...
+D00819 [finish_the_sentence] If someone I love is upset, I usually ___
+D00820 [finish_the_sentence] The voice I use when I want something sounds like ___
+D00821 [finish_the_sentence] Back when we were new, you always used to ___
+D00822 [finish_the_sentence] The person who makes my worst days lighter usually does it by ___
+D00823 [finish_the_sentence] The version of me you bring out is ___
+D00824 [finish_the_sentence] The version of me nobody here has met would ___
+D00825 [finish_the_sentence] Couples, one sentence each: visitors can tell we are annoyed when ___
+D00826 [finish_the_sentence] The habit that would get me voted out of the house is ___
+D00827 [finish_the_sentence] {player_name}: the best thing about waking up next to you is ___
+D00828 [finish_the_sentence] The walls of this house have heard far too much about ___
+D00829 [finish_the_sentence] I want someone to look at me the way I look at ___
+D00830 [finish_the_sentence] The fastest way to start a war with my sibling is ___
+D00831 [finish_the_sentence] Where I am weak, my partner quietly covers by ___
+D00832 [finish_the_sentence] I once flirted so well that I got ___
+D00833 [finish_the_sentence] I feel behind in life whenever I see ___
+D00834 [finish_the_sentence] I still feel like a child whenever ___
+D00835 [finish_the_sentence] Whenever someone in this room tells a story that is getting completely out of hand, the friend who starts laughing first is ___.
+D00836 [finish_the_sentence] Whenever an adult says "five more minutes", it really means ___
+D00837 [finish_the_sentence] The white lie that got completely out of hand was about ___
+D00838 [finish_the_sentence] The thing I secretly wish someone would ask me about is ___
+D00839 [finish_the_sentence] If I woke up as a giant tomorrow, I would immediately ___
+D00840 [finish_the_sentence] My partner is wonderful, but someone has to say they cannot ___
+D00841 [finish_the_sentence] Loving you is wonderful, but someone should seriously study your ___
+D00842 [finish_the_sentence] The nickname I would like the world to forget came from ___
+D00843 [finish_the_sentence] I used to worry about ___, and now it seems small.
+D00844 [finish_the_sentence] {player_name}: on my worst days, you are the one who ___
+D00845 [finish_the_sentence] The universal couple code word that means 'please wrap up this conversation so we can go home' is ...
+D00846 [finish_the_sentence] The habit of mine that deserves a written warning is ___
+D00847 [finish_the_sentence] If I wrote one law for this group, it would forbid ___
+D00848 [finish_the_sentence] The last thing I learned from someone much younger than me was ___.
+D00849 [finish_the_sentence] I want the youngest ones to grow up knowing that ___
+D00850 [finish_the_sentence] The advice I would hand down to the youngest person here is ___
+D00851 [finish_the_sentence] If this party had a breaking news banner, it would read ___
+D00852 [finish_the_sentence] A thank-you note arrived from the neighbour after our party. It started, 'Apart from the ___, it was lovely.'
+D00853 [finish_the_sentence] If {player_name} and {friend_name} vanished for an hour during a house party, the safest bet in the room is that they're currently ___
+D00854 [finish_the_sentence] The instant the last party guest finally waves goodbye, my very first victory move is ...
+D00855 [finish_the_sentence] The pet I want but should never be allowed to own is ___
+D00856 [finish_the_sentence] My pet's honest review of me would begin with ___
+D00857 [finish_the_sentence] I'm convinced my pet thinks I'm ___
+D00858 [finish_the_sentence] If my pet joined this group, it would immediately ___
+D00859 [finish_the_sentence] The pet name I will never admit to liking is ___
+D00860 [finish_the_sentence] You can tell a pet owner has lost all perspective the moment they start buying ___.
+D00861 [finish_the_sentence] Finish the sentence: The owner left three pages of pet instructions, and page three calmly mentioned that...
+D00862 [finish_the_sentence] If the pet could tell on one of us, it would report ___
+D00863 [finish_the_sentence] If my pet wrote a review of me, the title would be ___
+D00864 [finish_the_sentence] {player_name}, I instantly switched my phone to airplane mode right after sending ___.
+D00865 [finish_the_sentence] I knew my phone hated me the afternoon autocorrect turned a normal greeting into ___.
+D00866 [finish_the_sentence] Instead of admitting I just want to wear sweatpants tonight, my go-to polite bail text blames ...
+D00867 [finish_the_sentence] The car ride stayed totally normal until my phone auto-connected to the giant speaker and blasted...
+D00868 [finish_the_sentence] When an adult says "we need to chat", my brain instantly ___
+D00869 [finish_the_sentence] The emergency meeting about me would be called to discuss ___
+D00870 [finish_the_sentence] My life story, told by the fridge, would be called ___
+D00871 [finish_the_sentence] The group chat instantly goes eerily silent the second somebody asks ___.
+D00872 [finish_the_sentence] {player_name}, nothing humbles you faster than realizing your phone volume was at full during ___.
+D00873 [finish_the_sentence] The couple here I would call at midnight for help, because ___
+D00874 [finish_the_sentence] On a call from far away, I can tell a relative misses home when they start asking about...
+D00875 [finish_the_sentence] My foolproof method for ending hallway small talk with a neighbor involves checking my phone and muttering ...
+D00876 [finish_the_sentence] The national anthem of our relationship would be called ___
+D00877 [finish_the_sentence] If we named rooms after what people actually do in them, my living room would be called ___.
+D00878 [finish_the_sentence] Nobody wants to answer the dramatic family group chat message, so everyone silently drops a ...
+D00879 [finish_the_sentence] If I had a signal in the sky, people would call me for ___
+D00880 [finish_the_sentence] My stomach officially drops the split second my friend texts 'promise not to freak out, but ___.'
+D00881 [finish_the_sentence] When someone in our group chat texts 'I am five minutes away', it really means ___.
+D00882 [finish_the_sentence] The most embarrassing harmless line caught on an unmuted video call would be ___.
+D00883 [finish_the_sentence] {player_name}, finish this: called as an expert witness on {partner_name}, I would testify that nobody alive can ___ like that.
+D00884 [finish_the_sentence] If {player_name} wrote a book, it would be called ___
+D00885 [finish_the_sentence] {player_name}, your soul briefly left your body the second your front camera opened during ___.
+D00886 [finish_the_sentence] {player_name}, finish this for {partner_name}: We didn't take a photo of it, but if we had, I'd still have one from the time ___.
+D00887 [finish_the_sentence] If I flipped open my family's oldest photo album right now, the picture I would point at first is the one where ___.
+D00888 [finish_the_sentence] The most dramatic moment of any high school assembly always happened right when ___.
+D00889 [finish_the_sentence] The school club nobody asked for but I'd totally run is ___
+D00890 [finish_the_sentence] The teacher was very confused when I ___
+D00891 [finish_the_sentence] Halfway through the school play, the donkey suddenly ___
+D00892 [finish_the_sentence] School mornings in our home always involved somebody ___.
+D00893 [finish_the_sentence] If school had a boss level, it would be ___
+D00894 [finish_the_sentence] The thing I would add to school lunches and become a hero is ___
+D00895 [finish_the_sentence] My parents think I spend my time on homework, but mostly I ___
+D00896 [finish_the_sentence] The school photographer said "just act natural," so I ...
+D00897 [finish_the_sentence] During boring lectures in middle school, the margins of my notebook were always filled with ___.
+D00898 [finish_the_sentence] When a teacher announced there was a surprise free period, the very first thing our row did was ___.
+D00899 [finish_the_sentence] The thing I miss most about primary school is ___
+D00900 [finish_the_sentence] The sound that takes me straight back to primary school is ___
+D00901 [finish_the_sentence] The teacher who would be shocked by my life now is ___ because ___
+D00902 [finish_the_sentence] {player_name}, your confidence vanished in one second the day a teacher caught you ___.
+D00903 [finish_the_sentence] When the awards show for things nobody really needs to be good at starts, my acceptance speech for ___ is ready.
+D00904 [finish_the_sentence] The last time I showed off, it ended with ___
+D00905 [finish_the_sentence] If {target_name} walked onto a reality show tonight, they'd get famous within one episode purely for...
+D00906 [finish_the_sentence] {player_name}, finish this: the movie grand gesture that would make me hide under a table is ___.
+D00907 [finish_the_sentence] A film narrator watching me wake up would say ___
+D00908 [finish_the_sentence] Every group chat has one silent observer who reads everything and only shows up when ___
+D00909 [finish_the_sentence] A statue of me would show me in the middle of ___
+D00910 [finish_the_sentence] The film title that sums up our relationship is ___
+D00911 [finish_the_sentence] The family talent show ended early when somebody ___
+D00912 [finish_the_sentence] If our love story were a film, the trailer would show us ___
+D00913 [finish_the_sentence] If we made a film about us, the unexpected villain would be ___
+D00914 [finish_the_sentence] I secretly show you off whenever people mention ___
+D00915 [finish_the_sentence] My role in a zombie film would last until I ___
+D00916 [finish_the_sentence] My gym membership and I have agreed that ___
+D00917 [finish_the_sentence] Everyone knew the evening park match was officially ending when someone finally shouted ___
+D00918 [finish_the_sentence] A coach, mentor or older friend spotted something in me before I did, and it was...
+D00919 [finish_the_sentence] The team would have won if only I had not ___
+D00920 [finish_the_sentence] The law I'd pass for people who block the aisle is ___
+D00921 [finish_the_sentence] I promised myself a sensible healthy grocery run, and yet my basket somehow contains ...
+D00922 [finish_the_sentence] No family train journey officially begins until someone pulls out ___.
+D00923 [finish_the_sentence] The job I am clearly training for by accident is ___
+D00924 [finish_the_sentence] {player_name}, a true Desi wedding buffet champion always skips ___ on round one.
+D00925 [finish_the_sentence] At weddings I can always be found ___
+D00926 [finish_the_sentence] The whole wedding table immediately froze when my cousin casually asked ___.
+D00927 [finish_the_sentence] Pairs confess: at other people's weddings, we always ___
+D00928 [five_second_rule] Name 3 airport moments that test a friendship.
+D00929 [five_second_rule] You have 5 seconds: name 3 things a penguin would pack for a beach holiday.
+D00930 [five_second_rule] Name 3 things that float, apart from boats.
+D00931 [five_second_rule] In 5 seconds, name 3 signs a casual coffee catch-up is quietly turning awkward.
+D00932 [five_second_rule] {player_name}, name 3 dead giveaways someone at a cafe is faking being super productive on their open laptop!
+D00933 [five_second_rule] In 5s, name 3 instant ways to recover after spilling coffee on a first date.
+D00934 [five_second_rule] Name 3 things with wheels that aren't cars or bikes.
+D00935 [five_second_rule] Name 3 sentences that will annoy the person driving.
+D00936 [five_second_rule] Name 3 games you can play in a car with no pieces.
+D00937 [five_second_rule] In 5s name 3 things your partner dramatically yells when the GPS reroutes mid-drive!
+D00938 [five_second_rule] You have 5s: name 3 instant ways to lose car DJ privileges forever.
+D00939 [five_second_rule] Name 3 lines that rescue a silent car ride.
+D00940 [five_second_rule] Name 3 reasons {target_name} would be voted off a long car ride.
+D00941 [five_second_rule] Friendly roast clock! {player_name}, name 3 completely harmless habits {target_name} definitely brings onto every single road trip!
+D00942 [five_second_rule] Name 3 things that always go missing on a road trip.
+D00943 [five_second_rule] In 5 seconds, name 3 excuses drivers invent after bumping a rubber parking curb.
+D00944 [five_second_rule] Name 3 things you might find between the car seats.
+D00945 [five_second_rule] {player_name}, name three unofficial jobs every group of friends needs on a long road trip.
+D00946 [five_second_rule] You just won a car, {player_name}: name 3 things you shout.
+D00947 [five_second_rule] Name 3 things from your childhood you would defend forever.
+D00948 [five_second_rule] Name 3 playground games you would still play today.
+D00949 [five_second_rule] Name 3 rules your childhood home had that made no sense.
+D00950 [five_second_rule] Name 3 sounds that take you straight back to childhood.
+D00951 [five_second_rule] Name 3 cartoon theme tunes that still get stuck in your head.
+D00952 [five_second_rule] Name 3 excuses for not doing your chores that almost worked.
+D00953 [five_second_rule] Name 3 dishes that sound fancy but are just bread.
+D00954 [five_second_rule] Name 3 ways to tell someone secretly dislikes your dish.
+D00955 [five_second_rule] Name 3 dishes that look easy and end in disaster.
+D00956 [five_second_rule] In 5s, name 3 dead giveaways someone cleaned their entire apartment five minutes ago.
+D00957 [five_second_rule] Name 3 things you would grab to fake a clean house.
+D00958 [five_second_rule] Name 3 dishes you would fight anyone here over making best.
+D00959 [five_second_rule] Name 3 chores {target_name} mysteriously becomes too busy for.
+D00960 [five_second_rule] Name 3 chores {sibling_name} mysteriously cannot do.
+D00961 [five_second_rule] In 5s, name 3 fake reasons both of you use to leave a boring dinner early.
+D00962 [five_second_rule] In 5 seconds, name 3 phrases people say right before dodging the restaurant check.
+D00963 [five_second_rule] Name 3 couples from films who would be exhausting dinner guests.
+D00964 [five_second_rule] In 5s, name 3 instant red flags on a first dinner date.
+D00965 [five_second_rule] Name 3 things you can wear on your head at dinner.
+D00966 [five_second_rule] Name 3 people from history you'd invite to lunch.
+D00967 [five_second_rule] Name 3 ways to announce dinner like it's breaking news.
+D00968 [five_second_rule] Name 3 ways to flirt while pretending to read a menu.
+D00969 [five_second_rule] In 5s, name 3 things you never want overheard across a quiet dinner table.
+D00970 [five_second_rule] Name 3 white lies that keep family dinners peaceful.
+D00971 [five_second_rule] Name 3 bad names for a fancy restaurant.
+D00972 [five_second_rule] In 5s, name 3 phrases couples repeat when stuck picking dinner takeout.
+D00973 [five_second_rule] {player_name}, name 3 polite dinner questions that secretly trigger instant adult panic!
+D00974 [five_second_rule] Name 3 things you wish you could say at a family dinner.
+D00975 [five_second_rule] {player_name}, in 5s, name 3 subtle clues it is time for dinner guests to wrap up.
+D00976 [five_second_rule] Name 3 things a proud grandparent brags about.
+D00977 [five_second_rule] Name 3 things your mum can find that you cannot.
+D00978 [five_second_rule] Go, name 3 sentences every parent says about your career.
+D00979 [five_second_rule] Name 3 things grandparents are certain are good for you.
+D00980 [five_second_rule] Name 3 signs that a dad joke is coming.
+D00981 [five_second_rule] {player_name}, in 5s, name 3 things society uncles constantly complain about on WhatsApp.
+D00982 [five_second_rule] Name 3 things that live in a grandparent's handbag or cupboard.
+D00983 [five_second_rule] Name 3 ways a parent can embarrass you without saying a word.
+D00984 [five_second_rule] Name 3 gadgets that did not exist when your parents were small.
+D00985 [five_second_rule] Name 3 things your parents did before you existed, guessing wildly.
+D00986 [five_second_rule] Name 3 things a mum can find that nobody else can.
+D00987 [five_second_rule] Name 3 games you think you could beat your parents at.
+D00988 [five_second_rule] Name 3 questions relatives ask at every single family gathering.
+D00989 [five_second_rule] Name 3 wishes a sensible grandparent would ask a genie for.
+D00990 [five_second_rule] Name 3 things your grandparents find very surprising.
+D00991 [five_second_rule] Name 3 things you'd never want your partner's parents to hear you say.
+D00992 [five_second_rule] Name 3 inventions older than your grandparents.
+D00993 [five_second_rule] Name 3 things that mean your parent is about to say no.
+D00994 [five_second_rule] Name 3 things on your parents' list of "when you're older".
+D00995 [five_second_rule] {player_name}, in 5 seconds, name 3 things parents insist on packing when you leave home.
+D00996 [five_second_rule] Name 3 phrases that would let us guess a relative.
+D00997 [five_second_rule] Name 3 things that prove you're turning into your parent.
+D00998 [five_second_rule] {player_name}, name three sentences a parent always says right before a long family car ride.
+D00999 [five_second_rule] Name 3 things parents say that make no sense.
+D01000 [five_second_rule] Each couple, name 3 relatives on your partner's side without any help.
+D01001 [five_second_rule] Name 3 sounds a grandparent makes when sitting down.
+D01002 [five_second_rule] Name 3 powers a tired parent secretly has.
+D01003 [five_second_rule] Name 3 weaknesses a grandma superhero might have.
+D01004 [five_second_rule] Name 3 board games that cause family arguments.
+D01005 [five_second_rule] Name 3 things {player_name} always says before losing a game.
+D01006 [five_second_rule] Name 3 things {player_name} does when losing a game.
+D01007 [five_second_rule] {player_name}, in 5s name 3 dramatic reactions right after getting slapped with a +4 UNO card!
+D01008 [five_second_rule] Name 3 excuses for why your plant is looking like that.
+D01009 [five_second_rule] Name 3 things that are awkward to hear from a dentist.
+D01010 [five_second_rule] Name 3 inventions every lazy person is waiting for.
+D01011 [five_second_rule] Everyone, in 5s name 3 cartoon gadgets you still wish lived in your backpack!
+D01012 [five_second_rule] Each couple, name 3 things your bedroom chair is holding today.
+D01013 [five_second_rule] Name 3 signs that someone is a terrible lift companion.
+D01014 [five_second_rule] Name three terrible things to say to break the silence in a crowded lift.
+D01015 [five_second_rule] Name 3 things that float, in case the living room floods.
+D01016 [five_second_rule] Name 3 rules for living with a friendly giant.
+D01017 [five_second_rule] Name 3 ways to pass the time when stuck in a lift.
+D01018 [five_second_rule] Name 3 things you might find down the back of the sofa.
+D01019 [five_second_rule] Name 3 things that make a lift ride unbearably long.
+D01020 [five_second_rule] Name 3 rules of sofa ownership that nobody ever wrote down.
+D01021 [five_second_rule] {player_name}, name 3 charges the group could bring against your cooking.
+D01022 [five_second_rule] Name 3 kitchen crimes someone here has committed.
+D01023 [five_second_rule] Name 3 things a great kisser and a great cook have in common.
+D01024 [five_second_rule] Name 3 disasters that happen when everyone helps in the kitchen.
+D01025 [five_second_rule] Name 3 things you might hear just before a kitchen disaster.
+D01026 [five_second_rule] Name 3 disasters caused by a talking fridge.
+D01027 [five_second_rule] Name 3 sounds a haunted fridge might make.
+D01028 [five_second_rule] Name 3 things you secretly judge in other people's kitchens.
+D01029 [five_second_rule] Name 3 reasons your way of loading a fridge is correct.
+D01030 [five_second_rule] {player_name}, in 5s, name 3 unspoken roommate sins that spark silent kitchen wars.
+D01031 [five_second_rule] Name 3 ways {player_name} takes over when someone else is cooking.
+D01032 [five_second_rule] Name 3 ways to tell that {player_name} has been cooking.
+D01033 [five_second_rule] Name 3 animals that would cause chaos in a library.
+D01034 [five_second_rule] Stall all you like, {player_name}, but name 3 things that make you blush.
+D01035 [five_second_rule] Name 3 ways {target_name} stalls when it's time to leave.
+D01036 [five_second_rule] {player_name}, name 3 classic bargaining lines used at weekend thrift stalls for extra discounts!
+D01037 [five_second_rule] Name 3 presents you would never buy the person beside you.
+D01038 [five_second_rule] In 5 seconds, name 3 things an adult buys to feel like a brand-new person.
+D01039 [five_second_rule] Each couple, name 3 objects in your home nobody remembers buying.
+D01040 [five_second_rule] Name 3 things children say too loudly in a shop.
+D01041 [five_second_rule] {couple_2_player_1}, name 3 things {couple_2_player_2} would buy with surprise money.
+D01042 [five_second_rule] Name 3 things people say to sound like they understand money.
+D01043 [five_second_rule] Name 3 things you would do if rent disappeared for a month.
+D01044 [five_second_rule] In 5s, name 3 classic moves people pull to look busy in public.
+D01045 [five_second_rule] Name 3 old-fashioned courting moves that deserve a comeback.
+D01046 [five_second_rule] {player_name}, name 3 shockingly expensive everyday items you only discover after moving out on your own!
+D01047 [five_second_rule] {player_name}, in 5s, name 3 signs a festive sweet box was definitely regifted.
+D01048 [five_second_rule] In 5 seconds, name 3 dramatic moves people make while parallel parking.
+D01049 [five_second_rule] Name 3 promises every couple makes before moving in and never keeps.
+D01050 [five_second_rule] Name 3 moves that turn a friendly game into a rivalry.
+D01051 [five_second_rule] {player_name}, name 3 embarrassing exhibits your parents would donate.
+D01052 [five_second_rule] Name 3 things you'd put in a museum about your childhood.
+D01053 [five_second_rule] In 5 seconds, name 3 things in a museum you would most want to poke.
+D01054 [five_second_rule] Name 3 poses a statue of you might strike, and strike them.
+D01055 [five_second_rule] Name 3 songs that could be your family's anthem.
+D01056 [five_second_rule] Name 3 things your dad does that count as dancing.
+D01057 [five_second_rule] Take turns, couples: name 3 songs you could duet right now.
+D01058 [five_second_rule] Alternating partners, name 3 songs from your time together; fewest pauses wins.
+D01059 [five_second_rule] {player_name}, name 3 songs that must never play at your funeral.
+D01060 [five_second_rule] In 5 seconds, name 3 karaoke songs guaranteed to make the whole room howl along off-key.
+D01061 [five_second_rule] Name 3 dance moves, and do each one as you say it.
+D01062 [five_second_rule] Each couple gets 5 seconds to name 3 dance moves their own partner does that need names.
+D01063 [five_second_rule] Name 3 moves that would win a dance-off tonight.
+D01064 [five_second_rule] Each couple, name 3 songs that could be about your romance.
+D01065 [five_second_rule] Name 3 love songs you have ruined together.
+D01066 [five_second_rule] Name 3 songs that always get you singing.
+D01067 [five_second_rule] Name 3 songs you know every single word of.
+D01068 [five_second_rule] Each couple, name 3 songs you have sung badly together.
+D01069 [five_second_rule] Name 3 things you should never say to a sleeping bear.
+D01070 [five_second_rule] {player_name}, name 3 bizarre snacks people proudly mix into plain instant noodles at midnight!
+D01071 [five_second_rule] Name 3 ways a relaxed game night turns into a feud.
+D01072 [five_second_rule] Couples, name 3 things your partner says in their sleep or half asleep.
+D01073 [five_second_rule] In 5 seconds, name 3 terrible ideas pitched right after midnight.
+D01074 [five_second_rule] In 5 seconds, name 3 spots that feel ten times creepier at midnight.
+D01075 [five_second_rule] Name 3 words that rhyme with moon before anyone else.
+D01076 [five_second_rule] Name 3 sounds that would ruin a talent night performance.
+D01077 [five_second_rule] Name 3 uses for a pillow that have nothing to do with sleeping.
+D01078 [five_second_rule] Late-night radio wants your love advice, {player_name}: name 3 tips.
+D01079 [five_second_rule] Name 3 noises in your home that sound spooky at night.
+D01080 [five_second_rule] Name 3 ways to wake a sleeping ogre politely.
+D01081 [five_second_rule] Name 3 people, real or fictional, you would love to meet.
+D01082 [five_second_rule] {player_name}, name 3 dead giveaways someone is bluffing their way through a work meeting!
+D01083 [five_second_rule] Name 3 things you would say to your manager on your last day.
+D01084 [five_second_rule] Name 3 things never to say when meeting your partner's parents.
+D01085 [five_second_rule] Quick! Name 3 sandwich fillings that should never meet.
+D01086 [five_second_rule] Name 3 signs a meeting will never end.
+D01087 [five_second_rule] 5 seconds: name 3 signs someone accidentally left their meeting mic unmuted.
+D01088 [five_second_rule] Name 3 things {target_name} would never say.
+D01089 [five_second_rule] Each couple, name 3 hobbies you started together and quickly abandoned.
+D01090 [five_second_rule] Name 3 types of gossip your family pretends to be above.
+D01091 [five_second_rule] {player_name}, name 3 achievements nobody clapped for.
+D01092 [five_second_rule] In 5 seconds, name 3 ways you would ruin the mood as a haunted-house actor.
+D01093 [five_second_rule] Name 3 rules you would add to this house tonight.
+D01094 [five_second_rule] Name 3 things you admire about the person across from you.
+D01095 [five_second_rule] Name 3 things you have done to avoid admitting you were wrong.
+D01096 [five_second_rule] {couple_1_player_1} and {couple_1_player_2}, name 3 things you always agree on.
+D01097 [five_second_rule] {player_name} and {partner_name}, name 3 things you pretend to agree on.
+D01098 [five_second_rule] Name 3 things a ghost would miss about being alive.
+D01099 [five_second_rule] Name 3 reasons {player_name} should not be allowed to host anything.
+D01100 [five_second_rule] Alternate with your partner: name 3 wildly impractical date ideas.
+D01101 [five_second_rule] Name 3 things {player_name} always says before being wrong.
+D01102 [five_second_rule] Each couple, name 3 things one of you always says before leaving.
+D01103 [five_second_rule] Name 3 nicknames you've answered to, proudly or not.
+D01104 [five_second_rule] Name 3 things you only do when no one in the flat is home.
+D01105 [five_second_rule] Name 3 things that multiply in a shared flat.
+D01106 [five_second_rule] {player_name}, name 3 things you've apologised to by mistake.
+D01107 [five_second_rule] Name 3 things you have apologised to that are not people.
+D01108 [five_second_rule] In 5s, name 3 tiny mistakes people apologize for way too dramatically.
+D01109 [five_second_rule] Name 3 wrong moments to start applauding.
+D01110 [five_second_rule] Name 3 reasons you'd deserve a kiss right now, optional applause.
+D01111 [five_second_rule] {player_name}, name 3 excuses for a gap on your job application.
+D01112 [five_second_rule] Name 3 things with keys that aren't doors.
+D01113 [five_second_rule] {player_name}, name 3 ways {target_name} announces they've arrived.
+D01114 [five_second_rule] Name 3 things that would make assembly more exciting.
+D01115 [five_second_rule] Name 3 things people assume about you that are wrong.
+D01116 [five_second_rule] Name 3 things that feel like a personal attack before breakfast.
+D01117 [five_second_rule] {player_name} and {partner_name}, name 3 attractive things about each other.
+D01118 [five_second_rule] Name 3 foods that would make awful hats.
+D01119 [five_second_rule] Name 3 things that would be awful to keep in your pocket.
+D01120 [five_second_rule] Name 3 animals that would be awful at queuing.
+D01121 [five_second_rule] As a pair, name 3 awkward moments from your early dates.
+D01122 [five_second_rule] Name 3 ways a baby rules the whole household.
+D01123 [five_second_rule] Name 3 reasons {target_name} would be a chaotic babysitter.
+D01124 [five_second_rule] Name 3 surprises that would absolutely backfire on {player_name}.
+D01125 [five_second_rule] Name 3 bad moments to start laughing.
+D01126 [five_second_rule] {player_name}, name 3 things this group is secretly bad at.
+D01127 [five_second_rule] Name 3 ways to leave a room after telling a bad joke.
+D01128 [five_second_rule] Each couple, name 3 habits of yours that would baffle a houseguest.
+D01129 [five_second_rule] Name 3 reasons this group would fail at running a bakery.
+D01130 [five_second_rule] Name 3 round things that are not food or balls.
+D01131 [five_second_rule] {player_name}, name 3 things you would ban in your own flat.
+D01132 [five_second_rule] Name 3 of your own habits your family would vote to ban.
+D01133 [five_second_rule] Name 3 reasons your group should never start a band.
+D01134 [five_second_rule] Name 3 band names that would suit this group.
+D01135 [five_second_rule] Name 3 things that should be banned before breakfast.
+D01136 [five_second_rule] Name 3 things that would be better with tiny bells on.
+D01137 [five_second_rule] {player_name}, name 3 things {partner_name} does better than you.
+D01138 [five_second_rule] {couple_1_player_2} and {couple_2_player_2}, name 3 things your partner does better than you.
+D01139 [five_second_rule] Name 3 ways friends can tell you two have been bickering.
+D01140 [five_second_rule] Name 3 animals that look like they pay bills.
+D01141 [five_second_rule] {player_name}, name 3 bold lines you would put in a dating bio.
+D01142 [five_second_rule] {player_name}, name 3 things {sibling_name} still blames you for.
+D01143 [five_second_rule] Name 3 noises your body makes now that are new.
+D01144 [five_second_rule] {selected_subgroup}, in 5s name 3 bold escapes when a shaadi aunty says 'next is your turn'!
+D01145 [five_second_rule] {player_name} and {partner_name}, name 3 bold flirting lines you would really use.
+D01146 [five_second_rule] Name 3 things you both love that your friends find boring.
+D01147 [five_second_rule] Name 3 things that live at the bottom of a schoolbag.
+D01148 [five_second_rule] Brainstorm as partners: name 3 date ideas using one blanket.
+D01149 [five_second_rule] Quickly, couples, name 3 firsts you shared, one breath each.
+D01150 [five_second_rule] In 5s, name 3 instant peace-offering bribes that end a petty argument with your partner!
+D01151 [five_second_rule] {player_name}, name 3 hobbies you'd try if you were brilliant instantly.
+D01152 [five_second_rule] Name 3 house rules your couple invented and already broke.
+D01153 [five_second_rule] You and {sibling_name}: name 3 things you have both broken.
+D01154 [five_second_rule] Couple challenge: name 3 things you have both broken and hidden.
+D01155 [five_second_rule] Each couple, name 3 things you have broken and quietly never mentioned.
+D01156 [five_second_rule] Name 3 habits that make someone a painful travel buddy.
+D01157 [five_second_rule] Together, name 3 business ideas you two would be terrible at.
+D01158 [five_second_rule] Name 3 ways to look busy that actually work.
+D01159 [five_second_rule] {player_name}, name 3 skills you wish came as a download.
+D01160 [five_second_rule] Name 3 things your friend always says before cancelling.
+D01161 [five_second_rule] Name 3 capital cities under pressure.
+D01162 [five_second_rule] Name 3 things your date should never catch you rehearsing.
+D01163 [five_second_rule] In 5s, name 3 chaotic disasters on every adult group trip.
+D01164 [five_second_rule] {player_name}, in 5s, name 3 people found in every chaotic group project ever.
+D01165 [five_second_rule] {selected_subgroup}, name 3 fake study activities people spend two hours doing instead of reading chapter one!
+D01166 [five_second_rule] Name 3 characters who need a much better friend.
+D01167 [five_second_rule] {player_name}, name 3 things that instantly cheer you up.
+D01168 [five_second_rule] {player_name}, name 3 cheesy lines you secretly hope to hear.
+D01169 [five_second_rule] In 5s, name 3 cheesy pickup lines that somehow still make people grin.
+D01170 [five_second_rule] Name 3 noises a proud chicken might make.
+D01171 [five_second_rule] Name 3 excuses for not sharing your chips.
+D01172 [five_second_rule] Name 3 things to do when nobody claps.
+D01173 [five_second_rule] {player_name} and {sibling_name}, name 3 times you were clearly the better child.
+D01174 [five_second_rule] Beat the clock together: name 3 words your partner always says wrong.
+D01175 [five_second_rule] Name 3 excuses your partner uses to get close to you.
+D01176 [five_second_rule] One partner each, name 3 things in the other's work bag or coat.
+D01177 [five_second_rule] Name 3 things you collected for no reason as a kid.
+D01178 [five_second_rule] Name 3 collections you started and quietly abandoned.
+D01179 [five_second_rule] Name 3 things you'd hide before {sibling_name} comes into your room.
+D01180 [five_second_rule] In 5 seconds, name 3 excuses for coming home with snacks instead of the one item you needed.
+D01181 [five_second_rule] Name 3 crimes against toast that your family commits.
+D01182 [five_second_rule] Name 3 things couples say in company that mean something else at home.
+D01183 [five_second_rule] Pairs compete: name 3 ways your partner says "I love you" without words.
+D01184 [five_second_rule] {partner_name}, name 3 things {player_name} would refuse to compromise on.
+D01185 [five_second_rule] Name 3 compromises that secretly left you the winner.
+D01186 [five_second_rule] Name 3 noises {player_name} makes when concentrating.
+D01187 [five_second_rule] {player_name} and {partner_name}, name 3 silly contests you could hold at home.
+D01188 [five_second_rule] Name 3 ways to leave a conversation that already ended.
+D01189 [five_second_rule] Name 3 ways {sibling_name} tries to get the last biscuit.
+D01190 [five_second_rule] Name 3 things adults say when they are trying to be cool.
+D01191 [five_second_rule] Name 3 things you pretend to know about to seem cool.
+D01192 [five_second_rule] 5s clock: name 3 corporate phrases that secretly mean 'absolutely not happening.'
+D01193 [five_second_rule] Name 3 things you enjoy that cost nothing at all.
+D01194 [five_second_rule] Name 3 things your partner does that count as flirting.
+D01195 [five_second_rule] {player_name}, name 3 things in this room starting with S while {target_name} counts.
+D01196 [five_second_rule] Name 3 slogans for a brand of extremely average crackers.
+D01197 [five_second_rule] Name 3 creative ways to avoid a second invitation.
+D01198 [five_second_rule] Name 3 creatures you could imitate without standing up.
+D01199 [five_second_rule] Name 3 things you could use as a crown right now.
+D01200 [five_second_rule] Name 3 sentences you hear daily in this house.
+D01201 [five_second_rule] Sudden death: {couple_1_player_2} and {couple_2_player_2} name 3 things their partner says weekly.
+D01202 [five_second_rule] Name 3 opinions that would start a debate at this table.
+D01203 [five_second_rule] Name 3 things that take your family forever to decide.
+D01204 [five_second_rule] Name 3 things this group is terrible at deciding.
+D01205 [five_second_rule] Name 3 things {sibling_name} has definitely blamed on you.
+D01206 [five_second_rule] Name 3 moments when you should not laugh but definitely would.
+D01207 [five_second_rule] Name 3 skills you have that {sibling_name} definitely does not.
+D01208 [five_second_rule] Name 3 things you do to delay going to bed.
+D01209 [five_second_rule] Name 3 lines {player_name} uses to delay getting up.
+D01210 [five_second_rule] Name 3 reasons you deserve the last piece of dessert.
+D01211 [five_second_rule] Name 3 words your family uses that no dictionary knows.
+D01212 [five_second_rule] Name 3 things to talk about when the conversation dies.
+D01213 [five_second_rule] Name 3 compliments for three different people here, quickly.
+D01214 [five_second_rule] {player_name}, name 3 places that definitely do NOT count as romantic no matter how dim the lights are!
+D01215 [five_second_rule] {player_name}, name 3 of {partner_name}'s opinions you politely disagree with.
+D01216 [five_second_rule] Name 3 ways to derail a serious family discussion.
+D01217 [five_second_rule] {sibling_name}, you have five seconds to name 3 things {player_name} has borrowed forever. {player_name} may dispute exactly one.
+D01218 [five_second_rule] Name 3 titles your friends would give your relationship documentary.
+D01219 [five_second_rule] In 5s name 3 stores your partner drags you into for 'just five minutes'!
+D01220 [five_second_rule] {couple_1_player_1} and {couple_2_player_1}, name 3 things your partner dreamed of being as a child.
+D01221 [five_second_rule] Beat them: name 3 things your partner says to other drivers.
+D01222 [five_second_rule] Name 3 things to shout when the last dumpling disappears.
+D01223 [five_second_rule] Name 3 things astronauts must miss about Earth.
+D01224 [five_second_rule] Name 3 sound effects you make without noticing.
+D01225 [five_second_rule] {player_name}, name 3 classic opening lines elders say before starting a long story!
+D01226 [five_second_rule] {player_name}, name 3 emergencies you have invented to leave early.
+D01227 [five_second_rule] Name 3 hobbies you think {player_name} would secretly enjoy.
+D01228 [five_second_rule] {couple_1_player_1} and {couple_1_player_2}, name 3 things you pretended to enjoy for each other.
+D01229 [five_second_rule] Name 3 animal impressions you're confident enough to perform.
+D01230 [five_second_rule] Name 3 things you do when you forget why you entered a room.
+D01231 [five_second_rule] Name 3 ways to make an entrance, and demonstrate your favourite.
+D01232 [five_second_rule] {player_name}, name 3 ways to escape a very long hug.
+D01233 [five_second_rule] In 5s, name 3 fake jobs you could defend for a whole evening.
+D01234 [five_second_rule] Name 3 things people pretend to enjoy at work events.
+D01235 [five_second_rule] Name 3 excuses for staying up ten more minutes.
+D01236 [five_second_rule] {couple_1_player_1} and {couple_2_player_2}, name 3 things your partner is weirdly expert in.
+D01237 [five_second_rule] {couple_1_player_2}, name 3 faces {couple_1_player_1} makes when annoyed.
+D01238 [five_second_rule] Name 3 faces {player_name} pulls when losing.
+D01239 [five_second_rule] Name 3 facial expressions and make each one without laughing.
+D01240 [five_second_rule] {player_name} and {target_name}, name 3 things you'd both fail at together.
+D01241 [five_second_rule] Name 3 things you have faked interest in to keep someone close.
+D01242 [five_second_rule] One couple at a time, name 3 films you have both fallen asleep during.
+D01243 [five_second_rule] As a pair, name 3 famous couples you are nothing like.
+D01244 [five_second_rule] Name 3 things that make adults feel fancy for no reason.
+D01245 [five_second_rule] Name 3 excuses for losing that are not your fault at all.
+D01246 [five_second_rule] Name 3 planets you just made up, with feeling.
+D01247 [five_second_rule] {selected_subgroup}, name 3 things you can fiercely debate for an hour with zero actual stakes!
+D01248 [five_second_rule] Name 3 couples from films that remind you of pairs here.
+D01249 [five_second_rule] Name 3 kinds of "I'm fine" and act them out.
+D01250 [five_second_rule] Name 3 flavours of crisps that don't exist yet.
+D01251 [five_second_rule] Name 3 ridiculous rules, then make someone follow one for a turn.
+D01252 [five_second_rule] Name 3 foods your family argues about.
+D01253 [five_second_rule] Name 3 sounds you can copy well enough to fool someone.
+D01254 [five_second_rule] Name 3 hiding places that never fool anyone.
+D01255 [five_second_rule] Name 3 bizarre crimes this exact friend group could plausibly be framed for.
+D01256 [five_second_rule] Each couple names 3 things that start a friendly war at bedtime.
+D01257 [five_second_rule] Name 3 things that are funnier in slow motion.
+D01258 [five_second_rule] Name 3 words that sound funnier than they should.
+D01259 [five_second_rule] In 5 seconds, name 3 pricey gadgets people swear they will use daily.
+D01260 [five_second_rule] Each couple, name 3 gadgets that would save your relationship.
+D01261 [five_second_rule] {player_name}, name 3 messy foods nobody should ever gamble on ordering during a fancy first date!
+D01262 [five_second_rule] Name 3 things your sibling borrowed and never gave back.
+D01263 [five_second_rule] Gentle roast round: name 3 things your partner is dramatically bad at.
+D01264 [five_second_rule] Name 3 romantic gestures that would make you laugh instead.
+D01265 [five_second_rule] Name 3 things a ghost would complain about in your house.
+D01266 [five_second_rule] Name 3 things your future ghost will do to annoy the next tenants.
+D01267 [five_second_rule] Name 3 gifts that say you forgot until this morning.
+D01268 [five_second_rule] Name 3 gifts that are hard to pretend you like.
+D01269 [five_second_rule] In pairs, name 3 gifts that did not land the way you hoped.
+D01270 [five_second_rule] You have 5s: name 3 gifts that scream I remembered five minutes ago.
+D01271 [five_second_rule] Name 3 places it's hardest to stop giggling.
+D01272 [five_second_rule] Name three things a friend might announce while giving directions that would make you trust them less.
+D01273 [five_second_rule] Name 3 things {player_name} would lose even if they were glued down.
+D01274 [five_second_rule] Name 3 animals that would be brilliant goalkeepers.
+D01275 [five_second_rule] Name 3 jobs you would give a very confident goat.
+D01276 [five_second_rule] Name 3 things a goat would try to eat at this table.
+D01277 [five_second_rule] Name 3 moments when saying "you too" goes badly wrong.
+D01278 [five_second_rule] Name 3 ways to pretend you know what's going on.
+D01279 [five_second_rule] In 5s name 3 goofy phrases only you two say around the house!
+D01280 [five_second_rule] Name 3 titles for Grandpa's longest story.
+D01281 [five_second_rule] Name 3 foods that would be a nightmare without gravity.
+D01282 [five_second_rule] Name 3 ways to greet someone when both your hands are full.
+D01283 [five_second_rule] Name 3 clues that {player_name} is getting hungry and grumpy.
+D01284 [five_second_rule] Each couple, name 3 subjects guaranteed to start a tiny argument.
+D01285 [five_second_rule] Name three things a guest can do to guarantee they're never invited over again.
+D01286 [five_second_rule] Name 3 phrases that guarantee you're about to be boring.
+D01287 [five_second_rule] Guide the year 3000, {player_name}: name 3 things they will not believe we used.
+D01288 [five_second_rule] In 5 seconds, name 3 ways to avoid awkward hallway small talk.
+D01289 [five_second_rule] Name 3 talents you'd happily swap with someone here.
+D01290 [five_second_rule] Name 3 things that are hard to explain to a date about your family.
+D01291 [five_second_rule] Everyone, in 5s name 3 polite sentences you say when hating your brand-new haircut!
+D01292 [five_second_rule] {couple_1_player_2}, name 3 times {couple_1_player_1} was right and you hated it.
+D01293 [five_second_rule] Name 3 things people say when they hate a present.
+D01294 [five_second_rule] In 5s, name 3 terrible decisions characters always make inside haunted houses.
+D01295 [five_second_rule] Name 3 foods you claim to like for your health.
+D01296 [five_second_rule] Every couple, name 3 things you pretend not to hear each other say.
+D01297 [five_second_rule] Name 3 ways to say hello like a villain.
+D01298 [five_second_rule] Memory duel: {couple_1_player_1} against {couple_2_player_1}, name 3 gifts you gave your partner; hesitation loses.
+D01299 [five_second_rule] Couple by couple, name 3 sayings your partner gets hilariously wrong.
+D01300 [five_second_rule] Name 3 things people hoard "just in case".
+D01301 [five_second_rule] Name 3 habits {target_name} would list as your worst, honestly.
+D01302 [five_second_rule] Name 3 couple phrases you hope you never say.
+D01303 [five_second_rule] Each couple, name 3 events you have arrived hopelessly late to.
+D01304 [five_second_rule] Name 3 excuses {player_name} has for never hosting.
+D01305 [five_second_rule] {player_name}, name 3 things you can talk about for an hour.
+D01306 [five_second_rule] Name 3 ways {player_name} can turn five minutes into an hour.
+D01307 [five_second_rule] Name 3 names for a very dramatic houseplant.
+D01308 [five_second_rule] Couples, name 3 signs that your partner is secretly hungry.
+D01309 [five_second_rule] Name 3 things people in your family are always hunting for.
+D01310 [five_second_rule] Hurry and name 3 games played with only your hands.
+D01311 [five_second_rule] Name 3 animals and impersonate the loudest one.
+D01312 [five_second_rule] In 5 seconds, name 3 foods that are impossible to eat silently.
+D01313 [five_second_rule] Name 3 words you find impossible to spell.
+D01314 [five_second_rule] To sound impressive, {player_name}, name 3 things you would casually mention.
+D01315 [five_second_rule] Name 3 ways to look innocent, and demonstrate your favourite.
+D01316 [five_second_rule] {player_name}, name three totally innocent excuses people invent just to walk past a crush's seat.
+D01317 [five_second_rule] Name 3 superhero names inspired by someone's habit.
+D01318 [five_second_rule] Name 3 things that instantly make you like someone.
+D01319 [five_second_rule] In 5 seconds, name 3 tiny habits that annoy your partner instantly.
+D01320 [five_second_rule] Name 3 things that instantly make {target_name} laugh.
+D01321 [five_second_rule] Name 3 things that instantly make you like someone new.
+D01322 [five_second_rule] Name 3 compliments that somehow sound like insults.
+D01323 [five_second_rule] {player_name}, in 5s, name 3 trendy internet words everyone secretly hopes retire next year.
+D01324 [five_second_rule] Name 3 things that have interrupted your kisses.
+D01325 [five_second_rule] In interviews, {player_name}, name 3 things you only pretend to understand.
+D01326 [five_second_rule] Name 3 inventions that would get banned from classrooms immediately.
+D01327 [five_second_rule] Name 3 purchases you justified as an investment.
+D01328 [five_second_rule] {player_name}, name 3 things this group should know before inviting you two.
+D01329 [five_second_rule] {player_name}, name 3 things {partner_name} finds irresistible before they can object.
+D01330 [five_second_rule] Name 3 items in your home from a hobby that did not survive.
+D01331 [five_second_rule] Name 3 jobs that always start an argument at home.
+D01332 [five_second_rule] Name 3 animals that look like they are judging you.
+D01333 [five_second_rule] Name 3 mysterious objects from your family's junk drawer.
+D01334 [five_second_rule] Name 3 things that have keys but open nothing.
+D01335 [five_second_rule] Name 3 signs that someone has just started a health kick.
+D01336 [five_second_rule] Name 3 sentences that have ever killed a conversation in front of you.
+D01337 [five_second_rule] Name 3 kind things you can do in one minute.
+D01338 [five_second_rule] Name 3 kinds of laugh you can do right now.
+D01339 [five_second_rule] Name 3 things you say to your knees.
+D01340 [five_second_rule] Name 3 things {player_name} always says they will do later.
+D01341 [five_second_rule] {player_name}, name 3 laws every group holiday needs.
+D01342 [five_second_rule] Name 3 warning signs that {player_name} is about to give a lecture.
+D01343 [five_second_rule] Name 3 foods that are better as leftovers, then defend one.
+D01344 [five_second_rule] Name 3 creatures with more than four legs.
+D01345 [five_second_rule] Name 3 people in your life who make you laugh.
+D01346 [five_second_rule] In 5s, name 3 things that make you feel like you have your life together.
+D01347 [five_second_rule] Name 3 ways you make a light cold sound heroic.
+D01348 [five_second_rule] Name 3 lines {player_name} uses when losing an argument.
+D01349 [five_second_rule] Name 3 things you say when you have not been listening.
+D01350 [five_second_rule] Name 3 ways your friends can tell you are pretending to listen.
+D01351 [five_second_rule] Name 3 things that live in the back of every freezer.
+D01352 [five_second_rule] Name 3 words longer than "friendship" without stopping.
+D01353 [five_second_rule] Name 3 ways {target_name} acts when they lose.
+D01354 [five_second_rule] Name 3 sayings that older people use a lot.
+D01355 [five_second_rule] Name 3 things that are loud when you want to be quiet.
+D01356 [five_second_rule] Siblings: name 3 things the other got away with. Loudest list wins.
+D01357 [five_second_rule] Name 3 quiet animals, very loudly.
+D01358 [five_second_rule] Name 3 things somebody here always leaves lying around.
+D01359 [five_second_rule] Name 3 things a toddler would put in the washing machine.
+D01360 [five_second_rule] Name 3 ways your partner is secretly high maintenance, said with love.
+D01361 [five_second_rule] Name 3 signs that someone is making their story up.
+D01362 [five_second_rule] Name 3 rules a hamster would pass as mayor.
+D01363 [five_second_rule] Name 3 sounds that mean your family is about to argue.
+D01364 [five_second_rule] Name 3 words that sound like what they mean.
+D01365 [five_second_rule] Name 3 ways to pretend you meant to trip over a chair.
+D01366 [five_second_rule] {player_name}, name three things {partner_name} demands the moment they have a mild cold.
+D01367 [five_second_rule] In 5 seconds, name 3 phrases partners say meaning 'I am mildly grumpy.'
+D01368 [five_second_rule] For a million, {player_name}, name 3 people in history you would date.
+D01369 [five_second_rule] Name 3 words you mispronounced as a child or still do.
+D01370 [five_second_rule] Each couple, name 3 presents between you that completely missed.
+D01371 [five_second_rule] Name 3 mistakes that everyone needs to make once.
+D01372 [five_second_rule] {couple_2_player_1}, name 3 words {couple_2_player_2} always mixes up.
+D01373 [five_second_rule] {player_name}, name 3 couple things you once mocked and now do.
+D01374 [five_second_rule] {player_name}, name 3 things your younger self would mock about you now.
+D01375 [five_second_rule] Name 3 things a modern witch keeps in her bag.
+D01376 [five_second_rule] Name 3 things people claim they will start on Monday.
+D01377 [five_second_rule] {couple_2_player_1}, name 3 things {couple_2_player_2} has lost this month.
+D01378 [five_second_rule] Couples in turn, name 3 foods that fix your partner's bad mood.
+D01379 [five_second_rule] Name 3 ways to win over a partner's mother.
+D01380 [five_second_rule] Name 3 things to mumble when everyone turns to look at you.
+D01381 [five_second_rule] Name 3 reasons you deserve a nap right now.
+D01382 [five_second_rule] Name 3 things that can ruin a good nap.
+D01383 [five_second_rule] {player_name}, name 3 nice things about yourself without laughing.
+D01384 [five_second_rule] Name 3 things people get wrong about your name or nickname.
+D01385 [five_second_rule] Name 3 habits that would make someone a nightmare to sit beside.
+D01386 [five_second_rule] Fast, as a couple: name 3 noises one of you makes while asleep.
+D01387 [five_second_rule] Couples, name 3 noises your partner makes that nobody warned you about.
+D01388 [five_second_rule] Couples: name 3 things your partner does that nobody else notices.
+D01389 [five_second_rule] Name 3 new uses for an odd sock.
+D01390 [five_second_rule] Name 3 phrases that prove you are officially getting older.
+D01391 [five_second_rule] Name 3 things every couple at this table says too often.
+D01392 [five_second_rule] Name 3 things you only do when you think you're alone, harmless ones.
+D01393 [five_second_rule] Name 3 questions you are dying to ask the person opposite.
+D01394 [five_second_rule] {partner_name}, name 3 ways {player_name} is your total opposite.
+D01395 [five_second_rule] Name 3 things a royal family would find odd about ours.
+D01396 [five_second_rule] Name 3 outrageous demands for your celebrity dressing room.
+D01397 [five_second_rule] Name 3 things a parrot should never overhear at home.
+D01398 [five_second_rule] Couples in turn: name 3 things one of you overpacks for any journey.
+D01399 [five_second_rule] Beat the rivals: name 3 words your partner overuses.
+D01400 [five_second_rule] {player_name}, name 3 painfully boring household purchases that still make grown adults weirdly excited!
+D01401 [five_second_rule] Name 3 laws your friendship group would pass tomorrow.
+D01402 [five_second_rule] Name 3 ways this group could annoy a very patient adult.
+D01403 [five_second_rule] {player_name}, name 3 ways {target_name} avoids paying first.
+D01404 [five_second_rule] Name 3 sponsors who would pay for your dating life.
+D01405 [five_second_rule] Name 3 jobs a penguin would be surprisingly good at.
+D01406 [five_second_rule] {player_name} vs {target_name}: in 5 seconds name 3 crimes that lose you permanent aux-cable rights!
+D01407 [five_second_rule] Name 3 things you are the go-to person for.
+D01408 [five_second_rule] Each pair must name 3 phrases your partner says before a bad idea.
+D01409 [five_second_rule] In 5s, name 3 phrases {partner_name} repeats every single week.
+D01410 [five_second_rule] Name 3 places you'd love to see one day.
+D01411 [five_second_rule] Name 3 things that get better when eaten straight from the pot.
+D01412 [five_second_rule] Name 3 things {player_name} would do with a tiny bit of power.
+D01413 [five_second_rule] Name 3 things to shout when the pressure cooker hisses.
+D01414 [five_second_rule] Name 3 reasons a frog might refuse to become a prince.
+D01415 [five_second_rule] Name 3 things you'd shout if you won a prize, then shout one.
+D01416 [five_second_rule] Name 3 prizes that would be worse than losing.
+D01417 [five_second_rule] Name 3 things found under your bed right now, probably.
+D01418 [five_second_rule] Each couple, name 3 tiny problems one of you treats as emergencies.
+D01419 [five_second_rule] Name 3 reasons this group would never finish a project on time.
+D01420 [five_second_rule] Name 3 reasons to give the youngest here a promotion.
+D01421 [five_second_rule] Each couple, name 3 jobs one of you insists on doing "properly".
+D01422 [five_second_rule] Name 3 things to avoid saying during a friend's proposal.
+D01423 [five_second_rule] Judge {player_name}, name 3 subjects you are weirdly qualified to rule on.
+D01424 [five_second_rule] Name 3 questions {player_name} asks right after you explained it.
+D01425 [five_second_rule] {player_name}, name 3 quirky little things {partner_name} did early in your relationship that weirdly ended up becoming adorable!
+D01426 [five_second_rule] Name 3 hobbies {player_name} will probably quit by next month.
+D01427 [five_second_rule] In 5s, name 3 movies you can quote without thinking.
+D01428 [five_second_rule] Name 3 ways to tell a gaming friend is about to rage.
+D01429 [five_second_rule] Name 3 ways to win an argument without raising your voice.
+D01430 [five_second_rule] In 5 seconds, name 3 phrases {target_name} uses when they say they are almost ready to leave the house.
+D01431 [five_second_rule] Name 3 reasons to leave a room that sound completely invented.
+D01432 [five_second_rule] In 5s, name 3 phrases that always precede a hilariously reckless decision.
+D01433 [five_second_rule] In 5 seconds, name 3 signs your partner is about to do something reckless.
+D01434 [five_second_rule] {player_name}, name 3 world records you might break by accident.
+D01435 [five_second_rule] Name 3 ways to recover from a failed high five.
+D01436 [five_second_rule] Name 3 ways to recover from waving back at nobody.
+D01437 [five_second_rule] In 5s, name 3 smooth recoveries after forgetting a new date's name mid-conversation.
+D01438 [five_second_rule] Each couple has five seconds to name 3 things you both refuse to share.
+D01439 [five_second_rule] Each couple, name 3 foods one of you refuses to share.
+D01440 [five_second_rule] Name 3 polite ways to refuse a second helping.
+D01441 [five_second_rule] Name 3 fashion choices {player_name} will one day regret.
+D01442 [five_second_rule] Name three places where you'd regret being the first person to start clapping.
+D01443 [five_second_rule] Quick: name 3 things your partner cannot relax without.
+D01444 [five_second_rule] Roast relay: {couple_1_player_1} and {couple_2_player_1}, name 3 reasons your partner needs supervision.
+D01445 [five_second_rule] Name 3 smells that remind you of home.
+D01446 [five_second_rule] Each pair, name 3 places your remote control has turned up.
+D01447 [five_second_rule] Name 3 bad replies to "what did I just say?"
+D01448 [five_second_rule] Name 3 replies to a compliment that make it worse.
+D01449 [five_second_rule] Each couple, name 3 animals your partner resembles during a single day.
+D01450 [five_second_rule] {player_name}, name 3 things that prove you are the responsible one.

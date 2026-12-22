@@ -1,0 +1,1450 @@
+D00001 [five_second_rule] {player_name}, name 3 things {sibling_name} "borrowed" and never returned.
+D00002 [five_second_rule] {player_name}, name 3 strange things Indian households store inside reused empty biscuit tins!
+D00003 [five_second_rule] {couple_1_player_1}, name 3 things {couple_1_player_2} always forgets; then rivals go.
+D00004 [five_second_rule] Couple versus couple: name 3 rooms where you have argued. {couple_1_player_1} against {couple_2_player_1}.
+D00005 [five_second_rule] {player_name}, name 3 habits of {target_name} that would annoy a roommate.
+D00006 [five_second_rule] Name 3 ways to greet royalty, performing each one.
+D00007 [five_second_rule] Name 3 things that ruin a first date in the opening minute.
+D00008 [five_second_rule] Name 3 questions that always ruin a first date.
+D00009 [five_second_rule] {player_name}, name 3 rules this group would make only for you.
+D00010 [five_second_rule] Each couple, name 3 excuses one of you gives for running late.
+D00011 [five_second_rule] Name 3 smells that could bring the whole family running.
+D00012 [five_second_rule] Name 3 jobs you would be sacked from by lunchtime.
+D00013 [five_second_rule] {player_name}, name 3 things you've pretended to enjoy for someone's sake.
+D00014 [five_second_rule] Name 3 things that should never go in a sandwich.
+D00015 [five_second_rule] Name 3 weekend plans that sound great until Saturday arrives.
+D00016 [five_second_rule] Name 3 words you've only read and are scared to say aloud.
+D00017 [five_second_rule] Name 3 polite ways to say "you are in my seat".
+D00018 [five_second_rule] Name 3 moments you pretend not to see someone you know.
+D00019 [five_second_rule] Name 3 questions you'd love to ask your future self.
+D00020 [five_second_rule] Name 3 jobs you imagined doing before life got sensible.
+D00021 [five_second_rule] Name 3 outfits that would get you sent back upstairs.
+D00022 [five_second_rule] Name 3 sentences the family know-all always starts with.
+D00023 [five_second_rule] Name 3 sentences that start every argument at your house.
+D00024 [five_second_rule] Name 3 sentences your best friend says before doing something silly.
+D00025 [five_second_rule] Name 3 things you wish you had not said at a serious moment.
+D00026 [five_second_rule] {player_name}, in 5s name 3 shady gully-cricket rules captains invent when losing!
+D00027 [five_second_rule] {player_name}, in 5s name 3 shady clues someone posted a story for one specific person!
+D00028 [five_second_rule] {player_name}, in 5s name 3 shameless comeback lines people use after ghosting for three weeks!
+D00029 [five_second_rule] Name 3 harmless revenges for someone leaving one sheet on the roll.
+D00030 [five_second_rule] Name 3 things that get shorter the more you use them.
+D00031 [five_second_rule] Couple showdown, name 3 reasons you have been late together.
+D00032 [five_second_rule] {player_name}, name 3 things on {partner_name}'s side of the bed.
+D00033 [five_second_rule] Name 3 things the worst sidekick would do.
+D00034 [five_second_rule] {player_name}, name 3 reasons {partner_name} sighs at you.
+D00035 [five_second_rule] Name 3 signs a sibling has been in your room.
+D00036 [five_second_rule] Name 3 signs your sibling has been in your room.
+D00037 [five_second_rule] Name 3 signs someone at the table is about to give unwanted advice.
+D00038 [five_second_rule] Name 3 signs a pair has had an argument just before arriving.
+D00039 [five_second_rule] Name 3 signs that two friends are about to become a couple.
+D00040 [five_second_rule] {player_name}, name 3 signs you have a crush on someone.
+D00041 [five_second_rule] Name 3 signs a friend has a new favourite friend.
+D00042 [five_second_rule] Name 3 signs a grown-up is about to tell that story again.
+D00043 [five_second_rule] Name 3 signs that {player_name} hasn't been listening.
+D00044 [five_second_rule] {player_name}, name 3 secret signals siblings use across the dining table without saying a single word!
+D00045 [five_second_rule] Name 3 things {target_name} says in every single story.
+D00046 [five_second_rule] Name 3 noises your brother or sister makes to annoy you.
+D00047 [five_second_rule] Name 3 reasons someone should sit next to you.
+D00048 [five_second_rule] Name 3 situations where you become suddenly very polite.
+D00049 [five_second_rule] In 5s, name 3 reasons people send six-minute voice memos.
+D00050 [five_second_rule] Name 3 reasons {sibling_name} would give to get the bigger slice.
+D00051 [five_second_rule] Name 3 animals in order from smallest to biggest.
+D00052 [five_second_rule] Name 3 things that happen when the calm friend finally snaps.
+D00053 [five_second_rule] Name 3 emergencies only {player_name} could solve.
+D00054 [five_second_rule] {player_name}, name three magnetic compliments that have nothing to do with someone's appearance.
+D00055 [five_second_rule] Pair by pair, name 3 sounds only your partner makes.
+D00056 [five_second_rule] Name 3 lines that would end a speed date instantly.
+D00057 [five_second_rule] Versus round: name 3 places you have kissed on holiday, most specific wins.
+D00058 [five_second_rule] {couple_1_player_1} and {couple_1_player_2}, name 3 household items you squabble over.
+D00059 [five_second_rule] Lightning contest: {couple_1_player_2} and {couple_2_player_1} name 3 foods their partner secretly steals; first wins.
+D00060 [five_second_rule] In 5 seconds, name 3 foods {partner_name} steals off your plate.
+D00061 [five_second_rule] Name 3 things that live in the sea and sting or pinch.
+D00062 [five_second_rule] Name 3 things people say when they have stopped listening.
+D00063 [five_second_rule] Name 3 storybook villains who just needed a nap.
+D00064 [five_second_rule] {player_name}, name 3 things that are hard to say with a straight face.
+D00065 [five_second_rule] Name 3 things your family does that guests find strange.
+D00066 [five_second_rule] Name 3 things you say when a present is rather strange.
+D00067 [five_second_rule] Name 3 ways to subtly tell a guest it's bedtime.
+D00068 [five_second_rule] {player_name}, name three things you suddenly notice in your own home right after saying 'Come on in!'
+D00069 [five_second_rule] Name 3 items in a suitcase packed in complete panic.
+D00070 [five_second_rule] Versus round: name 3 things your partner beats you at, without sulking.
+D00071 [five_second_rule] Name 3 ways this family can tell you are sulking.
+D00072 [five_second_rule] Name 3 compliments for this table, one per person, super fast.
+D00073 [five_second_rule] Name 3 jobs a retired superhero might try.
+D00074 [five_second_rule] In 5s, name 3 completely useless superpowers nobody would ever brag about.
+D00075 [five_second_rule] In 5 seconds, name 3 suspicious phrases in apartment rental listings.
+D00076 [five_second_rule] Name 3 things your best friend swears they'll do but never does.
+D00077 [five_second_rule] In 5 seconds, name 3 habits partners swear they do not have.
+D00078 [five_second_rule] Name 3 sweet things to whisper that would sound ridiculous shouted.
+D00079 [five_second_rule] Name 3 household systems only one of you actually understands.
+D00080 [five_second_rule] Name 3 tales your family tells again and again.
+D00081 [five_second_rule] Talent judge {player_name}, name 3 things judges always say.
+D00082 [five_second_rule] Name 3 things you talk to that can't answer.
+D00083 [five_second_rule] Name 3 things you could teach everyone here.
+D00084 [five_second_rule] Name 3 things you could teach everyone here right now.
+D00085 [five_second_rule] Name 3 things friends always tease your couple about.
+D00086 [five_second_rule] {player_name}, name 3 things your friends tease you about.
+D00087 [five_second_rule] Name 3 secrets a teddy bear is probably keeping.
+D00088 [five_second_rule] Name 3 topics to avoid on a televised blind date.
+D00089 [five_second_rule] {player_name}, name 3 terrible answers to "why should we date you?"
+D00090 [five_second_rule] Name 3 reasons your family argues about the thermostat or the fan.
+D00091 [five_second_rule] Name 3 things you'd announce through a megaphone to this room.
+D00092 [five_second_rule] {couple_1_player_1} and {couple_2_player_2}, name 3 things your partner refuses to throw away.
+D00093 [five_second_rule] Name 3 reasons you deserve the front seat today.
+D00094 [five_second_rule] Each couple, name 3 habits you tolerated in week one and now mock.
+D00095 [five_second_rule] Each couple, name 3 topics that always become a debate at home.
+D00096 [five_second_rule] {player_name}, name 3 quiz topics where you would beat everyone here.
+D00097 [five_second_rule] Name 3 topics that make your family suddenly go quiet.
+D00098 [five_second_rule] Name 3 ways to flirt using only a tea towel.
+D00099 [five_second_rule] Name 3 traditions you would invent for next year.
+D00100 [five_second_rule] Each couple, name 3 words only you two use and translate one.
+D00101 [five_second_rule] {couple_2_player_2}, name 3 snacks {couple_2_player_1} guards like treasure.
+D00102 [five_second_rule] Name 3 tricks you use to win games you are losing.
+D00103 [five_second_rule] Pairs alternate answers to name 3 trips you two keep promising.
+D00104 [five_second_rule] Name 3 dreadful things to say while accepting a trophy.
+D00105 [five_second_rule] In 5s, name 3 kinds of trouble your partner could talk you into.
+D00106 [five_second_rule] Name 3 things that make a goodbye last twenty minutes.
+D00107 [five_second_rule] Name 3 things to say after you've already said goodbye twice.
+D00108 [five_second_rule] Name 3 types of friend every group has, pointing at them.
+D00109 [five_second_rule] Name 3 hobbies that make people unbearable to hear about.
+D00110 [five_second_rule] Name 3 things couples do that their single friends find unbearable.
+D00111 [five_second_rule] Name 3 ways to make washing up look unbearably attractive.
+D00112 [five_second_rule] Name 3 things adults pretend to understand completely!
+D00113 [five_second_rule] Name 3 things people pretend to understand.
+D00114 [five_second_rule] {player_name}, name 3 polite noises people make when they pretend they understood a really confusing story!
+D00115 [five_second_rule] {player_name}, name 3 unmistakable clues that {partner_name} is definitely hungry even before they admit it out loud.
+D00116 [five_second_rule] In 5 seconds, name 3 unnecessary items people always stuff into a holiday suitcase just in case.
+D00117 [five_second_rule] Name 3 small wins that make you feel unstoppable.
+D00118 [five_second_rule] {couple_2_player_1} and {couple_2_player_2}, name 3 unwritten rules your home runs on.
+D00119 [five_second_rule] {player_name}, in 5s, name 3 tiny upgrades that feel like instant luxury as an adult.
+D00120 [five_second_rule] Name 3 words your friends would use for you.
+D00121 [five_second_rule] Name 3 vain things you do before anyone visits.
+D00122 [five_second_rule] In 5 seconds, name 3 things shouted during competitive video games.
+D00123 [five_second_rule] Name 3 voices you could try right now, then do one.
+D00124 [five_second_rule] Name 3 things that should never be decided by group vote.
+D00125 [five_second_rule] Name 3 ways to wake someone that they would not thank you for.
+D00126 [five_second_rule] Name 3 things that mean war when someone eats them without asking.
+D00127 [five_second_rule] Warm-up for couples: name 3 first impressions you had of each other.
+D00128 [five_second_rule] Name 3 ways {player_name} tries to avoid doing the washing up.
+D00129 [five_second_rule] Name 3 excuses {player_name} has used to skip washing up.
+D00130 [five_second_rule] {player_name}, name three things you could be doing with your hand if you accidentally wave to the wrong person.
+D00131 [five_second_rule] Name 3 things you do when you wave at the wrong person.
+D00132 [five_second_rule] Name 3 ways you can tell a couple in this room just argued.
+D00133 [five_second_rule] {player_name}, name 3 ways {sibling_name} acts like the favourite.
+D00134 [five_second_rule] Name 3 ways your family says no without saying it.
+D00135 [five_second_rule] Name 3 ways someone says "I told you so" without saying it.
+D00136 [five_second_rule] Name 3 ways you can tell a couple here wants to go home.
+D00137 [five_second_rule] Name 3 small wins that made your week better.
+D00138 [five_second_rule] Name 3 things your couple argues about weekly. Fastest pair wins.
+D00139 [five_second_rule] Name 3 things that get weird when a friend starts dating your flatmate.
+D00140 [five_second_rule] Name 3 things you are weirdly picky about.
+D00141 [five_second_rule] Name 3 things {target_name} is weirdly serious about.
+D00142 [five_second_rule] Name 3 ways to say good morning that nobody would welcome.
+D00143 [five_second_rule] Each couple, name 3 compliments between you that went badly wrong.
+D00144 [five_second_rule] Tiebreaker: {couple_1_player_1} versus {couple_2_player_1}, name 3 places you first went together.
+D00145 [five_second_rule] {player_name}, name 3 white lies almost every adult repeats with a straight face!
+D00146 [five_second_rule] Quick, name 3 things that make you like someone within a minute.
+D00147 [five_second_rule] Name 3 magical uses for a wooden spoon.
+D00148 [five_second_rule] Name 3 things that would be worse if they could talk.
+D00149 [five_second_rule] {player_name}, name three instant green flags that make someone seem worth getting to know better.
+D00150 [five_second_rule] In 5s, name 3 things people yell right before a rollercoaster drops.
+D00151 [five_second_rule] Name 3 ways a simple birthday plan becomes a family crisis.
+D00152 [five_second_rule] {player_name}, name 3 things {partner_name} does at parties that you pretend not to see.
+D00153 [five_second_rule] {player_name}, name 3 phrases adults say when leaving a house party twenty minutes before actually reaching the front door.
+D00154 [five_second_rule] Name 3 ways a birthday surprise gets ruined.
+D00155 [five_second_rule] Name 3 terrible themes for a birthday party.
+D00156 [five_second_rule] {player_name}, name 3 unmistakable signs that {partner_name} is silently tired at a party and ready to head home.
+D00157 [five_second_rule] Name 3 names for a band made entirely of house pets.
+D00158 [five_second_rule] Name 3 things that could reasonably be blamed on the cat.
+D00159 [five_second_rule] In 5s, name 3 things a house cat would loudly complain about to management.
+D00160 [five_second_rule] Name 3 things a cat thinks while staring at you.
+D00161 [five_second_rule] Name 3 side effects of a pill that makes dogs talk.
+D00162 [five_second_rule] Name 3 terrible names for a very elegant cat.
+D00163 [five_second_rule] Name 3 pet names you would secretly enjoy.
+D00164 [five_second_rule] Name 3 traditions your pet has forced on the family.
+D00165 [five_second_rule] Name 3 things a dog would gossip about after living with you.
+D00166 [five_second_rule] Each couple, name 3 pet names you have used, however silly.
+D00167 [five_second_rule] Name 3 table manners dogs would add.
+D00168 [five_second_rule] Name 3 pet names that would start a real argument.
+D00169 [five_second_rule] Name 3 jobs you'd give your pet if it had to earn pocket money.
+D00170 [five_second_rule] Name 3 things your pet would buy with your savings.
+D00171 [five_second_rule] Each couple, name 3 pet names you have actually used.
+D00172 [five_second_rule] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 5s each, name 3 tiny texting annoyances. Trio=1pt; tie: coin toss!
+D00173 [five_second_rule] In 5s, name 3 messages that instantly blow up a quiet group chat.
+D00174 [five_second_rule] Name 3 things your sibling calls "borrowing".
+D00175 [five_second_rule] {player_name}, name 3 texts nobody ever feels emotionally ready to see pop up at 11:55 PM!
+D00176 [five_second_rule] Five seconds: name 3 things you never want to hear your other half call from the next room.
+D00177 [five_second_rule] {couple_2_player_1}, name 3 household items {couple_2_player_2} calls by the wrong name.
+D00178 [five_second_rule] {player_name}, name three messages that appear in almost every family group chat every single week.
+D00179 [five_second_rule] In 5s, name 3 phrases adults overuse on pointless video calls.
+D00180 [five_second_rule] {player_name}, in 5s name 3 shameless lies people text when they are still in the shower!
+D00181 [five_second_rule] {player_name}, in 5s, name 3 embarrassing items spotted in video-call backgrounds.
+D00182 [five_second_rule] In 5s, name 3 types of people who ruin a group-chat dinner plan.
+D00183 [five_second_rule] Name 3 things your boss calls urgent that are not.
+D00184 [five_second_rule] In 5 seconds, name 3 reasons a friend demands twenty retakes of one mirror photo.
+D00185 [five_second_rule] {player_name}, name 3 panic moves people try right after accidentally liking a crush's photo from 2019!
+D00186 [five_second_rule] {player_name}, in 5s, name 3 awkward places to spot your school principal.
+D00187 [five_second_rule] {player_name}, name 3 pep-talk phrases parents always repeat on big exam mornings!
+D00188 [five_second_rule] Name 3 fictional schools you'd choose over yours.
+D00189 [five_second_rule] Name 3 awards your school should have given you.
+D00190 [five_second_rule] Name 3 excuses a dog would give for eating homework.
+D00191 [five_second_rule] Name 3 phrases that mean someone has not done the homework.
+D00192 [five_second_rule] Name 3 ways to act natural after calling a teacher "mum".
+D00193 [five_second_rule] Name 3 ways you have changed since primary school.
+D00194 [five_second_rule] Name 3 new school subjects invented by bored pupils.
+D00195 [five_second_rule] Name 3 roles nobody wants in a school play.
+D00196 [five_second_rule] {player_name}, name three things teachers always say, in their voices, before five seconds run out.
+D00197 [five_second_rule] {player_name}, in 5s, name 3 classic ways students stall during a shaky class presentation.
+D00198 [five_second_rule] Name 3 subjects you wish school actually taught.
+D00199 [five_second_rule] In 5s, name 3 unbelievable excuses for turning in homework late.
+D00200 [five_second_rule] Name 3 things that happen when friends try to agree on a film.
+D00201 [five_second_rule] Couples alternate: name 3 shows you binged together, no hesitating.
+D00202 [five_second_rule] Name 3 game show catchphrases and deliver one dramatically.
+D00203 [five_second_rule] Name 3 things to say in a deep, dramatic movie voice.
+D00204 [five_second_rule] {player_name}, name 3 dramatic lines for a disaster film.
+D00205 [five_second_rule] {player_name}, in 5s, name 3 annoying sounds people make during the quietest scene of a movie.
+D00206 [five_second_rule] Name 3 lines from a film you quote far too often.
+D00207 [five_second_rule] Name 3 titles for a television show about your love life.
+D00208 [five_second_rule] Name 3 signs that a zombie movie has started in this room.
+D00209 [five_second_rule] Alternate answers as a team: name 3 places you have laughed too loudly.
+D00210 [five_second_rule] Name 3 things a good survival team captain must never say.
+D00211 [five_second_rule] Name 3 sports celebrations and perform your favourite.
+D00212 [five_second_rule] Name 3 ways to celebrate a goal that would annoy the other team.
+D00213 [five_second_rule] Name 3 sports that could be played entirely while lying down.
+D00214 [five_second_rule] In 5 seconds, name 3 terrible animals to pick as a sports team mascot.
+D00215 [five_second_rule] Name 3 chores that could become Olympic sports.
+D00216 [five_second_rule] Couple race: each pair gets 5 seconds to name 3 foods that count as an apology at home. Most answers wins; a tie means one more food each.
+D00217 [five_second_rule] Name 3 ways to lose a race and still look heroic.
+D00218 [five_second_rule] Race the other pair: name 3 meals your partner cooks without looking it up.
+D00219 [five_second_rule] Couple race: 5 seconds to name 3 projects at home that are "nearly done." Most answers wins; a tie goes again.
+D00220 [five_second_rule] In five seconds, name 3 lies people tell about their gym routine.
+D00221 [five_second_rule] Teams must name 3 things one partner always says in the car; speed wins.
+D00222 [five_second_rule] Tag team it: name 3 terrible first-date venues.
+D00223 [five_second_rule] {couple_1_player_2}, name 3 shop aisles {couple_1_player_1} cannot walk past.
+D00224 [five_second_rule] In 5s, name 3 things you mysteriously add to the grocery cart when your partner looks away.
+D00225 [five_second_rule] Name 3 ways a shopping trolley can betray you.
+D00226 [five_second_rule] Name 3 things that end up in the trolley but not on the list.
+D00227 [five_second_rule] Your suitcase bursts open at the station. Name three items that would take the longest to explain.
+D00228 [five_second_rule] Name 3 signs your pet has trained you completely.
+D00229 [five_second_rule] Wedding law is yours, {player_name}: name 3 things to ban.
+D00230 [five_second_rule] In 5 seconds, name 3 things guests always complain about at a wedding.
+D00231 [five_second_rule] Name 3 wedding disasters that would make a great story later.
+D00232 [five_second_rule] You have 5 seconds: name 3 overused lines in every wedding speech.
+D00233 [five_second_rule] In 5s, name 3 classic guests spotted at every wedding reception.
+D00234 [five_second_rule] Name 3 reasons {player_name} would be removed from a wedding committee.
+D00235 [five_second_rule] In 5s name 3 Bollywood dance hooksteps every wedding guest attempts with zero rhythm!
+D00236 [five_second_rule] Name 3 unhinged things you'd announce on a wedding mic if all shame disappeared for ten seconds.
+D00237 [friendship_test] {player_name}, at the airport boarding gate, where will you definitely spot {target_name}? (First in gate queue; Buying overpriced chai; Hunting charging plug; Asleep on neck pillow)
+D00238 [friendship_test] If {player_name} watches someone struggle to parallel park, what is their exact sidewalk reaction? (Polite helpful waving; Silent cringe squinting; Mutters wheel-angle math; Walks faster out of empathy)
+D00239 [friendship_test] On a long family or friend car ride, which role does {player_name} quietly claim within the first ten minutes? (DJ and mood curator; Snack distributor; Map checker; Window-seat philosopher)
+D00240 [friendship_test] Which job would {player_name} secretly enjoy most? (Panda cuddler; Ice cream taster; Theme park tester)
+D00241 [friendship_test] Which childhood food would {player_name} still happily defend? (Plain noodles; Jam sandwiches; Fish fingers; Sugary cereal)
+D00242 [friendship_test] Which would {player_name} keep from childhood forever? (A soft toy; A drawing; A silly video game; A story book)
+D00243 [friendship_test] Which chore would {player_name} invent an illness to avoid? (Dishes; Laundry; Vacuuming; Tidying their room)
+D00244 [friendship_test] On a lazy Sunday with zero errands on the clock, which version of {target_name} appears? (Full blanket-cocoon champion; Sudden deep-clean tornado; Spontaneous mini-trip planner; Corner-cafe people watcher)
+D00245 [friendship_test] Which chore would {player_name} invent a machine to escape? (Washing up; Tidying; Folding; Waking up)
+D00246 [friendship_test] When the group tries to pick one simple dinner spot, what is {target_name}'s notorious move? ('Anything works' then vetoes all; Suggests a spot 40 minutes away; Silently locks their own solo order; Takes over as dramatic tie-breaker)
+D00247 [friendship_test] If {player_name} ran the family for a day, what breaks first? (The budget; Bedtime; Dinner; Everyone's patience)
+D00248 [friendship_test] When {target_name} offers to 'whip something up quickly,' what are you actually eating? (Grilled cheese; Instant noodles; Mystery soup; Takeout menu)
+D00249 [friendship_test] How does {player_name} order from a menu? (Instantly; Changes twice; Copies a friend; Asks everyone)
+D00250 [friendship_test] When a waiter brings the wrong dish to {target_name}'s table, what happens next? (Eats it silently out of shyness; Politely swaps it right away; Pretends it looks even better; Asks the group what to do)
+D00251 [friendship_test] When a grandparent begins their famous old-times story for the fifth time, how does {target_name} listen? (Nods eagerly like it is brand new; Asks one bonus follow-up question; Mouths the punchline with a grin; Pulls up a cushion for round two)
+D00252 [friendship_test] {player_name}, when an uncle hands over a wedding envelope, how does {target_name} respond? (Fake refusal three times; Eyes peek at thickness; Instant foot-touch sprint; Hands it straight to mom)
+D00253 [friendship_test] Who would {player_name} say is the funniest person here? (Themselves; A friend; A relative; They refuse to choose)
+D00254 [friendship_test] Who would {player_name} go to first with good news? (A parent; A sibling; A grandparent; A friend)
+D00255 [friendship_test] When two cousins reach for the exact last samosa on the plate, how does {target_name} win it? (Splits it politely into halves; Distracts everyone with a question; Snags it first with zero hesitation; Offers it hoping for good karma)
+D00256 [friendship_test] What does {player_name} do with advice from parents? (Takes it; Argues; Nods and ignores; Uses it later)
+D00257 [friendship_test] {player_name} arrives overdressed. What do they do? (Own it; Go home to change; Hide in a corner; Blame a parent)
+D00258 [friendship_test] A relative pinches {player_name}'s cheeks. What is the reaction? (Polite smile; Quick escape; Loud protest; Secretly enjoys it)
+D00259 [friendship_test] A relative tells {player_name} the same story again. Reaction? (Act surprised; Finish it for them; Ask a new question; Quietly escape)
+D00260 [friendship_test] A friend's parent asks {player_name} about their future. What's the answer? (A real plan; A vague smile; "Astronaut")
+D00261 [friendship_test] What happens the instant someone beats {player_name} in a friendly game of Uno or Monopoly? (Demands instant rematch; Audits the card shuffle; Declares the game broken; Smiles suspiciously calm)
+D00262 [friendship_test] What would make {player_name} feel most celebrated? (A surprise; A handmade card; A day together; Favourite food)
+D00263 [friendship_test] As a child, which role did {target_name} want in every game? (The leader; The baby; The baddie; The helper)
+D00264 [friendship_test] How does {player_name} join a game already started? (Jumps right in; Watches first; Asks the rules; Takes the snacks)
+D00265 [friendship_test] A large spider appears. Which job does {player_name} give themselves? (Glass-and-card rescuer; Shouting coordinator; Already in another room; Gives it a name)
+D00266 [friendship_test] Which childhood game would {player_name} still play tonight? (Hide and seek; Tag; A board game; Make-believe)
+D00267 [friendship_test] What does {player_name} do when a game gets tense? (Argue the rules; Go quiet; Crack jokes)
+D00268 [friendship_test] What gets {player_name} talking for an hour? (A theory; Animals; A game; Something from childhood)
+D00269 [friendship_test] {player_name} forgets your name for a second. How do they cover it? (Say "mate"; Fake a cough; Just admit it; Wait for a clue)
+D00270 [friendship_test] What does {player_name} do when a friend is left out? (Invites them in; Sits with them; Cracks a joke; Waits and checks later)
+D00271 [friendship_test] What does {player_name} do when someone else is telling their story? (Waits politely; Fixes details; Takes over; Laughs before the end)
+D00272 [friendship_test] Three seconds after forgetting someone's name at a hangout, what is {target_name}'s bold plan? ('Hey buddy!' for the next decade; Hover near others waiting for a clue; Ask casually how they spell it; Confess immediately with a laugh)
+D00273 [friendship_test] When {target_name} walks confidently into the completely wrong room, how do they sell the exit? (Serious nod like an undercover spy; Inspect the ceiling thoughtfully; Say 'oops!' and crisp U-turn; Wait 5 seconds pretending it's planned)
+D00274 [friendship_test] One biscuit is left in the tin. What does {player_name} really do? Lock in the truth while the witnesses place their guesses. (Snaps it into shares; Announces it and waits; Eats it over the sink; Leaves it for a hero)
+D00275 [friendship_test] How would {target_name} escape a tall tower? (Talk the guard round; Build something; Wait and nap)
+D00276 [friendship_test] Ten years from now, what will {player_name} still be saying? ("Five more minutes"; "Trust me"; "I knew that"; "Wait, what?")
+D00277 [friendship_test] {player_name}, when mom announces sudden house cleaning, where does {target_name} magically vanish? (Locked inside bathroom; Sudden urgent homework; Holding one broom dramatically; Fast asleep on sofa)
+D00278 [friendship_test] Where would {player_name} build a secret base? (A tree; Under stairs; A cave; Behind the sofa)
+D00279 [friendship_test] {target_name}, guess what battery percentage makes {player_name} start nervously hunting for a charger. (50%; 30%; 15%; 4% living dangerously)
+D00280 [friendship_test] {player_name} borrows a charger at lunch. What happens to it? (Lives in their locker forever; Comes back with a sticker on it; Gets lent to a third person; Returns before lunch ends)
+D00281 [friendship_test] Which childhood fear would {player_name} admit to? (Dark stairs; The vacuum cleaner; Costume mascots; The bath drain)
+D00282 [friendship_test] Which superstition did little {player_name} probably follow? (Cracks in paving; Lucky socks; Counting stairs; Holding breath)
+D00283 [friendship_test] What would {player_name} put in a time capsule? (A toy; A drawing; A family recipe; A list of friends)
+D00284 [friendship_test] What would {player_name} rather do at a family gathering? (Play with little ones; Help cook; Listen to elders; Guard the dessert)
+D00285 [friendship_test] Which superpower-free skill would {player_name} pay to have? (Perfect handwriting; Cooking anything; Never losing things; Remembering names)
+D00286 [friendship_test] Which classic household habit is {target_name} secretly most guilty of repeating at home? (Checking the fridge with zero hunger; Keeping one old T-shirt forever; Leaving a spoon beside the sink; Turning every switch off twice)
+D00287 [friendship_test] If {player_name} vanished for ten minutes, where would they be? (Raiding the kitchen; Petting an animal; Lost; Plotting something)
+D00288 [friendship_test] It's a free Saturday. Where do we find {target_name}? (In bed; In the kitchen; Making a mess; Organising everyone)
+D00289 [friendship_test] A friend's cooking is terrible. How does {player_name} react? (Honest; Polite lie; Eats slowly and smiles; Changes subject)
+D00290 [friendship_test] What does {target_name} do when they open the fridge and see nothing new? (Lower standards and re-check; Grab a random spoon; Close it dramatically; Complain to the nearest person)
+D00291 [friendship_test] What does {player_name} do while food is cooking? (Keeps checking; Forgets about it; Steals bits; Offers advice)
+D00292 [friendship_test] Which object would {player_name} be in a kitchen? (Kettle; Blender; Biscuit tin; Tea towel)
+D00293 [friendship_test] When bargaining at a weekend thrift stall, what energy does {target_name} bring to the counter? (The dramatic slow walk-away; Polite smile that wins a discount; Bundle-deal math wizard; Zero bargaining, just pays fast)
+D00294 [friendship_test] How complicated is {player_name}'s dream iced coffee order when somebody else is buying? (Black coffee, no fuss; Extra foam with two syrups; Five edits and a whisper; Changes mind at the register)
+D00295 [friendship_test] What did {player_name} most likely build as a kid? (A den; A tower; A tiny shop; A trap for siblings)
+D00296 [friendship_test] Which invention would {player_name} buy first? (Sock finder; Bedtime delayer; Excuse generator; Snack summoner)
+D00297 [friendship_test] If {player_name} ran a zoo, what goes wrong first? (Penguins escape; They name everyone; Gift shop takes over; They adopt a goat)
+D00298 [friendship_test] How does {player_name} react when curfew is moved earlier? (Argues logically; Sulks; Bargains with chores; Accepts, suspiciously)
+D00299 [friendship_test] Given flat-pack furniture, how does {target_name} start? (Reads instructions; Guesses; Sorts every screw; Finds someone else)
+D00300 [friendship_test] What did young {player_name} do with a cardboard box? (Built a house; Made a vehicle; Hid inside; Drew all over it)
+D00301 [friendship_test] What happens the instant a nostalgic 2010s anthem plays near {player_name}? (Sings every lyric proudly; Starts awkward dance moves; Names the exact release year; Looks for the nearest camera)
+D00302 [friendship_test] What is {player_name}'s reaction to a surprise dance-off? (Steps straight up; Copies others; Appoints themselves referee; Vanishes to the kitchen)
+D00303 [friendship_test] A whole cafe starts singing to {player_name} by mistake. What do they do? (Blows out the stranger's candle; Sings along for themselves; Explains the mix-up mid-song; Accepts the free slice)
+D00304 [friendship_test] During an intense bus-trip antakshari battle, what secret weapon does {target_name} unleash to stump the rivals? (A 1970s song ending on an impossible letter; Switching straight into a bouncy ad jingle; Singing the obscure bridge nobody remembers; Claiming 'la' counts as a totally fresh letter)
+D00305 [friendship_test] Which purchase gives {target_name} the biggest burst of fake motivation? (Brand new water bottle; Color-coded planner; Fresh playlist; Unopened workout gear)
+D00306 [friendship_test] {friend_name}, guess which former hobby {player_name} would be surprisingly good at if they tried it again. Find out what made them stop. (Drawing comics; Card tricks; Learning dance moves; Making tiny models)
+D00307 [friendship_test] Someone sings to {player_name} at a big meal. What do they do? (Join in; Hide their face; Conduct; Freeze)
+D00308 [friendship_test] If the group formed a band, what does {player_name} do? (Sings; Drums; Manages; Makes the posters)
+D00309 [friendship_test] Which would {player_name} find hardest for a whole day? (No singing; No jokes; No asking why)
+D00310 [friendship_test] How does {target_name} act after winning? (Modest; Loud and dancing; Mentions it all week)
+D00311 [friendship_test] Asked to sing alone, {player_name} will... (Refuse flatly; Mumble; Go full concert; Drag someone in)
+D00312 [friendship_test] If {target_name} ran the car music, what would we hear? (The same song; Old favourites; Silly songs; Stories)
+D00313 [friendship_test] The room has gone quiet just as {player_name} starts dancing. {target_name}, guess what they do first. (Finish the move; Point at the speaker; Pretend to stretch; Pull somebody else in)
+D00314 [friendship_test] Pick the noise {player_name} makes after a great bite. (Happy hum; Loud "wow"; Silent nod; Little dance)
+D00315 [friendship_test] In a quiz, what would {player_name} do if they did not know? (Guess loudly; Blame the question; Copy a neighbour)
+D00316 [friendship_test] What was bedtime like for little {player_name}? (One more story; A long argument; Instant sleep; Secret playing)
+D00317 [friendship_test] What happens the exact moment {target_name} claims they are 'on a strict budget' this week? (Orders iced coffee; Adds sneakers to cart; Buys late-night takeout; Spends on delivery fees)
+D00318 [friendship_test] Which talking object would {player_name} argue with most? (Alarm clock; Mirror; Fridge; Chair)
+D00319 [friendship_test] Which house rule would {player_name} vote for? (Later bedtimes; Dessert first; No early alarms)
+D00320 [friendship_test] Inside a chaotic group project with one night left, which exact slide does {player_name} claim? (The title slide only; Font and color director; Three dramatic transitions; Adds a meme on the last slide)
+D00321 [friendship_test] What is {target_name}'s real move when they promise to wake up early tomorrow? (Sets 7 alarms two minutes apart; Actually wakes up before the alarm; Sleeps right through till noon; Stays up late planning the morning)
+D00322 [friendship_test] Guess how {player_name} packs for a trip. (A week early; Night before; Ten minutes before; A parent does it)
+D00323 [friendship_test] {player_name}, what exact AC temperature does {target_name} demand on a hot afternoon? (Freezing 16 mode; Classic 24 plus fan; Turbo 18 under quilt; Silent sleep mode 26)
+D00324 [friendship_test] What would {player_name} do as a ghost for one night? (Move chairs; Raid the fridge; Watch films)
+D00325 [friendship_test] On a long car ride, what is {target_name} really doing? (Sleeping; Singing; Snacking; Complaining)
+D00326 [friendship_test] On a road trip, what is {player_name} doing by hour two? (Sleeping; Complaining; Singing; Eating everything)
+D00327 [friendship_test] How does {player_name} actually handle weekday morning alarms? (Up on the very first buzz; Four alarms spaced five minutes; Slept right through all of them; Awake two minutes before ringing)
+D00328 [friendship_test] Which title fits {player_name} on game night? (Rule lawyer; Sneaky winner; Dramatic sulker; Snack guard)
+D00329 [friendship_test] Handed the kitchen for one night, what would {target_name} make? (Something fancy; Toast; A big mess; A takeaway order)
+D00330 [friendship_test] Guess the sound {player_name}'s alarm should really be. (Goat; Gentle harp; Parent shouting; Victory trumpet)
+D00331 [friendship_test] At 1:30 AM during a weekend sleepover, what obvious clue proves {target_name} is fighting sleep and losing badly? (Laughing three beats after the joke; Hugging a cushion while upright; Repeating 'I am totally awake' slowly; Typing gibberish in the snack list)
+D00332 [friendship_test] Guess {player_name}'s role in a band. (Singer; Drummer; Manager; Person who carries things)
+D00333 [friendship_test] {player_name} meets their eight-year-old self. What happens? (They get along; They argue; They share sweets; They compare jokes)
+D00334 [friendship_test] The lift stops between floors for one long minute. What does {player_name} do first? Lock in guesses before they answer. (Presses every button; Chairs a calm meeting; Records a brave farewell; Checks how they look in the mirror)
+D00335 [friendship_test] Two hours into assembling flat-pack furniture, what is {player_name}'s official move when one wooden peg is left over? (Declares it a bonus part; Shakes the shelf nervously; Blames the factory printer; Tapes it under the drawer)
+D00336 [friendship_test] In a group project, {player_name} is secretly the... (Boss; Worker; Idea person; Cheerful passenger)
+D00337 [friendship_test] What's {player_name}'s strategy for a pillow fight? (Full attack; Sneaky ambush; Hides behind someone; Declares peace)
+D00338 [friendship_test] {player_name} gets a joke too late. What do they do? (Laughs loudly anyway; Explains it back; Stays quiet; Admits it)
+D00339 [friendship_test] How would {target_name} assemble a new shelf? (Read every step; Guess; Ask someone else to do it)
+D00340 [friendship_test] What did little {player_name} most want to be? (Vet; Astronaut; Performer; Something unexpected)
+D00341 [friendship_test] If {target_name} won a prize, what would {player_name} do? (Cheer loudly; Make a banner; Tell everyone; Ask to borrow it)
+D00342 [friendship_test] If {target_name} gets a questionable haircut and the barber holds up the mirror, what do they say? (Love it, looks awesome; Nods like a hostage; Tips extra out of panic; Sprints home to wear a cap)
+D00343 [friendship_test] {target_name} is cast as a tree. What do they do? (Sway beautifully; Demand lines; Fall asleep)
+D00344 [friendship_test] Which challenge would {player_name} accept right now? (Spelling; Drawing blind; Tongue twister; Balancing a spoon)
+D00345 [friendship_test] What gives away that {player_name} is bluffing? (Laughing; Talking more; Going still; Looking offended)
+D00346 [friendship_test] {player_name} is made captain. What goes wrong first? (Too bossy; Forgets practice; Picks favourites; Nothing, annoyingly)
+D00347 [friendship_test] Which item would {player_name} lose within a day? (Water bottle; One glove; Keys; Their other shoe)
+D00348 [friendship_test] Someone praises {player_name} in front of everyone. How do they react? (Blush; Deflect; Take a bow; Praise them back)
+D00349 [friendship_test] {target_name}, what's {player_name}'s best cover when they start applauding and nobody joins in? (Pretend to stretch; Turn it into one slow clap; Claim their hands were cold; Keep clapping bravely)
+D00350 [friendship_test] What is {player_name} braver about than people think? (Speaking up; Trying new things; Being honest; Being alone)
+D00351 [friendship_test] When {player_name} tells a story, what gets bigger first? (The animal; The danger; Their bravery; The number of people)
+D00352 [friendship_test] When juicy news starts brewing and {target_name} pretends to be unbothered, what gives them away first? (One eyebrow climbs sky high; Fake 'honestly I don't even care'; Subtle two-inch lean forward; Zero blinking for thirty seconds)
+D00353 [friendship_test] At a buffet, what does {player_name} do first? (Scouts everything; Fills up fast; Heads to dessert; Takes a polite bit)
+D00354 [friendship_test] When {target_name} cannot find something, what happens first? (Blames someone; Turns everything over; Gives up; Asks for help)
+D00355 [friendship_test] What would {target_name} pick for a hero costume? (A sweeping cape; Comfy pyjamas; Shiny boots)
+D00356 [friendship_test] Which role would {player_name} take in a quest? (Leader; Map reader; Snack carrier; Complainer)
+D00357 [friendship_test] Which fairy tale home would {player_name} move into? (A castle; A gingerbread cottage; A treehouse; A giant shoe)
+D00358 [friendship_test] What made little {player_name} instantly behave? (A certain look; Counting to three; Promise of sweets; Nothing ever did)
+D00359 [friendship_test] Which would {player_name} miss most from {sibling_name}? (Their jokes; Their things; Their chaos; Honestly nothing)
+D00360 [friendship_test] After scrolling trailers for 40 minutes, what does {target_name} ultimately press play on? (A sitcom seen nine times; A documentary about cheese; Nothing, falls asleep; Something with 2 stars)
+D00361 [friendship_test] What would {target_name} ban forever at home? (Loud chewing; Leaving lights on; Borrowing without asking)
+D00362 [friendship_test] Which unofficial job title fits {target_name} best when the friend group plans a chaotic weekend outing? (Chief Snack Negotiator; Emergency Charger Vault; Relentless Hype Captain; Professional Late Arrival)
+D00363 [friendship_test] Where would {player_name} hide the last chocolate? (Sock drawer; Vegetable shelf; Under the bed; Nowhere, eaten already)
+D00364 [friendship_test] Which story about {player_name} do the elders tell most? (A funny mistake; A clever saying; A big mess; A brave moment)
+D00365 [friendship_test] What was {player_name} most likely to be told off for as a child? (Climbing; Talking; Messy room; Endless questions)
+D00366 [friendship_test] Caught in a downpour with no coat, how does {target_name} react? (Laughs; Runs; Moans; Takes yours)
+D00367 [friendship_test] How does {player_name} make a big decision? (Asks friends; Makes a list; Flips a coin; Panics then chooses)
+D00368 [friendship_test] {player_name} gets a free Saturday with {sibling_name}. Who decides the plan? ({player_name}; {sibling_name}; A coin; Nobody, they argue)
+D00369 [friendship_test] What would {target_name} save for a sibling? (The best sweet; The comfy seat; A funny story; Nothing at all)
+D00370 [friendship_test] Which of these is {player_name} secretly most competitive about? (Being right; Being funny; Being liked; Being first)
+D00371 [friendship_test] Guess where {player_name} sits if every seat is free. (Window; Corner; Near the snacks; Near the exit)
+D00372 [friendship_test] What made little {player_name} feel very grown up? (Using a knife; Staying up late; Carrying keys; Paying at a counter)
+D00373 [friendship_test] Praised for something a sibling did, would {player_name}... (Confess; Accept it; Share the credit; Change subject)
+D00374 [friendship_test] If a friend is crying, what does {player_name} do first? (Hugs them; Listens; Makes them laugh; Goes to get help)
+D00375 [friendship_test] What would {player_name} actually do on a group project day? (Lead it; Decorate it; Bring snacks; Appear at the end)
+D00376 [friendship_test] If caught with the last biscuit, what is {player_name}'s defence? (It was stale; I was checking it; Someone gave it to me; What biscuit?)
+D00377 [friendship_test] Which would mean more to {player_name}? (Friend remembers a detail; Friend defends them; Friend saves them a place)
+D00378 [friendship_test] {player_name} is losing badly. What happens first? Choose in private, then let the table testify with their guesses. (Sudden rulebook study; A suspicious alliance; The dice get blamed; 'Shall we play something else?')
+D00379 [friendship_test] What would {player_name} most likely quit first? (A new diary; A diet of vegetables; A language; Early mornings)
+D00380 [friendship_test] {player_name}, when an auto driver says "meter is broken", what is {target_name}'s reflex move? (Quote half the price; Check map distance fast; Walk ten steps away; Accept and sigh softly)
+D00381 [friendship_test] {target_name}, guess what {player_name} wants from a friend after a rotten day. (Loud distraction; Quiet company; Food delivered; A full debrief)
+D00382 [friendship_test] {target_name}, what's the real meaning of {player_name}'s "I'll be there in five"? (I'm looking for shoes; I'm saying a long goodbye; I haven't checked the route; I'm actually downstairs)
+D00383 [friendship_test] When handed the karaoke microphone, what signature move does {target_name} pull first? (Picks a 90s duet solo; Turns lyrics into rap; Hands it to a bystander; Over-commits to high notes)
+D00384 [friendship_test] Trapped in a slow elevator with a stranger, what emergency line escapes {player_name}'s mouth? (Wild weather we're having; Wow these floors take ages; Nice tote bag by the way; Clears throat and stares up)
+D00385 [friendship_test] When a store employee greets {player_name} ten seconds inside the door, what happens? (Says just browsing fast; Smiles and hides near socks; Asks twenty helpful questions; Gives an awkward salute)
+D00386 [friendship_test] What was {player_name} like about bedtime when little? (One more story; Hid; Fell asleep fast; Endless questions)
+D00387 [friendship_test] {player_name}, when it is time to split a group-trip bill, which role does {target_name} play? (Instant Excel accountant; Pays two months later; Offers only twenty notes; Says I ate just fries)
+D00388 [friendship_test] What is {player_name} most likely to say after a mistake? (That was planned; Not my fault; Oh no, sorry; Did anyone see)
+D00389 [friendship_test] How would {target_name} celebrate saving the world? (A feast; A long nap; A speech)
+D00390 [friendship_test] What did {player_name} most likely build as a child? (Forts; Towers; Potions; Excuses)
+D00391 [friendship_test] How late will {player_name} really be when they say "two minutes"? (Actually two; Ten; Forty; Never arrives)
+D00392 [friendship_test] What would {player_name} do with the last five minutes before guests? (Tidy frantically; Hide everything; Change clothes; Carry on lounging)
+D00393 [friendship_test] {player_name} hears their own name across the room. What happens? (Freezes; Turns too fast; Pretends not to hear; Shouts back)
+D00394 [friendship_test] How does {player_name} answer "tell us about yourself"? (Name and age; Panics; A funny fact; Asks you first)
+D00395 [friendship_test] Which compliment would {player_name} love most? (You are so kind; You are really funny; You work so hard; I trust you)
+D00396 [friendship_test] How long would {player_name} last without giving an opinion? (Ten seconds; One minute; An hour; Already talking)
+D00397 [friendship_test] What is {player_name}'s honest reaction to sharing fries? (Gladly; Count them; One only; Order your own)
+D00398 [friendship_test] Someone praises {player_name} in front of everyone. What do they do? (Deny it; Change the subject; Grin and glow; Praise someone back)
+D00399 [friendship_test] How does {player_name} react to being proved wrong? (Gracefully; Argues anyway; Changes the story; Sudden silence)
+D00400 [friendship_test] {player_name} is asked to give a toast without warning. What happens? (A grand speech; Three words; Tell a joke; Pass it on)
+D00401 [friendship_test] What sort of morning person is {player_name}? (Cheerful; Silent; Grumpy until food; Not a morning person)
+D00402 [friendship_test] What would {player_name}'s sibling say they exaggerate? (Their scores; Their tiredness; Their helpfulness; Their stories)
+D00403 [friendship_test] What is {player_name} most likely to "borrow" forever? (A pen; A hoodie; A blanket; Your idea)
+D00404 [friendship_test] How does {player_name} behave in a room full of new people? (Finds one person; Jokes with everyone; Watches quietly)
+D00405 [friendship_test] {player_name} is handed a gift they dislike. What happens? (Huge fake joy; Honest face; Quiet thanks; Asks what it is)
+D00406 [friendship_test] {player_name} borrows your jumper. When do you see it again? (Tomorrow; Next month; Stretched; Never)
+D00407 [friendship_test] Which small kindness would {player_name} notice most? (A saved seat; A shared snack; A check-in)
+D00408 [friendship_test] The corner kirana store owes {target_name} two rupees in change - what do they happily accept instead? (Two mint toffees; One tiny shampoo pouch; A tally note in the register; Extra green coriander)
+D00409 [friendship_test] Which friend habit would {player_name} ban first? (Lateness; Interrupting; Spoilers; Borrowing)
+D00410 [friendship_test] Which quality does {player_name} want friends to remember them for? (Loyal; Funny; Brave; Calm)
+D00411 [friendship_test] How long does {target_name} walk the wrong way before admitting the map was right? (Two steps max; Half a block; A full scenic detour; Never, it is a shortcut)
+D00412 [friendship_test] When {target_name} promises 'I'm listening carefully', what are they actually doing? (Rehearsing their own reply; Mentally replaying last week; Judging someone's tone; Actually 100% listening)
+D00413 [friendship_test] {player_name} must tell a friend about food in their teeth. How? (Says it straight; Mimes it; Offers a mirror; Says nothing)
+D00414 [friendship_test] {player_name} mispronounces a word confidently. What do they do? (Insists they're right; Laughs; Changes subject; Says it again quieter)
+D00415 [friendship_test] If {player_name} had a catchphrase mug, it would say... (Five more minutes; I told you so; Is there food; No worries)
+D00416 [friendship_test] What would {player_name} win a medal for? (Napping; Snacking; Interrupting; Losing things)
+D00417 [friendship_test] How would {player_name} cheer up {target_name} without saying anything? (Sit nearby; Make a silly face; Bring food)
+D00418 [friendship_test] When {player_name} says "nearly ready", they mean... (Actually ready; Ten minutes; Half an hour; Have not started)
+D00419 [friendship_test] Two friends ask {player_name} to take sides. What happens? (Picks one; Stays neutral; Makes a joke; Leaves for snacks)
+D00420 [friendship_test] Given one vote, would {player_name} vote for themselves? (Obviously; Never; Only secretly; Twice if possible)
+D00421 [friendship_test] Which food would {player_name} ban forever? (Olives; Mushrooms; Raisins; None, they eat all)
+D00422 [friendship_test] What is {target_name} most likely to say after a mistake? (Not my fault; I meant that; Oops; Nobody saw)
+D00423 [friendship_test] Which club would {player_name} accidentally become president of? (Nap club; Snack club; Lost things club; Overthinking club)
+D00424 [friendship_test] Choose {player_name}'s signature secret signal. (A nose tap; An owl hoot; A raised eyebrow; A very fake sneeze)
+D00425 [friendship_test] Who does {player_name} think they are in an emergency? (The leader; The medic; The comedian; The one panicking)
+D00426 [friendship_test] When {target_name} is asked to speak, what happens? (Short and sweet; Goes on forever; Passes it on)
+D00427 [friendship_test] Two friends argue in front of {player_name}. Their move? (Peacemaker; Picks a side; Changes topic; Quietly leaves)
+D00428 [friendship_test] {target_name}, what would {player_name} claim credit for at a picnic where they forgot to bring anything? (Choosing the spot; Setting the mood; Keeping the snacks safe; Giving excellent directions)
+D00429 [friendship_test] {player_name} is asked to make a toast. What comes out? (One word; A long speech; A joke; Pure panic)
+D00430 [friendship_test] {player_name} trips on nothing. What is the recovery? (Blames the floor; Takes a bow; Walks faster; Looks back accusingly)
+D00431 [friendship_test] When the group can't decide, what does {player_name} do? (Takes over; Says anything's fine; Rejects every idea; Starts a vote)
+D00432 [friendship_test] {player_name} loses three games in a row. What now? (Demands a rematch; Blames luck; Changes the rules; Laughs it off)
+D00433 [friendship_test] Someone says {player_name} is wrong, and they are. Response? (Instant surrender; New argument; Joke it off; Silent sulk)
+D00434 [friendship_test] Which villain would {player_name} find hardest to face? (The Early Riser; The Interrupter; The Snack Thief)
+D00435 [friendship_test] Pick {player_name}'s most likely gaming move. (Rushes in; Hides; Collects everything; Accidentally helps the enemy)
+D00436 [friendship_test] When a friend is sad, what does {player_name} do first? (Listen; Joke; Bring snacks; Make a plan)
+D00437 [friendship_test] Inside a locked escape room with ten minutes left, what role does {player_name} automatically claim? (Chief clue shouter; Random lock shaker; Time-warning announcer; Stares at one painting)
+D00438 [friendship_test] What does {target_name} do when the server asks 'Everything taste okay?' while the order is clearly wrong? (Smile wide and say it's amazing; Silently eat it in quiet protest; Shoot the table a panicked side-eye; Politely get it swapped in seconds)
+D00439 [friendship_test] {player_name} is leading the walk and is clearly lost. What happens next? (Insists it's a shortcut; Blames the map; Admits it cheerfully; Walks faster to look certain)
+D00440 [friendship_test] {player_name} does not know the answer in a quiz. Then? (Wild guess; Honest shrug; Whispers to a friend; Argues with the question)
+D00441 [friendship_test] {player_name} gets a gift they already own. What do they say? ("I love it"; "Snap!"; Nothing but smiles)
+D00442 [friendship_test] How does {player_name} treat a promise to wake up early? (Keeps it; Negotiates; Snoozes; Denies making it)
+D00443 [friendship_test] {player_name} is given the last slice with everyone watching. They... (Offer to split it; Take it proudly; Refuse politely; Eat it fast)
+D00444 [friendship_test] After 45 minutes of the squad debating which hangout spot to pick, what decisive move does {target_name} finally pull? (Names the closest chai tapri; Drops a rigged three-option poll; Says 'anywhere works' then vetoes; Starts walking hoping all follow)
+D00445 [friendship_test] Choose the most likely reason {player_name} starts laughing in silence. (A memory; Someone's face; A squeaky chair; No reason at all)
+D00446 [friendship_test] {player_name} waves at someone who was not waving. What next? (Pretend to stretch; Keep waving; Laugh; Walk away fast)
+D00447 [friendship_test] Who does {target_name} go to when the jar will not open? (Nobody, they struggle; The nearest adult; Whoever is strongest; A tea towel)
+D00448 [friendship_test] {player_name} tells a joke and nobody laughs. Then what? (Explain it; Repeat it; Change subject; Laugh alone)
+D00449 [friendship_test] Which tiny everyday myth does {target_name} firmly believe about themselves? (That they whisper quietly; That they pack super lightly; That they remember every name; That they never lose directions)
+D00450 [friendship_test] When asked to help, {player_name} usually... (Appears at once; Says in a minute; Vanishes; Supervises)
+D00451 [friendship_test] If a friend asks to borrow their favourite thing, {player_name} says what? (Sure; Over my body; Only supervised; Gets suddenly busy)
+D00452 [friendship_test] How long can {player_name} keep quiet in a silent challenge? (Ten seconds; One minute; Five minutes; Forever, suspiciously)
+D00453 [friendship_test] Opening a gift they already own, what does {target_name} do? (Acts thrilled; Tells the truth; Goes quiet; Swaps it later)
+D00454 [friendship_test] Which would {player_name} be worst at? (Keeping still; Keeping quiet; Keeping tidy)
+D00455 [friendship_test] How does {target_name} carry the shopping? (All at once; Two calm trips; Hands it to you; Drops something)
+D00456 [friendship_test] {player_name} hears their own name from another room. What do they do? (Go and ask; Listen secretly; Assume trouble)
+D00457 [friendship_test] What would {player_name} do if their sibling won an award? (Cheer loudly; Ask who else entered; Claim they helped; Act unbothered)
+D00458 [friendship_test] What is {target_name}'s biggest giveaway right before dropping unsolicited life advice? (Sitting up suspiciously straight; Opening with 'Listen, honestly...'; Clearing their throat gently; Gesturing like a podcast host)
+D00459 [friendship_test] What would {sibling_name} do if you were upset? (Make you laugh; Tell a grown-up; Sit beside you)
+D00460 [friendship_test] {player_name} waves at someone who wasn't waving. What next? (Fixes their hair; Keeps waving; Hides; Laughs at themselves)
+D00461 [friendship_test] Which excuse is most {player_name}? ("I forgot"; "Nearly done"; "Nobody told me"; "It wasn't me")
+D00462 [friendship_test] How does {target_name} give directions? (Very exact; By landmarks; Waving hands; Gets it wrong)
+D00463 [friendship_test] How does {player_name} end a goodbye that keeps going? (Wave again; Just leave; Make one more joke)
+D00464 [friendship_test] Guess how long {player_name} can keep a surprise secret. (Weeks; One day; Ten minutes)
+D00465 [friendship_test] The group goes quiet and looks at {player_name}. What comes out? (A fact; A joke; A weird noise; Nothing)
+D00466 [friendship_test] Which is {player_name}'s talent for winding people up? (Humming; Spoilers; Copying; Being right)
+D00467 [friendship_test] Which role would {player_name} get in a mystery story? (Detective; Suspect; Witness who saw nothing; First to scream)
+D00468 [friendship_test] {player_name} laughs at a joke they did not get. Then? (Explain it wrongly; Change subject; Confess; Laugh more)
+D00469 [friendship_test] What is {player_name}'s face during the birthday song? (Big smile; Hiding; Singing along; Staring at the cake)
+D00470 [friendship_test] {player_name} forgets your birthday. What's their move? (Honest apology; Pretends it's a surprise; Blames a calendar; Over-the-top gift)
+D00471 [friendship_test] How would {player_name} behave in charge of the whole house for a day? (Strict captain; Party planner; Total nap)
+D00472 [friendship_test] What was little {player_name} more likely to do at a party? (Hide behind an adult; Run in circles; Guard the snacks; Organise a game)
+D00473 [friendship_test] What does {target_name} do with the last slice of cake? (Takes it; Offers it round; Cuts it evenly; Saves it for later)
+D00474 [friendship_test] While a quiet group sings the birthday song, where does {target_name}'s energy usually go? (Polite half-speed golf clap; Laser focus locked on the cake; Weirdly loud operatic finish; Slowly tucking behind someone taller)
+D00475 [friendship_test] Which disaster would {player_name} handle best? (Cake collapse; Escaped hamster; Power cut)
+D00476 [friendship_test] What is {player_name}'s instant reflex when everyone unexpectedly sings Happy Birthday? (Stares intensely at frosting; Conducts the room playfully; Bursts out laughing hard; Checks exits dramatically)
+D00477 [friendship_test] Which tradition would {player_name} be sad to lose? (Birthday rituals; Holiday games; Sunday food; Bedtime sayings)
+D00478 [friendship_test] Someone sings "happy birthday" to {target_name}. What do they do? (Sing along; Hide their face; Smile stiffly; Conduct it)
+D00479 [friendship_test] Which scared little {player_name} the most? (The dark; Thunder; Balloons popping; Vacuum cleaners)
+D00480 [friendship_test] Which pet is {target_name} secretly most like? (A sleepy cat; A bouncy puppy; A chatty parrot; A shy rabbit)
+D00481 [friendship_test] {player_name} is first to arrive. What are they doing? (Pretending to be busy; Chatting to the parent; Hiding nearby; Making friends with the dog)
+D00482 [friendship_test] Which invention would {player_name} buy with all their savings? (Self-folding clothes; Endless pizza oven; Talking pet collar; Extra-hour clock)
+D00483 [friendship_test] A big friendly dog runs up. What does {target_name} do? (Cuddles it; Freezes; Hides behind you; Talks to it)
+D00484 [friendship_test] Which animal would {target_name} most like to swap lives with for a day? (House cat; Eagle; Dolphin; Panda)
+D00485 [friendship_test] Which pet habit is {player_name} most likely to share? (Napping anywhere; Begging for food; Ignoring their name; Chasing excitement)
+D00486 [friendship_test] At a party full of new faces, where is {target_name}? (By the food; Making friends; With one person; Playing with a pet)
+D00487 [friendship_test] A genie appears. What does {target_name} wish for first? (Endless snacks; No chores; A talking pet)
+D00488 [friendship_test] If {target_name} broke something of yours, what would they do? (Confess at once; Hide it; Try gluing it; Blame the cat)
+D00489 [friendship_test] {player_name} breaks something small. First instinct? (Own up; Glue it quietly; Hide it; Blame the pet)
+D00490 [friendship_test] Guess the pet {player_name} would actually look after well. (A rabbit; A goldfish; A puppy; A cactus with a name)
+D00491 [friendship_test] What would {player_name} name a new puppy? (Something fancy; A food name; A human name like Kevin)
+D00492 [friendship_test] {player_name} names a new kitten. Which style wins? (A human name; A food; Something royal; A random noise)
+D00493 [friendship_test] Who would {player_name} blame for a mysterious mess? ({sibling_name}; The pet; A ghost; Themselves)
+D00494 [friendship_test] Which animal would {target_name} say they are most like? (Cat; Puppy; Owl; Otter)
+D00495 [friendship_test] {player_name} rules a country for a day. First move? (Free snacks; No Mondays; Pet parade; Longer lie ins)
+D00496 [friendship_test] What voice does {target_name} switch to the instant a puppy walks past on the sidewalk? (High squeaky baby; Dramatic announcer; Whispering poet; Totally unbothered)
+D00497 [friendship_test] Guess {player_name}'s party position. (Beside the food; In the middle of games; With the family pet; Planning the exit)
+D00498 [friendship_test] {player_name} is caught talking to themselves. Excuse? (Practising; Talking to the pet; Singing; No excuse at all)
+D00499 [friendship_test] Which animal's manners are closest to {player_name}'s? (Puppy; Cat; Seagull; Sloth)
+D00500 [friendship_test] Who would {player_name} blame for a missing biscuit? (The dog; A sibling; Nobody, suspiciously)
+D00501 [friendship_test] When {player_name} reads a text and forgets to reply for two days, what is their signature opening line? (I just saw this in spirit; Sorry my brain went on airplane mode; Wait let me send a 4-minute voice note; Responds as if zero time passed)
+D00502 [friendship_test] A shop assistant asks "can I help?" What does {target_name} say? (Just looking; Yes please; Nothing and escapes; Chats for ages)
+D00503 [friendship_test] Which exact role does {target_name} play inside the main group chat? (Drops random memes at midnight; Reads everything, replies never; Starts plans that never happen; Sends five-part audio essays)
+D00504 [friendship_test] {player_name}, guess how {target_name} reacts when a surprise courier rings the bell on a lazy Sunday afternoon. (Peers through the peephole pretending nobody is home; Shouts 'bas aaya!' while frantically hunting for house keys; Calls out 'just leave it outside the gate, thanks!'; Sends the youngest person in the room to handle it)
+D00505 [friendship_test] {player_name}, when {target_name} brags about cooking well, what dish are they actually talking about? (Soupy packet noodles; Slightly charred toast; Two-ingredient boiled egg; Ordering food on an app)
+D00506 [friendship_test] How does {player_name} act in a brand-new group? (Watches first; Chats straight away; Makes a joke; Finds one person)
+D00507 [friendship_test] {player_name} forgets a name mid-chat. What is their move? (Say "my friend"; Ask straight out; Wait for someone else; Guess bravely)
+D00508 [friendship_test] How many exclamation marks does {player_name} sneak into a polite message to avoid sounding mad? (Zero, stone cold; One careful mark; Three bouncy cheerleaders; Every sentence gets two)
+D00509 [friendship_test] What would {player_name} call their autobiography? (Nearly Ready; It Was Not Me; Snacks and Courage; Still Figuring It Out)
+D00510 [friendship_test] {friend_name}, guess {player_name}'s real excuse for replying four hours late. (Replied in their head; Fell asleep mid-scroll; Phone died suddenly; Lost in a meme spiral)
+D00511 [friendship_test] When {target_name}'s phone drops to 4% battery with no charger in sight, what mode kicks in? (Dim screen to pure darkness; Sudden peaceful acceptance; Panic-text everyone urgent updates; Power it off 'just to preserve it')
+D00512 [friendship_test] Which quirky ritual MUST happen before {target_name} can finally focus on a single page of revision notes? (Reorganizing pens by ink shade; Closing twelve random browser tabs; Making a fresh mug then forgetting it; Putting phone inside another room)
+D00513 [friendship_test] How does {target_name} react when the weekly screen-time report pops up on Sunday? (Swipes it away instantly; Blames background apps; Gasps then keeps scrolling; Brags about beating last week)
+D00514 [friendship_test] What is {target_name}'s escape tactic when someone keeps chatting long after saying goodbye? (Slow step-by-step moonwalk back; Fake-glance at an empty phone; Polite nod-laugh hoping for silence; Honest quick wave and dash out)
+D00515 [friendship_test] {player_name}, if {target_name} gives you driving directions, what happens two minutes later? (Missed turn by 100m; Rotating the phone wildly; Blaming Google Maps voice; Asking a random uncle)
+D00516 [friendship_test] What would {player_name} want their grandchildren to call them? (A classic name; A silly name; Their first name; Something invented by a toddler)
+D00517 [friendship_test] Which unwritten rule would {player_name} defend to the end? (Call the front seat; No spoilers; Last biscuit goes halves; Finders keepers)
+D00518 [friendship_test] A goose blocks {player_name}'s way. What do they do? (Negotiate; Run; Honk back; Call for help)
+D00519 [friendship_test] {player_name}, when an unknown number calls {target_name}, what is their immediate survival tactic? (Stares until it stops; Checks Truecaller immediately; Answers in deep voice; Hands phone to friend)
+D00520 [friendship_test] {player_name}, when {target_name} says "let us plan Goa soon", what actually happens next? (Three reels, zero tickets; Group chat goes silent; Budget fight starts; Someone leaves the chat)
+D00521 [friendship_test] When an elder posts a glittering sunrise graphic in the family chat at 6 AM, how does {target_name} reply? (Single folded-hands emoji; An even bigger rose sticker; Polite morning text around noon; Quietly leaves a cheerful thumbs-up)
+D00522 [friendship_test] What would cheer {player_name} up fastest after a rotten day? (Favourite food; A long chat; Being left alone; A silly joke)
+D00523 [friendship_test] {player_name}, when {target_name}'s suitcase refuses to zip shut, which panic tactic comes first? (Sit heavily on the lid; Call roommate to pull; Remove one extra shoe; Wear two hoodies out)
+D00524 [friendship_test] If {target_name} says goodbye and keeps walking the exact same direction, what is the move? (Awkward laugh and full reset; Sudden fake phone call; Speed-walk past silently; Declare a new best friendship)
+D00525 [friendship_test] How does {player_name} react to a spider in the room? (Calm rescue; Loud squeak; Calls someone else)
+D00526 [friendship_test] {player_name} realises they've been calling someone the wrong name. Now what? (Confess; Switch quietly; Avoid names forever)
+D00527 [friendship_test] If {target_name} accidentally drops a juicy club gossip voice note in the official faculty group, what is step one? (Delete-for-all within half a second; Send 'wrong chat, sorry' too fast; Type a random typo as cover-up; Switch phone to airplane mode)
+D00528 [friendship_test] When {target_name} announces 'Okay, putting my phone down to sleep' at 1 AM, where are they 40 minutes later? (Deep inside a weird rabbit hole; Planning an imaginary life upgrade; Rewatching old comfort clips; Shockingly actually asleep)
+D00529 [friendship_test] The second a phone camera points at {player_name}, what is their automatic reflex pose? (Two casual peace signs; Sudden awkward thumbs up; Hides slightly behind a shoulder; Dramatic fake candid laugh)
+D00530 [friendship_test] {player_name}, if a stranger asks {target_name} to click their photo, what goes wrong? (Zooms way too close; Cuts off their feet; Accidental blurry selfie first; Takes 18 rapid clicks)
+D00531 [friendship_test] The big screen at a game lands on {player_name}. What happens? (Performs a whole routine; Pretends not to notice; Hides behind a drink; Points the camera at someone else)
+D00532 [friendship_test] When a relative gifts {target_name} a wild-colored sweater that definitely is not their style, what happens? (Praises the bright color loudly; Tries it on for one quick photo; Saves it safely for winter mornings; Smiles kindly and asks where it is from)
+D00533 [friendship_test] Ten years on, where does {player_name} picture themselves? (Big city; Quiet village; Travelling; Still in their room)
+D00534 [friendship_test] What happens when someone hands {target_name} a phone to look at one single photo? (Locks eyes, zero swipes; Accidentally swipes once; Zooms straight into the background; Drops the phone in panic)
+D00535 [friendship_test] Twenty minutes before entering the exam hall, which last-minute superstition does {target_name} stubbornly follow? (Re-reading only boxed bold words; Touching the lucky blue gel pen twice; Eating one spoon of curd with sugar; Checking roll number four separate times)
+D00536 [friendship_test] {target_name} calls a teacher "mum". What happens next? (Laughs it off; Pretends it did not; Goes bright red; Blames someone)
+D00537 [friendship_test] When {target_name} clearly did zero prep for a group slide, what bluff tactic do they unleash in front of the class? (Read bullets with booming confidence; Say 'my co-presenter covers this'; Ask the audience a vague question; Point dramatically at one pie chart)
+D00538 [friendship_test] Which part of being small does {player_name} miss most? (Naps; Imaginary games; No homework; Being carried)
+D00539 [friendship_test] Which excuse would {player_name} use for unfinished homework? (Lost it; Misheard; Family chaos; Honest confession)
+D00540 [friendship_test] Teacher asks {player_name} something while they daydream. What happens? (Confident guess; Says "sorry?"; Long silence; Looks at a friend)
+D00541 [friendship_test] When a teacher asks for volunteers, {player_name} becomes what? (Invisible; Eager; Very interested in shoes)
+D00542 [friendship_test] When trying to swap an annoying household chore with a sibling, what negotiating move does {target_name} try first? (Promises TV remote control tomorrow; Invents urgent imaginary homework; Brings up a favor from three years ago; Offers two uncontested biscuit packets)
+D00543 [friendship_test] The class goes silent and {player_name}'s stomach growls. What do they do? (Own it; Blame a chair; Stare ahead)
+D00544 [friendship_test] What would {player_name} most want to hear about from a grandparent? (Their school days; Their first job; Their biggest mischief; How they met friends)
+D00545 [friendship_test] What did {player_name} believe for far too long as a child? (Toys come alive; Seeds grow inside you; Teachers live at school; The moon follows us)
+D00546 [friendship_test] {player_name}, which 5-rupee childhood snack would {target_name} grab first from a school-gate stall? (Orange ice lolly (pepsi); Tangy mango bite toffees; Puffed bhel in a newspaper cone; Cream roll from the bakery)
+D00547 [friendship_test] {target_name} may keep one magical helper. Which? (A tidying elf; A cooking fairy; A homework owl)
+D00548 [friendship_test] When {target_name} flips open the exam paper and recognizes zero questions on page one, what is their instant face move? (Stare deeply at the ceiling fan; Underline the exam date neatly; Dramatically ask for a spare pen; Flip to page two with fake calm)
+D00549 [friendship_test] Which would {player_name} rescue from a box of old things? (A soft toy; A drawing; A school medal; A strange rock)
+D00550 [friendship_test] Who would {player_name} thank first on a stage? (Parents; Friends; A teacher; Their pet)
+D00551 [friendship_test] Which classic school-day habit does {target_name} secretly still do without noticing? (Doodling corners of random pages; Hoarding smooth favorite pens; Avoiding cracks between floor tiles; Humming old cartoon theme tunes)
+D00552 [friendship_test] {target_name}, guess which school-play role {player_name} would fight for. (The villain; Narrator; Tree with one line; Lighting from the back)
+D00553 [friendship_test] {player_name}, if {target_name} got one evening back on old cable TV, which show would they switch on first? (Shinchan or Doraemon marathon; Late-afternoon cricket highlights; Old 90s Bollywood songs countdown; Classic Scooby-Doo or Ben 10)
+D00554 [friendship_test] Why is {player_name} late this time? (Lost a shoe; One more episode; Forgot the time; Blames someone)
+D00555 [friendship_test] How does {player_name} show they care? (Sharing food; Listening; Teasing gently; Fixing things)
+D00556 [friendship_test] What instantly sets off {target_name}'s inner dramatic movie villain? (Being interrupted mid-story; Someone touching their seat; Being told 'just calm down'; A spoiler dropped casually)
+D00557 [friendship_test] What would {player_name} argue about the longest? (Rules of a game; Film endings; Who had it first)
+D00558 [friendship_test] What would {player_name} overdo in a talent show? (The bowing; The explaining; The dramatic pause)
+D00559 [friendship_test] Which title suits a film about {player_name}'s week? (The Missing Pen; Late Again; Snack Wars; The Quiet Plot)
+D00560 [friendship_test] How does {player_name} show they care? (Doing jobs; Saying it; Giving things; Spending time)
+D00561 [friendship_test] In a heated gully-cricket match where the umpire call is super close, what role does {target_name} naturally play? (Dramatic slow-motion replay actor; Loudest boundary-rule lawyer; Peacemaker suggesting a re-ball; Calm scorer holding the chalk)
+D00562 [friendship_test] Which buffet plate style matches {target_name} best? (Neat little dividers; Structural engineering tower; All dessert first; Five trips for tiny bites)
+D00563 [friendship_test] {friend_name}, lock in which harmless topic instantly turns {player_name} into a courtroom lawyer. (Movie endings; Top snack tier list; Sports referees; Playlist order)
+D00564 [friendship_test] {player_name}, when {target_name} realizes their hostel laundry pile ran out, what happens next? (Sniffs yesterday's tee; Borrows roommate hoodie; Buys brand-new socks; Wears gym tee to class)
+D00565 [friendship_test] After swearing they only need milk, what mysteriously shows up in {player_name}'s checkout basket? (Fancy olive oil; Three kinds of crackers; A decorative spatula; Zero milk somehow)
+D00566 [friendship_test] When {target_name} carries way too many grocery bags at once, what is their core strategy? (Two trips equals total defeat; Balance extra items near the chin; Protect snacks at all costs; Call someone halfway to rescue)
+D00567 [friendship_test] What strategic move does {player_name} pull to guard the empty seat beside them on a crowded bus? (Giant backpack barricade; Instant nap pose; Deep stare out window; Spreads out three snacks)
+D00568 [friendship_test] When does {target_name} finally start working on an assignment due at midnight? (Two days ahead; Right after dinner; 10:47 PM with panic music; During the morning bus ride)
+D00569 [friendship_test] {target_name}, guess the job {player_name} was sure they'd have at seven. (Animal doctor; Bus driver; Space explorer; Shop owner with a till)
+D00570 [friendship_test] {player_name}, on an overnight train journey, which food crime does {target_name} commit within ten minutes? (Unwrap foil-packed parathas; Buy chai every station; Open smelly pickle jar; Finish chips before departure)
+D00571 [friendship_test] What would {player_name} be worst at on a space station? (Staying quiet; Tidying; Sharing; Following rules)
+D00572 [friendship_test] {player_name}, during a wedding sangeet dance, where will you definitely spot {target_name}? (Dead center smiling big; Back row copying late; Filming from front row; Guarding snack table)
+D00573 [friendship_test] If {player_name} had to give an unplanned three-minute speech at a wedding, what would happen first? (Taps the mic twice nervously; Opens with a dictionary quote; Tells a wildly long detour; Hands the mic to a friend)
+D00574 [hot_seat] {player_name}, what do you claim you do not care about while clearly caring?
+D00575 [hot_seat] {player_name}, how annoying are you on a long car journey, honestly?
+D00576 [hot_seat] {player_name}, what has getting older made you stop caring about?
+D00577 [hot_seat] {player_name}, what are you patient with now that used to drive you wild?
+D00578 [hot_seat] {player_name}, which cartoon or book character was your first crush, and what on earth was the appeal?
+D00579 [hot_seat] What's an unsolved mystery from your childhood that still bothers you?
+D00580 [hot_seat] What simple household fix turned into a three-hour cartoon catastrophe the moment you said 'I got this'?
+D00581 [hot_seat] {player_name}, what is something about your childhood that nobody here knows?
+D00582 [hot_seat] {player_name}, what's one childhood rule you broke that {sibling_name} got blamed for, and you've never properly confessed until right now?
+D00583 [hot_seat] {player_name}, which childhood cartoon villain secretly made way more sense to you as you grew up?
+D00584 [hot_seat] {player_name}, what is one odd thing you still believe from childhood?
+D00585 [hot_seat] What's the creepiest toy you ever owned, and where is it now?
+D00586 [hot_seat] {player_name}, which childhood phase do you hope never gets mentioned again?
+D00587 [hot_seat] {player_name}, you have a time machine for one childhood moment. Which one gets a redo?
+D00588 [hot_seat] What childhood rumour did you fully believe and spread proudly?
+D00589 [hot_seat] What would your stuffed toy or old blanket testify about you?
+D00590 [hot_seat] {player_name}, which childhood memory are you no longer sure really happened?
+D00591 [hot_seat] {player_name}, what dramatic thing have you done to get out of a chore?
+D00592 [hot_seat] {player_name}, what chore have you pretended not to know how to do?
+D00593 [hot_seat] {player_name}, which household chore do you want abolished by royal decree?
+D00594 [hot_seat] {player_name}, if we filmed you doing chores, what would we hear?
+D00595 [hot_seat] {player_name}, who takes the longest to start a chore they agreed to?
+D00596 [hot_seat] What harmless household chore do you postpone like it requires a full construction crew?
+D00597 [hot_seat] What hilariously over-prepared thing did you clean, hide, or rearrange before {partner_name} first visited your place?
+D00598 [hot_seat] {player_name}, which chore do you secretly believe only you can do properly?
+D00599 [hot_seat] What's the most effort you've ever spent avoiding a two-minute chore?
+D00600 [hot_seat] What 'signature dish' of yours is actually just two store-bought items wearing fancy garnish?
+D00601 [hot_seat] What's the most awkward thing that happened at a friend's dinner table?
+D00602 [hot_seat] {player_name}, what would you ban at dinner if nobody could argue?
+D00603 [hot_seat] What is your most dramatic distraction move when the dinner bill finally lands in the middle of the table?
+D00604 [hot_seat] Which of your opinions about food would get you voted out of dinner?
+D00605 [hot_seat] What is something your parents got right that you once argued about?
+D00606 [hot_seat] {player_name}, what is the most awkward thing a relative asked about your love life?
+D00607 [hot_seat] {player_name}, which parent rule would you keep if you had children of your own?
+D00608 [hot_seat] {player_name}, what would you confess to your parents now that you could not then?
+D00609 [hot_seat] {player_name}, what did your parent do that made you want to disappear?
+D00610 [hot_seat] Which one of your parents' stories do you secretly doubt?
+D00611 [hot_seat] {player_name}, what did your grandparents or elders give you that is not a thing?
+D00612 [hot_seat] What's the most obviously fake enthusiasm you've shown for a relative's hobby?
+D00613 [hot_seat] {player_name}, when did you realise your parents were just people figuring it out?
+D00614 [hot_seat] {player_name}, what would you ask your parents if they had to answer honestly?
+D00615 [hot_seat] {player_name}, what would you most like to know about your parents' youth?
+D00616 [hot_seat] {player_name}, which relative would sell you for magic beans first?
+D00617 [hot_seat] What's the most ridiculous thing you've negotiated with a parent?
+D00618 [hot_seat] {player_name}, how do you react when relatives praise {partner_name} more than you?
+D00619 [hot_seat] {player_name}, what would you most regret never saying to a parent?
+D00620 [hot_seat] {player_name}, what would you never admit your parents were right about, until tonight?
+D00621 [hot_seat] What's something about your parents you only understood this year?
+D00622 [hot_seat] {player_name}, what kindness from a relative did you only value years later?
+D00623 [hot_seat] What do you wish your parents would ask you about?
+D00624 [hot_seat] {player_name}, what did you say to a partner's parent that you wish unsaid?
+D00625 [hot_seat] Which dream have you not told your parents about yet?
+D00626 [hot_seat] What invented rule did you use to beat a younger relative?
+D00627 [hot_seat] What would you do on stage tonight if you couldn't feel embarrassed?
+D00628 [hot_seat] {player_name}, when have you used charm to dodge a fair criticism?
+D00629 [hot_seat] {player_name}, which of {partner_name}'s complaints about you is completely fair?
+D00630 [hot_seat] {player_name}, who gets the best version of you, and is that fair?
+D00631 [hot_seat] {player_name}, which small victory of yours deserves fireworks and a parade?
+D00632 [hot_seat] {player_name}, who here would get lost on the way to their own parade?
+D00633 [hot_seat] Couple under the spotlight: who initiates kisses more, and is that fair?
+D00634 [hot_seat] {player_name}, on stage, admit the pickiest thing you have judged a date for.
+D00635 [hot_seat] {player_name}, what's your most dramatic overreaction to losing a board game?
+D00636 [hot_seat] {player_name}, tell the truth: what rule of a card game have you pretended to understand for years?
+D00637 [hot_seat] {player_name}, which game are you still certain you were cheated out of?
+D00638 [hot_seat] What rule did you invent mid-game just to stop yourself losing?
+D00639 [hot_seat] What strange little game do you think you would win against absolutely everyone at the table? Let the room nominate a challenger.
+D00640 [hot_seat] {player_name}, which of your personalities shows up when a board game starts?
+D00641 [hot_seat] {player_name}, what would you write on an anniversary card if you were brutally sincere?
+D00642 [hot_seat] What's the worst game strategy you still insist is brilliant?
+D00643 [hot_seat] {player_name}, describe the queue or waiting room moment where your patience died.
+D00644 [hot_seat] {player_name}, introduce yourself as if the whole room has been waiting for you.
+D00645 [hot_seat] {player_name}, which of your promises is still waiting to happen?
+D00646 [hot_seat] {player_name}, what small thing does {partner_name} do that you secretly wait for?
+D00647 [hot_seat] {player_name}, what award would your bedroom give you, and for what?
+D00648 [hot_seat] {player_name}, give a brutally honest review of your own bedroom.
+D00649 [hot_seat] {player_name}, which person here would cope worst living with you, honestly?
+D00650 [hot_seat] Which 'self-improvement' purchase is currently gathering heroic layers of dust in your living space?
+D00651 [hot_seat] What's the strangest thing you've said to fill a silence in a lift?
+D00652 [hot_seat] Your family is writing an owner's manual for whoever ends up living with you. What goes on the warning page?
+D00653 [hot_seat] {player_name}, what would a manual for living with {partner_name} say on page one?
+D00654 [hot_seat] {player_name}, you have three floors in a lift to sell yourself as a flatmate. The table interrupts with objections.
+D00655 [hot_seat] {selected_subgroup}, expose the single most recycled cancel-at-8-PM excuse you have used on this group when the couch simply won.
+D00656 [hot_seat] {player_name}, what would the sofa say about your weekends?
+D00657 [hot_seat] {player_name}, you are stuck in a lift with three people here. Who do you pick and why?
+D00658 [hot_seat] {player_name}, who would you swap lives with here for one week, and what first?
+D00659 [hot_seat] {player_name}, if you had to tape one honest sentence to your bedroom mirror for next year's self to read every morning, what would it say?
+D00660 [hot_seat] {player_name}, what is the one thing you should never be allowed to cook again?
+D00661 [hot_seat] {player_name}, when did your cooking confidence collapse in front of an audience?
+D00662 [hot_seat] {player_name}, what is the biggest thing you let {partner_name} believe about your cooking?
+D00663 [hot_seat] Honestly, what flies out first when someone opens your kitchen plastic-container cabinet without a warning?
+D00664 [hot_seat] {player_name}, which relative's cooking has magical powers, good or strange?
+D00665 [hot_seat] {player_name}, when did you pretend to love someone's cooking and get served it again?
+D00666 [hot_seat] What kitchen habit of {partner_name}'s makes you silently count to ten before offering to help?
+D00667 [hot_seat] {player_name}, what did you buy to look like a serious hobbyist?
+D00668 [hot_seat] {player_name}, if money vanished as a concern tomorrow, what oddly specific career would you try for a year?
+D00669 [hot_seat] {player_name}, if this family were a shop, what job would you really get?
+D00670 [hot_seat] {player_name}, what would you love to be given that no shop sells? Answer only as far as you like.
+D00671 [hot_seat] {player_name}, what ridiculous luxury would you instantly keep buying even if your budget shrunk overnight?
+D00672 [hot_seat] {player_name}, what do you buy every time even though you do not need it?
+D00673 [hot_seat] {player_name}, which of your moves do you believe is still cool?
+D00674 [hot_seat] {player_name}, what would you put in a box to be opened in fifty years?
+D00675 [hot_seat] {player_name}, which of your moves still works on {partner_name} every time?
+D00676 [hot_seat] {player_name}, when did you stay somewhere too long, and what finally moved you?
+D00677 [hot_seat] Defend the weirdest random item living in your backpack or bag right now as if it belongs in a museum.
+D00678 [hot_seat] {player_name}, what did someone say that you would frame in your own gallery?
+D00679 [hot_seat] {player_name}, who was your most unlikely crush, the one a museum would never believe?
+D00680 [hot_seat] {player_name}, which person deserves a statue for getting you through a hard time?
+D00681 [hot_seat] {player_name}, which of your flirting moves deserves its own museum wing, even though it failed?
+D00682 [hot_seat] What is the funniest thing you nodded wisely at in an art museum while having zero idea what it meant?
+D00683 [hot_seat] What song do you love but never admit to your friends?
+D00684 [hot_seat] {player_name}, whose dancing would you describe as a brave choice?
+D00685 [hot_seat] When did you last get caught dancing by someone you didn't expect?
+D00686 [hot_seat] What karaoke song would instantly make you rethink giving someone a second date?
+D00687 [hot_seat] {player_name}, which person here would you never let choose the music?
+D00688 [hot_seat] When did you realise you'd been singing the wrong words for years?
+D00689 [hot_seat] {player_name}, what is your honest review of your own dancing?
+D00690 [hot_seat] {player_name}, what entrance music suits each person sitting beside you?
+D00691 [hot_seat] {player_name}, which song makes you act like you're in a music video?
+D00692 [hot_seat] {player_name}, which song on your playlist do you immediately lower the volume for when friends get in the car?
+D00693 [hot_seat] {player_name}, what is the longest you have avoided a neighbour, and how?
+D00694 [hot_seat] What's a theory about a neighbour you've never dared to test?
+D00695 [hot_seat] {player_name}, how would the group describe your game night behaviour, honestly?
+D00696 [hot_seat] {player_name}, the power is out all night. What entertainment are you providing?
+D00697 [hot_seat] What weirdly specific green flag immediately wins you over on a first night out?
+D00698 [hot_seat] What's a sound you heard at night that you still can't explain?
+D00699 [hot_seat] {player_name}, what is the weirdest harmless late-night topic rabbit hole you fell into for an hour straight?
+D00700 [hot_seat] What would your alarm clock say about your commitment to self-improvement?
+D00701 [hot_seat] What keeps your mind busy at night when everything else is quiet?
+D00702 [hot_seat] {player_name}, what happened on your first night cooking for {partner_name}?
+D00703 [hot_seat] {player_name}, what tiny mistake still pops into your head at night?
+D00704 [hot_seat] {player_name}, you have to pass one silly law before midnight or resign. What passes?
+D00705 [hot_seat] {player_name}, if you got to live inside one harmless rom-com cliché for a single Friday night, which scene would you pick?
+D00706 [hot_seat] {player_name}, which argument did you pretend to lose just to get some sleep?
+D00707 [hot_seat] What harmless little lie do you keep telling yourself every single Sunday night?
+D00708 [hot_seat] {player_name}, what is your weirdest way of getting to sleep?
+D00709 [hot_seat] What worry turned out to be nothing after you lost sleep over it?
+D00710 [hot_seat] {player_name}, which of your opinions would cause a family meeting?
+D00711 [hot_seat] {player_name}, which chance meeting changed the direction of your life?
+D00712 [hot_seat] What do you think people remember about first meeting you that you would change?
+D00713 [hot_seat] {player_name}, what would surprise your coworkers most about your weekends?
+D00714 [hot_seat] {player_name}, have you ever engineered a meeting between two people on purpose?
+D00715 [hot_seat] {player_name}, how did you handle meeting an ex when you looked your worst?
+D00716 [hot_seat] {player_name}, who here would be the worst boss, and what is their first rule?
+D00717 [hot_seat] {player_name}, what warning must your matchmaker give people before meeting you?
+D00718 [hot_seat] {player_name}, have you ever been very wrong about someone at first meeting?
+D00719 [hot_seat] {player_name}, what did you get completely wrong when meeting your partner's family?
+D00720 [hot_seat] {player_name}, tell the group about your worst moment meeting your partner's people.
+D00721 [hot_seat] {player_name}, what is your strangest method for surviving a boring meeting?
+D00722 [hot_seat] {player_name}, which person from your family's past would you most like to meet?
+D00723 [hot_seat] You are president of your partner's fan club, {player_name}. Open the meeting.
+D00724 [hot_seat] {player_name}, what did your first boss probably tell people about you?
+D00725 [hot_seat] {player_name}, how many times did you check your reflection before meeting {partner_name}?
+D00726 [hot_seat] {player_name}, what is the most "us" thing you two have ever done?
+D00727 [hot_seat] {player_name}, what romantic promise did {partner_name} make and quietly abandon?
+D00728 [hot_seat] {player_name}, when did you last say "I'm fine" and absolutely not mean it?
+D00729 [hot_seat] What absurd holiday-packing item did you haul across three states and never even pull out of the bag?
+D00730 [hot_seat] What tradition did your family invent by accident and now can't stop?
+D00731 [hot_seat] {player_name}, what's your friends' most accurate complaint about you?
+D00732 [hot_seat] {player_name}, if this room printed one hilariously accurate trophy just for you tonight, what would it say?
+D00733 [hot_seat] {player_name}, which of your achievements do you wish we would mention more?
+D00734 [hot_seat] {player_name}, whose fashion advice here would you actively avoid?
+D00735 [hot_seat] {player_name}, who is the best actor here when they are in trouble?
+D00736 [hot_seat] {player_name}, tell the person on your left one thing you admire about them.
+D00737 [hot_seat] Who in your family do you take after more than you admit?
+D00738 [hot_seat] {player_name}, who do you copy without admitting it?
+D00739 [hot_seat] {player_name}, what harmless gossip did you enjoy far more than you admitted?
+D00740 [hot_seat] {player_name}, which of your partner's habits did you secretly adopt and deny?
+D00741 [hot_seat] {player_name}, what's something {partner_name} does that you still find adorable?
+D00742 [hot_seat] What harmless quirk did you find adorable about {partner_name} on month one that now tests your patience daily?
+D00743 [hot_seat] Which question do adults keep asking you that you never know how to answer?
+D00744 [hot_seat] {player_name}, your new job wants proof of the 'advanced' skill on your CV. Which skill, and what's your live demonstration?
+D00745 [hot_seat] {player_name}, what adventure do you wish {partner_name} would talk you into, and what argument would actually work? Passing is fine.
+D00746 [hot_seat] {player_name}, what was your worst ever timing for being affectionate?
+D00747 [hot_seat] {player_name}, what have you been wanting to ask someone here for ages?
+D00748 [hot_seat] {player_name}, what did you almost say five minutes ago?
+D00749 [hot_seat] {player_name}, who should apologise to you for something from ages ago?
+D00750 [hot_seat] {player_name}, how do you know {partner_name} is pretending to agree?
+D00751 [hot_seat] {player_name}, when did your confidence completely run ahead of your knowledge?
+D00752 [hot_seat] {player_name}, what hobby did you fake to impress someone, and how long did you have to keep it going? Fiction allowed.
+D00753 [hot_seat] What's something you've never been caught doing, but almost were?
+D00754 [hot_seat] {player_name}, which person here deserves a compliment you have never said aloud?
+D00755 [hot_seat] Which thing do you insist is a skill although nobody else agrees?
+D00756 [hot_seat] What secret bold ambition are you quietly building behind the scenes that almost nobody knows about yet?
+D00757 [hot_seat] {player_name}, what are you tired of being polite about among friends?
+D00758 [hot_seat] Which promise to yourself lasted the shortest amount of time?
+D00759 [hot_seat] {player_name}, which animated TV town would you happily move into for one full summer?
+D00760 [hot_seat] {player_name}, which kiss with {partner_name} deserves its own anniversary?
+D00761 [hot_seat] {player_name}, what would {sibling_name} say is your most annoying habit?
+D00762 [hot_seat] {player_name}, what is your best excuse that nobody believes anymore?
+D00763 [hot_seat] Which household job do you do so badly that nobody asks anymore?
+D00764 [hot_seat] {player_name}, when did you lose an argument and keep arguing anyway?
+D00765 [hot_seat] {player_name}, what do you want {partner_name} to stop apologising for?
+D00766 [hot_seat] Cross-examination: who actually apologized first after your last silly argument, and who still claims they won?
+D00767 [hot_seat] {player_name}, what apology from your partner changed something between you two?
+D00768 [hot_seat] {player_name}, who would you never appoint as treasurer of this group?
+D00769 [hot_seat] {player_name}, what are you the self-appointed judge of?
+D00770 [hot_seat] What did your family do for you that you only appreciated much later?
+D00771 [hot_seat] {player_name}, what is one quiet truth about {target_name}'s loyalty or patience that you appreciate way more than you actually tell them?
+D00772 [hot_seat] {player_name}, whose approval in your family do you work hardest to win?
+D00773 [hot_seat] {player_name}, whose approval still matters to you more than it should?
+D00774 [hot_seat] From your room alone, {player_name}, what would archaeologists decide you were?
+D00775 [hot_seat] {player_name}, what is the one area where you should never be left in charge?
+D00776 [hot_seat] {player_name}, what's something {partner_name} does that you find quietly attractive precisely because they aren't trying? Let them guess which everyday moment you're thinking of.
+D00777 [hot_seat] {player_name}, which person here argues best when they are completely wrong?
+D00778 [hot_seat] {player_name}, what does your couple argue about that friends would never guess?
+D00779 [hot_seat] {player_name}, what would the last person you argued with say you got wrong?
+D00780 [hot_seat] {player_name}, what do people here assume about you that is completely wrong?
+D00781 [hot_seat] {player_name}, which date or daft dare have you wanted to try with {partner_name} but assumed they'd laugh at?
+D00782 [hot_seat] First-impression reveal! {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each admit one silly wrong assumption they made about the other pair on day one.
+D00783 [hot_seat] Which of your opinions do you know this group will attack?
+D00784 [hot_seat] {player_name}, what was your worst attempt at becoming a morning person?
+D00785 [hot_seat] {player_name}, what do you do when you want your partner's full attention?
+D00786 [hot_seat] {player_name}, what did you do to get attention when you were little?
+D00787 [hot_seat] {player_name}, when did attraction make you ignore your own good advice?
+D00788 [hot_seat] What makes someone instantly more attractive, even if it sounds ridiculous?
+D00789 [hot_seat] {player_name}, what is something you find attractive that surprises your friends?
+D00790 [hot_seat] {player_name}, what would you name your autobiography, and what's on the cover?
+D00791 [hot_seat] What was your worst autocorrect disaster that forced you to stare at the ceiling for a full hour?
+D00792 [hot_seat] {player_name}, does your sibling get away with things that you never could?
+D00793 [hot_seat] {player_name}, what would your sibling say you always got away with?
+D00794 [hot_seat] {player_name}, when did you give advice that backfired badly on someone?
+D00795 [hot_seat] {player_name}, who here would you trust least to pack your bag for a trip?
+D00796 [hot_seat] {player_name}, what is the thing you always say that we should ban?
+D00797 [hot_seat] {player_name}, give your real job title, based on what you actually do all day.
+D00798 [hot_seat] {player_name}, which animal do you secretly think you could beat in an argument?
+D00799 [hot_seat] {player_name}, have you ever befriended someone to get closer to another person?
+D00800 [hot_seat] {player_name}, how do you behave when you know you are in the wrong?
+D00801 [hot_seat] {player_name}, how do you behave in the first ten seconds of a real panic?
+D00802 [hot_seat] {player_name}, what behaviour of yours would get the loudest groan if acted out?
+D00803 [hot_seat] {player_name}, what adult belief did you fiercely defend at twenty that you laugh about completely now?
+D00804 [hot_seat] {player_name}, which person's "five more minutes" can never be believed?
+D00805 [hot_seat] {player_name}, what did {partner_name} do that nobody at this table would believe?
+D00806 [hot_seat] {player_name}, which bet or promise does {target_name} still owe you, and what would it cost to let them off?
+D00807 [hot_seat] {player_name}, how quickly would you betray us for a warm bed and breakfast?
+D00808 [hot_seat] {player_name}, who here makes you want to be better, and how so?
+D00809 [hot_seat] {player_name}, what is your partner's best asset, according to your very biased eyes?
+D00810 [hot_seat] {player_name}, describe {partner_name} getting ready, as a very biased fan.
+D00811 [hot_seat] Who was your first big crush, and what did you do about it?
+D00812 [hot_seat] {player_name}, what do you talk big about but never actually do?
+D00813 [hot_seat] {player_name}, who at the table is secretly the biggest child?
+D00814 [hot_seat] {player_name}, whose side do you secretly take in the biggest family debate?
+D00815 [hot_seat] Demonstrate or explain a bizarre micro-talent you have that will never appear on any resume.
+D00816 [hot_seat] What bizarre hill will you argue for 20 straight minutes even after realizing you are probably wrong?
+D00817 [hot_seat] {player_name}, did you ever blurt out "I love you" at a strange moment?
+D00818 [hot_seat] Name the single riskiest 'yes' you blurted out before thinking—and admit whether you'd repeat it tonight.
+D00819 [hot_seat] {player_name}, what did {partner_name} do last that made you blush?
+D00820 [hot_seat] {player_name}, you have one sentence to make {partner_name} blush. What is it?
+D00821 [hot_seat] {player_name}, what is the fastest way someone sitting in this room could accidentally make you blush in under ten words?
+D00822 [hot_seat] What's the worst timing your body has ever had?
+D00823 [hot_seat] {player_name}, which surprisingly bold thing has {partner_name} done that you loved?
+D00824 [hot_seat] What is the boldest thing you ever asked for, expecting a no, and what answer did you get?
+D00825 [hot_seat] {player_name}, what's the boldest thing you've done just to make people laugh?
+D00826 [hot_seat] {player_name}, which opinion would you defend even if everyone here booed?
+D00827 [hot_seat] {player_name}, what age milestone did you pretend did not bother you?
+D00828 [hot_seat] {player_name}, what boundary took you the longest to set?
+D00829 [hot_seat] {player_name}, what do you brag about when {partner_name} is out of the room?
+D00830 [hot_seat] {player_name}, what did you brag about and then immediately fail at?
+D00831 [hot_seat] {player_name}, when did you brag about something and get asked to prove it?
+D00832 [hot_seat] {player_name}, when you are overwhelmed, do you want {partner_name} to brainstorm fixes right away or just sit beside you and listen?
+D00833 [hot_seat] {player_name}, who made you feel brave when you needed it?
+D00834 [hot_seat] {player_name}, when did {partner_name} surprise you by being braver than expected?
+D00835 [hot_seat] {player_name}, when have you been braver in love than anyone expected?
+D00836 [hot_seat] {player_name}, what's one thing you'd like to get braver at this year?
+D00837 [hot_seat] {player_name}, whose bravery story do you believe the least?
+D00838 [hot_seat] {player_name}, who gets away with breaking rules in this family?
+D00839 [hot_seat] {player_name}, which of your couple rules do you secretly break?
+D00840 [hot_seat] What personal line or secret deal-breaker do you quietly judge people by without ever announcing it aloud?
+D00841 [hot_seat] {player_name}, which animal are you most like before breakfast?
+D00842 [hot_seat] {player_name}, what do you secretly believe you would be brilliant at if anyone asked?
+D00843 [hot_seat] {player_name}, what is one thing you insist you could have been brilliant at?
+D00844 [hot_seat] {player_name}, if this group broke apart, what would you say caused it?
+D00845 [hot_seat] {player_name}, plan your dream anniversary with {partner_name} on a tiny budget, now.
+D00846 [hot_seat] {player_name}, which gesture deserves the award for best romance on a tiny budget?
+D00847 [hot_seat] {player_name}, what part of you do you think this group helped to build?
+D00848 [hot_seat] {player_name}, what was your most ridiculous attempt to bump into {partner_name} "accidentally"?
+D00849 [hot_seat] {player_name}, what happened the time you tried to calm everyone and made it worse?
+D00850 [hot_seat] {player_name}, which family rule would you cancel today and why?
+D00851 [hot_seat] {player_name}, what would you finally start if failing carried no embarrassment?
+D00852 [hot_seat] {player_name}, when you catch someone looking, what do you do next?
+D00853 [hot_seat] Which adult's catchphrase have you caught yourself saying?
+D00854 [hot_seat] {player_name}, when did you pretend to have plans and get caught at home?
+D00855 [hot_seat] {player_name}, what was the longest silence you have caused at a family table?
+D00856 [hot_seat] {player_name}, which of {partner_name}'s smiles is your favourite, and what causes it?
+D00857 [hot_seat] {player_name}, what makes you certain your partner is on your side?
+D00858 [hot_seat] {player_name}, what would {target_name} be world champion of, if complaining counted?
+D00859 [hot_seat] {player_name}, which friend has changed you for the better, and how?
+D00860 [hot_seat] {player_name}, which household crime would you charge {partner_name} with today?
+D00861 [hot_seat] {player_name}, which of your charms has {partner_name} become completely immune to?
+D00862 [hot_seat] {player_name}, what is the cheapest thing you have proudly passed off as expensive?
+D00863 [hot_seat] {player_name}, which memory of your partner still makes your cheeks warm?
+D00864 [hot_seat] {player_name}, what is the cheekiest thought you have had about your partner this week?
+D00865 [hot_seat] {player_name}, when did someone at this table cheer you up without knowing?
+D00866 [hot_seat] {player_name}, confess the cheesiest thought you have had about {partner_name} this month.
+D00867 [hot_seat] {player_name}, what is the cheesiest thing you have honestly meant?
+D00868 [hot_seat] {player_name}, describe the date you secretly want but think sounds too cheesy.
+D00869 [hot_seat] {player_name}, who here deserves the title of Chief Worrier?
+D00870 [hot_seat] {player_name}, what were you like as a child that nobody here would guess?
+D00871 [hot_seat] {player_name}, what's the most painfully obvious clue that you're crushing on someone — even when you swear you're acting totally chill?
+D00872 [hot_seat] {player_name}, what role does your family give you that you never chose?
+D00873 [hot_seat] {player_name}, when did you enjoy being chosen over another friend a bit too much?
+D00874 [hot_seat] Chosen couple: what habit did you each pretend not to mind for months?
+D00875 [hot_seat] Who is the single friend in this circle you would ring at 2 AM for an urgent mission with zero questions asked, and why?
+D00876 [hot_seat] {player_name}, what are you quietly proud of that nobody clapped for?
+D00877 [hot_seat] {player_name}, which of your habits has this group clearly caught from you?
+D00878 [hot_seat] {player_name}, which rule was clearly invented because of you?
+D00879 [hot_seat] {player_name}, give your best closing argument for why you deserve a second date.
+D00880 [hot_seat] {player_name}, which argument ended up making you feel closer than before?
+D00881 [hot_seat] {player_name}, what excuse have you invented just to sit closer to {partner_name}?
+D00882 [hot_seat] {player_name}, what is one quiet thing you brag about {partner_name} to your closest friends when they are not in the room?
+D00883 [hot_seat] {player_name}, which role do you usually get cast in with friends — the fixer, the clown, or the listener — and when does it feel tiring?
+D00884 [hot_seat] {player_name}, what was your clumsiest attempt at flirting with your partner?
+D00885 [hot_seat] {player_name}, what's a coincidence you still can't quite explain?
+D00886 [hot_seat] Which coincidence in your life still feels suspiciously well planned?
+D00887 [hot_seat] Which dream keeps coming back, and what do you think it wants?
+D00888 [hot_seat] Defend your most unpopular snack combination as if your honour depended on it.
+D00889 [hot_seat] Who did you once mistake for someone else and fully commit to?
+D00890 [hot_seat] {player_name}, what is the group's most common complaint about you, in your words?
+D00891 [hot_seat] {player_name}, which friend do you compare yourself with, and who is winning?
+D00892 [hot_seat] Who is your longest-running rival who has no idea you're competing?
+D00893 [hot_seat] {player_name}, which two people here are secretly competing with each other?
+D00894 [hot_seat] {player_name}, when did your competitive side make {partner_name} stop playing?
+D00895 [hot_seat] {player_name}, what are you weirdly competitive about for no good reason?
+D00896 [hot_seat] {player_name}, which person here gives compliments that sound like complaints?
+D00897 [hot_seat] {player_name}, what would you tell {sibling_name} they got completely wrong about you?
+D00898 [hot_seat] {player_name}, what do your friends get completely wrong about you?
+D00899 [hot_seat] {player_name}, what compliment makes you squirm the most?
+D00900 [hot_seat] What's a compliment you still think about, {player_name}?
+D00901 [hot_seat] {player_name}, what would you happily compromise on for {partner_name}, and what never?
+D00902 [hot_seat] {player_name}, confess a time you let someone take the blame.
+D00903 [hot_seat] {player_name}, what have you lost that you still have not confessed to losing?
+D00904 [hot_seat] {player_name}, what's the most confident wrong answer you've ever given?
+D00905 [hot_seat] {player_name}, what do you act confident about but secretly guess?
+D00906 [hot_seat] When did you last walk confidently the wrong way and refuse to turn back?
+D00907 [hot_seat] What did you confidently teach someone that was completely wrong?
+D00908 [hot_seat] What's the longest you've continued a mistake because correcting it felt weird?
+D00909 [hot_seat] What did you once think made someone cool that you now find boring?
+D00910 [hot_seat] {player_name}, when did you try to look cool and fail instantly?
+D00911 [hot_seat] {player_name}, what would your ten-year-old self think is cool about you now?
+D00912 [hot_seat] {player_name}, describe the exact moment you stopped playing it cool with {partner_name}.
+D00913 [hot_seat] {player_name}, what lie about yourself has become too old to correct?
+D00914 [hot_seat] Which grown-up saying turned out to be annoyingly correct?
+D00915 [hot_seat] {player_name}, what secret of yours was guessed correctly and you still denied?
+D00916 [hot_seat] When did being kind cost you something, and would you do it again?
+D00917 [hot_seat] {player_name}, what's the last thing you bragged about and couldn't prove?
+D00918 [hot_seat] {player_name}, name the thing you would do if nobody's opinion counted tonight.
+D00919 [hot_seat] {player_name}, which flirty moment would you replay once with more courage?
+D00920 [hot_seat] Pick one person to defend you in court over eating the last slice.
+D00921 [hot_seat] {player_name}, when a friend is wrong in public, do you correct them or cover?
+D00922 [hot_seat] What completely random three-word phrase makes {target_name} crack up instantly while confusing everyone else?
+D00923 [hot_seat] {player_name}, who here gets too little credit, and who gets far too much?
+D00924 [hot_seat] {player_name}, what's your sibling's worst crime that went unpunished?
+D00925 [hot_seat] {player_name}, what did you once overreact to so badly you still cringe?
+D00926 [hot_seat] What tiny decision can you turn into a whole crisis?
+D00927 [hot_seat] {player_name}, which habit do you criticise in {target_name} but secretly envy?
+D00928 [hot_seat] {player_name}, how does {partner_name} get your attention from across a crowded room?
+D00929 [hot_seat] {player_name}, which friend here noticed your crush on {partner_name} before you did?
+D00930 [hot_seat] {player_name}, how do you signal to {partner_name} that you want a cuddle right now?
+D00931 [hot_seat] {player_name}, what small victory did you celebrate like you won a world cup?
+D00932 [hot_seat] What's the most curious thing you've overheard and never followed up?
+D00933 [hot_seat] {player_name}, what's the most unhinged first-date red flag you stayed through purely because you were curious how weird the evening could get?
+D00934 [hot_seat] What is the most unhinged nickname currently saved for a friend or sibling in your contacts list?
+D00935 [hot_seat] {player_name}, are you more dangerous at the start of an evening or the end?
+D00936 [hot_seat] {player_name}, what did {partner_name} do recently that you found dangerously charming?
+D00937 [hot_seat] {player_name}, how did you hint you wanted a kiss before you dared ask?
+D00938 [hot_seat] {player_name}, what is the single most daring romantic move you have ever pulled off — and would you do it again tonight?
+D00939 [hot_seat] What do you daydream about being brilliant at when nobody is asking?
+D00940 [hot_seat] {player_name}, what ordinary future Sunday with {partner_name} do you already daydream about whenever life gets hectic?
+D00941 [hot_seat] {player_name}, what did you decide about {partner_name} long before you told anyone?
+D00942 [hot_seat] Which rule at home will you keep, and which will you delete forever?
+D00943 [hot_seat] {player_name}, what have your friends seen you do for love that you deny?
+D00944 [hot_seat] If your family described you in one story, which would they pick?
+D00945 [hot_seat] {player_name}, choose a person here and say what they deserve more of.
+D00946 [hot_seat] {player_name}, what do you still believe about love despite the evidence?
+D00947 [hot_seat] {player_name}, what praise did you accept for something you didn't do?
+D00948 [hot_seat] When did you insist you knew the way and clearly didn't?
+D00949 [hot_seat] {player_name}, how did you get out of the last thing you didn't want to do?
+D00950 [hot_seat] {player_name}, where do you two differ most, and why does it work?
+D00951 [hot_seat] {player_name}, what is the difference between how you flirt and how you think you flirt?
+D00952 [hot_seat] {player_name}, what do you suspect your siblings remember differently from you?
+D00953 [hot_seat] {player_name}, whose phrase have you caught yourself using even though the two of you speak completely differently?
+D00954 [hot_seat] What would you do differently if you stopped worrying about looking silly?
+D00955 [hot_seat] {player_name}, when were you the difficult one and blamed everyone else?
+D00956 [hot_seat] What do you think your friends would never guess you find difficult?
+D00957 [hot_seat] {player_name}, when have you been the difficult one on a group trip?
+D00958 [hot_seat] {player_name}, what would you defend even if everyone at this table disagreed?
+D00959 [hot_seat] {player_name}, what kind of kiss from your partner ends any disagreement?
+D00960 [hot_seat] {player_name}, describe something {partner_name} does that is clearly affection disguised as a complaint.
+D00961 [hot_seat] {player_name}, how quickly can your partner distract you, and using what?
+D00962 [hot_seat] {player_name}, have you ever pretended not to hear your name to dodge a job?
+D00963 [hot_seat] What's something you've forgiven that the other person doesn't know about?
+D00964 [hot_seat] {player_name}, which of us is all talk when something actually needs doing?
+D00965 [hot_seat] {player_name}, when {partner_name} tells a long story, what are you really doing?
+D00966 [hot_seat] {player_name}, what's one "harmless" habit of {friend_name} that you've learned to survive only by pretending you don't notice it?
+D00967 [hot_seat] {player_name}, which family story about you do you doubt ever happened?
+D00968 [hot_seat] {player_name}, who is the most dramatic here when they do not get their way?
+D00969 [hot_seat] If one locked drawer of yours opened tonight, what would raise questions?
+D00970 [hot_seat] {player_name}, what is the strangest thing in your bag, drawer or pocket right now?
+D00971 [hot_seat] {player_name}, whose help do you dread a little, even though it is kind?
+D00972 [hot_seat] {player_name}, what is one dream you have had more than once?
+D00973 [hot_seat] {player_name}, which compliment would make you drop everything and kiss {partner_name}?
+D00974 [hot_seat] {player_name}, which hint have you dropped repeatedly that {partner_name} still misses?
+D00975 [hot_seat] {player_name}, what do you miss that you were eager to escape at the time?
+D00976 [hot_seat] {player_name}, what did {partner_name} say early on that you still think about?
+D00977 [hot_seat] {player_name}, whose laugh do you try hardest to earn?
+D00978 [hot_seat] {player_name}, what heroic title do you believe you have already earned at home?
+D00979 [hot_seat] {player_name}, who was your first crush, and what on earth did you like?
+D00980 [hot_seat] {player_name}, who between you is more easily flustered? Prove it now.
+D00981 [hot_seat] What do people assume is easy for you that actually takes real effort?
+D00982 [hot_seat] {player_name}, have you ever taken the easy job and acted like it was hard?
+D00983 [hot_seat] {player_name}, what do people here think is easy for you that is not?
+D00984 [hot_seat] {player_name}, which story about your past do you edit every time?
+D00985 [hot_seat] What is the longest you have spent editing a simple three-word reply so it sounded effortlessly chill?
+D00986 [hot_seat] {player_name}, what will you two inevitably argue about at eighty?
+D00987 [hot_seat] At eighty, {player_name}, which complaint will you take all the way to parliament?
+D00988 [hot_seat] {player_name}, what's your most elaborate way of avoiding small talk?
+D00989 [hot_seat] What's the most elaborate lie you've told to leave a conversation politely?
+D00990 [hot_seat] {player_name}, what's the most elaborate plan you made for something tiny?
+D00991 [hot_seat] {player_name}, what did {partner_name} get right about you before anyone else?
+D00992 [hot_seat] {player_name}, when did an animal completely embarrass you?
+D00993 [hot_seat] Which grown-up caught you doing something embarrassing but harmless?
+D00994 [hot_seat] {player_name}, what would {target_name} do in an emergency that would make it worse?
+D00995 [hot_seat] {player_name}, what compliment are you brave enough to give someone here now?
+D00996 [hot_seat] {player_name}, which of your life skills came entirely from guesswork?
+D00997 [hot_seat] {player_name}, what part of your future excites you and scares you equally?
+D00998 [hot_seat] {player_name}, did you ever plan an escape from your first date together?
+D00999 [hot_seat] {player_name}, how would you win someone back using only one evening?
+D01000 [hot_seat] {target_name}, which household job does your partner claim to be the expert in, with the least evidence?
+D01001 [hot_seat] {player_name}, do you think you are the favourite, and what is your evidence?
+D01002 [hot_seat] {player_name}, who started flirting first, and give the group your evidence.
+D01003 [hot_seat] {player_name}, which of your own stories do you exaggerate the most, and why?
+D01004 [hot_seat] {player_name}, what would your partner say you exaggerate every single time?
+D01005 [hot_seat] {player_name}, what family story do you suspect has been exaggerated?
+D01006 [hot_seat] {player_name}, what exaggerated story about {partner_name} do your friends love repeating even though half the details got embellished?
+D01007 [hot_seat] {player_name}, how can you tell {partner_name} disagrees even if they haven't said anything yet? Offer a harmless example and ask what they notice about you, too.
+D01008 [hot_seat] {player_name}, what is the worst gift you and {partner_name} exchanged with total confidence?
+D01009 [hot_seat] {player_name}, pitch the date idea only you are excited about.
+D01010 [hot_seat] Who in your life would win a contest for most exhausting goodbyes?
+D01011 [hot_seat] {player_name}, expose the exact smooth lie you last used to escape a painfully boring hangout.
+D01012 [hot_seat] {player_name}, which of your facial expressions deserves its own name?
+D01013 [hot_seat] {player_name}, which memory do you and {partner_name} argue about the facts of?
+D01014 [hot_seat] {player_name}, when did your plan fail exactly the way someone warned you?
+D01015 [hot_seat] {player_name}, which fairy tale character behaves most like you before breakfast?
+D01016 [hot_seat] {player_name}, what move of yours does {partner_name} fall for every single time?
+D01017 [hot_seat] {player_name}, what is the one line in your bio that would be total false advertising?
+D01018 [hot_seat] {player_name}, what did you believe about adults that turned out completely false?
+D01019 [hot_seat] What would you like to be the first in your family to do?
+D01020 [hot_seat] {player_name}, what's the boldest thing you've said to someone you fancied?
+D01021 [hot_seat] {player_name}, what is the longest you pretended to agree with someone you fancied?
+D01022 [hot_seat] What's a harmless fantasy date you've never admitted wanting?
+D01023 [hot_seat] {player_name}, what is the boldest bluff you ever pulled to knock fifty rupees off an auto fare?
+D01024 [hot_seat] {player_name}, what makes you lose interest faster than anything else?
+D01025 [hot_seat] {player_name}, who here keeps count of every favour they do?
+D01026 [hot_seat] {player_name}, what face does {partner_name} make just before asking a favour?
+D01027 [hot_seat] {player_name}, what have you never asked a friend because you fear the answer?
+D01028 [hot_seat] {player_name}, what have you agreed to from pure fear of seeming boring?
+D01029 [hot_seat] {player_name}, which dating red flag of yours would you list as a feature?
+D01030 [hot_seat] {player_name}, when did you feel most looked after without asking for it?
+D01031 [hot_seat] {player_name}, what would you never want your partner to feel because of you?
+D01032 [hot_seat] {player_name}, describe the person you were the first time you fell for someone.
+D01033 [hot_seat] {player_name}, which everyday object do you have a personal feud with?
+D01034 [hot_seat] {player_name}, what did you hide about yourself for the first few months?
+D01035 [hot_seat] {player_name}, what survival skill have you only ever learned from films?
+D01036 [hot_seat] {player_name}, what did you think {partner_name} would never find out about your habits?
+D01037 [hot_seat] {player_name}, whose "I am fine" do you never believe?
+D01038 [hot_seat] {player_name}, how does {partner_name} know you are pretending to be fine?
+D01039 [hot_seat] {player_name}, when were you left out of a plan and acted fine?
+D01040 [hot_seat] {player_name}, which of us would you never ask to help you fix something?
+D01041 [hot_seat] Which of your flaws do you keep trying to sell as a strength?
+D01042 [hot_seat] {player_name}, which flaw do you keep finding weirdly attractive even though you know better?
+D01043 [hot_seat] {player_name}, what makes you lose interest halfway through a flirtation?
+D01044 [hot_seat] {player_name}, what is the flirtiest thing you have ever said with a straight face?
+D01045 [hot_seat] {player_name}, what would you risk looking foolish to do for {partner_name}?
+D01046 [hot_seat] {player_name}, look at {partner_name} and say what you are most grateful they forgave.
+D01047 [hot_seat] {player_name}, what would your future partner have to forgive early on?
+D01048 [hot_seat] {player_name}, what do your friends always forgive that others would not?
+D01049 [hot_seat] What would you like to be forgiven for by your sibling?
+D01050 [hot_seat] What have you forgiven someone for without ever telling them?
+D01051 [hot_seat] {player_name}, which memory would you give {partner_name} if they forgot everything else?
+D01052 [hot_seat] {player_name}, read the one-star review a former flatmate would leave about you. Then write the owner's reply.
+D01053 [hot_seat] {player_name}, which person's drama do you quietly look forward to?
+D01054 [hot_seat] {player_name}, what part of growing up are you actually looking forward to?
+D01055 [hot_seat] {player_name}, have you ever fought for a bill and then regretted winning?
+D01056 [hot_seat] {player_name}, what have you done for your partner that they never found out about?
+D01057 [hot_seat] {player_name}, who is your friendly rival, and do they even know?
+D01058 [hot_seat] {player_name}, what opinion about friendship might start an argument here?
+D01059 [hot_seat] {player_name}, how did you talk your way out of something you fully deserved?
+D01060 [hot_seat] What's the worst present you gave, fully believing it was brilliant?
+D01061 [hot_seat] {player_name}, when did you laugh at something that was not meant to be funny?
+D01062 [hot_seat] {player_name}, when did you have to keep smiling while furious inside?
+D01063 [hot_seat] Which secret code or made-up word did you once think was genius?
+D01064 [hot_seat] Which of your "genius" ideas should never have left your head?
+D01065 [hot_seat] {player_name}, when did {partner_name} see you at your worst and stay gentle?
+D01066 [hot_seat] Real talk, {player_name}: what true compliment does {partner_name} laugh off too quickly that you wish they genuinely accepted?
+D01067 [hot_seat] {player_name}, what has another couple here done that you found genuinely sweet?
+D01068 [hot_seat] {player_name}, which quiet moment with {partner_name} felt more romantic than any big gesture?
+D01069 [hot_seat] {player_name}, who taught you the most without ever giving a lesson?
+D01070 [hot_seat] What's the worst excuse you've ever given for being home late?
+D01071 [hot_seat] {player_name}, what did you quit that you are glad you quit?
+D01072 [hot_seat] What is one goal you are scared to say out loud in case it fails?
+D01073 [hot_seat] Confession time, {player_name}: what goofy nervous habit did you try hiding during your very first month hanging out with {partner_name}?
+D01074 [hot_seat] {player_name}, have you ever been caught gossiping by the person themselves?
+D01075 [hot_seat] {player_name}, what grand gesture do you secretly want to perform for {partner_name}?
+D01076 [hot_seat] {player_name}, how would you describe {partner_name} to your future grandchildren?
+D01077 [hot_seat] {player_name}, who adapts more between you, and is the other one grateful?
+D01078 [hot_seat] {player_name}, who do you think of when something great happens?
+D01079 [hot_seat] {player_name}, what thing do you do badly but insist you're great at?
+D01080 [hot_seat] {player_name}, who outside your home looked out for you while you grew up, and how did you notice?
+D01081 [hot_seat] {player_name}, whose side do you secretly take in the group's longest argument?
+D01082 [hot_seat] {player_name}, what did you learn from growing up with {sibling_name}?
+D01083 [hot_seat] {player_name}, tell us which grown-up here was most likely a naughty child.
+D01084 [hot_seat] What's a grudge you're enjoying far too much to give up?
+D01085 [hot_seat] {player_name}, what's the longest you've kept a silly grudge, and against what?
+D01086 [hot_seat] {player_name}, which wildly unfair gully cricket rule did you defend loudest purely because it helped you win?
+D01087 [hot_seat] {player_name}, which couple here has a habit you secretly want for yours?
+D01088 [hot_seat] What's the worst haircut you defended as intentional?
+D01089 [hot_seat] {player_name}, how dramatic do you become when {partner_name} does not notice your haircut?
+D01090 [hot_seat] {player_name}, what is one wrong first impression people almost always get about you until they hang out with you longer?
+D01091 [hot_seat] {player_name}, what have you and {partner_name} been keeping from this group, happily?
+D01092 [hot_seat] {player_name}, what small habit could you happily watch someone do for years?
+D01093 [hot_seat] {player_name}, what hard truth did {partner_name} tell you that you needed?
+D01094 [hot_seat] {player_name}, what compliment do you find hardest to believe?
+D01095 [hot_seat] {player_name}, what do you find hardest to ask for help with?
+D01096 [hot_seat] {player_name}, what is the hardest honest thing you ever told a friend?
+D01097 [hot_seat] {player_name}, when are you hardest to love, and what does {partner_name} do?
+D01098 [hot_seat] Which nickname have you worked hardest to make people forget, {player_name}?
+D01099 [hot_seat] {player_name}, who would be your accomplice here, and for what harmless plan?
+D01100 [hot_seat] {player_name}, which couple here would you hate to face in a quiz, and why?
+D01101 [hot_seat] {player_name}, what did you say on an early date that still haunts you?
+D01102 [hot_seat] {player_name}, which friend here heard about {partner_name} first, and what did you gush?
+D01103 [hot_seat] {player_name}, what story do you tell that gets more heroic every time?
+D01104 [hot_seat] {player_name}, what did you once think was very grown-up and now find hilarious?
+D01105 [hot_seat] {player_name}, what did {partner_name} get hilariously wrong on your first celebration together?
+D01106 [hot_seat] One couple faces the table: which of you would the others hire first?
+D01107 [hot_seat] {player_name}, what's the worst time you've had to hold in a laugh?
+D01108 [hot_seat] {player_name}, it is your dating bio with total honesty switched on. Read it.
+D01109 [hot_seat] {player_name}, when did your honesty come out much harsher than you meant?
+D01110 [hot_seat] {player_name}, what were you really hoping would happen the first evening you were alone together?
+D01111 [hot_seat] {player_name}, what did you say at 2am that you hoped was forgotten?
+D01112 [hot_seat] What's one question you hope nobody at this table ever asks you?
+D01113 [hot_seat] {player_name}, what do you wear when you hope your partner notices?
+D01114 [hot_seat] {player_name}, what would {partner_name} be hopeless without you for?
+D01115 [hot_seat] {player_name}, what is your most hopeless flirting move, demonstrated if you dare?
+D01116 [hot_seat] {player_name}, what was the last gesture that made you hopelessly soft?
+D01117 [hot_seat] Real-talk hot seat: what is one best-friend ritual you refuse to drop even when life gets packed with relationship plans?
+D01118 [hot_seat] {player_name}, what silly thing does {partner_name} do that you find weirdly hot?
+D01119 [hot_seat] {player_name}, what did you first think of your partner's sense of humour, honestly?
+D01120 [hot_seat] {player_name}, which underrated trait about {target_name} deserves way more hype from everyone else?
+D01121 [hot_seat] Which warning from an adult did you ignore and then completely agree with?
+D01122 [hot_seat] Who did you have imaginary arguments with as a child, and did you win?
+D01123 [hot_seat] {player_name}, imitate how you sounded the first time you asked {partner_name} out.
+D01124 [hot_seat] {player_name}, who taught you something important without realising it?
+D01125 [hot_seat] {player_name}, what would {partner_name} say you are impossible about before breakfast?
+D01126 [hot_seat] {player_name}, what did your friends catch you doing to impress {partner_name}?
+D01127 [hot_seat] {player_name}, what was your worst attempt at impressing someone you liked?
+D01128 [hot_seat] {player_name}, what was your first impression of this group that turned out wrong?
+D01129 [hot_seat] What's something in your home that you'd hate anyone to move an inch?
+D01130 [hot_seat] {player_name}, who here takes losing worst, including you in the ranking?
+D01131 [hot_seat] {player_name}, which instruction did you fake understanding until the very end?
+D01132 [hot_seat] {player_name}, how insufferable were you to friends when {partner_name} first liked you back?
+D01133 [hot_seat] {player_name}, did you ever fake a shared interest just to sit beside them?
+D01134 [hot_seat] {player_name}, when do you fake interest, and how would we spot it?
+D01135 [hot_seat] {player_name}, which job interview answer of yours still makes you want to hide?
+D01136 [hot_seat] {player_name}, which person here intimidated you at first, and why?
+D01137 [hot_seat] {player_name}, what would you investigate in your own family if you dared?
+D01138 [hot_seat] Which tiny thing makes you irrationally competitive, {player_name}?
+D01139 [hot_seat] {player_name}, what do you secretly hope someone finds irresistible about you?
+D01140 [hot_seat] {player_name}, confess the moment you acted jealous of your partner's hobby.
+D01141 [hot_seat] {player_name}, have you ever been jealous of a friend's new friend? Tell it.
+D01142 [hot_seat] {player_name}, who here laughs at their own jokes before finishing them?
+D01143 [hot_seat] {player_name}, which of your "I was just joking" moments was not a joke?
+D01144 [hot_seat] {player_name}, defend your most ridiculous habit to the jury.
+D01145 [hot_seat] {player_name}, what is your flatmate or family's most justified complaint about you?
+D01146 [hot_seat] What is the dumbest 'treat yourself' purchase you justified with wildly made-up girl-math or boy-math?
+D01147 [hot_seat] {player_name}, rank {partner_name}'s hug, kiss and wink, and justify the order.
+D01148 [hot_seat] {player_name}, what is the kindest thing someone here has done when you failed?
+D01149 [hot_seat] What is the kindest thing you have done that no one found out about?
+D01150 [hot_seat] {player_name}, what is the kindest thing you did that landed completely wrong?
+D01151 [hot_seat] {player_name}, when did someone's kindness catch you completely off guard?
+D01152 [hot_seat] {player_name}, when were you the last to learn something everyone else knew?
+D01153 [hot_seat] {player_name}, what argument did you defend long after you knew you had lost?
+D01154 [hot_seat] {player_name}, what did you think of {partner_name} before you actually knew them?
+D01155 [hot_seat] {player_name}, what do you wish people here knew without you saying it?
+D01156 [hot_seat] {player_name}, what warning label should your partner come with?
+D01157 [hot_seat] {player_name}, where does your flirting land on a scale from expert to emergency?
+D01158 [hot_seat] {player_name}, what do you think {partner_name} has been quietly planning lately?
+D01159 [hot_seat] What do you think will make you laugh about this year later?
+D01160 [hot_seat] {player_name}, whose "five minutes away" should be punishable by law?
+D01161 [hot_seat] {player_name}, which of your friends would be the worst in-law, and why?
+D01162 [hot_seat] {player_name}, which nickname from home do you hope never leaks to your friends?
+D01163 [hot_seat] {player_name}, what do you want people to say about you when you leave a room?
+D01164 [hot_seat] {player_name}, who do you think talks about you most when you leave the room?
+D01165 [hot_seat] {player_name}, which friend's advice has led you into the silliest trouble?
+D01166 [hot_seat] What's the worst thing you've said thinking the person had left?
+D01167 [hot_seat] Who here would you never lend anything to again, and what happened?
+D01168 [hot_seat] {player_name}, what are you prouder of than you let on?
+D01169 [hot_seat] {player_name}, what would {partner_name} win a lifetime achievement award for in your relationship?
+D01170 [hot_seat] {player_name}, which person in your family likes {partner_name} more than you?
+D01171 [hot_seat] {player_name}, name one thing you are objectively better at, with {partner_name} listening.
+D01172 [hot_seat] {player_name}, how do you fake listening, and does your partner fall for it?
+D01173 [hot_seat] {partner_name} is listening: what would you thank them for that they never notice?
+D01174 [hot_seat] What's the harshest thing a little kid has ever told you?
+D01175 [hot_seat] What did you confidently get wrong in front of everyone and never live down?
+D01176 [hot_seat] If the group opened a locked folder titled 'Things You Almost Did,' what single harmless story sits right on top?
+D01177 [hot_seat] {player_name}, rank the three loudest people here and defend it.
+D01178 [hot_seat] {player_name}, what would you never change about how {partner_name} loves you?
+D01179 [hot_seat] {player_name}, what is your partner's most lovable way of being annoying?
+D01180 [hot_seat] {player_name}, what is your favourite memory of being looked after when you were low?
+D01181 [hot_seat] {player_name}, name one tiny thing {partner_name} does completely on autopilot that still makes you think, 'yep, I really got lucky.'
+D01182 [hot_seat] {player_name}, whose jokes do you laugh at mainly to be polite?
+D01183 [hot_seat] {player_name}, who is lower maintenance between you? Choose carefully and defend it.
+D01184 [hot_seat] {player_name}, when did you insist you could manage alone and very much could not?
+D01185 [hot_seat] {player_name}, which animal would you trust to manage your life, and why?
+D01186 [hot_seat] {player_name}, when did your best manners completely abandon you?
+D01187 [hot_seat] {player_name}, which of us would be the first you'd leave on Mars, kindly of course?
+D01188 [hot_seat] {player_name}, what totally useless skill are you unreasonably proud of mastering—like catching popcorn or whistling sideways?
+D01189 [hot_seat] {player_name}, what is your loudest opinion about something that does not matter?
+D01190 [hot_seat] {player_name}, what would you try tomorrow if being bad at it did not matter?
+D01191 [hot_seat] Whose "well done" matters to you more than you let on?
+D01192 [hot_seat] {player_name}, what look from {partner_name} means you should both leave early?
+D01193 [hot_seat] {player_name}, how long can you hold your partner's stare before melting?
+D01194 [hot_seat] {player_name}, which family member would you never trust to choose your clothes?
+D01195 [hot_seat] {player_name}, why are you the most valuable member here, in ten seconds?
+D01196 [hot_seat] {player_name}, what honest warning would you give a new member of this group?
+D01197 [hot_seat] What's your most memorable moment of crying over something ridiculous?
+D01198 [hot_seat] {player_name}, what did you invent as a child that your family still mentions?
+D01199 [hot_seat] {player_name}, if you merged everything you own tomorrow, what would {partner_name} still refuse to share? They reveal whether you are right.
+D01200 [hot_seat] {player_name}, who in this house makes the most mess and blames others?
+D01201 [hot_seat] {player_name}, which greeting or handshake have you completely messed up?
+D01202 [hot_seat] {player_name}, what would your friends say changed first once you met {partner_name}?
+D01203 [hot_seat] {player_name}, what's your secret method for looking busy?
+D01204 [hot_seat] {player_name}, which of us do you manage, and what is your method?
+D01205 [hot_seat] {player_name}, who do you become when {partner_name} is mildly disappointed in you?
+D01206 [hot_seat] {player_name}, when did you change your mind about someone completely?
+D01207 [hot_seat] {player_name}, what's the most ridiculous thing you've practised in the mirror?
+D01208 [hot_seat] {player_name}, which friend deserves a public award tonight, and for what mischief?
+D01209 [hot_seat] {player_name}, what is the funniest sign you totally misread as flirting when someone was just being polite?
+D01210 [hot_seat] What part of being the eldest, youngest or only child gets misunderstood?
+D01211 [hot_seat] {player_name}, whose name do you mix up, and what do they do about it?
+D01212 [hot_seat] {player_name}, choose someone and tell them what they are too modest about.
+D01213 [hot_seat] {player_name}, what do you most want your partner to be less modest about?
+D01214 [hot_seat] {player_name}, which gets you into more trouble, your eyes or your mouth?
+D01215 [hot_seat] {player_name}, who made the first move, and was it really you?
+D01216 [hot_seat] {player_name}, friends want to know: who made the first move, really?
+D01217 [hot_seat] What did you learn from someone you did not even like much?
+D01218 [hot_seat] {player_name}, which family member's forward videos pushed you closest to muting the group for twelve months?
+D01219 [hot_seat] {player_name}, what do you nag others about while doing it yourself?
+D01220 [hot_seat] {player_name}, what do you nag about that even you find tiring?
+D01221 [hot_seat] Plan each other's evening! {couple_1_player_1} & {couple_1_player_2} pitch a dream Saturday date for {couple_2_player_1} & {couple_2_player_2} — then score how accurately they nailed the vibe!
+D01222 [hot_seat] {player_name}, describe your favourite kiss with {partner_name} without naming the place.
+D01223 [hot_seat] {player_name}, narrate the first time {partner_name} made you laugh until helpless.
+D01224 [hot_seat] {player_name}, what small thing does {partner_name} do that deserves a national holiday?
+D01225 [hot_seat] {player_name}, have you ever nearly said "I love you" too early? Explain.
+D01226 [hot_seat] {player_name}, which friendship did you nearly lose, and what saved it?
+D01227 [hot_seat] {player_name}, how often is your "nearly ready" actually true?
+D01228 [hot_seat] {player_name}, what coincidence in your life still feels a bit too neat?
+D01229 [hot_seat] What name did you give something that did not need a name?
+D01230 [hot_seat] {player_name}, who would you send to negotiate with the aliens, hoping they keep them?
+D01231 [hot_seat] {player_name}, when did you want to say I love you and lose your nerve?
+D01232 [hot_seat] {player_name}, what is one thing you are still nervous to ask your partner?
+D01233 [hot_seat] What were you most nervous to be honest about, and how did they react?
+D01234 [hot_seat] {player_name}, what is the first thing you do when attracted to someone new?
+D01235 [hot_seat] {player_name}, which unspoken rule of this group would a newcomer break first?
+D01236 [hot_seat] {player_name}, why {partner_name}? Answer without "nice", "funny" or "kind".
+D01237 [hot_seat] {player_name}, who here can get you to do anything by asking nicely?
+D01238 [hot_seat] {player_name}, what nickname would you give each grown-up here?
+D01239 [hot_seat] {player_name}, what everyday skill would you immediately check your global ranking for? Let the table nominate the person from this room who would beat you.
+D01240 [hot_seat] {player_name}, what did you genuinely believe about adult life that was nonsense?
+D01241 [hot_seat] {player_name}, what did you notice first about how {partner_name} looks?
+D01242 [hot_seat] {player_name}, what is something {partner_name} does that they think you never notice?
+D01243 [hot_seat] {player_name}, rate your own flirting and defend the number to your partner.
+D01244 [hot_seat] Under oath, {player_name}, what could {sibling_name} testify about your bad habits?
+D01245 [hot_seat] {player_name}, what is the oddest rule your family has that feels totally normal?
+D01246 [hot_seat] What's the oddest thing you keep, and what would happen if it vanished?
+D01247 [hot_seat] Have you ever had a dream that came oddly close to true? Spill.
+D01248 [hot_seat] {player_name}, what would you like this family to do more often?
+D01249 [hot_seat] {player_name}, which friend do you use as your excuse most often?
+D01250 [hot_seat] {player_name}, what do you wish people asked you about more often?
+D01251 [hot_seat] What's a family habit you'll definitely keep when you're older?
+D01252 [hot_seat] {player_name}, reveal the most dramatic username you proudly invented for your very first online account.
+D01253 [hot_seat] {player_name}, what face gives away your real opinion every time?
+D01254 [hot_seat] {player_name}, which of your opinions is really your best friend's opinion?
+D01255 [hot_seat] {player_name}, when do you feel your most attractive during an ordinary week?
+D01256 [hot_seat] Which ordinary habit of yours did you learn from someone you miss?
+D01257 [hot_seat] {player_name}, what did you promise to organise that never happened at all?
+D01258 [hot_seat] {player_name}, which unexpected turn in your adult life turned out way better than your original five-year plan?
+D01259 [hot_seat] {player_name}, what do you judge others for and then do yourself?
+D01260 [hot_seat] {player_name}, what decision of ours have you been quietly against for ages?
+D01261 [hot_seat] {player_name}, give the table one harmless phrase that makes no sense outside your family. Let them guess what it means before you translate it.
+D01262 [hot_seat] Which person nobody praises enough would you give a standing ovation?
+D01263 [hot_seat] {player_name}, who at this table overacts the most at charades?
+D01264 [hot_seat] {player_name}, what would your brother, sister or best friend say you overdo?
+D01265 [hot_seat] What's the most overdramatic thing you've said about being hungry?
+D01266 [hot_seat] {player_name}, when has someone overheard you talking about them?
+D01267 [hot_seat] {player_name}, which skill did you claim on a form and then have to learn overnight?
+D01268 [hot_seat] {player_name}, when did you overshare and watch the faces change?
+D01269 [hot_seat] {player_name}, which gesture from someone you liked did you overthink for a week?
+D01270 [hot_seat] What's your most painfully polite moment that you still regret?
+D01271 [hot_seat] {player_name}, what is your smoothest, most believable exit strategy from a painfully awkward first date?
+D01272 [hot_seat] Your last three crushes sit on a panel, {player_name}. What do they agree on?
+D01273 [hot_seat] {player_name}, what did you learn the hard way that you'd happily pass on?
+D01274 [hot_seat] {player_name}, which habit of {partner_name}'s around strangers makes you fall a bit harder? {partner_name} guesses first, then you answer or pass.
+D01275 [hot_seat] Which food did you hate passionately and now secretly love?
+D01276 [hot_seat] {player_name}, when did you argue passionately and then forget which side you were on?
+D01277 [hot_seat] {player_name}, what would you most like to know about your family's past?
+D01278 [hot_seat] {player_name}, look at {partner_name} and name the colour of their eyes without peeking.
+D01279 [hot_seat] {player_name}, what do you do that your partner pretends is perfectly normal?
+D01280 [hot_seat] What's the best performance you've given to stay home from something?
+D01281 [hot_seat] {player_name}, what's the most awkward silence you have personally created?
+D01282 [hot_seat] What rule would you pass tonight that would personally punish someone here?
+D01283 [hot_seat] {player_name}, what is the pettiest thing you have kept score of?
+D01284 [hot_seat] {player_name}, what's the pettiest argument you were totally determined to win?
+D01285 [hot_seat] {player_name}, which adult habit have you accidentally picked up already?
+D01286 [hot_seat] Each couple picks a spokesperson to defend your worst shared habit.
+D01287 [hot_seat] {player_name}, which terrible pickup line would actually work on you, and why?
+D01288 [hot_seat] What is the single worst piece of dating advice you gave a friend with unwavering confidence?
+D01289 [hot_seat] {player_name}, what would make you feel adored this week, in one plain sentence?
+D01290 [hot_seat] When did you make someone's bad day better without planning to?
+D01291 [hot_seat] What is the funniest polite poker face {partner_name} ever pulled while unwrapping a wildly off-target gift from you?
+D01292 [hot_seat] {player_name}, which excuse have you polished to perfection by now?
+D01293 [hot_seat] {player_name}, which popular opinion in this group do you secretly disagree with?
+D01294 [hot_seat] {player_name}, what's your sneakiest trick for getting the best portion?
+D01295 [hot_seat] When were you wrong about a person in the best possible way?
+D01296 [hot_seat] {player_name}, if you could send {partner_name} one postcard from your first year together, which ordinary afternoon would you put on the front?
+D01297 [hot_seat] {player_name}, what apology do you still owe and keep postponing?
+D01298 [hot_seat] {player_name}, what would your sibling say is your most annoying power?
+D01299 [hot_seat] {player_name}, have you ever practised an argument alone, and did you win?
+D01300 [hot_seat] {player_name}, how long did you practise before saying "I love you" the first time?
+D01301 [hot_seat] {player_name}, which job at home do you do best only when praised?
+D01302 [hot_seat] Which harmless plan did you talk everyone into and then secretly pray someone else would cancel? Let the group guess how it ended.
+D01303 [hot_seat] {player_name}, what have you predicted about this group that came true?
+D01304 [hot_seat] What's the most predictable thing you do when hungry?
+D01305 [hot_seat] {player_name}, what would you miss most if {partner_name} became perfectly tidy and predictable?
+D01306 [hot_seat] Which of your reactions is so predictable your family could perform it?
+D01307 [hot_seat] {player_name}, which of your predictions has aged the worst?
+D01308 [hot_seat] Announce your boldest prediction about one person here in ten years.
+D01309 [hot_seat] {player_name}, which of us gives the worst directions with the most pride?
+D01310 [hot_seat] {player_name}, which gift did you give with huge pride to total silence?
+D01311 [hot_seat] {player_name}, what is the pettiest win you celebrated privately after proving someone quietly doubted your chances?
+D01312 [hot_seat] {player_name}, whose plans do you agree to while privately expecting disaster?
+D01313 [hot_seat] {player_name}, when did you give advice and then learn you were the problem?
+D01314 [hot_seat] Which of your "nearly finished" projects will never be finished, {player_name}?
+D01315 [hot_seat] What's a promise you made to yourself that you still keep?
+D01316 [hot_seat] Which word did you say out loud for years without realizing you'd invented your own pronunciation?
+D01317 [hot_seat] Which of your friends cannot keep a surprise, and what proof?
+D01318 [hot_seat] {player_name}, who was the real favourite child, and what is your proof?
+D01319 [hot_seat] Which goodbye do you wish you had done properly?
+D01320 [hot_seat] What made you feel properly proud this year, even if nobody noticed?
+D01321 [hot_seat] {player_name}, propose one rule you would impose on {partner_name} for a whole week.
+D01322 [hot_seat] What's the pettiest thing you've done to protect your favourite seat?
+D01323 [hot_seat] What's something you were proud of that nobody noticed?
+D01324 [hot_seat] {player_name}, what is your proudest win that sounds tiny to everyone else?
+D01325 [hot_seat] {player_name}, what is your least believable skill, and can you prove it?
+D01326 [hot_seat] {player_name}, which purchase do you still hide from the person who questions your spending?
+D01327 [hot_seat] {player_name}, what's the best thing you've ever done purely out of boredom?
+D01328 [hot_seat] {player_name}, who is the one person you keep meaning to say 'I am proud of you' or 'thank you' to, and why have you kept putting it off?
+D01329 [hot_seat] {player_name}, whom do you owe a thank you that you keep putting off?
+D01330 [hot_seat] {player_name}, is there an object you keep that would puzzle everyone else?
+D01331 [hot_seat] {player_name}, who in this room is least qualified to criticise your plans?
+D01332 [hot_seat] {player_name}, which quality in yourself would you return for a refund?
+D01333 [hot_seat] {player_name}, name your best quality and then prove it in thirty seconds.
+D01334 [hot_seat] {player_name}, what hobby did you announce loudly and quit quietly?
+D01335 [hot_seat] {player_name}, how would you take over if you ran this friend group for a week?
+D01336 [hot_seat] {player_name}, rank the people here by how likely they are to keep your secret.
+D01337 [hot_seat] {player_name}, rank us from best to worst at acting surprised.
+D01338 [hot_seat] {player_name}, what is something you admire in {target_name} but rarely say?
+D01339 [hot_seat] {player_name}, tell everyone the quiet, everyday kindness {target_name} does for friends that rarely gets enough credit.
+D01340 [hot_seat] {player_name}, describe {partner_name}'s best kiss in three words, then survive their reaction.
+D01341 [hot_seat] {player_name}, which compliment do you give when you have nothing honest ready?
+D01342 [hot_seat] {player_name}, when did you realise you were the only one not in on it?
+D01343 [hot_seat] Which friend made you a better person without realising it, and how?
+D01344 [hot_seat] {player_name}, what did someone do that made you realise you were falling?
+D01345 [hot_seat] {player_name}, when did you realise your feelings for {partner_name} were serious?
+D01346 [hot_seat] {player_name}, when did you last realise you'd been talking to nobody?
+D01347 [hot_seat] {player_name}, when was your most recent proud moment that nobody celebrated?
+D01348 [hot_seat] What have you done recently that your family would not believe was you?
+D01349 [hot_seat] {player_name}, what did your partner do recently that made you blush?
+D01350 [hot_seat] {player_name}, tell {partner_name} one small romantic effort they made recently that you noticed, adored, and forgot to praise out loud.
+D01351 [hot_seat] {player_name}, name an ordinary snack you can recognize from one sound. Make the sound before you name it and let people guess.
+D01352 [hot_seat] What did you refuse to try for ages and then secretly love?
+D01353 [hot_seat] {player_name}, what's something you refuse to share, even with people you love?
+D01354 [hot_seat] What's something you asked for and regretted the moment you got it?
+D01355 [hot_seat] What conversation do you keep rehearsing but never start?
+D01356 [hot_seat] {player_name}, what did you rehearse saying to {partner_name} and then completely forget?
+D01357 [hot_seat] {player_name}, when did you know a relationship was over before saying so?
+D01358 [hot_seat] {player_name}, what did you get competitive about that was meant to be relaxing?
+D01359 [hot_seat] {player_name}, how hard did you try to seem relaxed around {partner_name} early on?
+D01360 [hot_seat] {player_name}, when did a child's honest remark ruin your confidence for a day?
+D01361 [hot_seat] {player_name}, who here reminds you of someone in your family, and how?
+D01362 [hot_seat] {player_name}, what have you kept because it reminds you of {partner_name}?
+D01363 [hot_seat] {player_name}, what compliment about your looks have you replayed for days?
+D01364 [hot_seat] {player_name}, which sentence from your partner do you replay in your head?
+D01365 [hot_seat] What did someone say to you that you still replay on slow days?
+D01366 [hot_seat] What makes you lose respect for someone quickly, and have you ever done it?
+D01367 [hot_seat] {player_name}, which of us deserves an award for avoiding responsibility?
+D01368 [hot_seat] {player_name}, when do you turn into the responsible one against your will?
+D01369 [hot_seat] {player_name}, what is your family's favourite story about you that you want retired?
+D01370 [hot_seat] {player_name}, which of our group traditions deserves to be retired?
+D01371 [hot_seat] {player_name}, confess the pettiest revenge you've planned against a sibling.
+D01372 [hot_seat] {player_name}, which social moment do you still replay and rewrite?
+D01373 [hot_seat] {player_name}, have you ever rewritten your plans around a person who never knew?
+D01374 [hot_seat] Which of your "new year, new me" plans was the most ridiculous?
+D01375 [hot_seat] {player_name}, which of your hunches about people has been scarily right?
+D01376 [hot_seat] {player_name}, who do you go to when you want to be told you are right?
+D01377 [hot_seat] {player_name}, what would you write on a ring only your partner reads?
+D01378 [hot_seat] What's a risk you're glad you took, even a small social one?
+D01379 [hot_seat] {player_name}, what is your lucky ritual, and has it ever actually worked?
+D01380 [hot_seat] {player_name}, which of your opinions does this group secretly roll their eyes at?
+D01381 [hot_seat] {player_name}, what tiny thing could a villain do to ruin your day?
+D01382 [hot_seat] {player_name}, who here is the real ruler of this household?
+D01383 [hot_seat] What misconception do even close friends still hold about you simply because you never bothered correcting the rumor?
+D01384 [hot_seat] {player_name}, pick someone here to run your life for a day and explain.
+D01385 [hot_seat] {player_name}, which of your partner's sacrifices do you think about most?
+D01386 [hot_seat] {player_name}, tell the group the soppiest thing you have ever said to {partner_name}.
+D01387 [hot_seat] {player_name}, sell {partner_name}'s smile to the group like a proud salesperson.
+D01388 [hot_seat] What thing do you always do the same way and can't explain?
+D01389 [hot_seat] Only one memory of yours can be saved, {player_name}. Which do you fight for?
+D01390 [hot_seat] Who here would you want beside you before a scary first day, and why?
+D01391 [hot_seat] {player_name}, how much of your niceness is just avoiding a scene?
+D01392 [hot_seat] Which chaotic turn in your own life story sounds completely scripted whenever you tell it to someone new?
+D01393 [hot_seat] {player_name}, tell us about the boldest flirt move you ever tried that went wildly off-script yet somehow still worked out.
+D01394 [hot_seat] {player_name}, when did a friend see something in you before you did?
+D01395 [hot_seat] {player_name}, what's something you're better at than you let people see?
+D01396 [hot_seat] {player_name}, what did you once cry about that now seems completely silly?
+D01397 [hot_seat] {player_name}, which of your talents has this table never seen?
+D01398 [hot_seat] {player_name}, what would {partner_name} change about your morning self?
+D01399 [hot_seat] {player_name}, which of your friends would sell your secret for snacks?
+D01400 [hot_seat] {player_name}, which person here could sell you a terrible idea?
+D01401 [hot_seat] {player_name}, have you ever sensed something in an old house or place?
+D01402 [hot_seat] {player_name}, what is one piece of advice adults keep repeating that actually stops making sense once you test it yourself?
+D01403 [hot_seat] {player_name}, what would you do if nobody expected you to be sensible?
+D01404 [hot_seat] {player_name}, describe the moment you decided {partner_name} was seriously attractive.
+D01405 [hot_seat] {player_name}, what argument did your family take far too seriously because of you?
+D01406 [hot_seat] What small decision unexpectedly shaped who is in your life now?
+D01407 [hot_seat] {player_name}, what would your friends be shocked to learn you want to try?
+D01408 [hot_seat] {player_name}, what compliment made you so shy that you ruined it?
+D01409 [hot_seat] {player_name}, what does {partner_name} do that turns you shy again?
+D01410 [hot_seat] Which person here do you think has a hidden side?
+D01411 [hot_seat] {player_name}, when did your attempt to look cool in a group go badly sideways?
+D01412 [hot_seat] {player_name}, what is your signature move when you have no idea what you are doing?
+D01413 [hot_seat] {player_name}, what is your signature move when you want to be kissed?
+D01414 [hot_seat] {player_name}, choose someone here to give you a new signature walk.
+D01415 [hot_seat] {player_name}, when did {partner_name} last surprise you into total silence?
+D01416 [hot_seat] What's the silliest thing you've cried about?
+D01417 [hot_seat] {player_name}, what is your silliest rule for judging a new person?
+D01418 [hot_seat] {player_name}, what is the silliest thing that can ruin your whole morning?
+D01419 [hot_seat] {player_name}, what is the silliest thing you are still scared to admit you like?
+D01420 [hot_seat] {player_name}, when did you discover you had been doing something simple wrong for years?
+D01421 [hot_seat] {player_name}, what have you changed your mind about since you were little?
+D01422 [hot_seat] {player_name}, what was your worst timing for saying something sincere?
+D01423 [hot_seat] {player_name}, have you ever invented a reason to sit next to someone?
+D01424 [hot_seat] {player_name}, what should new people know before sitting next to you?
+D01425 [hot_seat] Which part of your personality did you get from someone sitting here?
+D01426 [hot_seat] {player_name}, what did you want to be at six, and why did it change?
+D01427 [hot_seat] {player_name}, which habit of {target_name}'s would you turn into a comedy sketch?
+D01428 [hot_seat] What's a skill you pretend not to have, to avoid being asked?
+D01429 [hot_seat] Which family story changes slightly every time someone tells it?
+D01430 [hot_seat] {player_name}, which friend here gets the award for slowest to get ready?
+D01431 [hot_seat] {player_name}, who in this room tells the longest stories with the smallest ending?
+D01432 [hot_seat] {player_name}, who here would get the award for most dramatic over the smallest problem?
+D01433 [hot_seat] What did you believe about love at nineteen that now makes you smile?
+D01434 [hot_seat] {player_name}, what surprise from {partner_name} still makes you smile months later?
+D01435 [hot_seat] {player_name}, when did you try to be smooth and completely fall apart?
+D01436 [hot_seat] {player_name}, what is the boldest smooth move you tried that accidentally crashed in five seconds?
+D01437 [hot_seat] {player_name}, where does {partner_name} think they are smoother than they are?
+D01438 [hot_seat] {player_name}, what have you been most smug about, and was it deserved?
+D01439 [hot_seat] {player_name}, when have you been a smug expert after one week of a hobby?
+D01440 [hot_seat] {player_name}, what about your partner do you keep sneaking looks at?
+D01441 [hot_seat] {player_name}, whose snoring deserves to be a legend?
+D01442 [hot_seat] Which social rule do you find completely pointless and happily ignore?
+D01443 [hot_seat] {player_name}, what is the softest thing about {partner_name} that they try to hide?
+D01444 [hot_seat] When did somebody's tiny kindness change your whole week?
+D01445 [hot_seat] {player_name}, what was the worst pick-up attempt that somehow still worked on {partner_name}?
+D01446 [hot_seat] {player_name}, how soon did you tell a friend about {partner_name}, and what did you say?
+D01447 [hot_seat] {player_name}, what do you find much harder to say than "sorry"?
+D01448 [hot_seat] {player_name}, which job would you give each person on your spaceship?
+D01449 [hot_seat] {player_name}, which of us needs to speak up more, and who needs to speak less?
+D01450 [hot_seat] What social white lie spiraled so wildly out of control that you had to commit to the bit for months?

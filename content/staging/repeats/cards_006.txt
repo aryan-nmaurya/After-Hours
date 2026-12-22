@@ -1,0 +1,1450 @@
+D00001 [hot_seat] {player_name}, what is the most ridiculous thing you have done to avoid splitting a bill?
+D00002 [hot_seat] {player_name}, pick the next person on the spot and ask them anything.
+D00003 [hot_seat] Warm spotlight: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, each tell your own partner the single nicest way they cheered you up this month.
+D00004 [hot_seat] Spotlight on one couple: which of you would last longer running the home alone?
+D00005 [hot_seat] Spotlight round: when did your own partner take your side so fast it made you laugh?
+D00006 [hot_seat] {player_name}, what first made {partner_name} stand out, really?
+D00007 [hot_seat] {player_name}, when have you felt most proud to stand beside {partner_name}?
+D00008 [hot_seat] {player_name}, when did you see {target_name} stand up to someone and like them even more for it?
+D00009 [hot_seat] {player_name}, when did you stand up for someone, or wish you had?
+D00010 [hot_seat] {player_name}, confess your most absurdly petty dating turn-off and let the table cross-examine your standards.
+D00011 [hot_seat] {player_name}, whose standards rule your home, yours or {partner_name}'s?
+D00012 [hot_seat] {player_name}, which of your standards does {partner_name} find wildly unreasonable?
+D00013 [hot_seat] {player_name}, what do you pretend not to know so you can stay out of it?
+D00014 [hot_seat] {player_name}, who really made the first move between you and {partner_name}, and who has been stealing the credit? They get a right of reply.
+D00015 [hot_seat] {player_name}, what criticism still stings because part of it was true?
+D00016 [hot_seat] Which of your friends' habits have you stolen while still making fun of it?
+D00017 [hot_seat] What's something you've never told anyone because it sounds too strange?
+D00018 [hot_seat] {player_name}, what did your younger self want that you now find strange?
+D00019 [hot_seat] {player_name}, which new friend made you feel strangely uncool?
+D00020 [hot_seat] {player_name}, what did someone predict about you that came strangely true?
+D00021 [hot_seat] {player_name}, what's the strangest thing you've done thinking you were alone?
+D00022 [hot_seat] {player_name}, what is the strangest thing you believed for far too long?
+D00023 [hot_seat] {player_name}, what's your strategy when someone forgets you were talking?
+D00024 [hot_seat] {player_name}, what is your strategy when you have not been listening and get asked?
+D00025 [hot_seat] {player_name}, which of your own stories have you stretched the most?
+D00026 [hot_seat] {player_name}, what is the silliest thing you feel strongly about at home?
+D00027 [hot_seat] Which of your flirting attempts would you like struck from the record?
+D00028 [hot_seat] {player_name}, which of your own habits would you struggle to live with?
+D00029 [hot_seat] {player_name}, what does {partner_name} see in you that you struggle to see?
+D00030 [hot_seat] {player_name}, what are you stubborn about even when you know you are wrong?
+D00031 [hot_seat] {player_name}, what have you been stubborn about that {partner_name} was right on?
+D00032 [hot_seat] {player_name}, what is one way {partner_name} has softened your stubbornness for the better?
+D00033 [hot_seat] {player_name}, what candid truth from a friend stung for a day but genuinely improved your life afterward?
+D00034 [hot_seat] {player_name}, what subtle clue tells {partner_name} immediately that you need a hug before you need advice?
+D00035 [hot_seat] {player_name}, when did you discover you were not as subtle as you thought?
+D00036 [hot_seat] {player_name}, share one subtle compliment {partner_name} gave you once that changed how you see yourself in the mirror.
+D00037 [hot_seat] {player_name}, whose success made you happy and annoyed at the same time?
+D00038 [hot_seat] {player_name}, which moment made you feel suddenly older?
+D00039 [hot_seat] What's the one thing you're sure you do better than everyone here?
+D00040 [hot_seat] {player_name}, what did you hide from {partner_name} until you felt sure?
+D00041 [hot_seat] {player_name}, the group wants to know what made you sure about {partner_name}.
+D00042 [hot_seat] Pick a couple: what moment made everyone sure you two would last?
+D00043 [hot_seat] {player_name}, what would surprise your family about who you are with friends?
+D00044 [hot_seat] {player_name}, which of us surprised you most after you got to know them?
+D00045 [hot_seat] Which person here surprised you most after you got to know them?
+D00046 [hot_seat] What's one thing about you that would surprise people who think they know you?
+D00047 [hot_seat] {player_name}, who is the worst at pretending to be surprised?
+D00048 [hot_seat] What did you confess to before anyone even suspected you?
+D00049 [hot_seat] What do you suspect your family tells guests about you?
+D00050 [hot_seat] What job did little you swear you would do, and what happened to that?
+D00051 [hot_seat] {player_name}, tell us the sweetest thought you have never said aloud to {partner_name}.
+D00052 [hot_seat] Chosen pair: who gives in first after a sulk, and what tactic gets them?
+D00053 [hot_seat] {player_name}, what is your real tactic for getting {partner_name} to agree?
+D00054 [hot_seat] Which outfit in your closet still has the price tag on because your confidence vanished on the walk home?
+D00055 [hot_seat] {player_name}, is there a talent you hide so nobody asks for a repeat?
+D00056 [hot_seat] {player_name}, what secret talent would surprise this table the most?
+D00057 [hot_seat] {player_name}, which everyday task do you treat like a dangerous mission?
+D00058 [hot_seat] {player_name}, what have you confidently taught someone that turned out to be wrong?
+D00059 [hot_seat] {player_name}, what has {partner_name} taught you to enjoy that you once avoided?
+D00060 [hot_seat] Who taught you what being looked after feels like?
+D00061 [hot_seat] {player_name}, who here is a kind friend but a terrible teammate?
+D00062 [hot_seat] {player_name}, which wins you faster, being teased or being looked after?
+D00063 [hot_seat] {player_name}, what did your family tease you about for years?
+D00064 [hot_seat] {player_name}, which family member argues like they're on television?
+D00065 [hot_seat] {player_name}, what object in your home would testify against you?
+D00066 [hot_seat] {player_name}, which of us gives advice they never follow themselves?
+D00067 [hot_seat] {player_name}, which person here needs to hear that they are too hard on themselves?
+D00068 [hot_seat] Couple on the spot: who really controls the thermostat, and how was that won?
+D00069 [hot_seat] {player_name}, what do you think this group gets most wrong about you?
+D00070 [hot_seat] {player_name}, what did you think you wanted until you actually got it?
+D00071 [hot_seat] {player_name}, what did you do the last time you thought nobody was watching?
+D00072 [hot_seat] What's the most thoughtful thing you've done that nobody knew was you?
+D00073 [hot_seat] {player_name}, which of your complaints has your family heard a thousand times?
+D00074 [hot_seat] {player_name}, what did you oversell to an old friend to seem like you were thriving?
+D00075 [hot_seat] {player_name}, take us through the minute before your first kiss.
+D00076 [hot_seat] {player_name}, what throwaway comment from a friend ended up sticking in your head way longer than they expected?
+D00077 [hot_seat] What's a tiny moment with a friend you still think about?
+D00078 [hot_seat] If you ruled this house from tomorrow, what would be your first strange law?
+D00079 [hot_seat] {player_name}, which of your couple habits do you tone down in front of this group?
+D00080 [hot_seat] What's your worst "you too" moment?
+D00081 [hot_seat] {player_name}, which of your excuses has the best track record?
+D00082 [hot_seat] {player_name}, what did you once try to sell, trade or invent as a kid?
+D00083 [hot_seat] {player_name}, which family tradition would you quietly end if you could?
+D00084 [hot_seat] {player_name}, what is the fastest compliment you had to invent after seeing a friend's tragic new haircut?
+D00085 [hot_seat] {player_name}, what travel moment proved you are not a calm person?
+D00086 [hot_seat] {player_name}, which of your things does {sibling_name} treat as their own?
+D00087 [hot_seat] What trend from five years ago do you hope stays buried forever?
+D00088 [hot_seat] Which trend did you follow that you'd now deny in public?
+D00089 [hot_seat] {player_name}, what is something everyone can do that you find tricky?
+D00090 [hot_seat] What is the single most absurdly trivial topic that caused a 10-minute mock debate between you two?
+D00091 [hot_seat] {player_name}, what trivial memory from the time you first met {target_name} do you have completely different accounts of? Start with one detail you agree on.
+D00092 [hot_seat] {player_name}, when did your "I am fine" deserve an acting trophy?
+D00093 [hot_seat] {player_name}, you hand {partner_name} a trophy tonight. What is engraved on it?
+D00094 [hot_seat] {player_name}, what is the funniest trouble you got into as a child?
+D00095 [hot_seat] {player_name}, when did you last feel truly proud of yourself and tell nobody?
+D00096 [hot_seat] {player_name}, what present did you react to with truly terrible acting?
+D00097 [hot_seat] Which person here would you never trust to order for you, and why?
+D00098 [hot_seat] {player_name}, what would you ask this group if they had to answer truthfully?
+D00099 [hot_seat] {player_name}, is there someone here you underestimated at the start?
+D00100 [hot_seat] {player_name}, what do you wish adults understood about being your age?
+D00101 [hot_seat] {player_name}, what's your most unexplained memory from being very small?
+D00102 [hot_seat] {player_name}, which unglamorous thing did {partner_name} do that made you think, "oh, I'm keeping this one"?
+D00103 [hot_seat] Which weirdly adorable inside joke do you and {partner_name} have that sounds completely unhinged to strangers?
+D00104 [hot_seat] {player_name}, when have you acted completely uninterested because you were very interested?
+D00105 [hot_seat] What's your unofficial role in this friend group?
+D00106 [hot_seat] {player_name}, what is the longest you have let a simple "hi" sit unopened before replying "just saw this"?
+D00107 [hot_seat] {player_name}, when did you realise you had become the family's unpaid expert?
+D00108 [hot_seat] {player_name}, what's your most unreasonable food rule, and who broke it?
+D00109 [hot_seat] {player_name}, what is your most unreasonable demand as a house guest?
+D00110 [hot_seat] What's the most unreasonable thing you demand of a perfect cup of tea?
+D00111 [hot_seat] {player_name}, what totally unromantic thing could someone do that you would secretly find adorable?
+D00112 [hot_seat] What is the worst timing you ever had for bursting into unstoppable giggles?
+D00113 [hot_seat] What have you broken at home and arranged to look untouched?
+D00114 [hot_seat] {player_name}, what would you teach the grown-ups if they listened properly?
+D00115 [hot_seat] {player_name}, how do you argue about directions, and who is usually lost?
+D00116 [hot_seat] {player_name}, whose help usually gives you twice as much to do?
+D00117 [hot_seat] {player_name}, what is the vainest thing you do when nobody is watching?
+D00118 [hot_seat] {player_name}, what decision would you love to see the other version of?
+D00119 [hot_seat] {player_name}, which family habit would confuse a visitor most?
+D00120 [hot_seat] {player_name}, what have you hidden before visitors arrived, and where?
+D00121 [hot_seat] What job would your friends volunteer you for before asking whether you actually know how to do it? Invite them to defend their case.
+D00122 [hot_seat] {player_name}, what do you always volunteer for and then complain about?
+D00123 [hot_seat] {player_name}, which habit of {partner_name} did you vow to fix and fail?
+D00124 [hot_seat] When did you last pretend to know the person greeting you warmly?
+D00125 [hot_seat] What did you once laugh at loudly before realising it wasn't a joke?
+D00126 [hot_seat] When have you felt most at home somewhere that wasn't yours?
+D00127 [hot_seat] {player_name}, what did you get good at by doing it for fun while everyone else assumed you were wasting time?
+D00128 [hot_seat] {player_name}, what is your weakness that {partner_name} uses to get their way?
+D00129 [hot_seat] {player_name}, when have you wanted to kiss someone and talked about weather instead?
+D00130 [hot_seat] {player_name}, what small thing could someone do that would make your week?
+D00131 [hot_seat] What's the weirdest rule you silently enforce on visitors?
+D00132 [hot_seat] {player_name}, what went wrong when you first tried to plan for {partner_name}?
+D00133 [hot_seat] {player_name}, admit which hobby you quit because you weren't instantly brilliant.
+D00134 [hot_seat] What's one thing you'd love to know about someone at this table?
+D00135 [hot_seat] What's something you know about your family that sounds made up?
+D00136 [hot_seat] {player_name}, who's most annoying to lose against, and what do they do?
+D00137 [hot_seat] {player_name}, who's your unofficial enemy in the animal kingdom?
+D00138 [hot_seat] What's a tiny gesture that you find wildly intimate?
+D00139 [hot_seat] {player_name}, what's one thing you wish adults asked you about more?
+D00140 [hot_seat] What do you do for people that you wish someone did for you?
+D00141 [hot_seat] {player_name}, what skill do you claim to have that nobody has witnessed?
+D00142 [hot_seat] {player_name}, what would your partner say you did that won them over?
+D00143 [hot_seat] What's something you found once and still wonder who left it there?
+D00144 [hot_seat] {player_name}, which outfit of your partner's should be worn far more often?
+D00145 [hot_seat] {player_name}, how has your couple life made you a worse friend, specifically?
+D00146 [hot_seat] Which dull part of {partner_name}'s day would you happily hear in full detail, and what makes it worth it?
+D00147 [hot_seat] {player_name}, what is one tiny yearly tradition you hope to keep doing with the people you care about even twenty years from now?
+D00148 [hot_seat] What would a sitcom version of you be famous for yelling?
+D00149 [hot_seat] Which part of getting older are you not ready for yet?
+D00150 [hot_seat] {player_name}, what would you like to be trusted with that you are not yet?
+D00151 [hot_seat] {player_name}, what would surprise us about how you were as a young child?
+D00152 [hot_seat] {player_name}, what do you want the youngest people here to remember about you?
+D00153 [hot_seat] {player_name}, which person here would you never let plan your birthday, and why?
+D00154 [hot_seat] {player_name}, why should you be trusted with the last slice of cake?
+D00155 [hot_seat] {player_name}, what compliment would make {partner_name} drag you out of this party?
+D00156 [hot_seat] {player_name}, who here would you least want planning your birthday?
+D00157 [hot_seat] {player_name}, who here would you never let sing at your party?
+D00158 [hot_seat] What's your most scandalous confession involving a dinner party?
+D00159 [hot_seat] What totally harmless opinion would get you uninvited from polite dinner parties if you spoke your full mind?
+D00160 [hot_seat] {player_name}, what would you never admit to the dog?
+D00161 [hot_seat] What would your pet expose about you if it could talk?
+D00162 [hot_seat] {player_name}, what silly thing makes you jealous, like their pillow or the dog?
+D00163 [hot_seat] {player_name}, how have you secretly tried to win your pet's preference?
+D00164 [hot_seat] {player_name}, what has your pet seen you do that nobody else should know?
+D00165 [hot_seat] {player_name}, what would your pet tell us if it could talk tonight?
+D00166 [hot_seat] {player_name}, if your group chat had a brutally honest bio, what single sentence sums it up?
+D00167 [hot_seat] {player_name}, what do you insist is "character" that others call chaos?
+D00168 [hot_seat] {player_name}, what does {partner_name} call romantic that is really just convenient?
+D00169 [hot_seat] {player_name}, when you develop a new crush, what tiny texting habit gives you away immediately?
+D00170 [hot_seat] {player_name}, when did you discover you had been calling something by the wrong name for years?
+D00171 [hot_seat] Who would you call a quiet hero in your everyday life?
+D00172 [hot_seat] {player_name}, what's the very first message or voice note from {partner_name} that made you grin at your phone in a totally public spot?
+D00173 [hot_seat] {player_name}, demonstrate the look you think is irresistible. The room calls it: flirting or indigestion?
+D00174 [hot_seat] Spotlight round: in each couple, who chats to the neighbors and who hides until they've gone?
+D00175 [hot_seat] What overly dramatic text did you immediately regret pressing send on?
+D00176 [hot_seat] {player_name}, would your partner call your flirting subtle or painfully obvious?
+D00177 [hot_seat] What petty argument from years ago could still spark a 20-minute debate inside your family chat today?
+D00178 [hot_seat] {player_name}, which family album haircut still haunts you whenever guests ask to see old photos?
+D00179 [hot_seat] What ridiculous pose do you accidentally default to whenever someone yells 'candid photo'?
+D00180 [hot_seat] {player_name}, tell everyone about the funniest DIY craft, haircut, or science project that looked nothing like the picture.
+D00181 [hot_seat] Your old classmates get to add one footnote under your school photo, {player_name}. What are you afraid it says?
+D00182 [hot_seat] {player_name}, what did you say to a teacher that came out completely wrong?
+D00183 [hot_seat] Describe this table as characters in a school play, casting everyone.
+D00184 [hot_seat] {player_name}, how would you run a school for one very chaotic week?
+D00185 [hot_seat] {player_name}, which teacher moment would you erase from everyone's memory?
+D00186 [hot_seat] What are you an expert at that no school would ever grade?
+D00187 [hot_seat] {player_name}, what did a teacher once tell you that you're still arguing with in your head?
+D00188 [hot_seat] What tiny slip-up during a school presentation still pops into your mind randomly?
+D00189 [hot_seat] {player_name}, which teacher impression are you secretly brilliant at? Prove it.
+D00190 [hot_seat] {player_name}, what would your school report say about you today?
+D00191 [hot_seat] {player_name}, who here would be the worst teacher, and what subject?
+D00192 [hot_seat] Which hobby, movie, or wine topic have you completely bluffed your way through in front of actual experts?
+D00193 [hot_seat] {player_name}, name your cooking show and tell us why it gets cancelled.
+D00194 [hot_seat] {player_name}, if this family had a film, who would you cast as yourself?
+D00195 [hot_seat] {player_name}, which part of your love life would get censored on a family game show?
+D00196 [hot_seat] A dating show plays your entrance song, {player_name}. What is it, and how do you walk?
+D00197 [hot_seat] What is something you used to hide and now happily show off?
+D00198 [hot_seat] Which childhood object would you want to show your future kids?
+D00199 [hot_seat] {player_name}, which of your manners is secretly just showing off?
+D00200 [hot_seat] {player_name}, what wildly popular movie or show does everyone praise that secretly bored you halfway through?
+D00201 [hot_seat] {player_name}, show us the face you make when someone praises you.
+D00202 [hot_seat] Your parents end up beside your best friend at a school show. Which story are you praying does not come up? Inventing one is fine.
+D00203 [hot_seat] If a movie-trailer voice narrated you and {partner_name} running Saturday errands, what would the title be?
+D00204 [hot_seat] {player_name}, you are on a couples quiz show. Which question about {partner_name} scares you?
+D00205 [hot_seat] {player_name}, which of us would sell the others to win a game show, and for how little?
+D00206 [hot_seat] {player_name}, pick the relative who would dominate a survival series, and say how.
+D00207 [hot_seat] {player_name}, what would be the title of your one-person show?
+D00208 [hot_seat] Which of your values came from a film, a book or a cartoon?
+D00209 [hot_seat] {player_name}, how long did you wait before showing your weird side?
+D00210 [hot_seat] What's the weirdest thing you've argued is "basically a sport"?
+D00211 [hot_seat] {player_name}, what would your team blame you for after losing?
+D00212 [hot_seat] Flirting is now a televised sport, {player_name}. Commentate your own performance.
+D00213 [hot_seat] {player_name}, give each person here a job on your zombie team, including one useless job.
+D00214 [hot_seat] Defend the sheer audacity of ordering takeout while staring directly at a refrigerator full of fresh groceries.
+D00215 [hot_seat] You climb into the wrong car at a petrol station and are mid-complaint about the music. What is your exit speech, {player_name}?
+D00216 [hot_seat] {player_name}, what did you train a pet or a sibling to do?
+D00217 [hot_seat] {player_name}, which of your habits has {partner_name} quietly trained out of you?
+D00218 [hot_seat] {player_name}, what would your wedding toast to {partner_name} begin with?
+D00219 [hot_seat] {player_name}, why should someone hire you as their date for a wedding? Convince us.
+D00220 [hot_seat] {player_name}, what would you say if handed a microphone at a wedding right now?
+D00221 [hot_seat] {player_name}, which of us would you trust least with a wedding toast about you?
+D00222 [hot_seat] {player_name}, what unpopular opinion about weddings will you defend right now?
+D00223 [hot_seat] {player_name}, which moment at a wedding made you want to vanish?
+D00224 [most_likely_to] Who is most likely to arrive at the airport for the wrong day?
+D00225 [most_likely_to] Who is most likely to hype a Goa trip for eight months and bail right before booking flights?
+D00226 [most_likely_to] Which couple is most likely to miss a flight while discussing whose fault it might be?
+D00227 [most_likely_to] Which couple is most likely to book flights for the wrong month?
+D00228 [most_likely_to] Who is most likely to mention 'we should visit somewhere warm' and send flight links ten minutes later?
+D00229 [most_likely_to] Who is most likely to book a spontaneous weekend flight at midnight and text the group from the boarding gate?
+D00230 [most_likely_to] Who is most likely to turn a four-hour airport delay into an unforgettable story involving total strangers?
+D00231 [most_likely_to] Who is most likely to wave to passing boats and be upset if nobody waves back?
+D00232 [most_likely_to] Who is most likely to survive an entire two-hour coffee date using hey and you because they blanked on the name?
+D00233 [most_likely_to] Who is most likely to remember a crush's exact coffee order six months after hearing it once in passing?
+D00234 [most_likely_to] Who is most likely to brag about becoming a morning person, then arrive holding iced coffee 25 minutes late?
+D00235 [most_likely_to] Who is most likely to rehearse a three-word coffee order five times and still mumble the size?
+D00236 [most_likely_to] Who is most likely to give a present with a trail of clues attached?
+D00237 [most_likely_to] Who is most likely to bring a camping tent and forget the poles?
+D00238 [most_likely_to] Who is most likely to guard the car speaker aux cord like a medieval castle treasure?
+D00239 [most_likely_to] Which couple is most likely to have a fight about the drive home?
+D00240 [most_likely_to] Who is most likely to start a sound effect war in the car?
+D00241 [most_likely_to] Who is most likely to name the car and apologise to it on hills?
+D00242 [most_likely_to] Who is most likely to keep an entire opinion secret until the car ride home?
+D00243 [most_likely_to] Who is most likely to turn off maps during a road snack run and insist their internal compass knows a cooler shortcut?
+D00244 [most_likely_to] Who is most likely to claim their childhood had the superior cartoons?
+D00245 [most_likely_to] Who is most likely to cry at a cartoon about a lonely sock?
+D00246 [most_likely_to] Who is most likely to share a sibling's worst childhood story with their new partner?
+D00247 [most_likely_to] Who is most likely to say they are too old for toys and then keep playing?
+D00248 [most_likely_to] Who is most likely to keep clean sheets on a spare bed and a spare toothbrush in the cabinet for any friend who gets stuck in town?
+D00249 [most_likely_to] Who is most likely to notice you did a chore without being asked?
+D00250 [most_likely_to] Which couple is most likely to name their car, kettle and vacuum cleaner?
+D00251 [most_likely_to] Who is most likely to agree to weekend chores and then develop a sudden cough?
+D00252 [most_likely_to] Who is most likely to claim they invented a dish everyone already knows?
+D00253 [most_likely_to] Which couple is most likely to turn doing dishes into flirting?
+D00254 [most_likely_to] Who is most likely to get emotionally attached to a robot vacuum?
+D00255 [most_likely_to] Who is most likely to trade away their least favorite chore using pure lawyer-level negotiation skills?
+D00256 [most_likely_to] Who is most likely to leave clean laundry sitting on their hostel chair until it becomes furniture?
+D00257 [most_likely_to] Who is most likely to bring a mystery dish that nobody can identify?
+D00258 [most_likely_to] Who is most likely to rank every dish at a friendly potluck?
+D00259 [most_likely_to] Who is most likely to redo your chore while you are still watching?
+D00260 [most_likely_to] Who is most likely to suggest splitting up chores and then supervise?
+D00261 [most_likely_to] Who is most likely to vanish just before it is time to clean up?
+D00262 [most_likely_to] Which couple is most likely to keep a secret score of household chores? Each couple argues, then votes.
+D00263 [most_likely_to] Who is most likely to walk into the wrong restaurant reservation, sit down confidently, and order appetizers anyway?
+D00264 [most_likely_to] Who is most likely to still pull out a ten-year-old family story just to win a harmless dinner-table bet?
+D00265 [most_likely_to] Who is most likely to run a full FBI background check on a friend's brand-new crush before brunch ends?
+D00266 [most_likely_to] Which couple is most likely to start a business after one good dinner? Each couple votes.
+D00267 [most_likely_to] Who is most likely to campaign for hours to choose the restaurant?
+D00268 [most_likely_to] Who is most likely to turn a cancelled dinner into the best date of the month?
+D00269 [most_likely_to] Who is most likely to argue that cereal counts as a proper dinner?
+D00270 [most_likely_to] Between you and {partner_name}, who is most likely to veto ten dinner spots and then suggest cereal?
+D00271 [most_likely_to] Who is most likely to laugh so hard at dinner that juice comes out?
+D00272 [most_likely_to] Who is most likely to declare love loudly across a crowded family dinner?
+D00273 [most_likely_to] Who is most likely to get so deep into a story that dinner goes cold?
+D00274 [most_likely_to] Who is most likely to abandon dignity to serenade their partner at dinner?
+D00275 [most_likely_to] Who is most likely to get the giggles at a dinner where everyone must be polite?
+D00276 [most_likely_to] Who is most likely to loudly mispronounce a fancy dish and still act like the menu itself got it wrong?
+D00277 [most_likely_to] Who is most likely to actually organize the yearly group dinner instead of letting the thread fade out?
+D00278 [most_likely_to] Who is most likely to take a lunch break ten minutes after starting work?
+D00279 [most_likely_to] Who is most likely to ask what is for dinner while eating lunch?
+D00280 [most_likely_to] Who is most likely to use their one magic wish on lunch?
+D00281 [most_likely_to] Who is most likely to win an argument and still mention it at dinner?
+D00282 [most_likely_to] Who is most likely to order the spiciest item on the menu purely to prove a point to their table?
+D00283 [most_likely_to] Who is most likely to save a restaurant napkin for sentimental reasons?
+D00284 [most_likely_to] Who is most likely to keep every thoughtful postcard and scribbled dinner napkin from someone they love?
+D00285 [most_likely_to] Who is most likely to pronounce the menu so bravely that nobody dares correct them?
+D00286 [most_likely_to] Who is most likely to write a whole imaginary romance about a regular waiter?
+D00287 [most_likely_to] Which couple is most likely to miss their own dinner reservation while arguing about leaving?
+D00288 [most_likely_to] Who is most likely to leave for lunch and never return to that job?
+D00289 [most_likely_to] Who is most likely to tell the host that dinner needed salt?
+D00290 [most_likely_to] Who is most likely to drive across town because their partner forgot lunch?
+D00291 [most_likely_to] Who is most likely to turn a calm dinner into a debate about whales?
+D00292 [most_likely_to] Who is most likely to work out their share of dinner to the penny?
+D00293 [most_likely_to] Who is most likely to be adored by their partner's grandparents within an hour?
+D00294 [most_likely_to] Who is most likely to become the relative children run to first?
+D00295 [most_likely_to] Who is most likely to include a younger cousin when nobody else thinks to?
+D00296 [most_likely_to] Who is most likely to become a grandparent who tells the same story daily?
+D00297 [most_likely_to] Who is most likely to teach a grandparent something new with endless patience?
+D00298 [most_likely_to] Who is most likely to sound exactly like their mum when annoyed?
+D00299 [most_likely_to] Who is most likely to repeat a family secret in front of the wrong relative?
+D00300 [most_likely_to] Who is most likely to give the same advice their parents gave, word for word?
+D00301 [most_likely_to] Who is most likely to make Grandma laugh until she has to take her glasses off?
+D00302 [most_likely_to] Who is most likely to inherit their parents' jokes and somehow make them worse?
+D00303 [most_likely_to] Who is most likely to give their sibling the job of asking Mum for them?
+D00304 [most_likely_to] Who is most likely to still ask a parent how to do laundry?
+D00305 [most_likely_to] Who is most likely to make their little cousin lose with no mercy at all?
+D00306 [most_likely_to] Who is most likely to defend a parent's odd habit and then realise they share it?
+D00307 [most_likely_to] Who is most likely to become the grandparent who always has sweets in their pocket?
+D00308 [most_likely_to] Who is most likely to become a parent who embarrasses their children on purpose?
+D00309 [most_likely_to] Who is most likely to rank their relatives and let the list be found?
+D00310 [most_likely_to] Who is most likely to teach a child something their parents will regret?
+D00311 [most_likely_to] Who is most likely to side with their partner's parents just to stir?
+D00312 [most_likely_to] Who is most likely to hear one parent compliment and suspect a chore?
+D00313 [most_likely_to] Who is most likely to be trusted by animals, toddlers and suspicious relatives?
+D00314 [most_likely_to] Who is most likely to say yes to hosting thirty relatives?
+D00315 [most_likely_to] Who is most likely to translate every parent sentence into what it really means?
+D00316 [most_likely_to] Who is most likely to become the grandparent everyone wants to visit?
+D00317 [most_likely_to] Who is most likely to wave proudly at the wrong person's parent?
+D00318 [most_likely_to] Who is most likely to challenge an uncle to arm wrestling before dessert?
+D00319 [most_likely_to] Who is most likely to adopt a ridiculous stage name and make us use it?
+D00320 [most_likely_to] Who is most likely to need a parade after emptying one bin?
+D00321 [most_likely_to] Who is most likely to change the whole festival plan an hour before it starts?
+D00322 [most_likely_to] Who is most likely to somehow talk their way backstage at a festival without holding a single wristband?
+D00323 [most_likely_to] Who is most likely to ask which festival it is while already eating its sweets?
+D00324 [most_likely_to] Who is most likely to claim their hometown does every festival properly?
+D00325 [most_likely_to] Who is most likely to end up in a local parade while on holiday?
+D00326 [most_likely_to] Who is most likely to insist they were robbed by a perfectly fair result?
+D00327 [most_likely_to] Who is most likely to stage an emergency to escape a slideshow?
+D00328 [most_likely_to] Who is most likely to trip on stage and pretend it was choreography?
+D00329 [most_likely_to] Who is most likely to get tangled in the festival lights they promised to fix?
+D00330 [most_likely_to] Who is most likely to remember the score from a game played months ago?
+D00331 [most_likely_to] Who is most likely to make an alliance in a board game and betray it immediately?
+D00332 [most_likely_to] Who is most likely to switch alliances mid-game just to watch the entire table scramble to rewrite their strategy?
+D00333 [most_likely_to] Who is most likely to sabotage an ally at the very end of a game?
+D00334 [most_likely_to] Who is most likely to argue that a word is real during a word game?
+D00335 [most_likely_to] Who is most likely to argue with the quiz answer card?
+D00336 [most_likely_to] Who is most likely to change their dream career again before this game ends?
+D00337 [most_likely_to] Who is most likely to celebrate so hard that the game has to stop?
+D00338 [most_likely_to] Who is most likely to take a game of charades as a personal test of friendship?
+D00339 [most_likely_to] Who is most likely to smile sweetly while planning your total board game defeat?
+D00340 [most_likely_to] Who is most likely to flip the Ludo board and blame dice rigging after losing one token?
+D00341 [most_likely_to] Which couple is most likely to turn one board game into a week-long feud? Each couple points.
+D00342 [most_likely_to] Who is most likely to flip the board when a game goes badly?
+D00343 [most_likely_to] Who is most likely to turn a friendly game into a world final?
+D00344 [most_likely_to] Who is most likely to end a friendship over a property board game?
+D00345 [most_likely_to] Who is most likely to turn a boring queue into a fun game?
+D00346 [most_likely_to] Who is most likely to answer for their partner during this game?
+D00347 [most_likely_to] Who is most likely to hold a grudge against a board game for years?
+D00348 [most_likely_to] Who is most likely to keep every handmade card they have ever received?
+D00349 [most_likely_to] Who is most likely to read an entire board game manual aloud before letting anyone roll a single die?
+D00350 [most_likely_to] Who is most likely to find a loophole in a game made five minutes ago?
+D00351 [most_likely_to] Who is most likely to write a card so lovely that people cry?
+D00352 [most_likely_to] Which couple is most likely to argue over the rules mid-game?
+D00353 [most_likely_to] Who is most likely to confess feelings in the middle of a group game?
+D00354 [most_likely_to] Which couple is most likely to practise for this game in the car?
+D00355 [most_likely_to] Who is most likely to stretch like a professional before a very casual game?
+D00356 [most_likely_to] Who is most likely to save a single Draw Four card for forty minutes just for poetic revenge?
+D00357 [most_likely_to] Which couple is most likely to sabotage each other in a game, then cuddle?
+D00358 [most_likely_to] Who is most likely to demand a replay of a game of rock paper scissors?
+D00359 [most_likely_to] Who is most likely to secretly keep score in a game with no score?
+D00360 [most_likely_to] Who is most likely to talk to the video game screen as if it can apologise?
+D00361 [most_likely_to] Who is most likely to change completely once a game gets serious?
+D00362 [most_likely_to] Who is most likely to stick up for the smallest player in the game?
+D00363 [most_likely_to] Who is most likely to secretly practise a game before suggesting it?
+D00364 [most_likely_to] Who is most likely to demand a video replay for a game of tag?
+D00365 [most_likely_to] Who is most likely to flip a board game, or at least threaten to?
+D00366 [most_likely_to] Who is most likely to celebrate victory before the game has actually ended?
+D00367 [most_likely_to] Who is most likely to give a long thank-you speech for winning a small game?
+D00368 [most_likely_to] Who is most likely to be proud of a plant that barely survived?
+D00369 [most_likely_to] Who is most likely to give every potted plant on the terrace a cute nickname and wish each one good morning?
+D00370 [most_likely_to] Who is most likely to apologise to a plant before cutting it?
+D00371 [most_likely_to] Who is most likely to answer the doctor's questions on their partner's behalf, and get every one wrong?
+D00372 [most_likely_to] Who is most likely to be late and then complain about waiting?
+D00373 [most_likely_to] Who is most likely to say "see you tomorrow" to their dentist?
+D00374 [most_likely_to] Who is most likely to give the salt and pepper voices while waiting for food?
+D00375 [most_likely_to] Who is most likely to practise a winner's speech in the bathroom?
+D00376 [most_likely_to] Who is most likely to send their partner a cute meme from literally three feet away on the same couch?
+D00377 [most_likely_to] Who is most likely to turn the living room into an obstacle course?
+D00378 [most_likely_to] Who is most likely to be living a double life right now?
+D00379 [most_likely_to] Which couple is most likely to fight about the heating for their entire lives?
+D00380 [most_likely_to] Which couple is most likely to overshare a bedroom detail and regret it instantly?
+D00381 [most_likely_to] Who is most likely to wait ages for the lift without ever pressing the button?
+D00382 [most_likely_to] Who is most likely to redecorate their bedroom at one in the morning?
+D00383 [most_likely_to] Who is most likely to search the whole living room for sunglasses resting on their own head?
+D00384 [most_likely_to] Who is most likely to invent a recipe that needs every bowl in the house?
+D00385 [most_likely_to] Which couple is most likely to compete endlessly over who cooks better?
+D00386 [most_likely_to] Who is most likely to watch one 45-second DIY tutorial and immediately offer to remodel somebody's kitchen?
+D00387 [most_likely_to] Who is most likely to turn making toast into a full kitchen emergency?
+D00388 [most_likely_to] Who is most likely to cook an entire feast just to say "I like you"?
+D00389 [most_likely_to] Who is most likely to flood the kitchen while proving they need no plumber?
+D00390 [most_likely_to] Who is most likely to own three versions of the same kitchen gadget?
+D00391 [most_likely_to] Who is most likely to try a new recipe on the most important day?
+D00392 [most_likely_to] Who is most likely to "help" in the kitchen by eating the ingredients?
+D00393 [most_likely_to] Who is most likely to guard a family recipe by leaving out one ingredient?
+D00394 [most_likely_to] Who is most likely to invite people to dinner and forget to cook?
+D00395 [most_likely_to] Which couple is most likely to be caught kissing behind the kitchen door? Each couple points.
+D00396 [most_likely_to] Who is most likely to flirt with their own partner until everyone leaves the kitchen?
+D00397 [most_likely_to] Who is most likely to keep a mental league table of everyone's cooking?
+D00398 [most_likely_to] Who is most likely to eat the last labeled leftover from the fridge and swear a ghost did it?
+D00399 [most_likely_to] Who is most likely to get a marriage proposal from their cooking alone?
+D00400 [most_likely_to] Who is most likely to walk into the kitchen with supreme purpose and immediately forget the entire mission?
+D00401 [most_likely_to] Who is most likely to describe their partner's cooking as pure poetry, even when burnt?
+D00402 [most_likely_to] Who is most likely to reorganise your kitchen without being asked?
+D00403 [most_likely_to] Who is most likely to swap five ingredients, hate the result, and leave the recipe one star?
+D00404 [most_likely_to] Who is most likely to open the fridge, sigh and close it, again and again?
+D00405 [most_likely_to] Who is most likely to slip into the kitchen and start washing the dishes in the host's sink before dessert is even cut?
+D00406 [most_likely_to] Who is most likely to be caught sneaking a kiss in the kitchen?
+D00407 [most_likely_to] Who is most likely to remain friends only for the access to someone's cooking?
+D00408 [most_likely_to] Who is most likely to treat a simple recipe suggestion as a personal attack?
+D00409 [most_likely_to] Who is most likely to hide in the kitchen when visitors arrive?
+D00410 [most_likely_to] Who is most likely to try whispering gossip across a library table louder than normal talking?
+D00411 [most_likely_to] Who is most likely to bargain with their parents like a business deal?
+D00412 [most_likely_to] Who is most likely to haggle over something that already costs almost nothing?
+D00413 [most_likely_to] Who is most likely to haggle until the seller gives up?
+D00414 [most_likely_to] Who is most likely to haggle a shopkeeper down seventy percent and then brag like a Wall Street shark?
+D00415 [most_likely_to] Who is most likely to run into someone they ghosted at the exact same vegetable stall?
+D00416 [most_likely_to] Who is most likely to buy something enormous without asking anybody first?
+D00417 [most_likely_to] Who is most likely to ask a shop assistant's advice and do the opposite?
+D00418 [most_likely_to] Who is most likely to buy a sofa while their partner thinks they are buying bread?
+D00419 [most_likely_to] Who is most likely to buy all the equipment before trying a new hobby?
+D00420 [most_likely_to] Who is most likely to find money in an old coat and act like a millionaire?
+D00421 [most_likely_to] Who is most likely to announce a fitness era and buy only the shoes?
+D00422 [most_likely_to] Who is most likely to try on fifteen things and buy socks?
+D00423 [most_likely_to] Which couple is most likely to buy a sofa that cannot fit inside? Each couple points.
+D00424 [most_likely_to] Who is most likely to buy a toy "for the kids" and keep it for themselves?
+D00425 [most_likely_to] Who is most likely to thank a shop machine out loud?
+D00426 [most_likely_to] Who is most likely to split dinner down to one rupee, then casually buy an overpriced latte alone?
+D00427 [most_likely_to] Who is most likely to tell the whole shop that you passed your test?
+D00428 [most_likely_to] Who is most likely to charge their parents interest on borrowed pocket money?
+D00429 [most_likely_to] Who is most likely to know everyone's salary within a week of starting?
+D00430 [most_likely_to] Who is most likely to talk you into buying back your own stuff at a garage sale? Give their opening sales line before the vote.
+D00431 [most_likely_to] Who is most likely to save for a year and then buy something completely strange?
+D00432 [most_likely_to] Who is most likely to follow the wrong grown-up around a shop by mistake?
+D00433 [most_likely_to] Who is most likely to buy a one-of-a-kind souvenir too big to bring home?
+D00434 [most_likely_to] Who is most likely to buy supplies for a joint hobby that never begins?
+D00435 [most_likely_to] Who is most likely to buy a treadmill and dress it in laundry?
+D00436 [most_likely_to] Who is most likely to give a lost visitor confident directions to a shop that closed years ago?
+D00437 [most_likely_to] Who is most likely to still have unpacked boxes years after moving?
+D00438 [most_likely_to] Who is most likely to keep a box of cables that fit nothing?
+D00439 [most_likely_to] Who is most likely to keep every box in case something needs returning?
+D00440 [most_likely_to] Which couple is most likely to build flat-pack furniture without one cross word?
+D00441 [most_likely_to] Who is most likely to put an empty box back in the cupboard?
+D00442 [most_likely_to] Who is most likely to claim a back injury when furniture needs lifting?
+D00443 [most_likely_to] Who is most likely to label a box in the fridge with a warning?
+D00444 [most_likely_to] Who is most likely to notice that one small thing on the shelf has moved?
+D00445 [most_likely_to] Who is most likely to say "somebody moved it" when they moved it themselves?
+D00446 [most_likely_to] Who is most likely to treat the group like unpaid staff when moving?
+D00447 [most_likely_to] Who is most likely to join the wrong family at a busy museum?
+D00448 [most_likely_to] Who is most likely to create a museum for things that should be thrown away?
+D00449 [most_likely_to] Who is most likely to copy every statue's pose on a walk through town?
+D00450 [most_likely_to] Who is most likely to celebrate an accidental win with a planned dance?
+D00451 [most_likely_to] Who is most likely to be far better at singing than they admit?
+D00452 [most_likely_to] Who is most likely to start a dance that everyone else copies against their will?
+D00453 [most_likely_to] Who is most likely to sing confidently with words they invented years ago?
+D00454 [most_likely_to] Who is most likely to break an awkward silence by singing?
+D00455 [most_likely_to] Who is most likely to swear they hate dancing and then hijack center stage during sangeet?
+D00456 [most_likely_to] Who is most likely to make up a silly song to cheer you up?
+D00457 [most_likely_to] Who is most likely to do the wrong dance with total confidence?
+D00458 [most_likely_to] Who is most likely to trip right in front of their crush and somehow play it off like a cool dance move?
+D00459 [most_likely_to] Who is most likely to take credit for introducing you to your own favourite song?
+D00460 [most_likely_to] Who is most likely to be the old person still dancing at dawn?
+D00461 [most_likely_to] Who is most likely to keep singing despite very clear requests to stop?
+D00462 [most_likely_to] Who is most likely to say "this is our song" about three different songs?
+D00463 [most_likely_to] Who is most likely to build a playlist for a friend's difficult week?
+D00464 [most_likely_to] Who is most likely to claim a song was their discovery first?
+D00465 [most_likely_to] Who is most likely to be embarrassed when a parent starts dancing?
+D00466 [most_likely_to] Who is most likely to dance first while the floor is still completely empty?
+D00467 [most_likely_to] Who is most likely to tear up when an old couple dances at a function?
+D00468 [most_likely_to] Who is most likely to get the grandparents up and dancing?
+D00469 [most_likely_to] Who is most likely to secretly practise a karaoke song for a month?
+D00470 [most_likely_to] Who is most likely to have their partner finish packing while they pick music?
+D00471 [most_likely_to] Who is most likely to be thought shy until a particular song comes on?
+D00472 [most_likely_to] Who is most likely to quietly create a ten-song playlist for a crush before even admitting they like them?
+D00473 [most_likely_to] Who is most likely to rescue someone standing alone at a dance by pulling them into something ridiculous?
+D00474 [most_likely_to] Who is most likely to get a song stuck in everyone's head on purpose?
+D00475 [most_likely_to] Who is most likely to rate everyone's singing while refusing to sing?
+D00476 [most_likely_to] Who is most likely to be caught dancing with their reflection in a shop window?
+D00477 [most_likely_to] Who is most likely to sing to themselves without noticing everyone can hear?
+D00478 [most_likely_to] Who is most likely to dance while waiting for the toaster?
+D00479 [most_likely_to] Which couple is most likely to celebrate winning with an unbearable victory dance?
+D00480 [most_likely_to] Who is most likely to sing the wrong verse with total confidence on a car journey?
+D00481 [most_likely_to] Who is most likely to applaud the chef and discover it was delivery?
+D00482 [most_likely_to] Who is most likely to befriend the delivery person before their neighbours?
+D00483 [most_likely_to] Who is most likely to decorate their home harder because the neighbours did?
+D00484 [most_likely_to] Who is most likely to say "I love you" back to a delivery driver?
+D00485 [most_likely_to] Who is most likely to answer the doorbell wearing something very silly?
+D00486 [most_likely_to] Who is most likely to invite the neighbours in and accidentally start a festival?
+D00487 [most_likely_to] Who is most likely to suggest a rustic camping weekend and check local pizza delivery range before sundown?
+D00488 [most_likely_to] Who is most likely to become the neighbour who shouts about noise?
+D00489 [most_likely_to] Who is most likely to use a posh voice when the doorbell rings?
+D00490 [most_likely_to] Who is most likely to become the society WhatsApp uncle lecturing neighbors about lift doors at age thirty?
+D00491 [most_likely_to] Who is most likely to tell the delivery rider take a left after the yellow cow and then wonder why food is cold?
+D00492 [most_likely_to] Who is most likely to get braver with every minute past midnight?
+D00493 [most_likely_to] Who is most likely to practise secretly before a casual games night?
+D00494 [most_likely_to] Who is most likely to announce at midnight they just booked a one-way ticket to a new city starting next month?
+D00495 [most_likely_to] Which couple is most likely to turn a power cut into date night? Each couple votes.
+D00496 [most_likely_to] Who is most likely to open four devices at once for a concert ticket queue like they are launching a moon mission?
+D00497 [most_likely_to] Who is most likely to make losing feel like the funniest part of the night?
+D00498 [most_likely_to] Who is most likely to sleep through an alien landing in the garden?
+D00499 [most_likely_to] Who is most likely to set off a museum alarm just by leaning in to read the small sign?
+D00500 [most_likely_to] Who is most likely to ask their partner "what did you mean by that" at midnight?
+D00501 [most_likely_to] Which couple is most likely to take you in at midnight, no questions?
+D00502 [most_likely_to] Who is most likely to volunteer for a Moon trip and then ask about snacks?
+D00503 [most_likely_to] Who is most likely to overpack for one night and forget the toothbrush?
+D00504 [most_likely_to] Who is most likely to start rearranging their bedroom at midnight?
+D00505 [most_likely_to] Which couple is most likely to start redecorating at midnight?
+D00506 [most_likely_to] Who is most likely to promise "last reel" at midnight and greet the morning milkman awake?
+D00507 [most_likely_to] Who is most likely to sacrifice a teammate for the comfiest sleeping spot?
+D00508 [most_likely_to] Who is most likely to check that everyone got home safely before sleeping?
+D00509 [most_likely_to] Who is most likely to set five alarms and sleep through all of them?
+D00510 [most_likely_to] Who is most likely to replay a level all night out of pure spite?
+D00511 [most_likely_to] Who is most likely to be adopted by the family in the next tent and only come back to collect their sleeping bag?
+D00512 [most_likely_to] Who is most likely to act tough all night and secretly plan the most thoughtful anniversary surprise?
+D00513 [most_likely_to] Who is most likely to insist the night is 'just for fun' and then quietly track every single point on a napkin?
+D00514 [most_likely_to] Who is most likely to impulsively trim their own bangs at midnight after watching one short tutorial?
+D00515 [most_likely_to] Who is most likely to describe last night's dream in unbearable detail?
+D00516 [most_likely_to] Who is most likely to invent something at midnight and wake everyone to see it?
+D00517 [most_likely_to] Who is most likely to join four clubs that all meet at the same time?
+D00518 [most_likely_to] Who is most likely to turn a quick meeting into a two-hour debate?
+D00519 [most_likely_to] Who is most likely to declare an emergency meeting over the best seat?
+D00520 [most_likely_to] Who is most likely to be the boss who says "quick favour" and means all day?
+D00521 [most_likely_to] Who is most likely to become a boss who holds meetings about snacks?
+D00522 [most_likely_to] Who is most likely to perform an impression of the boss near the boss?
+D00523 [most_likely_to] Who is most likely to retell the meeting story with themselves as the hero?
+D00524 [most_likely_to] Who is most likely to become a boss and instantly forget being staff?
+D00525 [most_likely_to] Who is most likely to meet their hero and only talk about the weather?
+D00526 [most_likely_to] Who is most likely to ask for a family meeting about the last yoghurt?
+D00527 [most_likely_to] Who is most likely to say "I told you so" about something they never told us?
+D00528 [most_likely_to] Which couple is most likely to start a story, disagree, and abandon it entirely?
+D00529 [most_likely_to] Who is most likely to make friends with the tour guide and abandon the group?
+D00530 [most_likely_to] Who is most likely to move abroad with no plan and somehow be fine?
+D00531 [most_likely_to] Who is most likely to end up in charge and have absolutely no plan?
+D00532 [most_likely_to] Who is most likely to "know a guy" for absolutely everything?
+D00533 [most_likely_to] Who is most likely to travel absurdly far for one evening with someone?
+D00534 [most_likely_to] Who is most likely to adopt their partner's accent after one family visit?
+D00535 [most_likely_to] Who is most likely to get famous for something they did by accident?
+D00536 [most_likely_to] Who is most likely to use their serious work voice with the family by accident?
+D00537 [most_likely_to] Who is most likely to run a secret fan account for a period drama?
+D00538 [most_likely_to] Who is most likely to have a secret savings account nobody suspects?
+D00539 [most_likely_to] Who is most likely to do an impression that only they find accurate?
+D00540 [most_likely_to] Who is most likely to clap for you before they've understood what you achieved?
+D00541 [most_likely_to] Who is most likely to treat a tiny compliment as a life achievement?
+D00542 [most_likely_to] Who is most likely to be caught flirting with their own partner across the room?
+D00543 [most_likely_to] Who is most likely to get promoted while actively trying to do less?
+D00544 [most_likely_to] Who is most likely to get jealous over a partner admiring an actor?
+D00545 [most_likely_to] Who is most likely to leave three admirers confused after one charming evening?
+D00546 [most_likely_to] Who is most likely to scare off an admirer by sharing a long hobby lecture?
+D00547 [most_likely_to] Who is most likely to have three admirers and notice none of them?
+D00548 [most_likely_to] Who is most likely to adopt a ridiculous opinion just to debate it?
+D00549 [most_likely_to] Who is most likely to get adopted by another friend group for one evening?
+D00550 [most_likely_to] Who is most likely to give advice on something they have never once done?
+D00551 [most_likely_to] Which couple is most likely to become the relationship advisers for everyone else? Each couple votes.
+D00552 [most_likely_to] Who is most likely to keep a secret scoreboard of every win against friends?
+D00553 [most_likely_to] Who is most likely to forget their own age when somebody asks?
+D00554 [most_likely_to] Who is most likely to laugh at something from three days ago without explaining?
+D00555 [most_likely_to] Which couple is most likely to flirt as if they met an hour ago?
+D00556 [most_likely_to] Which couple is most likely to secretly watch ahead and fake their surprise? Each couple votes.
+D00557 [most_likely_to] Who is most likely to give a perfect alibi before anyone accuses them?
+D00558 [most_likely_to] Who is most likely to be asked for directions by a lost alien and confidently guess?
+D00559 [most_likely_to] Which couple is most likely to dress alike by accident and refuse to change?
+D00560 [most_likely_to] Who is most likely to form an alliance and break it before the second round?
+D00561 [most_likely_to] Who is most likely to recruit allies before raising a small complaint?
+D00562 [most_likely_to] Who is most likely to give away the surprise with their face alone?
+D00563 [most_likely_to] Who is most likely to read the rule book aloud to prove a point?
+D00564 [most_likely_to] Who is most likely to say they can keep a secret while already telling it?
+D00565 [most_likely_to] Who is most likely to give a one-word reaction to your amazing news?
+D00566 [most_likely_to] Who is most likely to insist a strange habit is an ancient tradition?
+D00567 [most_likely_to] Which couple is most likely to both forget their own anniversary?
+D00568 [most_likely_to] Who is most likely to announce they are leaving a room, then stay?
+D00569 [most_likely_to] Who is most likely to have rehearsed tonight's casual announcement all week?
+D00570 [most_likely_to] Who is most likely to check with their partner before answering anything?
+D00571 [most_likely_to] Who is most likely to demand a dramatic pause before answering anything simple?
+D00572 [most_likely_to] Who is most likely to tell a joke, miss the ending and explain it anyway?
+D00573 [most_likely_to] Who is most likely to talk their way into a better seat anywhere?
+D00574 [most_likely_to] Who is most likely to pretend they cannot hear until the word "food" appears?
+D00575 [most_likely_to] Who is most likely to hide a present so well that it appears next year?
+D00576 [most_likely_to] Who is most likely to flirt so politely it sounds like a bank appointment?
+D00577 [most_likely_to] Who is most likely to deny flirting while still touching someone's arm?
+D00578 [most_likely_to] Who is most likely to say "we should double date" and never arrange it?
+D00579 [most_likely_to] Who is most likely to explain the artist's meaning to the artist?
+D00580 [most_likely_to] Who is most likely to fall asleep on their partner before the big ending?
+D00581 [most_likely_to] Who is most likely to fall asleep during the climax and ask what happened?
+D00582 [most_likely_to] Who is most likely to know exactly who ate the last piece?
+D00583 [most_likely_to] Who is most likely to get far too attached to a character who is not real?
+D00584 [most_likely_to] Who is most likely to attempt three jobs at once and finish half of one?
+D00585 [most_likely_to] Who is most likely to forget their own point when someone attractive agrees?
+D00586 [most_likely_to] Who is most likely to say "back in my day" before anyone asked?
+D00587 [most_likely_to] Who is most likely to have a backup plan for their backup plan?
+D00588 [most_likely_to] Who is most likely to bring extra napkins, spare chargers, and backup snacks for everyone?
+D00589 [most_likely_to] Who is most likely to say "I let you win" after losing badly?
+D00590 [most_likely_to] Who is most likely to ban a word because they are tired of hearing it?
+D00591 [most_likely_to] Who is most likely to remember favours like a bank with very strict records?
+D00592 [most_likely_to] Who is most likely to be banned from choosing the group holiday again?
+D00593 [most_likely_to] Who is most likely to claim they are "basically a professional" after one lesson?
+D00594 [most_likely_to] Who is most likely to slip treats into the basket and act surprised at the till?
+D00595 [most_likely_to] Who is most likely to walk into every hangout on 4% battery begging for a charger rescue?
+D00596 [most_likely_to] Who is most likely to know exactly where the spare batteries are hidden?
+D00597 [most_likely_to] Who is most likely to reveal a surprise because they could not bear it?
+D00598 [most_likely_to] Who is most likely to be beaten in an argument by a three year old?
+D00599 [most_likely_to] Who is most likely to overshare a sweet story while their partner begs them to stop?
+D00600 [most_likely_to] Who is most likely to tell a couple story their partner begged them to drop?
+D00601 [most_likely_to] Who is most likely to vanish when the washing up begins and return smiling?
+D00602 [most_likely_to] Who is most likely to be seriously offended on behalf of a fictional character?
+D00603 [most_likely_to] Who is most likely to make a new person feel they have always belonged?
+D00604 [most_likely_to] Who is most likely to grab the karaoke mic at 2 AM and belt Arijit heartbreak anthems dramatically?
+D00605 [most_likely_to] Who is most likely to sit beside someone quietly until they feel better?
+D00606 [most_likely_to] Who is most likely to feel betrayed when a friend likes their rival?
+D00607 [most_likely_to] Who is most likely to tell their partner's story better than the partner can?
+D00608 [most_likely_to] Who is most likely to say "just one bite" and take half your food?
+D00609 [most_likely_to] Who is most likely to tell a new person their most bizarre story first?
+D00610 [most_likely_to] Who is most likely to miss a blazing obvious romantic hint and realize it three years later in the shower?
+D00611 [most_likely_to] Which couple is most likely to still make each other blush in twenty years? Each couple votes.
+D00612 [most_likely_to] Who is most likely to be secretly writing a book about all of us?
+D00613 [most_likely_to] Who is most likely to walk past the free sample booth three times wearing different sunglasses?
+D00614 [most_likely_to] Who is most likely to draw a border down the middle of the back seat?
+D00615 [most_likely_to] Who is most likely to borrow something so long that it becomes theirs?
+D00616 [most_likely_to] Who is most likely to borrow something, lose it and find it a year later?
+D00617 [most_likely_to] Who is most likely to brag about their partner to a whole room?
+D00618 [most_likely_to] Who is most likely to say your outfit is "brave" and mean something else?
+D00619 [most_likely_to] Who is most likely to make a brave joke and explain it to silence?
+D00620 [most_likely_to] Who is most likely to break their own rule five minutes after announcing it?
+D00621 [most_likely_to] Which couple is most likely to turn a short visit into staying for breakfast?
+D00622 [most_likely_to] Who is most likely to handle a breakup by repainting the whole flat?
+D00623 [most_likely_to] Which couple is most likely to turn assembling a shelf into a dramatic breakup rehearsal?
+D00624 [most_likely_to] Who is most likely to watch a fight brewing and simply move their drink?
+D00625 [most_likely_to] Who is most likely to turn bright red at the mildest compliment?
+D00626 [most_likely_to] Who is most likely to bring up an ex on a first date?
+D00627 [most_likely_to] Who is most likely to bring their partner up in every single story?
+D00628 [most_likely_to] Who is most likely to keep a broken chair because it has character?
+D00629 [most_likely_to] Who is most likely to give brutal advice that turns out to be perfect?
+D00630 [most_likely_to] Who is most likely to apologise to a chair after bumping into it?
+D00631 [most_likely_to] Which couple is most likely to start a business together and fight about the logo?
+D00632 [most_likely_to] Who is most likely to own a drawer stuffed with mystery cables?
+D00633 [most_likely_to] Who is most likely to swear they are 'just being polite' while accidentally flirting with the entire café?
+D00634 [most_likely_to] Which couple is most likely to keep a shared calendar that neither one reads? Each couple votes.
+D00635 [most_likely_to] Who is most likely to keep a completely calm face while everyone else in the room falls for their bluff?
+D00636 [most_likely_to] Who is most likely to start some drama and then calmly ask what happened?
+D00637 [most_likely_to] Who is most likely to forget what they came into a room for?
+D00638 [most_likely_to] Who is most likely to treat the best-dressed vote as a campaign?
+D00639 [most_likely_to] Who is most likely to become a villain over one cancelled plan?
+D00640 [most_likely_to] Who is most likely to give the hosts a candle that the hosts once gave them?
+D00641 [most_likely_to] Who is most likely to laugh so hard at their own joke they cannot finish it?
+D00642 [most_likely_to] Who is most likely to memorise capital cities purely to destroy us?
+D00643 [most_likely_to] Who is most likely to say the honest opinion everyone was carefully avoiding?
+D00644 [most_likely_to] Who is most likely to trip over completely flat carpet and immediately inspect the floor for clues?
+D00645 [most_likely_to] Who is most likely to become very rich and still hoard old carrier bags?
+D00646 [most_likely_to] Who is most likely to carry on talking after the other person has walked off?
+D00647 [most_likely_to] Who is most likely to drop life-changing news into casual small talk?
+D00648 [most_likely_to] Who is most likely to act casual after missing a high five three times?
+D00649 [most_likely_to] Which couple is most likely to elope and announce it casually over breakfast? Each couple points.
+D00650 [most_likely_to] Who is most likely to read all the rules just to catch someone breaking one?
+D00651 [most_likely_to] Who is most likely to pretend they have never heard their own catchphrase?
+D00652 [most_likely_to] Who is most likely to cause the most noise while trying to be quiet?
+D00653 [most_likely_to] Between {player_name} and {partner_name}, who is most likely to cave first with a grin after a dramatic ten-minute silent treatment?
+D00654 [most_likely_to] Who is most likely to lose the rings five minutes before the ceremony?
+D00655 [most_likely_to] Who is most likely to get lost while leading with total certainty?
+D00656 [most_likely_to] Who is most likely to give a wrong quiz answer with total certainty?
+D00657 [most_likely_to] Who is most likely to set off a chain of giggles during a silent moment?
+D00658 [most_likely_to] Who is most likely to accept a challenge before hearing what it is?
+D00659 [most_likely_to] Who is most likely to celebrate your small win like a championship?
+D00660 [most_likely_to] Who is most likely to start a chant that the whole table regrets?
+D00661 [most_likely_to] Who is most likely to act out the answer in charades by saying it?
+D00662 [most_likely_to] Who is most likely to charm a date's whole family and forget about the date?
+D00663 [most_likely_to] Who is most likely to draw a chart to prove they were wronged?
+D00664 [most_likely_to] Which couple is most likely to cheat by eyebrow and deny it completely?
+D00665 [most_likely_to] Which couple is most likely to own three of something because nobody checked?
+D00666 [most_likely_to] Who is most likely to notice the one person not laughing and check on them?
+D00667 [most_likely_to] Who is most likely to name future children before the second date?
+D00668 [most_likely_to] Who is most likely to have a secret hiding place for chocolate?
+D00669 [most_likely_to] Who is most likely to spend an hour choosing a character and ten minutes playing?
+D00670 [most_likely_to] Who is most likely to take twenty minutes choosing and then copy your order?
+D00671 [most_likely_to] Who is most likely to forget a date their partner circled in red?
+D00672 [most_likely_to] Who is most likely to clap at the wrong moment and keep going confidently?
+D00673 [most_likely_to] Who is most likely to claim they are not flirting while clearly flirting?
+D00674 [most_likely_to] Who is most likely to defend their partner even when the partner is clearly wrong?
+D00675 [most_likely_to] Who is most likely to get back with an ex "just for closure"?
+D00676 [most_likely_to] Who is most likely to leave little clues instead of just saying what they want?
+D00677 [most_likely_to] Who is most likely to refuse a coat and then borrow yours?
+D00678 [most_likely_to] Who is most likely to have snacks in every coat pocket?
+D00679 [most_likely_to] Who is most likely to plan the group trip with a colour-coded schedule?
+D00680 [most_likely_to] Who is most likely to invent a secret code and then forget what it means?
+D00681 [most_likely_to] Which couple is most likely to have a secret code for "rescue me"?
+D00682 [most_likely_to] Who is most likely to collapse laughing before finishing their own joke?
+D00683 [most_likely_to] Who is most likely to laugh so hard that no sound comes out?
+D00684 [most_likely_to] Which couple is most likely to plan a group holiday and then forget to come?
+D00685 [most_likely_to] Who is most likely to leave their own celebration to comfort someone else?
+D00686 [most_likely_to] Who is most likely to claim the big comfy chair with one dirty look?
+D00687 [most_likely_to] Who is most likely to act out the wrong clue with great commitment?
+D00688 [most_likely_to] Which couple is most likely to communicate entire sentences with one eyebrow?
+D00689 [most_likely_to] Who is most likely to thank someone who was actually complaining at them?
+D00690 [most_likely_to] Who is most likely to finish your sentence, and get it completely wrong?
+D00691 [most_likely_to] Who is most likely to say they are easy to please and then list conditions?
+D00692 [most_likely_to] Who is most likely to confidently shout the wrong answer first and still argue for half a point?
+D00693 [most_likely_to] Who is most likely to hold a full conversation while clearly still asleep?
+D00694 [most_likely_to] Who is most likely to plan a whole future after one good conversation?
+D00695 [most_likely_to] Who is most likely to take the last biscuit while looking you in the eye?
+D00696 [most_likely_to] Who is most likely to play it cool and then plan outfits for days?
+D00697 [most_likely_to] Who is most likely to make a little kid feel like the coolest person alive?
+D00698 [most_likely_to] Which couple is most likely to finish a story by correcting each other?
+D00699 [most_likely_to] Who is most likely to correct your story when they were not even there?
+D00700 [most_likely_to] Who is most likely to claim their partner's correct answer as their own?
+D00701 [most_likely_to] Who is most likely to correct your story while you are still telling it?
+D00702 [most_likely_to] Who is most likely to interrupt a shared family memory with corrections?
+D00703 [most_likely_to] Who is most likely to count the points again because they do not believe them?
+D00704 [most_likely_to] Who is most likely to begin holiday countdowns absurdly early?
+D00705 [most_likely_to] Who is most likely to cross the whole country just to cheer you up?
+D00706 [most_likely_to] Who is most likely to walk sideways like a crab across wet grass just to protect fresh white sneakers?
+D00707 [most_likely_to] Who is most likely to criticise your food and then ask for some?
+D00708 [most_likely_to] Who is most likely to ask for help and then criticise how you help?
+D00709 [most_likely_to] Who is most likely to guard the AC remote under their pillow like a royal crown jewel?
+D00710 [most_likely_to] Who is most likely to leave one crumb behind so the packet is not technically empty?
+D00711 [most_likely_to] Who is most likely to cry laughing during a very serious speech?
+D00712 [most_likely_to] Who is most likely to cry during their own leaving speech?
+D00713 [most_likely_to] Who is most likely to cry at the toast for a couple they just met?
+D00714 [most_likely_to] Which couple is most likely to cry while telling their own love story? Each couple votes.
+D00715 [most_likely_to] Who here is most likely to keep your comfort snack in their cupboard even though they can't stand it?
+D00716 [most_likely_to] Who is most likely to leave every cupboard door open behind them?
+D00717 [most_likely_to] Who is most likely to have five half-finished hobbies in one cupboard?
+D00718 [most_likely_to] Who is most likely to give advice on a problem they are currently causing?
+D00719 [most_likely_to] Who is most likely to notice someone has been cut off mid-story and ask them to finish it?
+D00720 [most_likely_to] Who is most likely to pack extra dabbas of home food into your bag even after you swore you are already full?
+D00721 [most_likely_to] Who is most likely to need admiration after doing something everyone does daily?
+D00722 [most_likely_to] Who is most likely to stay calm because they have not understood the danger?
+D00723 [most_likely_to] Who is most likely to go quiet and dangerous when a quiz starts?
+D00724 [most_likely_to] Who is most likely to say "I knew it" the moment two friends start dating?
+D00725 [most_likely_to] Who is most likely to remember a random joke and start giggling right during a dead-silent moment?
+D00726 [most_likely_to] Who is most likely to thank an audience after telling one decent joke?
+D00727 [most_likely_to] Who is most likely to become insufferable after making one decent loaf of bread?
+D00728 [most_likely_to] Who is most likely to check with their partner and then pretend they decided alone?
+D00729 [most_likely_to] Who is most likely to declare themselves the favourite child in front of siblings?
+D00730 [most_likely_to] Who is most likely to mistake good hosting for a declaration of love?
+D00731 [most_likely_to] Who is most likely to laugh nervously during a heartfelt declaration?
+D00732 [most_likely_to] Who is most likely to give a compliment that needs an hour to decode?
+D00733 [most_likely_to] Who is most likely to decorate for a holiday months too early?
+D00734 [most_likely_to] Who is most likely to secretly redo the decorations someone else just finished?
+D00735 [most_likely_to] Who is most likely to keep checking whether others saw their good deed?
+D00736 [most_likely_to] Who is most likely to give a very long defence of their celebrity crush?
+D00737 [most_likely_to] Who is most likely to defend you in a room where you are absent?
+D00738 [most_likely_to] Who is most likely to defend you when you are not in the room?
+D00739 [most_likely_to] Who is most likely to defend a friend who is not there to hear it?
+D00740 [most_likely_to] Who is most likely to defend you before they even know what you did?
+D00741 [most_likely_to] Who is most likely to stand alone on the losing side and look delighted?
+D00742 [most_likely_to] Who is most likely to begin an apology and end up demanding one?
+D00743 [most_likely_to] Who gives confident relationship advice despite having the most chaotic dating history?
+D00744 [most_likely_to] Who is most likely to murmur something that makes their partner choke on dessert?
+D00745 [most_likely_to] Who is most likely to fake crying so well that they get extra dessert?
+D00746 [most_likely_to] Who is most likely to announce the group needs a serious talk during dessert?
+D00747 [most_likely_to] Who is most likely to describe an attractive character in far too much detail?
+D00748 [most_likely_to] Who is most likely to remember a dream in ridiculous detail?
+D00749 [most_likely_to] Who is most likely to answer a rhetorical question in serious detail?
+D00750 [most_likely_to] Who is most likely to diagnose your relationship from one story?
+D00751 [most_likely_to] Who is most likely to accidentally create a group saying that never dies?
+D00752 [most_likely_to] Who is most likely to say something so random that the whole conversation dies?
+D00753 [most_likely_to] Which couple is most likely to order different things and eat only each other's?
+D00754 [most_likely_to] Who is most likely to need directions around their own new neighbourhood?
+D00755 [most_likely_to] Which couple is most likely to give directions that contradict each other completely?
+D00756 [most_likely_to] Which couple is most likely to still hold hands while arguing about directions?
+D00757 [most_likely_to] Who is most likely to disagree now and repeat your point as theirs later?
+D00758 [most_likely_to] Which couple is most likely to disagree about how they actually met?
+D00759 [most_likely_to] Who is most likely to disagree just because someone else said it first?
+D00760 [most_likely_to] Who is most likely to disappear exactly when the washing up begins?
+D00761 [most_likely_to] Who is most likely to disappear from a debate and return with devastating evidence?
+D00762 [most_likely_to] Who is most likely to disappear for years and come back as something impressive?
+D00763 [most_likely_to] Who is most likely to disappear mid-reunion and return with everyone's history?
+D00764 [most_likely_to] Who is most likely to change the group's plan by sounding slightly disappointed?
+D00765 [most_likely_to] Who is most likely to give marriage advice with a disastrous track record?
+D00766 [most_likely_to] Who is most likely to discover their passport has expired at check-in?
+D00767 [most_likely_to] Who is most likely to speak rarely and change the whole discussion?
+D00768 [most_likely_to] Which couple is most likely to argue passionately about loading a dishwasher?
+D00769 [most_likely_to] Who is most likely to say "don't tell anyone" to the whole table?
+D00770 [most_likely_to] Who is most likely to say goodbye and then start their best story with one hand on the door?
+D00771 [most_likely_to] Who is most likely to double book two important family events?
+D00772 [most_likely_to] Who is most likely to say "I hate drama" right before asking for details?
+D00773 [most_likely_to] Who is most likely to claim a draw when they have clearly lost?
+D00774 [most_likely_to] Who is most likely to keep every drawing a child has ever given them?
+D00775 [most_likely_to] Who is most likely to choose love over a dream job?
+D00776 [most_likely_to] Who is most likely to wear fancy dress when nobody else agreed to?
+D00777 [most_likely_to] Who is most likely to drift into the wrong tour group and start asking the guide follow-up questions?
+D00778 [most_likely_to] Who is most likely to make you a warm drink before you even ask?
+D00779 [most_likely_to] Which couple is most likely to karaoke a duet with zero rehearsal?
+D00780 [most_likely_to] Who is most likely to cry at something and insist it is dust?
+D00781 [most_likely_to] Who is most likely to say "I'm on my way" from under the duvet?
+D00782 [most_likely_to] Who is most likely to be the one aliens choose to explain Earth?
+D00783 [most_likely_to] Who is most likely to freeze on the easiest quiz question on television?
+D00784 [most_likely_to] Who is most likely to say "that was easy" after struggling for an hour?
+D00785 [most_likely_to] Who is most likely to quietly pay attention to whether you have eaten?
+D00786 [most_likely_to] Who is most likely to tell on a sibling with dramatic sound effects?
+D00787 [most_likely_to] Who is most likely to demand points for effort on a wrong answer?
+D00788 [most_likely_to] Who is most likely to use every pan in the house to make one egg?
+D00789 [most_likely_to] Who is most likely to spot two friends catching feelings for each other weeks before either of them admits it?
+D00790 [most_likely_to] Who is most likely to remember an embarrassing moment that everyone else forgot?
+D00791 [most_likely_to] Who is most likely to make employee of the month and mention it forever?
+D00792 [most_likely_to] Who is most likely to trip over the only object in an empty room?
+D00793 [most_likely_to] Who is most likely to be caught rehearsing an argument to an empty chair?
+D00794 [most_likely_to] Who is most likely to shush everyone and then drop something enormous?
+D00795 [most_likely_to] Who is most likely to say "I love you" first and mean it enormously?
+D00796 [most_likely_to] Who is most likely to drop a friend politely enough that they thank them?
+D00797 [most_likely_to] Who is most likely to run the wrong way with enormous enthusiasm?
+D00798 [most_likely_to] Who is most likely to help so enthusiastically that the job gets bigger?
+D00799 [most_likely_to] Which couple is most likely to whisper "let's go" for an entire hour?
+D00800 [most_likely_to] Who is most likely to flirt entirely with their eyebrows?
+D00801 [most_likely_to] Which couple is most likely to be secretly run entirely by one partner?
+D00802 [most_likely_to] Who is most likely to laugh at a sad part because of something else entirely?
+D00803 [most_likely_to] Who is most likely to turn a quick 10-minute errand into a 3-hour adventure?
+D00804 [most_likely_to] Who is most likely to make a tiny errand sound like a heroic journey?
+D00805 [most_likely_to] Who is most likely to return from a short errand with a kayak?
+D00806 [most_likely_to] Which couple is most likely to leave an escape room still speaking: {couple_1_player_1}'s or {couple_2_player_1}'s?
+D00807 [most_likely_to] Who is most likely to win an argument and lose the whole evening?
+D00808 [most_likely_to] Who is most likely to bring a ukulele to an event that did not need one?
+D00809 [most_likely_to] Who is most likely to say yes to three events on one evening?
+D00810 [most_likely_to] Who is most likely to propose a toast without knowing whose event it is?
+D00811 [most_likely_to] Who is most likely to know everyone's secrets and never say a word?
+D00812 [most_likely_to] Who is most likely to know everyone's news before anyone tells them?
+D00813 [most_likely_to] Who is most likely to bump into someone they know absolutely everywhere?
+D00814 [most_likely_to] Who is most likely to know exactly what you did just by looking at your face?
+D00815 [most_likely_to] Who is most likely to make up a new rule exactly when they are losing?
+D00816 [most_likely_to] Who is most likely to remember exactly how every couple here met?
+D00817 [most_likely_to] Who is most likely to say "it was luck" about everyone's victory except theirs?
+D00818 [most_likely_to] Who is most likely to fight for the last word in a thank-you exchange?
+D00819 [most_likely_to] Who is most likely to agonize over a single exclamation mark for twelve minutes before pressing send?
+D00820 [most_likely_to] Who is most likely to win an argument by exhausting everyone?
+D00821 [most_likely_to] Who is most likely to turn a private joke into something exhausting by repeating it?
+D00822 [most_likely_to] Who is most likely to agree to a plan and then forget it exists?
+D00823 [most_likely_to] Who is most likely to leave a celebration and reappear hours later with no explanation?
+D00824 [most_likely_to] Who is most likely to bring a whole extra person without asking?
+D00825 [most_likely_to] Who is most likely to get free extras without anyone understanding why?
+D00826 [most_likely_to] Who is most likely to marry someone they first found extremely annoying?
+D00827 [most_likely_to] Which couple is most likely to hold entire conversations using only eyebrows? Each couple points.
+D00828 [most_likely_to] Who is most likely to believe a completely made-up animal fact?
+D00829 [most_likely_to] Who is most likely to fake a fainting fit to avoid the washing up?
+D00830 [most_likely_to] Who is most likely to count everyone's roast potatoes to check fairness?
+D00831 [most_likely_to] Who is most likely to say "I would never fall for that" just before falling for it?
+D00832 [most_likely_to] Who is most likely to fall for someone because they laughed at one joke?
+D00833 [most_likely_to] Who is most likely to have once been very close to fame?
+D00834 [most_likely_to] Who is most likely to forget their old friends on day two of fame?
+D00835 [most_likely_to] Who is most likely to become famous for something completely ridiculous?
+D00836 [most_likely_to] Who is most likely to rehearse the auto-fare negotiation in their head and still overpay politely?
+D00837 [most_likely_to] Who is most likely to end up on a farm with seventeen animals?
+D00838 [most_likely_to] Who is most likely to say yes to a favour before hearing what it is?
+D00839 [most_likely_to] Who is most likely to give honest feedback that nobody asked for?
+D00840 [most_likely_to] Which couple is most likely to leave each other little notes for fifty years? Each couple votes.
+D00841 [most_likely_to] Who is most likely to give relationship advice from films alone?
+D00842 [most_likely_to] Who is most likely to say every other name before finding the right one?
+D00843 [most_likely_to] Who is most likely to answer "fine, thanks" before anyone asks how they are?
+D00844 [most_likely_to] Who is most likely to say yes to a dare before it is finished?
+D00845 [most_likely_to] Who is most likely to shout the answer before the question is finished?
+D00846 [most_likely_to] Who is most likely to ask if fish get thirsty and refuse to drop it?
+D00847 [most_likely_to] Who is most likely to fix something for you and never mention it?
+D00848 [most_likely_to] Who is most likely to trip over nothing and then stare at the floor?
+D00849 [most_likely_to] Who is most likely to hold a door open for someone way too far away and force them into an awkward half-jog?
+D00850 [most_likely_to] Which couple is most likely to grow vegetables and force them on friends? Each couple points.
+D00851 [most_likely_to] Who is most likely to say "best of three" forever until they win?
+D00852 [most_likely_to] Who is most likely to tell a joke and forget the ending?
+D00853 [most_likely_to] Who is most likely to remember what they forgot exactly one hour into the trip?
+D00854 [most_likely_to] Which couple is most likely to form a secret strategy in whispers?
+D00855 [most_likely_to] Who is most likely to use a very formal voice with a tiny baby?
+D00856 [most_likely_to] Who is most likely to write a formal complaint and enjoy every word?
+D00857 [most_likely_to] Who is most likely to trust a fortune cookie with a major decision?
+D00858 [most_likely_to] Who is most likely to lose a fortune on a friend's "sure thing"?
+D00859 [most_likely_to] Who is most likely to still be saying goodbye after forty minutes?
+D00860 [most_likely_to] Who is most likely to swear they are staying single all year and fall head-over-heels by Friday?
+D00861 [most_likely_to] Who is most likely to keep a whole friendship group together?
+D00862 [most_likely_to] Who is most likely to open a present and ask who it is from, in front of them?
+D00863 [most_likely_to] Who is most likely to freeze when asked to say one fun fact about themselves?
+D00864 [most_likely_to] Who is most likely to hold a funeral speech for a broken mug?
+D00865 [most_likely_to] Who is most likely to tell the funniest story even when they look silly in it?
+D00866 [most_likely_to] Who is most likely to laugh before reaching the funny part of their own joke?
+D00867 [most_likely_to] Who is most likely to blush furiously and immediately blame the room temperature when teased about their crush?
+D00868 [most_likely_to] Who is most likely to gamble on one extra second of biscuit dunking and lose the whole half in the cup?
+D00869 [most_likely_to] Who is most likely to listen to the same old story and still gasp?
+D00870 [most_likely_to] Who is most likely to remember your mistake at every future gathering?
+D00871 [most_likely_to] Who is most likely to remember every bad present and who gave it?
+D00872 [most_likely_to] Who is most likely to roast you so gently that you thank them?
+D00873 [most_likely_to] Who is most likely to say "leave it to me" and genuinely pull it off?
+D00874 [most_likely_to] Who is most likely to suggest a ghost story and then need the light on?
+D00875 [most_likely_to] Who is most likely to exaggerate a small spider into a giant beast?
+D00876 [most_likely_to] Who is most likely to get the giggles during the most serious line of a play?
+D00877 [most_likely_to] Who is most likely to walk into a glass door and then say sorry to it?
+D00878 [most_likely_to] Which couple is most likely to start a craft project and abandon it gloriously?
+D00879 [most_likely_to] Who is most likely to blame their shoes for every missed goal?
+D00880 [most_likely_to] Who is most likely to say "trust me" right before everything goes wrong?
+D00881 [most_likely_to] Who is most likely to say "watch this" just before something goes wrong?
+D00882 [most_likely_to] Who is most likely to plan the next ten years after one good date?
+D00883 [most_likely_to] Who is most likely to say goodbye and then stay another hour?
+D00884 [most_likely_to] Who is most likely to say goodbye four times before actually leaving?
+D00885 [most_likely_to] Who is most likely to say goodbye and then end up leaving together?
+D00886 [most_likely_to] Who is most likely to say goodnight at the door at least four times?
+D00887 [most_likely_to] Who is most likely to nod through an entire plumbing explanation and immediately Google what a wrench does?
+D00888 [most_likely_to] Who is most likely to lose an argument with a goose?
+D00889 [most_likely_to] Who is most likely to share gossip with the very person it is about?
+D00890 [most_likely_to] Who is most likely to become suddenly graceful when someone good-looking is watching?
+D00891 [most_likely_to] Who is most likely to lose gracefully in public and plot revenge very seriously?
+D00892 [most_likely_to] Who is most likely to privately grade everyone who hosts?
+D00893 [most_likely_to] Who is most likely to tell grandchildren wildly exaggerated stories about us?
+D00894 [most_likely_to] Who is most likely to grow up and tell these exact stories to their own grandchildren?
+D00895 [most_likely_to] Who is most likely to pretend they understood Grandpa's joke and then get asked about it?
+D00896 [most_likely_to] Who is most likely to blame the sun, the wind and the grass for losing?
+D00897 [most_likely_to] Which couple is most likely to greet someone and both forget their name?
+D00898 [most_likely_to] Which couple is most likely to know all the group's gossip first?
+D00899 [most_likely_to] Who is most likely to hold a grudge the other person has long forgotten?
+D00900 [most_likely_to] Who is most likely to leave a jumper behind to guarantee a second date?
+D00901 [most_likely_to] Who is most likely to try a haircut on themselves before a big day?
+D00902 [most_likely_to] Who is most likely to say "I have a plan" and have half of one?
+D00903 [most_likely_to] Who is most likely to forget what they were complaining about halfway through?
+D00904 [most_likely_to] Who is most likely to fall asleep halfway through a romantic evening?
+D00905 [most_likely_to] Who is most likely to sob 'I failed everything' outside the hall and score ninety-six percent?
+D00906 [most_likely_to] Who is most likely to cheer silently inside their head the instant weekend hangout plans get canceled?
+D00907 [most_likely_to] Who is most likely to tell your story as if it happened to them?
+D00908 [most_likely_to] Who is most likely to let a little one "help" and happily take twice as long?
+D00909 [most_likely_to] Who is most likely to turn up after the hard part asking what they missed?
+D00910 [most_likely_to] Who is most likely to try the hardest move on their first day of anything?
+D00911 [most_likely_to] Who is most likely to whisper "I let you win" after trying their hardest?
+D00912 [most_likely_to] Who is most likely to believe their house is haunted?
+D00913 [most_likely_to] Who is most likely to say "nearly done" without having opened the book?
+D00914 [most_likely_to] Which couple is most likely to announce a health plan that ends by Thursday?
+D00915 [most_likely_to] Who is most likely to send a forwarded health tip right after eating three plates of fried snacks?
+D00916 [most_likely_to] Who is most likely to say yes before hearing what the plan is?
+D00917 [most_likely_to] Who is most likely to end up with a job nobody here has ever heard of?
+D00918 [most_likely_to] Who is most likely to reply "thank you" to a heartfelt confession?
+D00919 [most_likely_to] Who is most likely to rehearse "casual" hellos before seeing their crush?
+D00920 [most_likely_to] Who is most likely to "help" by pointing out what you should have done?
+D00921 [most_likely_to] Who is most likely to reach for a high five during a serious moment?
+D00922 [most_likely_to] Who is most likely to be kind in secret and then drop hints about it?
+D00923 [most_likely_to] Who is most likely to miss the hint that everyone wants to go home?
+D00924 [most_likely_to] Who is most likely to interview a date like they are hiring?
+D00925 [most_likely_to] Who is most likely to celebrate beating a sibling as though it were history?
+D00926 [most_likely_to] Who is most likely to announce a new hobby as if they invented it?
+D00927 [most_likely_to] Who is most likely to lose something while holding it?
+D00928 [most_likely_to] Who is most likely to answer work questions while claiming to be on holiday?
+D00929 [most_likely_to] Who is most likely to promise honesty, then enjoy it far too much?
+D00930 [most_likely_to] Who is most likely to plan the whole honeymoon before the first date?
+D00931 [most_likely_to] Who is most likely to wear the same hoodie until someone hides it?
+D00932 [most_likely_to] Who is most likely to stay calm while everything is going horribly wrong?
+D00933 [most_likely_to] Who is most likely to arrive at your flat with hot soup, spare charger, and zero questions when you are sick?
+D00934 [most_likely_to] Who is most likely to give the houseplants a pep talk?
+D00935 [most_likely_to] Which couple is most likely to treat their houseplants like spoiled children? Each couple points.
+D00936 [most_likely_to] Who is most likely to pack a huge bag for a very tiny trip?
+D00937 [most_likely_to] Which couple is most likely to have already decided something huge without telling us?
+D00938 [most_likely_to] Who is most likely to ask a huge life question just as everyone stands up?
+D00939 [most_likely_to] Who is most likely to forget the words and hum very confidently?
+D00940 [most_likely_to] Which couple is most likely to treat a treasure hunt like a military operation?
+D00941 [most_likely_to] Who is most likely to say "that was my idea" about your idea?
+D00942 [most_likely_to] Who is most likely to say yes today and suffer a mystery illness later?
+D00943 [most_likely_to] Who is most likely to compliment someone and immediately explain it was platonic?
+D00944 [most_likely_to] Who is most likely to do a perfect impression of someone at this table?
+D00945 [most_likely_to] Which couple is most likely to win arguments using a very old incident?
+D00946 [most_likely_to] Who is most likely to start a water fight indoors?
+D00947 [most_likely_to] Who is most likely to guess every ingredient and refuse to be told they are wrong?
+D00948 [most_likely_to] Who is most likely to say something innocent in a way that absolutely is not?
+D00949 [most_likely_to] Who is most likely to get the whole group arguing with one innocent question?
+D00950 [most_likely_to] Who is most likely to start something and then act completely innocent?
+D00951 [most_likely_to] Who is most likely to say something innocent that sounds wildly suggestive?
+D00952 [most_likely_to] Who is most likely to invent a word and insist it is real?
+D00953 [most_likely_to] Who is most likely to insist their second place was morally first?
+D00954 [most_likely_to] Who is most likely to read the instructions only after breaking it?
+D00955 [most_likely_to] Who is most likely to have a midlife crisis involving a loud instrument?
+D00956 [most_likely_to] Who is most likely to flirt entirely through insults?
+D00957 [most_likely_to] Which couple is most likely to flirt by insulting each other all evening?
+D00958 [most_likely_to] Who is most likely to laugh before finishing their own insult?
+D00959 [most_likely_to] Who is most likely to join an intense club and end up leading it?
+D00960 [most_likely_to] Who is most likely to leave just before something interesting happens, every single time?
+D00961 [most_likely_to] Who is most likely to interrogate a friend's new partner like a detective?
+D00962 [most_likely_to] Who is most likely to interrupt your best story with a better one?
+D00963 [most_likely_to] Who is most likely to interrupt an adult argument to declare who is right?
+D00964 [most_likely_to] Who is most likely to interrupt a lecture with "actually, that is wrong"?
+D00965 [most_likely_to] Who is most likely to interrupt a serious moment with a terrible joke?
+D00966 [most_likely_to] Who is most likely to introduce two people and forget both names?
+D00967 [most_likely_to] Who is most likely to invite the person standing alone to join in?
+D00968 [most_likely_to] Who is most likely to mistake a polite invitation for a real one and arrive?
+D00969 [most_likely_to] Who is most likely to hear the gossip before the people involved do?
+D00970 [most_likely_to] Who is most likely to ruin a surprise by telling the person it's for?
+D00971 [most_likely_to] Who is most likely to invent a machine that is harder to use than the job itself?
+D00972 [most_likely_to] Who is most likely to be wearing that same jacket in thirty years?
+D00973 [most_likely_to] Who is most likely to get jealous because a friend laughed harder at someone else?
+D00974 [most_likely_to] Who is most likely to claim they were joking only after nobody agrees?
+D00975 [most_likely_to] Who is most likely to laugh at a joke five minutes after everyone else?
+D00976 [most_likely_to] Who is most likely to laugh at your joke just so you feel good?
+D00977 [most_likely_to] Who is most likely to make you feel judged without saying a single word?
+D00978 [most_likely_to] Who is most likely to look like they are judging when they are just thinking?
+D00979 [most_likely_to] Who is definitely sitting on juicy gossip right now — and secretly enjoying watching nobody else ask about it?
+D00980 [most_likely_to] Who is most likely to jump in the biggest puddle, whatever shoes they are wearing?
+D00981 [most_likely_to] Who is most likely to scare off a crush by being far too keen?
+D00982 [most_likely_to] Who is most likely to give advice so kind and so long that you doze off?
+D00983 [most_likely_to] Which couple is most likely to be caught kissing when they should be helping?
+D00984 [most_likely_to] Who is most likely to say "I knew that" one second after learning it?
+D00985 [most_likely_to] Who is most likely to introduce two people who have known each other for years?
+D00986 [most_likely_to] Who is most likely to go shopping for one lip balm and come back with a lamp and four mugs?
+D00987 [most_likely_to] Who is most likely to clap when the plane lands all by themselves?
+D00988 [most_likely_to] Who is most likely to bring a very large, very unnecessary item on a trip?
+D00989 [most_likely_to] Who is most likely to be late and blame the group for starting?
+D00990 [most_likely_to] Who is most likely to make their partner late by saying they look too good?
+D00991 [most_likely_to] Which couple is most likely to say "five minutes" and arrive an hour later? Each couple points.
+D00992 [most_likely_to] Who is most likely to reply to a joke three minutes later with huge laughter?
+D00993 [most_likely_to] Who is most likely to launch a joke business idea and actually succeed?
+D00994 [most_likely_to] Who is most likely to repair a leak and create two new ones?
+D00995 [most_likely_to] Who is most likely to say "one more kiss" and mean at least four?
+D00996 [most_likely_to] Who is most likely to get lectured by their partner on the way home tonight?
+D00997 [most_likely_to] Who is most likely to notice that someone at the table feels left out?
+D00998 [most_likely_to] Who is most likely to turn a simple coin toss into a legal dispute?
+D00999 [most_likely_to] Who is most likely to lend you their jumper the second you look cold?
+D01000 [most_likely_to] Who is most likely to sit through the wrong lesson rather than walk out?
+D01001 [most_likely_to] Who is most likely to let you win and never tell you?
+D01002 [most_likely_to] Who is most likely to rescue a spider instead of letting anyone squash it?
+D01003 [most_likely_to] Who is most likely to label their food and then check the levels?
+D01004 [most_likely_to] Who is most likely to know exactly who likes whom at this table?
+D01005 [most_likely_to] Who is most likely to have a secret list of who annoyed them?
+D01006 [most_likely_to] Who is most likely to give the best advice after pretending not to listen?
+D01007 [most_likely_to] Who is most likely to lock themselves out twice in one week?
+D01008 [most_likely_to] Who is most likely to adopt the lonely new person straight into the group?
+D01009 [most_likely_to] Who is most likely to laugh at their own joke far longer than anyone else?
+D01010 [most_likely_to] Who is most likely to lose an argument and still walk off looking victorious?
+D01011 [most_likely_to] Who is most likely to be completely lost when their partner leaves for two days?
+D01012 [most_likely_to] Who is most likely to get louder because the facts are not helping?
+D01013 [most_likely_to] Who is most likely to cheer the loudest for someone who came last?
+D01014 [most_likely_to] Who is most likely to agree loudly and then quietly do their own thing?
+D01015 [most_likely_to] Who is most likely to give their own partner the lowest score?
+D01016 [most_likely_to] Who is most likely to keep a lucky object they refuse to explain?
+D01017 [most_likely_to] Who is most likely to thank a vending machine after it finally drops the snack?
+D01018 [most_likely_to] Who is most likely to sit watching the wrong washing machine for half an hour, feeling proud of its progress?
+D01019 [most_likely_to] Who is most likely to leave early and become the main topic anyway?
+D01020 [most_likely_to] Which couple is most likely to end up with far too many animals?
+D01021 [most_likely_to] Who is most likely to hold the map upside down and still argue about it?
+D01022 [most_likely_to] Which couple is most likely to get lost together and blame the map?
+D01023 [most_likely_to] Who is most likely to turn a three-week history project into a cinematic 11:58 PM typing marathon?
+D01024 [most_likely_to] Which couple is most likely to score full marks on a quiz about each other?
+D01025 [most_likely_to] Who is most likely to marry someone they have only just met?
+D01026 [most_likely_to] Who is most likely to marry someone they argued with when they first met?
+D01027 [most_likely_to] Who is most likely to keep a master bag full of fifty smaller polybags under the sink?
+D01028 [most_likely_to] Who is most likely to play matchmaker while their own love life falls apart?
+D01029 [most_likely_to] Who is most likely to remember a small thing you mentioned once?
+D01030 [most_likely_to] Who is most likely to ask who made this mess while standing in their own?
+D01031 [most_likely_to] Who is most likely to end a tidy-up with the room messier than before?
+D01032 [most_likely_to] Who is most likely to tell people to tidy from a very messy chair?
+D01033 [most_likely_to] Who is most likely to pretend to know someone they have never met before?
+D01034 [most_likely_to] Who is most likely to take the microphone when nobody has offered it?
+D01035 [most_likely_to] Which couple is most likely to correct each other's stories mid-sentence?
+D01036 [most_likely_to] Who is most likely to fall asleep in the middle of their own story?
+D01037 [most_likely_to] Who is most likely to make someone laugh in the middle of a kiss?
+D01038 [most_likely_to] Who is most likely to go shopping for milk and come home with everything but milk?
+D01039 [most_likely_to] Who is most likely to miss that someone is flirting for a whole year?
+D01040 [most_likely_to] Who is most likely to misread the invitation and arrive in full costume?
+D01041 [most_likely_to] Which couple is most likely to misunderstand the rules together and argue them confidently?
+D01042 [most_likely_to] Who is most likely to get the words of a famous saying completely mixed up?
+D01043 [most_likely_to] Who is most likely to fake modesty while pointing directly at their trophy?
+D01044 [most_likely_to] Who is most likely to pitch a 'life-changing' startup idea and forget the entire concept by Monday morning?
+D01045 [most_likely_to] Who is most likely to say "we should do this monthly" and never mention it again?
+D01046 [most_likely_to] Who is most likely to keep a spoon or a mug that nobody else may touch?
+D01047 [most_likely_to] Who is most likely to work out a secret strategy for musical chairs?
+D01048 [most_likely_to] Who is most likely to act mysterious and then overshare in five minutes?
+D01049 [most_likely_to] Who is most likely to narrate what they are doing even when alone?
+D01050 [most_likely_to] Who is most likely to narrate their love life as if it were a serial?
+D01051 [most_likely_to] Who is most likely to make a small decision feel like a national event?
+D01052 [most_likely_to] Who is most likely to ask "are we nearly there?" before leaving the driveway?
+D01053 [most_likely_to] Who is most likely to know their partner needs food before they do?
+D01054 [most_likely_to] Which couple is most likely to own three of something because neither checked?
+D01055 [most_likely_to] Who is most likely to laugh nervously while being told off?
+D01056 [most_likely_to] Who is most likely to claim they are neutral while clearly picking a side?
+D01057 [most_likely_to] Who is most likely to scream at a tiny spider and then ask it to leave nicely?
+D01058 [most_likely_to] Who is most likely to insist on best of three, then best of nine?
+D01059 [most_likely_to] Which couple is most likely to still flirt like new at ninety?
+D01060 [most_likely_to] Who is most likely to nominate their best friend for the worst job?
+D01061 [most_likely_to] Which couple is most likely to appear with soup when a friend is sad? Each couple nominates one.
+D01062 [most_likely_to] Who is most likely to adopt five new hobbies and finish none?
+D01063 [most_likely_to] Who is most likely to agree to three plans and arrive at none on time?
+D01064 [most_likely_to] Which couple is most likely to begin three home projects and finish none?
+D01065 [most_likely_to] Who is most likely to give superb love advice and follow none of it?
+D01066 [most_likely_to] Who is most likely to say "do what you want" and take notes?
+D01067 [most_likely_to] Who is most likely to be keeping a notebook about all of us?
+D01068 [most_likely_to] Who is most likely to trip on nothing and then look back at it angrily?
+D01069 [most_likely_to] Who is most likely to have a second friend group we know nothing about?
+D01070 [most_likely_to] Who is most likely to read a romance novel behind a very serious cover?
+D01071 [most_likely_to] Who is most likely to spoil the ending and say it was obvious anyway?
+D01072 [most_likely_to] Who is most likely to believe an obviously invented fact and repeat it proudly?
+D01073 [most_likely_to] Who is most likely to get blamed first when a sibling is obviously guilty?
+D01074 [most_likely_to] Who is most likely to bring a joke gift to a very serious occasion?
+D01075 [most_likely_to] Who is most likely to own an outfit for an occasion that does not exist?
+D01076 [most_likely_to] Who is most likely to have a smooth line ready for any occasion?
+D01077 [most_likely_to] Who is most likely to say "no offence" right before causing plenty?
+D01078 [most_likely_to] Who is most likely to say "no offence" and then fully mean it?
+D01079 [most_likely_to] Who is most likely to treat their own opinion as official news?
+D01080 [most_likely_to] Who is most likely to be officially in charge and secretly overruled?
+D01081 [most_likely_to] Who is most likely to spend three days worrying over a single "okay"?
+D01082 [most_likely_to] Who is most likely to say "back in my day" before they are even old?
+D01083 [most_likely_to] Who is most likely to make a new person feel like an old friend?
+D01084 [most_likely_to] Who is most likely to open the snacks before the engine even starts?
+D01085 [most_likely_to] Who is most likely to know what you want to order before you do?
+D01086 [most_likely_to] Who is most likely to try to repair a broken ornament before anyone notices?
+D01087 [most_likely_to] Which couple is most likely to accidentally step outside wearing identical outfits and debate who has to change?
+D01088 [most_likely_to] Who is most likely to begin a standing ovation for a very average performance?
+D01089 [most_likely_to] Who is most likely to overact a tiny sneeze into a death scene?
+D01090 [most_likely_to] Who is most likely to turn up wildly overdressed and love every second?
+D01091 [most_likely_to] Who is most likely to apologise to the person who owes them an apology?
+D01092 [most_likely_to] Who is most likely to explain an inside joke to its owner?
+D01093 [most_likely_to] Who is most likely to pack for a holiday five minutes before leaving?
+D01094 [most_likely_to] Who is most likely to pack snacks for a journey to the next room?
+D01095 [most_likely_to] Who is most likely to promise to bring the snacks and bring one packet?
+D01096 [most_likely_to] Who is most likely to hear a snack packet open from three rooms away?
+D01097 [most_likely_to] Who is most likely to insult a painting while its painter stands behind them?
+D01098 [most_likely_to] Who is most likely to make the panic much bigger while trying to help?
+D01099 [most_likely_to] Who is most likely to agree to host and then panic at once?
+D01100 [most_likely_to] Who is most likely to panic when their flirting actually works?
+D01101 [most_likely_to] Who is most likely to turn a tiny paper cut into a heroic survival story?
+D01102 [most_likely_to] Who is most likely to teach a parrot the one word the family was avoiding?
+D01103 [most_likely_to] Who is most likely to turn passing the salt into a romantic moment?
+D01104 [most_likely_to] Who is most likely to announce a new passion every single month?
+D01105 [most_likely_to] Who is most likely to back out of a plan they passionately invented?
+D01106 [most_likely_to] Who is most likely to have the most surprising romantic past?
+D01107 [most_likely_to] Who is most likely to borrow a pen and never give it back?
+D01108 [most_likely_to] Who is most likely to say their memory is perfect and get the year badly wrong?
+D01109 [most_likely_to] Who is most likely to remember your mistake at the perfect worst moment?
+D01110 [most_likely_to] Who is most likely to claim they were perfectly behaved as a child?
+D01111 [most_likely_to] Who is most likely to start clapping before the performance has finished?
+D01112 [most_likely_to] Who is most likely to wave to their family in the middle of a performance?
+D01113 [most_likely_to] Who is most likely to say "we" when asked what they personally think?
+D01114 [most_likely_to] Who is most likely to become a philosopher strictly between 2 and 3am?
+D01115 [most_likely_to] Who is most likely to make a spreadsheet for a picnic?
+D01116 [most_likely_to] Who is most likely to say their room is tidy while standing on a pile?
+D01117 [most_likely_to] Who is most likely to begin a pillow battle and then claim to be asleep?
+D01118 [most_likely_to] Who is most likely to start a pillow fight at a serious moment?
+D01119 [most_likely_to] Who makes any brand-new plus-one feel like they've been part of this circle for years within ten minutes?
+D01120 [most_likely_to] Who is most likely to write a poem and actually hand it over?
+D01121 [most_likely_to] Who is most likely to tell the truth when everyone agreed to keep it polite?
+D01122 [most_likely_to] Who is most likely to think they are being flirted with by a polite cashier?
+D01123 [most_likely_to] Who is most likely to say what the whole table is politely thinking?
+D01124 [most_likely_to] Who is most likely to compare snack portions with scientific precision?
+D01125 [most_likely_to] Who is most likely to refuse to move because their lucky position is working?
+D01126 [most_likely_to] Who is most likely to confess their feelings at the worst possible moment?
+D01127 [most_likely_to] Who is most likely to accidentally tap a heart on a four-year-old vacation post at two in the morning?
+D01128 [most_likely_to] Who is most likely to fall asleep mid-sentence while their partner is pouring out feelings?
+D01129 [most_likely_to] Who is most likely to fall for their own practical joke an hour later?
+D01130 [most_likely_to] Who is most likely to ruin a perfect romantic moment with a practical question?
+D01131 [most_likely_to] Who is most likely to keep a perfectly calm face while planning a prank?
+D01132 [most_likely_to] Who is most likely to be the last one anyone suspects of a prank?
+D01133 [most_likely_to] Who is most likely to claim they predicted something after it happened?
+D01134 [most_likely_to] Who is most likely to prepare a comeback three hours after the argument ends?
+D01135 [most_likely_to] Who is most likely to agree to give a speech with zero preparation?
+D01136 [most_likely_to] Who is most likely to appear only for the group project presentation and take a bow?
+D01137 [most_likely_to] Who is most likely to mention the price of their own present?
+D01138 [most_likely_to] Who is most likely to refuse to ask for directions out of pure pride?
+D01139 [most_likely_to] Who is most likely to tell the group something their partner labelled private?
+D01140 [most_likely_to] Who is most likely to have an entire private language with their partner?
+D01141 [most_likely_to] Who is most likely to promise we can do it before hearing what it is?
+D01142 [most_likely_to] Who is most likely to correct your pronunciation in the middle of your sad story?
+D01143 [most_likely_to] Which couple is most likely to argue politely in front of guests and later properly?
+D01144 [most_likely_to] Who is most likely to plan a proposal so secretly that nothing gives it away?
+D01145 [most_likely_to] Who is most likely to take the blame to protect a friend?
+D01146 [most_likely_to] Who is most likely to reveal a surprise while trying hardest to protect it?
+D01147 [most_likely_to] Who is most likely to pack food for guests as they leave, against protest?
+D01148 [most_likely_to] Who is most likely to laugh before reaching the punchline and lose it completely?
+D01149 [most_likely_to] Who is most likely to celebrate a lucky fluke as pure skill?
+D01150 [most_likely_to] Who is most likely to insist they let you win on purpose?
+D01151 [most_likely_to] Who is most likely to lose on purpose so a little kid can smile?
+D01152 [most_likely_to] Who is most likely to put their hand up with no idea of the answer?
+D01153 [most_likely_to] Who is most likely to "help" with a puzzle by taking the last piece?
+D01154 [most_likely_to] Who is most likely to still be in pyjamas when the afternoon arrives?
+D01155 [most_likely_to] Who is most likely to forget they invited you and answer the door in pyjamas?
+D01156 [most_likely_to] Who is most likely to vote for pyjamas as the official family uniform?
+D01157 [most_likely_to] Who is most likely to answer a question that was asked to someone else?
+D01158 [most_likely_to] Who is most likely to cause a queue while debating their own order?
+D01159 [most_likely_to] Which couple is most likely to argue quietly and think nobody noticed?
+D01160 [most_likely_to] Who is most likely to ask for a raise on their second day?
+D01161 [most_likely_to] Who is most likely to deliver a full review with one raised eyebrow?
+D01162 [most_likely_to] Who is most likely to be taken home early by a partner's single raised eyebrow?
+D01163 [most_likely_to] Who is most likely to rally everyone to stay out late and then leave first at ten?
+D01164 [most_likely_to] Who is most likely to have a strange skill that solves one very rare problem?
+D01165 [most_likely_to] Who is most likely to rate your story while you are still telling it?
+D01166 [most_likely_to] Who is most likely to rate your new partner within one minute?
+D01167 [most_likely_to] Who is most likely to flirt for an hour without realising they are doing it?
+D01168 [most_likely_to] Who is most likely to secretly adore the worst reality television?
+D01169 [most_likely_to] Who is most likely to be recognised by their laugh before anyone sees them?
+D01170 [most_likely_to] Which couple is most likely to need a full day to recover from hosting?
+D01171 [most_likely_to] Who is most likely to scare themselves with their own reflection?
+D01172 [most_likely_to] Who is most likely to rehearse an argument alone and play both people?
+D01173 [most_likely_to] Who is most likely to check you got home before they can relax?
+D01174 [most_likely_to] Who is most likely to have a flirting style that is just relentless teasing?
+D01175 [most_likely_to] Who is most likely to demand a rematch the moment they lose?
+D01176 [most_likely_to] Who is most likely to insist on a rematch until they finally win?
+D01177 [most_likely_to] Who is most likely to end every story with "ask my partner, they remember"?
+D01178 [most_likely_to] Who is most likely to remind us of their win from three years ago?
+D01179 [most_likely_to] Who is most likely to remind you of an old mistake at the perfect moment?
+D01180 [most_likely_to] Who is most likely to prove adults wrong and remind them for years?
+D01181 [most_likely_to] Who is most likely to reopen a three-year-old argument because they just found new evidence?
+D01182 [most_likely_to] Who is most likely to agree now and reopen the debate tomorrow?
+D01183 [most_likely_to] Who is most likely to reorganise someone's cupboards during a visit?
+D01184 [most_likely_to] Who is most likely to say "what?" and then answer before you repeat it?
+D01185 [most_likely_to] Who is most likely to reply "you too" to a compliment?
+D01186 [most_likely_to] Who is most likely to send you home with food you did not request?
+D01187 [most_likely_to] Who is most likely to get the giggles when silence is absolutely required?
+D01188 [most_likely_to] Who is most likely to lose an afternoon researching something entirely pointless?
+D01189 [most_likely_to] Who is most likely to turn a small decision into a research project?
+D01190 [most_likely_to] Which couple is most likely to adopt the rest of us like children?
+D01191 [most_likely_to] Who is most likely to "just rest their eyes" for two hours?
+D01192 [most_likely_to] Who is most likely to remember your worst moment for the rest of your life?
+D01193 [most_likely_to] Who is most likely to reveal a half secret and then refuse the rest?
+D01194 [most_likely_to] Who is most likely to restart a settled argument on the way to the door?
+D01195 [most_likely_to] Who is most likely to suggest a voting system, then dispute the result?
+D01196 [most_likely_to] Who is most likely to return from one holiday with a whole new personality?
+D01197 [most_likely_to] Who is most likely to be the star of our funniest story at the next reunion?
+D01198 [most_likely_to] Who is most likely to fall asleep at the reunion they organised?
+D01199 [most_likely_to] Who is most likely to still organise our reunions when we are old?
+D01200 [most_likely_to] Who is most likely to plan detailed revenge and then do absolutely nothing?
+D01201 [most_likely_to] Who is most likely to rewrite history so their embarrassing moment becomes heroic?
+D01202 [most_likely_to] Who is most likely to lose a riddle contest to a small child?
+D01203 [most_likely_to] Who is most likely to propose on impulse with a key ring?
+D01204 [most_likely_to] Who is most likely to get excited about a really good stick or rock?
+D01205 [most_likely_to] Who is most likely to try to out-romance every couple in the room?
+D01206 [most_likely_to] Who is most likely to be far more romantic at home than we would guess?
+D01207 [most_likely_to] Who is most likely to sense gossip from two rooms away?
+D01208 [most_likely_to] Who is most likely to organise a surprise just because someone had a rough week?
+D01209 [most_likely_to] Which couple is most likely to take separate routes just to prove a point? Each couple points.
+D01210 [most_likely_to] Who is most likely to walk into the wrong room and stay because leaving feels rude?
+D01211 [most_likely_to] Who is most likely to read the rules again only when they are losing?
+D01212 [most_likely_to] Who is most likely to read the rulebook just to catch someone out?
+D01213 [most_likely_to] Who is most likely to shut down a rumor about a friend who is not even in the room to defend themselves?
+D01214 [most_likely_to] Who is most likely to notice you are sad before you say anything?
+D01215 [most_likely_to] Who is most likely to put something somewhere "safe" and never see it again?
+D01216 [most_likely_to] Who is most likely to hide something for safety and start a full investigation?
+D01217 [most_likely_to] Who is most likely to come back from a short errand with a whole saga?
+D01218 [most_likely_to] Who is most likely to turn a simple story into a three-part saga?
+D01219 [most_likely_to] Who is most likely to need the same rule explained every single round?
+D01220 [most_likely_to] Which couple is most likely to surprise each other with the same gift?
+D01221 [most_likely_to] Who is most likely to argue with a satnav and lose?
+D01222 [most_likely_to] Who is most likely to plan twelve things for Saturday and do none?
+D01223 [most_likely_to] Who is most likely to save you a place without being asked?
+D01224 [most_likely_to] Who is most likely to start a couple's argument by saying they are not arguing?
+D01225 [most_likely_to] Who is most likely to hide behind the smallest person during the scary part?
+D01226 [most_likely_to] Who is most likely to defend a superstition with a fake scientific explanation?
+D01227 [most_likely_to] Who is most likely to receive a life lecture while asking where the scissors are?
+D01228 [most_likely_to] Who is most likely to know where the spare key is, the good scissors and everything else?
+D01229 [most_likely_to] Who is most likely to scream at a leaf and then pretend it was a warning?
+D01230 [most_likely_to] Who is most likely to accidentally send a screenshot to the exact person it was about?
+D01231 [most_likely_to] Who is most likely to finish building something with seven screws left over?
+D01232 [most_likely_to] Who is most likely to sit on the one item everybody is searching for?
+D01233 [most_likely_to] Who is most likely to take your secret all the way to the grave?
+D01234 [most_likely_to] Who is most likely to win at hide and seek because everyone gave up?
+D01235 [most_likely_to] Who is most likely to be completely different at home from how they seem here?
+D01236 [most_likely_to] Who is most likely to tell you the ending while asking if you have seen it?
+D01237 [most_likely_to] Who is most likely to tell a room full of adults that a rule makes no sense?
+D01238 [most_likely_to] Who is most likely to choose love over a very sensible plan?
+D01239 [most_likely_to] Which couple is most likely to finish each other's sentences completely wrong? Each couple agrees first.
+D01240 [most_likely_to] Who is most likely to take a joke order seriously and complete it?
+D01241 [most_likely_to] Who is most likely to defend their bad taste with great seriousness?
+D01242 [most_likely_to] Who is most likely to set up two friends and be proud forever?
+D01243 [most_likely_to] Who is most likely to publish a memoir that upsets several friends?
+D01244 [most_likely_to] Who is most likely to tell an old family story and add a shark this time?
+D01245 [most_likely_to] Who is most likely to ask everyone to look at the shelf they put up?
+D01246 [most_likely_to] Who is most likely to make fixing a shelf look weirdly attractive?
+D01247 [most_likely_to] Who is most likely to secretly ship two single friends for years?
+D01248 [most_likely_to] Who is most likely to wear two different shoes without noticing until evening?
+D01249 [most_likely_to] Who is most likely to write a shopping list and leave it on the table?
+D01250 [most_likely_to] Who is most likely to start a story with "long story short" and lie?
+D01251 [most_likely_to] Who is most likely to say they know a shortcut and add an hour?
+D01252 [most_likely_to] Who is most likely to send everyone the long way because they "know a shortcut"?
+D01253 [most_likely_to] Who is most likely to accidentally side with their friend's ex?
+D01254 [most_likely_to] Who is most likely to argue for a side they do not even believe?
+D01255 [most_likely_to] Who is most likely to sigh loudly instead of saying what is wrong?
+D01256 [most_likely_to] Who is most likely to ask the question that silences the whole table?
+D01257 [most_likely_to] Who is most likely to get the whole table laughing during a minute of silence?
+D01258 [most_likely_to] Who is most likely to get the whole family doing a silly walk?
+D01259 [most_likely_to] Who is most likely to turn a simple apology into a PowerPoint?
+D01260 [most_likely_to] Who is most likely to make a simple story last until everyone forgets the start?
+D01261 [most_likely_to] Who is most likely to answer a simple question with a twenty-minute story?
+D01262 [most_likely_to] Who is most likely to sincerely compliment the scariest adult in the room?
+D01263 [most_likely_to] Who is most likely to claim they discovered a singer before anyone else?
+D01264 [most_likely_to] Who is most likely to get asked "are you still single" and give a speech?
+D01265 [most_likely_to] Who is most likely to insist on one final round six times?
+D01266 [most_likely_to] Who is most likely to say "I'm not angry" while slamming every drawer?
+D01267 [most_likely_to] Who is most likely to stay awake at a sleepover collecting everyone's secrets?
+D01268 [most_likely_to] Who is most likely to fall asleep holding their partner's sleeve?
+D01269 [most_likely_to] Who is most likely to use big words slightly wrong and keep going?
+D01270 [most_likely_to] Who is most likely to get the words of every saying slightly wrong?
+D01271 [most_likely_to] Which couple is most likely to slip away early and think nobody noticed?
+D01272 [most_likely_to] Who is most likely to invent a secret signal for slipping away together?
+D01273 [most_likely_to] Who is most likely to pick the slowest queue and refuse to leave it?
+D01274 [most_likely_to] Who is most likely to clap the loudest for your smallest win?
+D01275 [most_likely_to] Who is most likely to smile knowingly and actually know nothing?
+D01276 [most_likely_to] Who is most likely to have a smouldering look they definitely practise?
+D01277 [most_likely_to] Who is most likely to adopt a snail and give it a full name?
+D01278 [most_likely_to] Who is most likely to rescue a snail from the path and name it?
+D01279 [most_likely_to] Who is most likely to claim they never fall asleep, then snore mid-sentence?
+D01280 [most_likely_to] Who is most likely to announce they are not tired and then start snoring?
+D01281 [most_likely_to] Who is most likely to secretly be the softest person at this table?
+D01282 [most_likely_to] Who is most likely to suddenly speak softly when their crush arrives?
+D01283 [most_likely_to] Who is most likely to solve one problem by creating a more interesting one?
+D01284 [most_likely_to] Who is most likely to have snacks hidden somewhere right now?
+D01285 [most_likely_to] Who is most likely to blame a sore knee on an exercise they watched?
+D01286 [most_likely_to] Who is most likely to say sorry first even when both were wrong?
+D01287 [most_likely_to] Who is most likely to say sorry first after a big argument?
+D01288 [most_likely_to] Who is most likely to vanish on a trip and return holding a strange souvenir?
+D01289 [most_likely_to] Who is most likely to press every button on a spaceship just to see?
+D01290 [most_likely_to] Who is most likely to "fix" something and leave three spare pieces?
+D01291 [most_likely_to] Who is most likely to spark a family debate over how to make tea?
+D01292 [most_likely_to] Who is most likely to patch up two friends who are not speaking?
+D01293 [most_likely_to] Who is most likely to try speaking a language they barely know to a native speaker?
+D01294 [most_likely_to] Who is most likely to give a long speech about humility?
+D01295 [most_likely_to] Who is most likely to spill something on a new outfit within minutes?
+D01296 [most_likely_to] Who is most likely to tell you the ending while saying "I will not spoil it"?
+D01297 [most_likely_to] Who is most likely to tell you the whole plot while saying "no spoilers"?
+D01298 [most_likely_to] Who is most likely to agree with whoever spoke last?
+D01299 [most_likely_to] Who is most likely to leave one spoonful in the jar so they need not wash it?
+D01300 [most_likely_to] Who is most likely to abandon their spreadsheet career to open a tiny beachside taco stand?
+D01301 [most_likely_to] Who is most likely to bring a spreadsheet to a relationship talk?
+D01302 [most_likely_to] Who is most likely to turn out to be a spy when they grow up?
+D01303 [most_likely_to] Who is most likely to apologise first after a family squabble?
+D01304 [most_likely_to] Who is most likely to say 'how hard can it be?' and sign the whole squad up for a morning 5K run on zero practice?
+D01305 [most_likely_to] Who is most likely to argue with the escape room staff about a clue?
+D01306 [most_likely_to] Who is most likely to play innocent while steering the entire gossip?
+D01307 [most_likely_to] Who is most likely to end a serious voicemail by accidentally saying 'love you, bye' to a hardware store clerk?
+D01308 [most_likely_to] Who is most likely to act super tough and secretly stream bubblegum pop on repeat?
+D01309 [most_likely_to] Who is most likely to get lost while giving a tour of their own street?
+D01310 [most_likely_to] Who is most likely to turn carrying the shopping into a strength contest?
+D01311 [most_likely_to] Who is most likely to have strong views on something they learned today?
+D01312 [most_likely_to] Who is most likely to get stuck in a hiding place they were very proud of?
+D01313 [most_likely_to] Who is most likely to sit beside the new student on their first day?
+D01314 [most_likely_to] Who is most likely to say they barely studied and get top marks?
+D01315 [most_likely_to] Who is most likely to believe their flirting is subtle when it is visible from space?
+D01316 [most_likely_to] Who is most likely to act surprised that the shared snacks are suddenly gone?
+D01317 [most_likely_to] Who is most likely to pretend they are bad before suddenly winning?
+D01318 [most_likely_to] Who is most likely to suffer a full outfit crisis ten minutes before leaving?
+D01319 [most_likely_to] Who is most likely to negotiate extra points for effort, style and suffering?
+D01320 [most_likely_to] Who is most likely to mistake salt for sugar while baking?
+D01321 [most_likely_to] Who is most likely to pretend they suggested the idea that finally worked?
+D01322 [most_likely_to] Who is most likely to turn down every suggestion and offer none of their own?
+D01323 [most_likely_to] Who is most likely to say they are easy to please, then reject every suggestion?
+D01324 [most_likely_to] Who is most likely to invent a new house rule whenever it suits them?
+D01325 [most_likely_to] Who is most likely to sulk if a small child beats them fairly?
+D01326 [most_likely_to] Who is most likely to dress for summer on the coldest day of the year?
+D01327 [most_likely_to] Who is most likely to send a seven-minute voice note that opens with 'I will keep this super quick'?
+D01328 [most_likely_to] Who is most likely to praise the food, then ask what it was supposed to be?
+D01329 [most_likely_to] Who in this room always makes sure nobody walks home alone or leaves feeling left out?
+D01330 [most_likely_to] Who is most likely to tell a secret surprise to the very person it is for?
+D01331 [most_likely_to] Who is most likely to tell a story their partner swore never happened?
+D01332 [most_likely_to] Who is most likely to end up marrying a friend they swore was only a friend?
+D01333 [most_likely_to] Who is most likely to "find" something exactly where they swore they never put it?
+D01334 [most_likely_to] Who is most likely to have a sworn enemy that is a household appliance?
+D01335 [most_likely_to] Who is most likely to fall for their sworn enemy?
+D01336 [most_likely_to] Who is most likely to invent a scoring system where they are ahead?
+D01337 [most_likely_to] Who is most likely to fix any disaster with tape and great confidence?
+D01338 [most_likely_to] Who is most likely to repair anything with tape and pure optimism?
+D01339 [most_likely_to] Who is most likely to wrap a present using an entire roll of tape?
+D01340 [most_likely_to] Who is most likely to defend their terrible taste with the confidence of a scholar?
+D01341 [most_likely_to] Which couple is most likely to turn teamwork into a private contest?
+D01342 [most_likely_to] Who is most likely to cry happy tears over a drawing from a little one?
+D01343 [most_likely_to] Who is most likely to be the last to understand they are being teased?
+D01344 [most_likely_to] Who is most likely to be secretly dating someone and hide it terribly?
+D01345 [most_likely_to] Who is most likely to say "that's easy" and then need help?
+D01346 [most_likely_to] Who is most likely to ask someone out in the most theatrical way possible?
+D01347 [most_likely_to] Who is most likely to bring snacks and then eat them all themselves?
+D01348 [most_likely_to] Who is most likely to turn your proud news into a story about themselves?
+D01349 [most_likely_to] Who is most likely to say "we" when asked a question about themselves?
+D01350 [most_likely_to] Who is most likely to have a theory about every member of their family?
+D01351 [most_likely_to] Who is most likely to remember a throwaway wish and grant it months later?
+D01352 [most_likely_to] Who is most likely to write a to-do list just to enjoy ticking it?
+D01353 [most_likely_to] Which couple is most likely to lose the tickets right at the entrance?
+D01354 [most_likely_to] Who is most likely to insist that a tie counts as their win?
+D01355 [most_likely_to] Who is most likely to get the completely wrong order, say it's perfect, and then tip for it?
+D01356 [most_likely_to] Who is most likely to say "I'm not tired" while already half asleep?
+D01357 [most_likely_to] Who is most likely to win an argument just by refusing to get tired?
+D01358 [most_likely_to] Who is most likely to need a toilet stop right after the last toilet stop?
+D01359 [most_likely_to] Who is most likely to pack nine outfits for a two-day trip and forget a toothbrush?
+D01360 [most_likely_to] Who is most likely to bring up the one topic everybody agreed to avoid?
+D01361 [most_likely_to] Who is most likely to invent the answer and deliver it with total authority?
+D01362 [most_likely_to] Who is most likely to act tough here and use a baby voice at home?
+D01363 [most_likely_to] Who is most likely to act tough after being caught doing something sweet?
+D01364 [most_likely_to] Which couple is most likely to argue over the correct way to fold towels?
+D01365 [most_likely_to] Who is most likely to start a tradition and forget it the following week?
+D01366 [most_likely_to] Who is most likely to have a dramatic farewell for a pair of old trainers?
+D01367 [most_likely_to] Who is most likely to teach a baby a completely useless trick?
+D01368 [most_likely_to] Who is most likely to tip the barber extra just to escape faster after a disastrous trim?
+D01369 [most_likely_to] Who is most likely to mention their one trophy in an unrelated conversation?
+D01370 [most_likely_to] Who is most likely to get everyone else in trouble while staying invisible?
+D01371 [most_likely_to] Who is most likely to date the same kind of trouble all over again?
+D01372 [most_likely_to] Who is most likely to arrive very late with a truly brilliant excuse?
+D01373 [most_likely_to] Who is most likely to remember the exact tune of a forgotten biscuit ad from twenty years ago?
+D01374 [most_likely_to] Who is most likely to sit on a surprising secret for twenty years?
+D01375 [most_likely_to] Who is most likely to count their sweets twice and then count everyone else's?
+D01376 [most_likely_to] Who is most likely to say 'no spoilers' and then immediately drop the entire plot twist in the next breath?
+D01377 [most_likely_to] Who is most likely to be unable to let someone else have the last word?
+D01378 [most_likely_to] Who is most likely to laugh at the wrong moment and be unable to stop?
+D01379 [most_likely_to] Who is most likely to be underestimated tonight and quietly beat everyone?
+D01380 [most_likely_to] Who is most likely to give their partner a look that the whole room understands?
+D01381 [most_likely_to] Who is most likely to have a completely unexpected certificate somewhere?
+D01382 [most_likely_to] Who is most likely to seem uninterested while collecting every important detail?
+D01383 [most_likely_to] Who is most likely to slip out of a gathering completely unnoticed?
+D01384 [most_likely_to] Who is most likely to be their partner's unpaid and unwilling tech support?
+D01385 [most_likely_to] Who is most likely to say "love it" before the gift is fully unwrapped?
+D01386 [most_likely_to] Who is most likely to sense you are upset from how you say "hi"?
+D01387 [most_likely_to] Who is most likely to spoil an ending and act surprised you are upset?
+D01388 [most_likely_to] Who is most likely to read an urgent invite today and answer 'just saw this' next Wednesday?
+D01389 [most_likely_to] Who is most likely to say "whatever you like" and then veto everything?
+D01390 [most_likely_to] Who is most likely to retire to a tiny village and take it over?
+D01391 [most_likely_to] Who is most likely to volunteer all of us for something nobody wants?
+D01392 [most_likely_to] Who is most likely to volunteer to explain the rules without knowing them?
+D01393 [most_likely_to] Who is most likely to offer help just after the washing up is finished?
+D01394 [most_likely_to] Who is most likely to keep a secret score of who has washed up most?
+D01395 [most_likely_to] Who is most likely to say "I wasn't even trying" after losing?
+D01396 [most_likely_to] Who is most likely to try reasoning politely with a wasp?
+D01397 [most_likely_to] Who is most likely to do a full greeting to someone who was waving behind them?
+D01398 [most_likely_to] Who is most likely to wave at a friend and walk straight into a door?
+D01399 [most_likely_to] Who is most likely to hug the person who only wanted to wave?
+D01400 [most_likely_to] Which couple is most likely to leave early with a very weak excuse?
+D01401 [most_likely_to] Who is most likely to agree to weekend plans without asking their partner?
+D01402 [most_likely_to] Who is most likely to try three new hobbies in one weekend?
+D01403 [most_likely_to] Who is most likely to pack for a weekend as if emigrating?
+D01404 [most_likely_to] Who is most likely to welcome guests while still wearing a face pack?
+D01405 [most_likely_to] Who is most likely to keep a secret so well they forget it themselves?
+D01406 [most_likely_to] Which couple is most likely to both forget the name of whoever they're introducing? Each couple points.
+D01407 [most_likely_to] Who is most likely to step out for ten minutes and return with a wild new friend group?
+D01408 [most_likely_to] Who is most likely to practise in secret and then say they are just winging it?
+D01409 [most_likely_to] Who is most likely to nod wisely through a story they stopped following?
+D01410 [most_likely_to] Who is most likely to nod wisely about mortgages and understand none?
+D01411 [most_likely_to] Who is most likely to finish your sentence with completely the wrong words?
+D01412 [most_likely_to] Who is most likely to know something is wrong before you say a word?
+D01413 [most_likely_to] Between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, which pair is most likely to still remember what both wore on their very first date?
+D01414 [most_likely_to] Who is most likely to celebrate a tiny win like a world title?
+D01415 [most_likely_to] Who is most likely to get grounded and act like a wronged hero?
+D01416 [most_likely_to] Which couple is most likely to use a pretend yawn to escape early?
+D01417 [most_likely_to] Who is most likely to yell "run" and then not move at all?
+D01418 [most_likely_to] Who is most likely to practise a comeback for an argument that ended yesterday?
+D01419 [most_likely_to] Who is most likely to act surprised by news they heard yesterday?
+D01420 [most_likely_to] Who is most likely to reply to a question from yesterday as if no time passed?
+D01421 [most_likely_to] Who is most likely to still be asleep when the party at their house starts?
+D01422 [most_likely_to] Who is most likely to remember your birthday without any reminder?
+D01423 [most_likely_to] Who is most likely to outshine the birthday person without trying to?
+D01424 [most_likely_to] Who is most likely to say your haircut is "very brave" at a party?
+D01425 [most_likely_to] Who is most likely to measure the cake slices to check they are equal?
+D01426 [most_likely_to] Who is most likely to start the birthday song so high that everyone has to give up halfway?
+D01427 [most_likely_to] Who is most likely to sing happy birthday in the wrong key with total confidence?
+D01428 [most_likely_to] Who is most likely to leave a party and take the best leftovers?
+D01429 [most_likely_to] Who is most likely to use their best table manners only when there is cake?
+D01430 [most_likely_to] Who is most likely to mistake a surprise party for a burglary?
+D01431 [most_likely_to] Who is most likely to take a nap in the middle of their own party?
+D01432 [most_likely_to] Who in this group is most likely to draft a heartfelt birthday paragraph at 11:58 PM, panic, and just send 'hbd!!' instead?
+D01433 [most_likely_to] Who is most likely to give a speech at a party without being asked?
+D01434 [most_likely_to] Who is most likely to quietly save you the best piece of cake?
+D01435 [most_likely_to] Who is most likely to spend their birthday money before it arrives?
+D01436 [most_likely_to] Who is most likely to throw a full birthday dinner with party hats for a pet that hates everyone?
+D01437 [most_likely_to] Which couple is most likely to remember every single friend's birthday? Each couple votes.
+D01438 [most_likely_to] Who is most likely to adopt a pet on a weekend with no warning?
+D01439 [most_likely_to] Who is most likely to ask their pet to approve a new partner?
+D01440 [most_likely_to] Who is most likely to hold a serious meeting with the dog about behaviour?
+D01441 [most_likely_to] Who is most likely to come home with a pet nobody agreed to?
+D01442 [most_likely_to] Who is most likely to win a staring contest against a cat?
+D01443 [most_likely_to] Who is most likely to end up with a pet goat and no explanation?
+D01444 [most_likely_to] Who is most likely to treat their pet better than any human?
+D01445 [most_likely_to] Which couple is most likely to be overheard using truly embarrassing pet names? Each couple votes.
+D01446 [most_likely_to] Who is most likely to cross an entire park just to compliment a dog and completely ignore the owner?
+D01447 [most_likely_to] Who is most likely to greet every dog by name and forget the owner's?
+D01448 [most_likely_to] Who is most likely to give the family dog a full speaking voice and personality?
+D01449 [most_likely_to] Who is most likely to reply 'sounds great!' to a group message without reading any of the 84 texts above it?
+D01450 [most_likely_to] Who is most likely to schedule a fake rescue phone call before the appetizers even touch the table?

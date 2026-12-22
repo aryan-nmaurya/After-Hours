@@ -1,0 +1,1400 @@
+R0001 [truth_or_dare teen reckless] Demand a recount of the last vote with passionate legal language.
+R0002 [truth_or_dare adult funny] Both partners point to who is stubborn, then explain your finger.
+R0003 [truth_or_dare teen deep] Point to someone and say one thing you learned from them.
+R0004 [truth_or_dare adult funny] Each side gives the other a couple nickname; the one that sticks wins.
+R0005 [truth_or_dare adult funny] Optional thumb war: each partner takes one opponent; two wins rules.
+R0006 [truth_or_dare teen icebreaker] Spell your name in the air with your elbow while the others guess the letters.
+R0007 [truth_or_dare adult chaotic] Guess your partner's hidden object behind their back using only yes-or-no questions; fewest wins.
+R0008 [truth_or_dare teen icebreaker] Share your best sound effect and let others guess what it is meant to be.
+R0009 [truth_or_dare teen reckless] Make a very confident guess about what {target_name} is thinking right now.
+R0010 [truth_or_dare adult chaotic] Partners form a human letter together; rivals guess it before doing their own.
+R0011 [truth_or_dare adult funny] Guess your partner's next sentence, say it with them, and see who falters.
+R0012 [truth_or_dare teen mysterious] Choose a player and study them like a clue, then announce your finding.
+R0013 [truth_or_dare teen reckless] Stand up and announce, with total seriousness, that you have an important biscuit update.
+R0014 [truth_or_dare teen chaotic] Invent a new holiday and announce its three strangest rules.
+R0015 [truth_or_dare teen mysterious] Invent the backstory of a stain, scratch or mark you can see nearby.
+R0016 [truth_or_dare adult chaotic] Invent your couple's battle cry; rivals answer with a better one.
+R0017 [truth_or_dare adult romantic] Tuck your partner in close and invent one line of a bedtime poem. Optional.
+R0018 [truth_or_dare teen chaotic] Gasp at something behind the group, then invent a harmless explanation.
+R0019 [truth_or_dare adult funny] Sell the other couple a spoon together; the more convincing sales pitch wins.
+R0020 [truth_or_dare adult romantic] Both couples create a two-person toast; the warmest one earns the point.
+R0021 [truth_or_dare adult chaotic] Optional: invent a secret couple handshake that ends in a squeeze.
+R0022 [truth_or_dare adult funny] {player_name} and {partner_name}, invent a holiday for just you two and name its ritual.
+R0023 [truth_or_dare adult funny] Each couple invents a perfume for their rivals and pitches its slogan.
+R0024 [truth_or_dare adult awkward] Act out your pair's "asking for directions" scene; the rivals name the stubborn one.
+R0025 [truth_or_dare adult funny] Act "assembling a crib at 3am" as a duo; the funnier meltdown wins.
+R0026 [truth_or_dare teen savage] Name who here would give away the ending, then act out them doing it.
+R0027 [truth_or_dare teen funny] Confide in an ordinary lamp, then act betrayed when it stays silent.
+R0028 [truth_or_dare teen icebreaker] Act your most dramatic "I cannot find it" and have others guess the object.
+R0029 [truth_or_dare teen chaotic] Act out losing a fight with an invisible folding chair.
+R0030 [truth_or_dare teen mysterious] Leave the table in silence, return, and act as if something has changed.
+R0031 [truth_or_dare adult funny] Sulk contest: {couple_1_player_2} and {couple_2_player_2} act offended; fastest partner to fix it wins.
+R0032 [truth_or_dare teen chaotic] Act like your own hand has decided to disobey you for one minute.
+R0033 [truth_or_dare teen savage] Describe {target_name}'s face when snacks run out, then act it.
+R0034 [truth_or_dare teen awkward] Try to high five yourself and act like it was someone else's fault.
+R0035 [truth_or_dare adult romantic] Act out the moment you fell for them using no words. Optional ending hug.
+R0036 [truth_or_dare teen chaotic] Act as a melting snowman giving final instructions to the family.
+R0037 [truth_or_dare teen awkward] Recreate how you act when you hear your own name from another room.
+R0038 [truth_or_dare adult funny] Perform your couple's "who forgot the keys" drama; rivals award best actor.
+R0039 [truth_or_dare teen reckless] Narrate yourself asking for more snacks as though addressing a royal court.
+R0040 [truth_or_dare adult chaotic] Skip allowed: recreate your first hug exactly as awkwardly as it happened.
+R0041 [truth_or_dare teen savage] Announce which player would be voted off a lifeboat for talking, and mime the goodbye.
+R0042 [truth_or_dare adult savage] Each partner does an impression of the other being "not annoyed at all."
+R0043 [truth_or_dare teen awkward] Reenact answering the register when you were not listening at all.
+R0044 [truth_or_dare adult chaotic] Four-hand piano mime: each couple performs; smoother fingers earn applause.
+R0045 [truth_or_dare adult funny] Skip if you want: perform a slow-motion run into your partner's arms.
+R0046 [truth_or_dare teen chaotic] Mime being stuck to your chair and ask the group for a rescue plan.
+R0047 [truth_or_dare adult romantic] Skip if you prefer: ask permission for a kiss in your grandest voice, then deliver.
+R0048 [truth_or_dare teen icebreaker] Demonstrate your most useless skill and ask the group to score it.
+R0049 [truth_or_dare normal savage] Impersonate {sibling_name} asking for help when they do not really need it.
+R0050 [truth_or_dare teen awkward] Attempt the coolest slow-motion entrance and narrate everything that goes wrong.
+R0051 [truth_or_dare adult chaotic] Back to back, mime your morning routines and spot the collision point.
+R0052 [truth_or_dare teen mysterious] Count backwards from ten in a voice that makes everyone nervous.
+R0053 [truth_or_dare adult awkward] Perform how each of you behaves when pretending nothing is wrong.
+R0054 [truth_or_dare adult romantic] Slow motion reunion: both couples perform, judges crown the bigger tear-jerker. Optional hug.
+R0055 [truth_or_dare teen savage] Do an impression of {target_name} saying they are not bothered.
+R0056 [truth_or_dare adult savage] Impersonate your partner reacting to your latest brilliant idea.
+R0057 [truth_or_dare teen icebreaker] Demonstrate the strangest way you can sit comfortably and name it.
+R0058 [truth_or_dare adult romantic] Couples compete for the softest goodnight voice; no giggling, rivals decide.
+R0059 [truth_or_dare adult funny] Each couple demonstrates the noise they make when the other steals covers.
+R0060 [truth_or_dare teen savage] Describe {target_name}'s hiding style, then demonstrate why they would be found.
+R0061 [truth_or_dare adult awkward] Every couple demonstrates their public flirting style; the table scores it.
+R0062 [truth_or_dare adult romantic] Optional: invent a name for your next kiss before demonstrating it.
+R0063 [truth_or_dare teen chaotic] Demonstrate how a penguin would try to use a television remote.
+R0064 [truth_or_dare adult spicy] Optional: place three tiny kisses on your partner's face, narrating each destination.
+R0065 [truth_or_dare adult chaotic] {couple_1_player_1} guides {couple_1_player_2} to draw a house by voice; other pair follows; neatest wins.
+R0066 [truth_or_dare teen funny] Narrate the next thirty seconds like a whispering wildlife expert.
+R0067 [truth_or_dare adult spicy] What is one kiss you want to recreate, and what would you keep identical?
+R0068 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2} impersonate their partners; loudest recognition wins.
+R0069 [truth_or_dare teen awkward] Recreate the walk of someone pretending they did not just trip.
+R0070 [truth_or_dare adult funny] Optional sculpture round: pose your partner as "victory"; rivals score the masterpiece.
+R0071 [truth_or_dare teen mysterious] Slide an ordinary object across the table and whisper "you know what to do".
+R0072 [truth_or_dare teen funny] Whisper dramatic commentary while another player takes a sip of water.
+R0073 [truth_or_dare adult chaotic] Both couples keep a straight face while partners whisper nonsense; last smile wins.
+R0074 [truth_or_dare adult romantic] What would you whisper to the version of you on your first date?
+R0075 [truth_or_dare teen mysterious] Whisper a warning about the spoon drawer like the fate of the world depends on it.
+R0076 [truth_or_dare adult spicy] Whisper one thing you find irresistible about them, or skip with a wink.
+R0077 [truth_or_dare adult romantic] Give your partner a lingering hug and whisper what you missed today. Optional.
+R0078 [truth_or_dare teen mysterious] Whisper a secret mission to {target_name} as if this room is being watched.
+R0079 [truth_or_dare adult chaotic] Each couple must tell one story, alternating a single word at a time.
+R0080 [truth_or_dare adult wholesome] Both couples reveal their best teamwork story; the runners-up must applaud loudly.
+R0081 [truth_or_dare adult romantic] Optional: sit back to back, link fingers, and recall one perfect evening.
+R0082 [truth_or_dare teen nostalgic] Tell a bedtime story in thirty seconds starring someone here as the dragon.
+R0083 [truth_or_dare teen wholesome] Give the group a tiny bow and tell them one thing they did well tonight.
+R0084 [truth_or_dare adult romantic] Look at your partner and describe your future breakfast together. Holding hands optional.
+R0085 [truth_or_dare adult romantic] Stand nose to nose, or skip, and describe the colour of their eyes.
+R0086 [truth_or_dare teen deep] Describe this exact moment as if you were remembering it in forty years.
+R0087 [truth_or_dare teen icebreaker] Describe your week using three hand gestures and no words.
+R0088 [truth_or_dare adult romantic] Each couple whispers one hope, then both reveal it simultaneously. Holding hands optional.
+R0089 [truth_or_dare adult chaotic] Pairs tell a joke together, one handling setup, the other improvising the punchline.
+R0090 [truth_or_dare teen deep] Tell the group a sentence you needed to hear recently.
+R0091 [truth_or_dare teen mysterious] Tell a two sentence mystery about something in your own pocket or lap.
+R0092 [truth_or_dare adult deep] What would you like your partner to remember about tonight ten years from now?
+R0093 [truth_or_dare teen deep] Share one wish for someone at this table without saying who.
+R0094 [truth_or_dare adult wholesome] Each couple points to who remembers birthdays, pays bills and kills spiders.
+R0095 [truth_or_dare adult funny] Every couple picks which partner is the pet and which is the owner, defending it.
+R0096 [truth_or_dare teen funny] Pet an invisible animal and let the next player guess what it is.
+R0097 [truth_or_dare teen funny] {player_name}, take a phone call on an empty cup and get shocking news.
+R0098 [truth_or_dare teen deep] Describe your favourite corner of home so well that others can picture it.
+R0099 [truth_or_dare teen awkward] Act out trying to open a crisp packet quietly in a silent exam.
+R0100 [truth_or_dare adult romantic] If you both like, share your most movie-worthy kiss; skip if shy.
+R0101 [truth_or_dare adult funny] {couple_2_player_1} and {couple_2_player_2} name movie couples against their rivals until someone blanks.
+R0102 [truth_or_dare teen nostalgic] Show the game you used to play alone when nobody was looking.
+R0103 [truth_or_dare teen icebreaker] Give each player a film character nickname based only on how they are sitting.
+R0104 [truth_or_dare adult funny] Show with your hands how much space each of you takes in bed.
+R0105 [truth_or_dare teen nostalgic] Show how you used to "read" a book before you could actually read.
+R0106 [truth_or_dare teen funny] React to an imaginary tiny spider with the bravery of a movie hero.
+R0107 [truth_or_dare adult wholesome] Each couple shows their go-to way of cheering each other up.
+R0108 [truth_or_dare adult romantic] Every couple chooses a song for their film and hums the opening.
+R0109 [truth_or_dare teen funny] Show everyone your method for getting comfortable, step by step, like a masterclass.
+R0110 [truth_or_dare adult spicy] Every couple shows their most convincing "we are leaving soon" glance.
+R0111 [truth_or_dare adult romantic] If your partner doubted your love for a day, what proof would you show?
+R0112 [truth_or_dare normal savage] Show the group {player_name}'s "I am definitely listening" face.
+R0113 [truth_or_dare teen chaotic] Show a dramatic over-the-shoulder look for five different reasons.
+R0114 [truth_or_dare teen funny] Order everyone about as a very tiny, very tired film director.
+R0115 [truth_or_dare teen wholesome] Give a warm film-ending speech about why this group is strange.
+R0116 [truth_or_dare adult chaotic] Optional: stage a tearful movie farewell, though neither of you is leaving.
+R0117 [truth_or_dare teen nostalgic] Show how you used to hide when it was time to leave somewhere fun.
+R0118 [truth_or_dare teen wholesome] Paint an invisible portrait of someone here that shows their kindest habit.
+R0119 [truth_or_dare teen wholesome] Do a slow film run toward the person who last made you laugh.
+R0120 [truth_or_dare teen reckless] Pitch a film about this group in one breath, casting everyone.
+R0121 [truth_or_dare adult funny] Couples pitch why they deserve a reality show; {couple_1_player_1}'s side goes first, table picks.
+R0122 [truth_or_dare adult romantic] Optional: act out your first kiss, then show how you would improve it.
+R0123 [truth_or_dare adult chaotic] Partners stand back to back and pose as heroes; other couples title the movie.
+R0124 [truth_or_dare teen deep] Tell the group one small thing that made you smile this week, film narrator style.
+R0125 [truth_or_dare teen deep] Tell everyone about a small thing you are looking forward to, as a movie teaser.
+R0126 [truth_or_dare adult romantic] On three, both gesture how you want to be comforted. Optional hug if matching.
+R0127 [truth_or_dare adult funny] Each couple has ten seconds to agree on a team name; no vetoes allowed.
+R0128 [truth_or_dare adult funny] One partner balances a book while the other coaches; rivals try immediately after.
+R0129 [truth_or_dare teen icebreaker] Match everyone here with a biscuit and justify your two boldest choices.
+R0130 [truth_or_dare adult wholesome] Match your partner's breathing for five slow breaths, holding hands. Skip freely.
+R0131 [truth_or_dare teen savage] Do a sports replay of the clumsiest thing seen at this table tonight.
+R0132 [truth_or_dare adult chaotic] Mirror match: partners copy each other's moves; the smoother couple takes the point.
+R0133 [truth_or_dare adult deep] When did the two of you first feel like a team and not just a pair?
+R0134 [truth_or_dare adult funny] Partners in every couple name a pizza topping on three; matching pairs gloat.
+R0135 [truth_or_dare adult chaotic] Pairs race to agree on five things to take camping, no arguing allowed.
+R0136 [truth_or_dare adult funny] Skip if shy: couples race to stack alternating hands up to shoulder height.
+R0137 [truth_or_dare adult chaotic] Both pairs race: build the taller cushion stack, one hand per partner.
+R0138 [truth_or_dare adult chaotic] Couples race to line up their rings, watches and keys by shininess.
+R0139 [truth_or_dare adult chaotic] Telepathy duel: partners name a kitchen item together; first match wins.
+R0140 [truth_or_dare adult chaotic] On three, partners show fingers; the couple matching most in five rounds wins.
+R0141 [truth_or_dare adult savage] Every couple names their partner's worst habit at once; loudest match wins.
+R0142 [truth_or_dare teen chaotic] Become a shopping trolley with one broken wheel and go for a short drive.
+R0143 [truth_or_dare adult romantic] Optional: kiss your partner's cheek as if a train is about to leave.
+R0144 [truth_or_dare teen funny] Do a dramatic rain-soaked film goodbye to an empty snack wrapper.
+R0145 [truth_or_dare adult chaotic] Couples hum a wedding march backwards-ish; the other side decides who suffered less.
+R0146 [truth_or_dare adult romantic] Say your own wedding toast to your partner in exactly two sentences.
+R0147 [truth_or_dare adult chaotic] Alphabet battle: couples alternate naming things found at a wedding, A onwards.
+R0148 [truth_or_dare adult awkward] Couples react to a very expensive wedding invitation; calmest duo wins.
+R0149 [truth_or_dare adult romantic] Optional: every couple freezes in their wedding dance pose until the judges decide.
+R0150 [truth_or_dare adult romantic] Optional: each couple strikes a wedding portrait pose; rivals judge the romance.
+R0151 [two_truths_and_a_lie adult funny] Queue, seat or parking triumphs: brag with two truths and a lie.
+R0152 [two_truths_and_a_lie normal nostalgic] Playground arguments you still think you won: two truths and a lie.
+R0153 [two_truths_and_a_lie adult nostalgic] Games from childhood that ended badly: two truths, one lie.
+R0154 [two_truths_and_a_lie adult nostalgic] Childhood magic you believed in. Serve two truths and one lie.
+R0155 [two_truths_and_a_lie adult nostalgic] Childhood deals with a sibling: share two truths and one lie.
+R0156 [two_truths_and_a_lie teen nostalgic] From your childhood victories, serve two truths and one lie.
+R0157 [two_truths_and_a_lie teen nostalgic] Toys or prizes you fought hardest for: slip in a lie.
+R0158 [two_truths_and_a_lie normal nostalgic] Toys that had jobs in your games: two truths and a lie.
+R0159 [two_truths_and_a_lie teen nostalgic] Share two real playground titles you held and one lie.
+R0160 [two_truths_and_a_lie teen funny] Three dramatic things you did to avoid chores, one a lie.
+R0161 [two_truths_and_a_lie adult icebreaker] Household chores you have dodged brilliantly: two truths and a lie.
+R0162 [two_truths_and_a_lie teen mysterious] Can anyone catch the lie in your three lucky escapes from chores?
+R0163 [two_truths_and_a_lie teen chaotic] Deals you struck to get out of chores, hiding a lie.
+R0164 [two_truths_and_a_lie normal icebreaker] Unusual chores you have been given: two truths and a lie.
+R0165 [two_truths_and_a_lie normal funny] Pretend you are being interviewed: two truths and a lie about your chore skills.
+R0166 [two_truths_and_a_lie normal funny] Secret arrangements between you and a relative: two truths and a lie. (fam)
+R0167 [two_truths_and_a_lie normal nostalgic] Parents, give two truths and one lie about your own weirdest childhood job. (fam)
+R0168 [two_truths_and_a_lie normal deep] Lessons a grandparent gave you in an odd way: two truths, a lie. (fam)
+R0169 [two_truths_and_a_lie normal funny] Impressions of relatives you have secretly practised: two truths, one lie. (fam)
+R0170 [two_truths_and_a_lie normal nostalgic] Festival memories involving a sweet dish: two truths and a lie. (fam)
+R0171 [two_truths_and_a_lie normal icebreaker] Would-be island festivals you have dreamed up: two truths, one lie.
+R0172 [two_truths_and_a_lie adult chaotic] Moments you turned a tiny win into a parade: two truths and a lie.
+R0173 [two_truths_and_a_lie teen awkward] Speeches, stages or prizes: give two truths and one lie.
+R0174 [two_truths_and_a_lie teen chaotic] Recount two board game disasters and one lie.
+R0175 [two_truths_and_a_lie adult chaotic] Vows of revenge after a board game: two truths, one lie.
+R0176 [two_truths_and_a_lie teen nostalgic] Who taught you to cheat at cards, if anyone? Include a lie.
+R0177 [two_truths_and_a_lie teen icebreaker] Cards on the table: two true talents and one lie.
+R0178 [two_truths_and_a_lie teen deep] Honest moments that cost you a game: include one lie.
+R0179 [two_truths_and_a_lie normal chaotic] Times a game got far too serious: share two truths and a lie.
+R0180 [two_truths_and_a_lie teen funny] Stories of fooling a parent in a game: hide a lie.
+R0181 [two_truths_and_a_lie teen icebreaker] For the newcomers: two true game habits and one lie.
+R0182 [two_truths_and_a_lie teen icebreaker] {player_name}, list two true game strengths and one lie.
+R0183 [two_truths_and_a_lie normal funny] What you would grow in an island garden: two real wishes and a lie.
+R0184 [two_truths_and_a_lie normal funny] Rules you wrote for a bedroom or den: two truths and a lie. (sib)
+R0185 [two_truths_and_a_lie normal mysterious] Small crimes against the fridge: confess two truths and one lie.
+R0186 [two_truths_and_a_lie adult chaotic] Disasters you calmly blamed on the recipe: two truths, one lie.
+R0187 [two_truths_and_a_lie normal nostalgic] Remember your childhood kitchen experiments with two truths and a lie.
+R0188 [two_truths_and_a_lie normal icebreaker] Dishes you could cook for a contest, with one dish a lie.
+R0189 [two_truths_and_a_lie adult funny] Your inner critic on other people's kitchens: two truths, one lie.
+R0190 [two_truths_and_a_lie normal funny] Share two truths and a lie about your kitchen disasters.
+R0191 [two_truths_and_a_lie teen funny] Three ways you stall before admitting defeat, one a lie.
+R0192 [two_truths_and_a_lie normal funny] Jobs you do at home that deserve a salary: two truths, one lie. (fam)
+R0193 [two_truths_and_a_lie adult funny] Money you saved in embarrassing ways: two truths and a lie.
+R0194 [two_truths_and_a_lie adult nostalgic] Playground power moves you pulled: share two truths and one lie.
+R0195 [two_truths_and_a_lie adult funny] Smooth moves that were not smooth at all: two truths, one lie.
+R0196 [two_truths_and_a_lie adult nostalgic] Status symbols you wanted as a child: two truths and one lie.
+R0197 [two_truths_and_a_lie teen awkward] Be honest twice and lie once about your dancing.
+R0198 [two_truths_and_a_lie adult icebreaker] Seating, snack and playlist demands of yours: two truths and one lie.
+R0199 [two_truths_and_a_lie adult awkward] Occasions you joined in a song without knowing it: two truths and a lie.
+R0200 [two_truths_and_a_lie normal icebreaker] What your neighbours at the desk notice about you: two truths, a lie. (acq)
+R0201 [two_truths_and_a_lie teen funny] Pretend it is awards night and name three honours, one a lie.
+R0202 [two_truths_and_a_lie adult funny] Snacks you were caught rescuing late at night, two truths, one lie.
+R0203 [two_truths_and_a_lie adult funny] Three claims about your sleeping positions: two truths and a lie.
+R0204 [two_truths_and_a_lie adult funny] Sleeping in strange places: give two truths and one convincing lie.
+R0205 [two_truths_and_a_lie adult funny] Date-night rituals you have tried: two truths and a lie.
+R0206 [two_truths_and_a_lie teen nostalgic] Mix a lie into two real memories of family game night.
+R0207 [two_truths_and_a_lie teen chaotic] Report two true game night meltdowns and invent one lie.
+R0208 [two_truths_and_a_lie normal mysterious] Noises at night you once investigated: two truths and a lie.
+R0209 [two_truths_and_a_lie adult funny] {partner_name}, share two truths and a lie about {player_name}'s sleeping noises.
+R0210 [two_truths_and_a_lie normal funny] Name two true things and one lie about your sleeping positions.
+R0211 [two_truths_and_a_lie adult awkward] Couples share two truths and a lie about meeting each other's families.
+R0212 [two_truths_and_a_lie adult awkward] Meeting a partner's family, the low points: two truths and a lie.
+R0213 [two_truths_and_a_lie adult awkward] Times your voice completely abandoned you: two truths, one lie.
+R0214 [two_truths_and_a_lie adult nostalgic] Opinions you held loudly and abandoned: offer two truths and a lie.
+R0215 [two_truths_and_a_lie teen chaotic] Challenges you accepted without thinking: hide one lie.
+R0216 [two_truths_and_a_lie teen chaotic] Rules you broke by accident: two truths and a lie.
+R0217 [two_truths_and_a_lie normal chaotic] Chain reactions you started by accident: two truths and one lie.
+R0218 [two_truths_and_a_lie teen chaotic] Tell of three competitions you entered by accident; one's a lie.
+R0219 [two_truths_and_a_lie adult funny] Crushes you revealed by accident: two truths and one lie.
+R0220 [two_truths_and_a_lie adult chaotic] Accidental promotions to "the responsible one": two truths, one lie.
+R0221 [two_truths_and_a_lie adult mysterious] Things a single look from you has achieved: two truths and a lie.
+R0222 [two_truths_and_a_lie adult funny] Times jealousy made you act very casual: two truths and a lie.
+R0223 [two_truths_and_a_lie adult awkward] Caught in the act: two innocent truths and one innocent lie.
+R0224 [two_truths_and_a_lie normal awkward] Gifts you had to act thrilled about: two truths and a lie.
+R0225 [two_truths_and_a_lie teen funny] Honestly share two sibling battles you won, then add a lie.
+R0226 [two_truths_and_a_lie teen chaotic] Invent one lie and add two true stories of chaotic teamwork.
+R0227 [two_truths_and_a_lie teen awkward] Name three things people wrongly think you are good at; add one lie.
+R0228 [two_truths_and_a_lie teen awkward] Moments you pretended to know the rules: add one lie.
+R0229 [two_truths_and_a_lie adult awkward] Jealousies too silly to admit: two truths and one lie.
+R0230 [two_truths_and_a_lie adult awkward] Kissing mishaps you will admit to: two truths and one lie.
+R0231 [two_truths_and_a_lie normal mysterious] Play suspect: two truths and one lie about things you broke and never admitted. (fam)
+R0232 [two_truths_and_a_lie adult deep] Kindnesses you never admitted doing: two truths, one lie.
+R0233 [two_truths_and_a_lie adult funny] {partner_name}, spot the lie: {player_name} shares three things they adore about you.
+R0234 [two_truths_and_a_lie normal mysterious] Things you heard adults whisper about: two truths, one lie.
+R0235 [two_truths_and_a_lie adult mysterious] Feelings you disguised as practical advice: two truths and one lie.
+R0236 [two_truths_and_a_lie adult deep] Advice you gave and ignored yourself: two truths and one lie.
+R0237 [two_truths_and_a_lie adult awkward] Two real affection disasters and one made up; let your partner sweat.
+R0238 [two_truths_and_a_lie adult chaotic] Tiny rebellions against house rules: two truths and one lie.
+R0239 [two_truths_and_a_lie adult nostalgic] Break-up reasons from long ago, kindly told: two truths, one lie.
+R0240 [two_truths_and_a_lie adult funny] As a couple, agree silently and tell two truths and a lie about your home.
+R0241 [two_truths_and_a_lie adult mysterious] Secret alliances you have formed in games: two truths and a lie.
+R0242 [two_truths_and_a_lie normal awkward] Things you have been caught doing alone, two true stories and a lie.
+R0243 [two_truths_and_a_lie adult funny] Odd things someone found you doing alone: two truths, one lie.
+R0244 [two_truths_and_a_lie teen funny] Things you practised alone to impress people: include a lie.
+R0245 [two_truths_and_a_lie adult awkward] Ambitious hosting moments that fell flat: two truths and one lie.
+R0246 [two_truths_and_a_lie normal chaotic] Ways you have tried to get out of bed late, one a lie among truths.
+R0247 [two_truths_and_a_lie adult chaotic] Invent one lie among two truths about your most chaotic date.
+R0248 [two_truths_and_a_lie teen mysterious] Games you claim to have never lost: put a lie among them.
+R0249 [two_truths_and_a_lie adult awkward] Your clumsiest dramatic exit hides among two truths and one lie. Go.
+R0250 [two_truths_and_a_lie teen chaotic] Invent among truths: three times your luck ruined everything, one a lie.
+R0251 [two_truths_and_a_lie normal icebreaker] Foods people say you remind them of, with one sneaky lie among two truths. (acq)
+R0252 [two_truths_and_a_lie adult mysterious] {player_name}, state three predictions about {partner_name}, hiding one lie among them.
+R0253 [two_truths_and_a_lie teen awkward] State two honest last places and one lie among them.
+R0254 [two_truths_and_a_lie teen mysterious] Can we spot your lie among two true unfair wins?
+R0255 [two_truths_and_a_lie normal funny] Arguments you have had with an animal: two truths, one lie.
+R0256 [two_truths_and_a_lie normal chaotic] Animals that have chased or followed you: two truths, one lie.
+R0257 [two_truths_and_a_lie normal funny] Animals you can imitate well: claim three, but one is a lie.
+R0258 [two_truths_and_a_lie normal icebreaker] Animals you have been compared to: give two truths and a lie. (acq)
+R0259 [two_truths_and_a_lie adult chaotic] Animals that have declared war on you: two truths and a lie.
+R0260 [two_truths_and_a_lie normal funny] Animal encounters at home: tell two truths and slip in a lie.
+R0261 [two_truths_and_a_lie normal icebreaker] Odd things you know about animals, two facts and one lie.
+R0262 [two_truths_and_a_lie normal awkward] Times you waved, answered or clapped by mistake: two truths, one lie.
+R0263 [two_truths_and_a_lie adult icebreaker] Quiet talents for napping anywhere, told as two truths and a lie.
+R0264 [two_truths_and_a_lie adult funny] Objects you have apologised to. Mix two truths with one lie.
+R0265 [two_truths_and_a_lie normal funny] Your career as a self-appointed family referee: two truths and a lie. (fam)
+R0266 [two_truths_and_a_lie adult deep] People whose approval you still want: two truths, one lie.
+R0267 [two_truths_and_a_lie teen chaotic] Argue for three silly victories, two true, one a lie.
+R0268 [two_truths_and_a_lie adult chaotic] Concoct two truths and a lie about your most ridiculous argument.
+R0269 [two_truths_and_a_lie teen nostalgic] Legendary family arguments you witnessed: two truths, one lie.
+R0270 [two_truths_and_a_lie teen funny] Sell us three legendary arguments you won, one being a lie.
+R0271 [two_truths_and_a_lie adult mysterious] Coincidences you may have arranged: two truths and one lie.
+R0272 [two_truths_and_a_lie normal funny] Bizarre things you have been asked to judge: two truths, one lie.
+R0273 [two_truths_and_a_lie normal mysterious] A detective asks your whereabouts today: give two truths and one lie.
+R0274 [two_truths_and_a_lie adult deep] Occasions you wanted someone to ask you to stay: two truths and a lie.
+R0275 [two_truths_and_a_lie adult funny] Things you said while half asleep, two true and one lie.
+R0276 [two_truths_and_a_lie adult icebreaker] Jobs people assume you'd be good at: two truths and a lie about yours.
+R0277 [two_truths_and_a_lie adult funny] Flirting attempts that backfired: two truths, one invented lie.
+R0278 [two_truths_and_a_lie adult awkward] Flirting attempts your own body sabotaged: two truths and one lie.
+R0279 [two_truths_and_a_lie adult funny] Attempts to be mysterious that failed: two truths and a lie.
+R0280 [two_truths_and_a_lie adult funny] Bold things you did to win someone's attention: two truths, one lie.
+R0281 [two_truths_and_a_lie adult funny] Ways you have tried to get someone's attention: two truths, one lie.
+R0282 [two_truths_and_a_lie adult funny] Ordinary habits you secretly find attractive: two truths, one lie.
+R0283 [two_truths_and_a_lie adult awkward] Stumbles with a very large audience: two truths and one lie.
+R0284 [two_truths_and_a_lie adult funny] Your private performances that got an audience: two truths, a lie.
+R0285 [two_truths_and_a_lie adult chaotic] Plans you joined only to avoid missing out: two truths, one lie.
+R0286 [two_truths_and_a_lie adult mysterious] Reasons you have quietly avoided someone: two truths, one lie.
+R0287 [two_truths_and_a_lie teen funny] Challenge us: which of your three odd awards is the lie?
+R0288 [two_truths_and_a_lie normal deep] Things you wish your family would award you for: two truths, one lie. (fam)
+R0289 [two_truths_and_a_lie adult funny] Pretend expertise you got away with: give two truths and one lie.
+R0290 [two_truths_and_a_lie adult nostalgic] Recall your most awkward goodbye with two truths and one lie.
+R0291 [two_truths_and_a_lie teen awkward] Reveal two true awkward prize moments and one lie.
+R0292 [two_truths_and_a_lie adult funny] Feuds with things that cannot fight back: two truths and one lie.
+R0293 [two_truths_and_a_lie normal awkward] Times your boasting backfired at home: two truths and a lie. (fam)
+R0294 [two_truths_and_a_lie adult chaotic] Practical jokes that backfired on you: two truths and a lie.
+R0295 [two_truths_and_a_lie adult nostalgic] Family sayings about bad luck: two genuine ones and one lie.
+R0296 [two_truths_and_a_lie adult awkward] Things that squeaked, ripped or popped at bad times: two truths, one lie.
+R0297 [two_truths_and_a_lie teen awkward] Own up with two truths and a lie about bad predictions.
+R0298 [two_truths_and_a_lie teen funny] List two real mascots, costumes or badges you wore, plus a lie.
+R0299 [two_truths_and_a_lie adult awkward] Names you have got badly wrong: two truths plus a lie.
+R0300 [two_truths_and_a_lie normal funny] Food battles at your table: report two true ones and a lie. (fam)
+R0301 [two_truths_and_a_lie adult awkward] Items you borrowed for so long they became yours: two truths, one lie.
+R0302 [two_truths_and_a_lie adult nostalgic] Bedtime routines you insisted on when little, two truths, one lie.
+R0303 [two_truths_and_a_lie adult nostalgic] Recall your early days with two truths and a lie your partner might believe.
+R0304 [two_truths_and_a_lie normal nostalgic] Things little you believed about science: two truths and one lie.
+R0305 [two_truths_and_a_lie normal deep] Times someone surprised you by believing in you: two truths, one lie.
+R0306 [two_truths_and_a_lie teen mysterious] Put two true secret talents beside one convincing lie.
+R0307 [two_truths_and_a_lie teen funny] Excuses your best friend has used: two truths and one lie.
+R0308 [two_truths_and_a_lie adult deep] Moments you felt truly second best: two truths and one lie.
+R0309 [two_truths_and_a_lie normal funny] Unbelievable talents of your best friend: two truths and a lie. (bf)
+R0310 [two_truths_and_a_lie adult chaotic] Bets with friends that got out of hand: two truths, one lie.
+R0311 [two_truths_and_a_lie adult funny] Ridiculous bets you have lost, shared as two truths and a lie.
+R0312 [two_truths_and_a_lie teen funny] Lost bets about silly things: two real, one a lie.
+R0313 [two_truths_and_a_lie adult deep] Rivals who made you better: share two truths and one lie.
+R0314 [two_truths_and_a_lie teen deep] Name two real rivals who made you better, and one lie.
+R0315 [two_truths_and_a_lie adult funny] Good luck rituals before big days, two real and one a lie.
+R0316 [two_truths_and_a_lie adult funny] Times you took credit a bit too happily: two truths plus one lie.
+R0317 [two_truths_and_a_lie teen chaotic] Put forward three bizarre ways you have lost, one as a lie.
+R0318 [two_truths_and_a_lie teen funny] Three things you blamed on a sibling, but one is a lie.
+R0319 [two_truths_and_a_lie adult mysterious] Messes you let someone else take the blame for: two truths and a lie.
+R0320 [two_truths_and_a_lie adult funny] Times your reputation got you blamed: two truths and one lie.
+R0321 [two_truths_and_a_lie normal awkward] Times you were blamed for something: two truths and one lie.
+R0322 [two_truths_and_a_lie adult awkward] Blushing disasters: tell us two that happened and one lie.
+R0323 [two_truths_and_a_lie teen funny] Impress the captain with three boasts, secretly including a lie.
+R0324 [two_truths_and_a_lie adult awkward] Share two truths and a lie about noises your body made in public silence.
+R0325 [two_truths_and_a_lie teen icebreaker] Start us off with two true skills and one bold lie.
+R0326 [two_truths_and_a_lie adult chaotic] Superstitions you have boldly broken: two truths and a lie.
+R0327 [two_truths_and_a_lie teen funny] {player_name}, brag three times, but only two can be true and one a lie.
+R0328 [two_truths_and_a_lie adult nostalgic] Things you bragged about at nine years old: two truths and a lie.
+R0329 [two_truths_and_a_lie adult deep] Promises to yourself you keep breaking: two truths and one lie.
+R0330 [two_truths_and_a_lie adult funny] Unbelievable lucky breaks of yours: two truths and one lie.
+R0331 [two_truths_and_a_lie adult funny] Deal-breakers you have actually had: offer two truths and a lie.
+R0332 [two_truths_and_a_lie adult icebreaker] Things you were sure you'd be brilliant at: two truths and one lie.
+R0333 [two_truths_and_a_lie teen deep] Competition brought something out of you: two truths, one lie.
+R0334 [two_truths_and_a_lie adult chaotic] Times you turned a calm evening into a tournament: two truths, one lie.
+R0335 [two_truths_and_a_lie adult mysterious] Predictions that came true for you, two honest and one lie.
+R0336 [two_truths_and_a_lie adult deep] Things you pretend not to care about winning: two truths and one lie.
+R0337 [two_truths_and_a_lie normal mysterious] Times you solved a household case: two truths and one lie.
+R0338 [two_truths_and_a_lie normal mysterious] Clues that once caught you out: two truths and one lie. (fam)
+R0339 [two_truths_and_a_lie adult mysterious] Places you have been nearly caught kissing: two truths and one lie.
+R0340 [two_truths_and_a_lie teen awkward] Times you celebrated too soon: two real, one a lie.
+R0341 [two_truths_and_a_lie teen awkward] Celebrations you regret, two of them true and one a lie.
+R0342 [two_truths_and_a_lie adult awkward] Serious ceremonies you nearly ruined: two truths and one lie.
+R0343 [two_truths_and_a_lie teen funny] Try a lie past us while listing three silly certificates.
+R0344 [two_truths_and_a_lie adult nostalgic] Trophies, stickers or certificates of yours: two truths and one lie.
+R0345 [two_truths_and_a_lie normal deep] Little things that once made you feel like a champion: two truths, one lie.
+R0346 [two_truths_and_a_lie teen nostalgic] Once a champion: offer two real titles and one lie.
+R0347 [two_truths_and_a_lie adult funny] Occasions when a sneeze changed everything, two truths and a lie.
+R0348 [two_truths_and_a_lie teen chaotic] Two true moments you changed the rules, and one lie.
+R0349 [two_truths_and_a_lie adult deep] Praise that actually changed you: share two truths and a lie.
+R0350 [two_truths_and_a_lie normal chaotic] Family gatherings that turned into chaos: tell two truths, one lie. (fam)
+R0351 [two_truths_and_a_lie adult funny] Harmless cheating at family games: confess two truths and one lie.
+R0352 [two_truths_and_a_lie normal funny] Describe three ways you cheat at games, but make one a lie.
+R0353 [two_truths_and_a_lie adult funny] Games you cheated at, told as two truths and one lie.
+R0354 [two_truths_and_a_lie adult funny] Things you check again and again: two truths and one lie.
+R0355 [two_truths_and_a_lie adult icebreaker] Comfort foods you'd defend to a chef: two truths and one lie.
+R0356 [two_truths_and_a_lie teen nostalgic] Favourite ways you won as a little kid: one is a lie.
+R0357 [two_truths_and_a_lie teen nostalgic] Two games you truly ruled as a kid and one lie.
+R0358 [two_truths_and_a_lie normal funny] Strange jobs you invented as a child: two truths and one lie.
+R0359 [two_truths_and_a_lie normal nostalgic] Prizes you won as a kid, two real and one a total lie. (fam)
+R0360 [two_truths_and_a_lie teen nostalgic] Kid-sized rivalries you remember: two real and one lie.
+R0361 [two_truths_and_a_lie adult nostalgic] Ways you tried to jinx other children at games: two truths and one lie.
+R0362 [two_truths_and_a_lie teen icebreaker] Would-be titles you deserve: two truthful claims and a lie.
+R0363 [two_truths_and_a_lie normal icebreaker] Three claims about your sense of smell, only two of them true: find the lie.
+R0364 [two_truths_and_a_lie teen funny] Make us guess the lie in three claims about your luck.
+R0365 [two_truths_and_a_lie adult funny] Things you have claimed to have read: two truths and one lie.
+R0366 [two_truths_and_a_lie adult icebreaker] What your classmates would have voted you: two truths, one lie.
+R0367 [two_truths_and_a_lie normal nostalgic] Lessons or clubs you quit dramatically: two truths, one lie.
+R0368 [two_truths_and_a_lie teen awkward] Deliver two real clumsy moments during games, hiding a lie.
+R0369 [two_truths_and_a_lie teen mysterious] Recall three strange coincidences during games, one a lie.
+R0370 [two_truths_and_a_lie adult mysterious] {player_name}, tell two truths and one lie about strange coincidences in your life.
+R0371 [two_truths_and_a_lie teen funny] Excuses that collapsed instantly: tell two truths and a lie.
+R0372 [two_truths_and_a_lie normal chaotic] Plans you made that collapsed hilariously: two truths, one lie.
+R0373 [two_truths_and_a_lie normal nostalgic] Weird things you collected, counted or saved: two truths, one lie.
+R0374 [two_truths_and_a_lie adult funny] Outfits that cost you all comfort: describe two truths and one lie.
+R0375 [two_truths_and_a_lie adult icebreaker] Little comforts you pretend not to need: two truths and a lie.
+R0376 [two_truths_and_a_lie adult funny] Kisses or near-kisses with a comic ending: two truths, one lie.
+R0377 [two_truths_and_a_lie adult deep] Say two truths and one lie about what you felt before committing.
+R0378 [two_truths_and_a_lie adult icebreaker] Play two truths and a lie on things you have in common.
+R0379 [two_truths_and_a_lie teen funny] Food rewards you have competed for: hide one lie.
+R0380 [two_truths_and_a_lie teen nostalgic] The pettiest thing you competed over, plus another truth and lie.
+R0381 [two_truths_and_a_lie adult icebreaker] Weirdly specific talents you would compete in: two truths and a lie.
+R0382 [two_truths_and_a_lie teen nostalgic] The first competition you entered: two true details, one lie.
+R0383 [two_truths_and_a_lie teen deep] Friendships and competition: two truths you learned and one lie.
+R0384 [two_truths_and_a_lie teen nostalgic] Holiday competitions you remember: two truths, one lie.
+R0385 [two_truths_and_a_lie normal funny] Your most ridiculous competitions with a sibling, two true, one lie. (sib)
+R0386 [two_truths_and_a_lie teen icebreaker] Offer two true facts and a lie about your competitive side.
+R0387 [two_truths_and_a_lie teen icebreaker] Competitive family members: give two truths and a lie.
+R0388 [two_truths_and_a_lie adult icebreaker] Hidden competitive streaks of yours: two truths and a lie.
+R0389 [two_truths_and_a_lie adult funny] {player_name}, try two truths and a lie about your most competitive moments.
+R0390 [two_truths_and_a_lie normal funny] Costumes you have worn proudly, two truthful and one complete lie.
+R0391 [two_truths_and_a_lie normal funny] Weird sounds you can make: list three, one a complete lie.
+R0392 [two_truths_and_a_lie adult funny] Compliments that completely disarmed you: two truths and a lie.
+R0393 [two_truths_and_a_lie normal awkward] Compliments you completely misunderstood: two truths and one lie.
+R0394 [two_truths_and_a_lie adult awkward] Compliments you fished for and got: two truths plus one lie.
+R0395 [two_truths_and_a_lie adult awkward] Compliments that left you making strange noises: two truths and a lie.
+R0396 [two_truths_and_a_lie teen funny] Weirdest compliments received for losing: two truths and one lie.
+R0397 [two_truths_and_a_lie adult funny] Compliments you give when you mean the opposite: two truths, one lie.
+R0398 [two_truths_and_a_lie adult awkward] List two real compromises and one lie; others spot the fake.
+R0399 [two_truths_and_a_lie teen funny] {player_name}, confess two excuses used on {target_name}, plus a lie.
+R0400 [two_truths_and_a_lie adult awkward] Instructions you ignored with confidence: two truths and a lie.
+R0401 [two_truths_and_a_lie normal awkward] Contests where you finished dead last: two truths, one lie.
+R0402 [two_truths_and_a_lie normal icebreaker] Your secret contest strategy, explained as two truths and one lie.
+R0403 [two_truths_and_a_lie normal icebreaker] Odd talents that could win a family contest: two truths, one lie. (fam)
+R0404 [two_truths_and_a_lie normal mysterious] Lucky habits you follow before a contest: two truths and a lie.
+R0405 [two_truths_and_a_lie adult funny] {player_name}, two truths and one lie: things you turned into a contest.
+R0406 [two_truths_and_a_lie adult funny] Conversations you have had with nobody: two truths and one lie.
+R0407 [two_truths_and_a_lie adult nostalgic] Grown-ups you once tried hard to copy: two truths and a lie.
+R0408 [two_truths_and_a_lie adult awkward] Public corrections you delivered and were wrong about: two truths, one lie.
+R0409 [two_truths_and_a_lie adult deep] Times being honest cost you something small: two truths, one lie.
+R0410 [two_truths_and_a_lie adult chaotic] Props, costumes or hats you refused to remove: two truths and one lie.
+R0411 [two_truths_and_a_lie adult mysterious] One partner tells two truths and a lie; other couples interrogate the quiet one.
+R0412 [two_truths_and_a_lie adult icebreaker] Small courtesies you judge people for skipping: two truths and a lie.
+R0413 [two_truths_and_a_lie adult funny] Creative excuses you gave when walked in on: two truths, one lie.
+R0414 [two_truths_and_a_lie teen funny] Which is the lie? Tell three tales of creative lateness.
+R0415 [two_truths_and_a_lie normal icebreaker] Creatures you secretly like that others fear, two true and one lie.
+R0416 [two_truths_and_a_lie adult funny] Ridiculous efforts to seem unbothered by a crush: two truths, one lie.
+R0417 [two_truths_and_a_lie adult funny] Embarrassing things that happened near a crush, two truths, one lie.
+R0418 [two_truths_and_a_lie adult awkward] Crushes you would now struggle to explain: two truths and a lie.
+R0419 [two_truths_and_a_lie adult funny] Items you keep purely to look cultured: two truths and one lie.
+R0420 [two_truths_and_a_lie adult nostalgic] Siblings and the currency you traded in: two truths and one lie.
+R0421 [two_truths_and_a_lie adult funny] Times you feigned a strong opinion about curtains or paint: two truths, one lie.
+R0422 [two_truths_and_a_lie adult funny] Daring things you have whispered to someone: two truths and a lie.
+R0423 [two_truths_and_a_lie adult funny] Things that instantly put you off a date: two truths, one lie.
+R0424 [two_truths_and_a_lie adult awkward] Moments a date went quietly wrong: two truths, one lie.
+R0425 [two_truths_and_a_lie adult funny] Famous-for-a-day moments of yours: tell two truths and one lie.
+R0426 [two_truths_and_a_lie teen chaotic] Sibling negotiations: give us two true deals and one lie.
+R0427 [two_truths_and_a_lie adult nostalgic] Fashions you defended to the end: offer two truths and one lie.
+R0428 [two_truths_and_a_lie adult funny] Signs you were smitten and denied it: two truths and a lie.
+R0429 [two_truths_and_a_lie teen funny] {player_name}, describe three excuses that worked; one must be a lie.
+R0430 [two_truths_and_a_lie normal icebreaker] Your morning self: describe two true habits and one lie.
+R0431 [two_truths_and_a_lie adult nostalgic] Using one lie and two truths, describe your first shopping trip together.
+R0432 [two_truths_and_a_lie adult icebreaker] Describe how you two met using two truths and one sneaky lie.
+R0433 [two_truths_and_a_lie adult chaotic] Outrageous things you'd do for a free dessert: two truths and one lie.
+R0434 [two_truths_and_a_lie teen awkward] Recall being picked last: two true details and one lie.
+R0435 [two_truths_and_a_lie normal mysterious] Tell of mysteries in your home, two truths and a lie, and we detect. (fam)
+R0436 [two_truths_and_a_lie adult icebreaker] Hills you have nearly died on: two truths and one lie.
+R0437 [two_truths_and_a_lie adult funny] Dignity lost over a free gift: share two truths and a lie.
+R0438 [two_truths_and_a_lie teen funny] Improvise a lie and two truths about your sense of direction.
+R0439 [two_truths_and_a_lie adult chaotic] Disasters that followed the words "trust me": two truths and a lie.
+R0440 [two_truths_and_a_lie adult awkward] Odd poses you have been discovered in: two truths and a lie.
+R0441 [two_truths_and_a_lie teen funny] Records for doing nothing: share two truths and a lie.
+R0442 [two_truths_and_a_lie adult mysterious] Things your friends don't know you're proud of: two truths, one lie.
+R0443 [two_truths_and_a_lie adult funny] Gifts you praised and secretly dreaded: two truths, one lie.
+R0444 [two_truths_and_a_lie adult funny] Dreams you have had about people you know: two truths and a lie.
+R0445 [two_truths_and_a_lie adult deep] Grudges you pretend to have dropped: tell two truths and one lie.
+R0446 [two_truths_and_a_lie normal chaotic] Things you have dropped at important moments: two truths and a lie.
+R0447 [two_truths_and_a_lie teen nostalgic] Your earliest excuses, two truthful and one lie.
+R0448 [two_truths_and_a_lie adult nostalgic] Nicknames you have earned: list two truths and one lie.
+R0449 [two_truths_and_a_lie adult icebreaker] Nicknames you have earned: give two truths and one lie.
+R0450 [two_truths_and_a_lie normal nostalgic] Trophies, stickers or stars you earned: two truths and one lie.
+R0451 [two_truths_and_a_lie normal funny] Odd rituals you perform before eating: two truths and one lie.
+R0452 [two_truths_and_a_lie adult awkward] Romantic plans that needed an emergency exit: two truths, one lie.
+R0453 [two_truths_and_a_lie normal chaotic] Things that have ended up in your pockets: two truths and a lie.
+R0454 [two_truths_and_a_lie adult funny] Fancy things you pretended to enjoy: two truths and one lie.
+R0455 [two_truths_and_a_lie normal icebreaker] Unusual foods you actually enjoy: two truths and a lie.
+R0456 [two_truths_and_a_lie adult mysterious] Rumours about you that you enjoyed: share two truths and a lie.
+R0457 [two_truths_and_a_lie adult chaotic] Forfeits you have performed with too much enthusiasm: two truths, one lie.
+R0458 [two_truths_and_a_lie teen deep] Which winners have you envied? Offer two truths and a lie.
+R0459 [two_truths_and_a_lie adult mysterious] Envies you have never voiced: offer two truths and a lie.
+R0460 [two_truths_and_a_lie adult awkward] Times your ex's name nearly escaped: two truths and a lie, or near misses.
+R0461 [two_truths_and_a_lie teen funny] Talk us through three fake-sounding excuses; exactly one is a lie.
+R0462 [two_truths_and_a_lie adult awkward] Times you laughed at exactly the wrong moment: two truths, one lie.
+R0463 [two_truths_and_a_lie teen deep] Praise you never forgot: two real examples and a lie.
+R0464 [two_truths_and_a_lie teen funny] Famous excuses in your friend group: two real, one lie.
+R0465 [two_truths_and_a_lie teen funny] {target_name} must spot the lie in your three excuses, {player_name}.
+R0466 [two_truths_and_a_lie teen funny] Three excuses you have really used: make one of them a lie.
+R0467 [two_truths_and_a_lie normal funny] Hairstyle experiments that someone here may remember: two truths, one lie. (fam)
+R0468 [two_truths_and_a_lie normal chaotic] Experiments you tried at home that went wrong: two truths, one lie.
+R0469 [two_truths_and_a_lie adult icebreaker] Opinions that get you side-eyed: two truths and one lie.
+R0470 [two_truths_and_a_lie normal funny] Faces you make when losing: perform three, one must be a lie.
+R0471 [two_truths_and_a_lie adult awkward] Things your face revealed before you could stop it: two truths, one lie.
+R0472 [two_truths_and_a_lie normal icebreaker] The weirdest prize in your house: give three facts, one a lie.
+R0473 [two_truths_and_a_lie normal funny] Science facts you once taught someone wrongly: two truths, one lie.
+R0474 [two_truths_and_a_lie teen icebreaker] Give the group three facts on your speed; one's a lie.
+R0475 [two_truths_and_a_lie teen awkward] Introduce yourself through two real failures and one lie.
+R0476 [two_truths_and_a_lie adult nostalgic] Family sayings you secretly find ridiculous: two truths and a lie.
+R0477 [two_truths_and_a_lie adult nostalgic] Your family's strangest habits at the table: two truths, one lie.
+R0478 [two_truths_and_a_lie normal deep] Ways you have secretly helped a family member: two truths and one lie. (fam)
+R0479 [two_truths_and_a_lie teen awkward] Honours your family invented for you, two true and one lie.
+R0480 [two_truths_and_a_lie adult funny] Legends your family tells about you: two truths and a lie.
+R0481 [two_truths_and_a_lie normal funny] Reasons you should win Family Member of the Year: two truths, one lie. (fam)
+R0482 [two_truths_and_a_lie adult funny] Small things that make you fancy someone: two truths, one lie.
+R0483 [two_truths_and_a_lie normal nostalgic] Grown-ups' favourite stories about your stubbornness: two truths and a lie. (fam)
+R0484 [two_truths_and_a_lie adult deep] Fears of looking foolish that stopped you: two truths and one lie.
+R0485 [two_truths_and_a_lie adult icebreaker] Things that make you feel very grown up: two truths and a lie.
+R0486 [two_truths_and_a_lie adult mysterious] Times you felt a place was jinxed: two truths and one lie.
+R0487 [two_truths_and_a_lie adult funny] Fibs that kept the peace at home: two truths, one lie.
+R0488 [two_truths_and_a_lie teen funny] Stories of finding lost things like a pro: include one lie.
+R0489 [two_truths_and_a_lie adult awkward] Times you said "no, I'm fine" while suffering: two truths and a lie.
+R0490 [two_truths_and_a_lie adult funny] Your finest performances of "I just threw this together": two truths, one lie.
+R0491 [two_truths_and_a_lie adult funny] Offer two sweet truths and one lie about how you flirt; we judge.
+R0492 [two_truths_and_a_lie adult funny] Times you flirted to win something: two truths and one lie.
+R0493 [two_truths_and_a_lie adult awkward] Gestures you misread as friendly or flirty: two truths and a lie.
+R0494 [two_truths_and_a_lie adult awkward] Flirty moments you only noticed a week later: two truths, one lie.
+R0495 [two_truths_and_a_lie adult icebreaker] Odd rules you follow as a guest: two truths and one lie.
+R0496 [two_truths_and_a_lie teen funny] Fool us with three unusual things you have won; one's a lie.
+R0497 [two_truths_and_a_lie teen chaotic] Narrate three wild forfeits you have done, slipping in one lie.
+R0498 [two_truths_and_a_lie adult chaotic] Ridiculous prizes you have won or fought for: two truths and a lie.
+R0499 [two_truths_and_a_lie teen mysterious] Three things a rival never found out, including a lie.
+R0500 [two_truths_and_a_lie normal mysterious] Lost-and-found miracles in your life: two truths and one lie.
+R0501 [two_truths_and_a_lie adult awkward] Lies of politeness that trapped you for months: two truths and a fresh lie.
+R0502 [two_truths_and_a_lie adult mysterious] Your unspoken tests for new friends: offer two truths and one lie.
+R0503 [two_truths_and_a_lie teen deep] Say two true reasons friends pick you, plus one lie.
+R0504 [two_truths_and_a_lie adult funny] What your friends quietly tease you about: two truths and one lie.
+R0505 [two_truths_and_a_lie adult funny] Outrageous standards you had for a future partner: two truths and a lie.
+R0506 [two_truths_and_a_lie teen mysterious] A hidden record, a secret method, a lie: mix all three from your games.
+R0507 [two_truths_and_a_lie teen chaotic] Games you invented and then lost: two truths, one lie.
+R0508 [two_truths_and_a_lie normal nostalgic] Games you made up and ruled: two truths plus one lie.
+R0509 [two_truths_and_a_lie teen deep] Times you gave up a win: tell two truths and a lie.
+R0510 [two_truths_and_a_lie adult nostalgic] Romantic gestures from your teens, gloriously misjudged: two truths, one lie.
+R0511 [two_truths_and_a_lie adult funny] Mix two truths with a lie about gifts you have given each other.
+R0512 [two_truths_and_a_lie adult awkward] Waves, hugs and handshakes gone wrong: two truths, one lie.
+R0513 [two_truths_and_a_lie teen icebreaker] What makes you a good teammate? Two truths, one lie.
+R0514 [two_truths_and_a_lie teen nostalgic] The house rules you grew up with: two real, one a lie.
+R0515 [two_truths_and_a_lie normal nostalgic] What you wanted to be when you grew up: two truths and a lie. (fam)
+R0516 [two_truths_and_a_lie adult mysterious] Lucky guesses you passed off as knowledge: two truths and one lie.
+R0517 [two_truths_and_a_lie teen awkward] Your worst guesses in quizzes, two truths plus a lie.
+R0518 [two_truths_and_a_lie adult funny] {sibling_name}, tell two truths and one lie about {player_name}'s habits.
+R0519 [two_truths_and_a_lie adult funny] Two truths, one lie, about habits you and your partner share.
+R0520 [two_truths_and_a_lie adult mysterious] Things you have hidden from this group about your habits, two truths, one lie.
+R0521 [two_truths_and_a_lie adult awkward] Secretly judging a partner's habit: two truths and a lie from any relationship.
+R0522 [two_truths_and_a_lie teen mysterious] Guess-proof yourself: two odd true habits and one lie.
+R0523 [two_truths_and_a_lie adult chaotic] Penalties you would happily hand out: two truths about real ones, one lie.
+R0524 [two_truths_and_a_lie adult chaotic] Offer a lie and two truths about how you handle being lost together.
+R0525 [two_truths_and_a_lie normal funny] Your tallest tales: give two that really happened and one lie.
+R0526 [two_truths_and_a_lie teen deep] About trying really hard, share two truths and a lie.
+R0527 [two_truths_and_a_lie adult icebreaker] Things you're a harmless snob about: two truths and one lie.
+R0528 [two_truths_and_a_lie teen funny] Test us: three ranks you have held, one of them a lie.
+R0529 [two_truths_and_a_lie teen mysterious] Somebody here helped you win once: tell two truths, one lie.
+R0530 [two_truths_and_a_lie adult funny] Hiccups that struck at terrible times. Two truths, one lie, please.
+R0531 [two_truths_and_a_lie adult funny] Ways you have tried to stop hiccups: two truths and one lie.
+R0532 [two_truths_and_a_lie normal mysterious] Hidden sweet stashes of your past: two truths, one lie.
+R0533 [two_truths_and_a_lie teen mysterious] Reveal two true hidden strategies of yours and one lie.
+R0534 [two_truths_and_a_lie teen mysterious] Your hidden talents, round them up: two truths, one lie.
+R0535 [two_truths_and_a_lie adult deep] Ways you hide that something matters: two truths and one lie.
+R0536 [two_truths_and_a_lie adult mysterious] Small superstitions you hide from sensible people: two truths and one lie.
+R0537 [two_truths_and_a_lie adult funny] Wishes you have made: give two truths and hide one lie.
+R0538 [two_truths_and_a_lie adult funny] Innocent hobbies you once kept secret: two truths, one lie.
+R0539 [two_truths_and_a_lie normal funny] Records you hold that nobody measured: two truths and one lie.
+R0540 [two_truths_and_a_lie adult nostalgic] Pairs take turns: two true holiday mishaps and one lie, told together.
+R0541 [two_truths_and_a_lie adult nostalgic] Holidays where your pride got in the way: two truths and one lie.
+R0542 [two_truths_and_a_lie adult funny] Petty rules you invented for your own home: two truths and a lie.
+R0543 [two_truths_and_a_lie teen icebreaker] Where do you rank at home? Two truths, one lie.
+R0544 [two_truths_and_a_lie teen deep] Ways people underestimated you: two honest, one a lie.
+R0545 [two_truths_and_a_lie normal chaotic] Offer two true island laws from your house and one lie. (fam)
+R0546 [two_truths_and_a_lie normal funny] Inventions you would have patented: two truths about ideas and a lie.
+R0547 [two_truths_and_a_lie adult mysterious] Identities people have mistaken you for: two truths and one lie.
+R0548 [two_truths_and_a_lie adult mysterious] People you were secretly trying to impress: two truths and one lie.
+R0549 [two_truths_and_a_lie adult icebreaker] First impressions people got wrong about you: two truths and a lie.
+R0550 [two_truths_and_a_lie adult chaotic] Impulsive volunteering you regretted at once: two truths and a lie.
+R0551 [two_truths_and_a_lie teen funny] Outrageous things you said after winning: include one lie.
+R0552 [two_truths_and_a_lie teen chaotic] Three group projects you somehow survived, with one lie inside.
+R0553 [two_truths_and_a_lie adult funny] Items you insist are lucky, two truths about them and one lie.
+R0554 [two_truths_and_a_lie normal funny] Instruments, whistles and spoons you have played: two truths, one lie.
+R0555 [two_truths_and_a_lie normal nostalgic] Meals you invented when left to yourself: two truths, one lie.
+R0556 [two_truths_and_a_lie normal icebreaker] Island skills you could offer: two truths and one lie.
+R0557 [two_truths_and_a_lie normal icebreaker] Jobs you thought you would have by now: two truths and one lie.
+R0558 [two_truths_and_a_lie adult awkward] Things you laughed at that were not jokes: two truths and a lie.
+R0559 [two_truths_and_a_lie adult awkward] Times you pretended to get the joke: two truths and a lie.
+R0560 [two_truths_and_a_lie adult deep] Things you once judged and now do yourself: two truths, one lie.
+R0561 [two_truths_and_a_lie adult mysterious] Secret judgements you have made tonight: two truths, one lie.
+R0562 [two_truths_and_a_lie adult funny] {target_name}, give two truths and one lie about {player_name}'s laugh.
+R0563 [two_truths_and_a_lie normal awkward] Occasions you laughed at the worst moment: two truths and one lie.
+R0564 [two_truths_and_a_lie adult awkward] Times you laughed when you really should not have: two truths, one lie.
+R0565 [two_truths_and_a_lie adult awkward] Times pride left you physically uncomfortable: two truths, one lie.
+R0566 [two_truths_and_a_lie teen icebreaker] Give a mini legend of yourself: two truths and one lie.
+R0567 [two_truths_and_a_lie teen mysterious] Who have you secretly let win? Two truths, one lie.
+R0568 [two_truths_and_a_lie normal chaotic] Toddler-level things you still do: two truths and one lie.
+R0569 [two_truths_and_a_lie adult funny] Lines that have actually worked on you: two truths, one lie.
+R0570 [two_truths_and_a_lie teen mysterious] List your unexplained winning streaks, slipping one lie in.
+R0571 [two_truths_and_a_lie adult funny] Rewards you give yourself for very little: two truths, one lie.
+R0572 [two_truths_and_a_lie adult deep] Turning points that looked trivial then: two truths, one lie.
+R0573 [two_truths_and_a_lie teen awkward] Tell how you reacted to losing: two truths, one lie.
+R0574 [two_truths_and_a_lie adult funny] Your most theatrical reactions to losing: two truths, one lie.
+R0575 [two_truths_and_a_lie teen deep] Losses that taught you something: two truths and a lie.
+R0576 [two_truths_and_a_lie teen icebreaker] Pick a role you wanted, won and lost, making one a lie.
+R0577 [two_truths_and_a_lie adult funny] Lucky objects you have owned: two truths, plus one lie.
+R0578 [two_truths_and_a_lie teen funny] Three times you were weirdly lucky, but one is a lie.
+R0579 [two_truths_and_a_lie adult funny] Things you have rehearsed in a mirror, two true and one lie.
+R0580 [two_truths_and_a_lie teen awkward] When did you misjudge your own talent? Two truths, one lie.
+R0581 [two_truths_and_a_lie teen funny] Unbelievable reasons you missed something: two truths, one lie.
+R0582 [two_truths_and_a_lie normal awkward] Times you mixed up two people's names: two truths and a lie.
+R0583 [two_truths_and_a_lie adult deep] Moments you swallowed your pride: tell two truths and a lie.
+R0584 [two_truths_and_a_lie normal awkward] Moments you realised you had been wrong for years: two truths, one lie.
+R0585 [two_truths_and_a_lie teen mysterious] Your sneakiest moments as scorekeeper, two true and one lie.
+R0586 [two_truths_and_a_lie teen funny] About prizes you nearly won, two truths and a lie.
+R0587 [two_truths_and_a_lie adult icebreaker] New to the group? As a couple: two truths, one lie about you both.
+R0588 [two_truths_and_a_lie adult mysterious] What you have noticed about people at this table: two truths, one lie.
+R0589 [two_truths_and_a_lie adult mysterious] Two truths, one lie: romantic things you have done that your partner never noticed.
+R0590 [two_truths_and_a_lie normal funny] Times you talked to an object: two truths and one lie.
+R0591 [two_truths_and_a_lie normal mysterious] Objects that vanished because of you: two truths and one lie.
+R0592 [two_truths_and_a_lie adult awkward] Occasions you were wildly overdressed or underdressed: two truths, one lie.
+R0593 [two_truths_and_a_lie teen mysterious] About secret ways you have won, offer two truths and a lie.
+R0594 [two_truths_and_a_lie adult funny] {player_name}, offer two truths and one lie about your sneezes.
+R0595 [two_truths_and_a_lie adult funny] Signs you once took very seriously: two truths and one lie.
+R0596 [two_truths_and_a_lie normal icebreaker] What your stomach has strong opinions on: two truths and a lie.
+R0597 [two_truths_and_a_lie adult funny] What people get wrong about you: two truths and one lie.
+R0598 [two_truths_and_a_lie normal awkward] Public performances you still remember: two truths and a lie.
+R0599 [two_truths_and_a_lie adult funny] Your pettiest victories: give two truths and one lie.
+R0600 [two_truths_and_a_lie adult nostalgic] Trade two truths and a lie about your first place as a couple.
+R0601 [two_truths_and_a_lie teen icebreaker] Which position do you play? Give two truths and a lie.
+R0602 [two_truths_and_a_lie normal awkward] Times you pretended to understand the science: two truths and one lie.
+R0603 [two_truths_and_a_lie adult deep] Sacrifices of pride for a friend: two truths, one lie.
+R0604 [two_truths_and_a_lie adult funny] Prizes or titles you have won: two truths and one lie.
+R0605 [two_truths_and_a_lie adult funny] Every pair gives two truths and one lie about who proposed what first.
+R0606 [two_truths_and_a_lie teen deep] Name two things you are proud of winning and one lie.
+R0607 [two_truths_and_a_lie teen icebreaker] Rate yourself three times, two truthfully and one as a lie.
+R0608 [two_truths_and_a_lie teen awkward] Times you volunteered and regretted it, with one lie.
+R0609 [two_truths_and_a_lie adult mysterious] Things you have rehearsed saying to someone: two truths and a lie.
+R0610 [two_truths_and_a_lie adult funny] Reputations you have had before this group: two truths, one lie.
+R0611 [two_truths_and_a_lie adult funny] Your most ridiculous yawns: tell two truths and one lie.
+R0612 [two_truths_and_a_lie adult funny] Your secret rivals over the years, with two truths and one lie.
+R0613 [two_truths_and_a_lie adult mysterious] Secrets about your wild side: two truths and one lie.
+R0614 [two_truths_and_a_lie adult funny] Ways you win without seeming to try: two truths, one lie.
+R0615 [two_truths_and_a_lie normal chaotic] Silliest ways you got a sibling into trouble: two truths and one lie. (sib)
+R0616 [two_truths_and_a_lie normal nostalgic] Tales of being the smallest or tallest: two truths, one lie.
+R0617 [two_truths_and_a_lie adult funny] Weak spots anyone could use to win you over: two truths, one lie.
+R0618 [two_truths_and_a_lie adult funny] What did you do to summon a win? Two truths and one lie.
+R0619 [two_truths_and_a_lie teen mysterious] {player_name}, share two real superstitions and one lie.
+R0620 [two_truths_and_a_lie adult nostalgic] Sweet things someone did that you never thanked them for: two truths, one lie.
+R0621 [two_truths_and_a_lie normal funny] Things you have done while nobody watched the cake: two truths, one lie.
+R0622 [two_truths_and_a_lie adult icebreaker] Parties and your role at them: two truths and one lie.
+R0623 [two_truths_and_a_lie normal funny] Pets you wished for: two truths and one lie about what you asked.
+R0624 [two_truths_and_a_lie normal awkward] Times a pet or child embarrassed you, two truths and one lie. (fam)
+R0625 [two_truths_and_a_lie normal funny] Things your shadow, pet or sibling copies from you: two truths and a lie.
+R0626 [two_truths_and_a_lie adult awkward] Try to fool your partner: two real jealous-of-the-pet moments, one invented.
+R0627 [two_truths_and_a_lie normal nostalgic] Imaginary friends, pets or lands: two truths and one lie.
+R0628 [two_truths_and_a_lie normal funny] What your family calls you: two real nicknames and one lie. (fam)
+R0629 [two_truths_and_a_lie normal mysterious] Alibis you have used about homework: two truths and one lie.
+R0630 [two_truths_and_a_lie normal awkward] Names you called a teacher by mistake: two truths and one lie.
+R0631 [two_truths_and_a_lie adult icebreaker] {player_name}, what have teachers called you? Two truths and one lie.
+R0632 [two_truths_and_a_lie normal nostalgic] Grandparents, share two truths and one lie about your school contests. (fam)
+R0633 [two_truths_and_a_lie teen funny] Excuses you gave a teacher: two truths plus one lie.
+R0634 [two_truths_and_a_lie teen icebreaker] New here? Two truths and a lie about your school honours.
+R0635 [two_truths_and_a_lie teen nostalgic] About old school prizes, tell the group two truths, one lie.
+R0636 [two_truths_and_a_lie teen awkward] Times a teacher picked you for something: two truths, one lie.
+R0637 [two_truths_and_a_lie adult nostalgic] School rivalries you still remember, told as two truths and a lie.
+R0638 [two_truths_and_a_lie adult nostalgic] School rivalries you still think about: two truths and one lie.
+R0639 [two_truths_and_a_lie adult deep] Competitions that mattered more than you showed: two truths, one lie.
+R0640 [two_truths_and_a_lie teen chaotic] Deliver a lie and two truths about your weirdest talent show moment.
+R0641 [two_truths_and_a_lie teen nostalgic] Show us your past: two true trophies or ribbons, one lie.
+R0642 [two_truths_and_a_lie adult chaotic] Committees, clubs or teams you abandoned dramatically: two truths, one lie.
+R0643 [two_truths_and_a_lie teen funny] Sporting achievements nobody believes: two truths and one lie.
+R0644 [two_truths_and_a_lie teen nostalgic] Which childhood team names did you have? Add one lie.
+R0645 [two_truths_and_a_lie teen chaotic] Times your team fell apart: two true tales and a lie.
+R0646 [two_truths_and_a_lie adult chaotic] Arguments you kept going purely for sport: two truths, one lie.
+R0647 [two_truths_and_a_lie teen deep] Two times you truly backed a friend's team, and one lie.
+R0648 [two_truths_and_a_lie adult icebreaker] Weird strengths you would put on a team badge: two truths and a lie.
+R0649 [two_truths_and_a_lie teen icebreaker] Break the ice with three odd jobs in teams, one a lie.
+R0650 [two_truths_and_a_lie teen icebreaker] What did past teams call you? Two truths, one lie.
+R0651 [two_truths_and_a_lie normal funny] Sports where you surprised everyone, two truthful claims and a lie.
+R0652 [two_truths_and_a_lie adult funny] Pre-match or pre-party habits, two real ones and one lie.
+R0653 [two_truths_and_a_lie teen awkward] Times you laughed at the worst moment in a match, one a lie.
+R0654 [two_truths_and_a_lie teen funny] Spin a lie between two truths about your worst sporting moment.
+R0655 [two_truths_and_a_lie teen nostalgic] Think of primary school teams: two truths and a lie.
+R0656 [two_truths_and_a_lie teen chaotic] Three unfair teams you have been stuck on, one a lie.
+R0657 [would_you_rather normal mysterious] Would you rather follow flour footprints or a trail of sweet wrappers to the culprit? (Flour footprints; Sweet wrappers)
+R0658 [would_you_rather adult funny] Would you rather admit you are lost, or drive an extra hour looking confident? (Admit it; Keep driving)
+R0659 [would_you_rather adult funny] Would you rather parallel park badly with an audience, or walk ten extra minutes? (Park badly; Walk)
+R0660 [would_you_rather adult funny] Would you rather have a fancy car that squeaks, or a plain one that purrs? (Fancy squeak; Plain purr)
+R0661 [would_you_rather normal wholesome] Would you rather teach Grandma a playground game or learn one from her childhood? (Teach her; Learn hers)
+R0662 [would_you_rather adult wholesome] Would you rather keep a childhood ritual or invent a new one with these people? (Keep the old; Invent new)
+R0663 [would_you_rather adult savage] Would you rather your sibling tell your childhood stories, or your best friend your recent ones? (Childhood; Recent)
+R0664 [would_you_rather adult awkward] Would you rather reveal your celebrity crush, or your cartoon one? (Celebrity; Cartoon)
+R0665 [would_you_rather adult romantic] Would you rather win one point with a kiss or ten with chores? (One with a kiss; Ten with chores)
+R0666 [would_you_rather teen funny] Would you rather level up only when you apologise, or only when you do chores? (Apology XP; Chore XP)
+R0667 [would_you_rather adult chaotic] Would you rather swap chores forever or swap sides of the bed forever? (Swap chores; Swap sides)
+R0668 [would_you_rather normal funny] Would you rather have a lab that makes chocolate grow or one that makes chores shrink? (Chocolate grows; Chores shrink)
+R0669 [would_you_rather adult chaotic] Would you rather your winnings be paid in compliments, or in chores owed? (Compliments; Chores)
+R0670 [would_you_rather adult romantic] Would you rather rekindle a spark on holiday, or find it doing chores? (Holiday; Chores)
+R0671 [would_you_rather adult funny] Would you rather be rewarded with a week of no dishes, or no small talk? (No dishes; No small talk)
+R0672 [would_you_rather adult awkward] Would you rather reveal your house's cleaning schedule or your last silly sulk? (Cleaning schedule; Silly sulk)
+R0673 [would_you_rather adult wholesome] Would you rather couples here owe you a dinner or a weekend of babysitting? (Dinner; Babysitting)
+R0674 [would_you_rather teen funny] Would you rather carry a visible health bar, or a visible hunger bar at dinner? (Health bar; Hunger bar)
+R0675 [would_you_rather adult funny] Would you rather date someone who whispers to waiters, or befriends every one? (Whisperer; Best friends)
+R0676 [would_you_rather normal funny] Would you rather win a year of no dishes or a year of choosing dinner? (No dishes; Choose dinner)
+R0677 [would_you_rather normal savage] Would you rather be compared to a sleepy sloth or a squeaky hamster at dinner? (Sleepy sloth; Squeaky hamster)
+R0678 [would_you_rather adult romantic] Would you rather your partner record your snores in a diary or imitate them at dinner? (Snore diary; Dinner impression)
+R0679 [would_you_rather normal funny] Would you rather your whole family turned into penguins or into meerkats for dinner? (Penguins; Meerkats)
+R0680 [would_you_rather adult awkward] Would you rather limp through dinner in tight shoes, or wear hotel slippers there? (Tight shoes; Slippers)
+R0681 [would_you_rather adult reckless] Would you rather make the first joke at a solemn dinner or the first move on a dare? (Solemn joke; First dare)
+R0682 [would_you_rather adult funny] Would you rather pronounce a dish confidently wrong, or just point at the menu? (Say it wrong; Point)
+R0683 [would_you_rather adult funny] Would you rather your partner narrate your love story at dinners, or act it out? (Narrate; Act it out)
+R0684 [would_you_rather normal mysterious] Would you rather be the detective who accuses Grandma or lets the thief escape? (Accuse Grandma; Let them escape)
+R0685 [would_you_rather adult funny] Would you rather date someone your mum adores, or your friends adore? (Mum's pick; Friends' pick)
+R0686 [would_you_rather adult funny] Would you rather your partner's parents adore you, or your own parents adore them? (Theirs adore me; Mine adore them)
+R0687 [would_you_rather teen funny] Would you rather your parents approve your excuses in advance, or grade them afterwards? (Approve first; Grade after)
+R0688 [would_you_rather normal funny] Would you rather be a professional apology writer or a professional excuse checker for relatives? (Apology writer; Excuse checker)
+R0689 [would_you_rather normal funny] Would you rather Grandpa got paid for napping or your sibling for arguing? (Grandpa naps; Sibling argues)
+R0690 [would_you_rather normal funny] Would you rather send Dad to clown college or Grandma to astronaut school? (Clown Dad; Astronaut Grandma)
+R0691 [would_you_rather normal chaotic] Would you rather magnets attracted spoons to your uncle or balloons to your aunt? (Spoon uncle; Balloon aunt)
+R0692 [would_you_rather normal funny] Would you rather have your aunt become a professional hugger or a professional cheerer? (Hugger; Cheerer)
+R0693 [would_you_rather normal chaotic] Would you rather be chased by a flock of your aunties or a herd of your uncles? (Aunties; Uncles)
+R0694 [would_you_rather normal mysterious] Would you rather question Grandma or the baby about the missing chocolate? (Grandma; The baby)
+R0695 [would_you_rather adult wholesome] Would you rather be taught something by your parent, or finally beat them at it? (Be taught; Beat them)
+R0696 [would_you_rather adult savage] Would you rather be beaten by your best friends or your own parents? (Best friends; Parents)
+R0697 [would_you_rather normal funny] Would you rather hire Grandma as your lawyer or as your bodyguard? (Lawyer; Bodyguard)
+R0698 [would_you_rather normal funny] Would you rather your cousin sold bottled laughs or repaired broken surprises? (Bottled laughs; Surprise repairs)
+R0699 [would_you_rather adult wholesome] Would you rather your parents brag about your job, or your kindness? (My job; My kindness)
+R0700 [would_you_rather normal funny] Would you rather Grandma was a ninja who knits or a chef who breakdances? (Knitting ninja; Breakdancing chef)
+R0701 [would_you_rather normal mysterious] Would you rather hire your nosiest relative or your quietest one to solve a case? (Nosiest; Quietest)
+R0702 [would_you_rather normal funny] Would you rather get your dad a job as a queue jumper catcher or a puddle tester? (Queue catcher; Puddle tester)
+R0703 [would_you_rather adult spicy] Would you rather get caught flirting with your own partner by parents or by friends? (Parents; Friends)
+R0704 [would_you_rather normal chaotic] Would you rather referee your parents at musical chairs or your grandparents at tag? (Musical chairs; Tag)
+R0705 [would_you_rather teen funny] Would you rather have cheat codes for chores, or for small talk with relatives? (Chore codes; Small talk codes)
+R0706 [would_you_rather normal wholesome] Would you rather receive a gold medal from your parents or a handmade one from a child? (Gold from parents; Handmade from a child)
+R0707 [would_you_rather normal funny] Would you rather every island child got one law or every island grandparent got a veto? (Child law; Grandparent veto)
+R0708 [would_you_rather teen savage] Would you rather your gaming name be chosen by your mum, or your rival? (Mum chooses; Rival chooses)
+R0709 [would_you_rather normal funny] Would you rather see your dad work as a cloud inspector or a sock detective? (Cloud inspector; Sock detective)
+R0710 [would_you_rather teen awkward] Would you rather have a fan club of one intense relative, or zero fans? (One intense fan; Zero fans)
+R0711 [would_you_rather teen funny] Would you rather give your excuse in front of a jury of little cousins, or grandparents? (Little cousins; Grandparents)
+R0712 [would_you_rather normal awkward] Would you rather your cousin imitate your laugh or your walk for the talent prize? (My laugh; My walk)
+R0713 [would_you_rather normal funny] Would you rather have a mum who moos when cross or a dad who quacks when proud? (Mooing mum; Quacking dad)
+R0714 [would_you_rather normal funny] Would you rather your dad wear the island crown or your mum hold the only map? (Crowned dad; Mum's map)
+R0715 [would_you_rather normal mysterious] Would you rather the culprit turned out to be you sleepwalking or your tidy mum? (Me sleepwalking; Tidy mum)
+R0716 [would_you_rather normal savage] Would you rather be out-sung by a toddler or out-drawn by your dad? (Toddler sings better; Dad draws better)
+R0717 [would_you_rather adult savage] Would you rather be out-dressed by your grandpa, or out-flirted by him? (Out-dressed; Out-flirted)
+R0718 [would_you_rather normal chaotic] Would you rather enter your mum in a hide-and-seek league or your dad in karaoke finals? (Mum hides; Dad sings)
+R0719 [would_you_rather normal funny] Would you rather work for your dad at a joke factory or your mum at a rule factory? (Joke factory; Rule factory)
+R0720 [would_you_rather adult chaotic] Would you rather let your partner's friends interview you, or your parents interview them? (Their friends; My parents)
+R0721 [would_you_rather normal funny] Would you rather have a grandma who is a secret wrestler or a secret magician? (Wrestler; Magician)
+R0722 [would_you_rather normal funny] Would you rather Grandpa was a talking walrus or Grandma a very wise owl? (Walrus Grandpa; Owl Grandma)
+R0723 [would_you_rather normal wholesome] Would you rather give Grandpa a trophy for stories or for patience? (Stories; Patience)
+R0724 [would_you_rather normal funny] Would you rather your dad be a lion who hates mornings or a mouse who loves speeches? (Grumpy lion; Speech mouse)
+R0725 [would_you_rather normal wholesome] Would you rather win a trip for two relatives or a huge picnic for all of them? (Trip for two; Picnic for all)
+R0726 [would_you_rather normal chaotic] Would you rather let a toddler write your island's laws or let your uncle? (A toddler; Your uncle)
+R0727 [would_you_rather normal wholesome] Would you rather a relative's weird job be making you laugh or making you lunch? (Make me laugh; Make me lunch)
+R0728 [would_you_rather normal funny] Would you rather have a job naming puppies with Mum or testing slides with Dad? (Naming puppies; Testing slides)
+R0729 [would_you_rather teen funny] Would you rather unlock Sarcasm level 100, or keep your parents liking you? (Max sarcasm; Parents' peace)
+R0730 [would_you_rather normal funny] Would you rather Dad worked as a professional yawner or Mum as a professional shusher? (Dad yawns; Mum shushes)
+R0731 [would_you_rather normal funny] Would you rather tickle science prove Dad is most ticklish or Mum is? (Dad; Mum)
+R0732 [would_you_rather normal chaotic] Would you rather referee a grandparents' dance battle or a parents' spelling battle? (Dance battle; Spelling battle)
+R0733 [would_you_rather normal mysterious] Would you rather confess to a crime you didn't do or tell on a relative who did? (Confess; Tell on them)
+R0734 [would_you_rather adult romantic] Would you rather your partner catch your whole solo concert or your practised argument? (The concert; The argument)
+R0735 [would_you_rather normal wholesome] Would you rather give your sibling the win once or beat them fair every time? (Give one win; Beat them fair)
+R0736 [would_you_rather normal wholesome] Would you rather be remembered on your island for the best festival or the best bedtime? (Best festival; Best bedtime)
+R0737 [would_you_rather teen funny] Would you rather your proudest moment get one clap, or your smallest get a parade? (One clap; Huge parade)
+R0738 [would_you_rather normal awkward] Would you rather have your auntie pinch your cheeks on stage or tell your baby story? (Pinch cheeks; Baby story)
+R0739 [would_you_rather adult spicy] Would you rather win a kiss at cards or lose and owe two? (Win one; Owe two)
+R0740 [would_you_rather adult awkward] Would you rather admit you practised this game, or lose looking like you tried? (I practised; Visibly tried)
+R0741 [would_you_rather adult awkward] Would you rather your partner's parents catch you dancing badly, or arguing about a board game? (Bad dancing; Board game fury)
+R0742 [would_you_rather teen chaotic] Would you rather shrink your rival's vocabulary for one game, or their attention span? (Fewer words; Shorter attention)
+R0743 [would_you_rather normal chaotic] Would you rather be Grandpa's stunt double at bingo or Grandma's at the card table? (Bingo; Card table)
+R0744 [would_you_rather adult chaotic] Would you rather play every game blindly confident or deeply paranoid? (Blind confidence; Full paranoia)
+R0745 [would_you_rather adult funny] Would you rather your obituary mention your board game temper, or your parking? (Game temper; Parking)
+R0746 [would_you_rather normal chaotic] Would you rather see the island chess champion, or whoever lost, serving breakfast? (The champion; Whoever lost)
+R0747 [would_you_rather adult funny] Would you rather lose to a child at chess, or win by obviously cheating? (Lose fairly; Cheat and win)
+R0748 [would_you_rather adult funny] Would you rather lose to a couple who gloats or one who consoles you? (Gloaters; Consolers)
+R0749 [would_you_rather adult chaotic] Would you rather be your partner's teammate forever or their rival at every game? (Teammate; Rival)
+R0750 [would_you_rather teen deep] Would you rather lose a game to keep a friend happy, or win and talk it out? (Lose kindly; Win and talk)
+R0751 [would_you_rather teen funny] Would you rather have to salute the last game winner, or carry their bag all day? (Salute them; Carry their bag)
+R0752 [would_you_rather adult savage] Would you rather be banned from keeping score or banned from choosing the game? (No scoring; No choosing)
+R0753 [would_you_rather teen chaotic] Would you rather restart any game once, but the winner picks your forfeit, or play fair? (Restart with forfeit; Play fair)
+R0754 [would_you_rather teen savage] Would you rather this group guess your weakest subject, or your weakest game? (Weak subject; Weak game)
+R0755 [would_you_rather normal funny] Would you rather your mum competed in extreme coupon folding or speed plant talking? (Coupon folding; Plant talking)
+R0756 [would_you_rather adult funny] Would you rather a partner who names every plant, or one who debates the thermostat? (Plant namer; Thermostat debater)
+R0757 [would_you_rather teen funny] Would you rather summon any friend instantly, but they arrive annoyed, or wait politely? (Summon them annoyed; Wait politely)
+R0758 [would_you_rather adult deep] Would you rather apologise first and be right, or wait forever and feel proud? (Apologise; Wait)
+R0759 [would_you_rather normal chaotic] Would you rather a duck became your headteacher or your family doctor? (Duck headteacher; Duck doctor)
+R0760 [would_you_rather adult funny] Would you rather explain your job to grandma again, or pretend you're a dentist? (Explain again; Be a dentist)
+R0761 [would_you_rather adult romantic] Would you rather make the first move and fumble it, or wait and wonder? (Fumble; Wonder)
+R0762 [would_you_rather teen funny] Would you rather have your wins announced by your dentist, or your headteacher? (Dentist; Headteacher)
+R0763 [would_you_rather teen funny] Would you rather be permanently narrator, or permanently the one who says "wait, what?" (Narrator; Wait what)
+R0764 [would_you_rather normal savage] Would you rather hand your sister the "Bathroom Hog" cup or the "Volume King" crown? (Bathroom Hog; Volume King)
+R0765 [would_you_rather normal chaotic] Would you rather a family contest decided bedtime or decided who gets the big bedroom? (Bedtime; Big bedroom)
+R0766 [would_you_rather normal funny] Would you rather clone your mum for extra lifts or clone yourself for chores? (Two mums; Two of me)
+R0767 [would_you_rather adult wholesome] Would you rather cook beside each other badly or eat quietly while one cooks? (Cook together; One cooks)
+R0768 [would_you_rather adult chaotic] Would you rather lose the bet and wear a cape all evening, or oven gloves? (Cape; Oven gloves)
+R0769 [would_you_rather adult wholesome] Would you rather have a small kitchen together or a big home rarely shared? (Small and close; Big and apart)
+R0770 [would_you_rather normal funny] Would you rather win the family cook-off by bribing the judge or blaming the oven? (Bribe the judge; Blame the oven)
+R0771 [would_you_rather normal funny] Would you rather your brain worked like Grandma's kitchen drawer or Dad's garage shelf? (Grandma's drawer; Dad's shelf)
+R0772 [would_you_rather normal mysterious] Would you rather catch the fridge raider with glitter or with a squeaky mat? (Glitter trap; Squeaky mat)
+R0773 [would_you_rather adult funny] Would you rather be the pair who cooks nightly or the pair who cleans obsessively? (Cooks; Cleaners)
+R0774 [would_you_rather adult savage] Would you rather have this group rank your cooking or your communication as a couple? (Our cooking; Our communication)
+R0775 [would_you_rather adult savage] Would you rather be out-cooked by your rival or out-dressed by them? (Out-cooked; Out-dressed)
+R0776 [would_you_rather adult savage] Would you rather your friends rank your cooking honestly, or your driving? (Cooking; Driving)
+R0777 [would_you_rather adult romantic] Would you rather win your partner's family over with cooking, or with patience? (Cooking; Patience)
+R0778 [would_you_rather normal wholesome] Would you rather your family were a soup that cooks together or a salad with space? (Soup; Salad)
+R0779 [would_you_rather adult savage] Would you rather be out-cooked by your ex, or out-joked by them? (Out-cooked; Out-joked)
+R0780 [would_you_rather normal mysterious] Would you rather be trusted with the family secret recipe or the hidden present spot? (Secret recipe; Present spot)
+R0781 [would_you_rather normal funny] Would you rather your blanket could cook breakfast or your bath could tell stories? (Cooking blanket; Story bath)
+R0782 [would_you_rather normal funny] Would you rather your mum be island pirate captain or island librarian? (Pirate captain; Librarian)
+R0783 [would_you_rather adult awkward] Would you rather hold in laughter in a library or a sneeze during hide-and-seek? (Library giggle; Hidden sneeze)
+R0784 [would_you_rather teen wholesome] Would you rather inherit your grandma's bargaining skill, or your dad's parking confidence? (Bargaining; Parking confidence)
+R0785 [would_you_rather adult awkward] Would you rather ask your parents for money, or move back into your old room? (Ask for money; Old room)
+R0786 [would_you_rather normal funny] Would you rather have an island where Mondays are banned or where vegetables are money? (No Mondays; Vegetable money)
+R0787 [would_you_rather normal wholesome] Would you rather your family's prize money buy a trampoline or a huge shared table? (Trampoline; Shared table)
+R0788 [would_you_rather normal savage] Would you rather have your uncle's jokes on your island money or his face? (His jokes; His face)
+R0789 [would_you_rather normal funny] Would you rather see Grandma ride an ostrich to the shops or Grandpa juggle melons? (Ostrich Grandma; Juggling Grandpa)
+R0790 [would_you_rather adult chaotic] Would you rather one of you plan all money or all the social life? (Money; Social life)
+R0791 [would_you_rather normal funny] Would you rather your cousin become a mattress jumper or a cereal box puzzle designer? (Mattress jumper; Puzzle designer)
+R0792 [would_you_rather teen savage] Would you rather be remembered for flipping the board, or for quietly moving pieces? (Board flipper; Sneaky mover)
+R0793 [would_you_rather normal funny] Would you rather see your family as a box of chocolates or a drawer of odd socks? (Chocolates; Odd socks)
+R0794 [would_you_rather normal funny] Would you rather solve who keeps moving the tape or who finishes the cereal? (The tape; The cereal)
+R0795 [would_you_rather normal chaotic] Would you rather plants could complain or furniture could keep score? (Complaining plants; Scorekeeping furniture)
+R0796 [would_you_rather normal wholesome] Would you rather your island honoured the best sharer or the best peacemaker with a statue? (Best sharer; Peacemaker)
+R0797 [would_you_rather adult funny] Would you rather have a museum plaque for your best mistake, or your best meal? (Mistake; Meal)
+R0798 [would_you_rather adult awkward] Would you rather freeze like a statue when caught or start explaining far too much? (Statue; Over-explainer)
+R0799 [would_you_rather normal funny] Would you rather be a human pretzel champion or a statue champion at the reunion? (Pretzel; Statue)
+R0800 [would_you_rather adult romantic] Would you rather be woken by your partner's kiss or their awful singing? (The kiss; The singing)
+R0801 [would_you_rather normal funny] Would you rather own a lie detector that squeaks or one that sings the truth? (Squeaks; Sings)
+R0802 [would_you_rather adult awkward] Would you rather discover you've been singing a friend's name wrong, or their age? (Name; Age)
+R0803 [would_you_rather adult awkward] Would you rather be caught dancing for your reflection, or rating your own outfit aloud? (Dancing; Rating)
+R0804 [would_you_rather adult spicy] Would you rather date someone who smells amazing, or dances without any shame? (Smells amazing; Shameless dancer)
+R0805 [would_you_rather teen funny] Would you rather your excuses arrive with sad violin music, or a lawyer? (Violin; Lawyer)
+R0806 [would_you_rather adult funny] Would you rather have to finish every yawn with a song or every sneeze with a bow? (Yawn song; Sneeze bow)
+R0807 [would_you_rather normal funny] Would you rather science turned your sighs into bubbles or your burps into music? (Sigh bubbles; Burp music)
+R0808 [would_you_rather adult romantic] Would you rather be caught writing a love poem or singing about someone? (Love poem; Love song)
+R0809 [would_you_rather adult funny] Would you rather win a lifetime front seat, or lifetime control of the music? (Front seat; Music)
+R0810 [would_you_rather adult savage] Would you rather your rival judge your cooking or your dancing? (Cooking; Dancing)
+R0811 [would_you_rather teen reckless] Would you rather rank this group's cooking honestly, or their singing? (Rank cooking; Rank singing)
+R0812 [would_you_rather adult spicy] Would you rather your crush see your messy room, or your messy dancing? (Messy room; Messy dancing)
+R0813 [would_you_rather teen savage] Would you rather this group rate your dancing out loud, or your jokes on paper? (Dancing out loud; Jokes on paper)
+R0814 [would_you_rather normal funny] Would you rather live on an island where hats decide rank or where singing replaces talking? (Hats decide rank; Singing only)
+R0815 [would_you_rather adult reckless] Would you rather start singing in a silent waiting room, or start small talk that never ends there? (Start singing; Endless small talk)
+R0816 [would_you_rather adult funny] Would you rather own a tiny throne at home, or a personal theme song? (Tiny throne; Theme song)
+R0817 [would_you_rather adult funny] Would you rather your couple have a theme song or a mascot everyone recognises? (Theme song; Mascot)
+R0818 [would_you_rather adult funny] Would you rather sing alone at karaoke, or be the silent backup dancer? (Sing alone; Silent dancer)
+R0819 [would_you_rather teen awkward] Would you rather wave your own flag at a silent crowd, or sing your own anthem? (Wave a flag; Sing anthem)
+R0820 [would_you_rather adult reckless] Would you rather dance badly to distract your opponent or compliment them until they crack? (Bad dance; Compliment attack)
+R0821 [would_you_rather adult funny] Would you rather lose a dance contest or a bake-off with your sweetheart? (Dance contest; Bake-off)
+R0822 [would_you_rather normal savage] Would you rather have your dance described as a confused flamingo or a melting jelly? (Confused flamingo; Melting jelly)
+R0823 [would_you_rather normal chaotic] Would you rather all island disputes end with a dance-off or a staring contest? (Dance-off; Staring contest)
+R0824 [would_you_rather normal awkward] Would you rather perform your winning victory dance in slow motion or explain it in detail? (Slow motion; Explain it)
+R0825 [would_you_rather adult romantic] Would you rather slow dance in the kitchen nightly or kiss at every doorway? (Kitchen dance; Doorway kisses)
+R0826 [would_you_rather normal wholesome] Would you rather invent a family handshake that takes five minutes or a secret family dance? (Long handshake; Secret dance)
+R0827 [would_you_rather adult chaotic] Would you rather pay a forfeit in yodels or in interpretive dance? (Yodel; Dance)
+R0828 [would_you_rather adult funny] {player_name}, would you rather inherit {sibling_name}'s sneeze or their victory dance? (Their sneeze; Their dance)
+R0829 [would_you_rather adult awkward] Would you rather be walked in on mid-dance or overheard mid-pretend-interview? (Caught dancing; Caught interviewing)
+R0830 [would_you_rather adult romantic] Would you rather get one slow dance weekly or one surprise morning off together? (Slow dance; Morning off)
+R0831 [would_you_rather adult reckless] Would you rather propose a toast with nothing prepared, or a dance with no music? (Toast; Dance)
+R0832 [would_you_rather normal funny] Would you rather be a family of otters who hold hands or wolves who sing? (Otters; Wolves)
+R0833 [would_you_rather adult wholesome] Would you rather be everyone's favourite neighbour, or the star of their holiday story? (Favourite neighbour; Holiday story)
+R0834 [would_you_rather adult funny] Would you rather be roommates with another couple or neighbours with both your mothers? (Couple roommates; Mothers next door)
+R0835 [would_you_rather teen funny] Would you rather have to thank your alarm in every victory speech, or your socks? (Thank the alarm; Thank the socks)
+R0836 [would_you_rather adult spicy] Would you rather your good night ritual end in a slow kiss or a long cuddle? (Slow kiss; Long cuddle)
+R0837 [would_you_rather adult funny] Would you rather the two of you give up weekend lie-ins or takeaway nights? (Lie-ins; Takeaways)
+R0838 [would_you_rather normal wholesome] Would you rather win the family talent night with Grandpa or against him? (With Grandpa; Against Grandpa)
+R0839 [would_you_rather normal funny] Would you rather have your sibling's job be your alarm or your lost-shoe finder? (Alarm; Shoe finder)
+R0840 [would_you_rather normal funny] Would you rather a scientist studied your brother's appetite or your sister's sleeping positions? (Brother's appetite; Sister's sleeping)
+R0841 [would_you_rather adult savage] Would you rather lose an argument publicly or win it and sleep on the sofa? (Lose publicly; Win on sofa)
+R0842 [would_you_rather teen funny] Would you rather host an awards night where you win nothing, or miss it? (Host and lose; Miss it)
+R0843 [would_you_rather adult spicy] Would you rather be irresistible for one night, or mildly charming for life? (Irresistible once; Charming forever)
+R0844 [would_you_rather normal wholesome] Would you rather start an island tradition of story night or swap-chores day? (Story night; Swap chores)
+R0845 [would_you_rather adult romantic] Would you rather have hiccups for a whole game night or yawns for a whole date? (Hiccup game night; Yawning date)
+R0846 [would_you_rather adult deep] Would you rather have one long honest night together or a month of easy evenings? (Honest night; Easy month)
+R0847 [would_you_rather adult funny] Would you rather have your ex think you're thriving, or actually sleep eight hours? (Look thriving; Sleep well)
+R0848 [would_you_rather adult funny] Would you rather have your partner's optimism before sunrise or their energy at midnight? (Sunrise optimism; Midnight energy)
+R0849 [would_you_rather adult awkward] Would you rather your partner imitate your flirting face, or your sleeping noises? (Flirting face; Sleep noises)
+R0850 [would_you_rather adult funny] Would you rather have spinach on your tooth all night, or your jumper inside out? (Spinach; Inside out)
+R0851 [would_you_rather adult chaotic] Would you rather your partner answer questions for you all night or order for you? (Answer for me; Order for me)
+R0852 [would_you_rather adult funny] Would you rather talk in your sleep or sleep-walk to the snack shelf? (Sleep-talk; Sleep-snack)
+R0853 [would_you_rather normal funny] Would you rather your classmates vote you island chef or island alarm clock? (Chef; Alarm clock)
+R0854 [would_you_rather normal funny] Would you rather have Mum's voice in your fridge or Dad's voice in your alarm clock? (Fridge Mum; Alarm clock Dad)
+R0855 [would_you_rather adult funny] Would you rather as a couple lose every quiz night or every dance-off? (Quiz nights; Dance-offs)
+R0856 [would_you_rather adult funny] Would you rather be caught mid kiss by their mum or by your boss? (Their mum; My boss)
+R0857 [would_you_rather teen funny] Would you rather chair every family meeting, or be its only agenda item? (Chair it; Be the agenda)
+R0858 [would_you_rather normal funny] Would you rather meet a shrunken version of your dad or a grown-up version of the baby? (Tiny dad; Grown-up baby)
+R0859 [would_you_rather adult funny] Would you rather be beaten at your favourite game by your mum, or your boss? (Mum; Boss)
+R0860 [would_you_rather normal funny] Would you rather have your best friend as your contest manager or your contest rival? (Manager; Rival)
+R0861 [would_you_rather adult deep] Would you rather lose your memory of meeting them or of your best trip together? (Meeting them; Best trip)
+R0862 [would_you_rather adult awkward] Would you rather your partner meet your ex, or your childhood diary? (My ex; My diary)
+R0863 [would_you_rather teen funny] Would you rather have a boss fight theme play when you enter, or when your parents do? (My theme; My parents' theme)
+R0864 [would_you_rather normal chaotic] Would you rather every island meeting happened on space hoppers or in slow motion? (Space hoppers; Slow motion)
+R0865 [would_you_rather adult awkward] Would you rather snort at a job interview or hiccup through a first meeting with in-laws? (Interview snort; In-law hiccups)
+R0866 [would_you_rather adult romantic] Would you rather lose the ability to wink or to blow a kiss? (Winking; Blowing kisses)
+R0867 [would_you_rather normal awkward] Would you rather accept a prize with a crying speech or a ten-minute thank you? (Crying speech; Long thank you)
+R0868 [would_you_rather adult spicy] Would you rather get a slow compliment in your ear, or a long look across the table? (Ear compliment; Long look)
+R0869 [would_you_rather adult spicy] Would you rather your partner start every kiss or always end it first? (They start; They end)
+R0870 [would_you_rather adult romantic] Would you rather be chased around the table for a kiss or politely asked? (Chased; Asked)
+R0871 [would_you_rather adult romantic] Would you rather be asked before every kiss or surprised every single time? (Always asked; Always surprised)
+R0872 [would_you_rather adult spicy] Would you rather get a long back rub or a long whispered compliment list? (Back rub; Compliments)
+R0873 [would_you_rather adult funny] Would you rather pay every winner a compliment in rhyme, or a bow? (Rhyme; Bow)
+R0874 [would_you_rather adult awkward] Would you rather sneeze during every toast or burp after every compliment? (Sneeze at toasts; Burp at compliments)
+R0875 [would_you_rather adult romantic] Would you rather have a perfect rainy kiss or a clumsy sunny one? (Perfect rainy; Clumsy sunny)
+R0876 [would_you_rather adult funny] Would you rather kiss through a comedy laugh or through a sleepy yawn? (Mid laugh; Mid yawn)
+R0877 [would_you_rather adult awkward] Would you rather be discovered rehearsing a thank-you or rehearsing a complaint? (Thank-you; Complaint)
+R0878 [would_you_rather adult funny] Would you rather have to reply "noted" to every compliment, or cry at each one? (Noted; Cry)
+R0879 [would_you_rather adult spicy] Would you rather get a wink you can't decode, or a compliment too direct to dodge? (Wink; Direct compliment)
+R0880 [would_you_rather teen wholesome] Would you rather every compliment you give doubles your luck, or theirs? (My luck; Their luck)
+R0881 [would_you_rather adult chaotic] Would you rather trip gracefully in front of everyone, or sneeze mid-compliment? (Trip; Sneeze)
+R0882 [would_you_rather normal funny] Would you rather be Grandma's official taste tester or her official compliment giver? (Taste tester; Compliment giver)
+R0883 [would_you_rather adult spicy] Would you rather get goosebumps from a compliment or go speechless from a touch? (Goosebumps; Speechless)
+R0884 [would_you_rather adult spicy] Would you rather have a staring contest that ends in a kiss or a tickle fight? (Ends in a kiss; Ends in tickles)
+R0885 [would_you_rather adult romantic] Would you rather get a good luck hug daily or a good luck note weekly? (Daily hug; Weekly note)
+R0886 [would_you_rather adult romantic] Would you rather have one unforgettable kiss a month or quick pecks all day? (One unforgettable; Pecks all day)
+R0887 [would_you_rather adult spicy] Would you rather a kiss that lasts too long, or ends too soon? (Too long; Too soon)
+R0888 [would_you_rather adult chaotic] Would you rather forget how to hug for a week or how to flirt? (Hugging; Flirting)
+R0889 [would_you_rather adult romantic] Would you rather pause time during one hug or replay one laugh forever? (Pause a hug; Replay a laugh)
+R0890 [would_you_rather adult funny] Would you rather re-gift to the original giver, or thank the wrong person warmly? (Re-gift to giver; Thank wrong one)
+R0891 [would_you_rather adult romantic] Would you rather a goodnight kiss you never skip or a morning one? (Goodnight; Good morning)
+R0892 [would_you_rather adult romantic] Would you rather your partner kiss your hand in public or your nose at home? (Hand in public; Nose at home)
+R0893 [would_you_rather adult awkward] Would you rather laugh during a proposal or yawn during a heartfelt thank-you? (Laugh at proposal; Yawn at thanks)
+R0894 [would_you_rather adult spicy] Would you rather sigh out loud during a massage or during a long hug? (Massage sigh; Hug sigh)
+R0895 [would_you_rather adult romantic] Would you rather get a tight silent hug or a loose one with sweet talk? (Tight and silent; Loose and chatty)
+R0896 [would_you_rather adult spicy] Would you rather one unforgettable kiss, or ten perfectly pleasant ones? (One unforgettable; Ten pleasant)
+R0897 [would_you_rather adult spicy] Would you rather your kiss technique be reviewed, or your pillow talk? (Kissing; Pillow talk)
+R0898 [would_you_rather adult awkward] Would you rather admit you never read the book, or bluff through a book club? (Admit it; Bluff)
+R0899 [would_you_rather adult funny] Would you rather yawn every time you agree or hiccup every time you lie? (Yawn when agreeing; Hiccup when lying)
+R0900 [would_you_rather adult mysterious] Would you rather always sense when someone lies or always sense when luck turns? (Lie radar; Luck radar)
+R0901 [would_you_rather adult awkward] Would you rather fake knowing the host's name, or ask for the third time? (Fake it; Ask again)
+R0902 [would_you_rather normal funny] Would you rather win "Most Creative Mess" or "Best Fake Tidy" this year? (Creative Mess; Fake Tidy)
+R0903 [would_you_rather teen awkward] Would you rather be voted Best Fake Laugh or Worst Poker Face? (Best fake laugh; Worst poker face)
+R0904 [would_you_rather adult spicy] Would you rather blush when you lie or blush when you like someone? (Blush at lies; Blush at crushes)
+R0905 [would_you_rather teen mysterious] Would you rather detect every lie but never prove it, or prove one lie a year? (Detect without proof; One proven lie)
+R0906 [would_you_rather adult funny] Would you rather have eyebrows that react to everything or ears that wiggle when you lie? (Wild eyebrows; Lying ears)
+R0907 [would_you_rather adult reckless] Would you rather tell your friend their partner jokes flop, or keep fake laughing? (Tell them; Fake laugh)
+R0908 [would_you_rather adult deep] Would you rather keep a harmless lie that makes gran happy, or tell her? (Keep it; Tell her)
+R0909 [would_you_rather teen funny] Would you rather live above a bakery, or next to an arcade? (Above a bakery; Next to an arcade)
+R0910 [would_you_rather teen mysterious] Would you rather see one stat above every head, would it be honesty or loyalty? (Honesty; Loyalty)
+R0911 [would_you_rather teen wholesome] Would you rather be everyone's second favourite, or one person's absolute favourite? (Everyone's second; One person's first)
+R0912 [would_you_rather adult funny] Would you rather your partner adopt your accent, or your dramatic sigh? (Accent; Sigh)
+R0913 [would_you_rather adult funny] Would you rather wink by accident or wave by accident all day? (Random winks; Random waves)
+R0914 [would_you_rather adult romantic] Would you rather always sit beside your partner, or across to see their face? (Beside; Across)
+R0915 [would_you_rather adult romantic] Would you rather get a wink across the room or a secret squeeze under the table? (Wink; Squeeze)
+R0916 [would_you_rather teen mysterious] Would you rather know the one thing everyone admires in you, or the one they tolerate? (What they admire; What they tolerate)
+R0917 [would_you_rather adult romantic] Would you rather fall for your competitive rival or your clumsy admirer? (Fierce rival; Clumsy admirer)
+R0918 [would_you_rather adult romantic] Would you rather your partner admit they copied your taste, or your jokes? (My taste; My jokes)
+R0919 [would_you_rather teen reckless] Would you rather defend a ridiculous excuse for two minutes, or admit the truth at once? (Defend the excuse; Admit it)
+R0920 [would_you_rather adult reckless] Would you rather admit who you find distracting or who you secretly try to impress? (Who distracts me; Who I impress)
+R0921 [would_you_rather adult romantic] Would you rather miss someone and admit it, or be missed and pretend not to notice? (Admit it; Pretend)
+R0922 [would_you_rather adult funny] Would you rather your partner adopt your habits or you inherit theirs by Friday? (Mine to them; Theirs to me)
+R0923 [would_you_rather adult spicy] Would you rather date someone who beats you at everything, or adores losing to you? (Beats me; Loses to me)
+R0924 [would_you_rather adult wholesome] Would you rather your friends exaggerate your talents, or your adventures, to new people? (Talents; Adventures)
+R0925 [would_you_rather teen deep] Would you rather be the person others copy, or the one they ask for advice? (Copied; Asked)
+R0926 [would_you_rather adult savage] Would you rather be the friend nobody asks for advice, or nobody trusts with plans? (No advice asked; No plans trusted)
+R0927 [would_you_rather teen savage] Would you rather have your advice ranked worst, or your taste in names? (Worst advice; Worst names)
+R0928 [would_you_rather adult romantic] Would you rather skip anniversaries forever or skip everyday affection for a month? (Anniversaries; Everyday affection)
+R0929 [would_you_rather normal wholesome] Would you rather Mum's prize be a silent afternoon or a day of being served? (Silent afternoon; Day of service)
+R0930 [would_you_rather teen funny] Would you rather every late excuse you give come true afterwards, or be laughed at? (Excuses come true; Get laughed at)
+R0931 [would_you_rather teen savage] Would you rather have everyone agree on your most annoying habit, or argue over five? (One agreed habit; Five argued habits)
+R0932 [would_you_rather adult savage] Would you rather lose a debate to someone who's wrong, or agree to end it? (Lose to them; Fake agree)
+R0933 [would_you_rather normal mysterious] Would you rather be the only witness or the only person without an alibi? (Only witness; No alibi)
+R0934 [would_you_rather adult spicy] Would you rather tease your partner with almost kisses or be the one teased? (I tease; They tease)
+R0935 [would_you_rather teen awkward] Would you rather lead the victory chant alone, or be the only one not chanting? (Chant alone; Silent alone)
+R0936 [would_you_rather adult funny] Would you rather clap alone at the wrong moment, or sit while everyone stands? (Clap alone; Stay seated)
+R0937 [would_you_rather adult funny] Would you rather your date reads the bill aloud, or calculates it on fingers? (Reads aloud; Counts fingers)
+R0938 [would_you_rather adult reckless] Would you rather be caught practising kisses on your hand or practising pick-up lines aloud? (Hand kisses; Pick-up lines)
+R0939 [would_you_rather adult spicy] Would you rather date a great kisser who's always late, or a punctual average one? (Late, great; Punctual, average)
+R0940 [would_you_rather adult savage] Would you rather be everyone's backup plan, or the plan that always gets cancelled? (Backup plan; Cancelled plan)
+R0941 [would_you_rather teen chaotic] Would you rather make rankings come true, or make them always come out backwards? (Come true; Backwards)
+R0942 [would_you_rather teen funny] Would you rather always be picked first and play badly, or picked last and shine? (Picked first, play badly; Picked last, shine)
+R0943 [would_you_rather adult funny] Would you rather your horoscope always be true or your friends believe it always is? (True horoscope; Believing friends)
+R0944 [would_you_rather normal mysterious] Would you rather be the detective who is always late or the suspect who looks too calm? (Late detective; Calm suspect)
+R0945 [would_you_rather adult funny] Would you rather your partner always finish your stories or always correct the dates? (Finish stories; Correct dates)
+R0946 [would_you_rather adult funny] Would you rather date someone who's always right, or always "nearly ready"? (Always right; Nearly ready)
+R0947 [would_you_rather adult deep] Would you rather be envied and lonely, or ordinary and always surrounded? (Envied; Surrounded)
+R0948 [would_you_rather adult funny] Would you rather your excuses always fail or your poker face always slip? (Failed excuses; Slipping face)
+R0949 [would_you_rather teen deep] Would you rather always be forgiven but never trusted, or trusted until one mistake? (Forgiven, not trusted; Trusted till one slip)
+R0950 [would_you_rather teen mysterious] Would you rather have a friend always know your next move, or you always know theirs? (They know mine; I know theirs)
+R0951 [would_you_rather adult deep] Would you rather always know when your partner needs you, or always know what to say? (Know when; Know what)
+R0952 [would_you_rather teen wholesome] Would you rather always know who needs picking first, or who needs a pep talk? (Pick them first; Pep talk)
+R0953 [would_you_rather adult spicy] Would you rather a date with amazing chemistry and awful talk, or the reverse? (Chemistry; Conversation)
+R0954 [would_you_rather adult wholesome] Would you rather both have demanding dream jobs or one relaxed, one ambitious? (Both driven; One relaxed)
+R0955 [would_you_rather adult spicy] Would you rather have your best angle discovered, or your weakest spot for flattery? (Best angle; Flattery spot)
+R0956 [would_you_rather adult savage] Would you rather everyone here copy your laugh or your angry face? (Laugh copied; Angry face copied)
+R0957 [would_you_rather teen savage] Would you rather have a friend mimic your angry face, or your studying face? (Angry face; Studying face)
+R0958 [would_you_rather normal savage] Would you rather have a friend write your animal description or your food description? (Animal; Food)
+R0959 [would_you_rather adult chaotic] Would you rather compete tied at the ankle or forbidden from looking at each other? (Tied ankles; No looking)
+R0960 [would_you_rather adult chaotic] Would you rather let another couple plan your anniversary or your weekly shopping? (Anniversary; Weekly shopping)
+R0961 [would_you_rather adult awkward] Would you rather discover your lucky ritual annoys everyone or that everyone copies it? (Annoys everyone; Everyone copies)
+R0962 [would_you_rather adult mysterious] Would you rather know who finds you annoying, or who secretly copies you? (Who's annoyed; Who copies)
+R0963 [would_you_rather teen savage] Would you rather be named most replaceable teammate, or most annoying one to replace? (Most replaceable; Most annoying)
+R0964 [would_you_rather adult wholesome] Would you rather fall asleep cuddled and wake sore, or comfy and apart? (Cuddled and sore; Comfy apart)
+R0965 [would_you_rather adult chaotic] Would you rather have to celebrate every small win loudly or apologise for winning? (Loud party; Winner's apology)
+R0966 [would_you_rather adult chaotic] Would you rather your penalty be a public apology to a chair, or a love poem? (Apologise; Love poem)
+R0967 [would_you_rather adult savage] Would you rather be voted "Slowest Replier" or "Longest Story" with no appeal? (Slowest replier; Longest story)
+R0968 [would_you_rather adult funny] Would you rather your stomach applaud good food or boo bad jokes? (Applauding; Booing)
+R0969 [would_you_rather teen funny] Would you rather hear a sad trombone after every mistake, or applause after others' mistakes? (Trombone for me; Applause for theirs)
+R0970 [would_you_rather teen chaotic] Would you rather everyone's excuses become yours to approve, or yours need everyone's approval? (I approve theirs; They approve mine)
+R0971 [would_you_rather teen funny] Would you rather turn into a referee whenever friends argue, or a cheerleader for whoever's louder? (Referee; Cheerleader)
+R0972 [would_you_rather adult romantic] Would you rather love someone who argues well, or someone who sulks cutely? (Argues well; Sulks cutely)
+R0973 [would_you_rather teen funny] Would you rather have a skill tree for napping, or one for arguing? (Napping; Arguing)
+R0974 [would_you_rather normal wholesome] Would you rather get a certificate for calming arguments or for starting the best games? (Calming arguments; Starting games)
+R0975 [would_you_rather adult spicy] Would you rather be kissed mid-argument, or mid-sentence about something boring? (Mid-argument; Mid-boring story)
+R0976 [would_you_rather adult awkward] Would you rather be caught practising a speech to the mirror, or rehearsing an argument? (A speech; An argument)
+R0977 [would_you_rather adult funny] Would you rather never win an argument about directions, or about whose turn it is? (Directions; Whose turn)
+R0978 [would_you_rather normal funny] Would you rather be an elephant who forgets or a squirrel who remembers every argument? (Forgetful elephant; Grudge squirrel)
+R0979 [would_you_rather adult wholesome] Would you rather instantly find anything your partner loses, or end any silly argument? (Find lost things; End arguments)
+R0980 [would_you_rather teen chaotic] Would you rather make everyone's voices swap during arguments, or their heights? (Swap voices; Swap heights)
+R0981 [would_you_rather adult romantic] Would you rather have the same argument forever, or new ones every week? (Same forever; New weekly)
+R0982 [would_you_rather adult funny] Would you rather the rival couple imitate your laugh or your argument style? (Our laugh; Our arguments)
+R0983 [would_you_rather normal awkward] Would you rather the island greet people with armpit flaps or nose taps? (Armpit flaps; Nose taps)
+R0984 [would_you_rather adult funny] Would you rather catch every yawn around you or give yours to everyone? (Catch them all; Spread mine)
+R0985 [would_you_rather adult spicy] Would you rather your laugh turn into a squeal around crushes or vanish completely? (Squeal; Silence)
+R0986 [would_you_rather adult funny] Would you rather your date arrive overdressed, or bring their own cushion? (Overdressed; Own cushion)
+R0987 [would_you_rather adult romantic] Would you rather be asked out with a bad poem, or a great spreadsheet? (Bad poem; Great spreadsheet)
+R0988 [would_you_rather adult funny] Would you rather sit in the best chair and be asked favours, or the floor in peace? (Best chair; Peaceful floor)
+R0989 [would_you_rather adult awkward] Would you rather ask what a word means, or nod and get caught later? (Ask now; Nod along)
+R0990 [would_you_rather adult reckless] Would you rather ask for a discount out loud, or pay extra and complain all day? (Ask; Pay and complain)
+R0991 [would_you_rather normal mysterious] Would you rather follow your mum's "I saw nothing" or your dad's "Ask your mother"? (Mum saw nothing; Ask your mother)
+R0992 [would_you_rather teen awkward] Would you rather discover your nickname here was never meant kindly, or never ask? (Find out; Never ask)
+R0993 [would_you_rather teen awkward] Would you rather be asked to judge between two friends, or be what they judge? (Be the judge; Be judged)
+R0994 [would_you_rather teen funny] Would you rather be Official Spider Remover, or Official Asker for Extra Sauce? (Spider remover; Sauce asker)
+R0995 [would_you_rather teen savage] Would you rather be beaten by someone reading the rules, or someone half asleep? (Rule reader; Half asleep)
+R0996 [would_you_rather adult romantic] Would you rather fall asleep on your crush or have them fall asleep on you? (I doze on them; They doze on me)
+R0997 [would_you_rather adult funny] Would you rather fall asleep during the finale or laugh during the sad twist? (Sleep at finale; Laugh at twist)
+R0998 [would_you_rather normal funny] Would you rather work as Grandma's assistant gossip or Grandpa's assistant tool finder? (Gossip assistant; Tool finder)
+R0999 [would_you_rather adult awkward] Would you rather your friends rate your flirting, or watch you attempt it? (Rate it; Watch it)
+R1000 [would_you_rather adult spicy] Would you rather your heartbeat or your breathing give away your attraction? (Loud heart; Loud breathing)
+R1001 [would_you_rather normal funny] Would you rather have your auntie time your showers or count your biscuits? (Time showers; Count biscuits)
+R1002 [would_you_rather normal funny] Would you rather your auntie bred tiny talking hamsters or grew shoes on trees? (Talking hamsters; Shoe trees)
+R1003 [would_you_rather teen funny] Would you rather be undefeated at games nobody plays, or average at everyone's favourite? (Undefeated nobody cares; Average and included)
+R1004 [would_you_rather adult savage] Would you rather be everyone's favourite opponent because you lose or be avoided because you win? (Beloved loser; Feared winner)
+R1005 [would_you_rather teen wholesome] Would you rather win an award for best listener, or best at saving seats? (Best listener; Seat saver)
+R1006 [would_you_rather normal savage] Would you rather win "Loudest Chewer" or "Longest Excuse" at the family awards? (Loudest Chewer; Longest Excuse)
+R1007 [would_you_rather teen reckless] Would you rather nominate yourself for the silliest award, or nominate the oldest person? (Nominate me; Nominate the oldest)
+R1008 [would_you_rather adult awkward] Would you rather hold the door for someone too far away, or let it swing? (Hold and wait; Let it swing)
+R1009 [would_you_rather teen funny] Would you rather respawn in bed after awkward moments, or skip them like a cutscene? (Respawn in bed; Skip the scene)
+R1010 [would_you_rather adult funny] Would you rather trip gracefully or stand still looking deeply awkward? (Graceful trip; Awkward statue)
+R1011 [would_you_rather normal funny] Would you rather be a jelly baby in a bossy jar or a pea in a chatty pod? (Bossy jar; Chatty pod)
+R1012 [would_you_rather teen awkward] Would you rather learn you are the group's backup plan, or its last-minute reminder? (Backup plan; Reminder person)
+R1013 [would_you_rather normal chaotic] Would you rather gravity took Sundays off or clocks ran backwards at bedtime? (No Sunday gravity; Backwards bedtime)
+R1014 [would_you_rather adult romantic] Would you rather get love letters with bad spelling, or perfect ones clearly borrowed? (Bad spelling; Borrowed words)
+R1015 [would_you_rather adult deep] Would you rather be right about your friend's bad choice, or be happily wrong? (Be right; Be wrong)
+R1016 [would_you_rather adult funny] Would you rather feel your partner's sneezes coming, or their bad moods? (Sneezes; Bad moods)
+R1017 [would_you_rather adult wholesome] Would you rather be the friend who sets people up, or saves bad dates? (Matchmaker; Rescuer)
+R1018 [would_you_rather teen savage] Would you rather be famous here for bad directions, or bad predictions? (Bad directions; Bad predictions)
+R1019 [would_you_rather adult romantic] Would you rather get breakfast made badly with love or bought perfectly without effort? (Made badly; Bought perfectly)
+R1020 [would_you_rather adult funny] Would you rather your partner serenade you badly or write you a terrible poem? (Bad serenade; Terrible poem)
+R1021 [would_you_rather adult funny] Would you rather carry every bag in one trip and drop one, or walk twice? (One heroic trip; Two calm trips)
+R1022 [would_you_rather normal chaotic] Would you rather put your family in charge of a zoo or a bakery for one day? (Zoo; Bakery)
+R1023 [would_you_rather normal savage] Would you rather be the family's slowest banana or its most dramatic tomato? (Slow banana; Dramatic tomato)
+R1024 [would_you_rather normal funny] Would you rather your prize for tidying be a medal or a marching band? (Medal; Marching band)
+R1025 [would_you_rather normal chaotic] Would you rather your classmates ran the island bank or the island weather? (Bank; Weather)
+R1026 [would_you_rather normal chaotic] Would you rather the island banned chairs or banned the word "no" for a week? (No chairs; No saying no)
+R1027 [would_you_rather normal funny] Would you rather the family prize be a golden spoon or a very grand bathrobe? (Golden spoon; Grand bathrobe)
+R1028 [would_you_rather teen funny] Would you rather wear a crown after winning until someone beats you, or a cape? (Crown; Cape)
+R1029 [would_you_rather adult funny] Would you rather your rival win by luck, or beat you properly? (Lucky win; Proper win)
+R1030 [would_you_rather adult savage] Would you rather be beaten at charm by your best friend, or at brains? (Charm; Brains)
+R1031 [would_you_rather normal savage] Would you rather be beaten by your sibling at memory games or at keeping secrets? (Memory games; Secrets)
+R1032 [would_you_rather adult deep] Would you rather your rival succeed and stay kind or fail and become bitter? (Kind success; Bitter failure)
+R1033 [would_you_rather teen chaotic] Would you rather your excuses spread as rumours, or become family sayings? (Rumours; Family sayings)
+R1034 [would_you_rather adult romantic] Would you rather be loved for who you are, or for who you're becoming? (Who I am; Who I'm becoming)
+R1035 [would_you_rather normal funny] Would you rather have island beds made of bread or island slides made of soap? (Bread beds; Soap slides)
+R1036 [would_you_rather adult spicy] Would you rather get breakfast in bed, or a very good reason to miss breakfast? (Breakfast; Good reason)
+R1037 [would_you_rather adult funny] Would you rather carry your partner to bed or be tucked in like royalty? (Carry them; Be tucked in)
+R1038 [would_you_rather normal awkward] Would you rather have your family detective read your diary doodles or inspect under your bed? (Diary doodles; Under the bed)
+R1039 [would_you_rather adult awkward] Would you rather explain why you were under the bed or inside the wardrobe? (Under the bed; In the wardrobe)
+R1040 [would_you_rather normal funny] Would you rather swap meals with a panda for a week or swap beds with a koala? (Panda meals; Koala bed)
+R1041 [would_you_rather normal wholesome] Would you rather Grandma's job was bedtime story pilot or chief pancake officer? (Story pilot; Pancake officer)
+R1042 [would_you_rather normal chaotic] Would you rather your sibling control the island weather or your bedtime? (Weather; My bedtime)
+R1043 [would_you_rather adult deep] Would you rather believe in signs and feel calm or doubt them and stay sharp? (Believe; Doubt)
+R1044 [would_you_rather teen funny] Would you rather hear every excuse as true, or have yours never believed? (Believe every excuse; Never be believed)
+R1045 [would_you_rather teen savage] Would you rather friends know your practice hours, or believe you never tried? (Show the hours; Never tried)
+R1046 [would_you_rather teen wholesome] Would you rather give your best skill to a friend for a week, or borrow theirs? (Give mine; Borrow theirs)
+R1047 [would_you_rather teen reckless] Would you rather challenge the best player here now, or defend the worst player's honour? (Challenge the best; Defend the worst)
+R1048 [would_you_rather normal funny] Would you rather your best friend were a helpful octopus or a cheerful waffle? (Helpful octopus; Cheerful waffle)
+R1049 [would_you_rather normal mysterious] Would you rather play detective with your best friend as partner or as main suspect? (Partner; Suspect)
+R1050 [would_you_rather normal wholesome] Would you rather win a family prize for best hugger or best listener? (Best hugger; Best listener)
+R1051 [would_you_rather adult savage] Would you rather your best friend knew your rituals or your rivals did? (Best friend; Rivals)
+R1052 [would_you_rather teen reckless] Would you rather bet your dessert on your friend, or on yourself? (Bet on friend; Bet on me)
+R1053 [would_you_rather adult spicy] Would you rather lose a bet and give a massage or win and receive one? (Give; Receive)
+R1054 [would_you_rather adult romantic] Would you rather grow old bickering happily, or peaceful and a bit quiet? (Bickering; Peaceful)
+R1055 [would_you_rather adult funny] Would you rather get kissed with a runny nose or during their big sneeze warning? (Runny nose; Sneeze warning)
+R1056 [would_you_rather adult romantic] Would you rather be someone's calm, or their biggest thrill? (Their calm; Their thrill)
+R1057 [would_you_rather adult deep] Would you rather know your partner's biggest worry or their secret hope? (Worry; Hope)
+R1058 [would_you_rather adult awkward] Would you rather split the bill fairly and look petty, or overpay and stew? (Look petty; Stew quietly)
+R1059 [would_you_rather adult funny] Would you rather a partner who steals chips, or one who says "just a bite"? (Silent thief; Just a bite)
+R1060 [would_you_rather adult funny] Would you rather take the blame for a smell, or for eating the last biscuit? (The smell; The biscuit)
+R1061 [would_you_rather normal mysterious] Would you rather be blamed for eating the frosting or for hiding the scissors? (The frosting; The scissors)
+R1062 [would_you_rather adult funny] Would you rather follow every family superstition or be blamed whenever luck turns? (Follow them all; Take the blame)
+R1063 [would_you_rather adult funny] Would you rather wear a victory crown after winning or a blanket of shame after losing? (Crown; Blanket)
+R1064 [would_you_rather teen chaotic] Would you rather swap stats with the person on your left, or reroll your own blind? (Swap with them; Reroll blind)
+R1065 [would_you_rather normal chaotic] Would you rather enter a family soup contest with mystery spoons or blindfolded chefs? (Mystery spoons; Blindfolded chefs)
+R1066 [would_you_rather adult chaotic] Would you rather furnish a home in your style or theirs, blindfolded to veto? (My style; Their style)
+R1067 [would_you_rather adult chaotic] Would you rather plan every date for a year or let your partner plan blindly? (I plan all; Partner plans)
+R1068 [would_you_rather adult spicy] Would you rather someone blow gently on your neck or murmur your name slowly? (Neck breeze; Slow name)
+R1069 [would_you_rather normal funny] Would you rather be your island's lighthouse joke teller or its morning conch blower? (Joke teller; Conch blower)
+R1070 [would_you_rather teen mysterious] Would you rather erase one memory of your blunder from everyone, or keep theirs for yourself? (Erase mine; Keep theirs)
+R1071 [would_you_rather teen funny] Would you rather read minds but blurt out what you read, or stay clueless? (Read and blurt; Stay clueless)
+R1072 [would_you_rather adult romantic] Would you rather your partner brag about you too much, or blush quietly about you? (Brag loudly; Blush quietly)
+R1073 [would_you_rather adult funny] Would you rather your body clap when nervous or whistle when guilty? (Nervous claps; Guilty whistles)
+R1074 [would_you_rather adult spicy] Would you rather date someone mysterious and hard to reach, or an open book? (Mysterious; Open book)
+R1075 [would_you_rather teen wholesome] Would you rather boost one friend's confidence stat, or their luck stat? (Confidence; Luck)
+R1076 [would_you_rather adult reckless] Would you rather correct your boss's pronunciation, or copy it to be polite? (Correct them; Copy it)
+R1077 [would_you_rather adult chaotic] Would you rather your prize be bossing one friend, or one minute bossing all? (One friend; Everyone)
+R1078 [would_you_rather normal savage] Would you rather be turned into a soggy biscuit or a very bossy goose by a friend? (Soggy biscuit; Bossy goose)
+R1079 [would_you_rather normal funny] Would you rather be the scientist who weighs a shadow or bottles an echo? (Weigh a shadow; Bottle an echo)
+R1080 [would_you_rather normal savage] Would you rather be the cabbage in the fruit bowl or the raisin in the cookie? (Cabbage; Raisin)
+R1081 [would_you_rather teen funny] Would you rather turn invisible only when praised, or glow whenever you brag? (Vanish when praised; Glow when bragging)
+R1082 [would_you_rather normal mysterious] Would you rather dust for jam fingerprints or check everyone's breath for garlic bread? (Jam fingerprints; Garlic breath)
+R1083 [would_you_rather normal funny] Would you rather be a crisp that everyone fights over or bread that everyone needs? (Crisp; Bread)
+R1084 [would_you_rather adult funny] Would you rather win the couples trophy with luck or lose it after brilliance? (Lucky win; Brilliant loss)
+R1085 [would_you_rather adult funny] Would you rather date someone who brings a list, or someone who brings a friend? (A list; A friend)
+R1086 [would_you_rather adult wholesome] Would you rather bring luck to your friends or to your family? (Friends; Family)
+R1087 [would_you_rather normal funny] Would you rather make your brother a royal food taster or a royal shoe smeller? (Food taster; Shoe smeller)
+R1088 [would_you_rather adult savage] Would you rather get brutal outfit notes from your sibling, or gentle ones from your ex? (Sibling; Ex)
+R1089 [would_you_rather normal funny] Would you rather be judged by your mum's taste buds or your dad's joke scale? (Mum's taste buds; Dad's joke scale)
+R1090 [would_you_rather adult chaotic] Would you rather lose and be a butler for an evening, or a hype person? (Butler; Hype person)
+R1091 [would_you_rather normal mysterious] Would you rather be the butler suspect or the gardener suspect in our family mystery? (Butler; Gardener)
+R1092 [would_you_rather normal wholesome] Would you rather be the spice that wakes everyone up or the butter that calms things? (Spice; Butter)
+R1093 [would_you_rather adult romantic] Would you rather get butterflies again for a week or deeper calm forever? (Butterflies; Calm)
+R1094 [would_you_rather teen chaotic] Would you rather get a reset button for one sentence, or a mute button for someone else? (Reset mine; Mute theirs)
+R1095 [would_you_rather teen wholesome] Would you rather know exactly how to cheer anyone up, or how to calm any fight? (Cheer up; Calm fights)
+R1096 [would_you_rather adult wholesome] Would you rather new friends think you are calm or hilariously clumsy? (Calm; Clumsy)
+R1097 [would_you_rather teen savage] Would you rather be ranked last for usefulness in a crisis, or for keeping calm? (Last for usefulness; Last for calm)
+R1098 [would_you_rather teen deep] Would you rather everyone knew how hard you tried, or thought it came easily? (Show the effort; Look effortless)
+R1099 [would_you_rather teen chaotic] Would you rather captains get chosen by loudest sneeze, or by longest stare? (Loudest sneeze; Longest stare)
+R1100 [would_you_rather teen reckless] Would you rather pick yourself first as captain, or let everyone watch you hesitate? (Pick myself; Hesitate)
+R1101 [would_you_rather teen deep] Would you rather be the captain people choose again, or the player people miss? (Chosen captain; Missed player)
+R1102 [would_you_rather adult savage] Would you rather your group replace you with a cardboard you, or nothing? (Cardboard me; Nothing)
+R1103 [would_you_rather normal funny] Would you rather measure everyone's height in carrots or their weight in marshmallows of hugs? (Carrot height; Hug marshmallows)
+R1104 [would_you_rather adult awkward] Would you rather split everything equally or take turns carrying everything? (Split; Take turns)
+R1105 [would_you_rather normal chaotic] Would you rather pick the island mayor by sneeze volume or by cartwheel? (Sneeze volume; Cartwheel)
+R1106 [would_you_rather normal mysterious] Would you rather solve the missing last cookie case or the mystery of the single sock? (Last cookie; Single sock)
+R1107 [would_you_rather adult spicy] Would you rather get caught staring at your crush, or have them catch you fixing hair? (Caught staring; Caught preening)
+R1108 [would_you_rather adult awkward] Would you rather your partner catch you rehearsing "I love you", or a complaint? (Love rehearsal; Complaint rehearsal)
+R1109 [would_you_rather adult awkward] Would you rather be caught copying someone's walk or caught rehearsing their compliments? (Copying a walk; Rehearsing praise)
+R1110 [would_you_rather adult spicy] Would you rather be caught mid-wink at your crush or mid-sigh about them? (Caught winking; Caught sighing)
+R1111 [would_you_rather adult spicy] Would you rather be caught staring at your crush or sniffing their scarf? (Caught staring; Caught sniffing)
+R1112 [would_you_rather adult funny] Would you rather be caught talking to yourself or caught practising faces? (Self-chat; Mirror faces)
+R1113 [would_you_rather adult spicy] Would you rather get caught flexing for someone or laughing too hard at their weak joke? (Flexing; Fake laughing)
+R1114 [would_you_rather adult romantic] Would you rather have a partner who fights for the relationship, or never causes fights? (Fights for it; Never fights)
+R1115 [would_you_rather adult savage] Would you rather be the group's cautionary tale, or not feature in any story? (Cautionary tale; No stories)
+R1116 [would_you_rather teen funny] Would you rather be legally required to celebrate every tiny win, or never celebrate? (Celebrate everything; Never celebrate)
+R1117 [would_you_rather adult funny] Would you rather have to tap every doorway or greet every chair before sitting? (Tap doorways; Greet chairs)
+R1118 [would_you_rather normal funny] Would you rather prove porridge has feelings or prove chairs get tired? (Porridge feelings; Tired chairs)
+R1119 [would_you_rather normal funny] Would you rather be the porridge that's too hot or the chair that's too small? (Too hot porridge; Tiny chair)
+R1120 [would_you_rather teen reckless] Would you rather crown yourself champion without proof, or demand a recount with proof? (Self crown; Demand recount)
+R1121 [would_you_rather normal funny] Would you rather be crowned champion of finding things or champion of losing them? (Finding; Losing)
+R1122 [would_you_rather teen funny] Would you rather be champion of pretending to tidy, or of pretending to listen? (Fake tidying; Fake listening)
+R1123 [would_you_rather normal savage] Would you rather get "Most Likely To Say Actually" or "Champion Seat Stealer" printed on a shirt? (Says Actually; Seat Stealer)
+R1124 [would_you_rather normal chaotic] Would you rather have island laws changed by dice or by whoever shouts "Snap" first? (Dice; First to shout Snap)
+R1125 [would_you_rather adult spicy] Would you rather win an hour of being spoiled, or of being in charge? (Spoiled; In charge)
+R1126 [would_you_rather teen funny] Would you rather be the friend with every charger, or every snack, and be chased? (Chargers; Snacks)
+R1127 [would_you_rather teen mysterious] Would you rather discover you were someone's lucky charm, or their reason to practise? (Lucky charm; Reason to practise)
+R1128 [would_you_rather teen funny] Would you rather have maximum charm with zero memory, or perfect memory with zero charm? (Charm, no memory; Memory, no charm)
+R1129 [would_you_rather adult romantic] Would you rather be chased a little, or do the chasing and succeed? (Be chased; Do the chasing)
+R1130 [would_you_rather adult funny] Would you rather have to cheer for your rival loudly, or congratulate them quietly forever? (Loud cheer once; Quiet forever)
+R1131 [would_you_rather teen wholesome] Would you rather be cheered by a tiny loyal crowd, or a huge forgetful one? (Tiny loyal; Huge forgetful)
+R1132 [would_you_rather adult romantic] Would you rather your partner cheer wildly for you or quietly fix your mistakes? (Cheer wildly; Fix quietly)
+R1133 [would_you_rather normal funny] Would you rather discover your family tree starts with a pirate or a royal cheesemaker? (Pirate; Royal cheesemaker)
+R1134 [would_you_rather normal chaotic] Would you rather have your sibling as island judge or island chef? (Island judge; Island chef)
+R1135 [would_you_rather adult funny] Would you rather date someone lovely who chews loudly, or a quiet eater who's dull? (Loud and lovely; Quiet and dull)
+R1136 [would_you_rather normal funny] Would you rather be a dumpling everyone wants or a chilli everyone respects? (Dumpling; Chilli)
+R1137 [would_you_rather adult spicy] Would you rather be someone's guilty crush, or their sensible choice? (Guilty crush; Sensible choice)
+R1138 [would_you_rather adult romantic] Would you rather be someone's first choice late, or their second choice early? (Late first; Early second)
+R1139 [would_you_rather teen deep] Would you rather be chosen because you are skilled, or because you are fun company? (For skill; For company)
+R1140 [would_you_rather adult deep] Would you rather be chosen for your looks and kept for you, or never doubt it? (Kept for me; Never doubt)
+R1141 [would_you_rather teen savage] Would you rather get a slow clap for winning, or real pity for losing? (Slow clap; Real pity)
+R1142 [would_you_rather teen awkward] Would you rather everyone clapped when you finally understood a joke, or explained it slowly? (Clapping; Slow explanation)
+R1143 [would_you_rather teen savage] Would you rather your siblings pick your stats, or your classmates? (Siblings pick; Classmates pick)
+R1144 [would_you_rather teen funny] Would you rather be promoted to Head of Passing Things, or Deputy Door Closer? (Passing things; Door closer)
+R1145 [would_you_rather normal mysterious] Would you rather search Grandma's handbag or Grandpa's coat pocket for clues? (Handbag; Coat pocket)
+R1146 [would_you_rather adult romantic] Would you rather fate choose your partner or find them by pure clumsiness? (Fate; Happy accident)
+R1147 [would_you_rather adult spicy] Would you rather be undeniably hot and clumsy, or smooth and forgettable? (Hot and clumsy; Smooth, forgettable)
+R1148 [would_you_rather adult spicy] Would you rather get picked up and spun, or pulled in by the collar? (Spun; Collar pull)
+R1149 [would_you_rather normal funny] Would you rather be paid to taste new ice cream names or to name new paint colours? (Ice cream names; Paint colours)
+R1150 [would_you_rather normal funny] Would you rather discover that dreams have a smell or that yawns have a colour? (Dreams smell; Yawns have colour)
+R1151 [would_you_rather normal funny] Would you rather be reborn as your family's favourite mug or its comfiest cushion? (Favourite mug; Comfiest cushion)
+R1152 [would_you_rather adult deep] Would you rather retire early with little or later with comfort, together? (Early and simple; Later and comfy)
+R1153 [would_you_rather teen savage] Would you rather have the worst stat here be punctuality, or common sense? (Punctuality; Common sense)
+R1154 [would_you_rather adult deep] Would you rather never compete again or never stop needing to win? (Never compete; Always need it)
+R1155 [would_you_rather adult romantic] Would you rather your partner be superstitious about you or competitive about loving you more? (Superstitious; Competitive)
+R1156 [would_you_rather teen funny] Would you rather be the villain in every retelling, or be cut out completely? (Villain; Cut out)
+R1157 [would_you_rather adult deep] Would you rather be forgiven instantly or understood completely by your partner? (Forgiven; Understood)
+R1158 [would_you_rather normal chaotic] Would you rather all island doors opened only for jokes or only for compliments? (Jokes; Compliments)
+R1159 [would_you_rather adult funny] Would you rather your couple speak only in questions or only in compliments tonight? (Questions; Compliments)
+R1160 [would_you_rather teen funny] Would you rather hold the record for longest "umm", or most confident wrong answer? (Longest umm; Confident wrong)
+R1161 [would_you_rather adult wholesome] Would you rather be your friend's emergency contact, or the first to hear good news? (Emergency contact; Good news first)
+R1162 [would_you_rather normal funny] Would you rather judge a contest for wonkiest drawing or saddest sandwich? (Wonky drawing; Sad sandwich)
+R1163 [would_you_rather teen funny] Would you rather be crowned Snack Thief of the Year, or Remote Control Tyrant? (Snack thief; Remote tyrant)
+R1164 [would_you_rather normal funny] Would you rather be your family's snack security guard or its remote control keeper? (Snack guard; Remote keeper)
+R1165 [would_you_rather teen chaotic] Would you rather control who speaks next, but never speak twice, or speak freely? (Control the turns; Speak freely)
+R1166 [would_you_rather teen chaotic] Would you rather gain plus ten speed but minus ten volume control, or stay normal? (Fast and loud; Stay normal)
+R1167 [would_you_rather adult mysterious] Would you rather hear what people say when you leave the room, or control it? (Hear it; Control it)
+R1168 [would_you_rather adult chaotic] Would you rather every sneeze end a conversation or every yawn restart it? (Sneeze ends it; Yawn restarts it)
+R1169 [would_you_rather teen chaotic] Would you rather pause any conversation, but everyone knows it was you, or never pause? (Obvious pause; No pause)
+R1170 [would_you_rather teen mysterious] Would you rather learn who copied your style, or whose style you copied? (Who copied me; Whom I copied)
+R1171 [would_you_rather adult savage] Would you rather have {target_name} copy your sulk or your gloating? (My sulk; My gloating)
+R1172 [would_you_rather adult savage] Would you rather your friends finish your stories, or correct the details? (Finish them; Correct them)
+R1173 [would_you_rather adult awkward] Would you rather be the only one in costume, or the only one without? (Only costume; Only without)
+R1174 [would_you_rather teen funny] Would you rather be the group's mascot in costume, or its referee without friends? (Mascot; Referee)
+R1175 [would_you_rather adult funny] Would you rather freeze in a great outfit, or be cosy in your dad's fleece? (Freeze stylishly; Dad's fleece)
+R1176 [would_you_rather normal funny] Would you rather rule an island of polite crabs or an island of gossiping parrots? (Polite crabs; Gossiping parrots)
+R1177 [would_you_rather adult wholesome] Would you rather give the perfect gift and no credit, or a dull one signed? (Perfect, anonymous; Dull, signed)
+R1178 [would_you_rather adult wholesome] Would you rather be crowned family peacemaker, or family's funniest person? (Peacemaker; Funniest)
+R1179 [would_you_rather normal savage] Would you rather be crowned "Queen of Forgetting" or "King of One More Minute"? (Queen of Forgetting; King of One More Minute)
+R1180 [would_you_rather normal awkward] Would you rather be introduced on the island as "The Snorer" or "The Crumb Dropper"? (The Snorer; The Crumb Dropper)
+R1181 [would_you_rather adult spicy] Would you rather your crush know exactly how you feel, or keep the delicious suspense? (They know; Suspense)
+R1182 [would_you_rather adult spicy] Would you rather have a flirty opponent who distracts you or a serious one who crushes you? (Flirty distraction; Ruthless opponent)
+R1183 [would_you_rather adult romantic] Would you rather smile uncontrollably near your crush or talk far too much near them? (Endless grin; Endless chatter)
+R1184 [would_you_rather adult romantic] Would you rather your crush know your lucky ritual or hear you talk to the mirror? (The ritual; The mirror talk)
+R1185 [would_you_rather adult awkward] Would you rather your date cry at the ending, or explain it to you? (Cry; Explain)
+R1186 [would_you_rather teen awkward] Would you rather be voted Most Likely to Cry at Losing, or to Gloat at Winning? (Cry at losing; Gloat at winning)
+R1187 [would_you_rather adult spicy] Would you rather get hiccups while kissing or a giggle fit while cuddling? (Kissing hiccups; Cuddle giggles)
+R1188 [would_you_rather normal chaotic] Would you rather the island currency be hugs or really good riddles? (Hugs; Riddles)
+R1189 [would_you_rather teen funny] Would you rather have to curtsy after every excuse, or end it with jazz hands? (Curtsy; Jazz hands)
+R1190 [would_you_rather teen wholesome] Would you rather be the friend who saves the day once, or helps a little daily? (One big save; Daily help)
+R1191 [would_you_rather adult romantic] Would you rather hear "I want you" daily or "I am proud of you"? (Want you; Proud of you)
+R1192 [would_you_rather adult funny] Would you rather have your dating history as a sitcom, or a documentary? (Sitcom; Documentary)
+R1193 [would_you_rather adult savage] Would you rather your friends veto your dates, or your haircuts? (Dates; Haircuts)
+R1194 [would_you_rather adult romantic] Would you rather have dates planned for you, or plan them and be praised? (Planned for me; Plan and be praised)
+R1195 [would_you_rather adult awkward] Would you rather replay your first date for everyone or your last disagreement? (First date; Last disagreement)
+R1196 [would_you_rather adult funny] Would you rather date a person with no hobbies, or seven expensive ones? (No hobbies; Seven hobbies)
+R1197 [would_you_rather adult awkward] Would you rather use the wrong name on a date, or forget they told you about their job? (Wrong name; Forgot the job)
+R1198 [would_you_rather adult savage] Would you rather date the friend who says "I told you so", or live with them? (Date them; Live with them)
+R1199 [would_you_rather adult spicy] Would you rather wear a lucky outfit that looks silly or go on a date unlucky? (Silly lucky outfit; Stylish but cursed)
+R1200 [would_you_rather teen funny] Would you rather own one perfect excuse per year, or a weak one every day? (One perfect; Daily weak ones)
+R1201 [would_you_rather adult chaotic] Would you rather be glued at the hand for a day or speak in unison? (Glued hands; Speak together)
+R1202 [would_you_rather adult funny] Would you rather knock on wood all day or never say anything hopeful? (Constant knocking; No hopeful talk)
+R1203 [would_you_rather normal savage] Would you rather be nicknamed "Sir Interrupts" or "Lady Last Minute" for a whole day? (Sir Interrupts; Lady Last Minute)
+R1204 [would_you_rather adult wholesome] Would you rather have your partner's patience for a day or lend them yours? (Borrow theirs; Lend mine)
+R1205 [would_you_rather teen wholesome] Would you rather make everyone here lucky for a day, but be unlucky yourself, or not? (Give away luck; Keep things as they are)
+R1206 [would_you_rather normal wholesome] Would you rather your prize be a day as the youngest or as the oldest? (Youngest; Oldest)
+R1207 [would_you_rather adult savage] Would you rather swap your partner's taste in decor or their taste in films? (Their decor; Their films)
+R1208 [would_you_rather adult spicy] Would you rather be kissed slowly on the neck or deeply on the lips? (Neck; Lips)
+R1209 [would_you_rather teen chaotic] Would you rather turn squeaky for an hour after each defeat, or each win? (Squeak when beaten; Squeak when winning)
+R1210 [would_you_rather teen funny] Would you rather be stuck saying "in my defence" first, or "no offence" last? (In my defence; No offence)
+R1211 [would_you_rather adult funny] Would you rather your partner's kisses tasted of mint or of dessert forever? (Mint; Dessert)
+R1212 [would_you_rather normal mysterious] Would you rather inherit Grandpa's detective hat or Grandma's magnifying glass? (Detective hat; Magnifying glass)
+R1213 [would_you_rather teen funny] Would you rather your excuses need a witness, or need a diagram? (Need a witness; Need a diagram)
+R1214 [would_you_rather adult mysterious] Would you rather learn your friends' secret nickname for you, or keep your dignity? (Learn it; Keep dignity)
+R1215 [would_you_rather adult awkward] Would you rather discover friends did a group trip without you, or a group quiz? (The trip; The quiz)
+R1216 [would_you_rather adult awkward] Would you rather return a gift face to face, or display it forever? (Return it; Display it)
+R1217 [would_you_rather teen funny] Would you rather summon a referee for tiny home disputes, or a slow-motion replay? (Referee; Replay)
+R1218 [would_you_rather teen funny] Would you rather be the only one who knows the rules, or the only one who doesn't? (Only I know; Only I don't)
+R1219 [would_you_rather adult deep] Would you rather friends thought you were doing great, or knew you needed help? (Doing great; Needing help)
+R1220 [would_you_rather adult awkward] Would you rather your in-laws live next door or visit for a whole month? (Next door; Month-long visit)
+R1221 [would_you_rather adult romantic] Would you rather hear your partner's early doubts about you, or never know? (Hear them; Never know)
+R1222 [would_you_rather adult funny] Would you rather wear a medal for "Most Dramatic" or "Most Likely Still Hungry"? (Most dramatic; Still hungry)
+R1223 [would_you_rather adult deep] Would you rather move far for your partner's dream or stay near your families? (Move for them; Stay near)
+R1224 [would_you_rather adult mysterious] Would you rather learn what people mutter about you or what they dream about you? (The muttering; The dreams)
+R1225 [would_you_rather adult mysterious] Would you rather your dreams predict minor things or your sneezes predict visitors? (Prophetic dreams; Prophetic sneezes)
+R1226 [would_you_rather adult funny] Would you rather your partner dress you for a week or style your hair? (Dress me; Style hair)
+R1227 [would_you_rather adult spicy] Would you rather your partner dress to impress you, or get undone just for you? (Dress up; Let loose)
+R1228 [would_you_rather adult spicy] Would you rather be irresistible when tired, or only when fully dressed up? (Tired; Dressed up)
+R1229 [would_you_rather adult deep] Would you rather be seen as reliable and dull or fun and forgettable with plans? (Reliable and dull; Fun but flaky)
+R1230 [would_you_rather adult savage] Would you rather be quoted forever for something dumb, or never quoted at all? (Quoted dumb; Never quoted)
+R1231 [would_you_rather adult funny] Would you rather be late with snacks, or early and empty handed? (Late with snacks; Early with nothing)
+R1232 [would_you_rather adult spicy] Would you rather be someone's reason to stay late, or to leave early with them? (Stay late; Leave early)
+R1233 [would_you_rather adult romantic] Would you rather be surprised at work, or woken early for a sunrise? (Work surprise; Sunrise)
+R1234 [would_you_rather adult chaotic] Would you rather your loss earn a silly walk, or a serious weather report? (Silly walk; Weather report)
+R1235 [would_you_rather adult wholesome] Would you rather be praised for your effort and lose, or mocked and win? (Praised, lose; Mocked, win)
+R1236 [would_you_rather adult romantic] Would you rather renew your vows with this group or elope again secretly? (With the group; Secretly)
+R1237 [would_you_rather teen mysterious] Would you rather hold an envelope with everyone's votes, or have someone else hold it? (I hold it; Someone else holds it)
+R1238 [would_you_rather normal funny] Would you rather your island's national food be pancake towers or endless noodles? (Pancake towers; Endless noodles)
+R1239 [would_you_rather teen funny] Would you rather everyone stands whenever you enter, or nobody may laugh first at you? (Everyone stands; Nobody laughs first)
+R1240 [would_you_rather adult deep] Would you rather know who here envies you, or whom you envy without realising? (Who envies me; Whom I envy)
+R1241 [would_you_rather adult mysterious] Would you rather know which couple envies you or which one worries about you? (Envies us; Worries about us)
+R1242 [would_you_rather adult spicy] Would you rather a slow evening of teasing, or straight to the good kissing? (Slow teasing; Straight to kissing)
+R1243 [would_you_rather adult spicy] Would you rather be teased all evening or kissed once without warning? (Teased all evening; Surprise kiss)
+R1244 [would_you_rather adult spicy] Would you rather be teased all evening, or do the teasing and pay later? (Be teased; Tease and pay)
+R1245 [would_you_rather teen funny] Would you rather be everyone's loading screen, or everyone's tutorial they skip? (Loading screen; Skipped tutorial)
+R1246 [would_you_rather teen chaotic] Would you rather shuffle everyone's talents randomly tonight, or shuffle only yours and theirs? (Shuffle everyone; Shuffle two)
+R1247 [would_you_rather teen awkward] Would you rather see everyone's ranking of you, or have them see yours of them? (See their ranking; They see mine)
+R1248 [would_you_rather adult funny] Would you rather have your rival know everything about you or not know you exist? (Knows everything; Never noticed)
+R1249 [would_you_rather teen reckless] Would you rather say "watch this" before everything, or "I meant that" after everything? (Watch this; I meant that)
+R1250 [would_you_rather teen funny] Would you rather every "five more minutes" lasts exactly five, or lasts until Friday? (Exactly five; Until Friday)
+R1251 [would_you_rather adult deep] Would you rather reset your reputation or learn exactly what it really is? (Fresh start; Full truth)
+R1252 [would_you_rather teen savage] Would you rather be someone's example of what not to do, or nobody's example ever? (Warning example; No example)
+R1253 [would_you_rather adult spicy] Would you rather be someone's type on paper, or their surprising exception? (On paper; Exception)
+R1254 [would_you_rather teen funny] Would you rather use an excuse from your six-year-old self, or your grandpa's? (Little kid excuse; Grandpa excuse)
+R1255 [would_you_rather teen funny] Would you rather master the perfect innocent face, or the perfect shocked face? (Innocent face; Shocked face)
+R1256 [would_you_rather adult romantic] Would you rather fall fast and look silly, or fall slowly and nearly miss it? (Fast; Slow)
+R1257 [would_you_rather normal funny] Would you rather your family mascot be a grumpy potato or an overexcited shrimp? (Grumpy potato; Excited shrimp)
+R1258 [would_you_rather adult romantic] Would you rather be kissed where the whole family sees or only when hidden? (Family sees; Only hidden)
+R1259 [would_you_rather adult wholesome] Would you rather holiday with your families yearly or never skip a couple trip? (Family holiday; Couple trip)
+R1260 [would_you_rather adult funny] Would you rather inherit your family's loudest trait, or their most stubborn one? (Loudest; Most stubborn)
+R1261 [would_you_rather normal funny] Would you rather be the family's official spider remover or official jar opener? (Spider remover; Jar opener)
+R1262 [would_you_rather adult deep] Would you rather your love be famous for surviving things or for never needing to? (Survived things; Never needed)
+R1263 [would_you_rather adult funny] Would you rather be famous here for snoring or for your scream? (Snoring legend; Scream legend)
+R1264 [would_you_rather teen awkward] Would you rather learn your high five is famously weak, or your handshake is famously long? (Weak high five; Endless handshake)
+R1265 [would_you_rather adult funny] Would you rather have an imaginary rival who improves you or an imaginary fan who flatters you? (Fierce rival; Loyal fan)
+R1266 [would_you_rather adult spicy] Would you rather play hard to get and overdo it, or be far too keen? (Hard to get; Too keen)
+R1267 [would_you_rather teen savage] Would you rather everyone rank you by how long you hold a grudge, or how fast you sulk? (Grudge length; Sulk speed)
+R1268 [would_you_rather teen deep] Would you rather be feared as a rival, or missed as a teammate? (Feared rival; Missed teammate)
+R1269 [would_you_rather normal funny] Would you rather a sandwich version of you had too much mayo or no filling? (Too much mayo; No filling)
+R1270 [would_you_rather normal funny] Would you rather find out fish gossip or trees hold grudges? (Gossiping fish; Grudge trees)
+R1271 [would_you_rather teen mysterious] Would you rather find a secret scoreboard about you, or one about everyone but you? (About me; About everyone else)
+R1272 [would_you_rather normal chaotic] Would you rather the island had a tickle tax or a sneeze fine? (Tickle tax; Sneeze fine)
+R1273 [would_you_rather adult funny] Would you rather a partner who finishes your food, or your sentences? (Food; Sentences)
+R1274 [would_you_rather adult spicy] Would you rather your partner notice you got fitter, or funnier? (Fitter; Funnier)
+R1275 [would_you_rather adult spicy] Would you rather have a reputation as a great flirt or as impossible to impress? (Great flirt; Hard to impress)
+R1276 [would_you_rather adult spicy] Would you rather the table hear how you flirt or how you make up? (How we flirt; How we make up)
+R1277 [would_you_rather adult spicy] Would you rather have to flirt whenever you hiccup or hiccup whenever you flirt? (Hiccup flirting; Flirty hiccups)
+R1278 [would_you_rather adult awkward] Would you rather your flirting be mistaken for politeness, or politeness for flirting? (Flirt seen as polite; Polite seen as flirt)
+R1279 [would_you_rather teen funny] Would you rather have your win streak printed on your forehead, or your losing one? (Winning streak; Losing streak)
+R1280 [would_you_rather adult reckless] Would you rather shock this group once or keep them guessing forever? (One shock; Endless mystery)
+R1281 [would_you_rather adult mysterious] Would you rather know who wished about you or keep your own wishes secret forever? (Know their wishes; Hide my own)
+R1282 [would_you_rather adult savage] {player_name}, would you rather lose to {sibling_name} forever or let them retell your worst loss? (Lose forever; Endless retelling)
+R1283 [would_you_rather normal funny] Would you rather be rewarded with first pick of sweets forever or never being rushed? (First pick; Never rushed)
+R1284 [would_you_rather teen funny] Would you rather be known as Sir Forgets-a-Lot, or Lady Says-She's-Nearly-Ready? (Forgets a lot; Nearly ready)
+R1285 [would_you_rather teen awkward] Would you rather get a medal for Most Forgettable Story, or Longest Story Ever? (Most forgettable; Longest ever)
+R1286 [would_you_rather adult deep] Would you rather be forgiven and reminded often, or never forgiven but never mentioned? (Forgiven and reminded; Silent grudge)
+R1287 [would_you_rather teen savage] Would you rather be out first in hide and seek, or forgotten and never found? (Found first; Forgotten)
+R1288 [would_you_rather teen awkward] Would you rather be thanked in a speech for something you did not do, or forgotten? (False thanks; Forgotten)
+R1289 [would_you_rather adult funny] Would you rather your lucky socks never be washed or never be found again? (Unwashed forever; Lost forever)
+R1290 [would_you_rather adult mysterious] Would you rather be unlucky on Fridays or suspiciously lucky only on Mondays? (Cursed Fridays; Lucky Mondays)
+R1291 [would_you_rather adult savage] Would you rather your friends know your pettiest reason, or your vainest habit? (Pettiest reason; Vainest habit)
+R1292 [would_you_rather adult chaotic] Would you rather have your friends choose your haircut, or your nickname? (Haircut; Nickname)
+R1293 [would_you_rather adult savage] Would you rather read your friends' honest review of you, or write theirs? (Read mine; Write theirs)
+R1294 [would_you_rather teen awkward] Would you rather be given a participation medal in front of rivals, or nothing? (Participation medal; Nothing)
+R1295 [would_you_rather teen deep] Would you rather be the most trusted person here, or the most fun one? (Most trusted; Most fun)
+R1296 [would_you_rather adult funny] Would you rather host every gathering together or never choose the venue again? (Always host; Never choose)
+R1297 [would_you_rather adult awkward] Would you rather be the only one laughing or the only one not getting it? (Lone laugher; Lost one)
+R1298 [would_you_rather normal funny] Would you rather every island house was a giant teapot or a giant shoe? (Teapot; Shoe)
+R1299 [would_you_rather adult awkward] Would you rather be given the head of the table, or the wobbly stool? (Head of table; Wobbly stool)
+R1300 [would_you_rather adult funny] Would you rather sneeze whenever you gloat or itch whenever you sulk? (Gloating sneeze; Sulking itch)
+R1301 [would_you_rather adult wholesome] Would you rather start the laughter in a room or be the one who keeps it going? (Start it; Keep it going)
+R1302 [would_you_rather adult funny] Would you rather win a gold medal in napping, or silver in anything impressive? (Gold napping; Silver impressive)
+R1303 [would_you_rather teen funny] Would you rather own the group's Golden Spoon of Shame, or nominate who gets it? (Hold the spoon; Nominate)
+R1304 [would_you_rather adult romantic] Would you rather your couple get one perfect year or ten pretty good ones? (One perfect; Ten good)
+R1305 [would_you_rather adult romantic] Would you rather have a secret goodbye ritual or a secret greeting with your partner? (Goodbye ritual; Greeting ritual)
+R1306 [would_you_rather adult savage] Would you rather be known as the gossip or the one nobody tells anything? (The gossip; The uninformed)
+R1307 [would_you_rather adult wholesome] Would you rather be remembered tonight for a great save, or a great laugh? (Great save; Great laugh)
+R1308 [would_you_rather adult mysterious] Would you rather be the group's unsolved mystery, or its open joke? (Mystery; Open joke)
+R1309 [would_you_rather adult chaotic] Would you rather swap one habit with your partner or one household rule with another couple? (Swap habit; Swap rule)
+R1310 [would_you_rather normal awkward] Would you rather the island newspaper report your tantrum or your terrible haircut? (Tantrum; Haircut)
+R1311 [would_you_rather teen awkward] Would you rather be handed a sash that says Tries Hard, or Means Well? (Tries hard; Means well)
+R1312 [would_you_rather teen awkward] Would you rather win Most Improved after trying nothing new, or lose it after trying hard? (Win without trying; Lose after trying)
+R1313 [would_you_rather teen mysterious] Would you rather learn which friend lets you win, or which one secretly tries hardest? (Who lets me win; Who tries hardest)
+R1314 [would_you_rather adult funny] Would you rather keep a hat that says "I was wrong", or give speeches saying it? (The hat; The speeches)
+R1315 [would_you_rather teen mysterious] Would you rather know who picked you first in their head, or who would pick you last? (Who picks me first; Who picks me last)
+R1316 [would_you_rather teen funny] Would you rather have your luck shown over your head, or your patience? (Luck showing; Patience showing)
+R1317 [would_you_rather adult deep] Would you rather hear the honest reason you weren't invited, or never wonder? (Hear it; Never wonder)
+R1318 [would_you_rather adult romantic] Would you rather hear your partner's proudest moment with you was huge, or tiny? (Huge; Tiny)
+R1319 [would_you_rather adult romantic] Would you rather hear "I was wrong" from your partner, or "you look incredible"? (I was wrong; Incredible)
+R1320 [would_you_rather adult reckless] Would you rather invite yourself to plans, or hear about them on Monday? (Invite myself; Hear later)
+R1321 [would_you_rather teen awkward] Would you rather be the last to hear the plan, or the first to misunderstand it? (Last to hear; First to misunderstand)
+R1322 [would_you_rather adult awkward] Would you rather wave off help and struggle, or be helped like a toddler? (Struggle proudly; Be babied)
+R1323 [would_you_rather teen deep] Would you rather be honest in every ranking, or kind in every ranking? (Honest; Kind)
+R1324 [would_you_rather adult funny] Would you rather your kisses made a squeak or your hugs made a honk? (Squeaky kisses; Honking hugs)
+R1325 [would_you_rather adult funny] Would you rather your household run on their schedule or your mess tolerance? (Their schedule; My mess level)
+R1326 [would_you_rather adult funny] Would you rather your yawns be silent but huge or tiny but loud? (Silent giant; Noisy tiny)
+R1327 [would_you_rather adult wholesome] Would you rather be thanked publicly for something small, or never for something huge? (Small public thanks; Huge silent deed)
+R1328 [would_you_rather teen deep] Would you rather be remembered here for one huge win, or for never quitting? (One huge win; Never quitting)
+R1329 [would_you_rather adult funny] Would you rather be unable to stop humming or unable to stop tapping? (Humming; Tapping)
+R1330 [would_you_rather adult mysterious] Would you rather be impossible to read, or impossible to surprise? (Hard to read; Hard to surprise)
+R1331 [would_you_rather teen deep] Would you rather peak now and be legendary, or keep slowly improving unnoticed? (Peak now; Slow climb)
+R1332 [would_you_rather teen wholesome] Would you rather be the person invited for luck, or invited for laughs? (Invited for luck; Invited for laughs)
+R1333 [would_you_rather adult deep] Would you rather be respected but not invited, or invited but never taken seriously? (Respected; Invited)
+R1334 [would_you_rather adult romantic] Would you rather a partner who gets jealous a little, or never at all? (A little; Never)
+R1335 [would_you_rather adult awkward] Would you rather laugh at a joke that was not one, or miss a real one? (Laugh wrongly; Miss it)
+R1336 [would_you_rather teen funny] Would you rather be Minister of Lost Socks, or Judge of Who Sat There First? (Sock minister; Seat judge)
+R1337 [would_you_rather adult savage] Would you rather their couple judge your teamwork or your outfits tonight? (Our teamwork; Our outfits)
+R1338 [would_you_rather normal funny] Would you rather judge whose snoring sounds like a tractor or a whistle? (Tractor; Whistle)
+R1339 [would_you_rather teen deep] Would you rather everyone overrate you and keep it up, or underrate you and be surprised? (Overrated; Underrated)
+R1340 [would_you_rather adult funny] Would you rather a partner with a weird laugh, or one who never laughs loudly? (Weird laugh; No loud laugh)
+R1341 [would_you_rather adult funny] Would you rather your laugh start others off or never stop once started? (Contagious laugh; Endless laugh)
+R1342 [would_you_rather adult awkward] Would you rather your friend see you rehearse a laugh, or your sibling? (Friend; Sibling)
+R1343 [would_you_rather normal savage] Would you rather be the friend voted "microwave meal" or "leftover pizza"? (Microwave meal; Leftover pizza)
+R1344 [would_you_rather adult chaotic] Would you rather let the table redesign your signature, or your walk? (Signature; Walk)
+R1345 [would_you_rather adult funny] Would you rather own the last word, or the last slice, for life? (Last word; Last slice)
+R1346 [would_you_rather adult awkward] Would you rather like someone who likes your friend, or be liked by their friend? (Like the wrong one; Liked by the wrong one)
+R1347 [would_you_rather adult chaotic] Would you rather sneeze like a tiny mouse or yawn like a lion? (Mouse sneeze; Lion yawn)
+R1348 [would_you_rather adult deep] Would you rather lose your pride once loudly, or a little every week? (Once loudly; Weekly)
+R1349 [would_you_rather teen deep] Would you rather be rated by how you treat winners, or everyone who loses? (Winners; Those who lose)
+R1350 [would_you_rather adult funny] Would you rather have a lucky object you might lose or no luck to rely on? (Fragile luck; No luck charm)
+R1351 [would_you_rather teen awkward] Would you rather stand on the winners' podium in slippers, or lose in a suit? (Slippers and winning; Suit and losing)
+R1352 [would_you_rather adult savage] Would you rather lose to your partner or watch them lose and sulk? (Lose to them; Handle the sulk)
+R1353 [would_you_rather adult savage] Would you rather be voted loudest couple or most predictable couple? (Loudest; Most predictable)
+R1354 [would_you_rather adult deep] Would you rather be with someone who needs you, or someone who just picks you? (Needs me; Picks me)
+R1355 [would_you_rather adult savage] Would you rather have a secret nemesis in this group or be someone's secret nemesis? (Have one; Be one)
+R1356 [would_you_rather adult funny] Would you rather your prize be a trophy shaped like your nose, or nothing? (Nose trophy; Nothing)
+R1357 [would_you_rather adult romantic] Would you rather have a partner who's proud of you, or obsessed with you? (Proud; Obsessed)
+R1358 [would_you_rather adult deep] Would you rather be underestimated and surprise people or be overrated and struggle? (Underestimated; Overrated)
+R1359 [would_you_rather adult spicy] Would you rather be rumoured to be wild or be secretly wild and unsuspected? (Wild rumour; Secret wild side)
+R1360 [would_you_rather teen awkward] Would you rather be caught voting for yourself, or be the only vote against yourself? (Voting for me; Voting against me)
+R1361 [would_you_rather adult chaotic] Would you rather serve the winner as royal fan, or as royal announcer? (Royal fan; Royal announcer)
+R1362 [would_you_rather teen funny] Would you rather win every argument but lose a friend's vote each time, or never win? (Win and lose votes; Never win)
+R1363 [would_you_rather adult funny] Would you rather keep score for every argument or never remember who won any? (Full scoreboard; Total amnesia)
+R1364 [would_you_rather adult reckless] Would you rather ask the table who likes you most, or vote on it secretly? (Ask aloud; Secret vote)
+R1365 [would_you_rather teen savage] Would you rather this table vote you Worst Secret Keeper or Biggest Credit Taker? (Secret spiller; Credit taker)
+R1366 [would_you_rather teen chaotic] Would you rather everyone obey your next idea, but you take all the blame, or vote? (Command and take blame; Put it to a vote)
+R1367 [would_you_rather adult funny] Would you rather date a sore winner or a very cheerful cheater? (Sore winner; Cheerful cheater)
+R1368 [would_you_rather teen reckless] Would you rather loudly claim you can win, then lose, or stay quiet and tie? (Brag and lose; Quiet tie)
+R1369 [would_you_rather teen chaotic] Would you rather all your wins count for your sibling, or theirs count for you? (Mine go to them; Theirs come to me)
+R1370 [would_you_rather teen savage] Would you rather be introduced by your worst score, or your longest excuse? (Worst score; Longest excuse)
+R1371 [would_you_rather normal chaotic] Would you rather let your family vote on your haircut or your island tattoo sticker? (Haircut; Tattoo sticker)
+R1372 [would_you_rather teen funny] Would you rather have the group vote on your haircut story, or your worst outfit memory? (Haircut story; Outfit memory)
+R1373 [would_you_rather teen mysterious] Would you rather know the vote result before voting, or never learn it at all? (Know early; Never learn)
+R1374 [would_you_rather adult awkward] Would you rather ask "what are we" first, or guess wrong out loud? (Ask; Guess)
+R1375 [would_you_rather adult spicy] Would you rather everyone guess your crush from your face or your rival from your tone? (Crush revealed; Rival revealed)
+R1376 [would_you_rather adult mysterious] Would you rather have one secret nobody guesses, or guess everyone else's? (Keep mine; Guess theirs)
+R1377 [would_you_rather teen mysterious] Would you rather see everyone's hidden talent, or have them guess yours wrong forever? (See theirs; Mystery talent)
+R1378 [would_you_rather teen awkward] Would you rather announce your mistake with a drum roll, or have it replayed by actors? (Drum roll; Actors)
+R1379 [would_you_rather teen awkward] Would you rather your stomach announce your mood, or your shoes squeak when you fib? (Talking stomach; Squeaky shoes)
+R1380 [would_you_rather adult chaotic] Would you rather have to announce your kisses or give a review after each? (Announce them; Review them)
+R1381 [would_you_rather teen reckless] Would you rather announce your own ranking first, or let the youngest announce it? (I announce it; Youngest announces it)
+R1382 [would_you_rather teen savage] Would you rather your rival write your award speech, or design your trophy? (Rival's speech; Rival's trophy)
+R1383 [would_you_rather normal funny] Would you rather invent a soup that fixes bad moods or a soap that removes excuses? (Mood soup; Excuse soap)
+R1384 [would_you_rather adult chaotic] Would you rather invent superstitions people obey or break ones they fear? (Invent them; Break them)
+R1385 [would_you_rather adult awkward] Would you rather have your family retell one story or your friends rename you after it? (Endless retelling; New nickname)
+R1386 [would_you_rather adult funny] Would you rather confess you peeked at your present, or act surprised flawlessly? (Confess; Act surprised)
+R1387 [would_you_rather teen savage] Would you rather have this group write your weaknesses, or act them out? (Written list; Acted out)
+R1388 [would_you_rather adult chaotic] Would you rather your penalty be narrating yourself, or ending sentences with "allegedly"? (Narrate myself; Say allegedly)
+R1389 [would_you_rather teen funny] Would you rather a narrator announce your winning move, or your sneaky snack run? (Winning move; Snack run)
+R1390 [would_you_rather adult chaotic] Would you rather shout your inner thoughts while asleep or mime them while awake? (Sleep shouting; Daytime miming)
+R1391 [would_you_rather adult romantic] Would you rather recreate your first date badly, or invent a brand new one? (Recreate; Invent)
+R1392 [would_you_rather normal funny] Would you rather hold the island record for most bananas stacked or longest frog impression? (Banana stacking; Frog impression)
+R1393 [would_you_rather teen funny] Would you rather have to bow to anyone who beats you, or narrate their win? (Bow to them; Narrate their win)
+R1394 [would_you_rather teen reckless] Would you rather pitch your worst idea confidently, or your best idea in a tiny voice? (Bad idea boldly; Good idea quietly)
+R1395 [would_you_rather adult savage] Would you rather hear your impression done by your best friend or your rival? (Best friend; Rival)
+R1396 [would_you_rather normal savage] Would you rather your impression be done by the best mimic or the worst one? (Best mimic; Worst mimic)
+R1397 [would_you_rather adult awkward] Would you rather your stomach narrate your hunger or your face narrate your boredom? (Talking stomach; Honest face)
+R1398 [would_you_rather normal savage] Would you rather your brother narrate your mistakes or your sister rate your outfits? (Brother narrates; Sister rates)
+R1399 [would_you_rather teen funny] Would you rather have a catchphrase you cannot stop saying, or a victory pose you cannot stop doing? (Catchphrase; Victory pose)
+R1400 [would_you_rather adult funny] Would you rather date someone who claps when planes land, or narrates films? (Plane clapper; Film narrator)

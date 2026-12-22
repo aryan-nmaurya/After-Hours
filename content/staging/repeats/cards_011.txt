@@ -1,0 +1,1344 @@
+D00001 [truth_or_dare] Pretend the table is a ship in a storm and give your crew orders.
+D00002 [truth_or_dare] Steer the whole table through a storm, calling which way everyone must lean.
+D00003 [truth_or_dare] Make a weather sound effect storm and have everyone add one noise.
+D00004 [truth_or_dare] Act out walking with an umbrella in the strongest wind ever.
+D00005 [truth_or_dare] Which couple here or anywhere would you trust to plan your wedding?
+D00006 [truth_or_dare] Show three faces: you at a wedding, a museum and a buffet.
+D00007 [truth_or_dare] Do a wedding dance that changes style every time someone claps.
+D00008 [truth_or_dare] Compose a wedding vow for your best friendship, on the spot.
+D00009 [truth_or_dare] Which wedding moment of yours as a guest still makes you cringe?
+D00010 [truth_or_dare] What would you do differently at your own wedding just to shock the elders?
+D00011 [truth_or_dare] Stage a two-person wedding entrance with yourself playing both people.
+D00012 [truth_or_dare] Give a wedding speech for two objects that have found each other.
+D00013 [truth_or_dare] Each couple acts out being asked about wedding or future plans by relatives.
+D00014 [truth_or_dare] Which part of a wedding always gets to you, however tough you act?
+D00015 [truth_or_dare] Which part of your personality only comes out at weddings?
+D00016 [truth_or_dare] Be a wedding planner whose everything has just gone wrong, using only whispers.
+D00017 [truth_or_dare] Make a proposal of friendship so dramatic it sounds like a wedding.
+D00018 [truth_or_dare] Be a wedding planner receiving five disasters from the group at once.
+D00019 [truth_or_dare] Which opinion about weddings would get you removed from your family group?
+D00020 [truth_or_dare] Toast an imaginary couple at their wedding, with one suspicious inside story.
+D00021 [truth_or_dare] Each couple improvises new wedding vows in under twenty seconds.
+D00022 [truth_or_dare] Recite wedding vows to your favourite dish.
+D00023 [truth_or_dare] {player_name}, speak your wedding-style vow about sharing snacks to {partner_name}.
+D00024 [truth_or_dare] Write a two-line wedding vow for yourself and read it solemnly.
+D00025 [two_truths_and_a_lie] Childhood beliefs you had: name two real ones and one lie.
+D00026 [two_truths_and_a_lie] Confess two silly fears from childhood and add one lie.
+D00027 [two_truths_and_a_lie] Two truths and one lie about your childhood toys and games.
+D00028 [two_truths_and_a_lie] Toys you loved and what happened to them: two truths, one lie.
+D00029 [two_truths_and_a_lie] Childhood talents: two you truly had and one convincing lie.
+D00030 [two_truths_and_a_lie] {player_name}, list three chore excuses you've used, hiding one lie.
+D00031 [two_truths_and_a_lie] Ways you have avoided chores: confess two truths, sneak in a lie.
+D00032 [two_truths_and_a_lie] Three odd things you have eaten for dinner, one a lie.
+D00033 [two_truths_and_a_lie] Ways you are like your parents: admit two truths and one lie.
+D00034 [two_truths_and_a_lie] Choose three memories of grandparents or elders, one being a lie.
+D00035 [two_truths_and_a_lie] Embarrassing moments with other people's parents: two truths and one lie.
+D00036 [two_truths_and_a_lie] Give the table two truths and a lie about your grandparents.
+D00037 [two_truths_and_a_lie] Two rules your parents really had, and one lie.
+D00038 [two_truths_and_a_lie] Skills you learned from a relative: two truths and one lie.
+D00039 [two_truths_and_a_lie] Share two sayings your relatives used and one lie.
+D00040 [two_truths_and_a_lie] Two truths, one lie: ways you have embarrassed yourself on a stage.
+D00041 [two_truths_and_a_lie] Holidays or festivals from your childhood: two truths and one lie.
+D00042 [two_truths_and_a_lie] Board game behaviour: admit two real crimes and invent a lie.
+D00043 [two_truths_and_a_lie] Tell two truths and a lie about places you have lived or stayed.
+D00044 [two_truths_and_a_lie] {player_name}, confess two truths and a lie about kitchen catastrophes.
+D00045 [two_truths_and_a_lie] Kitchen confessions, two of them honest and one a complete lie.
+D00046 [two_truths_and_a_lie] {player_name}, tell two truths and one lie about your bargaining victories.
+D00047 [two_truths_and_a_lie] Describe your dancing career in two truths and one lie.
+D00048 [two_truths_and_a_lie] {player_name}, fool us with two truths and a lie about singing.
+D00049 [two_truths_and_a_lie] {player_name}, offer a lie and two truths about your dance history.
+D00050 [two_truths_and_a_lie] Songs you sang wrong for years: two true, one lie.
+D00051 [two_truths_and_a_lie] Introduce yourself using two facts and one lie about your music taste.
+D00052 [two_truths_and_a_lie] About your neighbours, offer two truths and one convincing lie.
+D00053 [two_truths_and_a_lie] Deliver two facts and one lie about your sleeping habits, court style.
+D00054 [two_truths_and_a_lie] Tell two truths and a lie about your sleeping habits.
+D00055 [two_truths_and_a_lie] {partner_name} and {player_name}: two truths and one lie about your first meeting.
+D00056 [two_truths_and_a_lie] Offer two truths and one lie about meeting your partner's friends.
+D00057 [two_truths_and_a_lie] {player_name}, tell two truths and one lie about your worst office moment.
+D00058 [two_truths_and_a_lie] Meeting someone's parents, two truths and one lie from your memory.
+D00059 [two_truths_and_a_lie] {player_name}, about {partner_name}: two truths and one lie.
+D00060 [two_truths_and_a_lie] {player_name}, tell us two truths and a lie about {sibling_name}.
+D00061 [two_truths_and_a_lie] What were you like at five? Give two truths and one lie.
+D00062 [two_truths_and_a_lie] {target_name}, tell two truths and one lie about {player_name}.
+D00063 [two_truths_and_a_lie] Your first ever friend: give two truths and a lie.
+D00064 [two_truths_and_a_lie] Things you have never told this group: two truths and one lie.
+D00065 [two_truths_and_a_lie] Offer two truths and one lie about languages or accents you can attempt.
+D00066 [two_truths_and_a_lie] Accidental rule-breaking at home: confess two real cases and one lie.
+D00067 [two_truths_and_a_lie] Brag gently: two truths and one lie about tiny achievements.
+D00068 [two_truths_and_a_lie] Act out three things you can do, one of which is a lie.
+D00069 [two_truths_and_a_lie] Admit two things you pretend to enjoy and add one lie.
+D00070 [two_truths_and_a_lie] Arguments where you were wrong: admit two, invent one lie.
+D00071 [two_truths_and_a_lie] Give the panel three alibis for yesterday, only one a lie.
+D00072 [two_truths_and_a_lie] Say two places you almost worked and one lie.
+D00073 [two_truths_and_a_lie] {player_name}, offer two truths and a lie about your abandoned ambitions.
+D00074 [two_truths_and_a_lie] Make {target_name} spot the lie among two truths about your pettiness.
+D00075 [two_truths_and_a_lie] {partner_name} must spot the lie among three things you love about them.
+D00076 [two_truths_and_a_lie] Share two times you stood up for yourself, hiding one lie among them.
+D00077 [two_truths_and_a_lie] Looking after someone else's animal: two truths and one lie.
+D00078 [two_truths_and_a_lie] Items you've apologised to: two truths and a lie.
+D00079 [two_truths_and_a_lie] Art projects that went wrong: describe two real ones and one lie.
+D00080 [two_truths_and_a_lie] Flirting attempts from your past: two real ones and one lie.
+D00081 [two_truths_and_a_lie] Sell yourself as a date with two true attractions and one lie.
+D00082 [two_truths_and_a_lie] What have you done to avoid someone? Two truths, one lie.
+D00083 [two_truths_and_a_lie] Romantic gestures that backfired: two truths and one lie.
+D00084 [two_truths_and_a_lie] Fears you have beaten, big or small: two truths, one lie.
+D00085 [two_truths_and_a_lie] Share two truths and a lie about your first best friend.
+D00086 [two_truths_and_a_lie] Times you bluffed your way through: two true, one lie.
+D00087 [two_truths_and_a_lie] Three moments you blushed. Make one a convincing lie.
+D00088 [two_truths_and_a_lie] Theme: boldest harmless excuse that actually worked. Share two real wins and one bluff; let rivals vote.
+D00089 [two_truths_and_a_lie] Mention two brave things you did and one lie.
+D00090 [two_truths_and_a_lie] Bring back your first crush with two truths and one lie.
+D00091 [two_truths_and_a_lie] Give two truths and a lie about things you have broken.
+D00092 [two_truths_and_a_lie] Two of your broken-rule stories are true. Add a lie.
+D00093 [two_truths_and_a_lie] Challenge us: two truths and one lie about things you have built.
+D00094 [two_truths_and_a_lie] Food you love or cannot stand: two truths and one lie.
+D00095 [two_truths_and_a_lie] Times you got caught talking to yourself: two truths, one lie.
+D00096 [two_truths_and_a_lie] Chances you nearly took: two were real, one is a lie.
+D00097 [two_truths_and_a_lie] Tell the group two things that changed you and one lie.
+D00098 [two_truths_and_a_lie] Times you were in charge and it unravelled: two truths, one lie.
+D00099 [two_truths_and_a_lie] {player_name}, share two truths and a lie about games you cheated at.
+D00100 [two_truths_and_a_lie] Plans with friends that collapsed: two true disasters, one lie.
+D00101 [two_truths_and_a_lie] Surprises you planned that collapsed: two truths, one lie.
+D00102 [two_truths_and_a_lie] Pick two truths and a lie about your strangest collection.
+D00103 [two_truths_and_a_lie] Secret food combinations: state two truths and a lie.
+D00104 [two_truths_and_a_lie] Competitions you turned far too serious: two truths, one lie.
+D00105 [two_truths_and_a_lie] Give two true stories of being lost and one complete lie.
+D00106 [two_truths_and_a_lie] Wrong answers you gave with total confidence: two real, one lie.
+D00107 [two_truths_and_a_lie] {player_name}, three things you did to look cool; one is a lie.
+D00108 [two_truths_and_a_lie] Objects you have broken in creative ways: two truths, one lie.
+D00109 [two_truths_and_a_lie] Early crushes and how you acted: two truths and one lie.
+D00110 [two_truths_and_a_lie] Two truths, one lie: hidden skills you could demonstrate right now.
+D00111 [two_truths_and_a_lie] About your best kiss story, give two details that are true and one lie.
+D00112 [two_truths_and_a_lie] Tell the table how you two met, with one detail that is a lie.
+D00113 [two_truths_and_a_lie] Kisses that didn't go to plan: two truths, one lie.
+D00114 [two_truths_and_a_lie] {player_name}, share two real dating disasters and one invented lie.
+D00115 [two_truths_and_a_lie] Think of family holidays: two true disasters and one lie.
+D00116 [two_truths_and_a_lie] What annoys you in public? Two truths, one lie, full drama.
+D00117 [two_truths_and_a_lie] {player_name}, share two truths and one lie about your most dramatic illnesses.
+D00118 [two_truths_and_a_lie] Share two truths and one lie about dreams you have had.
+D00119 [two_truths_and_a_lie] Dreams you have had more than once: two truths, a lie between.
+D00120 [two_truths_and_a_lie] Surprising jobs or duties you have done: two truths, one lie.
+D00121 [two_truths_and_a_lie] {player_name}, two truths and one lie about your earliest dates.
+D00122 [two_truths_and_a_lie] Old nicknames and how you earned them: two truths and a lie.
+D00123 [two_truths_and_a_lie] Friendship edition: two true stories about {target_name} and one lie.
+D00124 [two_truths_and_a_lie] Tell two animal encounters and one lie as if you barely escaped.
+D00125 [two_truths_and_a_lie] Encounters with insects or small creatures: two truths, one lie.
+D00126 [two_truths_and_a_lie] Contests you have entered at any age: two truths and one lie.
+D00127 [two_truths_and_a_lie] Spin us two truths and a lie about your worst haircut era.
+D00128 [two_truths_and_a_lie] Your most dramatic exits, told as two truths and a lie.
+D00129 [two_truths_and_a_lie] Lucky moments of yours: two truths and one lie, straight-faced.
+D00130 [two_truths_and_a_lie] Tell two truths and a lie about your most red-faced moments.
+D00131 [two_truths_and_a_lie] Tell two near misses with fame, one of which is a lie.
+D00132 [two_truths_and_a_lie] Bring us two odd facts about your feet or hands and one lie.
+D00133 [two_truths_and_a_lie] {player_name}, two truths and one lie about arguments with your flatmate or sibling.
+D00134 [two_truths_and_a_lie] {player_name}, confess two truths and one lie about forgetting things.
+D00135 [two_truths_and_a_lie] Your history of forgetting names: two truths, one lie.
+D00136 [two_truths_and_a_lie] Help you were given and never forgot: two truths, one lie.
+D00137 [two_truths_and_a_lie] Times you were far too formal: two truths and one lie.
+D00138 [two_truths_and_a_lie] Think of games you invented. Describe three, but one is a lie.
+D00139 [two_truths_and_a_lie] {player_name}, claim three awards your friends gave you, one being a lie.
+D00140 [two_truths_and_a_lie] Something adults don't know about your generation: two truths, a lie.
+D00141 [two_truths_and_a_lie] Gifts you gave that missed completely: two truths, one lie.
+D00142 [two_truths_and_a_lie] Gifts you pretended to love: two real, one lie. Name them.
+D00143 [two_truths_and_a_lie] Gifts and your reactions to them: two honest stories, one lie.
+D00144 [two_truths_and_a_lie] Advice you have given that worked: two truths and one lie.
+D00145 [two_truths_and_a_lie] Greetings gone wrong: your two truths and one lie.
+D00146 [two_truths_and_a_lie] About the house you grew up in, two truths and one lie.
+D00147 [two_truths_and_a_lie] What did you want to be growing up? Two truths, one lie.
+D00148 [two_truths_and_a_lie] Things you said you would be when grown: two truths, one lie.
+D00149 [two_truths_and_a_lie] Claim three secret hiding places you once used, one a lie.
+D00150 [two_truths_and_a_lie] Hobbies you tried and left behind: two truths hiding one lie.
+D00151 [two_truths_and_a_lie] Places you've hidden things: two truths and one lie.
+D00152 [two_truths_and_a_lie] Snacks you have hidden and where: two truths, one lie.
+D00153 [two_truths_and_a_lie] Holidays at home as a child: two truths, one lie.
+D00154 [two_truths_and_a_lie] Make two honest claims and one lie about what you can do with your face.
+D00155 [two_truths_and_a_lie] Give two truths and a lie about things you hope to do one day.
+D00156 [two_truths_and_a_lie] Greetings that went horribly wrong for you: two truths, one lie.
+D00157 [two_truths_and_a_lie] Give two true and one lie: things you have done to impress this partner.
+D00158 [two_truths_and_a_lie] Creatures you have rescued indoors: two truths and one heroic lie.
+D00159 [two_truths_and_a_lie] What makes you laugh instantly: two truths and one lie.
+D00160 [two_truths_and_a_lie] Your worst sleepover moments: two truths, one lie. We interrogate you.
+D00161 [two_truths_and_a_lie] {player_name}, give two truths and one lie about your jealous moments.
+D00162 [two_truths_and_a_lie] Tell two truths and one lie about your very first job.
+D00163 [two_truths_and_a_lie] As a couple, tell two truths and one lie about your biggest joint mishap.
+D00164 [two_truths_and_a_lie] Secrets you kept as a child: share two truths and hide one lie.
+D00165 [two_truths_and_a_lie] Kind things someone did for you: two truths and one lie.
+D00166 [two_truths_and_a_lie] Excuses you have really used for lateness: mix two with one lie.
+D00167 [two_truths_and_a_lie] Offer three family legends, one a lie. Which one did you invent?
+D00168 [two_truths_and_a_lie] Two truths, one lie: things you believed when you were little.
+D00169 [two_truths_and_a_lie] {player_name}, share two truths and one lie about your lucky habits.
+D00170 [two_truths_and_a_lie] Lucky escapes from trouble: share two truths and one lie.
+D00171 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about tiffin trades, spilled dal, or hidden Maggi!
+D00172 [two_truths_and_a_lie] Table manners disasters: tell two true ones and one lie.
+D00173 [two_truths_and_a_lie] Two truths and one lie about meals you have ruined. Go.
+D00174 [two_truths_and_a_lie] Three sweet things someone did for you, with one lie mixed in.
+D00175 [two_truths_and_a_lie] {player_name}, make two truths and a lie about imaginary friends or monsters.
+D00176 [two_truths_and_a_lie] What have you named? Give two true answers and one lie.
+D00177 [two_truths_and_a_lie] Tell two truths and a lie about your name or nicknames.
+D00178 [two_truths_and_a_lie] Nicknames you have had: two true, one a lie. Defend all.
+D00179 [two_truths_and_a_lie] Your sibling is the theme. Two truths, one lie, sibling may object.
+D00180 [two_truths_and_a_lie] Mild obsessions, confessed as two truths and one lie.
+D00181 [two_truths_and_a_lie] Share two teenage obsessions and one lie nobody will doubt.
+D00182 [two_truths_and_a_lie] Occasions you said "you too" at the wrong time: two truths, one lie.
+D00183 [two_truths_and_a_lie] Odd things you do when alone and bored: two truths, one lie.
+D00184 [two_truths_and_a_lie] Reveal two odd habits and one lie. We vote on the fake.
+D00185 [two_truths_and_a_lie] About {target_name}, offer two truths and one kind lie.
+D00186 [two_truths_and_a_lie] Opinions you have changed this year: two real ones and a lie.
+D00187 [two_truths_and_a_lie] Food rules in your family: two honest ones and one total lie.
+D00188 [two_truths_and_a_lie] Your fashion history deserves two truths and one outrageous lie.
+D00189 [two_truths_and_a_lie] Pairs tell two truths and one lie about their first year together.
+D00190 [two_truths_and_a_lie] Compliments that made you panic: offer two truths and one lie.
+D00191 [two_truths_and_a_lie] What do people get wrong about you? Two truths, one lie.
+D00192 [two_truths_and_a_lie] On the subject of haircuts, two truths and one lie, please.
+D00193 [two_truths_and_a_lie] Two times you pretended to be busy, plus a lie. Spot it.
+D00194 [two_truths_and_a_lie] Give two real moments of forgetting a name, plus one lie.
+D00195 [two_truths_and_a_lie] Things you've found in pockets: two truths, one lie.
+D00196 [two_truths_and_a_lie] Praise you got for the wrong thing: two truths, one lie.
+D00197 [two_truths_and_a_lie] Predictions you made that failed: two truths hiding a lie.
+D00198 [two_truths_and_a_lie] Couples prepare three "house rules", one invented, and let others spot the lie.
+D00199 [two_truths_and_a_lie] Admit two flirting fails and one lie, ranked by pain to your pride.
+D00200 [two_truths_and_a_lie] Journeys with problems: two real troubles and one lie.
+D00201 [two_truths_and_a_lie] Famous family sayings: quote two real ones and one lie.
+D00202 [two_truths_and_a_lie] Your most dramatic reactions ever: two truths and one lie.
+D00203 [two_truths_and_a_lie] Recall two times you panicked over nothing, then add a lie.
+D00204 [two_truths_and_a_lie] Family holidays: recall two strange moments and invent one convincing lie.
+D00205 [two_truths_and_a_lie] Say two truths and a lie about presents you have received.
+D00206 [two_truths_and_a_lie] Your flirting record: two truths and one lie. Judges decide.
+D00207 [two_truths_and_a_lie] Records you hold in your own house: two truths and one lie.
+D00208 [two_truths_and_a_lie] Tell two truths and one lie about presents you have recycled.
+D00209 [two_truths_and_a_lie] Make two truths and a lie about foods you refused as a child.
+D00210 [two_truths_and_a_lie] Describe two real date disasters and one lie, news-report style.
+D00211 [two_truths_and_a_lie] Famous or odd people you resemble: two honest claims and a lie.
+D00212 [two_truths_and_a_lie] Times you were the responsible one and failed: two truths, one lie.
+D00213 [two_truths_and_a_lie] Retell two times you thought someone was flirting, and add one lie.
+D00214 [two_truths_and_a_lie] Ridiculous things you've argued about: two real, one lie.
+D00215 [two_truths_and_a_lie] Share two truths and one lie about risks you almost took.
+D00216 [two_truths_and_a_lie] Describe three "romantic" things you have done, with one of them a lie.
+D00217 [two_truths_and_a_lie] Words you said wrong for years: two truths and one lie.
+D00218 [two_truths_and_a_lie] Friend group scandals, the harmless kind: two truths and a lie.
+D00219 [two_truths_and_a_lie] Improbable things you have seen an animal do: two truths and a lie.
+D00220 [two_truths_and_a_lie] Lunchbox memories: serve two truths and one lie.
+D00221 [two_truths_and_a_lie] Times you got your way shamelessly: two truths, one lie.
+D00222 [two_truths_and_a_lie] Couples take turns: two truths and one lie about a double date gone sideways.
+D00223 [two_truths_and_a_lie] Give us two truths and one lie about dates that went sideways.
+D00224 [two_truths_and_a_lie] Sleepy mistakes you've made: offer two truths and a lie.
+D00225 [two_truths_and_a_lie] Borrowing gone wrong: tell two real stories and slip in a lie.
+D00226 [two_truths_and_a_lie] Remember your first holiday as a pair: two truths, and slip in a lie.
+D00227 [two_truths_and_a_lie] Signs you are ageing: confess two real ones and slip in a lie.
+D00228 [two_truths_and_a_lie] Holiday memories round. Include two real ones and one sneaky lie.
+D00229 [two_truths_and_a_lie] Arguments you somehow won: two truths and one lie.
+D00230 [two_truths_and_a_lie] Special powers your family thinks you have: two truths and a lie.
+D00231 [two_truths_and_a_lie] Spills and breakages at other homes: two truths and one lie.
+D00232 [two_truths_and_a_lie] Small habits nobody here has noticed: two truths, one lie. Spot it.
+D00233 [two_truths_and_a_lie] Weird habits you admit to: state three, keeping one a lie.
+D00234 [two_truths_and_a_lie] Times your stomach, chair or shoes embarrassed you: two truths, one lie.
+D00235 [two_truths_and_a_lie] Offer two truths and one lie about moments you stood up for yourself.
+D00236 [two_truths_and_a_lie] Strange habits you have at home: two truths and one lie.
+D00237 [two_truths_and_a_lie] {player_name}, describe two strange job offers you got and one lie.
+D00238 [two_truths_and_a_lie] Little you was stubborn. Prove it with two truths and a lie.
+D00239 [two_truths_and_a_lie] Give two truths and one lie about haircuts you have suffered.
+D00240 [two_truths_and_a_lie] Which snack combos do you swear by? Offer three, one a lie.
+D00241 [two_truths_and_a_lie] Tell us two truths and one lie about your hidden talents.
+D00242 [two_truths_and_a_lie] Things your family teases you about: two truths, one decoy lie.
+D00243 [two_truths_and_a_lie] Your teenage fashion choices, two truths and one lie.
+D00244 [two_truths_and_a_lie] Teenage dramas you took very seriously: two truths and a lie.
+D00245 [two_truths_and_a_lie] Compliments you handled terribly: two truths and one lie.
+D00246 [two_truths_and_a_lie] Objects you can't throw away: two truths and one lie, please.
+D00247 [two_truths_and_a_lie] Times your laugh arrived at the wrong moment: two truths, one lie.
+D00248 [two_truths_and_a_lie] Times you laughed when you shouldn't have: two truths, a lie.
+D00249 [two_truths_and_a_lie] Try two truths and a lie about times you got completely lost.
+D00250 [two_truths_and_a_lie] Times you said the wrong word: two really happened, one is a lie.
+D00251 [two_truths_and_a_lie] {player_name}, share two interview blunders and a lie that tops them.
+D00252 [two_truths_and_a_lie] Your shopping habits on trial: two truths and one lie.
+D00253 [two_truths_and_a_lie] Two truths and one lie about family trips or days out.
+D00254 [two_truths_and_a_lie] Trouble you got into as a little one: two truths, one lie.
+D00255 [two_truths_and_a_lie] Your earliest memories, two truthful and one a lie.
+D00256 [two_truths_and_a_lie] Ghostly goings-on you've noticed: give two truthful ones and one lie.
+D00257 [two_truths_and_a_lie] {player_name} and {target_name}, take turns: two truths and a lie about each other.
+D00258 [two_truths_and_a_lie] One lie, two truths: nearly unbelievable things about your family.
+D00259 [two_truths_and_a_lie] Moments you pretended to understand: two truths and a lie.
+D00260 [two_truths_and_a_lie] Things you pretended to understand: two truths, one lie. Guess which.
+D00261 [two_truths_and_a_lie] Unhinged things you do alone: two truths and one lie.
+D00262 [two_truths_and_a_lie] Unusual things you own: describe two truths and one lie.
+D00263 [two_truths_and_a_lie] What you used to believe about adults: two truths, one lie.
+D00264 [two_truths_and_a_lie] Your vainest purchases: describe two real ones and lie about a third.
+D00265 [two_truths_and_a_lie] Disasters you caused while helping: two truths, one lie. Vote.
+D00266 [two_truths_and_a_lie] Sibling borrowing wars: report three crimes, one of them a lie.
+D00267 [two_truths_and_a_lie] Describe three times you waved, fell or forgot. One must be a lie.
+D00268 [two_truths_and_a_lie] {player_name}, state two weaknesses and one lie, as if hiring depends on it.
+D00269 [two_truths_and_a_lie] Dreams you've had: two real and one lie. Make them weird.
+D00270 [two_truths_and_a_lie] Things you are weirdly good at: two truths, one lie.
+D00271 [two_truths_and_a_lie] Tell two truths and one lie about a trip where nothing went right.
+D00272 [two_truths_and_a_lie] Theme: Wild survival stories from your first PG, flat, or internship. {player_name}, give two real ones and one lie.
+D00273 [two_truths_and_a_lie] Pretend you're a witness: two truths and one lie about last weekend.
+D00274 [two_truths_and_a_lie] Two truths and a lie about times you won something ridiculous.
+D00275 [two_truths_and_a_lie] Rules you invented for younger ones: two truths and one lie.
+D00276 [two_truths_and_a_lie] Give the group two truths and a lie about your partner's party behaviour.
+D00277 [two_truths_and_a_lie] Give two true stories from a birthday and one lie.
+D00278 [two_truths_and_a_lie] Think back to birthdays. Two things that happened, one lie.
+D00279 [two_truths_and_a_lie] Two truths and a lie about your most chaotic birthday moments.
+D00280 [two_truths_and_a_lie] Birthdays that went sideways: two truths and one lie.
+D00281 [two_truths_and_a_lie] Share three things your pet or neighbour's pet did, including one lie.
+D00282 [two_truths_and_a_lie] Pets you've known and their crimes: two facts, one lie.
+D00283 [two_truths_and_a_lie] Messes you have blamed on a pet: two truths, one lie.
+D00284 [two_truths_and_a_lie] Things your pet, or a relative's pet, did to you: two truths, one lie.
+D00285 [two_truths_and_a_lie] Accidental nonsense you've said to teachers: two truths, one lie.
+D00286 [two_truths_and_a_lie] Teachers you have accidentally surprised: two true stories and one lie.
+D00287 [two_truths_and_a_lie] What would your school report say? Two real comments, one lie.
+D00288 [two_truths_and_a_lie] Playground legends from your school: two real rumours, one lie.
+D00289 [two_truths_and_a_lie] From school trips, give two true survival moments and a lie.
+D00290 [two_truths_and_a_lie] Mistakes made while showing off: confess two truths and one lie.
+D00291 [two_truths_and_a_lie] Spot the lie: three claims about your gym career, only two true.
+D00292 [two_truths_and_a_lie] Clubs, classes or teams you have joined: two truths, one lie.
+D00293 [two_truths_and_a_lie] Sports day memories, two truths and one lie, with commentary.
+D00294 [two_truths_and_a_lie] Couples, give rivals two truths and a lie about your worst team effort.
+D00295 [two_truths_and_a_lie] Sports glory or sports shame: give two truths and a lie.
+D00296 [would_you_rather] Would you rather share one group holiday house with all couples or camp alone together? (Shared house; Camp alone)
+D00297 [would_you_rather] Would you rather your friends heard your partner's review of your driving or flirting? (Driving; Flirting)
+D00298 [would_you_rather] Would you rather be left off the group holiday, or be invited only because you drive? (Left off; Invited to drive)
+D00299 [would_you_rather] Would you rather your partner rate your massages out loud, or your parallel parking? (Massage rating; Parking rating)
+D00300 [would_you_rather] Would you rather have one more afternoon at your childhood home, or one more meal with everyone there? (Afternoon at home; Meal with everyone)
+D00301 [would_you_rather] Would you rather keep one childhood memory perfectly, or a hundred of them blurry? (One sharp; A hundred blurry)
+D00302 [would_you_rather] Would you rather your partner remember your coffee order or your whole childhood story? (Coffee order; Childhood story)
+D00303 [would_you_rather] Would you rather your sibling tell your childhood stories, or describe your current habits? (Childhood stories; Current habits)
+D00304 [would_you_rather] Would you rather have one friend from childhood who knows everything, or five new ones who adore you? (One old friend; Five new fans)
+D00305 [would_you_rather] Would you rather your future self visit to reassure you, or your childhood self visit to play? (Reassurance; Play)
+D00306 [would_you_rather] Would you rather your love story became a soap opera or a cartoon? (Soap opera; Cartoon)
+D00307 [would_you_rather] Would you rather tell your family their favourite holiday dish is bad, or eat it forever? (Tell them; Eat it forever)
+D00308 [would_you_rather] Would you rather get flowers for no reason, or your partner taking your worst chore forever? (Random flowers; Chore gone)
+D00309 [would_you_rather] Would you rather own a robot that does chores badly, or one that does them well and brags nonstop? (Bad but quiet; Good but bragging)
+D00310 [would_you_rather] Would you rather enjoy a slow, teasing evening, or a sudden kiss in the middle of chores? (Slow tease; Sudden kiss)
+D00311 [would_you_rather] Would you rather swap chores with your partner or swap working days? (Swap chores; Swap working days)
+D00312 [would_you_rather] Would you rather plan a dinner where everyone arrives early, or one where nobody leaves? (All early; Nobody leaves)
+D00313 [would_you_rather] Would you rather have dinner with your future self, or breakfast with your little-kid self? (Future me; Little me)
+D00314 [would_you_rather] Would you rather serve a burnt dinner proudly, or a raw one with a long apology? (Burnt and proud; Raw and sorry)
+D00315 [would_you_rather] Would you rather have dinner with your younger self or your future children? (Younger self; Future children)
+D00316 [would_you_rather] Would you rather host Sunday lunch every week, or be the guest who always washes up? (Host weekly; Eternal washer)
+D00317 [would_you_rather] Would you rather have everyone hear your inner voice in queues, or at family dinners? (In queues; At dinners)
+D00318 [would_you_rather] Would you rather your friends imitate your voice, or your walk, for one whole lunch? (My voice; My walk)
+D00319 [would_you_rather] Would you rather run the school for a day, or run the school dinner menu forever? (Run the school; Run the menu)
+D00320 [would_you_rather] Would you rather be the size of a pea at dinner, or the size of a house at bedtime? (Pea at dinner; House at bedtime)
+D00321 [would_you_rather] Would you rather be serenaded at your workplace or at a family lunch? (At work; At lunch)
+D00322 [would_you_rather] Would you rather get teased by your partner in public, or get that look across dinner? (Public teasing; That look)
+D00323 [would_you_rather] Would you rather say "you too" to every waiter, or wave at people who are not waving? (Say you too; Wave at nobody)
+D00324 [would_you_rather] Would you rather be asked to make a toast weekly, or to choose every restaurant forever? (Weekly toast; Choose restaurants)
+D00325 [would_you_rather] Would you rather achieve your biggest goal late, or a smaller one while your parents can see it? (Big but late; Small but shared)
+D00326 [would_you_rather] Would you rather your partner charm your friends or be loved by your aunts? (Charm friends; Win the aunts)
+D00327 [would_you_rather] Would you rather be the fun aunt or uncle, or the one children bring their problems to? (Fun one; Problem solver)
+D00328 [would_you_rather] Would you rather your parent cheer your childhood nickname, or run beside you shouting advice? (Cheer the nickname; Run and shout)
+D00329 [would_you_rather] Would you rather have your dating bio written by your mum or your ex? (Mum; Ex)
+D00330 [would_you_rather] Would you rather let your flatmate run your budget, or let your mum run it? (Flatmate budget; Mum budget)
+D00331 [would_you_rather] Would you rather disappoint your parents with your career, or with your choice of partner? (Career; Partner)
+D00332 [would_you_rather] Would you rather be your family's success story or the warning they give younger cousins? (Success story; Cautionary tale)
+D00333 [would_you_rather] Would you rather have your mum fix your collar in public, or your dad retell your proudest moment wrong? (Collar fix; Wrong retelling)
+D00334 [would_you_rather] Would you rather be roasted as a couple or compared with your own parents? (Roasted; Compared)
+D00335 [would_you_rather] Would you rather your mum comment on every level, or your dad grab the controller? (Comments every level; Grabs the controller)
+D00336 [would_you_rather] Would you rather be compared to a perfect cousin, or be the perfect cousin everyone resents? (Compared; Resented)
+D00337 [would_you_rather] Would you rather take fashion advice from your dad, or flirting advice from your sibling? (Dad's fashion; Sibling's flirting)
+D00338 [would_you_rather] Would you rather hear how your partner describes you to friends, or to their parents? (To friends; To parents)
+D00339 [would_you_rather] Would you rather have your aunt manage your dating life, or your uncle manage your diet? (Aunt and dating; Uncle and diet)
+D00340 [would_you_rather] Would you rather your parents narrated your first date, or your best friend directed it? (Parents narrate; Friend directs)
+D00341 [would_you_rather] Would you rather have strict parents who listen, or relaxed parents who barely notice? (Strict and listening; Relaxed and distracted)
+D00342 [would_you_rather] Would you rather endure a weekend of parents dressing, or talking, like you? (Dress like me; Talk like me)
+D00343 [would_you_rather] Would you rather explain your job to your grandmother, or your dating life to your father? (Explain job; Explain dating)
+D00344 [would_you_rather] Would you rather seat two feuding aunts together, or sit between them yourself? (Seat them together; Sit between)
+D00345 [would_you_rather] Would you rather your dad become your stylist, or your mum your gaming partner? (Dad styles me; Mum games with me)
+D00346 [would_you_rather] Would you rather swap voices with Grandma for a day, or swap bedtimes with the baby? (Grandma's voice; Baby's bedtime)
+D00347 [would_you_rather] Would you rather your fashion rules be set by grandma, or a toddler? (Grandma's rules; Toddler's rules)
+D00348 [would_you_rather] Would you rather grow up when your grandparents did or be a child again today? (Grandparents' time; Today again)
+D00349 [would_you_rather] Would you rather let your friends choose your new hobby, or let your parents choose your new look? (Friends pick hobby; Parents pick look)
+D00350 [would_you_rather] Would you rather have to justify every new hobby purchase to a child, or to your grandmother? (To a child; To grandmother)
+D00351 [would_you_rather] Would you rather let a five-year-old or a very keen uncle run your weekend? (Five-year-old; Keen uncle)
+D00352 [would_you_rather] Would you rather your mum reveal your childhood crush, or your best friend reveal your latest one? (Old crush; New crush)
+D00353 [would_you_rather] Would you rather have a family decision take three weeks, or be made by the loudest relative? (Three weeks; Loudest relative)
+D00354 [would_you_rather] Would you rather sit next to the loudest relative or the one with most questions? (Loudest; Most questions)
+D00355 [would_you_rather] Would you rather explain a meme to your grandparents, or have them explain it back wrong? (Explain it; Hear it back)
+D00356 [would_you_rather] Would you rather live near your partner's parents or yours for five years? (Theirs; Mine)
+D00357 [would_you_rather] Would you rather let your friends pick your nickname, or your grandparents pick your outfit? (Friends pick the name; Grandparents pick the outfit)
+D00358 [would_you_rather] Would you rather face a dating panel of your parents or your best friends? (Parents; Best friends)
+D00359 [would_you_rather] Would you rather your parents tell you they are proud, or ask you for advice? (Proud of me; Ask my advice)
+D00360 [would_you_rather] Would you rather your parents tell your baby stories, or your friends tell your recent ones? (Baby stories; Recent stories)
+D00361 [would_you_rather] Would you rather have a dad-joke reflex, or burst into opera when you're annoyed? (Dad jokes; Angry opera)
+D00362 [would_you_rather] Would you rather discover your parents' wild past, or keep imagining they were always sensible? (Discover it; Keep imagining)
+D00363 [would_you_rather] Would you rather your relatives swipe through every suitor, or interview each one over lunch? (Relatives screen; Lunch interview)
+D00364 [would_you_rather] Would you rather find your old diary, or find your parent's teenage one? (My old diary; My parent's diary)
+D00365 [would_you_rather] Would you rather borrow a grandparent's advice on love, or their tricks for winning arguments? (Love advice; Argument advice)
+D00366 [would_you_rather] Would you rather your parents trust you more, or understand you more? (Trust me more; Understand me more)
+D00367 [would_you_rather] Would you rather be asked about your love life by a relative weekly, or your savings daily? (Love life weekly; Savings daily)
+D00368 [would_you_rather] Would you rather learn what your parents whispered about your first partner, or about you? (About my partner; About me)
+D00369 [would_you_rather] Would you rather find a diary your parent wrote at your age, or one from their first romance? (At my age; First romance)
+D00370 [would_you_rather] Would you rather see your parents as children, or let them see you as a grandparent? (See them young; They see me old)
+D00371 [would_you_rather] Would you rather be proposed to quietly at home or boldly on stage? (Quietly at home; Boldly on stage)
+D00372 [would_you_rather] Would you rather lose every board game or be accused of cheating when you win? (Always lose; Always accused)
+D00373 [would_you_rather] Would you rather lose to a toddler at chess or to your gran at a video game? (Toddler at chess; Gran at gaming)
+D00374 [would_you_rather] Would you rather your card be declined on a date, or at your own farewell dinner? (On a date; At the farewell)
+D00375 [would_you_rather] Would you rather lose every board game or every argument to your partner? (Board games; Arguments)
+D00376 [would_you_rather] Would you rather be snowed in with a board game cheat or a nonstop gloater? (The cheat; The gloater)
+D00377 [would_you_rather] Would you rather be out first in every game, or survive and be targeted by everyone? (Out first; Targeted)
+D00378 [would_you_rather] Would you rather be caught practising a victory dance, or caught crying over losing a board game? (Victory dance; Board game tears)
+D00379 [would_you_rather] Would you rather move abroad for {partner_name}'s dream or wait a year, {player_name}? (Move now; Wait a year)
+D00380 [would_you_rather] Would you rather apologise first every time, or wait and risk never hearing one? (Always first; Wait and risk)
+D00381 [would_you_rather] Would you rather kiss with garlic breath on both sides, or wait a whole day for that kiss? (Garlic kiss now; Wait a day)
+D00382 [would_you_rather] Would you rather share a brain with your sibling for an hour, or a bathroom queue forever? (Shared brain; Endless queue)
+D00383 [would_you_rather] Would you rather keep your spot on the sofa forever, or always choose what's watched? (My spot; The choosing)
+D00384 [would_you_rather] Would you rather your family votes on your haircut, or your classmates vote on your bedroom? (Family picks hair; Classmates pick room)
+D00385 [would_you_rather] Would you rather have your stomach growl during every quiet moment, or your knees click on every stair? (Stomach growls; Knees click)
+D00386 [would_you_rather] Would you rather know you made your parents' lives easier, or made them more interesting? (Easier; More interesting)
+D00387 [would_you_rather] Would you rather be the family's tech support for life, or the family's lift service? (Tech support; Lift service)
+D00388 [would_you_rather] Would you rather live with a toaster that judges you, or a lift that announces your plans? (Judging toaster; Gossiping lift)
+D00389 [would_you_rather] Would you rather share one bedroom with your sibling, or share your entire wardrobe? (One bedroom; One wardrobe)
+D00390 [would_you_rather] Would you rather be banned from the kitchen for life, or be the only one allowed in it? (Banned; Only cook)
+D00391 [would_you_rather] Would you rather be told your cooking is "interesting", or your outfit is "brave"? (Interesting cooking; Brave outfit)
+D00392 [would_you_rather] Would you rather discover your friend only laughed politely for years, or only pretended to love your cooking? (Polite laughing; Fake food love)
+D00393 [would_you_rather] Would you rather your cooking or your driving be the family's favourite joke? (Cooking; Driving)
+D00394 [would_you_rather] Would you rather be the only one who can cook, or the only one who can drive? (Only cook; Only driver)
+D00395 [would_you_rather] Would you rather keep a goat in the kitchen or ducks in the bathtub? (Kitchen goat; Bathtub ducks)
+D00396 [would_you_rather] Would you rather have the group hear your honest review of their cooking, or their fashion? (Cooking; Fashion)
+D00397 [would_you_rather] Would you rather do every chore in a costume or every meal with oven gloves on? (Costume chores; Oven glove meals)
+D00398 [would_you_rather] Would you rather keep Grandma's recipe secret forever, or share it and have everyone copy it? (Keep it secret; Share it)
+D00399 [would_you_rather] Would you rather cook from a mystery recipe or build furniture without instructions together? (Mystery recipe; No instructions)
+D00400 [would_you_rather] Would you rather accidentally insult the cook, or pretend to love their meal every week? (Honest slip; Weekly act)
+D00401 [would_you_rather] Would you rather lose a cooking contest to a packet mix, or a memory game to grandpa? (Packet mix; Grandpa)
+D00402 [would_you_rather] Would you rather lose to the other pair at cooking or at parallel parking? (Cooking; Parking)
+D00403 [would_you_rather] {player_name}, would you rather leave behind a great story or a great recipe? (Story; Recipe)
+D00404 [would_you_rather] Would you rather be cooked for with love and little skill, or taken to eat something perfect? (Loving attempt; Perfect meal)
+D00405 [would_you_rather] Would you rather have a fridge that gives life advice, or a toaster that gossips? (Wise fridge; Gossiping toaster)
+D00406 [would_you_rather] Would you rather trade your best kissing skill for perfect cooking, or your cooking for perfect kissing? (Lose kissing; Lose cooking)
+D00407 [would_you_rather] Would you rather be judged by your bookshelf or by your fridge? (Bookshelf; Fridge)
+D00408 [would_you_rather] Would you rather have your tummy rumble in a silent library, or your shoe squeak all through a concert? (Library rumble; Concert squeak)
+D00409 [would_you_rather] Would you rather your partner control all the money or plan all the meals? (All the money; All the meals)
+D00410 [would_you_rather] Would you rather discuss money weekly or relatives weekly? (Money; Relatives)
+D00411 [would_you_rather] Would you rather quit both jobs for a year together or buy a tiny home? (Gap year; Tiny home)
+D00412 [would_you_rather] Would you rather be the friend who is always late, or always borrowing money? (Always late; Always borrowing)
+D00413 [would_you_rather] Would you rather ask a friend to return money, or never see that money again? (Ask for it; Lose it)
+D00414 [would_you_rather] Would you rather a box of old toys, or a box of family secrets? (Old toys; Family secrets)
+D00415 [would_you_rather] Would you rather only move like a chess knight, or only talk in questions? (Knight moves; Only questions)
+D00416 [would_you_rather] Would you rather appear in {target_name}'s museum as a hero or a cautionary tale? (Hero; Cautionary tale)
+D00417 [would_you_rather] Would you rather inherit your sibling's room, or their reputation as the favourite? (Their room; Favourite status)
+D00418 [would_you_rather] Would you rather tell your best friend their singing is flat, or join them every time? (Tell them; Join in)
+D00419 [would_you_rather] Would you rather have a toddler review your drawing, or a grandparent review your dancing? (Toddler on art; Grandparent on dancing)
+D00420 [would_you_rather] Would you rather learn ballroom dancing together or cooking from a fussy chef? (Ballroom; Fussy chef)
+D00421 [would_you_rather] Would you rather be the last to leave a dance floor or the first to ask for chai? (Last dancing; First for chai)
+D00422 [would_you_rather] Would you rather let your mum or your most childish friend pick your funeral playlist? (Mum picks; Childish friend picks)
+D00423 [would_you_rather] Would you rather have your partner write you a poem or choreograph a dance? (A poem; A dance)
+D00424 [would_you_rather] Would you rather your playlist be chosen by a five-year-old, or your grandpa? (Five-year-old; Grandpa)
+D00425 [would_you_rather] Would you rather be pulled into the dance circle, or be the only one clapping offbeat? (Dance circle; Offbeat clapping)
+D00426 [would_you_rather] Would you rather your brain play lift music, or commentate your every move? (Lift music; Commentary)
+D00427 [would_you_rather] Would you rather tell a friend their song is bad, or listen to it daily? (Tell them; Listen daily)
+D00428 [would_you_rather] Would you rather sing everything you say or dance everywhere you walk? (Sing it all; Dance everywhere)
+D00429 [would_you_rather] Would you rather give your honest review of dinner, or perform it through interpretive dance? (Honest review; Dance review)
+D00430 [would_you_rather] Would you rather have your cooking judged by your nan, or your dancing by little kids? (Nan judges food; Kids judge dancing)
+D00431 [would_you_rather] Would you rather be asked to solve maths aloud or to dance alone for guests? (Maths aloud; Solo dance)
+D00432 [would_you_rather] Would you rather have a tiny narrator describe your every move, or your own loud theme music? (Narrator; Theme music)
+D00433 [would_you_rather] Would you rather wear a paper crown all year or sing every time you enter a room? (Paper crown; Entrance song)
+D00434 [would_you_rather] Would you rather dance with your partner at eighty, or still argue playfully with them at eighty? (Still dancing; Still bickering)
+D00435 [would_you_rather] Would you rather be asked to dance alone by family, or recite a childhood poem? (Dance alone; Recite the poem)
+D00436 [would_you_rather] Would you rather have your family discover your old poetry, or your old dance routine? (Old poetry; Dance routine)
+D00437 [would_you_rather] Would you rather be serenaded terribly or painted terribly by your partner? (Terrible song; Terrible portrait)
+D00438 [would_you_rather] Would you rather have your friends roast you in a song, or draw you as a potato? (Roast song; Potato portrait)
+D00439 [would_you_rather] Would you rather hear your partner's honest rating of your dancing or your jokes? (Dancing; Jokes)
+D00440 [would_you_rather] Would you rather a road trip with one song on repeat, or total silence? (One song on repeat; Total silence)
+D00441 [would_you_rather] Would you rather every argument at home be settled by dancing, or by quiz? (Dance-off; Quiz-off)
+D00442 [would_you_rather] Would you rather sing the answer to every question today, or act it out silently? (Sing it; Act it out)
+D00443 [would_you_rather] Would you rather have your parents join your dance trend, or your slang? (Their dancing; Their slang)
+D00444 [would_you_rather] Would you rather ask your parents for a later curfew in song, or slideshow? (Ask in song; Ask with slideshow)
+D00445 [would_you_rather] Would you rather have your dance moves age with you, or stay stuck at sixteen forever? (Age with me; Stuck at sixteen)
+D00446 [would_you_rather] Would you rather have a fridge that comments on you or a toaster that sings? (Talking fridge; Singing toaster)
+D00447 [would_you_rather] Would you rather be famous for one terrible dance, or unknown with brilliant moves? (Famous and terrible; Unknown and brilliant)
+D00448 [would_you_rather] Would you rather sing your status update at work, or mime your request for a raise? (Sing the update; Mime the raise)
+D00449 [would_you_rather] Would you rather be followed by dramatic violin music, or a studio audience that goes "ooh"? (Violins; Studio audience)
+D00450 [would_you_rather] Would you rather have to whisper all weekend or sing all weekend? (Whisper; Sing)
+D00451 [would_you_rather] Would you rather challenge your parent to a dance battle, or an arm wrestle? (Dance battle; Arm wrestle)
+D00452 [would_you_rather] Would you rather {partner_name} wrote you a terrible song or no song, {player_name}? (Terrible song; No song)
+D00453 [would_you_rather] Would you rather your neighbour know your shower songs or your argument style? (Shower songs; Argument style)
+D00454 [would_you_rather] Would you rather discover your neighbours have theories about you, or a nickname for you? (Theories; A nickname)
+D00455 [would_you_rather] Would you rather sleep in a hammock on a pirate ship, or a bunk bed on the Moon? (Pirate hammock; Moon bunk)
+D00456 [would_you_rather] Would you rather sync sleep times for life or meal cravings for life? (Sleep times; Cravings)
+D00457 [would_you_rather] Would you rather have everyone hear your thoughts for one minute, or your dreams for one night? (Thoughts; Dreams)
+D00458 [would_you_rather] Would you rather dress your partner for date night, or let them dress you? (They dress me; I dress them)
+D00459 [would_you_rather] Would you rather have to sleep in the lift or climb eighteen flights with this group? (Sleep there; Climb together)
+D00460 [would_you_rather] Would you rather be someone's calm Sunday, or their exciting Friday night? (Calm Sunday; Exciting Friday)
+D00461 [would_you_rather] Would you rather a goose as your alarm clock, or your most dramatic friend? (A goose; Dramatic friend)
+D00462 [would_you_rather] Would you rather have your parents plan date night or join it? (Plan it; Join it)
+D00463 [would_you_rather] Would you rather be first at karaoke, or be the one who must close it? (Go first; Close the night)
+D00464 [would_you_rather] Would you rather lend your favourite hoodie for a month, or your charger for one night? (The hoodie; The charger)
+D00465 [would_you_rather] Would you rather talk in your sleep about secrets or laugh loudly all night? (Secret talking; Night laughing)
+D00466 [would_you_rather] Would you rather travel with someone who plans every hour or someone who packs at midnight? (Hourly planner; Midnight packer)
+D00467 [would_you_rather] {player_name}, would you rather be roasted at your own awards night or ignored at it? (Roasted; Ignored)
+D00468 [would_you_rather] Would you rather your alarm be a rooster in your room or an uncle with a trumpet? (Rooster; Trumpet uncle)
+D00469 [would_you_rather] Would you rather {partner_name} sang at dawn or hummed all night, {player_name}? (Sings at dawn; Hums at night)
+D00470 [would_you_rather] Would you rather sleep in a bunk bed with a sleep talker, or a midnight snacker? (Sleep talker; Midnight snacker)
+D00471 [would_you_rather] Would you rather snore like a tractor or sleep-walk to the fridge? (Tractor snore; Fridge walking)
+D00472 [would_you_rather] Would you rather get one big friend trip yearly, or weekly game nights? (Yearly trip; Weekly game night)
+D00473 [would_you_rather] Would you rather grow old next door to your friends, or meet yearly somewhere amazing? (Next door; Yearly adventure)
+D00474 [would_you_rather] Would you rather sing karaoke sober to a silent room, or judge your boss's karaoke honestly? (Silent room; Judge the boss)
+D00475 [would_you_rather] Would you rather your best friend become your manager, or become your manager's best friend? (Friend as boss; Boss's new friend)
+D00476 [would_you_rather] Would you rather get butterflies every time you meet, or feel completely safe? (Butterflies; Safe)
+D00477 [would_you_rather] Would you rather your partner meet your most embarrassing relative first, or your most honest friend? (Embarrassing relative; Honest friend)
+D00478 [would_you_rather] Would you rather introduce someone and forget their name, or forget you have already met? (Forgotten name; Forgotten meeting)
+D00479 [would_you_rather] Would you rather work side by side daily or meet fresh each evening? (Side by side; Meet each evening)
+D00480 [would_you_rather] Would you rather wait at a slow kettle with your boss, or ride ten floors with your ex? (Kettle with boss; Lift with ex)
+D00481 [would_you_rather] Would you rather be locked in a museum with your boss or your noisiest relative? (Boss; Relative)
+D00482 [would_you_rather] Would you rather be the office gossip, or the only person nobody tells anything? (The gossip; Told nothing)
+D00483 [would_you_rather] {player_name}, would you rather have {sibling_name} as your campaign manager or your opponent? (Manager; Opponent)
+D00484 [would_you_rather] Would you rather meet the right person at the wrong time, or the wrong one at a perfect time? (Wrong time; Wrong person)
+D00485 [would_you_rather] Would you rather your boss hear your impression of them, or catch you rehearsing your resignation? (Hear the impression; Catch the rehearsal)
+D00486 [would_you_rather] Would you rather rewatch your first meeting or your first kiss from the outside? (First meeting; First kiss)
+D00487 [would_you_rather] Would you rather meet your date's whole family by surprise, or run into your ex together? (Surprise family; Run into ex)
+D00488 [would_you_rather] Would you rather meet your idol with spinach in your teeth or a squeaky voice? (Spinach smile; Squeaky voice)
+D00489 [would_you_rather] Would you rather meet your partner again as strangers or as childhood friends? (Strangers; Childhood friends)
+D00490 [would_you_rather] Would you rather be trapped in a lift with your boss or your most talkative relative? (With the boss; With the relative)
+D00491 [would_you_rather] Would you rather call your boss Mum in a meeting, or wave goodbye and then share the lift? (Call boss Mum; Shared lift)
+D00492 [would_you_rather] Would you rather argue loudly for a minute or sulk all day? Which is {player_name}, according to {partner_name}? (Loud minute; Quiet sulk)
+D00493 [would_you_rather] Would you rather be needed more by your partner or admired more? (Needed more; Admired more)
+D00494 [would_you_rather] Would you rather your family adopt your best friend, or your best friend's family adopt you? (Adopt my friend; Adopt me)
+D00495 [would_you_rather] Would you rather your families adored {partner_name} or your friends did, {player_name}? (Families; Friends)
+D00496 [would_you_rather] Would you rather replay your couple's worst argument or your most awkward date aloud? (Worst argument; Awkward date)
+D00497 [would_you_rather] Would you rather plan a perfect date that goes wrong, or have a lazy one that goes perfectly? (Ambitious disaster; Lazy success)
+D00498 [would_you_rather] Would you rather let this group write your dating bio, or your job application? (Dating bio; Job application)
+D00499 [would_you_rather] Would you rather be the couple who arrives first or the one who never leaves? (Arrive first; Never leave)
+D00500 [would_you_rather] Would you rather hear what people say when you leave, or what they stop saying when you arrive? (After I leave; Before I arrive)
+D00501 [would_you_rather] Would you rather have your family tell guests your baby stories or act them out? (Tell them; Act them)
+D00502 [would_you_rather] Would you rather a dragon babysit you, or you babysit a very small dragon? (Dragon babysits me; I babysit it)
+D00503 [would_you_rather] Would you rather judge a baking contest of five-year-olds, or dads? (Five-year-olds; Dads)
+D00504 [would_you_rather] Would you rather announce your bank balance, or your most pointless purchase this year? (Bank balance; Pointless purchase)
+D00505 [would_you_rather] Would you rather your friends adore your partner more than you or barely notice them? (Adore them more; Barely notice)
+D00506 [would_you_rather] Would you rather be beaten at your own hobby by a child, or by your partner's first try? (By a child; By partner)
+D00507 [would_you_rather] Would you rather your partner befriend your most annoying friend or dislike your closest? (Befriend the annoying; Dislike the closest)
+D00508 [would_you_rather] Would you rather keep every memory of your beginning or every memory of this year? (The beginning; This year)
+D00509 [would_you_rather] Would you rather your friends heard your baby voice or your bickering voice? (Baby voice; Bickering voice)
+D00510 [would_you_rather] Would you rather learn who in the family keeps the biggest secret, or what it is? (Who keeps it; What it is)
+D00511 [would_you_rather] Would you rather always speak a bit too loudly or laugh two seconds late? (Too loud; Late laugh)
+D00512 [would_you_rather] Would you rather pick a friend's future job, or let them pick yours blindfolded? (I pick theirs; They pick mine)
+D00513 [would_you_rather] Would you rather own a parrot that repeats your excuses, or your boasts? (Repeats excuses; Repeats boasts)
+D00514 [would_you_rather] Would you rather your talent act get pity applause, or honest booing from friends? (Pity applause; Honest booing)
+D00515 [would_you_rather] Would you rather your friends agree you are dramatic, or agree you are boring? (Dramatic; Boring)
+D00516 [would_you_rather] Would you rather your ex says you were boring, or says you were too much? (Boring; Too much)
+D00517 [would_you_rather] Would you rather survive with a bossy expert or a cheerful fool? (Bossy expert; Cheerful fool)
+D00518 [would_you_rather] Would you rather have to skip everywhere, or finish every sentence with a bow? (Skip everywhere; Bow after sentences)
+D00519 [would_you_rather] Would you rather accidentally hug the interviewer or bow to them? (Hug; Bow)
+D00520 [would_you_rather] Would you rather have your whole friend group share one brain cell, or take turns being the adult? (One brain cell; Turns as adult)
+D00521 [would_you_rather] Would you rather be quietly rich or briefly famous together? {partner_name} chooses, {player_name} predicts. (Quietly rich; Briefly famous)
+D00522 [would_you_rather] Would you rather flirt brilliantly but only by accident, or badly but completely on purpose? (Brilliant accident; Bad on purpose)
+D00523 [would_you_rather] Would you rather your partner be bluntly honest or brilliantly gentle? (Blunt honesty; Gentle words)
+D00524 [would_you_rather] Would you rather have your robot butler panic or lie during a crisis? (Panic; Lie)
+D00525 [would_you_rather] Would you rather be the friend who is always late or the one who always cancels? (Always late; Always cancels)
+D00526 [would_you_rather] Would you rather be the eldest who carried everyone, or the youngest nobody took seriously? (Tired eldest; Ignored youngest)
+D00527 [would_you_rather] Would you rather be your friends' cautionary tale, or their least interesting story? (Cautionary tale; Boring story)
+D00528 [would_you_rather] Would you rather hear "you have changed" from a friend, or "you have not changed at all"? (Changed; Not at all)
+D00529 [would_you_rather] Would you rather your partner always cheer you up or always sit with you in it? (Cheer me up; Sit with me)
+D00530 [would_you_rather] Would you rather give a speech in a chicken costume or whisper it in normal clothes? (Chicken costume; Whisper it)
+D00531 [would_you_rather] Would you rather reveal your most childish comfort item, or your most childish way to sulk? (Comfort item; Sulking style)
+D00532 [would_you_rather] Would you rather have met as children or later than you did, {player_name} and {partner_name}? (As children; Later)
+D00533 [would_you_rather] Would you rather trip while walking up for an award, or clap alone at the wrong moment? (Trip on the way up; Clap alone)
+D00534 [would_you_rather] Would you rather be voted off first or win and have nobody clap? (Voted off first; Win in silence)
+D00535 [would_you_rather] Would you rather every couple here got a free weekend or a free cleaner? (Free weekend; Free cleaner)
+D00536 [would_you_rather] Would you rather your date split the bill to the coin, or insist on paying and mention it? (Exact split; Pays and reminds)
+D00537 [would_you_rather] Would you rather come across as boring but kind, or exciting but a bit much? (Boring and kind; A bit much)
+D00538 [would_you_rather] Would you rather be caught practising a flirty smile, or rehearsing a comeback in the mirror? (Flirty smile; Comeback practice)
+D00539 [would_you_rather] Would you rather retire early and simple or late and comfortable? {player_name} and {partner_name}, on three. (Early and simple; Late and comfy)
+D00540 [would_you_rather] Would you rather share a desk with a loud typist or a constant sigher? (Loud typist; Constant sigher)
+D00541 [would_you_rather] Would you rather be the only one in costume, or the only one without one? (Only one dressed up; Only one not)
+D00542 [would_you_rather] Would you rather stay your current age for three years, or jump ahead three? (Stay put; Jump ahead)
+D00543 [would_you_rather] Would you rather {player_name} cut your hair or pick your outfit? (Cut my hair; Pick my outfit)
+D00544 [would_you_rather] Would you rather admit you were wrong daily or never win another argument? (Admit daily; Never win)
+D00545 [would_you_rather] Would you rather be told "I told you so" daily or "when I was your age"? (I told you so; When I was your age)
+D00546 [would_you_rather] Would you rather your partner knew every white lie or every daydream of yours? (White lies; Daydreams)
+D00547 [would_you_rather] Would you rather {player_name} be your survival partner or your defence lawyer? (Survival partner; Lawyer)
+D00548 [would_you_rather] Would you rather your sibling be the favourite openly, or secretly while everyone denies it? (Open favourite; Secret favourite)
+D00549 [would_you_rather] Would you rather have {partner_name} always dependable or always surprising, {player_name}? (Dependable; Surprising)
+D00550 [would_you_rather] Would you rather live in a house built by {player_name} or designed by the youngest? (Built by them; Designed by the youngest)
+D00551 [would_you_rather] Would you rather run the group's gossip desk, or be told absolutely nothing ever? (Official gossip; Told nothing)
+D00552 [would_you_rather] Would you rather {player_name} and {partner_name} shared one wardrobe or one tiny desk? (One wardrobe; One desk)
+D00553 [would_you_rather] Would you rather admit you never finished the book, or bluff through the whole discussion? (Admit it; Bluff)
+D00554 [would_you_rather] Would you rather marry someone who reloads your dishwasher, or someone who never loads it? (Reloader; Never loads)
+D00555 [would_you_rather] Would you rather burp like a lion or giggle like a dolphin? (Lion burp; Dolphin giggle)
+D00556 [would_you_rather] Would you rather all your friends move at half speed, or talk at double speed? (Half speed; Double speed)
+D00557 [would_you_rather] Would you rather friends tell you their doubts about your partner or stay quiet? (Tell me; Stay quiet)
+D00558 [would_you_rather] Would you rather run into the friend who drifted, or the one you pretended to be busy for? (The drifted one; The dodged one)
+D00559 [would_you_rather] Would you rather drift apart from a friend slowly, or have one huge fight and end it? (Slow drift; One big fight)
+D00560 [would_you_rather] Would you rather every kiss make a squeak or a drum roll? (Squeak; Drum roll)
+D00561 [would_you_rather] Would you rather be excellent at a hobby you find dull, or terrible at the one you love? (Dull but great; Loved but terrible)
+D00562 [would_you_rather] Would you rather be handed the last word or the last dumpling tonight? (Last word; Last dumpling)
+D00563 [would_you_rather] Would you rather be the slowest eater at every table, or the first to finish and stare? (Slowest; First and staring)
+D00564 [would_you_rather] Would you rather a parrot repeat your secrets, or a toddler repeat your complaints? (Secret parrot; Echo toddler)
+D00565 [would_you_rather] Would you rather end every sentence with a family saying or a sound effect? (Family saying; Sound effect)
+D00566 [would_you_rather] Would you rather learn what your best friend first thought of you, or what they'll say at eighty? (First thought; At eighty)
+D00567 [would_you_rather] Would you rather sneeze during a moment of silence, or giggle and fail to stop? (Huge sneeze; Endless giggle)
+D00568 [would_you_rather] Would you rather have everyone's honest opinion of you once, or never at all? (Hear it once; Never)
+D00569 [would_you_rather] Would you rather your friends write your gravestone joke, or your ex write your life story? (Friends' joke; Ex's version)
+D00570 [would_you_rather] Would you rather win every argument by sulking, or lose every one with excellent points? (Win by sulking; Lose brilliantly)
+D00571 [would_you_rather] Would you rather be the friend with the longest excuses, or the one with the most dramatic exits? (Long excuses; Dramatic exits)
+D00572 [would_you_rather] Would you rather eat {player_name}'s experiment or wash up after it? (Eat it; Wash up)
+D00573 [would_you_rather] Would you rather have your partner flirt only in whispers or only with their eyebrows? (Whispers; Eyebrows)
+D00574 [would_you_rather] Would you rather a friend confess they let you win, or faked liking your gift? (Let me win; Faked liking it)
+D00575 [would_you_rather] Would you rather keep a dream as a lovely fantasy, or try it and be only average? (Keep the fantasy; Be average)
+D00576 [would_you_rather] Would you rather run a farm together or a detective agency? (Farm; Detective agency)
+D00577 [would_you_rather] Would you rather inherit your mother's worrying, or your father's way of telling stories? (The worrying; The stories)
+D00578 [would_you_rather] Would you rather your partner guess your feelings or ask about them every time? (Guess; Ask)
+D00579 [would_you_rather] Would you rather sneeze every time you fib, or hiccup every time you brag? (Sneeze at fibs; Hiccup at brags)
+D00580 [would_you_rather] Would you rather have one perfect anniversary or fifty chaotic ones you laugh about? (One perfect; Fifty chaotic)
+D00581 [would_you_rather] Would you rather {partner_name} cried at adverts or giggled during sad films, {player_name}? (Cries at adverts; Giggles at sad films)
+D00582 [would_you_rather] Would you rather be a genius who talks like a toddler, or sound brilliant and know nothing? (Toddler genius; Fancy fool)
+D00583 [would_you_rather] Would you rather be banned from giving advice, or forced to follow all of your own? (No advice; Follow my own)
+D00584 [would_you_rather] Would you rather be voted most forgettable at reunion, or most remembered for one incident? (Forgettable; The incident)
+D00585 [would_you_rather] Would you rather your friends nominate you for Most Dramatic or Most Forgettable? (Most Dramatic; Most Forgettable)
+D00586 [would_you_rather] Would you rather be the friend who books everything, or the one who is always forgiven for forgetting? (Books everything; Always forgiven)
+D00587 [would_you_rather] Would you rather get back a lost object or a forgotten memory? (Lost object; Forgotten memory)
+D00588 [would_you_rather] Would you rather freestyle rap about your family, or about your friends, right now? (Rap the family; Rap the friends)
+D00589 [would_you_rather] Would you rather remember every tiny detail, or forget endings so every story stays fresh? (Perfect memory; Fresh endings)
+D00590 [would_you_rather] Would you rather be told you are attractive, or be told you are the funniest person there? (Attractive; Funniest)
+D00591 [would_you_rather] Would you rather be asked to "say something funny" daily, or "do that voice" at every gathering? (Be funny; Do the voice)
+D00592 [would_you_rather] Would you rather your gift is re-gifted back to you, or opened with a fake smile? (Re-gifted to me; Fake smile)
+D00593 [would_you_rather] Would you rather hear every couple's group gossip about you or never know? (Hear it all; Never know)
+D00594 [would_you_rather] Would you rather be the last to hear all gossip, or hear it first and never repeat it? (Hear it last; Never repeat)
+D00595 [would_you_rather] Would you rather your partner remember tiny details, or be brilliant at grand surprises? (Tiny details; Grand surprises)
+D00596 [would_you_rather] Would you rather hear Grandpa's best story one more time, or finally hear one he never told? (The best one again; A secret one)
+D00597 [would_you_rather] Would you rather grow up faster and be free, or stay this age a little longer? (Grow up; Stay longer)
+D00598 [would_you_rather] Would you rather your stomach growl during a confession of love, or during a job interview? (During confession; During interview)
+D00599 [would_you_rather] Would you rather host guests every weekend or never? {partner_name} answers after {player_name} guesses. (Every weekend; Never)
+D00600 [would_you_rather] Would you rather have {player_name} choose your outfit or your haircut style? (Choose my outfit; Choose my haircut)
+D00601 [would_you_rather] Would you rather be a giant's hairdresser, or an ant's personal chef? (Giant's hair; Ant's chef)
+D00602 [would_you_rather] Would you rather look after your sibling's hamster and lose it, or their diary and lose it? (Lose hamster; Lose diary)
+D00603 [would_you_rather] Would you rather hug someone who wanted a handshake, or the other way round? (Hug a handshaker; Handshake a hugger)
+D00604 [would_you_rather] Would you rather be the one who falls first or the one who falls harder? (First; Harder)
+D00605 [would_you_rather] Would you rather hear what your friends say when you leave, or never leave first? (Hear it; Never leave first)
+D00606 [would_you_rather] Would you rather never get goodbye kisses or never get hello kisses again? (No goodbye kisses; No hello kisses)
+D00607 [would_you_rather] Would you rather your sibling be the favourite and admit it, or you be the favourite and hide it? (Sibling admits it; I hide it)
+D00608 [would_you_rather] Would you rather be asked "why should we hire you" or "why are you like this"? (Why hire me; Why like this)
+D00609 [would_you_rather] Would you rather correct a confident friend mid story, or let the lie become family history? (Correct them; Let it stand)
+D00610 [would_you_rather] Would you rather your partner find you hottest when you are concentrating, or when you are annoyed? (Concentrating; Annoyed)
+D00611 [would_you_rather] Would you rather marry quietly twice or hugely once? {player_name} predicts {partner_name}. (Quietly twice; Hugely once)
+D00612 [would_you_rather] Would you rather your partner always be early or always be hungry? (Always early; Always hungry)
+D00613 [would_you_rather] Would you rather look five years older and be listened to, or younger and be ignored? (Older and heard; Younger and ignored)
+D00614 [would_you_rather] Would you rather hear your friends imitate your laugh, or your walk, for a full minute? (My laugh; My walk)
+D00615 [would_you_rather] Would you rather friends imitate your couple voice or your couple arguments? (Our couple voice; Our arguments)
+D00616 [would_you_rather] Would you rather do your best impression of someone here, or let them do yours? (I impersonate; They impersonate)
+D00617 [would_you_rather] Would you rather your younger self be impressed by your life, or relieved by it? (Impressed; Relieved)
+D00618 [would_you_rather] Would you rather renew your first date exactly, or invent a better one with what you know? (Repeat it; Improve it)
+D00619 [would_you_rather] Would you rather inherit your mum's worrying or your dad's jokes? (Mum's worrying; Dad's jokes)
+D00620 [would_you_rather] Would you rather accidentally insult a host's decor, or their baby's name? (Insult the decor; Insult the name)
+D00621 [would_you_rather] Would you rather forget a name mid introduction, or confidently introduce someone with the wrong one? (Forget it; Use wrong name)
+D00622 [would_you_rather] Would you rather tell your friend their new hobby bores you, or join it for a year? (Tell them; Join for a year)
+D00623 [would_you_rather] Would you rather lose your keepsakes or your inside jokes? Do {player_name} and {partner_name} agree? (Keepsakes; Inside jokes)
+D00624 [would_you_rather] Would you rather be the adult who kills the spider, or the one who screams usefully? (Kill the spider; Scream usefully)
+D00625 [would_you_rather] Would you rather be named best flirt or best kisser by a very honest panel? (Best flirt; Best kisser)
+D00626 [would_you_rather] Would you rather be the better kisser in the relationship, or have the better one as your partner? (Be the better; Date the better)
+D00627 [would_you_rather] Would you rather have a law named after your worst habit or your best joke? (Worst habit; Best joke)
+D00628 [would_you_rather] Would you rather give up goodbye kisses or lazy morning cuddles for a month? (Goodbye kisses; Morning cuddles)
+D00629 [would_you_rather] Would you rather lean in for a kiss and get a handshake, or give the handshake yourself? (Rejected lean; Gave handshake)
+D00630 [would_you_rather] Would you rather be legally required to rhyme or to whisper on Sundays? (Rhyme; Whisper)
+D00631 [would_you_rather] Would you rather be a legend with the facts wrong or forgotten with the facts right? (Wrong legend; Right and quiet)
+D00632 [would_you_rather] Would you rather be a bad liar your friends love, or a brilliant liar nobody fully trusts? (Bad liar; Great liar)
+D00633 [would_you_rather] Would you rather know why your last crush never liked you back, or stay blissfully unaware? (Know why; Stay unaware)
+D00634 [would_you_rather] Would you rather give up being right, or give up being liked? (Being right; Being liked)
+D00635 [would_you_rather] Would you rather live with someone always early or someone always starving? (Always early; Always starving)
+D00636 [would_you_rather] Would you rather clap a little too long, or stand up to applaud completely alone? (Last clapper; Lone stander)
+D00637 [would_you_rather] Would you rather be the only one in costume, or the only one who forgot it was themed? (Lone costume; Forgot theme)
+D00638 [would_you_rather] Would you rather be the one who says I love you first, or the one who says it best? (Say it first; Say it best)
+D00639 [would_you_rather] Would you rather a date ended with one perfect kiss, or a long walk full of almost-kisses? (One perfect kiss; Many almost-kisses)
+D00640 [would_you_rather] Would you rather tell your family you are changing careers, or that you are never marrying? (Career change; Never marrying)
+D00641 [would_you_rather] Would you rather let a friend answer for you all day, or order your every meal? (Speak for me; Order for me)
+D00642 [would_you_rather] Would you rather fall for someone again from the start, or keep every memory you have together? (Fall again; Keep memories)
+D00643 [would_you_rather] Would you rather be irresistible only on Mondays, or mildly attractive all week? (Irresistible Mondays; Mild all week)
+D00644 [would_you_rather] Would you rather hear everyone's first impression of you, or give yours of them? (Hear theirs; Give mine)
+D00645 [would_you_rather] Would you rather be praised for your sibling's work, or have them praised for yours? (I get theirs; They get mine)
+D00646 [would_you_rather] Would you rather hear "I am proud of you" or "I missed you" tonight? (Proud of you; Missed you)
+D00647 [would_you_rather] Would you rather forget your speech or give someone else's by mistake? (Forget it; Wrong speech)
+D00648 [would_you_rather] Would you rather have one hour of undivided attention daily, or one whole weekend monthly? (Daily hour; Monthly weekend)
+D00649 [would_you_rather] Would you rather your love story be a musical or a slow documentary? (Musical; Documentary)
+D00650 [would_you_rather] Would you rather keep the mystery or know every thought your partner has? (Mystery; Every thought)
+D00651 [would_you_rather] Would you rather list "expert napper" on a job form or "professional worrier"? (Expert napper; Professional worrier)
+D00652 [would_you_rather] Would you rather be driven by the most nervous or the most lost person here? (Most nervous; Most lost)
+D00653 [would_you_rather] Would you rather have six siblings for a week, or none for a year? (Six for a week; None for a year)
+D00654 [would_you_rather] Would you rather your best comeback arrived a day late, or your worst arrived instantly? (Late genius; Instant nonsense)
+D00655 [would_you_rather] Would you rather be the only one in fancy dress, or the only one not? (Only costume; Only normal)
+D00656 [would_you_rather] Would you rather have your dream job far away, or an okay one near friends? (Dream job far; Okay job near)
+D00657 [would_you_rather] Would you rather a friend copy your outfit and look better, or copy your joke and get laughs? (Outfit; Joke)
+D00658 [would_you_rather] Would you rather get a full-house ovation or one slow clap from someone you fancy? (Full house; One slow clap)
+D00659 [would_you_rather] Would you rather pack for a trip in one minute, or let your sibling pack? (One-minute packing; Sibling packs)
+D00660 [would_you_rather] Would you rather hear a painful truth at once or a gentle one too late? (Painful now; Gentle late)
+D00661 [would_you_rather] Would you rather share every hobby or keep totally separate passions? (Share everything; Separate passions)
+D00662 [would_you_rather] Would you rather know the exact moment you will peak, or believe the best is always ahead? (Know the peak; Keep believing)
+D00663 [would_you_rather] Would you rather be chased by a friendly pig or stared at by twelve chickens? (Friendly pig; Twelve chickens)
+D00664 [would_you_rather] Would you rather paint each other's portraits or cut each other's hair? (Paint portraits; Cut hair)
+D00665 [would_you_rather] Would you rather your partner read your old diary or watch you practise flirting? (Old diary; Flirting practice)
+D00666 [would_you_rather] Would you rather be voted most dramatic or most predictable by this group? (Most dramatic; Most predictable)
+D00667 [would_you_rather] Would you rather your partner remember every date or every little preference? (Every date; Every preference)
+D00668 [would_you_rather] Would you rather be able to replay your first hello or preview your silver anniversary? (First hello; Silver anniversary)
+D00669 [would_you_rather] Would you rather relive your first kiss or preview your fiftieth anniversary? (First kiss; Fiftieth anniversary)
+D00670 [would_you_rather] Would you rather your crush be your quiz partner or your rival for the final prize? (Partner; Rival)
+D00671 [would_you_rather] Would you rather be proposed to quietly at home or loudly with all your friends? (Quietly at home; Loudly with friends)
+D00672 [would_you_rather] Would you rather propose a toast with no plan or take questions from the whole room? (Toast; Questions)
+D00673 [would_you_rather] Would you rather have a shared silly nickname everyone hears, or a sweet one nobody knows? (Public silly; Secret sweet)
+D00674 [would_you_rather] Would you rather be proposed to with a ridiculous pun, or a shaky speech from memory? (Ridiculous pun; Shaky speech)
+D00675 [would_you_rather] Would you rather be the friend who laughs before the punchline, or asks what it meant? (Laughs early; Asks after)
+D00676 [would_you_rather] Would you rather push a pull door with everyone watching, or trip on a flat floor? (Push a pull door; Trip on nothing)
+D00677 [would_you_rather] Would you rather explain your tears at an advert, or your rage at a jar lid? (Advert tears; Jar rage)
+D00678 [would_you_rather] Would you rather receive a handwritten note weekly or one huge surprise yearly? (Weekly note; Yearly surprise)
+D00679 [would_you_rather] Would you rather redo your worst interview or your worst first date on live television? (Interview; First date)
+D00680 [would_you_rather] Would you rather reenact your first kiss or your first argument for everyone? (First kiss; First argument)
+D00681 [would_you_rather] Would you rather relive your worst date or hear {partner_name} narrate it, {player_name}? (Relive it; Hear it)
+D00682 [would_you_rather] Would you rather admit every white lie or relive every terrible flirt? (Admit lies; Relive flirts)
+D00683 [would_you_rather] Would you rather retell how you met or how you last argued to this table? (How we met; Last argument)
+D00684 [would_you_rather] Would you rather discover your family is secretly royal, or secretly retired spies? (Royals; Spies)
+D00685 [would_you_rather] Would you rather be joined by a ribbon to your best friend all day, or only speak through notes? (Ribbon; Notes only)
+D00686 [would_you_rather] Would you rather compliment everyone in the room, or roast yourself for one full minute? (Compliment everyone; Roast myself)
+D00687 [would_you_rather] Would you rather swap rooms with your sibling for a year, or swap wardrobes for a month? (Swap rooms; Swap wardrobes)
+D00688 [would_you_rather] Would you rather be crowned ruler of this room or its official jester? (Ruler; Jester)
+D00689 [would_you_rather] Would you rather smell faintly of onions at an interview, or wear two different shoes? (Onion scent; Odd shoes)
+D00690 [would_you_rather] Would you rather every "we should catch up" became instantly scheduled, or legally cancelled? (Instantly scheduled; Legally cancelled)
+D00691 [would_you_rather] Would you rather have your sensible friend go wild for a year, or your wild friend turn sensible? (Sensible goes wild; Wild turns sensible)
+D00692 [would_you_rather] Would you rather your best friend finished your sentences or your snacks? (Sentences; Snacks)
+D00693 [would_you_rather] Would you rather discover a hidden talent at seventy, or a secret admirer at thirty? (Late talent; Secret admirer)
+D00694 [would_you_rather] Would you rather your family know your real struggles, or think you are doing brilliantly? (Know the truth; Think I shine)
+D00695 [would_you_rather] Would you rather ride in your dad's shirt pocket all day, or be a giant and carry him in yours? (Ride in his pocket; Carry him)
+D00696 [would_you_rather] Would you rather tell a friend their surprise is ruined, or act shocked badly? (Confess; Fake shock)
+D00697 [would_you_rather] Would you rather keep the friend who tells hard truths, or the one who always takes your side? (Hard truths; Takes my side)
+D00698 [would_you_rather] Would you rather be needed by your partner or simply chosen every day? (Needed; Chosen)
+D00699 [would_you_rather] Would you rather your date laugh like a siren, or never laugh at your jokes? (Siren laugh; No laughs)
+D00700 [would_you_rather] Would you rather argue fast and forget or talk slowly and understand? (Argue fast; Talk slowly)
+D00701 [would_you_rather] Would you rather flirt badly and be found adorable, or flirt smoothly and be found suspicious? (Bad but adorable; Smooth but suspicious)
+D00702 [would_you_rather] Would you rather have your laugh imitated by your friends, or your sneeze? (The laugh; The sneeze)
+D00703 [would_you_rather] Would you rather your partner narrate your virtues to everyone or your snores to friends? (Virtues to everyone; Snores to friends)
+D00704 [would_you_rather] Would you rather your partner solve your problem or just sit with you? (Solve it; Sit with me)
+D00705 [would_you_rather] Would you rather be someone's first big love, or their last one? (First love; Last love)
+D00706 [would_you_rather] Would you rather have spaghetti day with no forks or soup day with tiny spoons? (No forks; Tiny spoons)
+D00707 [would_you_rather] Would you rather be known for terrible directions, or for spoiling every ending by accident? (Bad directions; Spoilers)
+D00708 [would_you_rather] Would you rather your couple's arguments had a live studio audience or commentators? (Audience; Commentators)
+D00709 [would_you_rather] Would you rather style {partner_name} for a week, {player_name}, or be styled? (I style them; They style me)
+D00710 [would_you_rather] Would you rather swap surnames or invent a new one, {player_name} and {partner_name}? (Swap; Invent one)
+D00711 [would_you_rather] Would you rather your whole family swapped ages for a day, or swapped names for a month? (Swap ages; Swap names)
+D00712 [would_you_rather] Would you rather be teased all evening or complimented until you hide? (Teased; Complimented)
+D00713 [would_you_rather] Would you rather share a bed with a kicker or a blanket thief? (The kicker; The blanket thief)
+D00714 [would_you_rather] Would you rather be remembered for one brave act or a thousand small kindnesses? (One brave act; Small kindnesses)
+D00715 [would_you_rather] Would you rather your ex thrive dramatically, or ask your advice about their new partner? (Ex thrives; Ex wants advice)
+D00716 [would_you_rather] Would you rather get breakfast in bed made badly, or a tidy home with no speech? (Bad breakfast; Silent tidy)
+D00717 [would_you_rather] Would you rather tidy {sibling_name}'s side or let them "tidy" yours? (Tidy theirs; Let them)
+D00718 [would_you_rather] Would you rather laugh at a joke you did not hear, or ask for it three times? (Fake laugh; Ask again)
+D00719 [would_you_rather] Would you rather live next door to your best couple friends or travel with them? (Next door; Travel together)
+D00720 [would_you_rather] Would you rather your crush watch you struggle with tiny weights, or fall off a treadmill? (Tiny weights; Treadmill fall)
+D00721 [would_you_rather] Would you rather have friends drop in unannounced or in-laws stay a fortnight announced? (Surprise friends; Planned in-laws)
+D00722 [would_you_rather] Would you rather be the reason the trip was cancelled, or the reason it was unbearable? (Cancelled it; Ruined it)
+D00723 [would_you_rather] Would you rather pay a fine for every unnecessary "sorry", or every fake laugh? (Fine per sorry; Fine per fake laugh)
+D00724 [would_you_rather] Would you rather score the winning goal unseen, or miss it with everyone watching? (Score unseen; Miss with everyone watching)
+D00725 [would_you_rather] Would you rather wave at someone who never sees you or be waved at by someone you cannot place? (Unseen wave; Mystery wave)
+D00726 [would_you_rather] Would you rather sit at the children's table forever or make speeches at the grown-ups' table? (Children's table; Speeches)
+D00727 [would_you_rather] Would you rather get a hug or a plan when upset? {player_name}, answer for {partner_name}. (A hug; A plan)
+D00728 [would_you_rather] Would you rather reach ninety as the village gossip, or as the village grump? (Gossip; Grump)
+D00729 [would_you_rather] Would you rather pass a law against slow walkers, or against people who stop at escalator ends? (Slow walkers; Escalator stoppers)
+D00730 [would_you_rather] Would you rather share a brain with your best friend for a day, or one wardrobe all year? (Shared brain; Shared wardrobe)
+D00731 [would_you_rather] Would you rather slow mornings with no plans or one wild evening a month? (Slow mornings; Wild evening)
+D00732 [would_you_rather] Would you rather your vanity be your hair, and lose it, or your wit, and lose it? (Lose the hair; Lose the wit)
+D00733 [would_you_rather] Would you rather be the one chasing or the one being wooed all over again? (Chasing; Being wooed)
+D00734 [would_you_rather] Would you rather have your partner fight you for the blanket, or wrap you in it first? (Blanket battle; Wrapped first)
+D00735 [would_you_rather] Would you rather introduce yourself like a wrestler, or say goodbye like a sad opera singer? (Wrestler hello; Opera goodbye)
+D00736 [would_you_rather] Would you rather your house rules are written by a five-year-old, or your grandad? (Five-year-old; Grandad)
+D00737 [would_you_rather] Would you rather get one love letter every year, or a small soft compliment every day? (Yearly letter; Daily compliment)
+D00738 [would_you_rather] Would you rather arrive at a party in costume alone, or plain among costumes? (Only one in costume; Only one without)
+D00739 [would_you_rather] Would you rather sing happy birthday alone, or clap far too early while others are still singing? (Sing alone; Clap early)
+D00740 [would_you_rather] Would you rather sing happy birthday solo, or be sung to for five minutes? (Sing it solo; Endure five minutes)
+D00741 [would_you_rather] Would you rather be known for leaving parties early, or for never taking the hint to leave? (Early exit; Never leaving)
+D00742 [would_you_rather] Would you rather spend your prize on one big party or many small dinners with these people? (One party; Many dinners)
+D00743 [would_you_rather] Would you rather {partner_name} forgot your birthday, {player_name}, or you forgot theirs? (They forget mine; I forget theirs)
+D00744 [would_you_rather] Would you rather wear your parent's old outfit to a party, or have them wear yours? (I wear theirs; They wear mine)
+D00745 [would_you_rather] Would you rather learn you've mispronounced a friend's name for years, or had their birthday wrong? (Name; Birthday)
+D00746 [would_you_rather] Would you rather DJ a party with only nursery songs, or only adverts' jingles? (Nursery songs; Advert jingles)
+D00747 [would_you_rather] Would you rather admit you forgot their birthday, or fake a surprise that is visibly panic? (Admit it; Panic surprise)
+D00748 [would_you_rather] Would you rather have {player_name} pack your suitcase or plan your birthday? (Pack my case; Plan my birthday)
+D00749 [would_you_rather] Would you rather mispronounce a friend's surname forever or forget their birthday once? (Say it wrong; Forget once)
+D00750 [would_you_rather] Would you rather host a party for twenty toddlers or twenty grandparents? (Toddlers; Grandparents)
+D00751 [would_you_rather] Would you rather know what your pet thinks or what babies are thinking? (Pet thoughts; Baby thoughts)
+D00752 [would_you_rather] Each couple agrees: would you rather have guests hear your pet names or your bickering? (Pet names; Bickering)
+D00753 [would_you_rather] Would you rather keep a secret pet tortoise for eighty years, or a very chatty parrot? (Tortoise; Chatty parrot)
+D00754 [would_you_rather] Would you rather lose a staring contest to your pet, or an argument to a toddler? (Lose to pet; Lose to toddler)
+D00755 [would_you_rather] Would you rather your parents heard your pet names or your arguments? (Pet names; Arguments)
+D00756 [would_you_rather] Would you rather have a dog that gossips or a cat that gives marks out of ten? (Gossiping dog; Judging cat)
+D00757 [would_you_rather] Would you rather have {sibling_name} as your pet or be theirs for a day? (They're my pet; I'm theirs)
+D00758 [would_you_rather] Would you rather let this group plan your date or choose your pet names? (Plan date; Pet names)
+D00759 [would_you_rather] Would you rather your family name a pet after you, or a recipe after you? (Pet; Recipe)
+D00760 [would_you_rather] Would you rather find you have been saying a friend's partner's name wrong, or their pet's? (Partner's name; Pet's name)
+D00761 [would_you_rather] Would you rather have your pet announce when you skip a workout, or when you raid the cupboard? (Skipped workout; Cupboard raid)
+D00762 [would_you_rather] Would you rather speak only in pet names for a day, or only compliments? (Only pet names; Only compliments)
+D00763 [would_you_rather] Would you rather find out your pet has a second family, or your grandparent had a stage name? (Pet's second family; Stage name)
+D00764 [would_you_rather] Would you rather only use pet names or never use one again? (Only pet names; Never again)
+D00765 [would_you_rather] Would you rather have your dog clearly prefer your partner, or your cat clearly prefer your visitors? (Dog picks partner; Cat picks visitors)
+D00766 [would_you_rather] Would you rather wake up as your pet, or have your pet wake up as you? (Be the pet; Pet as me)
+D00767 [would_you_rather] Would you rather accidentally call your boss "darling", or call your date "sir"? (Darling boss; Sir date)
+D00768 [would_you_rather] Would you rather cook for twelve with one helper who chats, or alone with twelve advisers? (Chatty helper; Twelve advisers)
+D00769 [would_you_rather] Would you rather call your date by your pet's name, or by your boss's name? (Pet name; Boss name)
+D00770 [would_you_rather] Would you rather burp loudly in front of the Queen, or call her Mum by mistake? (Burp; Call her Mum)
+D00771 [would_you_rather] Would you rather friends call your couple boring or exhausting? (Boring; Exhausting)
+D00772 [would_you_rather] Would you rather live by your health app's orders, or your grandmother's, for one month? (App orders; Grandmother orders)
+D00773 [would_you_rather] Would you rather sit in the middle back seat, or take the front seat and make conversation? (Middle back; Front and chat)
+D00774 [would_you_rather] Would you rather hear your cooking called brave, or watch everyone quietly order a pizza? (Called brave; Silent pizza)
+D00775 [would_you_rather] Would you rather say "you too" to a birthday wish, or call a teacher "Dad"? (Say "you too"; Call them Dad)
+D00776 [would_you_rather] Would you rather go to school with your parents as classmates or your teacher as a sibling? (Parents as classmates; Teacher as sibling)
+D00777 [would_you_rather] Would you rather have your inner thoughts play during exams, or during family dinner? (Exams; Family dinner)
+D00778 [would_you_rather] Would you rather have {sibling_name} mark your homework or cut your fringe? (Mark homework; Cut fringe)
+D00779 [would_you_rather] Would you rather go to school in Grandpa's childhood clothes, or let Grandpa dress like you? (I wear his; He wears mine)
+D00780 [would_you_rather] Would you rather have {player_name} as your teacher or as your boss? (Teacher; Boss)
+D00781 [would_you_rather] Would you rather your mum uses your slang, or your teacher uses your nickname? (Mum's slang; Teacher's nickname)
+D00782 [would_you_rather] Would you rather your sibling write your school report, or your best friend write your life story? (Sibling report; Friend biography)
+D00783 [would_you_rather] Would you rather have a goose as head teacher, or a sloth as your school bus driver? (Goose teacher; Sloth driver)
+D00784 [would_you_rather] Would you rather do a dance class in front of colleagues, or a spin class next to your ex? (Colleague dance; Ex spin class)
+D00785 [would_you_rather] Would you rather call your teacher "mum" all year, or wave at the wrong person daily? (Call them mum; Daily wrong wave)
+D00786 [would_you_rather] Would you rather your partner pick every film or every dinner? (Every film; Every dinner)
+D00787 [would_you_rather] Would you rather your eyebrows show every opinion, or your ears turn pink at every fib? (Loud eyebrows; Pink ears)
+D00788 [would_you_rather] Would you rather your museum show your old hairstyles or your old opinions? (Hairstyles; Opinions)
+D00789 [would_you_rather] Would you rather be known as the stingy one or the show-off in your friend group? (Stingy one; Show-off)
+D00790 [would_you_rather] Would you rather see one day of your parents' childhood or show them one of yours? (See theirs; Show mine)
+D00791 [would_you_rather] Would you rather host a show where every guest is late or every guest overshares? (Late guests; Oversharers)
+D00792 [would_you_rather] Would you rather sit through your own baby video, or your first school performance, with friends? (Baby video; School show)
+D00793 [would_you_rather] Would you rather your friends speak only in rhymes, or only in movie trailer voices? (Rhymes; Trailer voice)
+D00794 [would_you_rather] Would you rather laugh loudly during total silence, or clap alone when a film ends? (Silent laugh; Solo clap)
+D00795 [would_you_rather] Would you rather be stuck in a lift with {sibling_name} singing, or explaining their favourite show? (Singing; Explaining)
+D00796 [would_you_rather] Would you rather retry your teenage talent tonight, or show how you actually flirted back then? (Teen talent; Teen flirting)
+D00797 [would_you_rather] Would you rather watch your parents as teenagers, or show them yourself at forty? (See them young; Show future me)
+D00798 [would_you_rather] Would you rather watch your first meeting as a film or hear their thoughts then? (Watch the film; Hear their thoughts)
+D00799 [would_you_rather] Would you rather your stomach announced what it wants or your face showed what you think? (Talking tummy; Honest face)
+D00800 [would_you_rather] Would you rather have friends who show up uninvited with soup, or wait politely to be asked? (Uninvited soup; Wait to be asked)
+D00801 [would_you_rather] Would you rather your sibling narrate your childhood, or your parents show the home videos? (Sibling narrates; Home videos)
+D00802 [would_you_rather] Would you rather your team lose because of you, or win while you did absolutely nothing? (Lose because of me; Win doing nothing)
+D00803 [would_you_rather] Would you rather your team blame you out loud, or go very quiet? (Blame me aloud; Go quiet)
+D00804 [would_you_rather] Would you rather lose a race to grandma or a spelling test to your little brother? (Race to grandma; Test to brother)
+D00805 [would_you_rather] Would you rather have your best friend date your sibling, or your parent become their gym buddy? (Date sibling; Gym buddy)
+D00806 [would_you_rather] Would you rather be the best player on a bad team, or benched on champions? (Star of a bad team; Bench of champions)
+D00807 [would_you_rather] Would you rather be caught talking to your pet in a baby voice, or to yourself as a coach? (Baby voice; Self coaching)
+D00808 [would_you_rather] Would you rather your alarm be your sibling singing, or your dad doing sports commentary? (Sibling singing; Dad commentating)
+D00809 [would_you_rather] Would you rather learn your team has a lunch without you, or a nickname for you? (Secret lunch; Secret nickname)
+D00810 [would_you_rather] Would you rather watch your flirting replayed by a sports commentator or a nature narrator? (Sports commentator; Nature narrator)
+D00811 [would_you_rather] Would you rather call your coach "Mum" loudly, or wave at them wearing pyjamas? (Call coach Mum; Pyjama wave)
+D00812 [would_you_rather] Would you rather your partner nominate you for "Still Makes My Heart Race" or "Makes Home Easy"? (Heart racing; Home easy)
+D00813 [would_you_rather] Would you rather your whole family join your club, or your coach join your sleepover? (Family joins club; Coach joins sleepover)
+D00814 [would_you_rather] Would you rather have your best friend narrate your flirting, or your parent give you tips? (Friend narrates; Parent coaches)
+D00815 [would_you_rather] Would you rather wear the same outfit as the bride's mother, or cry louder than her? (Matching outfit; Louder tears)
+D00816 [would_you_rather] Would you rather object at the wrong wedding, or forget the groom's name during your toast? (Wrong wedding; Forgotten name)
+D00817 [would_you_rather] Would you rather have a tiny wedding you love, or a huge one your parents love? (Tiny and yours; Huge and theirs)
+D00818 [would_you_rather] Would you rather have your inner commentary heard at work, or at a family wedding? (At work; At the wedding)
+D00819 [would_you_rather] Would you rather accidentally wear a costume to a wedding or a suit to a pool party? (Costume wedding; Suit at pool)
+D00820 [would_you_rather] Would you rather give an unprepared wedding speech, or lead the first group dance? (Unplanned speech; Lead the dance)
+D00821 [would_you_rather] Would you rather your dad pick your wedding song, or your best friend write your vows? (Dad picks song; Friend writes vows)
+D00822 [wrong_answers_only] Wrong answers only: what is that little light on the car dashboard?
+D00823 [wrong_answers_only] Wrong answers only: how the person who parks over two spaces sees themselves.
+D00824 [wrong_answers_only] Wrong answers only: what do toys discuss when we leave the room?
+D00825 [wrong_answers_only] Wrong answers only: the plaque under {sibling_name}'s childhood drawing.
+D00826 [wrong_answers_only] Wrong answers only: excuses for still having your childhood teddy on the bed.
+D00827 [wrong_answers_only] Wrong answers only: start a cheer for doing the dishes.
+D00828 [wrong_answers_only] Wrong answers only: a polite way to say a dish is terrible.
+D00829 [wrong_answers_only] Wrong answers only: the right time to mention you dislike the host's dish.
+D00830 [wrong_answers_only] Wrong answers only: why there are eleven mugs and no clean one.
+D00831 [wrong_answers_only] Wrong answers only: why do socks vanish from the laundry?
+D00832 [wrong_answers_only] Wrong answers only: the most seductive sentence about household chores.
+D00833 [wrong_answers_only] Wrong answers only: why your friend's new diet lasted until lunch.
+D00834 [wrong_answers_only] Wrong answers only: what do you say when you drop your whole lunch?
+D00835 [wrong_answers_only] Wrong answers only: what did knights do on their lunch break?
+D00836 [wrong_answers_only] Wrong answers only: how does a microwave actually heat your dinner?
+D00837 [wrong_answers_only] Wrong answers only: how can you tell that dinner is ready?
+D00838 [wrong_answers_only] Wrong answers only: {player_name} opens a restaurant. Describe the first complaint.
+D00839 [wrong_answers_only] Wrong answers only: how this group would run a restaurant.
+D00840 [wrong_answers_only] Wrong answers only: what did the seven dwarfs argue about at dinner?
+D00841 [wrong_answers_only] Wrong answers only: the thing to announce at a silent dinner table.
+D00842 [wrong_answers_only] Wrong answers only: how to choose a restaurant with six opinions.
+D00843 [wrong_answers_only] Wrong answers only: the trick to surviving a candlelit dinner.
+D00844 [wrong_answers_only] Wrong answers only: what was grandma like as a secret agent?
+D00845 [wrong_answers_only] Wrong answers only: why does Mum always know where things are?
+D00846 [wrong_answers_only] Wrong answers only: how do you win an argument with your parents?
+D00847 [wrong_answers_only] Wrong answers only: how do you end a very long hug from an aunt?
+D00848 [wrong_answers_only] Wrong answers only: how to make your parents believe you have a plan.
+D00849 [wrong_answers_only] Wrong answers only: the boldest thing to say to your crush's mum.
+D00850 [wrong_answers_only] Wrong answers only: a plan for hiding a broken vase from your mum.
+D00851 [wrong_answers_only] Wrong answers only: Dad says he is busy, so busy with what?
+D00852 [wrong_answers_only] Wrong answers only: how do you make your parents think you're busy?
+D00853 [wrong_answers_only] Wrong answers only: how do you calm down a losing parent?
+D00854 [wrong_answers_only] Wrong answers only: why does the car go quiet after a parent's joke?
+D00855 [wrong_answers_only] Wrong answers only: how to leave a conversation with a chatty aunt.
+D00856 [wrong_answers_only] Wrong answers only: what do parents do once the children are asleep?
+D00857 [wrong_answers_only] Wrong answers only: how do you calm a very competitive grandparent?
+D00858 [wrong_answers_only] Wrong answers only: why do cousins appear only when there's food?
+D00859 [wrong_answers_only] Wrong answers only: pitch your later curfew to your parents.
+D00860 [wrong_answers_only] Wrong answers only: what to say when your partner's parents enter.
+D00861 [wrong_answers_only] Wrong answers only: how did Grandma learn to know everything?
+D00862 [wrong_answers_only] Wrong answers only: how to seat forty relatives without a feud.
+D00863 [wrong_answers_only] Wrong answers only: what will {player_name} be like as a grandparent?
+D00864 [wrong_answers_only] Wrong answers only: what grandparents really do when you all go home.
+D00865 [wrong_answers_only] Wrong answers only: what does Grandpa do when everyone leaves the room?
+D00866 [wrong_answers_only] Wrong answers only: how do you greet a friend's parents for the first time?
+D00867 [wrong_answers_only] Wrong answers only: what did your grandparents use instead of the internet?
+D00868 [wrong_answers_only] Wrong answers only: how do you know a parent is about to lecture?
+D00869 [wrong_answers_only] Wrong answers only: how do you explain a bad mark to your parents?
+D00870 [wrong_answers_only] Wrong answers only: the family motto, according to your oldest relative.
+D00871 [wrong_answers_only] Wrong answers only: how can you tell a relative is about to pinch your cheek?
+D00872 [wrong_answers_only] Wrong answers only: what to do when two relatives ask you to take sides.
+D00873 [wrong_answers_only] Wrong answers only: the deep meaning of your parent's sigh.
+D00874 [wrong_answers_only] Wrong answers only: what happens in a parent's head during a teenage sigh?
+D00875 [wrong_answers_only] Wrong answers only: a parenting tip from {sibling_name}.
+D00876 [wrong_answers_only] Wrong answers only: why your mum keeps empty ice cream tubs.
+D00877 [wrong_answers_only] Wrong answers only: describe how Mum saved the world last Tuesday.
+D00878 [wrong_answers_only] Wrong answers only: why do grandparents save old wrapping paper?
+D00879 [wrong_answers_only] Wrong answers only: translate what a yawning grandparent really means.
+D00880 [wrong_answers_only] Wrong answers only: you clapped early at a concert. Explain yourself.
+D00881 [wrong_answers_only] Wrong answers only: a fair way to share the last dumpling among siblings.
+D00882 [wrong_answers_only] Wrong answers only: three people, one biscuit, what is the fair method?
+D00883 [wrong_answers_only] Wrong answers only: your recovery after tripping on stage.
+D00884 [wrong_answers_only] Wrong answers only: the worst way to introduce your partner on stage.
+D00885 [wrong_answers_only] Wrong answers only: what does a triangle player do before a concert?
+D00886 [wrong_answers_only] Wrong answers only: the group's signal for "abandon the board game".
+D00887 [wrong_answers_only] Wrong answers only: how to run a calm board game.
+D00888 [wrong_answers_only] Wrong answers only: the first rule of chess is...
+D00889 [wrong_answers_only] Wrong answers only: how do you play chess?
+D00890 [wrong_answers_only] Wrong answers only: the thing to say when the card machine declines you.
+D00891 [wrong_answers_only] Wrong answers only: what's the ideal ending to a board game night?
+D00892 [wrong_answers_only] Wrong answers only: how did {player_name} manage to win that last game?
+D00893 [wrong_answers_only] Wrong answers only: a calm reaction to losing at your own game.
+D00894 [wrong_answers_only] Wrong answers only: how to keep a plant alive forever.
+D00895 [wrong_answers_only] Wrong answers only: how to tell if a plant dislikes you.
+D00896 [wrong_answers_only] Wrong answers only: how to flirt using only gardening words.
+D00897 [wrong_answers_only] Wrong answers only: the reason your plant gave up.
+D00898 [wrong_answers_only] Wrong answers only: why waiting rooms keep only ancient magazines.
+D00899 [wrong_answers_only] Wrong answers only: what's the best way to end a conversation with your dentist?
+D00900 [wrong_answers_only] Wrong answers only: what dentists want to discuss while working.
+D00901 [wrong_answers_only] Wrong answers only: what does the dentist really do while you can't reply?
+D00902 [wrong_answers_only] Wrong answers only: why {player_name} is still waiting for a promotion.
+D00903 [wrong_answers_only] Wrong answers only: why does {sibling_name} take so long in the bathroom?
+D00904 [wrong_answers_only] Wrong answers only: why does the bathroom have a queue?
+D00905 [wrong_answers_only] Wrong answers only: a reason to sit much closer on the sofa.
+D00906 [wrong_answers_only] Wrong answers only: what caused the Great Sofa Cushion War?
+D00907 [wrong_answers_only] Wrong answers only: a tour guide's description of your bedroom.
+D00908 [wrong_answers_only] Wrong answers only: what your knees are saying after one flight of stairs.
+D00909 [wrong_answers_only] Wrong answers only: a first sentence to the CEO in the lift.
+D00910 [wrong_answers_only] Wrong answers only: what's the official way to claim the sofa?
+D00911 [wrong_answers_only] Wrong answers only: teach us the quickest way to tidy a bedroom.
+D00912 [wrong_answers_only] Wrong answers only: great small talk for a stuck lift with your crush.
+D00913 [wrong_answers_only] Wrong answers only: how does a teenager clean a bedroom in minutes?
+D00914 [wrong_answers_only] Wrong answers only: why is {player_name} never the one who cooks?
+D00915 [wrong_answers_only] Wrong answers only: give directions from this chair to the kitchen.
+D00916 [wrong_answers_only] Wrong answers only: the family's emergency plan if the cook is away.
+D00917 [wrong_answers_only] Wrong answers only: how to decline a fifth helping from a proud cook.
+D00918 [wrong_answers_only] Wrong answers only: why is the fridge opened forty times a day?
+D00919 [wrong_answers_only] Wrong answers only: a fridge that judges you says what tonight?
+D00920 [wrong_answers_only] Wrong answers only: what is the secret ingredient in this family's cooking?
+D00921 [wrong_answers_only] Wrong answers only: the warning label on {player_name}'s cooking.
+D00922 [wrong_answers_only] Wrong answers only: what you can cook with a single lemon and panic.
+D00923 [wrong_answers_only] Wrong answers only: finish this review of your sibling's cooking.
+D00924 [wrong_answers_only] Wrong answers only: the reason {player_name}'s cooking is unforgettable.
+D00925 [wrong_answers_only] Wrong answers only: what does "money doesn't grow on trees" really mean?
+D00926 [wrong_answers_only] Wrong answers only: why nobody lets {player_name} hold the group money.
+D00927 [wrong_answers_only] Wrong answers only: your reply when asked about salary wishes.
+D00928 [wrong_answers_only] Wrong answers only: sell everyone the empty box on the table.
+D00929 [wrong_answers_only] Wrong answers only: why the queue you picked stops moving.
+D00930 [wrong_answers_only] Wrong answers only: the meaning of your landlord saying soon.
+D00931 [wrong_answers_only] Wrong answers only: the museum of {player_name} displays what first?
+D00932 [wrong_answers_only] Wrong answers only: what's the secret behind {sibling_name}'s favourite-child status?
+D00933 [wrong_answers_only] Wrong answers only: explain to this table why you deserve a statue.
+D00934 [wrong_answers_only] Wrong answers only: what gets you thrown out of a very fancy museum.
+D00935 [wrong_answers_only] Wrong answers only: how to judge a dance competition between uncles.
+D00936 [wrong_answers_only] Wrong answers only: how do you explain your dance to a doctor?
+D00937 [wrong_answers_only] Wrong answers only: what do you whisper to someone who is singing off key?
+D00938 [wrong_answers_only] Wrong answers only: how did {player_name} learn to dance like that?
+D00939 [wrong_answers_only] Wrong answers only: what to shout when your lyrics vanish mid-song.
+D00940 [wrong_answers_only] Wrong answers only: what hold music is trying to tell you.
+D00941 [wrong_answers_only] Wrong answers only: how do you respond when everyone sings at you?
+D00942 [wrong_answers_only] Wrong answers only: why do whales sing?
+D00943 [wrong_answers_only] Wrong answers only: what to whisper during a slow dance.
+D00944 [wrong_answers_only] Wrong answers only: the reason your neighbour mows at dawn.
+D00945 [wrong_answers_only] Wrong answers only: what does the neighbour's cockerel want at dawn?
+D00946 [wrong_answers_only] Wrong answers only: what the parrot has been telling the neighbours.
+D00947 [wrong_answers_only] Wrong answers only: what should a new neighbour bring to introduce themselves?
+D00948 [wrong_answers_only] Wrong answers only: what happens inside the snack cupboard at night?
+D00949 [wrong_answers_only] Wrong answers only: why is the sky darker at night?
+D00950 [wrong_answers_only] Wrong answers only: deliver a heartfelt tribute to your alarm clock.
+D00951 [wrong_answers_only] Wrong answers only: why you should be hired as a human alarm clock.
+D00952 [wrong_answers_only] Wrong answers only: what gets written on a medal for sleeping?
+D00953 [wrong_answers_only] Wrong answers only: what really happens under the bed after midnight?
+D00954 [wrong_answers_only] Wrong answers only: why does the moon follow our car?
+D00955 [wrong_answers_only] Wrong answers only: what does the Wi-Fi do at night?
+D00956 [wrong_answers_only] Wrong answers only: the best time to reveal you still sleep with a soft toy.
+D00957 [wrong_answers_only] Wrong answers only: what's the real reason teenagers sleep late?
+D00958 [wrong_answers_only] Wrong answers only: the ultimate sign someone wants to stay the night.
+D00959 [wrong_answers_only] Wrong answers only: how did people wake up before alarm clocks?
+D00960 [wrong_answers_only] Wrong answers only: how did the couple across from you really meet?
+D00961 [wrong_answers_only] Wrong answers only: open an important meeting about where the biscuits went.
+D00962 [wrong_answers_only] Wrong answers only: a brave way to leave a meeting early.
+D00963 [wrong_answers_only] Wrong answers only: how did your friend group's first meeting really go?
+D00964 [wrong_answers_only] Wrong answers only: how did these two lovebirds first meet?
+D00965 [wrong_answers_only] Wrong answers only: what the office printer wants from us.
+D00966 [wrong_answers_only] Wrong answers only: the reason your printer only works when watched.
+D00967 [wrong_answers_only] Wrong answers only: how does a toddler run a meeting?
+D00968 [wrong_answers_only] Wrong answers only: how do you pick a ripe melon?
+D00969 [wrong_answers_only] Wrong answers only: why did your partner choose you?
+D00970 [wrong_answers_only] Wrong answers only: your partner's job, according to what you have gathered.
+D00971 [wrong_answers_only] Wrong answers only: describe this group's biggest achievement.
+D00972 [wrong_answers_only] Wrong answers only: what a long look across the room actually means.
+D00973 [wrong_answers_only] Wrong answers only: suggest a relaxing family activity for Sunday.
+D00974 [wrong_answers_only] Wrong answers only: why does everyone admire {player_name}?
+D00975 [wrong_answers_only] Wrong answers only: {player_name} gives life advice. What is it?
+D00976 [wrong_answers_only] Wrong answers only: give your couple friends advice on staying together.
+D00977 [wrong_answers_only] Wrong answers only: why do adults say "when I was your age"?
+D00978 [wrong_answers_only] Wrong answers only: a toast for a couple you met five minutes ago.
+D00979 [wrong_answers_only] Wrong answers only: why someone agreed to a second date with you.
+D00980 [wrong_answers_only] Wrong answers only: explain queuing to a visiting alien.
+D00981 [wrong_answers_only] Wrong answers only: how to announce you are now the favourite child.
+D00982 [wrong_answers_only] Wrong answers only: introduce {player_name} to the room like a royal announcer.
+D00983 [wrong_answers_only] Wrong answers only: the special skill topping {player_name}'s job application.
+D00984 [wrong_answers_only] Wrong answers only: what an archaeologist thinks our remote was for.
+D00985 [wrong_answers_only] Wrong answers only: each couple explains the secret to never arguing.
+D00986 [wrong_answers_only] Wrong answers only: the real reason octopuses have so many arms.
+D00987 [wrong_answers_only] Wrong answers only: how do you stop laughing in a serious assembly?
+D00988 [wrong_answers_only] Wrong answers only: what is an astronaut's first job each morning?
+D00989 [wrong_answers_only] Wrong answers only: how your partner knows you want attention.
+D00990 [wrong_answers_only] Wrong answers only: what would {sibling_name}'s autobiography leave out?
+D00991 [wrong_answers_only] Wrong answers only: what was {target_name} like as a baby?
+D00992 [wrong_answers_only] Wrong answers only: what did {target_name} want to be as a baby?
+D00993 [wrong_answers_only] Wrong answers only: what should a new babysitter know about us?
+D00994 [wrong_answers_only] Wrong answers only: why adults keep a bag full of other bags.
+D00995 [wrong_answers_only] Wrong answers only: what does your partner whisper to you at bedtime?
+D00996 [wrong_answers_only] Wrong answers only: how did our friendship actually begin?
+D00997 [wrong_answers_only] Wrong answers only: things to say when you forget your friend's big news.
+D00998 [wrong_answers_only] Wrong answers only: what "I have a great personality" really means in a bio.
+D00999 [wrong_answers_only] Wrong answers only: the announcement you'd hear when the biscuits run out.
+D01000 [wrong_answers_only] Wrong answers only: explain your blank face during the maths lesson.
+D01001 [wrong_answers_only] Wrong answers only: invent the history of saying "bless you".
+D01002 [wrong_answers_only] Wrong answers only: why do people say "bless you" after a sneeze?
+D01003 [wrong_answers_only] Wrong answers only: boast about a skill you definitely do not have.
+D01004 [wrong_answers_only] Wrong answers only: what was Grandpa's job before we were born?
+D01005 [wrong_answers_only] Wrong answers only: what's {sibling_name}'s excuse for borrowing your things?
+D01006 [wrong_answers_only] Wrong answers only: sell us a brick in one sentence.
+D01007 [wrong_answers_only] Wrong answers only: signs that your new hobby is going brilliantly.
+D01008 [wrong_answers_only] Wrong answers only: how did dinosaurs brush their teeth?
+D01009 [wrong_answers_only] Wrong answers only: who really built the pyramids, and why so pointy?
+D01010 [wrong_answers_only] Wrong answers only: what should you say after a loud burp?
+D01011 [wrong_answers_only] Wrong answers only: the true purpose of the belly button.
+D01012 [wrong_answers_only] Wrong answers only: how to cancel plans you suggested yourself.
+D01013 [wrong_answers_only] Wrong answers only: why do we put candles on cakes?
+D01014 [wrong_answers_only] Wrong answers only: how to hide that you fell asleep during the ceremony.
+D01015 [wrong_answers_only] Wrong answers only: why {player_name} is banned from charades finals.
+D01016 [wrong_answers_only] Wrong answers only: what {target_name} would charge to be your friend.
+D01017 [wrong_answers_only] Wrong answers only: what do adults talk about after children leave the room?
+D01018 [wrong_answers_only] Wrong answers only: how this group chose its leader.
+D01019 [wrong_answers_only] Wrong answers only: how do you know when to stop clapping?
+D01020 [wrong_answers_only] Wrong answers only: the clause everyone adds to a love contract.
+D01021 [wrong_answers_only] Wrong answers only: you joined the wrong club. What's your opening line?
+D01022 [wrong_answers_only] Wrong answers only: what {partner_name} means by "come here a second".
+D01023 [wrong_answers_only] Wrong answers only: how do you two decide who gets the comfy side?
+D01024 [wrong_answers_only] Wrong answers only: what your future self is complaining about right now.
+D01025 [wrong_answers_only] Wrong answers only: the secret behind {player_name}'s confidence.
+D01026 [wrong_answers_only] Wrong answers only: how to praise a truly confusing piece of pottery.
+D01027 [wrong_answers_only] Wrong answers only: congratulate someone for sitting down.
+D01028 [wrong_answers_only] Wrong answers only: the reason {player_name} was not consulted.
+D01029 [wrong_answers_only] Wrong answers only: end a conversation that clearly has no ending.
+D01030 [wrong_answers_only] Wrong answers only: convince us, loudly, that you invented the chair.
+D01031 [wrong_answers_only] Wrong answers only: how did {player_name} convince {partner_name} to stay?
+D01032 [wrong_answers_only] Wrong answers only: how to share one last biscuit between five people.
+D01033 [wrong_answers_only] Wrong answers only: how to explain a hobby that costs more than it makes.
+D01034 [wrong_answers_only] Wrong answers only: how {player_name} would run a small country.
+D01035 [wrong_answers_only] Wrong answers only: how couples end an argument in one minute.
+D01036 [wrong_answers_only] Wrong answers only: what do cows discuss when you walk past?
+D01037 [wrong_answers_only] Wrong answers only: how do you politely greet a cow?
+D01038 [wrong_answers_only] Wrong answers only: what does a cow think about all day?
+D01039 [wrong_answers_only] Wrong answers only: who is behind the curtain on our blind date special?
+D01040 [wrong_answers_only] Wrong answers only: why do dads make that noise sitting down?
+D01041 [wrong_answers_only] Wrong answers only: what's inside the drawer nobody dares tidy.
+D01042 [wrong_answers_only] Wrong answers only: what HR actually does all day.
+D01043 [wrong_answers_only] Wrong answers only: what does {sibling_name} do all day in their room?
+D01044 [wrong_answers_only] Wrong answers only: {player_name}'s proudest achievement this decade.
+D01045 [wrong_answers_only] Wrong answers only: how do we decide who washes up?
+D01046 [wrong_answers_only] Wrong answers only: how do you two make big decisions?
+D01047 [wrong_answers_only] Wrong answers only: your defence for eating a suspicious biscuit off the floor.
+D01048 [wrong_answers_only] Wrong answers only: a new year promise you will definitely keep.
+D01049 [wrong_answers_only] Wrong answers only: signs that someone is definitely flirting with you.
+D01050 [wrong_answers_only] Wrong answers only: how your friends describe you when you leave the room.
+D01051 [wrong_answers_only] Wrong answers only: the job description of an eldest daughter.
+D01052 [wrong_answers_only] Wrong answers only: what {player_name}'s survival diary says on day two.
+D01053 [wrong_answers_only] Wrong answers only: what to say when your joke dies completely.
+D01054 [wrong_answers_only] Wrong answers only: what's the real reason dinosaurs disappeared?
+D01055 [wrong_answers_only] Wrong answers only: the official punishment for double-dipping at home.
+D01056 [wrong_answers_only] Wrong answers only: why do people ask {player_name} for directions?
+D01057 [wrong_answers_only] Wrong answers only: the reason nobody trusts {target_name} with directions.
+D01058 [wrong_answers_only] Wrong answers only: why do ducks walk in a line?
+D01059 [wrong_answers_only] Wrong answers only: what are ducks actually planning?
+D01060 [wrong_answers_only] Wrong answers only: the official duties of the eldest child.
+D01061 [wrong_answers_only] Wrong answers only: a heartfelt apology for hogging the duvet.
+D01062 [wrong_answers_only] Wrong answers only: what to say after accidentally kissing someone's ear.
+D01063 [wrong_answers_only] Wrong answers only: what did {target_name} do to earn their nickname?
+D01064 [wrong_answers_only] Wrong answers only: name the rules of being the eldest.
+D01065 [wrong_answers_only] Wrong answers only: the reason rescue took eleven days.
+D01066 [wrong_answers_only] Wrong answers only: emergency plans when guests arrive two hours early.
+D01067 [wrong_answers_only] Wrong answers only: where all your youthful energy went.
+D01068 [wrong_answers_only] Wrong answers only: what is {player_name} secretly an expert in?
+D01069 [wrong_answers_only] Wrong answers only: explain why we have eyebrows.
+D01070 [wrong_answers_only] Wrong answers only: name the tooth fairy's weekend job.
+D01071 [wrong_answers_only] Wrong answers only: why did you first fall for your partner?
+D01072 [wrong_answers_only] Wrong answers only: what will {player_name} be famous for?
+D01073 [wrong_answers_only] Wrong answers only: what is {player_name} famous for?
+D01074 [wrong_answers_only] Wrong answers only: what will {player_name} be famous for one day?
+D01075 [wrong_answers_only] Wrong answers only: explain your outfit as if you're a famous designer.
+D01076 [wrong_answers_only] Wrong answers only: read out your own imaginary fan club rules.
+D01077 [wrong_answers_only] Wrong answers only: the fastest way to make someone fall for you.
+D01078 [wrong_answers_only] Wrong answers only: the first thing to say to your date's father.
+D01079 [wrong_answers_only] Wrong answers only: a fearless way to ask for a raise.
+D01080 [wrong_answers_only] Wrong answers only: the fearless answer to "where do you see us in a year?"
+D01081 [wrong_answers_only] Wrong answers only: your answer when asked to say "a few words".
+D01082 [wrong_answers_only] Wrong answers only: the reason nobody sits next to {player_name} at films.
+D01083 [wrong_answers_only] Wrong answers only: how to know you have finally grown up.
+D01084 [wrong_answers_only] Wrong answers only: how do you fold a fitted sheet?
+D01085 [wrong_answers_only] Wrong answers only: a flirty line for returning a borrowed pen.
+D01086 [wrong_answers_only] Wrong answers only: the sound {player_name} makes when asked to share food.
+D01087 [wrong_answers_only] Wrong answers only: how do you tell someone you've forgotten who they are?
+D01088 [wrong_answers_only] Wrong answers only: how to explain a two year gap on your CV.
+D01089 [wrong_answers_only] Wrong answers only: explain what your partner's loving gaze really means.
+D01090 [wrong_answers_only] Wrong answers only: give a very confident speech about why you are a genius.
+D01091 [wrong_answers_only] Wrong answers only: what does a fairy godmother charge per wish?
+D01092 [wrong_answers_only] Wrong answers only: how to finish a hug that has gone on too long.
+D01093 [wrong_answers_only] Wrong answers only: what is this friend group actually good at?
+D01094 [wrong_answers_only] Wrong answers only: how do you calm down an excited goose?
+D01095 [wrong_answers_only] Wrong answers only: the most graceful exit from a job interview.
+D01096 [wrong_answers_only] Wrong answers only: your grand plan for becoming a better person.
+D01097 [wrong_answers_only] Wrong answers only: how do you become your grandma's favourite?
+D01098 [wrong_answers_only] Wrong answers only: what really goes into grandma's secret sauce.
+D01099 [wrong_answers_only] Wrong answers only: the secret meaning of Grandma's "we'll see".
+D01100 [wrong_answers_only] Wrong answers only: why do wolves keep visiting grandmothers?
+D01101 [wrong_answers_only] Wrong answers only: what is Grandpa's secret to never being wrong?
+D01102 [wrong_answers_only] Wrong answers only: what is a polite thing to say about lumpy gravy?
+D01103 [wrong_answers_only] Wrong answers only: what is {sibling_name}'s greatest achievement?
+D01104 [wrong_answers_only] Wrong answers only: {sibling_name}'s greatest contribution to the household.
+D01105 [wrong_answers_only] Wrong answers only: what is {sibling_name}'s greatest talent?
+D01106 [wrong_answers_only] Wrong answers only: greetings for a friend you have been quietly avoiding.
+D01107 [wrong_answers_only] Wrong answers only: how to greet someone whose name has left your head.
+D01108 [wrong_answers_only] Wrong answers only: good things to say when your stomach growls loudly.
+D01109 [wrong_answers_only] Wrong answers only: a compliment that works on anyone, guaranteed.
+D01110 [wrong_answers_only] Wrong answers only: a first date idea guaranteed to guarantee a second.
+D01111 [wrong_answers_only] Wrong answers only: what that couple does when the guests leave.
+D01112 [wrong_answers_only] Wrong answers only: what does the other couple do when guests leave?
+D01113 [wrong_answers_only] Wrong answers only: {player_name}'s guide to being on time.
+D01114 [wrong_answers_only] Wrong answers only: why are you secretly the better half?
+D01115 [wrong_answers_only] Wrong answers only: your next move when a handshake keeps going.
+D01116 [wrong_answers_only] Wrong answers only: how to end a handshake that has gone on forever.
+D01117 [wrong_answers_only] Wrong answers only: what is the secret to a happy family?
+D01118 [wrong_answers_only] Wrong answers only: things to say when you hate the baby's name.
+D01119 [wrong_answers_only] Wrong answers only: how to answer when are you having children.
+D01120 [wrong_answers_only] Wrong answers only: your speech for becoming head of the family.
+D01121 [wrong_answers_only] Wrong answers only: what {player_name} was doing while everyone else helped.
+D01122 [wrong_answers_only] Wrong answers only: what is {player_name} thinking when asked to help?
+D01123 [wrong_answers_only] Wrong answers only: how do you fix a high five that missed?
+D01124 [wrong_answers_only] Wrong answers only: the best reply when someone guesses your age too high.
+D01125 [wrong_answers_only] Wrong answers only: why would a band ever hire {player_name}?
+D01126 [wrong_answers_only] Wrong answers only: what to say when your date asks about your love history.
+D01127 [wrong_answers_only] Wrong answers only: a honeymoon plan for a very low budget.
+D01128 [wrong_answers_only] Wrong answers only: what to say when the host asks you to leave.
+D01129 [wrong_answers_only] Wrong answers only: announce yourself as the new head of the household.
+D01130 [wrong_answers_only] Wrong answers only: what should you say after a huge mistake?
+D01131 [wrong_answers_only] Wrong answers only: how did {player_name} become so humble?
+D01132 [wrong_answers_only] Wrong answers only: what is the hidden meaning of Dad's humming?
+D01133 [wrong_answers_only] Wrong answers only: interview for your dream job in one line.
+D01134 [wrong_answers_only] Wrong answers only: the fastest way to become irresistible.
+D01135 [wrong_answers_only] Wrong answers only: what you should wear to be totally irresistible.
+D01136 [wrong_answers_only] Wrong answers only: why did {player_name} get voted off the island?
+D01137 [wrong_answers_only] Wrong answers only: give the reason mustard and jam are not speaking.
+D01138 [wrong_answers_only] Wrong answers only: describe {player_name} to someone joining the group.
+D01139 [wrong_answers_only] Wrong answers only: the true purpose of the junk drawer.
+D01140 [wrong_answers_only] Wrong answers only: why {partner_name} keeps looking at you like that.
+D01141 [wrong_answers_only] Wrong answers only: what your knees are trying to tell you.
+D01142 [wrong_answers_only] Wrong answers only: the ideal way to admit you broke the lamp.
+D01143 [wrong_answers_only] Wrong answers only: a signature {player_name} move for landing a second date.
+D01144 [wrong_answers_only] Wrong answers only: a love language nobody has invented yet.
+D01145 [wrong_answers_only] Wrong answers only: what does {player_name} mean by "I'll do it later"?
+D01146 [wrong_answers_only] Wrong answers only: what {sibling_name} learned from watching you.
+D01147 [wrong_answers_only] Wrong answers only: what do your friends say when you two leave?
+D01148 [wrong_answers_only] Wrong answers only: your opening line at your own lifetime achievement ceremony.
+D01149 [wrong_answers_only] Wrong answers only: opening lines that get an instant yes.
+D01150 [wrong_answers_only] Wrong answers only: the secret behind the longest relationship in this room.
+D01151 [wrong_answers_only] Wrong answers only: how to tell a friend their new haircut is a lot.
+D01152 [wrong_answers_only] Wrong answers only: how did {sibling_name} get so loud?
+D01153 [wrong_answers_only] Wrong answers only: what do you bring a friend who is feeling low?
+D01154 [wrong_answers_only] Wrong answers only: how do friends prove loyalty these days?
+D01155 [wrong_answers_only] Wrong answers only: why does the washing machine eat things?
+D01156 [wrong_answers_only] Wrong answers only: why should {player_name} be in charge of the map?
+D01157 [wrong_answers_only] Wrong answers only: uses for the yoga mat you swore you would unroll.
+D01158 [wrong_answers_only] Wrong answers only: what does "five more minutes" mean?
+D01159 [wrong_answers_only] Wrong answers only: what your date means by "surprise me".
+D01160 [wrong_answers_only] Wrong answers only: the right time to mention your ex on a date.
+D01161 [wrong_answers_only] Wrong answers only: what do mermaids find confusing about us?
+D01162 [wrong_answers_only] Wrong answers only: what's the real job of the middle child?
+D01163 [wrong_answers_only] Wrong answers only: why did you miss work on Monday?
+D01164 [wrong_answers_only] Wrong answers only: give a heartfelt acceptance speech for Best Napper.
+D01165 [wrong_answers_only] Wrong answers only: how do you act natural after tripping?
+D01166 [wrong_answers_only] Wrong answers only: what {target_name} is really doing when they say "nearly done".
+D01167 [wrong_answers_only] Wrong answers only: how to make instant noodles sound impressive.
+D01168 [wrong_answers_only] Wrong answers only: what a partner means when they say nothing is wrong.
+D01169 [wrong_answers_only] Wrong answers only: the emergency number for bad haircuts gets you what?
+D01170 [wrong_answers_only] Wrong answers only: announce rule number one of this household.
+D01171 [wrong_answers_only] Wrong answers only: the group's official complaint about {player_name}'s directions.
+D01172 [wrong_answers_only] Wrong answers only: the official rules of kissing in your relationship.
+D01173 [wrong_answers_only] Wrong answers only: your sibling's official job title at home.
+D01174 [wrong_answers_only] Wrong answers only: what to say when someone guesses you are much older.
+D01175 [wrong_answers_only] Wrong answers only: a brand new event for the Household Olympics.
+D01176 [wrong_answers_only] Wrong answers only: explain why your room is actually very organised.
+D01177 [wrong_answers_only] Wrong answers only: the real reason {target_name} won "Most Organised".
+D01178 [wrong_answers_only] Wrong answers only: winning over the in-laws panel in one move.
+D01179 [wrong_answers_only] Wrong answers only: the law passed just to stop {target_name}.
+D01180 [wrong_answers_only] Wrong answers only: what {player_name} means by I will pay next time.
+D01181 [wrong_answers_only] Wrong answers only: what is the secret to sharing one blanket peacefully?
+D01182 [wrong_answers_only] Wrong answers only: what's the true meaning of {sibling_name}'s favourite phrase?
+D01183 [wrong_answers_only] Wrong answers only: what was in the third little pig's secret basement?
+D01184 [wrong_answers_only] Wrong answers only: what's written on a pirate's shopping list?
+D01185 [wrong_answers_only] Wrong answers only: what is {target_name} secretly planning right now?
+D01186 [wrong_answers_only] Wrong answers only: the plot of a documentary about this friend group.
+D01187 [wrong_answers_only] Wrong answers only: the purpose of the tiny pocket in jeans.
+D01188 [wrong_answers_only] Wrong answers only: what makes popcorn jump?
+D01189 [wrong_answers_only] Wrong answers only: the reason {player_name} got uninvited from the potluck.
+D01190 [wrong_answers_only] Wrong answers only: what's the first thing to do when the power goes out?
+D01191 [wrong_answers_only] Wrong answers only: what {player_name} practises alone before a date.
+D01192 [wrong_answers_only] Wrong answers only: what does {player_name} practise in secret?
+D01193 [wrong_answers_only] Wrong answers only: predict what {player_name} will lose next.
+D01194 [wrong_answers_only] Wrong answers only: the job of the button marked "do not press".
+D01195 [wrong_answers_only] Wrong answers only: what is the button on the washing machine nobody presses?
+D01196 [wrong_answers_only] Wrong answers only: sell the group an empty jar as if it's priceless.
+D01197 [wrong_answers_only] Wrong answers only: what {player_name} brings to a group project.
+D01198 [wrong_answers_only] Wrong answers only: where a proper kiss should never, ever happen.
+D01199 [wrong_answers_only] Wrong answers only: propose a new family holiday tradition.
+D01200 [wrong_answers_only] Wrong answers only: a proper punishment for the person who never refills.
+D01201 [wrong_answers_only] Wrong answers only: excuses for still being in your pyjamas at four.
+D01202 [wrong_answers_only] Wrong answers only: what {partner_name} secretly thinks about your pyjamas.
+D01203 [wrong_answers_only] Wrong answers only: what is {player_name} thinking when they go quiet?
+D01204 [wrong_answers_only] Wrong answers only: the real job of the quietest person here.
+D01205 [wrong_answers_only] Wrong answers only: your speech for quitting adulthood.
+D01206 [wrong_answers_only] Wrong answers only: what that raised eyebrow across the table actually wants.
+D01207 [wrong_answers_only] Wrong answers only: how should you react to a present you already own?
+D01208 [wrong_answers_only] Wrong answers only: why is {target_name} always last to be ready?
+D01209 [wrong_answers_only] Wrong answers only: how does our family get ready on time?
+D01210 [wrong_answers_only] Wrong answers only: why {target_name} takes forever to get ready.
+D01211 [wrong_answers_only] Wrong answers only: why is {player_name} never ready to leave on time?
+D01212 [wrong_answers_only] Wrong answers only: give the reason our group never agrees on anything.
+D01213 [wrong_answers_only] Wrong answers only: the reason {sibling_name} was the favourite this year.
+D01214 [wrong_answers_only] Wrong answers only: give the real reason for leap years.
+D01215 [wrong_answers_only] Wrong answers only: what is {player_name} best remembered for in the year 3000?
+D01216 [wrong_answers_only] Wrong answers only: what is inside a remote control?
+D01217 [wrong_answers_only] Wrong answers only: what's the best reply to "do you remember me?"
+D01218 [wrong_answers_only] Wrong answers only: how to respond to I have heard so much about you.
+D01219 [wrong_answers_only] Wrong answers only: what's the best response to "we need to talk about your room"?
+D01220 [wrong_answers_only] Wrong answers only: a perfect response to "do you remember me?"
+D01221 [wrong_answers_only] Wrong answers only: your response to "so, what are your plans?"
+D01222 [wrong_answers_only] Wrong answers only: what the rival couple whispers to each other.
+D01223 [wrong_answers_only] Wrong answers only: the first thing to teach a robot about our group.
+D01224 [wrong_answers_only] Wrong answers only: what's {player_name}'s morning routine?
+D01225 [wrong_answers_only] Wrong answers only: what a marathon runner thinks about.
+D01226 [wrong_answers_only] Wrong answers only: what's the safest way to share the last slice?
+D01227 [wrong_answers_only] Wrong answers only: comfort someone whose sandwich fell apart.
+D01228 [wrong_answers_only] Wrong answers only: {player_name}'s best flirting technique, according to scientists.
+D01229 [wrong_answers_only] Wrong answers only: the most seductive vegetable and how it does it.
+D01230 [wrong_answers_only] Wrong answers only: how to answer where do you see yourself in five years.
+D01231 [wrong_answers_only] Wrong answers only: how to seem interested in a very long story.
+D01232 [wrong_answers_only] Wrong answers only: {player_name}'s excuse for losing to a seven year old.
+D01233 [wrong_answers_only] Wrong answers only: your plan for becoming a village legend at seventy.
+D01234 [wrong_answers_only] Wrong answers only: what do your shoes say about you behind your back?
+D01235 [wrong_answers_only] Wrong answers only: why did the princess really lose her shoe?
+D01236 [wrong_answers_only] Wrong answers only: why is Saturday shorter than Monday?
+D01237 [wrong_answers_only] Wrong answers only: the true reason siblings put up with each other?
+D01238 [wrong_answers_only] Wrong answers only: why do brothers and sisters argue?
+D01239 [wrong_answers_only] Wrong answers only: how to leave a sleepover early without anyone noticing.
+D01240 [wrong_answers_only] Wrong answers only: polite ways to take the last slice.
+D01241 [wrong_answers_only] Wrong answers only: why does {player_name} always arrive slightly late?
+D01242 [wrong_answers_only] Wrong answers only: what's the smoothest way to admit you forgot the plan?
+D01243 [wrong_answers_only] Wrong answers only: why is {player_name} always first to the snacks?
+D01244 [wrong_answers_only] Wrong answers only: how do you stop someone snoring?
+D01245 [wrong_answers_only] Wrong answers only: what do you say when a baby hands you a soggy biscuit?
+D01246 [wrong_answers_only] Wrong answers only: {player_name}'s dating advice, sold as a course.
+D01247 [wrong_answers_only] Wrong answers only: what should you say when you forget someone's name?
+D01248 [wrong_answers_only] Wrong answers only: what people mean by let us catch up soon.
+D01249 [wrong_answers_only] Wrong answers only: teach us the correct way to eat spaghetti.
+D01250 [wrong_answers_only] Wrong answers only: the thing to do when your chair squeaks suspiciously.
+D01251 [wrong_answers_only] Wrong answers only: how to get your steps without standing up.
+D01252 [wrong_answers_only] Wrong answers only: the real reason you stopped learning the guitar.
+D01253 [wrong_answers_only] Wrong answers only: what's a camel storing in its hump?
+D01254 [wrong_answers_only] Wrong answers only: what's {target_name}'s strategy when losing?
+D01255 [wrong_answers_only] Wrong answers only: how does {player_name} study for a test?
+D01256 [wrong_answers_only] Wrong answers only: give {player_name}'s autobiography its subtitle.
+D01257 [wrong_answers_only] Wrong answers only: {player_name}, describe the burden of being so talented.
+D01258 [wrong_answers_only] Wrong answers only: what's {target_name}'s hidden talent?
+D01259 [wrong_answers_only] Wrong answers only: what {target_name} is thinking while {player_name} talks.
+D01260 [wrong_answers_only] Wrong answers only: how do you become a professional snack taster?
+D01261 [wrong_answers_only] Wrong answers only: what does {player_name} think teamwork means?
+D01262 [wrong_answers_only] Wrong answers only: give terrible advice for a first kiss.
+D01263 [wrong_answers_only] Wrong answers only: the worst thing to shout during a quiet test.
+D01264 [wrong_answers_only] Wrong answers only: what causes thunder?
+D01265 [wrong_answers_only] Wrong answers only: what does {player_name} think "tidy" means?
+D01266 [wrong_answers_only] Wrong answers only: give a fashion tip to the whole room.
+D01267 [wrong_answers_only] Wrong answers only: the house rules if the toddlers took over.
+D01268 [wrong_answers_only] Wrong answers only: give {target_name}'s top three life skills.
+D01269 [wrong_answers_only] Wrong answers only: translate what a baby is shouting right now.
+D01270 [wrong_answers_only] Wrong answers only: how do you play the triangle professionally?
+D01271 [wrong_answers_only] Wrong answers only: what "I'll be ready in five" truly means.
+D01272 [wrong_answers_only] Wrong answers only: how do you greet someone you already greeted twice?
+D01273 [wrong_answers_only] Wrong answers only: the title of {player_name}'s unwritten autobiography.
+D01274 [wrong_answers_only] Wrong answers only: explain the unwritten rule about the good mug.
+D01275 [wrong_answers_only] Wrong answers only: explain why grown-ups really stay up late.
+D01276 [wrong_answers_only] Wrong answers only: how should you greet someone whose name has vanished?
+D01277 [wrong_answers_only] Wrong answers only: your heroic final words before trying a new vegetable.
+D01278 [wrong_answers_only] Wrong answers only: demonstrate a truly gentle way to wake someone.
+D01279 [wrong_answers_only] Wrong answers only: what's {sibling_name}'s secret job when nobody's watching?
+D01280 [wrong_answers_only] Wrong answers only: a brilliant reply to "tell us your weakness".
+D01281 [wrong_answers_only] Wrong answers only: how should you join a conversation you weren't listening to?
+D01282 [wrong_answers_only] Wrong answers only: what's the best thing to say after you snort laughing?
+D01283 [wrong_answers_only] Wrong answers only: what's the rule about who sits by the window?
+D01284 [wrong_answers_only] Wrong answers only: the winning move in an argument with a toddler?
+D01285 [wrong_answers_only] Wrong answers only: the wisdom of someone who has jogged twice.
+D01286 [wrong_answers_only] Wrong answers only: the deep meaning of "no worries if not".
+D01287 [wrong_answers_only] Wrong answers only: a job reference written by your last crush.
+D01288 [wrong_answers_only] Wrong answers only: why do children ask "are we there yet"?
+D01289 [wrong_answers_only] Wrong answers only: the group's plan for a zombie at the door.
+D01290 [wrong_answers_only] Wrong answers only: say something supportive about a collapsed cake.
+D01291 [wrong_answers_only] Wrong answers only: your defence for wearing pyjamas to a party.
+D01292 [wrong_answers_only] Wrong answers only: a good reason to leave your own surprise party.
+D01293 [wrong_answers_only] Wrong answers only: how do you politely leave a party you're hosting?
+D01294 [wrong_answers_only] Wrong answers only: the rules your cat has for this household.
+D01295 [wrong_answers_only] Wrong answers only: what the family pet does when left in charge.
+D01296 [wrong_answers_only] Wrong answers only: the right time to admit you dislike their pet.
+D01297 [wrong_answers_only] Wrong answers only: why the dog prefers {partner_name}.
+D01298 [wrong_answers_only] Wrong answers only: what does the dog do when everyone is out?
+D01299 [wrong_answers_only] Wrong answers only: what is the best time to ask for a puppy?
+D01300 [wrong_answers_only] Wrong answers only: what is a dog thinking while you eat?
+D01301 [wrong_answers_only] Wrong answers only: explain why your goldfish looks so worried.
+D01302 [wrong_answers_only] Wrong answers only: our pet is gossiping about us, saying what?
+D01303 [wrong_answers_only] Wrong answers only: the correct apology to offer an offended cat?
+D01304 [wrong_answers_only] Wrong answers only: what your pet thinks you do all day.
+D01305 [wrong_answers_only] Wrong answers only: a pet name that would end any romance.
+D01306 [wrong_answers_only] Wrong answers only: why do cats knock things off tables?
+D01307 [wrong_answers_only] Wrong answers only: translate what the cat just said to you.
+D01308 [wrong_answers_only] Wrong answers only: how to recover after calling a friend's child the wrong name.
+D01309 [wrong_answers_only] Wrong answers only: what do you call a group of siblings?
+D01310 [wrong_answers_only] Wrong answers only: what is {player_name}'s signature dish called?
+D01311 [wrong_answers_only] Wrong answers only: what to reply when your friend's toddler calls you old.
+D01312 [wrong_answers_only] Wrong answers only: give advice to someone starting at a new school.
+D01313 [wrong_answers_only] Wrong answers only: the secret ingredient in the school canteen's gravy.
+D01314 [wrong_answers_only] Wrong answers only: give a reason your homework partner cannot come.
+D01315 [wrong_answers_only] Wrong answers only: what do teachers do in the staff room?
+D01316 [wrong_answers_only] Wrong answers only: what's in the teachers' staffroom?
+D01317 [wrong_answers_only] Wrong answers only: why {player_name}'s cooking show was taken off air.
+D01318 [wrong_answers_only] Wrong answers only: why is one person here never allowed to choose the film?
+D01319 [wrong_answers_only] Wrong answers only: accept a talent show prize you didn't win.
+D01320 [wrong_answers_only] Wrong answers only: host a cooking show for making a glass of water.
+D01321 [wrong_answers_only] Wrong answers only: how should a team celebrate coming last?
+D01322 [wrong_answers_only] Wrong answers only: you've called your coach "Dad". What next?
+D01323 [wrong_answers_only] Wrong answers only: what does a coach do during half-time?
+D01324 [wrong_answers_only] Wrong answers only: motivate us like a coach who knows nothing.
+D01325 [wrong_answers_only] Wrong answers only: how to make walking sound like an extreme sport.
+D01326 [wrong_answers_only] Wrong answers only: what do goalkeepers think about all match?
+D01327 [wrong_answers_only] Wrong answers only: why is our team going to win?
+D01328 [wrong_answers_only] Wrong answers only: what the gym crush is thinking between sets.
+D01329 [wrong_answers_only] Wrong answers only: the headline for {player_name}'s gym comeback.
+D01330 [wrong_answers_only] Wrong answers only: why did {player_name}'s team lose?
+D01331 [wrong_answers_only] Wrong answers only: what your gym trainer really writes in the notebook.
+D01332 [wrong_answers_only] Wrong answers only: why do coaches carry whistles?
+D01333 [wrong_answers_only] Wrong answers only: what the self checkout is accusing you of.
+D01334 [wrong_answers_only] Wrong answers only: announce today's special offer at the supermarket.
+D01335 [wrong_answers_only] Wrong answers only: how do grandmas train for big family dinners?
+D01336 [wrong_answers_only] Wrong answers only: the training plan of a champion napper.
+D01337 [wrong_answers_only] Wrong answers only: the announcement on a very slow train to nowhere.
+D01338 [wrong_answers_only] Wrong answers only: what is the proper use of an umbrella?
+D01339 [wrong_answers_only] Wrong answers only: how to decline a wedding invitation from your cousin.
+D01340 [wrong_answers_only] Wrong answers only: how should you greet your teacher at a wedding?
+D01341 [wrong_answers_only] Wrong answers only: how to cater a wedding with one microwave.
+D01342 [wrong_answers_only] Wrong answers only: why is this couple banned from organising weddings?
+D01343 [wrong_answers_only] Wrong answers only: why {player_name} should never give a wedding toast.
+D01344 [wrong_answers_only] Wrong answers only: wedding vows the group should never have to hear.
