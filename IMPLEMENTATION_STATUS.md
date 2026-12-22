@@ -5,11 +5,11 @@ Updated 2026-12-22. English-only party game, 12 games.
 ## Question library (nearly complete)
 | Category | In the database | Target |
 |---|---:|---:|
-| Normal | 2,324 | 2,400 |
-| Teenagers | 4,824 | 4,800 |
-| Adults 18+ | 4,656 | 4,800 |
-| Adult couples | 3,043 | 3,000 |
-| Total | 14,847 | 15,000 |
+| Normal | 2,314 | 2,400 |
+| Teenagers | 4,772 | 4,800 |
+| Adults 18+ | 4,621 | 4,800 |
+| Adult couples | 3,018 | 3,000 |
+| Total | 14,725 | 15,000 |
 
 - Imported as **drafts** (plus the 47 approved cards, which are included above and unchanged). 14,191 replaced
   drafts are retired, not deleted. Only approved cards are playable.
@@ -19,7 +19,7 @@ Updated 2026-12-22. English-only party game, 12 games.
 - All 12 games were played 40 rounds each with four group types on a copy of the database with drafts marked
   approved: no repeats, no restricted cards, about 38 ms per card.
 
-Still to do: judge `content/staging/repeats/cards_014.txt` (922 possible repeats), add about 400 cards, hold
+Still to do: add the missing cards, hold
 back the excess in teenagers and couples so each category is exact, re-run `apply.py --commit` and `--report`.
 Thin: subgroup cards (7) and intensity 5 (about 60).
 
