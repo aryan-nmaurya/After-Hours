@@ -11,7 +11,7 @@ import { useAppStore } from "@/stores/useAppStore";
 
 export default function SettingsPage() {
   const qc = useQueryClient();
-  const { theme, setTheme, soundEnabled, setSoundEnabled, hapticsEnabled, setHapticsEnabled } =
+  const { theme, setTheme } =
     useAppStore();
 
   const [email, setEmail] = useState("");
@@ -68,7 +68,7 @@ export default function SettingsPage() {
             Settings &amp; Privacy
           </h1>
           <p className="text-sm text-[var(--text-secondary)] mt-1">
-            Customize theme, audio/haptics, or manage your workspace data.
+            Choose a theme or manage your workspace data.
           </p>
         </div>
 
@@ -100,27 +100,6 @@ export default function SettingsPage() {
             </button>
           </div>
 
-
-          <div className="flex flex-col sm:flex-row gap-3">
-            <label className="flex-1 flex items-center gap-3 rounded-xl border border-[var(--border-subtle)] p-3 min-h-[44px] cursor-pointer">
-              <input
-                type="checkbox"
-                checked={soundEnabled}
-                onChange={(e) => setSoundEnabled(e.target.checked)}
-                className="h-4 w-4 accent-violet-500"
-              />
-              <span className="text-sm">Timer &amp; Reveal Chimes</span>
-            </label>
-            <label className="flex-1 flex items-center gap-3 rounded-xl border border-[var(--border-subtle)] p-3 min-h-[44px] cursor-pointer">
-              <input
-                type="checkbox"
-                checked={hapticsEnabled}
-                onChange={(e) => setHapticsEnabled(e.target.checked)}
-                className="h-4 w-4 accent-violet-500"
-              />
-              <span className="text-sm">Mobile Haptics</span>
-            </label>
-          </div>
         </section>
 
         {/* Account Upgrade */}

@@ -1,0 +1,535 @@
+R0001 [truth_or_dare adult awkward] Each couple: perform the polite smile you swap when a visitor won't go home.
+R0002 [truth_or_dare adult funny] {couple_2_player_1} and {couple_1_player_1} impersonate their partners; the group picks the truer couple.
+R0003 [truth_or_dare adult nostalgic] {player_name}, say the line that started it all, in your original nervous voice.
+R0004 [truth_or_dare adult romantic] {partner_name} says nothing; {player_name} narrates what that nothing means.
+R0005 [truth_or_dare adult awkward] Each couple: mime the moment one of you waved at the wrong partner-shaped person.
+R0006 [truth_or_dare adult nostalgic] {player_name}, strike the pose {partner_name} was in when you first noticed them.
+R0007 [truth_or_dare adult spicy] Give {partner_name} the boldest compliment you have been saving; a whisper is optional.
+R0008 [truth_or_dare adult chaotic] Each couple: whisper what your partner will order first at breakfast, then compare.
+R0009 [truth_or_dare adult romantic] Each couple: whisper the word your partner brings to mind; reveal both together.
+R0010 [truth_or_dare adult mysterious] Whisper a harmless fact about your courage to one player, who decides whether to reveal it.
+R0011 [truth_or_dare adult romantic] {player_name}, whisper what {partner_name}'s shoulders are saying about their day.
+R0012 [truth_or_dare adult mysterious] Each couple: what does your partner do privately that they'd deny in this room?
+R0013 [truth_or_dare adult savage] What do you praise publicly that you privately find exhausting?
+R0014 [truth_or_dare teen mysterious] Whisper a very serious secret that turns out to be about socks.
+R0015 [truth_or_dare adult romantic] Describe your ideal ordinary day in ten years; {partner_name} adds one detail.
+R0016 [truth_or_dare adult awkward] Every couple confess: what did you nod along to for months before admitting confusion?
+R0017 [truth_or_dare adult nostalgic] Imitate the adult who taught you to share, lecture included.
+R0018 [truth_or_dare adult funny] What would you confess if it could only count as "a long time ago"?
+R0019 [truth_or_dare adult chaotic] Each couple: tell your worst journey together, one word each, alternating.
+R0020 [truth_or_dare adult romantic] Each couple: tell the chapter of your story that friends always get wrong.
+R0021 [truth_or_dare adult mysterious] What would you tell someone anonymously to make their week better?
+R0022 [truth_or_dare teen funny] Tell us about the last thing you ate as if it were an opera.
+R0023 [truth_or_dare adult chaotic] Tell your love story backwards, one sentence each, ending at hello.
+R0024 [truth_or_dare adult chaotic] {couple_1_player_1}, describe an object your partner loves without naming it; beat couple two's clock.
+R0025 [truth_or_dare adult chaotic] Each couple: tell how a simple plan became an epic, in under a minute.
+R0026 [truth_or_dare teen wholesome] What bedtime story or family tale do you still remember best?
+R0027 [truth_or_dare adult deep] Tell {target_name} one way they have been a better friend than they know.
+R0028 [truth_or_dare adult funny] Couples: whose "nearly ready" is the bigger fiction, and how can the other tell?
+R0029 [truth_or_dare adult spicy] Tell the group your idea of a brave first date in one breathless sentence.
+R0030 [truth_or_dare adult reckless] What would you tell your younger self's bully now, in one calm sentence?
+R0031 [truth_or_dare adult romantic] Describe {partner_name} like a mystery novel's most charming suspect.
+R0032 [truth_or_dare adult romantic] {player_name}, close your eyes and describe {partner_name}'s smile from memory.
+R0033 [truth_or_dare adult mysterious] Describe a harmless secret plan in riddles until someone gets close.
+R0034 [truth_or_dare adult deep] Tell the group about one person you now defend who you once complained about.
+R0035 [truth_or_dare adult romantic] What did you two disagree on early that you now share completely?
+R0036 [truth_or_dare adult deep] Each couple: which event do you two remember in completely opposite ways?
+R0037 [truth_or_dare adult funny] Couples, confess: what have you pretended not to hear to keep the peace?
+R0038 [truth_or_dare adult spicy] Declare your type in three words, then confess one exception without naming anyone.
+R0039 [truth_or_dare adult awkward] What did you once confess, expecting drama, that got only a shrug?
+R0040 [truth_or_dare adult chaotic] {couple_2_player_2}, which contest would your couple secretly be terrible at because of one tell?
+R0041 [truth_or_dare adult spicy] Using one sentence, tell a partner or an imaginary date exactly what would win you over.
+R0042 [truth_or_dare adult wholesome] {player_name}, what do you do differently when you can tell {partner_name} had a hard day?
+R0043 [truth_or_dare adult romantic] Tell {partner_name} what you misread about them on day one.
+R0044 [truth_or_dare adult icebreaker] Tell {target_name} what you think they would defend to the very end.
+R0045 [truth_or_dare adult romantic] Without peeking, each of you describe the other's expression right now.
+R0046 [truth_or_dare adult spicy] Describe your most fearless flirting style using only your eyebrows.
+R0047 [truth_or_dare adult romantic] Describe {partner_name} using only things their eyebrows have said to you.
+R0048 [truth_or_dare adult funny] {player_name}, describe falling for {partner_name} as a weather forecast.
+R0049 [truth_or_dare adult chaotic] {couple_2_player_2}, predict which snack your partner grabs from three you describe; then couple one.
+R0050 [truth_or_dare adult funny] {player_name}, how long could you two share one tiny desk before terms were needed?
+R0051 [truth_or_dare adult romantic] Share the moment you nearly kissed but didn't, and mark it with one now, optional.
+R0052 [truth_or_dare teen mysterious] Is there a story everyone tells here that you remember differently?
+R0053 [truth_or_dare adult wholesome] Each couple: swap one "you don't know I noticed, but..." in whispers, then share if willing.
+R0054 [truth_or_dare adult savage] Reveal which player would survive your loyalty test, with a drum roll.
+R0055 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1}: who has the sweeter evidence of being understood? Tell it.
+R0056 [truth_or_dare teen awkward] What made-up thing did you once tell friends to sound more exciting?
+R0057 [truth_or_dare adult romantic] {player_name}, what did {partner_name} remember that you never expected anyone to remember?
+R0058 [truth_or_dare adult wholesome] Each couple: tell of a time your partner took your side without knowing the facts.
+R0059 [truth_or_dare adult romantic] Choose one object in reach and use it to tell how {partner_name} feels about you.
+R0060 [truth_or_dare adult icebreaker] Are you more likely to share your food or your time, and what proves it?
+R0061 [truth_or_dare adult romantic] Each couple: reveal through gestures only the moment you knew this was real.
+R0062 [truth_or_dare adult reckless] Tell the group your least popular opinion, then hold your ground for thirty seconds.
+R0063 [truth_or_dare adult chaotic] Each couple: recall what made your partner laugh hardest this month.
+R0064 [truth_or_dare adult romantic] What did your partner's laugh tell you about them before you really knew them?
+R0065 [truth_or_dare adult funny] {couple_2_player_1}, predict {couple_2_player_2}'s laugh, then tell a story to trigger it.
+R0066 [truth_or_dare teen deep] What do you leave out when you tell people about yourself?
+R0067 [truth_or_dare adult awkward] Each rate your own tidiness, then let your partner reveal their rating of you.
+R0068 [truth_or_dare adult wholesome] Each couple: how can you tell your partner actually likes a present?
+R0069 [truth_or_dare adult deep] What is something you got wrong about someone and can no longer tell them?
+R0070 [truth_or_dare adult romantic] Tell {partner_name} a ten-second love story starring the first thing you see.
+R0071 [truth_or_dare adult romantic] Tell {partner_name} one sacrifice of theirs that you noticed but never mentioned.
+R0072 [truth_or_dare adult romantic] {player_name}, when did you first realise you could tell {partner_name}'s mood from one word?
+R0073 [truth_or_dare teen icebreaker] Which story do you tell first when you want new people to like you?
+R0074 [truth_or_dare adult wholesome] Tell {partner_name} which tiny signal you'd like them to notice more often.
+R0075 [truth_or_dare adult savage] Politely tell {target_name} which of their opinions you have been pretending to share.
+R0076 [truth_or_dare adult deep] What story about your partner do you tell when you want people to understand them?
+R0077 [truth_or_dare adult wholesome] {player_name}, how can you tell {partner_name} is proud of you without them saying it?
+R0078 [truth_or_dare adult romantic] What story would your partner tell to prove you're secretly a soft romantic?
+R0079 [truth_or_dare adult chaotic] {couple_2_player_2}, recall the first thing your partner said today; couple one tries too.
+R0080 [truth_or_dare adult nostalgic] Tell {sibling_name} about a time you secretly stuck up for them.
+R0081 [truth_or_dare teen mysterious] Have you ever practised a party trick in private just to amaze us?
+R0082 [truth_or_dare adult chaotic] Each couple has one minute to plan an imaginary party aloud; calmest pair wins.
+R0083 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_2}: predict your partner's answer to "best cake?"; score it.
+R0084 [truth_or_dare adult chaotic] Negotiate a fake pet name for a fake boat with {partner_name} before ten seconds end.
+R0085 [truth_or_dare adult chaotic] Each couple: tell how you got your pet name; the best plot twist wins.
+R0086 [truth_or_dare adult chaotic] Each couple: tell your pet or plant's version of how you two behave.
+R0087 [truth_or_dare adult nostalgic] Each couple: which argument is now so famous you just call it by name?
+R0088 [truth_or_dare adult romantic] Couples, take turns: what did your partner do that made you text your best friend?
+R0089 [truth_or_dare adult chaotic] Each couple: predict which of you the group will call harder to read.
+R0090 [truth_or_dare adult romantic] {player_name}, what future evening with {partner_name} do you picture most clearly?
+R0091 [truth_or_dare adult funny] Each couple poses for an imaginary album cover titled after their biggest habit; vote.
+R0092 [truth_or_dare adult nostalgic] Which school reputation of yours was completely wrong?
+R0093 [truth_or_dare teen funny] What did you say on stage or in class that was definitely not the line?
+R0094 [truth_or_dare adult savage] Give the person opposite a mock loyalty exam of exactly three questions.
+R0095 [truth_or_dare teen deep] Which role do you play at school that is nothing like the real you?
+R0096 [truth_or_dare teen reckless] What would you honestly tell your drama teacher if it had no consequences?
+R0097 [truth_or_dare adult spicy] Kiss {partner_name} on the cheek as bravely as a film hero, optional, or blow one instead.
+R0098 [truth_or_dare adult nostalgic] {player_name}, show how you acted the day you were hoping {partner_name} would call round.
+R0099 [truth_or_dare teen funny] What childish film do you still enjoy far more than you admit?
+R0100 [truth_or_dare adult chaotic] Each couple: agree nothing aloud; both show which room you'd redecorate first.
+R0101 [truth_or_dare adult nostalgic] Show how you begged for something as a child, aimed at {target_name}.
+R0102 [truth_or_dare adult funny] Both show how you load a dishwasher in the air, then defend your method.
+R0103 [truth_or_dare adult funny] Show the exact face you make when a friend asks for "just one bite".
+R0104 [truth_or_dare adult funny] Each couple: show how your partner looks at the last slice without asking.
+R0105 [truth_or_dare teen nostalgic] What song from a film brings back one very clear memory?
+R0106 [truth_or_dare teen nostalgic] Which part in a school show do you look back on and laugh at?
+R0107 [truth_or_dare teen nostalgic] What scary film or cartoon moment followed you to bed for weeks?
+R0108 [truth_or_dare teen funny] What would your blooper reel from this week mostly show?
+R0109 [truth_or_dare adult funny] Deliver a heroic movie speech about finally returning a borrowed spoon.
+R0110 [truth_or_dare adult deep] {player_name}, how do your childhoods show up when you two plan anything?
+R0111 [truth_or_dare adult funny] Each couple: show your "please leave this party" signal and let others crack it.
+R0112 [truth_or_dare adult funny] {player_name}, show how {partner_name} negotiates for five more minutes of cuddling.
+R0113 [truth_or_dare adult funny] If your love story were a film, which scene would the director insist on cutting?
+R0114 [truth_or_dare teen reckless] Which popular film do you dislike, and what would you fix?
+R0115 [truth_or_dare adult funny] Each couple: show your faces when the other suggests "a quick tidy".
+R0116 [truth_or_dare adult funny] {player_name}, show the face you make when {partner_name} is telling that story again.
+R0117 [truth_or_dare adult deep] {player_name}, what did you finally dare to show once you knew {partner_name} could be trusted?
+R0118 [truth_or_dare adult awkward] {player_name}, show the table your most obvious flirting move; {partner_name} scores its subtlety.
+R0119 [truth_or_dare adult wholesome] Each couple: show the gesture you make when you silently forgive each other.
+R0120 [truth_or_dare teen funny] Which film title have you got hilariously wrong out loud?
+R0121 [truth_or_dare teen icebreaker] Which film or show could you talk about for an hour without stopping?
+R0122 [truth_or_dare teen funny] Read the nearest label as the most shocking line in a film.
+R0123 [truth_or_dare teen savage] Which friend would you leave out of the film of your life, and why?
+R0124 [truth_or_dare adult funny] Each couple: show the nod that means "you're telling it wrong".
+R0125 [truth_or_dare adult romantic] Each couple: what does your partner do at parties to show they're still thinking of you?
+R0126 [truth_or_dare adult funny] {player_name} and {partner_name}, show on three who is the planner.
+R0127 [truth_or_dare adult funny] {player_name}, show how {partner_name} pretends not to be pleased by praise.
+R0128 [truth_or_dare adult deep] {player_name}, how do you each show you're sorry, and does it translate?
+R0129 [truth_or_dare adult chaotic] Act out your first argument as a silent film, then hug if you like, optional.
+R0130 [truth_or_dare teen funny] Act out your morning as a silent film, with big faces.
+R0131 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2}: perform your partner's "one more episode" face. Best likeness wins.
+R0132 [truth_or_dare adult nostalgic] {player_name}, show the dance move you once used to impress {partner_name}.
+R0133 [truth_or_dare teen funny] Freeze as your favourite film pose until someone guesses it.
+R0134 [truth_or_dare adult romantic] Describe a future brave deed you would do for someone you love, like a film trailer.
+R0135 [truth_or_dare adult funny] Coach the player on your right to complain about imaginary cold soup.
+R0136 [truth_or_dare adult nostalgic] What did an ex-teacher, coach or boss do that you now see differently?
+R0137 [truth_or_dare adult chaotic] Each couple: retell how you met in the style of a sports commentary.
+R0138 [truth_or_dare adult chaotic] Rival couple invents a dilemma; each partner answers for the other. Count the matches.
+R0139 [truth_or_dare adult funny] What would your couple's team name be, and which partner would veto it?
+R0140 [truth_or_dare adult wholesome] Each partner names one thing they'd happily do more; see if it matches the other's wish.
+R0141 [truth_or_dare adult deep] Which moment turned the two of you from a pair of people into a team?
+R0142 [truth_or_dare adult chaotic] Couples race to agree on a name for a pretend goldfish; first joint yes wins.
+R0143 [truth_or_dare adult chaotic] Each couple, silently arrange fingers to show the ideal number of houseguests; matching pair wins.
+R0144 [truth_or_dare adult chaotic] Name your partner's childhood hero; the couple matching first scores, three rounds, winner gloats.
+R0145 [truth_or_dare adult chaotic] Each couple draws their first home idea separately; the closest matching pair wins.
+R0146 [truth_or_dare adult chaotic] Couples race: one mimes a shared memory, partner guesses; first three correct win.
+R0147 [truth_or_dare adult chaotic] Both couples: match a secret "sweet or salty" for your partner; most matches in five wins.
+R0148 [truth_or_dare adult chaotic] Each partner secretly picks a favourite day of the week for you both; matching couple wins.
+R0149 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1}: name the series your partner would rewatch forever. Matches score.
+R0150 [truth_or_dare adult chaotic] {couple_1_player_1} names a film; partner must give their own verdict first. Matching couple wins.
+R0151 [truth_or_dare adult chaotic] Each couple: guess which film your partner would veto first; match to score.
+R0152 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_1} act their partner tasting something disappointing. Funniest match wins.
+R0153 [truth_or_dare teen funny] Perform a winner's celebration while your team supplies all the music.
+R0154 [truth_or_dare adult chaotic] Each couple privately ranks tea, sleep, chat after a long day; matching orders score.
+R0155 [truth_or_dare adult chaotic] Each couple: write nothing, just point to who'd cry first at a wedding speech.
+R0156 [two_truths_and_a_lie normal funny] Board game crimes you've committed: admit two, make up one lie.
+R0157 [two_truths_and_a_lie adult chaotic] Couple two acts three moments from their past, one a lie. Couple one catches it.
+R0158 [two_truths_and_a_lie adult mysterious] Each couple: claim three secret signals, two real and one a lie.
+R0159 [two_truths_and_a_lie adult deep] Two truths and a lie about compromises the two of you made.
+R0160 [two_truths_and_a_lie adult funny] Couples take turns: two truths and one lie about your partner's hidden talents at home.
+R0161 [two_truths_and_a_lie adult mysterious] Two truths and a lie about what you noticed first on the day you met.
+R0162 [two_truths_and_a_lie adult chaotic] As a couple, tell two truths and one lie about your wildest day together.
+R0163 [two_truths_and_a_lie teen deep] Good deeds nobody saw you do: two truths and one lie.
+R0164 [two_truths_and_a_lie adult awkward] Each couple: two truths and one lie about embarrassing moments you witnessed together.
+R0165 [two_truths_and_a_lie adult icebreaker] Two truths and a lie about your partner's signs of happiness. Partner, stay straight-faced.
+R0166 [two_truths_and_a_lie adult chaotic] Each couple: three tales of holiday mishaps, one a lie. Keep straight faces.
+R0167 [two_truths_and_a_lie adult icebreaker] Each couple: two truths and a lie about how you met; others hunt the lie.
+R0168 [two_truths_and_a_lie adult nostalgic] Two truths and a lie about the lead-up to your first kiss.
+R0169 [would_you_rather adult funny] Would you rather defend your worst dish or confess you bought it? (Defend it; Confess)
+R0170 [would_you_rather teen reckless] Would you rather challenge your friend's opinion at dinner, or nod and fume later? (Challenge; Nod and fume)
+R0171 [would_you_rather teen savage] Would you rather your friend judge your lunch, or your handwriting, every single day? (My lunch; My handwriting)
+R0172 [would_you_rather adult chaotic] Would you rather your loyalty be tested by a lost bet or a surprise relative? (The lost bet; The surprise relative)
+R0173 [would_you_rather adult wholesome] Would you rather inherit a relative's courage or their open hand? (Courage; Generosity)
+R0174 [would_you_rather teen savage] Would you rather be replaced for a day by your friend's cousin, or a puppet? (The cousin; A puppet)
+R0175 [would_you_rather teen mysterious] Would you rather discover you met as toddlers, or that your parents planned it? (Met as toddlers; Parents planned it)
+R0176 [would_you_rather teen funny] Would you rather your friend's mum likes you more, or yours likes them more? (Theirs likes me; Mine likes them)
+R0177 [would_you_rather teen savage] Would you rather hear the harsh truth from a friend, or from your parent? (From a friend; From my parent)
+R0178 [would_you_rather adult funny] Would you rather lose a guessing game on your partner's age, or their shoe size? (Age; Shoe size)
+R0179 [would_you_rather teen savage] Would you rather lose your friend's respect for your taste, or for your game skills? (My taste; My game skills)
+R0180 [would_you_rather adult funny] Would you rather return every borrowed thing tonight or hear who still waits for one? (Return it all; Hear who waits)
+R0181 [would_you_rather teen savage] Would you rather your friends start without you, or wait and complain the whole time? (Start without me; Wait and complain)
+R0182 [would_you_rather adult spicy] Would you rather make the first move and fumble it, or wait and wonder? (Move and fumble; Wait and wonder)
+R0183 [would_you_rather teen reckless] Would you rather tell your group you want to be included, or wait to be asked? (Say it; Wait)
+R0184 [would_you_rather teen funny] Would you rather be stuck in a lift with your quietest or loudest friend? (Quietest; Loudest)
+R0185 [would_you_rather teen funny] Would you rather share one desk with your best friend, or a bedroom with your sibling? (Desk with my friend; Room with my sibling)
+R0186 [would_you_rather adult reckless] Would you rather give your honest ranking of the group's cooking or of their advice? (The cooking; The advice)
+R0187 [would_you_rather adult funny] Would you rather cook together badly, or take turns cooking well alone? (Together badly; Alone well)
+R0188 [would_you_rather adult awkward] Would you rather be asked to choose between two friends or two parents' recipes? (Two friends; Two recipes)
+R0189 [would_you_rather teen funny] Would you rather have your friend's mum's cooking, or your friend's room? (The cooking; The room)
+R0190 [would_you_rather adult awkward] Would you rather learn your gift was regifted or that your recipe was quietly improved? (Gift regifted; Recipe improved)
+R0191 [would_you_rather adult spicy] Would you rather confess an attraction by candlelight or in a loud busy kitchen? (By candlelight; In the busy kitchen)
+R0192 [would_you_rather adult awkward] Would you rather split money decisions evenly, or give one of you the final say? (Split evenly; One decides)
+R0193 [would_you_rather teen wholesome] Would you rather get a handmade gift that looks odd, or a perfect shop one? (Odd handmade; Perfect shop)
+R0194 [would_you_rather adult awkward] Would you rather ask a friend to repay you or silently lose the money and remember? (Ask for it back; Lose it and remember)
+R0195 [would_you_rather teen wholesome] Would you rather plant a tree together, or bury a box for later? (Plant a tree; Bury a box)
+R0196 [would_you_rather teen chaotic] Would you rather let your friend answer for you all day, or choose your moves? (Answer for me; Choose my moves)
+R0197 [would_you_rather teen chaotic] Would you rather every friend promise came with a song, or a signature? (A song; A signature)
+R0198 [would_you_rather teen funny] Would you rather follow your friend's daily schedule, or only their taste in music? (Schedule; Music)
+R0199 [would_you_rather teen reckless] Would you rather sing to your friend in public, or dance badly beside them? (Sing; Dance)
+R0200 [would_you_rather adult romantic] Would you rather share a first kiss again or a first slow dance again? (First kiss; First dance)
+R0201 [would_you_rather adult romantic] Would you rather get a slow dance from someone shy or a serenade from someone terrible at singing? (Shy slow dance; Bad serenade)
+R0202 [would_you_rather adult reckless] Would you rather give an unprepared toast or an unprepared solo dance? (The toast; The dance)
+R0203 [would_you_rather teen funny] Would you rather tell your friend news by song, or by a dramatic drawing? (By song; By drawing)
+R0204 [would_you_rather teen funny] Would you rather be your friend's alarm clock, or their personal fan club? (Alarm clock; Fan club)
+R0205 [would_you_rather adult chaotic] Would you rather be everyone's alibi or everyone's witness at game night? (The alibi; The witness)
+R0206 [would_you_rather adult funny] Would you rather sync your sleep schedules perfectly, or your appetites? (Sleep; Appetites)
+R0207 [would_you_rather adult funny] Would you rather your partner be a morning singer, or a midnight philosopher? (Morning singer; Midnight philosopher)
+R0208 [would_you_rather adult deep] Would you rather relive meeting your partner, or skip ahead to you both at eighty? (Relive meeting; Skip to eighty)
+R0209 [would_you_rather adult savage] Would you rather your ex-rival become your boss or your neighbour? (My boss; My neighbour)
+R0210 [would_you_rather teen wholesome] Would you rather redo your first day with today's friends, or meet them later? (Redo day one; Meet later)
+R0211 [would_you_rather adult reckless] Would you rather tell your boss one hard truth or your whole family one? (The boss; The family)
+R0212 [would_you_rather adult awkward] Would you rather thank someone you dislike or ask them for help? (Thank them; Ask their help)
+R0213 [would_you_rather adult spicy] Would you rather sneak a kiss behind a door or be kissed boldly in the doorway? (Behind the door; Boldly in the doorway)
+R0214 [would_you_rather adult romantic] Would you rather replay your first kiss, or jump to your best one? (First kiss; Best one)
+R0215 [would_you_rather adult romantic] Would you rather have one brave kiss you start or a hundred you only answer? (One I start; A hundred I answer)
+R0216 [would_you_rather adult spicy] Would you rather get a daring compliment in front of everyone or a quiet one in your ear? (In front of everyone; Quiet in my ear)
+R0217 [would_you_rather adult romantic] Would you rather your partner know exactly when to hug you, or what to say? (When to hug; What to say)
+R0218 [would_you_rather adult funny] Would you rather sneeze mid-kiss, or have your stomach growl mid-love-speech? (Sneeze; Growl)
+R0219 [would_you_rather adult romantic] Would you rather kiss only when you both guess it together, or only by surprise? (Both guess; Surprise only)
+R0220 [would_you_rather teen savage] Would you rather get a brutal review from your friend, or a fake "amazing"? (Brutal review; Fake amazing)
+R0221 [would_you_rather adult savage] Would you rather hear a harsh truth from a rival or a sweet lie from your best friend? (Harsh from a rival; Sweet from a friend)
+R0222 [would_you_rather adult chaotic] Would you rather your every white lie come true or be corrected at once by a child? (Lies come true; Child corrects me)
+R0223 [would_you_rather adult deep] Would you rather have a loyal friend who lies for you or an honest one who will not? (Loyal liar; Honest refuser)
+R0224 [would_you_rather adult wholesome] Would you rather be able to repay every kindness or erase every grudge? (Repay every kindness; Erase every grudge)
+R0225 [would_you_rather teen awkward] Would you rather have your apology rejected, or accepted with a long lecture? (Rejected; Lecture)
+R0226 [would_you_rather adult chaotic] Would you rather accidentally promise too much or be caught offering far too little? (Promise too much; Offer too little)
+R0227 [would_you_rather adult deep] Would you rather keep your first impressions accurate or let people surprise you? (Always accurate; Be surprised)
+R0228 [would_you_rather adult reckless] Would you rather disagree with someone you admire or agree with someone you cannot stand? (Disagree with a hero; Agree with a foe)
+R0229 [would_you_rather adult spicy] Would you rather a date admire your boldness or your gentleness? (Boldness; Gentleness)
+R0230 [would_you_rather adult mysterious] Would you rather know who secretly dislikes you or who secretly admires you? (Who dislikes me; Who admires me)
+R0231 [would_you_rather adult mysterious] Would you rather have a secret admirer or a secret defender? (Secret admirer; Secret defender)
+R0232 [would_you_rather adult reckless] Would you rather be first to admit you are bored or last one pretending? (Admit it; Keep pretending)
+R0233 [would_you_rather teen reckless] Would you rather admit you were jealous, or admit you were completely wrong? (I was jealous; I was wrong)
+R0234 [would_you_rather adult awkward] Would you rather admit you forgot a gift or hand over an obviously last-minute one? (Admit I forgot; Hand over the rushed one)
+R0235 [would_you_rather adult spicy] Would you rather impress someone by admitting fear or by hiding it brilliantly? (Admit fear; Hide it)
+R0236 [would_you_rather teen wholesome] Would you rather be someone's safe person, or their adventure person? (Safe person; Adventure person)
+R0237 [would_you_rather teen savage] Would you rather your friend rate your jokes aloud, or your advice? (Jokes; Advice)
+R0238 [would_you_rather adult mysterious] Would you rather leave kind notes unsigned or give honest advice in disguise? (Unsigned notes; Disguised advice)
+R0239 [would_you_rather adult romantic] Would you rather your partner be braver with words or with affection? (Words; Affection)
+R0240 [would_you_rather teen wholesome] Would you rather spend an ordinary afternoon together weekly, or one huge trip yearly? (Weekly afternoons; Yearly trip)
+R0241 [would_you_rather teen funny] Would you rather captain against your friend, or serve under their bossy rule? (Play against; Serve under)
+R0242 [would_you_rather adult savage] Would you rather lose to someone who gloats or win against someone who sulks for a week? (Lose to a gloater; Beat a sulker)
+R0243 [would_you_rather teen wholesome] Would you rather have one friend since age four, or five new friends now? (One old friend; Five new)
+R0244 [would_you_rather teen mysterious] Would you rather open a letter from us ten years ago, or write one today? (Open an old one; Write a new one)
+R0245 [would_you_rather teen deep] Would you rather have a friend who agrees with you, or one who improves you? (Agrees; Improves me)
+R0246 [would_you_rather teen awkward] Would you rather laugh alone at your friend's joke, or be silent while everyone laughs? (Laugh alone; Stay silent)
+R0247 [would_you_rather teen chaotic] Would you rather have your two closest friends become inseparable, or never get along? (Inseparable; Never get along)
+R0248 [would_you_rather adult savage] Would you rather see your grudge list read aloud or your list of favours owed? (Grudges; Favours owed)
+R0249 [would_you_rather teen deep] Would you rather never argue with your friend, or always make up stronger? (Never argue; Make up stronger)
+R0250 [would_you_rather adult wholesome] Would you rather have a partner who guesses your mood perfectly, or one who always asks? (Guesses perfectly; Always asks)
+R0251 [would_you_rather adult wholesome] Would you rather your partner always spot a bad day, or always spot a good outfit? (Bad day; Good outfit)
+R0252 [would_you_rather teen savage] Would you rather be the friend who always borrows, or always reminds? (Borrower; Reminder)
+R0253 [would_you_rather adult funny] Would you rather be exact about every coin or vague and always a little short? (Exact to the coin; Vaguely short)
+R0254 [would_you_rather teen funny] Would you rather have a friend who always saves crumbs, or always saves receipts? (Crumbs; Receipts)
+R0255 [would_you_rather teen chaotic] Would you rather have a friend who is always early, or always has a wild excuse? (Always early; Wild excuses)
+R0256 [would_you_rather teen funny] Would you rather your friend always sits in your spot, or always uses your mug? (My spot; My mug)
+R0257 [would_you_rather teen funny] Would you rather your friend hum when annoyed with you, or clap once? (Hum; Clap)
+R0258 [would_you_rather adult mysterious] Would you rather quietly fund a friend's dream or anonymously fix a rival's mistake? (Fund the friend; Fix the rival)
+R0259 [would_you_rather teen awkward] Would you rather apologise first every time, or never get an apology again? (Always go first; Never get one)
+R0260 [would_you_rather adult deep] Would you rather forgive someone who never asked or be forgiven without ever apologising? (Forgive unasked; Be forgiven silently)
+R0261 [would_you_rather adult wholesome] Would you rather be surrounded by people who apologise well or people who forgive well? (Good apologisers; Good forgivers)
+R0262 [would_you_rather adult awkward] Would you rather discover your apology was overheard or your grumble was? (Apology overheard; Grumble overheard)
+R0263 [would_you_rather teen awkward] Would you rather sneeze during your friend's apology, or yawn during their good news? (Sneeze at apology; Yawn at news)
+R0264 [would_you_rather adult mysterious] Would you rather do a great deed nobody credits or a tiny one everyone applauds? (Great and unnoticed; Tiny and applauded)
+R0265 [would_you_rather adult funny] Would you rather get caught arguing with your mirror or cheering yourself on in it? (Arguing; Cheering)
+R0266 [would_you_rather adult awkward] Would you rather discover midway you are arguing the wrong side or nobody was listening? (Wrong side; Nobody listening)
+R0267 [would_you_rather adult chaotic] Would you rather settle every friend argument or be blamed for every one? (Settle them all; Take all the blame)
+R0268 [would_you_rather adult savage] Would you rather win every argument and lose friends slowly or lose every argument? (Win and lose friends; Lose every argument)
+R0269 [would_you_rather teen chaotic] Would you rather your friend bring three extra people, or arrive two hours late? (Extra people; Two hours late)
+R0270 [would_you_rather teen awkward] Would you rather ask for your thing back, or let your friend keep it forever? (Ask for it; Let it go)
+R0271 [would_you_rather teen reckless] Would you rather ask your friend why they chose someone else, or never find out? (Ask why; Never find out)
+R0272 [would_you_rather adult reckless] Would you rather ask the question everyone fears or answer it? (Ask it; Answer it)
+R0273 [would_you_rather teen reckless] Would you rather ask someone to be friends out loud, or just keep hovering nearby? (Ask out loud; Hover)
+R0274 [would_you_rather teen deep] Would you rather be asked for help often, or never need to ask? (Be asked often; Never need to ask)
+R0275 [would_you_rather teen awkward] Would you rather be asked "are you mad at me?" hourly, or never be asked? (Hourly; Never)
+R0276 [would_you_rather teen funny] Would you rather have to ask your friend before every snack, or every joke? (Every snack; Every joke)
+R0277 [would_you_rather adult spicy] Would you rather someone fight for your attention or calmly assume they have it? (Fight for it; Calm confidence)
+R0278 [would_you_rather teen awkward] Would you rather split the last thing with a friend badly, or give it all away? (Split badly; Give it away)
+R0279 [would_you_rather teen wholesome] Would you rather move away but stay close, or stay near and drift? (Move but stay close; Stay but drift)
+R0280 [would_you_rather teen wholesome] Would you rather give your friend your confidence, or take away one of their worries? (Give confidence; Take a worry)
+R0281 [would_you_rather teen mysterious] Would you rather learn how your friend defends you, or how they tease you, when away? (Defends; Teases)
+R0282 [would_you_rather adult wholesome] Would you rather give away your weekend or your favourite jumper to help someone? (The weekend; The jumper)
+R0283 [would_you_rather teen awkward] Would you rather say goodbye to your friends in a speech, or slip away? (Speech; Slip away)
+R0284 [would_you_rather adult romantic] Would you rather grow to love someone slowly or be swept away and then reconsider? (Slow burn; Swept away)
+R0285 [would_you_rather adult funny] Would you rather remove every household insect or make every awkward complaint? (Remove every insect; Make every complaint)
+R0286 [would_you_rather adult chaotic] Would you rather back a friend's wild plan blindly or talk them out of it forever? (Back it blindly; Talk them out)
+R0287 [would_you_rather teen funny] Would you rather have your friend warn you about every puddle, or every bad joke? (Every puddle; Every bad joke)
+R0288 [would_you_rather adult savage] Would you rather your friend take your side loudly and badly or stay neutral elegantly? (Loud and bad; Elegant neutral)
+R0289 [would_you_rather teen funny] Would you rather carry your friend's bag all week, or laugh at all their jokes? (Carry the bag; Laugh at jokes)
+R0290 [would_you_rather teen funny] Would you rather beat your best friend narrowly, or lose to them by a mile? (Beat narrowly; Lose badly)
+R0291 [would_you_rather teen mysterious] Would you rather learn who nearly became your best friend instead, or never wonder? (Learn who; Never wonder)
+R0292 [would_you_rather teen deep] Would you rather be the reason a friend became braver, or calmer? (Braver; Calmer)
+R0293 [would_you_rather teen wholesome] Would you rather your best friend become famous, or move next door? (Become famous; Move next door)
+R0294 [would_you_rather adult deep] Would you rather be loved for who you were at first or who you have become? (Who I was; Who I became)
+R0295 [would_you_rather teen deep] Would you rather grow up at the same speed as your friends, or a step behind? (Same speed; Step behind)
+R0296 [would_you_rather teen deep] Would you rather have a friend who fights beside you, or one who calms you? (Fights beside me; Calms me)
+R0297 [would_you_rather teen funny] Would you rather forever walk in step with your friend, or never sit beside them? (Walk in step; Never sit beside)
+R0298 [would_you_rather teen wholesome] Would you rather be given the window seat, or the seat beside your friend? (Window; Beside my friend)
+R0299 [would_you_rather adult awkward] Would you rather sit beside someone you misjudged or someone who misjudged you? (I misjudged them; They misjudged me)
+R0300 [would_you_rather teen funny] Would you rather your best friend pick your lab partner, or your chair? (Lab partner; My chair)
+R0301 [would_you_rather adult romantic] Would you rather get one new first date together, or one repeat of the best? (New first date; Repeat the best)
+R0302 [would_you_rather teen funny] Would you rather be the best friend of someone popular, or one of equals? (Popular friend; Equals)
+R0303 [would_you_rather teen funny] Would you rather your best friend finish your sentences, or your food? (My sentences; My food)
+R0304 [would_you_rather teen funny] Would you rather your best friend choose your haircut, or your outfits for a month? (My haircut; My outfits)
+R0305 [would_you_rather teen funny] Would you rather lose a bet to your friend, or need their help with something easy? (Lose a bet; Need their help)
+R0306 [would_you_rather teen savage] Would you rather your friend be better than you at your hobby, or bored by it? (Better at it; Bored by it)
+R0307 [would_you_rather teen funny] Would you rather know your friend better than anyone, or be better known by them? (Know them best; Be known best)
+R0308 [would_you_rather adult romantic] Would you rather a love proven by big risks or by boring reliability? (Big risks; Boring reliability)
+R0309 [would_you_rather adult deep] Would you rather forget how you met, or forget your first big laugh together? (How we met; First big laugh)
+R0310 [would_you_rather adult wholesome] Would you rather be thanked publicly for nothing or never thanked for something big? (Thanked for nothing; Never for something big)
+R0311 [would_you_rather adult wholesome] Would you rather your partner cheer you on loudly, or quietly handle the boring bits? (Loud cheering; Quiet help)
+R0312 [would_you_rather adult savage] Would you rather your rival succeed quietly or fail while blaming you? (Succeed quietly; Fail and blame me)
+R0313 [would_you_rather adult wholesome] Would you rather have one shared memory in perfect detail, or all of them blurry? (One sharp; All blurry)
+R0314 [would_you_rather adult romantic] Would you rather get one bold public gesture or a year of small private ones? (One bold gesture; A year of small ones)
+R0315 [would_you_rather adult reckless] Would you rather wear your partner's boldest choice or make them wear yours? (I wear theirs; They wear mine)
+R0316 [would_you_rather teen mysterious] Would you rather have a friend who is an open book, or full of surprises? (Open book; Full of surprises)
+R0317 [would_you_rather teen funny] Would you rather have to clap when your friend enters, or bow when they leave? (Clap; Bow)
+R0318 [would_you_rather teen mysterious] Would you rather find an old friendship bracelet, or an old promise on paper? (The bracelet; The promise)
+R0319 [would_you_rather teen wholesome] Would you rather mend an old friendship, or make a brand new one? (Mend the old; Make a new one)
+R0320 [would_you_rather adult funny] Would you rather be generous only on Mondays or brave only before breakfast? (Generous Mondays; Brave mornings)
+R0321 [would_you_rather adult mysterious] Would you rather have a diary of your brave moments or your petty ones found? (The brave ones; The petty ones)
+R0322 [would_you_rather adult romantic] Would you rather hear "I love you" first or be brave enough to say it first? (Hear it first; Say it first)
+R0323 [would_you_rather adult wholesome] Would you rather be the reason someone felt brave or the reason they felt welcome? (Felt brave; Felt welcome)
+R0324 [would_you_rather adult romantic] Would you rather be with someone who remembers promises or someone who makes brave new ones? (Remembers promises; Makes brave new ones)
+R0325 [would_you_rather adult reckless] Would you rather quit something proudly or finish it while complaining bravely? (Quit proudly; Finish and grumble)
+R0326 [would_you_rather adult deep] Would you rather have been braver at eighteen or kinder at eighteen? (Braver; Kinder)
+R0327 [would_you_rather adult savage] Would you rather be caught exaggerating your bravery or your generosity? (My bravery; My generosity)
+R0328 [would_you_rather adult savage] Would you rather be outdone in bravery by your sibling or in generosity? (Bravery; Generosity)
+R0329 [would_you_rather teen awkward] Would you rather your friend bring up the fight again, or pretend it never happened? (Bring it up; Pretend)
+R0330 [would_you_rather adult deep] Would you rather lose your temper for a good cause or keep calm and do nothing? (Lose temper; Stay calm)
+R0331 [would_you_rather adult wholesome] Would you rather be your partner's calm person, or their fun person? (Calm person; Fun person)
+R0332 [would_you_rather teen awkward] Would you rather hear your friend talk about you unaware, or catch them copying you? (Overhear them; Catch copying)
+R0333 [would_you_rather teen wholesome] Would you rather your friend hold your place in the group, or catch you up? (Hold my place; Catch me up)
+R0334 [would_you_rather adult spicy] Would you rather be the one who gets nervous or the one who causes the nerves? (Get nervous; Cause nerves)
+R0335 [would_you_rather adult romantic] Would you rather date someone fearless who worries you or cautious who never surprises you? (Fearless worrier; Safe and predictable)
+R0336 [would_you_rather adult wholesome] Would you rather have a friend who celebrates you loudly or one who worries quietly? (Loud celebrator; Quiet worrier)
+R0337 [would_you_rather teen deep] Would you rather be someone's closest friend, or have your closest friend be certain? (Be theirs; Have mine sure)
+R0338 [would_you_rather adult deep] Would you rather change your mind too easily or never change it at all? (Too easily; Never)
+R0339 [would_you_rather teen deep] Would you rather have friends who change with you, or one who never changes? (Change with me; Never changes)
+R0340 [would_you_rather teen deep] Would you rather hear "you've changed" or "you never change" from an old friend? (You've changed; You never change)
+R0341 [would_you_rather adult deep] Would you rather change one person's opinion of you or change your opinion of one person? (Their view of me; My view of them)
+R0342 [would_you_rather adult spicy] Would you rather be seen as dangerously charming or secretly softhearted? (Dangerously charming; Secretly soft)
+R0343 [would_you_rather adult spicy] Would you rather be chased by someone shy or chase someone very sure of themselves? (Chased by shy; Chase the confident)
+R0344 [would_you_rather adult savage] Would you rather have your excuses graded or your compliments checked for sincerity? (Grade excuses; Check compliments)
+R0345 [would_you_rather adult funny] Would you rather your partner could hear your inner sighs, or your inner cheers? (Inner sighs; Inner cheers)
+R0346 [would_you_rather teen chaotic] Would you rather let your friends name your future child, or your future house? (The child; The house)
+R0347 [would_you_rather adult funny] Would you rather have to clap for everything or never be clapped for? (Clap for everything; Never be clapped for)
+R0348 [would_you_rather teen chaotic] Would you rather communicate with your friend only by claps, or only by drawings? (Claps; Drawings)
+R0349 [would_you_rather adult romantic] Would you rather fall for someone you first disliked or someone you instantly clicked with? (Disliked first; Instant click)
+R0350 [would_you_rather teen savage] Would you rather be known as the flaky friend, or the clingy one? (Flaky; Clingy)
+R0351 [would_you_rather adult chaotic] Would you rather referee your two closest friends or be refereed by them? (Referee them; Be refereed)
+R0352 [would_you_rather adult funny] Would you rather communicate with your partner by eyebrows only, or by hums for a day? (Eyebrows; Hums)
+R0353 [would_you_rather adult mysterious] Would you rather discover a friend has been protecting you or competing with you? (Protecting me; Competing with me)
+R0354 [would_you_rather adult funny] Would you rather be the holiday's official map reader or official complaint maker? (Map reader; Complainer)
+R0355 [would_you_rather teen awkward] Would you rather find out friends planned something without you, or forgot you completely? (Planned without me; Forgot me)
+R0356 [would_you_rather teen mysterious] Would you rather be surprised by your friends often, or understand them completely? (Surprised; Understand)
+R0357 [would_you_rather adult deep] Would you rather have everyone trust you a little or one person trust you completely? (Everyone a little; One completely)
+R0358 [would_you_rather adult spicy] Would you rather flirt with perfect confidence once or with shaky honesty every day, with your partner? (Perfect once; Shaky daily)
+R0359 [would_you_rather adult spicy] Would you rather be surprised by a confident side or a tender side of someone you like? (Confident side; Tender side)
+R0360 [would_you_rather adult savage] Would you rather have someone copy your generosity and get praised, or copy your jokes? (Copy my generosity; Copy my jokes)
+R0361 [would_you_rather adult romantic] Would you rather your partner take your side when wrong or correct you when right next to friends? (Back me when wrong; Correct me in company)
+R0362 [would_you_rather teen savage] Would you rather be corrected by your friend mid-story, or hear them yawn? (Corrected; A yawn)
+R0363 [would_you_rather teen wholesome] Would you rather have your friend's courage for a day, or lend them yours? (Borrow theirs; Lend mine)
+R0364 [would_you_rather adult romantic] Would you rather your partner notice your courage or your kindness first? (Courage; Kindness)
+R0365 [would_you_rather adult deep] Would you rather have your loyalty questioned or your courage? (My loyalty; My courage)
+R0366 [would_you_rather adult chaotic] Would you rather swap your courage for your partner's or your patience for theirs? (Swap courage; Swap patience)
+R0367 [would_you_rather adult funny] Would you rather your coward face or your greedy face be framed in the hallway? (Coward face; Greedy face)
+R0368 [would_you_rather teen savage] Would you rather your friend take credit for your joke, or for your idea? (My joke; My idea)
+R0369 [would_you_rather adult wholesome] Would you rather get one huge favour in a crisis or small ones every week? (One huge favour; Small weekly ones)
+R0370 [would_you_rather teen wholesome] Would you rather have one friend who knows you, or a crowd who likes you? (One who knows me; A liking crowd)
+R0371 [would_you_rather teen awkward] Would you rather your friend see you cry, or see you practise a speech? (See me cry; See me practise)
+R0372 [would_you_rather teen savage] Would you rather be your group's punching line, or the one nobody dares joke about? (The punching line; Too serious to joke)
+R0373 [would_you_rather adult wholesome] Would you rather have a partner who remembers dates, or one who remembers feelings? (Dates; Feelings)
+R0374 [would_you_rather teen funny] Would you rather be your friend for one day, or have them be you? (Be them; They be me)
+R0375 [would_you_rather teen wholesome] Would you rather be there for your friend's win, or for their rough day? (Their win; Their rough day)
+R0376 [would_you_rather teen wholesome] Would you rather receive an unexpected visit on a sick day, or a long funny letter? (Visit; Letter)
+R0377 [would_you_rather teen funny] Would you rather relive the day we met, or see us at sixty? (The day we met; Us at sixty)
+R0378 [would_you_rather adult deep] Would you rather defend a friend who is wrong or desert one who is right? (Defend the wrong one; Leave the right one)
+R0379 [would_you_rather adult spicy] Would you rather your partner read your flirting instantly, or take deliciously long to notice? (Instantly; Deliciously long)
+R0380 [would_you_rather adult deep] Would you rather discover you were wrong about a friend or about an enemy? (Wrong about a friend; Wrong about an enemy)
+R0381 [would_you_rather adult mysterious] Would you rather your secret good habit be discovered or your secret lazy one? (The good one; The lazy one)
+R0382 [would_you_rather teen wholesome] Would you rather grow up with a friend next door, or make one on holiday? (Next door; On holiday)
+R0383 [would_you_rather teen funny] Would you rather your friends greet you with a drum roll, or total silence? (Drum roll; Silence)
+R0384 [would_you_rather adult funny] Would you rather your ears glow when you fib, or when you feel romantic? (When fibbing; Feeling romantic)
+R0385 [would_you_rather adult wholesome] Would you rather be the couple everyone reads easily, or the couple nobody can? (Easy to read; Total mystery)
+R0386 [would_you_rather adult savage] Would you rather be known as slightly stingy or hopelessly easy to talk round? (Slightly stingy; Easy to talk round)
+R0387 [would_you_rather teen funny] Would you rather know your friend inside out in quizzes, or in emergencies? (Quizzes; Emergencies)
+R0388 [would_you_rather adult reckless] Would you rather propose a new tradition that might flop or end an old one? (Start a new one; End an old one)
+R0389 [would_you_rather adult savage] Would you rather get a generous gift from an enemy or nothing from a friend? (Gift from an enemy; Nothing from a friend)
+R0390 [would_you_rather teen mysterious] Would you rather know which friend will still be here later, or enjoy not knowing? (Know; Not know)
+R0391 [would_you_rather adult chaotic] Would you rather keep five tiny secrets for friends or one enormous surprise? (Five tiny secrets; One huge surprise)
+R0392 [would_you_rather adult funny] Would you rather pay for everyone's snacks once or be the reason they ran out? (Pay for all; Finish them all)
+R0393 [would_you_rather teen chaotic] Would you rather have a friend who says yes to everything, or "why" to everything? (Always yes; Always why)
+R0394 [would_you_rather teen wholesome] Would you rather be the friend who teaches, or the friend who tries everything? (Teaches; Tries everything)
+R0395 [would_you_rather teen deep] Would you rather keep the friendship exactly as now, or see where it goes? (Freeze it now; See where it goes)
+R0396 [would_you_rather adult funny] Would you rather your partner predict your every order, or your every excuse? (Every order; Every excuse)
+R0397 [would_you_rather teen deep] Would you rather have friends who push you, or friends who never expect anything? (Push me; Expect nothing)
+R0398 [would_you_rather teen awkward] Would you rather forget your inside joke, or explain it to a new person? (Forget it; Explain it)
+R0399 [would_you_rather adult savage] Would you rather have your silent treatment timed or your sulking face scored? (Timed silence; Scored sulk)
+R0400 [would_you_rather teen deep] Would you rather learn a friend faked liking something for you, or for themselves? (For me; For themselves)
+R0401 [would_you_rather adult awkward] Would you rather praise a terrible performance or be the performer hearing false praise? (Give the praise; Receive it)
+R0402 [would_you_rather adult spicy] Would you rather your jealous side or your soft side be seen by someone you fancy? (Jealous side; Soft side)
+R0403 [would_you_rather adult romantic] Would you rather your partner keep a tiny grudge or forgive so fast you feel guilty? (Tiny grudge; Instant forgiveness)
+R0404 [would_you_rather adult mysterious] Would you rather test a new friend with a secret or with a favour? (A secret; A favour)
+R0405 [would_you_rather teen mysterious] Would you rather read your friend's mind during a fight, or during a gift? (During a fight; During a gift)
+R0406 [would_you_rather teen awkward] Would you rather sit between two friends who are fighting, or be the one fighting? (Sit between; Be fighting)
+R0407 [would_you_rather teen deep] Would you rather be the friend people trust, or the friend people find fun? (Trusted; Fun)
+R0408 [would_you_rather adult deep] Would you rather know the moment someone gave up on you or never find out? (Know the moment; Never know)
+R0409 [would_you_rather teen mysterious] Would you rather be the secret keeper, or the secret finder of the group? (Keeper; Finder)
+R0410 [would_you_rather adult deep] Would you rather be remembered as the one who forgave or the one who stood firm? (Forgave; Stood firm)
+R0411 [would_you_rather teen wholesome] Would you rather have your friend fix your problem, or just sit with you? (Fix it; Sit with me)
+R0412 [would_you_rather teen deep] Would you rather be forgiven fully but never trusted, or trusted again but not forgiven? (Forgiven; Trusted)
+R0413 [would_you_rather adult savage] Would you rather be forgiven with a lecture or left unforgiven with a smile? (Forgiven with lecture; Smiling grudge)
+R0414 [would_you_rather teen deep] Would you rather be forgiven quickly, or be properly understood first? (Forgiven fast; Understood first)
+R0415 [would_you_rather adult funny] Would you rather scream first at every scare or be pushed forward to investigate? (Scream first; Go investigate)
+R0416 [would_you_rather teen funny] Would you rather know your friend's weakness in games, or hide your own? (Know theirs; Hide mine)
+R0417 [would_you_rather adult mysterious] Would you rather secretly read what friends praise about you or what they grumble about? (The praise; The grumbles)
+R0418 [would_you_rather teen funny] Would you rather have your sibling's loyalty, or your friend's manners at home? (Sibling loyalty; Friend manners)
+R0419 [would_you_rather teen savage] Would you rather your friends quote your mistakes, or imitate your walk? (Quote mistakes; Imitate my walk)
+R0420 [would_you_rather teen savage] Would you rather your friends imitate how you say sorry, or how you say no? (My sorry; My no)
+R0421 [would_you_rather teen mysterious] Would you rather know what your friends thought when they first met you, or never know? (Find out; Never know)
+R0422 [would_you_rather teen deep] Would you rather your friends know your weak side, or your proudest secret? (Weak side; Proud secret)
+R0423 [would_you_rather adult mysterious] Would you rather be tested by friends without knowing or test them without them knowing? (Be tested; Do the testing)
+R0424 [would_you_rather teen savage] Would you rather have friends who laugh at you, or friends who never laugh? (Laugh at me; Never laugh)
+R0425 [would_you_rather teen wholesome] Would you rather have your friend's patience, or their memory? (Patience; Memory)
+R0426 [would_you_rather teen awkward] Would you rather spot your friend's mistake during their talk, or make your own? (Spot theirs; Make my own)
+R0427 [would_you_rather adult deep] Would you rather friends notice you are unwell or never have to see it? (Notice; Never see it)
+R0428 [would_you_rather teen funny] Would you rather have your friend's sneeze, or their way of running? (Their sneeze; Their run)
+R0429 [would_you_rather teen funny] Would you rather your friendship smelled like popcorn, or sounded like a kazoo? (Popcorn; Kazoo)
+R0430 [would_you_rather teen awkward] Would you rather be thanked in front of everyone, or not thanked at all? (In front of all; Not at all)
+R0431 [would_you_rather adult romantic] Would you rather your partner be hopelessly generous with others or slightly possessive of their time with you? (Generous to all; Keeps time for me)
+R0432 [would_you_rather adult awkward] Would you rather return an unwanted present or wear it every time the giver visits? (Return it; Wear it)
+R0433 [would_you_rather adult reckless] Would you rather learn to say no gracefully or to say sorry quickly? (Graceful no; Quick sorry)
+R0434 [would_you_rather teen mysterious] Would you rather be shown every time a friend secretly helped you, or keep guessing? (Show me; Keep guessing)
+R0435 [would_you_rather teen funny] Would you rather have every old nickname return, or every old hairstyle? (Old nicknames; Old hairstyles)
+R0436 [would_you_rather teen reckless] Would you rather make a speech praising your friend, or hear theirs about you? (Give the speech; Hear theirs)
+R0437 [would_you_rather teen funny] Would you rather swap heights with your friend, or swap laughs? (Heights; Laughs)
+R0438 [would_you_rather adult deep] Would you rather lose a friend by being honest or keep one by staying silent? (Be honest; Stay silent)
+R0439 [would_you_rather teen deep] Would you rather a friend say no honestly, or yes and resent it? (Honest no; Grumpy yes)
+R0440 [would_you_rather adult funny] Would you rather have a partner who plans every hour, or one who plans nothing? (Every hour; Nothing)
+R0441 [would_you_rather teen wholesome] Would you rather laugh with your friend until it hurts, or talk until very late? (Laugh; Talk)
+R0442 [would_you_rather adult funny] Would you rather the other couple judge your teamwork, or write your love story? (Judge teamwork; Write our story)
+R0443 [would_you_rather teen funny] Would you rather be the friend they miss most, or laugh with most? (Miss most; Laugh with most)
+R0444 [would_you_rather adult mysterious] Would you rather learn what your partner first thought of you, or what their mother did? (Their first thought; Their mother's)
+R0445 [would_you_rather adult funny] Would you rather be first to volunteer or last to leave and tidy up? (First volunteer; Last tidier)
+R0446 [would_you_rather adult romantic] Would you rather be married to your routine, or reinvent your life together every five years? (Steady routine; Reinvent)
+R0447 [would_you_rather teen wholesome] Would you rather get one long visit from an old friend, or many short ones? (One long; Many short)
+R0448 [would_you_rather teen deep] Would you rather your friend notice when you are sad, or when you are proud? (When sad; When proud)
+R0449 [would_you_rather adult savage] Would you rather a rival couple outguess you about your partner, or outdance you? (Outguess; Outdance)
+R0450 [would_you_rather teen deep] Would you rather outgrow a friend, or be the one who is outgrown? (I outgrow them; They outgrow me)
+R0451 [would_you_rather teen funny] Would you rather be the friend with snacks, or the friend with plans? (Snacks; Plans)
+R0452 [would_you_rather teen reckless] Would you rather stick up for a friend and be wrong, or stay silent and be right? (Stick up; Stay silent)
+R0453 [would_you_rather teen wholesome] Would you rather have a friend who saves you a seat, or saves you a story? (A seat; A story)
+R0454 [would_you_rather teen funny] Would you rather your friend always wins small games, or always wins arguments? (Wins games; Wins arguments)
+R0455 [would_you_rather teen funny] Would you rather win "best friend" by vote, or be chosen quietly by one person? (Win the vote; Chosen by one)
+R0456 [would_you_rather teen wholesome] Would you rather have a friend who celebrates tiny wins, or remembers big ones? (Tiny wins; Big ones)
+R0457 [would_you_rather teen chaotic] Would you rather your group decide everything by vote, or by whoever shouts first? (By vote; By shouting)
+R0458 [would_you_rather adult savage] Would you rather your friends vote on your wallpaper or your holiday? (Wallpaper; Holiday)
+R0459 [would_you_rather teen funny] Would you rather be first to hear friend news, or first to guess it? (Hear first; Guess first)
+R0460 [would_you_rather teen chaotic] Would you rather invent a holiday for your friendship, or a tiny country? (A holiday; A tiny country)
+R0461 [would_you_rather adult chaotic] Would you rather let your friends choose your next brave act or your next apology? (The brave act; The apology)
+R0462 [would_you_rather teen mysterious] Would you rather your friend see through every act, or believe every word? (See through me; Believe me)
+R0463 [would_you_rather teen reckless] Would you rather be the first to say "I missed you", or act cool? (Say it; Act cool)
+R0464 [would_you_rather adult chaotic] Would you rather act out your partner's day, or have them act yours? (I act theirs; They act mine)
+R0465 [would_you_rather teen savage] Would you rather your friend retell your worst moment yearly, or act it out once? (Retell yearly; Act it once)
+R0466 [would_you_rather adult romantic] Would you rather have your partner write your story, or act it out? (Write it; Act it out)
+R0467 [would_you_rather adult savage] Would you rather your pettiness be narrated aloud or your cowardice replayed in slow motion? (Narrate my pettiness; Replay my cowardice)
+R0468 [would_you_rather adult funny] Would you rather narrate every kiss aloud, or get scored by your partner after each? (Narrate; Get scored)
+R0469 [would_you_rather teen chaotic] Would you rather lose your voice before big news, or your friend lose their hearing? (I lose my voice; They cannot hear)
+R0470 [would_you_rather teen funny] Would you rather have a friend who narrates your life, or rates your choices? (Narrates; Rates)
+R0471 [would_you_rather adult mysterious] Would you rather have everyone's honest first impression of you or their current one? (First impression; Current one)
+R0472 [would_you_rather adult romantic] Would you rather have a partner who defends you loudly or comforts you privately afterwards? (Defends me loudly; Comforts me later)
+R0473 [would_you_rather adult spicy] Would you rather be dared to whisper something sweet or dared to say it loudly? (Whisper it; Say it loudly)
+R0474 [would_you_rather teen funny] Would you rather your friend laugh like a horn, or whisper everything like a spy? (Horn laugh; Spy whisper)
+R0475 [would_you_rather teen reckless] Would you rather tell a friend their idea is bad, or join it and suffer? (Tell them; Join and suffer)
+R0476 [would_you_rather adult awkward] Would you rather let your partner tell your worst story, or tell it badly yourself? (Partner tells it; I tell it)
+R0477 [would_you_rather teen savage] Would you rather your friends forget your story, or remember it better than you? (Forget it; Remember it better)
+R0478 [would_you_rather adult funny] Would you rather share every dessert forever or never be offered a bite again? (Share every dessert; Never get a bite)
+R0479 [would_you_rather adult awkward] Would you rather tell a friend their zip is open or let someone braver do it? (I tell them; Leave it to another)
+R0480 [would_you_rather adult funny] Would you rather have to share your charger or your snack with a repeat offender? (The charger; The snack)
+R0481 [would_you_rather adult deep] Would you rather your partner share your dreams, or fund your courage with cheering? (Share my dreams; Cheer me on)
+R0482 [would_you_rather teen reckless] Would you rather confess an old fib to a friend, or an old grudge? (The fib; The grudge)
+R0483 [would_you_rather teen mysterious] Would you rather forget one fight forever, or remember one great day perfectly? (Forget the fight; Keep the day)
+R0484 [would_you_rather teen deep] Would you rather have your friends describe you honestly once, or kindly forever? (Honest once; Kind forever)
+R0485 [would_you_rather teen wholesome] Would you rather your friend remember your small fears, or your small joys? (Small fears; Small joys)
+R0486 [would_you_rather teen awkward] Would you rather tell your friend they smell of onions, or let them find out? (Tell them; Let them find out)
+R0487 [would_you_rather teen funny] Would you rather tell the same story forever, or hear your friend's forever? (Tell mine; Hear theirs)
+R0488 [would_you_rather adult mysterious] Would you rather keep one sweet secret from your partner forever, or reveal it tonight? (Keep it; Reveal it)
+R0489 [would_you_rather adult deep] Would you rather be trusted with a heavy secret or trusted to tell hard truths? (Keep secrets; Tell truths)
+R0490 [would_you_rather adult deep] Would you rather share every hobby with your partner, or none at all? (Every hobby; None)
+R0491 [would_you_rather teen funny] Would you rather share a trophy with your friend, or a punishment? (A trophy; A punishment)
+R0492 [would_you_rather teen deep] Would you rather a friend remember what you said, or how you sounded? (What I said; How I sounded)
+R0493 [would_you_rather adult funny] Would you rather compliment everyone at a party or remember all their names? (Compliment everyone; Remember every name)
+R0494 [would_you_rather teen wholesome] Would you rather know every birthday by heart, or every friend's mood by face? (Birthdays; Moods)
+R0495 [would_you_rather teen chaotic] Would you rather your friend plan your whole birthday, or your whole summer? (The birthday; The summer)
+R0496 [would_you_rather adult reckless] Would you rather start the party games or start the honest conversation? (Start games; Start talking)
+R0497 [would_you_rather teen chaotic] Would you rather your friend announce your birthday everywhere, or forget it until night? (Announce it; Forget until night)
+R0498 [would_you_rather adult funny] Would you rather another couple read your signals, or hear your pet names? (Read our signals; Hear pet names)
+R0499 [would_you_rather teen funny] Would you rather your friend pick your pet's name, or your signature? (Pet name; Signature)
+R0500 [would_you_rather teen awkward] Would you rather accidentally call your friend by the wrong name, or forget theirs completely? (Wrong name; Forget it)
+R0501 [would_you_rather teen savage] Would you rather be called boring by a friend, or bossy? (Boring; Bossy)
+R0502 [would_you_rather teen savage] Would you rather your friend call your plan "cute" or "brave"? (Cute; Brave)
+R0503 [would_you_rather adult savage] Would you rather be the friend everyone calls in a crisis or for honest criticism? (Crisis; Criticism)
+R0504 [would_you_rather teen chaotic] Would you rather start every chat with a riddle, or end it with a poem? (Riddle first; Poem last)
+R0505 [would_you_rather teen chaotic] Would you rather sit beside your friend in silence exams, or in assembly? (In exams; In assembly)
+R0506 [would_you_rather teen funny] Would you rather be your friend's stunt double at school, or their spokesperson? (Stunt double; Spokesperson)
+R0507 [would_you_rather teen wholesome] Would you rather be written into your friend's family stories, or their school legends? (Family stories; School legends)
+R0508 [would_you_rather teen chaotic] Would you rather swap families with your friend for a week, or swap school timetables? (Swap families; Swap timetables)
+R0509 [would_you_rather teen awkward] Would you rather mistake a friend's twin for them, or mistake their mum for a teacher? (The twin; The mum)
+R0510 [would_you_rather teen savage] Would you rather your friend do your impression for your parents, or your teachers? (Parents; Teachers)
+R0511 [would_you_rather teen savage] Would you rather your friend describe you to a teacher, or your sibling do it? (My friend; My sibling)
+R0512 [would_you_rather adult wholesome] Would you rather be the friend who shows up or the friend who always knows what to say? (Shows up; Knows what to say)
+R0513 [would_you_rather adult wholesome] Would you rather give your best idea away or your best seat at the show? (Best idea; Best seat)
+R0514 [would_you_rather teen funny] Would you rather have your friendship shown as a cartoon, or as a sad film? (Cartoon; Sad film)
+R0515 [would_you_rather teen wholesome] Would you rather be known for showing up, or for cheering up? (Showing up; Cheering up)
+R0516 [would_you_rather adult reckless] Would you rather question the family's favourite film or their favourite holiday? (The film; The holiday)
+R0517 [would_you_rather adult spicy] Would you rather have matching energy levels, or matching taste in affection? (Energy; Affection)
+R0518 [would_you_rather adult savage] Would you rather be second choice for the team or picked first out of pity? (Second choice; Pity pick)
+R0519 [would_you_rather adult romantic] Would you rather match perfectly on holidays, or on how you spend Tuesdays? (Holidays; Tuesdays)
+R0520 [would_you_rather teen funny] Would you rather wear matching outfits with your friend all week, or speak in unison? (Matching outfits; Speak in unison)
+R0521 [would_you_rather teen funny] Would you rather your friend be your rival in class, or in sport? (In class; In sport)
+R0522 [would_you_rather teen funny] Would you rather be stuck in every team with your rival, or never with your friend? (Always with my rival; Never with my friend)
+R0523 [would_you_rather adult chaotic] Would you rather team with your partner blindfolded, or with their voice switched off? (I'm blindfolded; Partner silent)
+R0524 [wrong_answers_only adult funny] Wrong answers only: tonight's weather forecast for your living room.
+R0525 [wrong_answers_only adult savage] Wrong answers only: {player_name}, what one change would make {partner_name} flawless?
+R0526 [wrong_answers_only adult chaotic] Wrong answers only: why were you and your partner clearly made for each other?
+R0527 [wrong_answers_only adult funny] Wrong answers only: what does it mean when your partner closes their eyes and leans in?
+R0528 [wrong_answers_only adult funny] Wrong answers only: each couple, explain your partner's favourite silent signal.
+R0529 [wrong_answers_only adult chaotic] Wrong answers only: how did the couple on your left fall in love?
+R0530 [wrong_answers_only adult funny] Wrong answers only: why did {couple_1_player_1} and {couple_1_player_2} lose to couple two?
+R0531 [wrong_answers_only adult chaotic] Wrong answers only: {couple_1_player_1}, translate what {couple_2_player_1} is silently telling their partner.
+R0532 [wrong_answers_only adult funny] Wrong answers only: why is your partner staring out of the window like that?
+R0533 [wrong_answers_only adult chaotic] Wrong answers only: {player_name}, what were you both thinking during your first kiss?
+R0534 [wrong_answers_only adult savage] Wrong answers only: each couple, describe how your partner gives directions.
+R0535 [wrong_answers_only adult funny] Wrong answers only: what secret does a perfectly matched couple share about the dishwasher?

@@ -227,7 +227,6 @@ savage|3|Who is most likely to lose badly and then say they let you win?||sib
 chaotic|2|Who is most likely to launch a spoon across the room during a gentle game?
 funny|1|Who is most likely to speak for the pet all evening in a very posh voice?||fam
 chaotic|2|Who is most likely to scream so well in a pretend scene that the neighbours worry?
-funny|1|Who is most likely to narrate a sunset like it is the end of an epic?
 awkward|3|Who is most likely to give a huge apology speech for something nobody noticed?
 savage|2|Who is most likely to give acting notes to a person who is genuinely upset?||sib
 mysterious|2|Who is most likely to have a whole imaginary world they have never mentioned?||acq
@@ -417,7 +416,7 @@ reckless|2|Never have I ever done a full dance routine for guests because someon
 savage|2|Never have I ever nicknamed a teacher after a film character.
 funny|2|Never have I ever practised my surprised face before opening a present.
 awkward|2|Never have I ever clearly overacted while pretending to like a present.||fam
-funny|2|Never have I ever laughed until a serious group photo had to be abandoned.
+funny|2|Never have I ever laughed until a serious family moment had to be restarted.
 funny|1|Never have I ever given a stern speech to an object that would not work.
 mysterious|2|Never have I ever solved the mystery before the detective did.
 funny|2|Never have I ever stayed up thinking about a game I should have won.
@@ -441,6 +440,7 @@ savage|2|Never have I ever gone very quiet because someone else was getting all 
 funny|2|Never have I ever cast my whole family as characters from a film in my head.||fam
 awkward|2|Never have I ever rehearsed saying something simple and still got it wrong.
 deep|2|Never have I ever seen myself in a character I was meant to dislike.
+funny|2|Never have I ever kept acting hurt long after I had stopped minding.
 
 ## hot
 funny|2|{player_name}, which film character do you secretly think you act like?
@@ -740,8 +740,74 @@ funny|2|What is the most unbelievable excuse that somebody actually accepted fro
 savage|3|What have you praised to someone's face and then acted out unkindly later?
 awkward|2|When did you try to look cool and manage the exact opposite?
 funny|1|Which object did you treat as a trusted co-star when you were little?
+funny|2|What did you once do purely so someone would say "wow"?
+awkward|2|When did you laugh at completely the wrong moment and could not stop?
+awkward|2|What is the longest you have stayed in a lie that started as a joke?
+awkward|2|What have you pretended to understand during a film or a lesson?
+awkward|2|Which time did you wave back with huge enthusiasm and regret it?
+awkward|2|What did you shout during a game that you instantly wished you had not?
+awkward|3|When has your face completely given away what you really thought?
+awkward|2|Which "private" performance did somebody in your house secretly watch?||fam
+awkward|2|What is a word you said wrong for years in front of everyone?
+deep|2|When did being the funny one get tiring for you?
+deep|2|What would you love to be good at performing, if you dared to start?
+deep|3|Which part of yourself do you only show when the lights feel low?
+deep|2|Who makes you feel brave enough to be properly silly?||bf
+deep|2|When did a story about someone turn out to be unfair to them?
+deep|2|What did you give up joining because you were scared to try out?
+deep|3|What do you wish people would ask you instead of guessing?
+deep|2|Which moment would you turn into a film so you never forget it?
+wholesome|1|Who here has the best way of making a dull story fun?
+wholesome|1|What is the kindest thing someone did when you embarrassed yourself?
+wholesome|1|Which family member would you happily watch in a one-person show?||fam
+wholesome|1|What did a friend do that made you feel like the lead for once?||bf
+wholesome|1|Which person here would you choose to sit beside in a scary film, and why?
+nostalgic|1|What was your most serious job in a pretend game as a little kid?
+nostalgic|2|Which costume from childhood do you still think about?
+nostalgic|1|What silly phrase did your family copy from something you said as a toddler?||fam
+nostalgic|2|Which game did you and your friends take completely seriously years ago?||bf
+nostalgic|2|What did you believe was real because a film made it look easy?
+mysterious|2|What is something you watch or read that nobody here would guess?
+mysterious|2|Which person here do you think is hiding the best story?
+mysterious|2|What secret plan did you once make with a friend that nobody discovered?||bf
+mysterious|3|Which of your reactions today was mostly acting?
+funny|2|What is the worst ending you have ever written or imagined for something?
+funny|2|Which of your talents would get the most confused applause?
+funny|2|What is the longest you have argued that a film detail was right when it was not?
+funny|2|Who would play your annoying neighbour, and why did they come to mind?
+funny|2|What did you once practise for so long that your family complained?||fam
+funny|2|What word or noise do you make far too often when telling stories?
+funny|2|Which adult do you know who would be an amazing film villain, and why?
+funny|2|What is the silliest reason you have refused to play a part?
+funny|2|What did you think looked impressive until you saw it in a mirror?
+funny|2|When did your sound effect completely steal attention from your story?
+funny|2|Which item of clothing makes you feel like you are in a film?
+funny|2|What did you once announce very proudly that turned out to be nonsense?
+funny|2|Who here would be the last person you would let tell your story?
+funny|2|What tiny win did you tell absolutely everyone about?
+funny|2|Which game are you secretly terrible at but still act confident in?
+savage|3|Whose jokes here do you laugh at mostly to be polite?
+savage|2|Which friend always needs to be the centre of every story?||bf
+savage|2|What does your teammate do during games that makes you want to swap?||team
+savage|3|Which person here would be hardest to share a stage with?
+savage|2|What does a family member do at film night that drives you mad?||fam
+savage|2|Who here tells you the ending before you have finished asking them not to?
+savage|3|Which of your own friends' dramas are you secretly tired of?||bf
+reckless|2|Which impression are you most nervous to perform in front of us?
+reckless|3|What honest note would you give your own parents on their storytelling?||fam
+reckless|3|Which person here needs to hear that their catchphrase has expired?
+icebreaker|1|What would you happily perform for this group if we clapped hard enough?||acq
+icebreaker|1|Which character do people say you remind them of, and do you agree?||acq
+icebreaker|1|What kind of role do you usually end up with in a group?||acq
+icebreaker|1|What silly contest do you think you could win against anyone new here?||acq
+chaotic|2|What is the most chaotic thing that happened during a show or assembly you saw?
+chaotic|2|Which indoor contest of yours ended with something knocked over?
+funny|2|What did a younger sibling catch you acting out, and what did it cost you?||sib
+funny|2|Which lie from {sibling_name} was so badly acted that you still laugh?||sib
+awkward|2|{player_name}, what did you act innocent about while {sibling_name} got the blame?||sib
 
 ## dare
+
 funny|1|Do a ten-second trailer for the person on your right's life.
 funny|2|Narrate what {target_name} is doing right now like a nature expert.
 funny|1|Say "I will take it from here" like a hero, then drop your pencil.
@@ -772,3 +838,377 @@ funny|2|Keep a straight face while the whole group performs at you for twenty se
 wholesome|1|Tell the person on your left their hero origin story.
 funny|2|Pitch a film about this evening in exactly one breath.
 savage|3|Review the last speaker's performance like a very disappointed critic.
+funny|2|Give a serious speech while balancing a spoon on one finger.
+funny|1|Hum a film tune until someone names it or begs you to stop.
+chaotic|2|Say a tongue twister three times while sounding completely heartbroken.
+funny|1|Hold a hero statue pose until the next turn is over.
+funny|2|See who can hold one sung note longer, you or {target_name}.
+funny|2|Balance a pencil on one finger against {target_name}. Winner gets a bow.
+chaotic|2|Keep a tissue in the air for five seconds using only your breath.
+funny|1|Flick a paper triangle through a finger goal made by {target_name}.
+chaotic|2|Score one goal against {target_name} using a bottle cap and two forks.
+funny|1|Toss a balled-up sock into the arms of a teammate with eyes closed.||team
+chaotic|2|Keep a paper ball bouncing off the back of your hand three times.
+funny|1|Do the biggest scream you can without making any sound.
+funny|2|Voice what the salt shaker really thinks about tonight.
+funny|2|Sell us a plain spoon as if it will change our lives.
+chaotic|2|Introduce every player like a wrestler entering the ring.
+funny|2|Act out a film title using only your eyebrows and shoulders.
+chaotic|2|Arrange everyone into a dramatic old painting and give it a title.
+funny|2|Say "we are out of milk" as happy, terrified and then royal.
+funny|2|Say goodbye as if your ship leaves for ten years tonight.
+funny|2|Recite the alphabet like a painful confession.
+funny|2|Ask someone to pass the water, but as an opera singer.
+chaotic|2|Play both sides of a bitter argument between a fork and a napkin.
+funny|1|Show your face when a bright spotlight finds you by surprise.
+funny|1|Unwrap an invisible terrible present while staying extremely polite.
+funny|1|Get trapped in an invisible box and find a clever way out.
+funny|2|Talk like a robot discovering feelings until your next turn.
+chaotic|2|Narrate your own movements until someone else takes a turn.
+funny|2|Retell a famous fairy tale in twenty seconds, badly on purpose.
+funny|2|Tell a tiny story with {target_name}, one word each at a time.
+funny|2|Invent an ancient legend about how {player_name} got their name.
+chaotic|2|Start an adventure and have each person add one line to it.
+funny|2|Describe {player_name} as the final boss of a video game.
+funny|2|Give {target_name} a villain origin story involving only kitchen items.
+funny|1|Be a very polite dinosaur ordering dinner.
+funny|1|Use your two hands as puppets to explain today's biggest drama.
+funny|2|Convince the table that a cushion is your long-lost twin.
+funny|2|Give a museum tour of three very ordinary things in this room.
+funny|2|Give {player_name} a half-time pep talk like a furious coach.
+funny|2|Re-enact the best moment of tonight, playing every person yourself.
+funny|2|Call the next person's turn like the end of a horse race.
+funny|2|Stop the game like a referee and punish a very silly offence.
+chaotic|2|Fight {target_name} in three moves without ever touching each other.||bf
+funny|2|Say "I know what you did" to three players in three different ways.
+funny|2|Describe the spaceship landing above us, with real emotion.
+funny|1|Laugh like a king, then a witch, then a tiny mouse.
+funny|2|Freeze in mid-action and let {target_name} decide what you were doing.
+funny|2|Walk your fingers across the table as a daring stunt performer.
+funny|1|Let the group pick a film genre, then say good morning in it.
+mysterious|2|Offer your left sock a sincere and moving apology.
+funny|2|Narrate a serious nature programme about your own hands.
+funny|2|Act out your least favourite school subject as an action scene.
+funny|2|Commentate an imaginary penalty kick while the table plays the crowd.||team
+funny|1|Lead a slow clap that grows into a full stadium roar.
+funny|2|Praise {player_name} in a four-line rhyme like a royal poet.
+funny|2|Play two neighbours stuck in a lift, switching seats for each one.
+funny|2|Announce {player_name} as royalty with at least four ridiculous titles.
+funny|1|Wrestle an enormous invisible fish onto the table.
+funny|1|Serve an invisible feast with great pride and describe each dish.
+funny|2|Turn the next thing {target_name} says into an ancient hero's speech.
+chaotic|2|Dub {target_name}: they move their mouth and you supply the voice.
+funny|2|Swap speaking styles with {sibling_name} until one of you slips.||sib
+funny|2|Show how {sibling_name} behaves when asked to wake up.||sib
+funny|2|Show exactly how someone at home calls you down for dinner.||fam
+funny|2|Tell your family's funniest moment in exactly ten words.||fam
+wholesome|1|Give a player of your choice a starring role and direct them.
+funny|1|Audition right now for the part of an angry cloud.
+funny|2|Play a snowman who has just realised spring is coming.
+mysterious|2|Report like a spy on the person sitting opposite you.
+funny|2|Add the sound effects while {target_name} pretends to brush their teeth.
+funny|2|Mouth the words with huge passion while your teammate sings.||team
+chaotic|2|Build a human machine with your team, each part making a noise.||team
+chaotic|2|Become one dragon with your team, roar and all.||team
+funny|2|Freeze your team into a famous story scene for others to guess.||team
+funny|2|Play a ten-second drum solo on air for a packed stadium.
+mysterious|2|Hold a long dramatic pause, then reveal something tiny.
+funny|2|Say your full name like a villain hearing it for the first time.
+mysterious|2|Deliver an urgent warning from the future about tonight's washing up.
+funny|2|Report breaking news about the shoes or socks of the person beside you.
+funny|1|Fake a yawn so well that somebody else catches it.
+funny|1|Clap a rhythm for {target_name} to copy, adding a beat until someone slips.
+funny|2|Give a royal speech with a folded napkin resting on your head.
+chaotic|2|Blow a paper scrap across the table faster than {target_name} can.
+chaotic|2|Pat your head, rub your stomach and threaten us like a villain.
+funny|2|Sign your name in the air with your elbow and narrate the drama.
+funny|2|Describe a well-known film without names until someone guesses it.
+funny|2|Change mood three times in five seconds, as clearly as you can.
+funny|2|Pitch {player_name} to a director who has never heard of them.
+funny|1|Sing everyone's names as the opening tune of a children's show.
+funny|2|Begin "previously at this table" and recap the last few minutes.
+funny|2|Tell today's events as a grandparent remembering them in fifty years.
+wholesome|1|Thank the table as if you have just finished a world tour.
+funny|2|Act out how you think {target_name} practises being cool when alone.
+funny|1|Choose a lucky object for your team and crown it with a speech.||team
+funny|2|Read three words from around the room as a villain's secret plan.
+funny|2|Interview {player_name} as if they have just survived a whole week without snacks.
+funny|2|Perform a thirty-second soap opera about a missing pen.
+funny|1|Make your hand a nervous actor and coach it through its big moment.
+funny|2|Say a boring fact as though it will end the season on a cliffhanger.
+chaotic|2|Direct two players to redo the last minute, but as sworn enemies.
+funny|2|Guess what {target_name} is thinking and say it in their voice.||bf
+funny|2|Deliver your best "you have not seen the last of me" exit, from your seat.
+funny|2|Give a tragic farewell speech to your worst school subject.
+funny|1|Roll a pretend enormous boulder across the table with all your strength.
+funny|2|Cast three players in a heist film and explain each job.
+funny|2|Act the moment a hero realises they left the map at home.
+funny|2|Translate a pet's thoughts about everyone here, in a grand voice.
+funny|2|Turn your last excuse into a moving courtroom defence.
+funny|2|Teach the table a team salute and demand they perform it.||team
+funny|1|Spell your name with full dramatic poses, one letter at a time.
+funny|2|Give the next speaker an over-the-top introduction, drum roll included.
+
+## rapid
+funny|2|Point fast: one hero and one villain at this table.
+funny|2|Your week as a film genre. Answer before anyone blinks.
+funny|1|Give {target_name} a wrestling name in three seconds.
+chaotic|2|Three noises you would hear inside a villain's lair, go!
+savage|2|One word for your acting skills. No defending it.
+funny|1|Invent a title for a film about this table, right now.
+funny|2|Which two players would make the funniest buddy movie? Choose fast.
+funny|1|Worst opening line for a bedtime story. You have five seconds.
+savage|3|Pick who survives the scary film and who goes first. Quickly!
+funny|2|Hero name, weakness and battle cry, all in one breath.
+funny|2|Quick confession: what was the last thing you exaggerated?
+funny|1|Who would you cast as a talking dog? Point!
+chaotic|2|Clockwise, no pauses: give your neighbour a character type.
+funny|1|Make the sound effect that matches your mood.
+funny|2|Three things a director should never say to an actor. Go!
+funny|1|Fast: your entrance music in three hummed notes.
+savage|2|Name the person who would forget their lines first. No mercy.
+funny|2|The narrator describes you in five words. Say them.
+chaotic|2|Everyone shout your catchphrase for tonight on three.
+funny|2|Sidekick wanted. Choose one and give a single reason.
+competitive|1|Name your strongest silly game. Now someone must challenge you.
+competitive|2|Who would you pick first for a paper sports team? Speak!
+competitive|2|Predict tonight's champion before anyone has done anything.
+savage|3|Which player here is most beatable? Answer without smiling.
+competitive|2|Three words you shout when you win. Let us hear them.
+funny|2|What is your official excuse for losing today? Instantly.
+funny|1|Quick pose: show how a champion stands.
+competitive|2|Race: first to name a film with a number in it.
+competitive|2|Fastest wins: say a cartoon animal for your first initial.
+chaotic|2|Say a film title, then swap one word for "sausage". Go!
+funny|2|Two words that would make the worst film title ever.
+funny|2|Best prop you could make from whatever is in front of you?
+funny|1|Act surprised, then bored, then royal. No gaps.
+funny|2|Which player should play you, and which animal should voice you?
+mysterious|2|Point at the person most likely hiding a plot twist.
+savage|2|Comic relief, mentor or troublemaker: label the player opposite.
+funny|2|Give the last five minutes a film age rating and a reason.
+funny|2|One word your parents would use for your dramatic side.||fam
+funny|2|Fast answer: which relative gives the longest speeches?||fam
+savage|2|Who at home sighs the most dramatically? Name them.||fam
+funny|2|Your sibling is a film character. Which one? No pausing.||sib
+savage|3|{sibling_name} gets a villain name from you, right now.||sib
+wholesome|1|Give your best friend a hero title in two seconds.||bf
+savage|2|Three words for how {target_name} tells stories. Be quick.||bf
+funny|2|Both of you, say on three: who talks more during films?||bf
+funny|2|What would you and your best friend call your film? Now!||bf
+icebreaker|1|Name, favourite film and your signature pose, at top speed.||acq
+icebreaker|1|New faces first: pick which story role you usually take.||acq
+icebreaker|1|Quick guess: what genre does the person beside you love?||acq
+icebreaker|1|Show us the face you make when you pretend to listen.||acq
+competitive|2|Team names with a dramatic movie flavour. Five seconds each!||team
+competitive|2|Your team's war cry, invented on the spot.||team
+chaotic|2|Teams, strike a film poster pose before the count of three!||team
+savage|2|Which teammate would you bench first? Point without looking sorry.||team
+funny|2|Ten words or fewer in a movie trailer voice: describe your evening.
+reckless|2|Whoever you point to must give a grand speech. Choose!
+reckless|2|Sing your answer: what did you do this morning?
+funny|2|Last line of your life story so far. Do not think.
+funny|2|If this moment had a chapter title, what is it? Quick!
+funny|1|Who here laughs like a cartoon character, and which one?
+chaotic|2|Alternate with {target_name}: shout villain hideouts until one hesitates.
+competitive|2|Name a sport you could invent with a spoon. Instantly.
+funny|2|Three rules for your new tabletop championship, no thinking.
+savage|2|Who would argue with the rules first? Everyone point together.
+funny|1|What sound should the table make when someone wins?
+funny|2|Your walk-on nickname as a professional player: say it proudly.
+savage|3|One honest review of the last joke. Stars out of five.
+funny|2|Rate your own performance today with a single noise.
+mysterious|2|Secret agent name, cover job and favourite snack. Go.
+funny|2|Which school subject would be the scariest villain?
+funny|2|Pick a fairy tale role for every player, left to right.
+chaotic|2|Invent a spell and name what it does to homework.
+funny|2|Choose your stunt: dramatic fall, heroic jump or mysterious exit?
+funny|1|Say "nooooo" as if your favourite character just left.
+funny|2|Answer in a whisper: what would ruin your grand entrance?
+savage|2|Who here would hog the spotlight? Point, no hesitating.
+funny|2|Quick: a film you would remake with only this group.
+funny|2|The sequel to today is announced. What goes wrong?
+mysterious|2|Name one clue a detective would find in your bag.
+competitive|2|Choose your opponent for a finger football match. Why them?
+funny|1|Fastest tongue: say your name backwards without stopping.
+funny|2|Blurt out the most heroic thing you have done this week.
+awkward|2|Three seconds: the last time you felt like an extra?
+awkward|2|Your most awkward stage moment in only four words.
+funny|2|Snap choice: who gets your villain monologue written for them?
+funny|2|Shout an ending for a story that starts "The fridge opened..."
+chaotic|2|Each player adds one sound until we have a storm.
+funny|2|What content warning would a film about you need?
+funny|2|Ten seconds: convince us you are a famous director.
+savage|3|Which person's film would you walk out of? Tell them kindly.
+wholesome|1|Name someone here who deserves a happy ending today.
+wholesome|1|One nice line a narrator would say about your neighbour.
+funny|2|Guess who practises faces in the mirror. Point now!
+funny|2|What would your puppet self be made from?
+funny|2|Mime your favourite type of film before anyone counts five.
+competitive|2|Choose a rival and a silly event. The clock is ticking.
+funny|2|Pick a slogan to print under your champion portrait.
+funny|2|Spot the actor: who could fool you best? Point.
+funny|2|First noise you make when a jump scare gets you?
+funny|2|Name your three-film life collection: childhood, now and future.
+funny|2|Which player would direct with a whistle and clipboard?
+chaotic|2|Count to five as a different character for each number.
+funny|1|Your best superhero landing sound, please.
+funny|2|Rapid casting: who plays the grumpy wizard?
+savage|2|Quickly name the most overdramatic person within reach.
+funny|2|A robot, a king or a sports commentator: who says goodnight?
+funny|1|Three cheers for someone. Choose who and why, fast.
+mysterious|2|Whisper the title of the chapter nobody here has read.
+funny|2|What would your final boss attack be called?
+competitive|2|Tell us your lucky number and the game it helps you win.
+funny|2|Act out winning a gold medal using only your face.
+chaotic|2|Speak gibberish for five seconds and sound completely certain.
+funny|2|The last thing you saw becomes a film monster. Name it.
+funny|2|Which day of the week deserves the villain's music?
+funny|2|If you had one line in a huge film, say it.
+funny|2|Which player would you trust to rewrite your ending?
+funny|2|Describe your morning as a sports headline.
+funny|2|Who would faint first in a dramatic scene? Vote by pointing.
+funny|2|The thing by your left hand is a spy gadget. What does it do?
+funny|2|Who do you want beside you against a dragon? Choose fast.
+funny|2|Which two people here are secretly the same character?
+funny|2|Give this table a poster tagline. You have five seconds.
+chaotic|2|Demonstrate the noise you make when you drop something important.
+funny|2|Describe brushing your teeth as a horror film in five words.
+chaotic|2|Nominate someone to gasp, someone to faint and someone to explain.
+competitive|2|What would your coach scream during a paper ball final?
+funny|2|The play needs a moon. Who gets the part, and why?
+funny|1|Show your bow after the greatest performance in history.
+savage|2|Who here needs a director most? Say it with love.
+funny|2|Answer like a champion: how did you train for dinner?
+
+## ttl
+funny|2|Your history on stage: two truths and one lie.
+funny|2|Tell two truths and a lie about costumes you have worn.
+nostalgic|2|Childhood pretend games, two real and one lie. Can we spot it?
+funny|2|Share two truths and a lie about your film-watching habits.
+awkward|2|Cinema disasters: give us two true ones and a lie.
+awkward|2|Among three performing moments you describe, hide one lie between two truths.
+funny|2|Roles you have played at school, including one complete lie.
+funny|2|Two truths, one lie: things a film has made you try.
+mysterious|2|Say three things about your hidden talents. One must be a lie.
+funny|2|What can you imitate? Claim three things, but make one a lie.
+nostalgic|1|Cartoons you were obsessed with: sneak one lie among two truths.
+funny|2|Give two real reactions you have had to films, plus a lie.
+awkward|2|Acting your way out of trouble: two truths and a lie.
+funny|2|Contests you have won, however tiny. Two truths, one lie.
+funny|2|Losing stories: tell two true ones and one total lie.
+nostalgic|2|A lie and two truths about shows you put on at home.||fam
+funny|2|Stories your family tells about you: two real, one a lie.||fam
+funny|2|Invent one lie about your sibling's dramatic moments and add two truths.||sib
+funny|2|What has your best friend done for a laugh? Two truths, one lie.||bf
+funny|2|Three memories with {target_name}, one of them a lie. They stay silent.||bf
+funny|2|Introduce yourself with two truths and a lie, like a film hero.||acq
+icebreaker|1|New people, guess: two truths and a lie about your favourite stories.||acq
+funny|2|Your team gives two true facts and a lie about its captain.||team
+awkward|2|Embarrassing backstage moments, real or heard about: two truths, one lie.
+funny|2|Things you have shouted during a game: two genuine, one lie.
+funny|2|Describe three victory celebrations of yours, one being a lie.
+mysterious|2|Secrets about how you play games: offer two truths and a lie.
+funny|2|Films that made you jump: list three reactions, one a lie.
+awkward|2|Times you clapped wrongly, spoke early or froze: hide one lie.
+funny|1|Animals, trees or objects you have acted as, with one lie.
+chaotic|2|Accidents with props or toys: two truths, one lie, full drama.
+funny|2|Voices you can do. Perform all three claims, though one is a lie.
+deep|2|How stories have shaped you: two honest claims and one lie.
+deep|2|Characters you secretly relate to: name three, with one lie.
+funny|2|Movie villains and you: two truths and a lie about your history.
+awkward|2|Times you pretended to know a film: two true, one lie.
+funny|2|Endings you have hated: rant about three, but one is a lie.
+funny|2|Snacks, seats and rituals on film night: two truths, one lie.
+nostalgic|2|Bedtime story memories, with one lie slipped in.
+nostalgic|1|Heroes you pretended to be: two truths and a lie.
+nostalgic|2|A lie hides among two true facts about your first performance.
+funny|2|Your most dramatic complaints ever: two real, one invented lie.
+funny|2|Homework excuses you have performed, two true and one a lie.
+awkward|2|Times your acting was not believed: two truths, one lie.
+mysterious|2|Lies that worked, or did they? Tell three claims, one itself a lie.
+funny|2|Famous lines you have got wrong: confess two and lie once.
+funny|2|Songs from films you know by heart: claim three, one a lie.
+chaotic|2|Your wildest moments during a board game, with one lie inside.
+funny|2|Reading aloud in class: share two real mishaps and invent one lie.
+funny|2|Weird rules in games you invented: two real and one lie.
+awkward|2|Moments you thought you were amazing: two truths and a lie.
+mysterious|2|Things you have never performed for anyone: two truths, one lie.
+funny|2|Characters your friends say you are like: slip in a lie.||bf
+funny|2|If your week was a series, give two real episodes and a lie.
+funny|2|Plot twists from your own life: two that happened, one lie.
+deep|2|Brave moments nobody noticed: share two and add a lie.
+deep|2|Times you changed your mind about someone's side: one lie, two truths.
+funny|2|Excuses to skip a rehearsal or practice: two used, one lie.
+funny|2|Messy crafts or set building: two truths, one lie.
+awkward|2|Public speaking moments, two that happened and one clever lie.
+funny|2|Dance move history: reveal two facts and one lie.
+chaotic|2|Sound effects you have made at the wrong time: include one lie.
+funny|2|Jokes that died in front of an audience: two truths, one lie.
+funny|2|Things that scare you in films but not in life: add a lie.
+nostalgic|2|Toys and the roles you gave them: two truths, one lie.
+funny|2|Impressive-sounding skills of yours, one of which is a complete lie.
+funny|2|Encounters with a famous character in a costume: two true, one lie.
+funny|2|Give your unpopular film opinions: two honest ones and a lie.
+funny|2|Nicknames you have been given, with one total lie mixed in.
+nostalgic|2|Silly things stories made you believe: two truths and a lie.
+funny|2|Three giggle fits you remember, though one is a lie.
+awkward|2|Mixing up names or faces: two truths, one lie.
+nostalgic|1|Imaginary friends, secret bases or codes: tell two truths and a lie.
+funny|2|Disguises you have attempted, two real and one a lie.
+nostalgic|1|Reveal a lie and two truths about your very first role.
+funny|2|Singing where people could hear you: two truths, one lie.
+funny|2|School assembly memories, including one that is a complete lie.
+awkward|2|Times you were louder than planned: two truths and a lie.
+funny|2|Be the director: state two habits you would have and one lie.
+funny|2|Unexpected places you have danced, with one lie for us to catch.
+mysterious|2|Characters you have invented: describe three, but one is a lie.
+funny|2|Comics, stories or poems you once wrote: claim three, one lie.
+nostalgic|2|Stories you asked to hear again and again, plus one lie.
+funny|2|Your exaggeration record: two truths and a lie about stories you stretched.
+awkward|2|Poker face failures: share two real ones and a lie.
+funny|2|Card game behaviour you admit to: two truths, one lie.
+funny|2|Pretend you are a witness: give two facts and a lie about yesterday.
+funny|2|Things you do while waiting for your turn: add one lie.
+funny|2|Spoilers you have suffered or caused: two truths, one lie.
+chaotic|2|Indoor stunts you attempted as a child, with a lie among them.
+funny|2|A pet's best performances: two truths and a lie.||fam
+funny|2|Relatives with surprising talents: name two real ones and one lie.||fam
+funny|2|Film night arguments at home: two that happened, one lie.||fam
+funny|2|Things {sibling_name} has performed for guests: two real, one lie.||sib
+savage|2|Lies we will allow: two truths about {sibling_name}'s drama, one fake.||sib
+funny|2|Things your friend group has acted out: hide one lie.||bf
+funny|2|Legendary moments with your friends: two truths and a lie.||bf
+funny|2|Guess the fake: three facts about your classroom self.||acq
+icebreaker|1|Start us off with two truths and a lie about your hobbies.||acq
+funny|2|Team history, partly invented: two truths and a lie about your side.||team
+funny|2|Times you took charge of a group scene: two true, one lie.
+awkward|2|Gifts you had to act happy about: two truths and a lie.
+funny|2|Words you invented or misused proudly: claim three, one a lie.
+mysterious|2|Small mysteries you solved at home: two truths, one lie.
+funny|2|Times a costume or outfit betrayed you: add one lie.
+funny|2|How you react to scary scenes: two truthful habits and a lie.
+deep|2|Stories you carry from someone older: two true details, one lie.
+deep|2|Things you wish your story had more of: two honest, one lie.
+funny|2|Your superstitions before a game: describe three, with one lie.
+funny|2|Ways you have celebrated alone: two truths and a lie.
+funny|2|Skills you claimed to have and then had to prove: one lie.
+funny|2|Dramatic things you said as a child: quote two and fake one.||fam
+awkward|2|Moments you missed your cue in real life: invent one lie.
+funny|2|Film characters you have copied: two truths, one lie, demonstrations welcome.
+funny|2|Three job titles you gave yourself in games, one a lie.
+chaotic|2|Loudest moments of your year: two that happened, one lie.
+funny|2|Theatre or show visits: two memories and one lie.
+funny|2|Times you got the whole room laughing: hide a lie inside.
+funny|2|Things you have rehearsed in the mirror: two truths and a lie.
+nostalgic|2|Films you watched when you were little: three opinions, one lie.
+funny|2|Sports moves you invented yourself: show three, lie about one.
+mysterious|2|Endings you guessed before anyone: two truths and a lie.
+funny|2|Times your story got interrupted: two true disasters and a lie.
+funny|2|Three statements about your impression of an animal, one a lie.
+awkward|2|Trying to look cool and failing: two truths, one lie.
+funny|2|Chores you have performed like a tragedy: two truths and a lie.
+funny|2|Your week in three headlines, but one headline is a lie.
+funny|2|Rules you have argued about: two real quarrels and one lie.
+deep|2|People who inspired how you tell stories: two truths, one lie.
+deep|1|Times someone's performance surprised you: two true stories and a lie.

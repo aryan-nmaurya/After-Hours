@@ -1,6 +1,6 @@
 # Content report
 
-Cards in the database (drafts and approved): 13,424. Generated 2026-12-22 17:50 UTC.
+Cards in the database (drafts and approved): 14,847. Generated 2026-12-22 18:00 UTC.
 
 Review was done by an AI reviewer. **No human playtest has been run.** Only approved cards can be played.
 
@@ -18,106 +18,106 @@ Review was done by an AI reviewer. **No human playtest has been run.** Only appr
 
 | Category | Cards |
 |---|---:|
-| adult | 4,366 |
-| teen | 4,080 |
-| adult couples | 2,655 |
-| normal | 2,323 |
+| teen | 4,824 |
+| adult | 4,656 |
+| adult couples | 3,043 |
+| normal | 2,324 |
 
 ## Game
 
 | Game | Cards |
 |---|---:|
-| truth_or_dare | 3,764 |
-| most_likely_to | 1,615 |
-| never_have_i_ever | 1,304 |
-| hot_seat | 1,248 |
-| finish_the_sentence | 1,028 |
-| five_second_rule | 918 |
-| rapid_fire | 802 |
-| would_you_rather | 725 |
-| this_or_that | 632 |
-| wrong_answers_only | 567 |
-| friendship_test | 438 |
-| two_truths_and_a_lie | 383 |
+| truth_or_dare | 4,167 |
+| most_likely_to | 1,869 |
+| never_have_i_ever | 1,464 |
+| hot_seat | 1,406 |
+| finish_the_sentence | 1,117 |
+| five_second_rule | 972 |
+| rapid_fire | 852 |
+| would_you_rather | 830 |
+| this_or_that | 679 |
+| wrong_answers_only | 581 |
+| friendship_test | 478 |
+| two_truths_and_a_lie | 432 |
 
 ## Mood
 
 | Mood | Cards |
 |---|---:|
-| funny | 4,095 |
-| savage | 1,578 |
-| awkward | 1,548 |
-| chaotic | 1,265 |
-| romantic | 728 |
-| deep | 675 |
-| nostalgic | 570 |
-| reckless | 552 |
-| wholesome | 542 |
-| spicy | 521 |
-| mysterious | 473 |
-| competitive | 470 |
-| icebreaker | 407 |
+| funny | 4,594 |
+| savage | 1,771 |
+| awkward | 1,740 |
+| chaotic | 1,388 |
+| romantic | 809 |
+| deep | 711 |
+| nostalgic | 622 |
+| reckless | 613 |
+| wholesome | 579 |
+| spicy | 556 |
+| mysterious | 532 |
+| competitive | 511 |
+| icebreaker | 421 |
 
 ## Intensity
 
 | Intensity | Cards |
 |---|---:|
-| I2 | 6,950 |
-| I1 | 3,267 |
-| I3 | 2,657 |
-| I4 | 492 |
+| I2 | 7,882 |
+| I1 | 3,429 |
+| I3 | 2,948 |
+| I4 | 530 |
 | I5 | 58 |
 
 ## Who plays
 
 | Who plays | Cards |
 |---|---:|
-| ALL_PLAYERS | 10,099 |
-| INDIVIDUAL | 1,801 |
-| PAIR | 1,090 |
-| TEAM | 270 |
-| COUPLE_VS_COUPLE | 143 |
-| MULTI_PAIR | 14 |
+| ALL_PLAYERS | 10,482 |
+| INDIVIDUAL | 2,017 |
+| PAIR | 1,275 |
+| MULTI_PAIR | 598 |
+| TEAM | 293 |
+| COUPLE_VS_COUPLE | 175 |
 | SUBGROUP | 7 |
 
 ## Relationship allowed
 
 | Relationship allowed | Cards |
 |---|---:|
-| any | 7,219 |
-| partners | 3,653 |
-| spouses | 3,603 |
-| friends | 1,762 |
-| best_friends | 1,758 |
-| siblings | 1,555 |
-| relatives | 1,178 |
-| parent_child | 1,161 |
-| child_parent | 1,153 |
-| acquaintances | 1,094 |
-| unspecified | 1,092 |
-| colleagues | 1,091 |
+| any | 8,059 |
+| partners | 4,078 |
+| spouses | 4,028 |
+| friends | 1,635 |
+| best_friends | 1,631 |
+| siblings | 1,631 |
+| relatives | 1,228 |
+| parent_child | 1,211 |
+| child_parent | 1,203 |
+| acquaintances | 947 |
+| unspecified | 945 |
+| colleagues | 944 |
 
 ## Physical contact
 
 | Physical contact | Cards |
 |---|---:|
-| none | 13,353 |
-| light | 25 |
-| hug | 21 |
+| none | 14,771 |
+| light | 27 |
+| hug | 22 |
+| forehead_cheek_kiss | 14 |
 | lip_kiss | 13 |
-| forehead_cheek_kiss | 12 |
 
 ## Plain English
 
 | Plain English | Cards |
 |---|---:|
-| plain | 11,236 |
-| check | 2,187 |
+| plain | 12,433 |
+| check | 2,413 |
 | rewrite | 1 |
 
 ## Status
 
 | Status | Cards |
 |---|---:|
-| draft | 13,377 |
+| draft | 14,800 |
 | approved | 47 |

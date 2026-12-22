@@ -112,6 +112,16 @@ def record(key: str, bucket: str, game_code: str, category: str, line: str) -> d
 
     pack = "adult_relationship_5k" if bucket == "rel" else "core_20k"
     maturity = "adult" if bucket == "rel" else bucket
+    # A couples-pack card is for partners, except the mixed-group ones; a contest between couples needs two.
+    if bucket == "rel" and category != "mixed_group_relationship" and targeting not in COUPLE_TARGETING:
+        relation = COUPLE
+    if targeting == "ALL_PLAYERS" and maturity == "adult":
+        lowered = text.lower()
+        several = lowered.startswith("which couple") or "each couple" in lowered
+        if category == "couple_vs_couple_competitions" and contact == "none":
+            targeting, relation = "COUPLE_VS_COUPLE", COUPLE
+        elif several or (category == "multi_couple_challenges" and contact == "none"):
+            targeting, relation = "MULTI_PAIR", COUPLE
     sensitive = bucket == "rel" or mood in {"romantic", "spicy"} or contact != "none"
     sensitive = sensitive or any(ROMANTIC_WORDING.search(t) for t in [text, *options])
     if sensitive:

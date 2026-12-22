@@ -54,4 +54,4 @@ Tests went 211 to 152: 53 variants exercised the deleted selector (same cases st
 - **Deploys:** use `--remove-orphans` to drop the old Celery container.
 - Local `.env` still has unused `GEMINI_*` lines; delete them and revoke the key.
 - Run `npm install` to prune local packages.
-- Not fixed (pre-existing): sound/haptics toggles have no effect; `run_pg_benchmarks.sh` calls a file missing from the image and ignores the failure.
+- Fixed afterwards: the sound/haptics toggles that had no effect and the broken `run_pg_benchmarks.sh` were removed.

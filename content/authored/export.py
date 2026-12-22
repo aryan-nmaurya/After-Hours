@@ -57,8 +57,10 @@ def staged() -> list[dict]:
         cards.append({**meta, "game": card["game"], "text": card["text"], "options": card["options"],
                       "origin": card["origin"], "key": card["key"], "review": "kept by model judge"})
     _, kept = library.reviewed()
+    gone = library.dropped()
+    cards = [c for c in cards if c["key"] not in gone]
     for row in library.new_rows():
-        if library.fingerprint(row) in kept:
+        if library.fingerprint(row) in kept and library.fingerprint(row) not in gone:
             cards.append({"bucket": row["maturity_bucket"], "pack": row["content_pack"], "mood": row["primary_mood"],
                           "intensity": row["intensity"], "targeting": row["targeting_type"],
                           "relationships": row["allowed_relationships"], "game": row["game_id"],

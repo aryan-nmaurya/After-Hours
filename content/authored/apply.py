@@ -52,6 +52,26 @@ def backup() -> None:
     print(f"database backed up to {target.name}")
 
 
+def relabel(rows: list[dict], live: set[str]) -> int:
+    """Bring who-may-see-it labels of already imported drafts in line with the staged rows. Wording stays."""
+    from apps.content.models import QuestionTemplate, ReviewStatus
+
+    fields = ["targeting_type", "allowed_relationships", "prohibited_relationships", "min_eligible_pairs",
+              "group_size_min", "adult_category"]
+    wanted = {r["canonical_key"]: r for r in rows if r["canonical_key"] in live and r["pack_version"] == "agent-v2"}
+    changed = []
+    for card in QuestionTemplate.objects.filter(canonical_key__in=wanted, review_status=ReviewStatus.DRAFT):
+        row = wanted[card.canonical_key]
+        if any(getattr(card, name) != row[name] for name in fields):
+            for name in fields:
+                setattr(card, name, row[name])
+            card.targeting_roles = "pair" if row["targeting_type"] in {"PAIR", "MULTI_PAIR", "COUPLE_VS_COUPLE"} \
+                else "none"
+            changed.append(card)
+    QuestionTemplate.objects.bulk_update(changed, [*fields, "targeting_roles"], batch_size=500)
+    return len(changed)
+
+
 def main(commit: bool) -> None:
     rows, keep = staged_rows()
     scratch = library.OUT / "import.jsonl"
@@ -88,7 +108,9 @@ def main(commit: bool) -> None:
             backup()
         with transaction.atomic():
             retired = replaced.update(review_status=ReviewStatus.RETIRED, lifecycle_state=LifecycleState.RETIRED)
+            relabelled = relabel(rows, live)
             summary = agent_authoring.validate_and_import_authored_files([scratch], dry_run=not commit)
+            print(f"eligibility labels updated on {relabelled:,} cards imported earlier")
             failures = [f for f in summary["failures"] if f.get("key") not in live]
             for failure in failures[:15]:
                 print(" ", failure.get("key"), failure["kind"], str(failure["reasons"])[:120])

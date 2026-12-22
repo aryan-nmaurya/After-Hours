@@ -1,0 +1,1400 @@
+R0001 [most_likely_to adult funny] Who is most likely to say "I would have said something" after the whole thing is over?
+R0002 [most_likely_to adult wholesome] Which couple is most likely to still want the same things in twenty years?
+R0003 [most_likely_to adult mysterious] Who is most likely to have been secretly on your side the whole time?
+R0004 [most_likely_to teen mysterious] Who is most likely to be secretly working for the other side?
+R0005 [most_likely_to teen wholesome] Who is most likely to sit with you in silence and not make it weird?
+R0006 [most_likely_to teen savage] Who is most likely to stop your story to say it was actually a Wednesday?
+R0007 [most_likely_to adult romantic] Which couple is most likely to still surprise each other after thirty years?
+R0008 [most_likely_to teen wholesome] Who is most likely to say "take my turn" because you really wanted it?
+R0009 [most_likely_to teen chaotic] Who is most likely to save the day completely by accident and then act humble?
+R0010 [most_likely_to adult spicy] Who is most likely to act hard to get for almost four whole minutes?
+R0011 [most_likely_to adult mysterious] Which couple is most likely to be hiding the strongest telepathy behind a quiet act?
+R0012 [most_likely_to teen savage] Who is most likely to turn a paper cut into a three-act tragedy?
+R0013 [most_likely_to teen mysterious] Who is most likely to disappear for a week and act like nothing happened?
+R0014 [most_likely_to adult chaotic] Which couple is most likely to turn a lost-keys story into a three-act drama?
+R0015 [most_likely_to teen reckless] Who is most likely to volunteer to act out a scene in front of new people?
+R0016 [most_likely_to teen funny] Who is most likely to act offended because they heard your news second?
+R0017 [most_likely_to adult spicy] Who is most likely to make the first move and then act surprised about it?
+R0018 [most_likely_to teen awkward] Who is most likely to mime something for ages and get angry nobody gets it?
+R0019 [most_likely_to adult spicy] Who is most likely to lower their voice on purpose when an attractive person is near?
+R0020 [most_likely_to teen reckless] Who is most likely to teach the grown-ups a silly chant and make them perform it?
+R0021 [most_likely_to adult romantic] Who is most likely to defend their first impression of their partner, though it was totally wrong?
+R0022 [most_likely_to teen funny] Who is most likely to narrate a sunset like it is the end of an epic?
+R0023 [most_likely_to teen chaotic] Who is most likely to get so into a puppet voice that they forget people are watching?
+R0024 [most_likely_to teen savage] Who is most likely to do an impression of you that you pretend not to like?
+R0025 [most_likely_to teen funny] Who is most likely to insist on reading the villain's letter in a spooky voice?
+R0026 [most_likely_to teen reckless] Who is most likely to answer a simple question in the voice of a king?
+R0027 [most_likely_to teen funny] Who is most likely to play the narrator and start taking sides?
+R0028 [most_likely_to teen funny] Who is most likely to say "nothing is wrong" in the most wrong voice ever?
+R0029 [most_likely_to adult awkward] Which couple is most likely to whisper-argue about who has to say goodbye first?
+R0030 [most_likely_to adult funny] Who is most likely to whisper "you do it" when someone needs to ask for directions?
+R0031 [most_likely_to adult awkward] Which couple is most likely to whisper about guests who can clearly hear them?
+R0032 [most_likely_to teen funny] Who is most likely to whisper "this is my moment" before doing something very small?
+R0033 [most_likely_to adult wholesome] Which couple is most likely to whisper "good try" after a hopeless guess?
+R0034 [most_likely_to teen wholesome] Who is most likely to remember who was absent and fill them in kindly?
+R0035 [most_likely_to adult savage] Who is most likely to remember a borrowed pen from three years ago?
+R0036 [most_likely_to adult mysterious] Who is most likely to agree now and reveal their real opinion next year?
+R0037 [most_likely_to teen wholesome] Who is most likely to remember the exact thing that always cheers you up?
+R0038 [most_likely_to teen savage] Who is most likely to remember an embarrassing story about you just when guests arrive?
+R0039 [most_likely_to adult wholesome] Who is most likely to step aside so a friend can tell the story better?
+R0040 [most_likely_to teen wholesome] Who is most likely to share the last bite without being asked?
+R0041 [most_likely_to teen chaotic] Who is most likely to tell your surprise to you while asking for help with it?
+R0042 [most_likely_to teen wholesome] Who is most likely to remember what you were worried about and ask later?
+R0043 [most_likely_to adult wholesome] Who is most likely to tell you about the spinach in your teeth straight away?
+R0044 [most_likely_to teen savage] Who is most likely to tell your story back to you as if it happened to them?
+R0045 [most_likely_to adult wholesome] Who is most likely to remember your bad day and check on you a week later?
+R0046 [most_likely_to teen mysterious] Who is most likely to tell a ghost story so calmly that everyone believes it?
+R0047 [most_likely_to adult romantic] Who is most likely to confess a crush and then immediately say they were joking?
+R0048 [most_likely_to teen savage] Who is most likely to get the family history wrong and tell it with total confidence?
+R0049 [most_likely_to adult savage] Who is most likely to count the fries before offering to share?
+R0050 [most_likely_to adult romantic] Who is most likely to remember exactly what the weather did on your first date?
+R0051 [most_likely_to teen wholesome] Who is most likely to remember who was kind to them on their first day?
+R0052 [most_likely_to adult savage] Who is most likely to describe their own pettiness as "having standards"?
+R0053 [most_likely_to adult funny] Which couple is most likely to tell one story twice, with two different endings?
+R0054 [most_likely_to adult mysterious] Who is most likely to remember exactly what you said when you first disliked each other?
+R0055 [most_likely_to teen funny] Who is most likely to forget their own lines but remember everyone else's?
+R0056 [most_likely_to teen wholesome] Who is most likely to tell you the truth when everyone else is being nice?
+R0057 [most_likely_to teen awkward] Who is most likely to tell your family a story you thought was private?
+R0058 [most_likely_to teen funny] Who is most likely to make a fish two metres longer every time they tell it?
+R0059 [most_likely_to teen wholesome] Who is most likely to remember which food you pick out and take it for you?
+R0060 [most_likely_to teen wholesome] Who is most likely to remember the exact story that first made you friends?
+R0061 [most_likely_to adult reckless] Who is most likely to tell a friend their new fringe was a mistake?
+R0062 [most_likely_to teen wholesome] Who is most likely to save a funny thing all week just to tell you?
+R0063 [most_likely_to teen awkward] Who is most likely to reveal the magician's secret while the trick is happening?
+R0064 [most_likely_to teen wholesome] Who is most likely to remember that you hate surprises and warn you?
+R0065 [most_likely_to adult reckless] Who is most likely to tell the storyteller that we have all heard this one?
+R0066 [most_likely_to teen reckless] Who is most likely to tell a friend their new hobby is not working out?
+R0067 [most_likely_to adult savage] Who is most likely to remember who laughed when they tripped?
+R0068 [most_likely_to teen funny] Who is most likely to start a story with "remember when" and get it all wrong?
+R0069 [most_likely_to teen wholesome] Who is most likely to make you a birthday card that leans and falls over?
+R0070 [most_likely_to teen funny] Who is most likely to forgive you instantly for a slice of cake?
+R0071 [most_likely_to teen mysterious] Who is most likely to know exactly when you want to leave a party?
+R0072 [most_likely_to adult mysterious] Who is most likely to vanish from a party without telling a soul?
+R0073 [most_likely_to adult funny] Who is most likely to stand behind a friend during a dog's friendly charge?
+R0074 [most_likely_to teen funny] Who is most likely to be jealous because your dog likes your other friend more?
+R0075 [most_likely_to teen funny] Who is most likely to do all the voices, even for the dog, while telling a story?
+R0076 [most_likely_to teen funny] Who is most likely to speak for the pet all evening in a very posh voice?
+R0077 [most_likely_to teen wholesome] Who is most likely to remember your pet's name and ask after it first?
+R0078 [most_likely_to adult awkward] Who is most likely to fake a call to escape one boring conversation?
+R0079 [most_likely_to teen chaotic] Who is most likely to bring a friend uninvited and call them "basically family"?
+R0080 [most_likely_to teen funny] Who is most likely to call a five-minute friendship "a long and beautiful journey"?
+R0081 [most_likely_to teen wholesome] Who is most likely to clap the loudest when your name is called?
+R0082 [most_likely_to adult funny] Who is most likely to scream at a moth and then call it self-defence?
+R0083 [most_likely_to teen savage] Who is most likely to call you dramatic and then do the same thing tomorrow?
+R0084 [most_likely_to adult funny] Who is most likely to volunteer someone else and call it encouragement?
+R0085 [most_likely_to teen wholesome] Who is most likely to be the one everyone calls when two people fall out?
+R0086 [most_likely_to adult awkward] Who is most likely to sit through a whole video call pretending they can hear?
+R0087 [most_likely_to adult competitive] Who is most likely to sulk after losing and call it being tired?
+R0088 [most_likely_to teen funny] Who is most likely to call a rematch in the middle of the night?
+R0089 [most_likely_to teen funny] Who is most likely to add explosion noises to a story about homework?
+R0090 [most_likely_to teen wholesome] Who is most likely to watch your awful school play and call it brilliant?
+R0091 [most_likely_to teen wholesome] Who is most likely to bring you the homework when you are ill?
+R0092 [most_likely_to teen awkward] Who is most likely to pretend to faint when somebody mentions homework?
+R0093 [most_likely_to teen mysterious] Who is most likely to be holding a tiny grudge from primary school?
+R0094 [most_likely_to teen savage] Who is most likely to say they miss you only when they need homework help?
+R0095 [most_likely_to teen chaotic] Who is most likely to whisper a secret so loudly that the whole class hears?
+R0096 [most_likely_to teen reckless] Who is most likely to tell a teacher it was their fault to save a friend?
+R0097 [most_likely_to teen awkward] Who is most likely to hug the wrong costumed person after a school show?
+R0098 [most_likely_to teen savage] Who is most likely to ruin the ending of a film and swear it was an accident?
+R0099 [most_likely_to teen funny] Who is most likely to clap in the cinema as if the actors can hear?
+R0100 [most_likely_to teen funny] Who is most likely to quote a movie line nobody knows and wait for applause?
+R0101 [most_likely_to teen awkward] Who is most likely to ask "wait, who is that?" all through the film?
+R0102 [most_likely_to adult funny] Who is most likely to defend a film they fell asleep during?
+R0103 [most_likely_to teen wholesome] Who is most likely to calm the whole cast down just before the show?
+R0104 [most_likely_to teen awkward] Who is most likely to pretend they have seen a famous film and get caught?
+R0105 [most_likely_to teen funny] Who is most likely to claim they were nearly in a famous film once?
+R0106 [most_likely_to teen savage] Who is most likely to review your cooking like a very serious film critic?
+R0107 [most_likely_to teen funny] Who is most likely to choose the worst possible film and defend it all night?
+R0108 [most_likely_to teen competitive] Who is most likely to insist their drawing of the movie poster deserves to win?
+R0109 [most_likely_to teen savage] Who is most likely to give a film one star because the dog looked sad?
+R0110 [most_likely_to teen funny] Who is most likely to sell the film rights to a story about your embarrassing moment?
+R0111 [most_likely_to teen funny] Who is most likely to get upset that you watched the next episode without them?
+R0112 [most_likely_to teen competitive] Who is most likely to talk the whole table into watching their favourite film again?
+R0113 [most_likely_to teen savage] Who is most likely to be the first one gone in a scary film?
+R0114 [most_likely_to teen funny] Who is most likely to say goodnight like it is the last line of a film?
+R0115 [most_likely_to teen chaotic] Who is most likely to lose the most important prop five minutes before the show?
+R0116 [most_likely_to adult funny] Who is most likely to sleep with a lamp on after a scary film?
+R0117 [most_likely_to teen chaotic] Who is most likely to get their own reality show without trying at all?
+R0118 [most_likely_to teen chaotic] Who is most likely to whisper advice to a character in a packed cinema?
+R0119 [most_likely_to teen savage] Who is most likely to pause the film just to share their own theory?
+R0120 [most_likely_to teen competitive] Who is most likely to turn folding paper into a race nobody else agreed to?
+R0121 [most_likely_to teen awkward] Who is most likely to drop the invisible baton in a pretend relay race?
+R0122 [most_likely_to teen competitive] Who is most likely to race you to tell the news to everyone else?
+R0123 [most_likely_to teen competitive] Who is most likely to hum a tune so badly that their team gives up?
+R0124 [most_likely_to teen competitive] Who is most likely to hire a friend as their coach for a spoon-balancing match?
+R0125 [most_likely_to teen competitive] Who is most likely to shout at their own team during a balloon game?
+R0126 [most_likely_to teen funny] Who is most likely to stretch for two full minutes before a coin-flicking match?
+R0127 [most_likely_to teen chaotic] Who is most likely to start a matching outfit day and be the only one dressed?
+R0128 [most_likely_to adult competitive] Who is most likely to let grudges decide who joins their quiz team?
+R0129 [most_likely_to teen savage] Who is most likely to make their partner in a team game want to resign?
+R0130 [most_likely_to adult romantic] Who is most likely to choose their partner for a team even when that means losing?
+R0131 [most_likely_to teen savage] Who is most likely to switch teams the moment their side starts losing?
+R0132 [most_likely_to teen chaotic] Who is most likely to lose their voice cheering at a paper boat race?
+R0133 [most_likely_to adult competitive] Who is most likely to hog the answers on a team and share only the blame?
+R0134 [most_likely_to teen funny] Who is most likely to do the trailer voice for a trip to the supermarket?
+R0135 [most_likely_to teen competitive] Who is most likely to train in secret for a game we made up five minutes ago?
+R0136 [most_likely_to adult competitive] Who is most likely to train in secret after saying they do not care?
+R0137 [most_likely_to teen funny] Who is most likely to describe a bus ride as if they survived a war?
+R0138 [most_likely_to teen chaotic] Who is most likely to direct a wedding speech like an action movie?
+R0139 [most_likely_to teen savage] Who is most likely to bring up your old haircut at your wedding someday?
+R0140 [never_have_i_ever adult deep] Never have I ever tested whether someone cared by going completely quiet.
+R0141 [never_have_i_ever adult savage] Never have I ever "forgotten" to mention where the good parking space was.
+R0142 [never_have_i_ever adult funny] Never have I ever acted fine after standing on a toy in front of guests.
+R0143 [never_have_i_ever adult nostalgic] Never have I ever discovered that a strict adult from childhood was secretly soft.
+R0144 [never_have_i_ever adult nostalgic] Never have I ever forgiven a childhood enemy and ended up close to them.
+R0145 [never_have_i_ever teen nostalgic] Never have I ever had a puppet or toy with its own strong personality.
+R0146 [never_have_i_ever adult mysterious] Never have I ever rigged the chore draw in someone else's favour.
+R0147 [never_have_i_ever teen funny] Never have I ever turned my chores into a dramatic mission with a countdown.
+R0148 [never_have_i_ever adult reckless] Never have I ever stood up mid-meal to defend a dish nobody liked.
+R0149 [never_have_i_ever adult nostalgic] Never have I ever swapped my lunch to cheer someone up and secretly grieved it.
+R0150 [never_have_i_ever adult romantic] Never have I ever steered a dinner conversation so my partner could shine.
+R0151 [never_have_i_ever teen funny] Never have I ever asked a parent to settle who really won.
+R0152 [never_have_i_ever teen savage] Never have I ever copied how my parents talk and got into trouble for it.
+R0153 [never_have_i_ever adult deep] Never have I ever seen my parents differently after one unguarded remark.
+R0154 [never_have_i_ever teen funny] Never have I ever brought the wrong item on stage and used it anyway.
+R0155 [never_have_i_ever teen funny] Never have I ever made a small mistake on stage much bigger by fixing it.
+R0156 [never_have_i_ever teen nostalgic] Never have I ever built a stage out of cushions and chairs.
+R0157 [never_have_i_ever teen savage] Never have I ever laughed at a friend's mistake on stage before checking they were fine.
+R0158 [never_have_i_ever adult deep] Never have I ever defended someone I did not even like, because it was fair.
+R0159 [never_have_i_ever teen awkward] Never have I ever said "you too" when someone wished me good luck on stage.
+R0160 [never_have_i_ever teen deep] Never have I ever been surprised by how good a quiet person was on stage.
+R0161 [never_have_i_ever teen awkward] Never have I ever walked off the wrong side of a stage.
+R0162 [never_have_i_ever teen nostalgic] Never have I ever invented a secret language or code for a game.
+R0163 [never_have_i_ever adult funny] Never have I ever claimed a headache to avoid a game I might lose.
+R0164 [never_have_i_ever teen funny] Never have I ever developed a lucky routine for a game based purely on chance.
+R0165 [never_have_i_ever teen funny] Never have I ever been beaten at my own favourite game by someone much younger.
+R0166 [never_have_i_ever teen funny] Never have I ever sulked for more than an hour over a board game.
+R0167 [never_have_i_ever teen funny] Never have I ever bumped the table and ruined a game that was nearly over.
+R0168 [never_have_i_ever teen funny] Never have I ever treated losing a card game like the end of a sad film.
+R0169 [never_have_i_ever teen nostalgic] Never have I ever played the very same character in every game of pretend.
+R0170 [never_have_i_ever adult awkward] Never have I ever lost a couples game because I overthought my partner.
+R0171 [never_have_i_ever adult reckless] Never have I ever gone first in a game specifically to look fearless.
+R0172 [never_have_i_ever teen savage] Never have I ever refused to shake hands after losing a game.
+R0173 [never_have_i_ever teen mysterious] Never have I ever nudged a game piece when nobody was watching.
+R0174 [never_have_i_ever teen funny] Never have I ever stayed up thinking about a game I should have won.
+R0175 [never_have_i_ever adult spicy] Never have I ever made my partner wait for a kiss because their face was priceless.
+R0176 [never_have_i_ever adult romantic] Never have I ever stayed awake just so someone would not wait up alone.
+R0177 [never_have_i_ever teen funny] Never have I ever jumped off the sofa shouting a heroic line.
+R0178 [never_have_i_ever teen funny] Never have I ever made myself a medal out of kitchen foil.
+R0179 [never_have_i_ever adult awkward] Never have I ever panicked and given far too much money toward a group gift.
+R0180 [never_have_i_ever teen reckless] Never have I ever started singing loudly without knowing a guest had arrived.
+R0181 [never_have_i_ever teen awkward] Never have I ever been caught singing all the parts of a duet by myself.
+R0182 [never_have_i_ever teen awkward] Never have I ever sung the sad part of a song far too cheerfully.
+R0183 [never_have_i_ever teen funny] Never have I ever composed a song about something completely ordinary.
+R0184 [never_have_i_ever teen awkward] Never have I ever danced left while everyone else danced right.
+R0185 [never_have_i_ever adult reckless] Never have I ever kept dancing even after someone pointed and laughed.
+R0186 [never_have_i_ever adult savage] Never have I ever praised a friend's singing while wanting to leave the room.
+R0187 [never_have_i_ever teen funny] Never have I ever hummed spy music while sneaking to the kitchen.
+R0188 [never_have_i_ever adult romantic] Never have I ever liked a song only because of who played it for me.
+R0189 [never_have_i_ever adult funny] Never have I ever celebrated a petty victory alone with a little dance.
+R0190 [never_have_i_ever teen reckless] Never have I ever done a full dance routine for guests because someone dared me.
+R0191 [never_have_i_ever adult spicy] Never have I ever been braver at flirting by the end of the night than the start.
+R0192 [never_have_i_ever adult romantic] Never have I ever watched my partner sleep and rehearsed something soppy.
+R0193 [never_have_i_ever adult deep] Never have I ever lost respect for a hero after meeting the real person.
+R0194 [never_have_i_ever adult spicy] Never have I ever pretended a second goodbye hug was an accident.
+R0195 [never_have_i_ever adult awkward] Never have I ever thrown a compliment back at someone like it burned.
+R0196 [never_have_i_ever adult deep] Never have I ever needed a hug so badly and watched my partner simply know.
+R0197 [never_have_i_ever adult spicy] Never have I ever wished someone would be a bit braver and just kiss me.
+R0198 [never_have_i_ever adult nostalgic] Never have I ever rated a kiss from our early days in secret.
+R0199 [never_have_i_ever adult romantic] Never have I ever saved up a kiss for when my partner looked defeated.
+R0200 [never_have_i_ever adult romantic] Never have I ever stolen a kiss because of one particular expression.
+R0201 [never_have_i_ever adult funny] Never have I ever gone in for a kiss and met an incoming sneeze.
+R0202 [never_have_i_ever adult romantic] Never have I ever read a goodnight kiss as a hint to stay up.
+R0203 [never_have_i_ever teen mysterious] Never have I ever let someone believe they invented a trick that I taught them.
+R0204 [never_have_i_ever teen awkward] Never have I ever invented an excuse before the contest even started.
+R0205 [never_have_i_ever teen awkward] Never have I ever introduced myself with a fake name and forgotten which one.
+R0206 [never_have_i_ever adult awkward] Never have I ever accepted an apology while planning to stay annoyed.
+R0207 [never_have_i_ever teen savage] Never have I ever stolen someone else's joke and accepted all the laughs.
+R0208 [never_have_i_ever adult awkward] Never have I ever been thanked for something kind that I did by accident.
+R0209 [never_have_i_ever adult spicy] Never have I ever "accidentally" touched hands and then acted very innocent.
+R0210 [never_have_i_ever adult nostalgic] Never have I ever retold how we met and accidentally improved my own part.
+R0211 [never_have_i_ever teen funny] Never have I ever acted out a whole scene alone while the shower was running.
+R0212 [never_have_i_ever adult spicy] Never have I ever acted clueless so someone attractive would explain it to me.
+R0213 [never_have_i_ever teen awkward] Never have I ever acted out someone's behaviour and turned to find them watching.
+R0214 [never_have_i_ever teen funny] Never have I ever caught something by pure luck and acted like it was skill.
+R0215 [never_have_i_ever teen funny] Never have I ever acted silly on purpose to cheer someone up.
+R0216 [never_have_i_ever teen deep] Never have I ever acted cheerful so well that nobody guessed I was upset.
+R0217 [never_have_i_ever adult romantic] Never have I ever acted grumpy to see if my partner would coax me round.
+R0218 [never_have_i_ever teen deep] Never have I ever acted like someone else just to fit in with a group.
+R0219 [never_have_i_ever teen savage] Never have I ever groaned loudly at a teammate's terrible acting.
+R0220 [never_have_i_ever adult mysterious] Never have I ever read the last page first and then acted shocked.
+R0221 [never_have_i_ever teen funny] Never have I ever mixed up two actors and argued that I was right.
+R0222 [never_have_i_ever adult savage] Never have I ever congratulated someone and added a tiny sting on purpose.
+R0223 [never_have_i_ever adult reckless] Never have I ever admitted a crush to the person and survived the silence.
+R0224 [never_have_i_ever adult romantic] Never have I ever fallen harder after someone admitted they were nervous too.
+R0225 [never_have_i_ever teen reckless] Never have I ever stayed in character while an adult was seriously telling me off.
+R0226 [never_have_i_ever adult funny] Never have I ever read my partner's hunger as sadness and offered deep advice.
+R0227 [never_have_i_ever adult deep] Never have I ever inherited a family grudge against someone who turned out lovely.
+R0228 [never_have_i_ever teen funny] Never have I ever pretended the floor was lava well past the age for it.
+R0229 [never_have_i_ever adult funny] Never have I ever agreed to a plan while silently drafting my escape.
+R0230 [never_have_i_ever teen funny] Never have I ever skipped ahead to check whether my favourite character survives.
+R0231 [never_have_i_ever teen funny] Never have I ever screamed at something on screen and thrown my snack in the air.
+R0232 [never_have_i_ever adult mysterious] Never have I ever had a secret ally at a gathering who rescued me.
+R0233 [never_have_i_ever teen funny] Never have I ever rehearsed a comeback hours after the argument was already over.
+R0234 [never_have_i_ever teen funny] Never have I ever delivered a dramatic speech to a door that had already closed.
+R0235 [never_have_i_ever teen awkward] Never have I ever told a long story to someone who had already heard it.
+R0236 [never_have_i_ever adult savage] Never have I ever stopped sharing my discoveries with someone who always claimed them.
+R0237 [never_have_i_ever adult funny] Never have I ever kicked my partner under the table to stop an anecdote.
+R0238 [never_have_i_ever teen funny] Never have I ever lost a staring contest to an animal.
+R0239 [never_have_i_ever teen savage] Never have I ever named a villain after someone who had annoyed me.
+R0240 [never_have_i_ever teen awkward] Never have I ever answered a question that a character on screen was asking.
+R0241 [never_have_i_ever adult awkward] Never have I ever answered for my partner and been spectacularly wrong.
+R0242 [never_have_i_ever adult deep] Never have I ever apologised to someone years after they assumed I never would.
+R0243 [never_have_i_ever adult romantic] Never have I ever apologised first only because I missed their company too much.
+R0244 [never_have_i_ever adult awkward] Never have I ever apologised for something just because the silence was too long.
+R0245 [never_have_i_ever adult romantic] Never have I ever made someone's favourite food as a silent apology.
+R0246 [never_have_i_ever adult nostalgic] Never have I ever argued about which of us fell first.
+R0247 [never_have_i_ever adult nostalgic] Never have I ever argued about who was wearing what in a treasured memory.
+R0248 [never_have_i_ever adult deep] Never have I ever walked away from an argument I really should have stayed in.
+R0249 [never_have_i_ever teen nostalgic] Never have I ever had a family performance that ended in an argument.
+R0250 [never_have_i_ever adult spicy] Never have I ever pretended to be cold to get someone's arm around me.
+R0251 [never_have_i_ever adult spicy] Never have I ever let someone win at arm wrestling to keep holding hands.
+R0252 [never_have_i_ever teen funny] Never have I ever pretended to be a news reader when nobody was around.
+R0253 [never_have_i_ever teen deep] Never have I ever wanted a big part but been too nervous to ask.
+R0254 [never_have_i_ever adult funny] Never have I ever gone silent so someone would not ask me to help carry.
+R0255 [never_have_i_ever adult reckless] Never have I ever asked "why?" about a tradition and caused a small uproar.
+R0256 [never_have_i_ever adult savage] Never have I ever given short answers just to make someone ask what's wrong.
+R0257 [never_have_i_ever adult funny] Never have I ever wrestled a jar in private rather than ask for help.
+R0258 [never_have_i_ever teen deep] Never have I ever hoped someone would ask about my side of the story.
+R0259 [never_have_i_ever teen savage] Never have I ever asked someone to stop telling a story because of its length.
+R0260 [never_have_i_ever adult funny] Never have I ever fallen asleep first during something my partner chose for us.
+R0261 [never_have_i_ever teen funny] Never have I ever fallen asleep in the first ten minutes and claimed I loved it.
+R0262 [never_have_i_ever adult icebreaker] Never have I ever assumed a quiet person was boring and been humbled.
+R0263 [never_have_i_ever teen funny] Never have I ever felt personally attacked by something a character said.
+R0264 [never_have_i_ever adult spicy] Never have I ever found someone's bossy side unexpectedly attractive.
+R0265 [never_have_i_ever teen awkward] Never have I ever forgotten my line and stared helplessly at the audience.
+R0266 [never_have_i_ever teen awkward] Never have I ever waved proudly at someone in the audience who was not mine.
+R0267 [never_have_i_ever teen funny] Never have I ever auditioned for something purely because my friend did.
+R0268 [never_have_i_ever teen funny] Never have I ever bragged about a trick and then failed it straight away.
+R0269 [never_have_i_ever teen funny] Never have I ever got so carried away telling something that I stood on a chair.
+R0270 [never_have_i_ever teen savage] Never have I ever recommended something awful and then denied ever doing it.
+R0271 [never_have_i_ever adult funny] Never have I ever volunteered bravely and then looked for a way back out.
+R0272 [never_have_i_ever teen funny] Never have I ever slammed a door for effect and then had to come back.
+R0273 [never_have_i_ever adult reckless] Never have I ever handed back a present because honesty felt kinder.
+R0274 [never_have_i_ever adult awkward] Never have I ever handed someone my seat and instantly wanted it back.
+R0275 [never_have_i_ever teen deep] Never have I ever needed a story to have a happy ending on a bad day.
+R0276 [never_have_i_ever adult deep] Never have I ever realised I was the bad friend in a story I kept telling.
+R0277 [never_have_i_ever adult icebreaker] Never have I ever warmed to someone only after seeing them lose badly.
+R0278 [never_have_i_ever teen awkward] Never have I ever bowed to an empty room and then heard someone behind me.
+R0279 [never_have_i_ever teen awkward] Never have I ever ducked behind a taller person during a group performance.
+R0280 [never_have_i_ever teen funny] Never have I ever been so convincing while joking that someone truly believed me.
+R0281 [never_have_i_ever adult awkward] Never have I ever defended an opinion long after I had stopped believing it.
+R0282 [never_have_i_ever teen savage] Never have I ever exaggerated a story until even my family stopped believing me.
+R0283 [never_have_i_ever adult mysterious] Never have I ever solved someone's problem and let them believe it fixed itself.
+R0284 [never_have_i_ever adult romantic] Never have I ever pretended to forget a date just to make the surprise better.
+R0285 [never_have_i_ever adult romantic] Never have I ever given up the better half of dessert for love.
+R0286 [never_have_i_ever adult romantic] Never have I ever watched another couple and realised we have a better signal.
+R0287 [never_have_i_ever adult funny] Never have I ever let my partner win the choice to keep a bigger one.
+R0288 [never_have_i_ever teen funny] Never have I ever hidden under a blanket and still peeked at the scary bit.
+R0289 [never_have_i_ever adult funny] Never have I ever blamed my shaking hands on being cold, not nervous.
+R0290 [never_have_i_ever adult reckless] Never have I ever boasted that my partner and I were unbeatable at something.
+R0291 [never_have_i_ever adult spicy] Never have I ever borrowed a hoodie hoping they would want me to keep it.
+R0292 [never_have_i_ever teen funny] Never have I ever practised flipping a bottle until someone told me to stop.
+R0293 [never_have_i_ever adult romantic] Never have I ever turned brave in the dark and said something tender.
+R0294 [never_have_i_ever adult funny] Never have I ever laughed bravely on a ride and needed to sit down after.
+R0295 [never_have_i_ever adult funny] Never have I ever bribed someone smaller than me to keep quiet with sweets.
+R0296 [never_have_i_ever teen savage] Never have I ever claimed a teammate's brilliant idea as mine.
+R0297 [never_have_i_ever adult nostalgic] Never have I ever broken a friendship pact over something as small as stickers.
+R0298 [never_have_i_ever adult nostalgic] Never have I ever taken the punishment for something my brother or sister did.
+R0299 [never_have_i_ever adult savage] Never have I ever brought up their old mistake to distract from my new one.
+R0300 [never_have_i_ever adult awkward] Never have I ever promised to be brutally honest and then lied immediately.
+R0301 [never_have_i_ever adult funny] Never have I ever negotiated with a sibling over who had to kill the bug.
+R0302 [never_have_i_ever teen funny] Never have I ever treated a cardboard tube as a legendary sword.
+R0303 [never_have_i_ever adult funny] Never have I ever laid a trap to catch whoever kept stealing my snacks.
+R0304 [never_have_i_ever adult mysterious] Never have I ever wondered whether a friend was testing me and passed out of caution.
+R0305 [never_have_i_ever adult icebreaker] Never have I ever been certain someone disliked me who actually wanted to be friends.
+R0306 [never_have_i_ever adult spicy] Never have I ever worn something uncomfortable because a certain person once praised it.
+R0307 [never_have_i_ever teen reckless] Never have I ever challenged a grown-up to a contest I had no chance of winning.
+R0308 [never_have_i_ever adult reckless] Never have I ever challenged a house rule that everyone else quietly obeyed.
+R0309 [never_have_i_ever adult deep] Never have I ever missed a chance to say goodbye properly because it scared me.
+R0310 [never_have_i_ever adult deep] Never have I ever changed my opinion of someone after seeing them cry.
+R0311 [never_have_i_ever teen mysterious] Never have I ever changed one detail of a story depending on who was listening.
+R0312 [never_have_i_ever adult reckless] Never have I ever told an elder their favourite story had changed since last time.
+R0313 [never_have_i_ever adult romantic] Never have I ever given my partner a look that changed our evening plans.
+R0314 [never_have_i_ever adult funny] Never have I ever changed my answer because my partner's face said no.
+R0315 [never_have_i_ever adult deep] Never have I ever changed a life plan and felt glad my partner was in the new one.
+R0316 [never_have_i_ever adult romantic] Never have I ever changed seats just to be near someone I liked.
+R0317 [never_have_i_ever teen deep] Never have I ever seen a story that changed how I treat someone.
+R0318 [never_have_i_ever teen funny] Never have I ever talked about a fictional character as if we were close friends.
+R0319 [never_have_i_ever teen deep] Never have I ever seen myself in a character I was meant to dislike.
+R0320 [never_have_i_ever teen deep] Never have I ever felt like the side character in my own friend group.
+R0321 [never_have_i_ever adult funny] Never have I ever rehearsed a tough talk and then chatted about the weather.
+R0322 [never_have_i_ever adult funny] Never have I ever sent someone else in to check whether the lizard had left.
+R0323 [never_have_i_ever teen awkward] Never have I ever cheered "yes!" just before realising I had lost.
+R0324 [never_have_i_ever adult nostalgic] Never have I ever visited a memory of us just to cheer myself up.
+R0325 [never_have_i_ever adult awkward] Never have I ever cheered for the wrong side to please the person next to me.
+R0326 [never_have_i_ever teen mysterious] Never have I ever secretly cheered for the villain.
+R0327 [never_have_i_ever teen funny] Never have I ever cheered for both sides because I could not choose.
+R0328 [never_have_i_ever adult spicy] Never have I ever hidden that I was jealous by being extra cheerful.
+R0329 [never_have_i_ever adult romantic] Never have I ever watched someone be kind to a child and felt my heart flip.
+R0330 [never_have_i_ever adult savage] Never have I ever said "your choice" and then judged the choice all evening.
+R0331 [never_have_i_ever adult funny] Never have I ever pretended my partner's choice was exactly what I'd guessed.
+R0332 [never_have_i_ever adult awkward] Never have I ever discovered a huge difference between us while choosing curtains.
+R0333 [never_have_i_ever adult funny] Never have I ever claimed to be flexible and then refused every suggestion.
+R0334 [never_have_i_ever teen funny] Never have I ever claimed I was not even trying after I lost.
+R0335 [never_have_i_ever teen funny] Never have I ever clapped at the wrong moment and started everyone else clapping.
+R0336 [never_have_i_ever teen deep] Never have I ever left the clapping wishing it had been for me.
+R0337 [never_have_i_ever teen awkward] Never have I ever clearly overacted while pretending to like a present.
+R0338 [never_have_i_ever adult deep] Never have I ever let go of being right to keep someone close.
+R0339 [never_have_i_ever adult mysterious] Never have I ever kept a harmless habit that my closest people know nothing about.
+R0340 [never_have_i_ever teen funny] Never have I ever drawn a comic where I was the hero.
+R0341 [never_have_i_ever adult savage] Never have I ever kept count of how often I've hosted compared with them.
+R0342 [never_have_i_ever adult funny] Never have I ever predicted my partner's complaint before we even sat down.
+R0343 [never_have_i_ever adult romantic] Never have I ever defended my partner's exaggeration as completely factual.
+R0344 [never_have_i_ever teen mysterious] Never have I ever kept a completely straight face while making the whole thing up.
+R0345 [never_have_i_ever teen funny] Never have I ever shouted "I was not ready" when I was completely ready.
+R0346 [never_have_i_ever adult awkward] Never have I ever cracked and confessed to something nobody had even noticed.
+R0347 [never_have_i_ever adult spicy] Never have I ever practised a confident pick-up line and then only said hello.
+R0348 [never_have_i_ever teen awkward] Never have I ever joined a contest without understanding what we were doing.
+R0349 [never_have_i_ever adult awkward] Never have I ever contradicted my partner's story while they were still enjoying it.
+R0350 [never_have_i_ever teen mysterious] Never have I ever let a rumour about myself stay because it sounded cool.
+R0351 [never_have_i_ever teen funny] Never have I ever knocked something over while copying a fight scene.
+R0352 [never_have_i_ever teen funny] Never have I ever rewound a scene again and again to copy one move.
+R0353 [never_have_i_ever teen funny] Never have I ever wanted to keep my costume far more than I wanted the part.
+R0354 [never_have_i_ever adult funny] Never have I ever rehearsed answers with my partner before a couples quiz.
+R0355 [never_have_i_ever teen nostalgic] Never have I ever cried because a story I loved had finally finished.
+R0356 [never_have_i_ever adult deep] Never have I ever cried at something my partner noticed about me.
+R0357 [never_have_i_ever adult romantic] Never have I ever learned about a dull hobby purely to impress a crush.
+R0358 [never_have_i_ever teen funny] Never have I ever tried to make myself cry on purpose just to see.
+R0359 [never_have_i_ever adult deep] Never have I ever cut someone off and later learned my reason was wrong.
+R0360 [never_have_i_ever adult spicy] Never have I ever dared someone to flirt with me and then forgotten how to speak.
+R0361 [never_have_i_ever adult romantic] Never have I ever said "I don't mind" about a date while minding enormously.
+R0362 [never_have_i_ever adult nostalgic] Never have I ever kept a tiny souvenir from a day my partner forgot.
+R0363 [never_have_i_ever adult romantic] Never have I ever rewatched a moment with someone in my head for days.
+R0364 [never_have_i_ever adult awkward] Never have I ever rounded down my own debt and rounded up someone else's.
+R0365 [never_have_i_ever teen savage] Never have I ever secretly thought I deserved the part my friend got.
+R0366 [never_have_i_ever teen mysterious] Never have I ever solved the mystery before the detective did.
+R0367 [never_have_i_ever adult deep] Never have I ever wondered how we work so well being so different.
+R0368 [never_have_i_ever adult awkward] Never have I ever hidden in the toilet until the difficult person left.
+R0369 [never_have_i_ever adult reckless] Never have I ever disagreed with everyone and turned out to be right.
+R0370 [never_have_i_ever adult mysterious] Never have I ever tidied up someone's mistake before they ever discovered it.
+R0371 [never_have_i_ever adult awkward] Never have I ever finished a meal I disliked and said it was wonderful.
+R0372 [never_have_i_ever adult icebreaker] Never have I ever disliked someone's laugh at first and grown to love it.
+R0373 [never_have_i_ever teen savage] Never have I ever tried to distract someone just before their turn.
+R0374 [never_have_i_ever adult savage] Never have I ever donated something mainly so a housemate could no longer use it.
+R0375 [never_have_i_ever adult funny] Never have I ever given a dramatic speech about sharing and then not shared.
+R0376 [never_have_i_ever teen mysterious] Never have I ever sworn something really happened and later realised I dreamed it.
+R0377 [never_have_i_ever teen mysterious] Never have I ever eavesdropped on a story and pretended I had not heard it.
+R0378 [never_have_i_ever adult mysterious] Never have I ever done a huge favour and pretended it was no effort.
+R0379 [never_have_i_ever teen savage] Never have I ever gone very quiet because someone else was getting all the laughs.
+R0380 [never_have_i_ever adult savage] Never have I ever wrapped a present I received and given it to someone else.
+R0381 [never_have_i_ever adult awkward] Never have I ever told a sweet story about us that happened to someone else.
+R0382 [never_have_i_ever teen awkward] Never have I ever explained an ending to someone while secretly guessing what it meant.
+R0383 [never_have_i_ever adult spicy] Never have I ever timed my entrance so one particular person would see it.
+R0384 [never_have_i_ever adult funny] Never have I ever made a tiny favour sound like an expedition.
+R0385 [never_have_i_ever adult deep] Never have I ever let someone keep a wrong idea of me because explaining felt risky.
+R0386 [never_have_i_ever teen savage] Never have I ever rolled my eyes at a family story I have heard forever.
+R0387 [never_have_i_ever adult romantic] Never have I ever faked needing help just to watch my partner feel useful.
+R0388 [never_have_i_ever teen mysterious] Never have I ever faked a sore throat to get out of performing.
+R0389 [never_have_i_ever teen funny] Never have I ever "remembered" something that I only know from a family story.
+R0390 [never_have_i_ever teen funny] Never have I ever practised an interview with myself for when I am famous.
+R0391 [never_have_i_ever teen funny] Never have I ever pretended my hairbrush was a microphone and thanked my fans.
+R0392 [never_have_i_ever adult awkward] Never have I ever pretended my partner's favourite meal is also mine.
+R0393 [never_have_i_ever teen funny] Never have I ever started a pretend fight that someone thought was real.
+R0394 [never_have_i_ever adult awkward] Never have I ever fled a surprise performance that wanted a volunteer.
+R0395 [never_have_i_ever adult romantic] Never have I ever forgiven someone instantly because of the way they looked at me.
+R0396 [never_have_i_ever adult deep] Never have I ever forgiven someone who never actually said sorry.
+R0397 [never_have_i_ever adult romantic] Never have I ever been won over by someone I first found unbearably full of themselves.
+R0398 [never_have_i_ever teen savage] Never have I ever pretended to love a friend's performance that was painful to watch.
+R0399 [never_have_i_ever adult icebreaker] Never have I ever been wrong about who would be the fun one.
+R0400 [never_have_i_ever teen funny] Never have I ever gasped like a soap star at very ordinary news.
+R0401 [never_have_i_ever teen awkward] Never have I ever given up on a story because nobody was listening.
+R0402 [never_have_i_ever teen funny] Never have I ever given a stern speech to an object that would not work.
+R0403 [never_have_i_ever teen funny] Never have I ever given a victory speech for winning something tiny.
+R0404 [never_have_i_ever adult romantic] Never have I ever wanted to hold a hand and grabbed a snack instead.
+R0405 [never_have_i_ever adult deep] Never have I ever been grateful someone ignored me when I told them to leave.
+R0406 [never_have_i_ever adult funny] Never have I ever guarded a leftover with a threatening note on it.
+R0407 [never_have_i_ever adult reckless] Never have I ever told a friend their partner-picking habits needed work.
+R0408 [never_have_i_ever teen awkward] Never have I ever been handed a microphone and said something strange.
+R0409 [never_have_i_ever adult icebreaker] Never have I ever judged someone by their handshake and been totally wrong.
+R0410 [never_have_i_ever teen awkward] Never have I ever said "this happened to my friend" when it was me.
+R0411 [never_have_i_ever teen awkward] Never have I ever tried so hard to look relaxed that I lost.
+R0412 [never_have_i_ever adult awkward] Never have I ever smiled at my partner's signal while having no idea what it meant.
+R0413 [never_have_i_ever adult savage] Never have I ever pretended not to hear my name when there was work.
+R0414 [never_have_i_ever teen savage] Never have I ever left someone out of a story to look like the hero.
+R0415 [never_have_i_ever adult funny] Never have I ever pretended the hot sauce was mild to protect my reputation.
+R0416 [never_have_i_ever adult savage] Never have I ever wished an ex-friend a mildly inconvenient week.
+R0417 [never_have_i_ever adult reckless] Never have I ever shouted "me!" before realising what the job involved.
+R0418 [never_have_i_ever teen mysterious] Never have I ever refused to watch something just because everyone kept recommending it.
+R0419 [never_have_i_ever adult mysterious] Never have I ever talked myself out of a kind surprise and told nobody.
+R0420 [never_have_i_ever adult spicy] Never have I ever kissed my partner purely to watch them lose their words.
+R0421 [never_have_i_ever adult romantic] Never have I ever picked something because I knew my partner would light up.
+R0422 [never_have_i_ever adult romantic] Never have I ever known my partner liked my outfit before they said a word.
+R0423 [never_have_i_ever adult savage] Never have I ever been nicer to someone because they might be useful later.
+R0424 [never_have_i_ever teen funny] Never have I ever laughed so much that I could not finish the story.
+R0425 [never_have_i_ever teen awkward] Never have I ever repeated a punchline because nobody laughed the first time.
+R0426 [never_have_i_ever teen savage] Never have I ever made a friend sound silly in a story to get a laugh.
+R0427 [never_have_i_ever adult mysterious] Never have I ever left the room so people could praise me in peace.
+R0428 [never_have_i_ever adult mysterious] Never have I ever done the washing up in secret and let another take praise.
+R0429 [never_have_i_ever teen deep] Never have I ever wished a moment in my life could have a second take.
+R0430 [never_have_i_ever adult funny] Never have I ever mistaken something in my teeth for why they were staring lovingly.
+R0431 [never_have_i_ever adult awkward] Never have I ever realised mid-story that my partner had been signalling me to stop.
+R0432 [never_have_i_ever adult funny] Never have I ever supplied my partner's missing word and ruined their punchline.
+R0433 [never_have_i_ever adult deep] Never have I ever stayed quiet while a friend was mocked and regretted it.
+R0434 [never_have_i_ever adult romantic] Never have I ever realised we want the same silly thing at the same moment.
+R0435 [never_have_i_ever adult romantic] Never have I ever rehearsed a romantic move after studying my partner's reaction.
+R0436 [never_have_i_ever adult deep] Never have I ever realised from one pause that my partner needed me.
+R0437 [never_have_i_ever teen funny] Never have I ever practised with someone nervous so they could shine.
+R0438 [never_have_i_ever adult awkward] Never have I ever offered to pay while praying they would refuse.
+R0439 [never_have_i_ever adult awkward] Never have I ever puckered up when my partner was only reaching past me.
+R0440 [never_have_i_ever teen funny] Never have I ever rated my own performance ten out of ten.
+R0441 [never_have_i_ever adult savage] Never have I ever been secretly pleased when a smug person got it wrong.
+R0442 [never_have_i_ever teen mysterious] Never have I ever had a made-up name I used when playing the villain.
+R0443 [never_have_i_ever adult romantic] Never have I ever wanted someone more right after they proved me wrong.
+R0444 [never_have_i_ever adult mysterious] Never have I ever secretly taken someone's side while publicly taking the other.
+R0445 [never_have_i_ever teen awkward] Never have I ever rehearsed saying something simple and still got it wrong.
+R0446 [never_have_i_ever adult romantic] Never have I ever stayed up just because my partner sounded like they wanted to talk.
+R0447 [never_have_i_ever teen reckless] Never have I ever volunteered to go first just to get it over with.
+R0448 [never_have_i_ever teen savage] Never have I ever kept a running total of my wins against one person.
+R0449 [never_have_i_ever adult savage] Never have I ever been a worse winner than the person I complain about.
+R0450 [never_have_i_ever adult mysterious] Never have I ever left a gift somewhere and let them guess the wrong person.
+R0451 [never_have_i_ever teen nostalgic] Never have I ever made my siblings act in my play and bossed them around.
+R0452 [never_have_i_ever adult funny] Never have I ever narrated my partner's thoughts aloud in their own voice.
+R0453 [never_have_i_ever adult nostalgic] Never have I ever missed the nervous butterflies and tried to recreate them.
+R0454 [never_have_i_ever teen funny] Never have I ever lost my voice from cheering for something very small.
+R0455 [never_have_i_ever teen reckless] Never have I ever stayed in a funny voice while ordering at a counter.
+R0456 [never_have_i_ever adult reckless] Never have I ever put my hand up to perform solo with no preparation.
+R0457 [never_have_i_ever teen awkward] Never have I ever done an impression that nobody could guess.
+R0458 [never_have_i_ever adult savage] Never have I ever stayed loyal to a friend whose story I privately doubted.
+R0459 [never_have_i_ever teen reckless] Never have I ever interrupted an adult's story to tell it better.
+R0460 [never_have_i_ever adult awkward] Never have I ever pretended my share was bigger when splitting something fairly.
+R0461 [never_have_i_ever adult funny] Never have I ever brought the cheap biscuits to share and eaten the fancy ones.
+R0462 [never_have_i_ever teen funny] Never have I ever made up an ending because I could not remember the real one.
+R0463 [never_have_i_ever adult romantic] Never have I ever watched my partner tell a story only to see their face.
+R0464 [never_have_i_ever adult awkward] Never have I ever pretended to remember a favour someone kept thanking me for.
+R0465 [never_have_i_ever teen deep] Never have I ever been proud of a friend's performance and forgotten to tell them.
+R0466 [never_have_i_ever adult deep] Never have I ever been too frightened to tell someone what they meant to me.
+R0467 [never_have_i_ever adult savage] Never have I ever watched my partner tell a joke wrong and let them suffer.
+R0468 [never_have_i_ever adult funny] Never have I ever acted very calm while a balloon was about to pop.
+R0469 [never_have_i_ever adult funny] Never have I ever cut a cake crooked so the big slice looked innocent.
+R0470 [never_have_i_ever adult awkward] Never have I ever smiled through a birthday song while wanting to evaporate.
+R0471 [never_have_i_ever adult mysterious] Never have I ever worked out a birthday surprise from one suspicious silence.
+R0472 [never_have_i_ever adult savage] Never have I ever secretly judged another couple's teamwork during a party game.
+R0473 [never_have_i_ever teen savage] Never have I ever called a game unfair only because I was not winning.
+R0474 [never_have_i_ever teen funny] Never have I ever laughed until a serious group photo had to be abandoned.
+R0475 [never_have_i_ever adult nostalgic] Never have I ever remembered a teacher's kindness that I was too proud to accept.
+R0476 [never_have_i_ever teen funny] Never have I ever made up an exciting answer when asked how school went.
+R0477 [never_have_i_ever adult nostalgic] Never have I ever stood up to someone at school on behalf of a friend.
+R0478 [never_have_i_ever teen awkward] Never have I ever wished very hard that the drama teacher would not pick me.
+R0479 [never_have_i_ever teen awkward] Never have I ever laughed at a serious moment in a school play.
+R0480 [never_have_i_ever teen reckless] Never have I ever answered a teacher in a silly voice by mistake.
+R0481 [never_have_i_ever adult nostalgic] Never have I ever regretted not asking someone to dance at a school disco.
+R0482 [never_have_i_ever teen mysterious] Never have I ever invented a film or book to avoid admitting I knew none.
+R0483 [never_have_i_ever teen funny] Never have I ever acted out a film title that did not exist.
+R0484 [never_have_i_ever teen awkward] Never have I ever insisted I loved an actor and could not name one film.
+R0485 [never_have_i_ever adult savage] Never have I ever rooted against someone in a talent show for purely personal reasons.
+R0486 [never_have_i_ever adult funny] Never have I ever agreed a horror film was boring after watching through my fingers.
+R0487 [never_have_i_ever teen savage] Never have I ever argued about a film for longer than the film lasted.
+R0488 [never_have_i_ever teen savage] Never have I ever used a film speech to try to win a real argument.
+R0489 [never_have_i_ever teen funny] Never have I ever loved a film that everyone around me could not stand.
+R0490 [never_have_i_ever teen savage] Never have I ever talked so much during a film that someone moved away.
+R0491 [never_have_i_ever teen funny] Never have I ever watched a film only for one character who is barely in it.
+R0492 [never_have_i_ever teen funny] Never have I ever planned how I would survive if my life became a scary film.
+R0493 [never_have_i_ever teen deep] Never have I ever understood my parents better because of a film.
+R0494 [never_have_i_ever teen funny] Never have I ever missed the big moment of a film because of a toilet break.
+R0495 [never_have_i_ever teen awkward] Never have I ever hyped up a film and watched everyone else get bored.
+R0496 [never_have_i_ever teen savage] Never have I ever nicknamed a teacher after a film character.
+R0497 [never_have_i_ever teen funny] Never have I ever wrecked a costume on the very day of the show.
+R0498 [never_have_i_ever teen nostalgic] Never have I ever dressed a pet or a sibling up for my show.
+R0499 [never_have_i_ever teen funny] Never have I ever summed up my week like the start of a new episode.
+R0500 [never_have_i_ever teen savage] Never have I ever watched the next episode without the person I promised to wait for.
+R0501 [never_have_i_ever teen awkward] Never have I ever had to explain a film joke to my grandparents.
+R0502 [never_have_i_ever teen savage] Never have I ever judged someone's whole personality by their favourite film.
+R0503 [never_have_i_ever teen awkward] Never have I ever laughed loudly at a film joke I did not understand.
+R0504 [never_have_i_ever teen awkward] Never have I ever been the only one in the cinema laughing.
+R0505 [never_have_i_ever teen nostalgic] Never have I ever put on a show in the living room and sold tickets.
+R0506 [never_have_i_ever teen funny] Never have I ever spent longer picking a film than actually watching it.
+R0507 [never_have_i_ever teen funny] Never have I ever quoted a film and been met with total silence.
+R0508 [never_have_i_ever teen nostalgic] Never have I ever watched one film so often I could speak every part.
+R0509 [never_have_i_ever adult reckless] Never have I ever walked out of a film my friend had recommended proudly.
+R0510 [never_have_i_ever teen funny] Never have I ever threatened my reflection like a movie villain.
+R0511 [never_have_i_ever teen funny] Never have I ever invented a sport with my friends and argued about its rules.
+R0512 [never_have_i_ever teen funny] Never have I ever helped the other team win by complete accident.
+R0513 [never_have_i_ever adult savage] Never have I ever matched someone's effort exactly, to the minute, out of spite.
+R0514 [never_have_i_ever teen awkward] Never have I ever got so stuck on my turn that my team stopped guessing.
+R0515 [never_have_i_ever adult romantic] Never have I ever supported a partner's team while secretly hoping they'd lose.
+R0516 [never_have_i_ever teen funny] Never have I ever timed my walk into a room to match the music.
+R0517 [never_have_i_ever teen savage] Never have I ever stormed out of a game of pretend over who got to lead.
+R0518 [rapid_fire adult competitive] Couples, together on three: who decides holidays, who decides dinner, who decides nothing?
+R0519 [rapid_fire adult competitive] Both answer together: sofa side, ideal weekend, worst chore.
+R0520 [rapid_fire adult funny] Couples, three each: what your partner mutters while cooking, driving and tidying.
+R0521 [rapid_fire adult romantic] Fast: your partner's favourite spot, moment and excuse for a kiss.
+R0522 [rapid_fire adult chaotic] Couple against couple: trade reasons you know your partner best until one stumbles.
+R0523 [rapid_fire adult icebreaker] Each couple, instantly: your partner's morning mood as an animal, weather and sound.
+R0524 [rapid_fire adult funny] Each couple, no thinking: your partner's catchphrase, sulk sign and victory noise.
+R0525 [rapid_fire adult romantic] Fast: the look, the nickname and the gesture that mean "come here".
+R0526 [rapid_fire adult romantic] Fast three: your partner's dream morning, dream evening and dream company.
+R0527 [rapid_fire adult chaotic] Speed round: each name your partner's ideal volume, lighting and company at home.
+R0528 [rapid_fire adult chaotic] Couples shout at once: the year you met, the month, and who says otherwise.
+R0529 [rapid_fire adult romantic] 3 quick ones: who leans in, who giggles, who keeps their eyes open?
+R0530 [rapid_fire adult romantic] 3 quick ones: {partner_name}'s happy sign, tired sign and hungry sign.
+R0531 [rapid_fire adult icebreaker] Quick: name the place, the season and the first joke from when you met.
+R0532 [rapid_fire adult competitive] Both at once: who smiled first, who spoke first, who liked whom first?
+R0533 [rapid_fire adult romantic] 3 quick ones: the touch, the word and the look that melt your partner.
+R0534 [rapid_fire adult competitive] Each couple: point to who sulks, who snacks and who says "let's talk".
+R0535 [rapid_fire adult romantic] Each couple: three words your partner would use to describe your first impression.
+R0536 [rapid_fire adult competitive] Three-second duel: each partner names who does the worst impression of whom.
+R0537 [rapid_fire adult romantic] No thinking: one word each for your partner's voice, laugh and frown.
+R0538 [rapid_fire adult funny] Quick: who packs heavier, decides faster, apologises first and forgets birthdays?
+R0539 [rapid_fire adult reckless] Straight away: the person here you'd trust least with your surprise party.
+R0540 [rapid_fire adult romantic] Quick: show your partner's "hug me" face, pose and sound.
+R0541 [rapid_fire adult funny] Couples race: shout your partner's most used word; the matching pair takes the point.
+R0542 [rapid_fire adult competitive] Rapid duel: each couple names the last disagreement's topic together. First match wins.
+R0543 [this_or_that adult chaotic] Which would strain you two more: a shared business or a shared tiny tent? (Business; Tiny tent)
+R0544 [this_or_that teen nostalgic] The friend who knew all your cartoons, or all your toys? (Cartoons; Toys)
+R0545 [this_or_that adult funny] When a chore needs doing, do you hint or just ask? (Hint; Ask)
+R0546 [this_or_that teen chaotic] Surprise visit from a friend during breakfast, or during chores? (Breakfast; Chores)
+R0547 [this_or_that adult funny] Each couple: whose facial expressions cause more trouble at family dinners? (Mine; My partner's)
+R0548 [this_or_that adult romantic] Telling your story at dinner: should you take turns, or let one narrator run? (Take turns; One narrator)
+R0549 [this_or_that teen competitive] Is it fair to pick your best friend first if they are bad at the game? (Yes, loyalty; No, win)
+R0550 [this_or_that teen competitive] Is beating your friend at their favourite game fair play or rude? (Fair play; Rude)
+R0551 [this_or_that teen nostalgic] Swapping trading cards or swapping lunches: the truer childhood bond? (Cards; Lunches)
+R0552 [this_or_that adult wholesome] {player_name}, would {partner_name} rather grow plants with you or adopt a puzzle habit? (Plants; Puzzles)
+R0553 [this_or_that adult romantic] Your dream old age together: busy garden or endless card games? (Garden; Cards)
+R0554 [this_or_that teen funny] Friend who names your plants or friend who names your moods? (Plants; Moods)
+R0555 [this_or_that teen funny] Saying goodbye first, or waiting for the other person to leave? (Go first; Wait)
+R0556 [this_or_that teen icebreaker] Would {player_name} say hello first or wait to be noticed? (Hello first; Wait)
+R0557 [this_or_that teen wholesome] Being walked home, or being waited for? (Walked home; Waited for)
+R0558 [this_or_that adult competitive] In a silent cooking contest, which wins: long practice or reading faces? (Practice; Reading faces)
+R0559 [this_or_that teen funny] Returning something months late, or buying a new one quietly? (Return late; Replace quietly)
+R0560 [this_or_that teen funny] Who is harder to shop for: your closest friend or your dad? (Friend; Dad)
+R0561 [this_or_that teen nostalgic] A box of old notes, or a friend retelling it all from memory? (Box of notes; Retelling)
+R0562 [this_or_that teen icebreaker] Do best friends need the same taste in music? (Yes they do; Not at all)
+R0563 [this_or_that teen funny] Hear your own childhood voice with friends, or see your old dance moves? (Voice; Dance moves)
+R0564 [this_or_that adult chaotic] Who is your household's alarm clock and who is its snooze button? (I'm the alarm; I'm the snooze)
+R0565 [this_or_that teen funny] Friend meets your parents alone for ten minutes, or your sibling for an hour? (Parents; Sibling)
+R0566 [this_or_that teen nostalgic] Is growing up together better than meeting when you are already yourself? (Grow up together; Meet later)
+R0567 [this_or_that teen icebreaker] Meeting a friend by sitting next to them, or by arguing with them first? (Sitting together; Arguing first)
+R0568 [this_or_that teen competitive] Best friend as your boss, or as your assistant? (Boss; Assistant)
+R0569 [this_or_that adult nostalgic] Which makes the better story: your first meeting or your first proper row? (First meeting; First row)
+R0570 [this_or_that teen chaotic] One huge group or three tiny ones that never meet? (One huge; Three tiny)
+R0571 [this_or_that teen funny] Accidentally interrupting a hug or a heart-to-heart? (A hug; A heart-to-heart)
+R0572 [this_or_that adult romantic] A kiss you can see coming, or one that ambushes you mid-sentence? (Seen coming; Ambush)
+R0573 [this_or_that teen icebreaker] Break the ice with a bad joke or an honest compliment? (Bad joke; Compliment)
+R0574 [this_or_that adult romantic] For your partner, is a remembered detail or a surprise kiss more swoon-worthy? (Remembered detail; Surprise kiss)
+R0575 [this_or_that adult nostalgic] Which first was more telling: holding hands or the first kiss? (Holding hands; First kiss)
+R0576 [this_or_that teen funny] The friend who is "almost ready" or "already on the way": who lies more? (Almost ready; On the way)
+R0577 [this_or_that teen funny] Is "five more minutes" from a friend a lie or a hope? (A lie; A hope)
+R0578 [this_or_that teen funny] A friend who waves with both arms or whistles across the hall? (Both arms; Whistle)
+R0579 [this_or_that adult funny] Each couple point: who is the worse actor when hiding a surprise, you or them? (Me; Them)
+R0580 [this_or_that adult romantic] Which keeps your spark better, a shared adventure or a shared nap? (Adventure; Nap)
+R0581 [this_or_that teen funny] Would {player_name} rather get advice nobody asked for or sympathy nobody asked for? (Advice; Sympathy)
+R0582 [this_or_that adult romantic] {player_name}, when {partner_name} wants affection, do they hint or just collect it? (Hint; Collect)
+R0583 [this_or_that teen nostalgic] Better memory with friends: the big event or the boring afternoon? (Big event; Boring afternoon)
+R0584 [this_or_that teen funny] Friend who laughs before the punchline, or explains it afterwards? (Laughs early; Explains after)
+R0585 [this_or_that teen wholesome] Is a good friend someone who agrees or someone who stays? (Agrees; Stays)
+R0586 [this_or_that adult nostalgic] Has time made you two more alike, or just better at your differences? (More alike; Better differences)
+R0587 [this_or_that teen nostalgic] Keep an old inside joke alive, or let it retire with honour? (Keep it; Retire it)
+R0588 [this_or_that teen funny] Friend who is always cold, or friend who is always hungry? (Always cold; Always hungry)
+R0589 [this_or_that adult competitive] Flat-out honesty or gentle timing: which does your partner prefer about a haircut? (Honesty now; Gentle timing)
+R0590 [this_or_that adult competitive] Who is better at apologising in your pair, you or your partner? (Me; My partner)
+R0591 [this_or_that teen wholesome] Apology with words, or apology with a snack? (Words; Snack)
+R0592 [this_or_that teen competitive] Argument settled by looking it up, or left forever unsolved? (Look it up; Unsolved forever)
+R0593 [this_or_that teen nostalgic] Was your best early friendship built on running around or on talking? (Running; Talking)
+R0594 [this_or_that adult funny] {player_name}, is {partner_name} an arrive-early person or a one-more-thing person? (Arrive early; One more thing)
+R0595 [this_or_that teen funny] Is crying in front of a friend easier than asking them for help? (Crying; Asking)
+R0596 [this_or_that teen icebreaker] Ask a new person about their family or their weekends first? (Family; Weekends)
+R0597 [this_or_that teen funny] Pretend you heard them, or ask "what?" a fourth time? (Pretend; Ask again)
+R0598 [this_or_that adult romantic] Which is sweeter, being understood instantly or being asked patiently? (Understood instantly; Asked patiently)
+R0599 [this_or_that adult competitive] On three: who spots the other's bad mood faster, you or your partner? (Me; My partner)
+R0600 [this_or_that adult funny] Each couple: whose version of events would a jury believe? (Mine; Theirs)
+R0601 [this_or_that teen nostalgic] Would old you pick hide and seek or make-believe with friends? (Hide and seek; Make-believe)
+R0602 [this_or_that teen competitive] Winning beside a rival, or losing beside your best friend? (Win with rival; Lose with friend)
+R0603 [this_or_that teen chaotic] Two best friends who bicker daily, or ones who never disagree? (Daily bickering; Never disagree)
+R0604 [this_or_that teen competitive] Is remembering the story best, or telling it best, the real friendship skill? (Remembering; Telling)
+R0605 [this_or_that teen competitive] Oldest friend or funniest friend: who gets the best seat? (Oldest friend; Funniest friend)
+R0606 [this_or_that adult nostalgic] Your best stories together: started by a plan, or by a plan going wrong? (A plan; Plan gone wrong)
+R0607 [this_or_that teen funny] A best friend who rates every meal or every person's handwriting? (Meals; Handwriting)
+R0608 [this_or_that teen wholesome] Better friend: one who lends you courage or one who lends you calm? (Courage; Calm)
+R0609 [this_or_that adult competitive] {couple_2_player_1}, is your couple's edge better memory or better guessing? (Memory; Guessing)
+R0610 [this_or_that adult wholesome] Better long-term trait in a partner: predictable kindness or delightful surprises? (Predictable; Surprising)
+R0611 [this_or_that teen nostalgic] Did friendship feel easier at six or does it feel better now? (Easier at six; Better now)
+R0612 [this_or_that adult competitive] {couple_1_player_1}, who tells better stories, your pair or {couple_2_player_1}'s pair? (Ours; Theirs)
+R0613 [this_or_that teen competitive] Truthful referee friend or biased cheering friend? (Referee; Cheerleader)
+R0614 [this_or_that teen funny] Third wheel between two friends, or new person in a big group? (Third wheel; New person)
+R0615 [this_or_that adult romantic] {player_name}, does {partner_name} want big gestures yearly or small ones weekly? (Big yearly; Small weekly)
+R0616 [this_or_that teen wholesome] A friend who shares their blanket or their last page of notes? (Blanket; Notes)
+R0617 [this_or_that teen wholesome] A friend who saves your place in a book or in a queue? (Book; Queue)
+R0618 [this_or_that teen nostalgic] Which do you keep longer, a friendship bracelet or a drawing from a friend? (Bracelet; Drawing)
+R0619 [this_or_that teen competitive] Longest friendship or closest friendship: which earns bragging rights? (Longest; Closest)
+R0620 [this_or_that teen icebreaker] Choose a project partner for brains or for good company? (Brains; Company)
+R0621 [this_or_that teen chaotic] Loud reunion or cool nod after a long break? (Loud reunion; Cool nod)
+R0622 [this_or_that teen funny] A handshake, a fist bump or a panic mix of both? (One clear move; Panic mix)
+R0623 [this_or_that teen wholesome] A friend who cheers you up, or one who calms you down? (Cheers up; Calms down)
+R0624 [this_or_that teen competitive] Would you captain your friend or your friend's rival to win? (Friend; Rival)
+R0625 [this_or_that teen competitive] Who should hold the map: the confident friend or the careful one? (Confident; Careful)
+R0626 [this_or_that teen funny] Catching a friend talking to themselves, or being caught by them? (Catch them; Get caught)
+R0627 [this_or_that teen competitive] Is a friend who celebrates too hard worse than one who sulks? (Celebrates hard; Sulks)
+R0628 [this_or_that teen wholesome] Cheering from the front row or saving the celebration snacks? (Front row; Snacks)
+R0629 [this_or_that teen chaotic] Is a friend who changes plans worse than one with no plan? (Changes plans; No plan)
+R0630 [this_or_that adult wholesome] {player_name}, does a worried {partner_name} go quiet or get extra chatty? (Quiet; Chatty)
+R0631 [this_or_that teen icebreaker] Favourite kind of new classmate: curious one or funny one? (Curious; Funny)
+R0632 [this_or_that teen funny] Worse seat mate: the hummer or the pen clicker? (Hummer; Clicker)
+R0633 [this_or_that adult spicy] {player_name}, is {partner_name} weaker for a slow lean-in or a sudden pull-close? (Slow lean-in; Sudden pull)
+R0634 [this_or_that adult wholesome] {player_name}, when {partner_name} is sad, do they want you close or nearby? (Close; Just nearby)
+R0635 [this_or_that teen icebreaker] Name a new club with friends first, or decide what it does first? (Name first; Purpose first)
+R0636 [this_or_that teen icebreaker] Do you make friends faster in clubs or in queues? (Clubs; Queues)
+R0637 [this_or_that adult nostalgic] Each couple choose together: was your start more romantic comedy or detective story? (Romantic comedy; Detective story)
+R0638 [this_or_that teen wholesome] Comfort by joking, or comfort by listening? (Joking; Listening)
+R0639 [this_or_that adult funny] Which spoils a romantic moment faster, a giggle or a running commentary? (Giggle; Commentary)
+R0640 [this_or_that teen competitive] Would {player_name} say {target_name} is more stubborn or more competitive? (Stubborn; Competitive)
+R0641 [this_or_that adult funny] {player_name}, does {partner_name} rehearse a complaint or improvise it? (Rehearse; Improvise)
+R0642 [this_or_that teen funny] Forgetting a friend's name, or getting it confidently wrong? (Forget; Confidently wrong)
+R0643 [this_or_that teen funny] Would {target_name} lose first at a staring contest or a silence contest, {player_name}? (Staring; Silence)
+R0644 [this_or_that teen funny] Friend who copies you, or friend who corrects you? (Copier; Corrector)
+R0645 [this_or_that adult romantic] {player_name}, would {partner_name} rather be surprised or be correctly predicted? (Surprised; Predicted)
+R0646 [this_or_that adult chaotic] Couples, which of you would crack first under a no-talking evening? (Me; My partner)
+R0647 [this_or_that adult funny] Which loses more games for couples: overconfidence in your partner, or zero faith? (Overconfidence; No faith)
+R0648 [this_or_that adult chaotic] Couples, on three: does your partner sulk loudly or sulk quietly? (Loudly; Quietly)
+R0649 [this_or_that teen wholesome] Old friend you rarely see, or new friend you see daily? (Old and rare; New and daily)
+R0650 [this_or_that teen wholesome] A friend who remembers dates, or one who remembers details? (Dates; Details)
+R0651 [this_or_that teen chaotic] Group decisions by rock paper scissors or by dramatic speeches? (Rock paper scissors; Speeches)
+R0652 [this_or_that teen wholesome] Hearing that a friend defended you, or that they praised you? (Defended me; Praised me)
+R0653 [this_or_that adult funny] {player_name}, is your partner the leftovers defender or the leftovers denier? (Defender; Denier)
+R0654 [this_or_that teen funny] A friend with a terrible sense of direction or terrible sense of time? (Direction; Time)
+R0655 [this_or_that teen funny] Do you dread more: introducing friends to each other, or being introduced? (Introducing; Being introduced)
+R0656 [this_or_that adult wholesome] {player_name}, on a free Saturday would {partner_name} pick a plan or a drift? (Plan; Drift)
+R0657 [this_or_that teen icebreaker] Easier first friend: the loud one or the quiet one? (Loud; Quiet)
+R0658 [this_or_that teen funny] {player_name}, is {target_name} a morning friend or a late evening friend? (Morning; Evening)
+R0659 [this_or_that adult romantic] {player_name}, does {partner_name} fall for a long look or a quick grin? (Long look; Quick grin)
+R0660 [this_or_that teen icebreaker] Friendship grows faster: working together or getting in trouble together? (Working; Trouble)
+R0661 [this_or_that teen funny] Sibling who is also a friend, or friend who feels like a sibling? (Sibling friend; Friend sibling)
+R0662 [this_or_that teen chaotic] Fix a friendship with a long talk or one ridiculous moment? (Long talk; Ridiculous moment)
+R0663 [this_or_that adult funny] {couple_2_player_2}, which couple could fool an interviewer: yours, or the other one? (Ours; Theirs)
+R0664 [this_or_that teen icebreaker] New friendship: found through a shared hate or a shared love? (Shared hate; Shared love)
+R0665 [this_or_that teen wholesome] Friends for every mood, or one friend for all of them? (Many; One)
+R0666 [this_or_that teen wholesome] Trusted with a friend's secret, or with their worry? (Secret; Worry)
+R0667 [this_or_that teen funny] {player_name}, would {target_name} rather host or be fussed over? (Host; Be fussed over)
+R0668 [this_or_that teen funny] A friend who says goodbye five times, or one who just vanishes? (Five goodbyes; Vanishes)
+R0669 [this_or_that teen funny] Is it harder to say "I was jealous" or "I needed you"? (Jealous; Needed you)
+R0670 [this_or_that adult romantic] {player_name}, would {partner_name} rather hear you are proud or you miss them? (Proud of you; Miss you)
+R0671 [this_or_that adult funny] In your pair, who holds the remote and who holds the opinions? (I hold remote; I hold opinions)
+R0672 [this_or_that teen icebreaker] First thing you judge in a friend: humour or kindness? (Humour; Kindness)
+R0673 [this_or_that teen wholesome] Remembered as the friend who listened or the friend who included everyone? (Listened; Included)
+R0674 [this_or_that teen chaotic] Friend who joins every dare, or friend who only sits and judges? (Joins; Judges)
+R0675 [this_or_that adult wholesome] Being known well or staying a little mysterious: which keeps love warmer? (Known well; Mysterious)
+R0676 [this_or_that teen competitive] {player_name}, would {target_name} pick being right or keeping the peace? (Being right; Peace)
+R0677 [this_or_that teen chaotic] Everyone talks at once, or nobody knows what to say? (All at once; Silence)
+R0678 [this_or_that teen chaotic] A friend who sneezes mid-secret or laughs mid-secret? (Sneezes; Laughs)
+R0679 [this_or_that teen funny] A friend who says "literally" or "no offence" every sentence? (Literally; No offence)
+R0680 [this_or_that teen chaotic] Should the loudest friend ever be trusted with a surprise? (Trust them; Never)
+R0681 [this_or_that adult competitive] {couple_1_player_2}, would your couple win more with your memory or your partner's? (Mine; Theirs)
+R0682 [this_or_that teen funny] One friend who never stops talking, or one who only nods? (Never stops; Only nods)
+R0683 [this_or_that teen funny] Being the last one picked by a friend, or not picked by them at all? (Picked last; Not picked)
+R0684 [this_or_that adult competitive] {player_name}, at a quiz would {partner_name} trust your answer or theirs? (Yours; Theirs)
+R0685 [this_or_that adult funny] {player_name}, is {partner_name} smoother when trying to be romantic or not trying? (Trying; Not trying)
+R0686 [this_or_that adult chaotic] {player_name}, would {partner_name} choose the scenic route or the sensible one? (Scenic; Sensible)
+R0687 [this_or_that adult nostalgic] {player_name}, is {partner_name} more sentimental about first times or about last week? (First times; Last week)
+R0688 [this_or_that teen funny] {player_name}, would {target_name} say sorry tonight or sorry next week? (Tonight; Next week)
+R0689 [this_or_that adult chaotic] Who wins a treasure hunt, the couple who argue openly or who just sigh? (Argue openly; Just sigh)
+R0690 [this_or_that teen competitive] Who wins: the friend who argues louder or the one who argues longer? (Louder; Longer)
+R0691 [this_or_that adult competitive] Couples vote secretly: is your partner easier to read when tired or excited? (Tired; Excited)
+R0692 [this_or_that teen chaotic] Would {player_name} let friends decide their nickname by vote or by dare? (Vote; Dare)
+R0693 [this_or_that teen competitive] Keeping score between friends: harmless fun or trouble? (Harmless; Trouble)
+R0694 [this_or_that teen funny] Would {player_name} hide a small grudge or announce it with a sigh? (Hide it; Big sigh)
+R0695 [this_or_that adult romantic] Which gives love away faster, the eyes or the voice? (Eyes; Voice)
+R0696 [this_or_that teen wholesome] Forgive and forget, or forgive and remember? (Forget; Remember)
+R0697 [this_or_that teen wholesome] Is it kinder to tell a friend about spinach in their teeth quietly or loudly? (Quietly; Loudly)
+R0698 [this_or_that teen funny] Is it ruder to leave a friend's party early or arrive very late? (Leave early; Arrive late)
+R0699 [this_or_that teen wholesome] A hand-drawn birthday card or a silly birthday song? (Card; Song)
+R0700 [this_or_that teen funny] Is a friend who spoils endings worse than one who forgets birthdays? (Spoiler; Forgetter)
+R0701 [this_or_that teen wholesome] Missing a friend's performance or missing their birthday: which is worse? (Performance; Birthday)
+R0702 [this_or_that teen funny] Friend says your outfit is odd before the party, or after? (Before; After)
+R0703 [this_or_that adult competitive] {player_name}, would {partner_name} fix it themselves or call in help? (Fix it; Call help)
+R0704 [this_or_that teen icebreaker] Would {player_name} join a group with loud laughter or calm chat? (Loud laughter; Calm chat)
+R0705 [this_or_that adult romantic] Each couple: which tells your love better, one photo-free memory or your nickname? (A memory; The nickname)
+R0706 [this_or_that teen nostalgic] Friends from primary school or friends from this year: who knows you better? (Primary school; This year)
+R0707 [this_or_that teen nostalgic] Passing notes in class or whispering plans at break? (Passing notes; Break whispers)
+R0708 [this_or_that teen icebreaker] Making friends on holiday or making friends on a school trip? (Holiday; School trip)
+R0709 [this_or_that teen nostalgic] Return to the school where you met, or never spoil the memory? (Return; Keep the memory)
+R0710 [this_or_that teen competitive] Which is the bigger betrayal, starting the episode or spoiling it? (Starting it; Spoiling it)
+R0711 [this_or_that teen nostalgic] Den building or putting on a show: which makes better friends? (Den; Show)
+R0712 [this_or_that adult funny] Is your pair more "talk through the film" or "shush until the credits"? (Talk through; Shush)
+R0713 [this_or_that teen funny] Friend as a film extra in your life, or the narrator? (Extra; Narrator)
+R0714 [this_or_that teen nostalgic] Would {player_name} go back to sleepovers or sports days with friends? (Sleepovers; Sports days)
+R0715 [this_or_that adult romantic] What matters more in a match, the same jokes or the same bedtime? (Same jokes; Same bedtime)
+R0716 [this_or_that teen competitive] Who matters more in a team, your friend or the best player? (My friend; Best player)
+R0717 [this_or_that adult chaotic] Better quiz team: two who finish sentences, or two who fight about them? (Finish sentences; Fight about them)
+R0718 [this_or_that teen chaotic] Matching hats or a group chant? (Hats; Chant)
+R0719 [this_or_that adult funny] Which wins a flat-pack race: a couple who read instructions, or read each other? (Instructions; Each other)
+R0720 [this_or_that teen funny] Sharing headphones or sharing an umbrella: the bigger act of friendship? (Headphones; Umbrella)
+R0721 [truth_or_dare adult nostalgic] Which childhood friend would you most like to apologise to, and for what?
+R0722 [truth_or_dare teen savage] Which person here would be easiest to turn into a cartoon, and why?
+R0723 [truth_or_dare adult nostalgic] Recreate your proudest playground moment of standing up for yourself or someone.
+R0724 [truth_or_dare adult nostalgic] Tell the story of a childhood dare you refused, and defend the refusal now.
+R0725 [truth_or_dare adult nostalgic] What grudge from childhood can you still describe in perfect detail?
+R0726 [truth_or_dare adult funny] Commentate a slow-motion replay of yourself avoiding a chore.
+R0727 [truth_or_dare adult funny] What creature, noise or chore turns you into a complete coward?
+R0728 [truth_or_dare adult funny] {player_name}, what counts as "clean" to you versus to {partner_name}?
+R0729 [truth_or_dare adult chaotic] Change sides halfway through a speech defending breakfast for dinner, and stay convinced.
+R0730 [truth_or_dare adult reckless] What honest thing would you say at a family dinner if consequences paused?
+R0731 [truth_or_dare adult deep] What made you finally see one of your parents as an ordinary, frightened person?
+R0732 [truth_or_dare adult nostalgic] When did an older relative surprise you by taking your side?
+R0733 [truth_or_dare adult deep] Which friend or relative understood you two were a couple before you did?
+R0734 [truth_or_dare adult nostalgic] Act out a moment a relative stood up for you, playing both parts.
+R0735 [truth_or_dare teen reckless] Impersonate a parent discovering a wet towel on the bed.
+R0736 [truth_or_dare adult awkward] Each couple: recreate the moment one of you first met the other's parents.
+R0737 [truth_or_dare teen deep] What would you try on stage if nobody was allowed to laugh?
+R0738 [truth_or_dare adult funny] Stage a dramatic trial over who last left one spoonful in the tub.
+R0739 [truth_or_dare teen funny] What do your parents do that would get a huge laugh on stage?
+R0740 [truth_or_dare teen chaotic] Which game of pretend went so far that an adult had to stop it?
+R0741 [truth_or_dare adult funny] What secret advantage would your couple bring to any guessing game?
+R0742 [truth_or_dare teen awkward] Which game did you misunderstand for ages before anyone corrected you?
+R0743 [truth_or_dare teen funny] What is the pettiest thing you have ever argued about during a game?
+R0744 [truth_or_dare adult chaotic] Each couple: replay a board game defeat, including the sore words.
+R0745 [truth_or_dare teen nostalgic] What was your strangest invention during a game of pretend?
+R0746 [truth_or_dare teen wholesome] Who taught you the game you most love to win?
+R0747 [truth_or_dare adult spicy] What would someone need to say to make you forget your rule of waiting?
+R0748 [truth_or_dare adult deep] What could you never have known about your fit until you lived through something hard?
+R0749 [truth_or_dare adult chaotic] Guess your partner's answer: "stairs or lift?" for five rounds of odd choices, highest couple wins.
+R0750 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1}: guess your partner's preferred side of any sofa, then verify.
+R0751 [truth_or_dare adult funny] {couple_1_player_1} speaks as your partner's inner critic of your cooking; rivals judge authenticity.
+R0752 [truth_or_dare adult funny] {player_name}, what do you and {partner_name} cook differently and both insist is right?
+R0753 [truth_or_dare adult funny] Each couple: act your partner reading a recipe while you "helpfully" hover.
+R0754 [truth_or_dare adult chaotic] Each couple: tell a kitchen disaster as a courtroom case, partner as witness.
+R0755 [truth_or_dare adult funny] Bargain fiercely with {target_name} over one cushion until both of you win.
+R0756 [truth_or_dare adult funny] Couples present "our weirdest tradition" as rival sales pitches; the group buys one.
+R0757 [truth_or_dare adult funny] What would you do if you found money in your own old coat and nobody else knew?
+R0758 [truth_or_dare adult deep] What kind of generosity is hardest for you: money, time, forgiveness or credit?
+R0759 [truth_or_dare adult chaotic] Let the group pick a cause, and be moved to tears by it in ten seconds.
+R0760 [truth_or_dare adult funny] Each couple: act your partner discovering you've moved their things to tidy.
+R0761 [truth_or_dare adult romantic] {player_name}, list {partner_name}'s current mood as if announcing a museum painting.
+R0762 [truth_or_dare adult romantic] Each couple: build a two-person statue titled "us on a good Sunday".
+R0763 [truth_or_dare adult chaotic] Each couple writes a mental top song; hum on three. Same tune earns a point.
+R0764 [truth_or_dare adult nostalgic] {player_name}, hum the song that means "us"; {partner_name} must name the memory.
+R0765 [truth_or_dare adult reckless] Deliver an honest ten-second review of your own dancing, then demonstrate anyway.
+R0766 [truth_or_dare adult romantic] Ask your partner for a slow, ten-second dance; optional, a shy sway counts.
+R0767 [truth_or_dare adult funny] Each couple performs their victory dance before playing; the group awards confidence points.
+R0768 [truth_or_dare adult chaotic] Dance-off: {couple_1_player_1} and {couple_1_player_2} versus {couple_2_player_1} and {couple_2_player_2}. Loudest cheer wins.
+R0769 [truth_or_dare adult chaotic] {player_name}, perform {partner_name}'s happy dance as evidence that you've studied it.
+R0770 [truth_or_dare adult romantic] Without words, invite {partner_name} to dance using only your eyes and eyebrows.
+R0771 [truth_or_dare teen funny] What is your most ridiculous winning dance, and who taught you it?
+R0772 [truth_or_dare teen reckless] Sing what you just said as if it were the finale of a musical.
+R0773 [truth_or_dare teen awkward] Which mistake in front of an audience do you still replay at night?
+R0774 [truth_or_dare adult wholesome] Each couple: name what your partner needs before bed to sleep happy.
+R0775 [truth_or_dare adult wholesome] Deal out one sincere reason each player would be missed from game night.
+R0776 [truth_or_dare adult savage] Which win of yours was not entirely fair, and do you lose any sleep over it?
+R0777 [truth_or_dare adult chaotic] Each couple: guess whether your partner slept well last night, and cite evidence.
+R0778 [truth_or_dare adult funny] Each couple: act out who hears a noise at night and who sleeps on.
+R0779 [truth_or_dare adult chaotic] Each couple: perform "packing the night before" exactly as it really happens.
+R0780 [truth_or_dare adult awkward] Introduce yourself again to {target_name} as if fixing a bad first meeting.
+R0781 [truth_or_dare adult funny] {player_name}, on a delay, who turns cheerful and who turns into a manager?
+R0782 [truth_or_dare adult chaotic] Each couple: tell your meeting story, swapping narrators whenever someone claps.
+R0783 [truth_or_dare adult awkward] Each couple acts a muddled half-hug, half-handshake between themselves; funniest timing wins.
+R0784 [truth_or_dare adult romantic] Admit to your partner what still makes you shy; finish with an optional hug.
+R0785 [truth_or_dare adult wholesome] Write an invisible thank-you note in the air and read it aloud.
+R0786 [truth_or_dare adult savage] Which compliment have you refused to give because the person already thinks too much of themselves?
+R0787 [truth_or_dare adult deep] {player_name}, when did a hug from {partner_name} say more than any apology?
+R0788 [truth_or_dare adult wholesome] {player_name}, hold the silence until {partner_name} correctly says what you're appreciating.
+R0789 [truth_or_dare adult romantic] Give a butterfly kiss on {partner_name}'s cheek and ask what it reminded them of, optional.
+R0790 [truth_or_dare adult romantic] Predict whether {partner_name} wants a soft or playful kiss, then ask, optional.
+R0791 [truth_or_dare adult funny] Each couple re-creates how they look taking a compliment together; least awkward wins.
+R0792 [truth_or_dare adult nostalgic] Where on a timeline of you two does your most cinematic kiss belong, and why?
+R0793 [truth_or_dare adult romantic] Give your partner a long hug after naming something brave they did; optional, words are enough.
+R0794 [truth_or_dare adult romantic] Kiss {partner_name}'s temple while naming the worry you can tell they're carrying, optional.
+R0795 [truth_or_dare adult romantic] Kiss {partner_name}'s hand like a character from the story of your first year, optional.
+R0796 [truth_or_dare adult romantic] {partner_name} hides a feeling; if you name it, claim a cheek kiss, optional.
+R0797 [truth_or_dare adult romantic] {player_name}, read {partner_name}'s eyes, then kiss the cheek they silently choose, optional.
+R0798 [truth_or_dare adult romantic] Start telling your sweetest story; {partner_name} may interrupt with a cheek kiss, optional.
+R0799 [truth_or_dare adult romantic] Each couple: guess your partner's preferred cheek and kiss it on three, optional.
+R0800 [truth_or_dare adult romantic] Each couple: partner picks a cheek secretly; guess right, kiss it, score, optional.
+R0801 [truth_or_dare adult romantic] {partner_name} smiles, winks or sighs; answer the sigh with a cheek kiss, optional.
+R0802 [truth_or_dare adult romantic] {player_name}, predict {partner_name}'s reaction to a compliment, then give it and compare.
+R0803 [truth_or_dare adult spicy] What compliment would make you lose your composure?
+R0804 [truth_or_dare adult wholesome] Guess the compliment your partner needs today and deliver it with full eye contact.
+R0805 [truth_or_dare teen deep] Which compliment about your creativity do you still think about?
+R0806 [truth_or_dare adult awkward] Say your most-practised compliment to a spoon and then improve it.
+R0807 [truth_or_dare adult nostalgic] {player_name}, what did {partner_name}'s first compliment reveal about their taste?
+R0808 [truth_or_dare adult romantic] Point to where you predict {partner_name} wants a kiss; they confirm, optional.
+R0809 [truth_or_dare adult romantic] Kiss {partner_name} in the style of your early days, or skip it.
+R0810 [truth_or_dare adult romantic] Kiss {partner_name}'s forehead the way you would if they'd had a rough day, optional.
+R0811 [truth_or_dare adult romantic] {player_name}, how can you tell the difference between {partner_name}'s shy kiss and happy kiss?
+R0812 [truth_or_dare adult romantic] With eyes shut, guess where {partner_name} is about to kiss your face, or skip.
+R0813 [truth_or_dare adult romantic] {player_name}, what do {partner_name}'s eyes do in the second before a kiss?
+R0814 [truth_or_dare adult romantic] Say one thing you love reading on your partner's face, then kiss that spot, optional.
+R0815 [truth_or_dare adult romantic] {player_name}, what signal from {partner_name} means "kiss me now" without fail?
+R0816 [truth_or_dare adult romantic] What is the sweetest non-kiss gesture you two treat like a kiss?
+R0817 [truth_or_dare adult romantic] {player_name}, choose a gesture {partner_name} will recognise as "thank you for today".
+R0818 [truth_or_dare adult mysterious] {player_name}, what kiss were you secretly hoping for that {partner_name} never guessed?
+R0819 [truth_or_dare adult romantic] {player_name}, which kiss did you know you'd remember while it was still happening?
+R0820 [truth_or_dare adult wholesome] {player_name}, what did {partner_name}'s first hug tell you about who they were?
+R0821 [truth_or_dare adult wholesome] Give {partner_name} the hug you give when you can tell they need it, optional.
+R0822 [truth_or_dare adult romantic] Guess which kind of kiss {partner_name} is wishing for, then offer it, optional.
+R0823 [truth_or_dare adult romantic] {player_name}, how did you know {partner_name} wanted that very first kiss?
+R0824 [truth_or_dare adult romantic] Let {partner_name} signal "yes" or "not yet" before a slow kiss, optional.
+R0825 [truth_or_dare adult romantic] What would the story of your first kiss sound like from your partner's mouth?
+R0826 [truth_or_dare adult romantic] Tell {partner_name} a tiny secret, then seal it with a kiss, optional.
+R0827 [truth_or_dare adult funny] {player_name}, which love language does {partner_name} speak with a strong accent?
+R0828 [truth_or_dare adult savage] Which apology did you accept with a smile while keeping the grudge?
+R0829 [truth_or_dare adult reckless] Ask the group to rate your courage from one to ten and accept it silently.
+R0830 [truth_or_dare adult awkward] Accept three compliments in a row without rejecting or returning a single one.
+R0831 [truth_or_dare adult savage] Which of your own excuses would you never accept from anyone else?
+R0832 [truth_or_dare adult savage] List three excuses you would never accept from {target_name}.
+R0833 [truth_or_dare teen funny] What is the most unbelievable excuse that somebody actually accepted from you?
+R0834 [truth_or_dare adult funny] Who in your pair would accidentally leak the answer just by looking pleased?
+R0835 [truth_or_dare adult chaotic] Each couple: one draws the other's current mood; the artist's partner judges accuracy.
+R0836 [truth_or_dare teen chaotic] What is the biggest mess you have made while acting something out?
+R0837 [truth_or_dare adult funny] Couple one acts couple two's idea of a lazy day; couple two judges, then reverse.
+R0838 [truth_or_dare teen savage] What have you praised to someone's face and then acted out unkindly later?
+R0839 [truth_or_dare teen funny] {player_name}, what is the silliest thing you and {sibling_name} have acted out?
+R0840 [truth_or_dare teen funny] What is the worst acting you have ever done to get out of trouble?
+R0841 [truth_or_dare adult chaotic] Couples take turns adding one proof they're in sync; first repeat loses.
+R0842 [truth_or_dare adult chaotic] Each partner predicts the other's answer to "early or fashionably late?"; rivals add three dilemmas.
+R0843 [truth_or_dare adult romantic] Each couple: take turns adding one line to a fairy tale version of you.
+R0844 [truth_or_dare adult romantic] Ask {player_name} what they admire in a loyal partner, then nod very thoughtfully.
+R0845 [truth_or_dare adult romantic] Look at someone you admire here and name the bravest thing about them.
+R0846 [truth_or_dare adult wholesome] What did a near-rival do that you could not help admiring?
+R0847 [truth_or_dare adult romantic] Who do you admire more the longer you know them, and what started it?
+R0848 [truth_or_dare adult spicy] Give the line you would use to change a rival into an admirer.
+R0849 [truth_or_dare adult reckless] What would you admit about your jealousy if nobody could use it against you?
+R0850 [truth_or_dare adult romantic] {player_name}, how does {partner_name} behave when they are missing you but too proud to admit it?
+R0851 [truth_or_dare adult spicy] What is one bold move you would enjoy receiving but never admit wanting?
+R0852 [truth_or_dare adult deep] Admit one time today or this week when you chose the easy way out.
+R0853 [truth_or_dare adult deep] What is the hardest thing you have had to admit to someone face to face?
+R0854 [truth_or_dare adult wholesome] What did someone give you that clearly cost them more than they admitted?
+R0855 [truth_or_dare adult wholesome] {player_name}, which of {partner_name}'s choices would you never have made but now adore?
+R0856 [truth_or_dare adult romantic] {player_name}, copy the face {partner_name} makes when they adore something. {partner_name} rates it.
+R0857 [truth_or_dare adult romantic] {player_name}, what would you say {partner_name}'s "I adore you" face looks like?
+R0858 [truth_or_dare adult wholesome] {player_name}, which of {partner_name}'s moods do you secretly find adorable?
+R0859 [truth_or_dare teen awkward] Have you ever begged an adult to stop telling a story about you?
+R0860 [truth_or_dare adult chaotic] {player_name}, rank laughter, order and adventure as {partner_name} would.
+R0861 [truth_or_dare adult chaotic] Back to back, each couple holds up fingers for "how adventurous today"; closest numbers win.
+R0862 [truth_or_dare adult savage] Which person's advice do you reject automatically, even when it is good?
+R0863 [truth_or_dare adult funny] {player_name}, which of you treats a map as advice and which as law?
+R0864 [truth_or_dare adult wholesome] {player_name}, how do you ask {partner_name} for affection without asking?
+R0865 [truth_or_dare adult romantic] What affectionate habit did one of you start that the other now expects?
+R0866 [truth_or_dare adult awkward] When did your wish to seem generous cost more than you could afford?
+R0867 [truth_or_dare adult nostalgic] {player_name}, which conversation with {partner_name} kept you awake smiling afterwards?
+R0868 [truth_or_dare adult chaotic] Argue passionately against your own favourite food until someone nods.
+R0869 [truth_or_dare adult reckless] {player_name}, which of {partner_name}'s opinions would you now argue against, lovingly?
+R0870 [truth_or_dare adult chaotic] {couple_1_player_2} chooses one of three gestures; partner predicts which. Best of five against couple two.
+R0871 [truth_or_dare adult savage] Unveil a tiny grievance against {target_name} with huge ceremony, then pardon them.
+R0872 [truth_or_dare adult chaotic] Be a lawyer defending {target_name} against a charge chosen by the group.
+R0873 [truth_or_dare adult mysterious] Whom would you secretly root for in a contest even against your own friend?
+R0874 [truth_or_dare teen chaotic] Do a fight scene against an invisible enemy without leaving your seat.
+R0875 [truth_or_dare adult funny] What did you once claim to have done long ago, just to avoid doing it now?
+R0876 [truth_or_dare adult wholesome] Each couple: name one habit you've blended and one you've agreed to differ on.
+R0877 [truth_or_dare adult wholesome] Each couple: agree on a squeeze code for "I love this moment" and use it, optional.
+R0878 [truth_or_dare adult chaotic] {player_name} states three preferences as facts; {partner_name} agrees or objects on each.
+R0879 [truth_or_dare adult awkward] When did you agree with someone important only because you were nervous?
+R0880 [truth_or_dare adult chaotic] {couple_1_player_1} draws a shape in the air meaning something shared; partner decodes before couple two.
+R0881 [truth_or_dare adult wholesome] Promise {sibling_name} one favour with no future mentions allowed.
+R0882 [truth_or_dare adult chaotic] Plan a pretend weekend with {partner_name} in twenty seconds; no vetoes allowed.
+R0883 [truth_or_dare adult mysterious] Choose a secret ally with your eyes and see whether they catch the signal.
+R0884 [truth_or_dare adult awkward] {player_name}, rehearse aloud the confession you almost made too early.
+R0885 [truth_or_dare adult romantic] {player_name}, how would you recognise {partner_name} in a crowd by movement alone?
+R0886 [truth_or_dare adult romantic] {player_name}, which of {partner_name}'s kisses can you identify by mood alone?
+R0887 [truth_or_dare teen funny] What did you once rehearse alone before saying it to a real person?
+R0888 [truth_or_dare teen funny] When did you last nod along to a story you had stopped following?
+R0889 [truth_or_dare adult deep] Finish this aloud to someone here: "I underestimated you when..."
+R0890 [truth_or_dare adult savage] {couple_1_player_2}, which of the other couple's signals have you already cracked tonight?
+R0891 [truth_or_dare adult chaotic] Rivals give a word; each couple weaves it into a true anecdote, alternating sentences.
+R0892 [truth_or_dare teen funny] What part of a true story do you always make bigger?
+R0893 [truth_or_dare adult romantic] What everyday moment made you think someone would always be on your side?
+R0894 [truth_or_dare adult romantic] {player_name}, which story about the two of you should be told at your fiftieth anniversary?
+R0895 [truth_or_dare adult wholesome] What is the most loving thing your partner has done without announcing it?
+R0896 [truth_or_dare adult spicy] What makes someone's confidence attractive to you rather than annoying?
+R0897 [truth_or_dare teen awkward] Have you ever realised you were the annoying character in someone's story?
+R0898 [truth_or_dare adult deep] {player_name}, when did you stay silent and {partner_name} understood you anyway?
+R0899 [truth_or_dare adult savage] Every couple: whose memory of who apologised first is pure fiction?
+R0900 [truth_or_dare adult savage] Whose apology would you still demand a signed copy of?
+R0901 [truth_or_dare adult deep] What do you owe an apology for that the other person may have forgotten?
+R0902 [truth_or_dare adult deep] Offer the apology you wish someone had once given you, then say if it helped.
+R0903 [truth_or_dare adult spicy] Has anyone ever become more appealing the moment they became unavailable? Explain the feeling.
+R0904 [truth_or_dare adult romantic] {player_name}, what is {partner_name}'s most kissable expression, and when does it appear?
+R0905 [truth_or_dare adult chaotic] {couple_1_player_1}, in what area do you read your partner better than {couple_2_player_1} reads theirs?
+R0906 [truth_or_dare adult reckless] What question about love are you usually too cautious to argue about in company?
+R0907 [truth_or_dare adult reckless] What is the best argument you have ever started on purpose?
+R0908 [truth_or_dare adult mysterious] Make one prediction about who here will soften first in an argument.
+R0909 [truth_or_dare teen deep] When were you wrong about who the villain was in an argument?
+R0910 [truth_or_dare teen chaotic] Get two players to move your arms while you give a speech.
+R0911 [truth_or_dare adult wholesome] {player_name}, how does {partner_name} change when they are around their favourite people and you?
+R0912 [truth_or_dare adult mysterious] Look around and choose who you would trust with a surprise, without speaking.
+R0913 [truth_or_dare adult wholesome] {player_name}, which joke of yours does {partner_name} laugh at before the ending arrives?
+R0914 [truth_or_dare teen awkward] Defend your worst joke of the week as if it were great art.
+R0915 [truth_or_dare adult wholesome] Name something of yours {target_name} can borrow, no questions asked.
+R0916 [truth_or_dare adult deep] {player_name}, what does {partner_name} never ask for but clearly loves getting?
+R0917 [truth_or_dare teen funny] Copy {sibling_name} asking for a favour, with every gesture included.
+R0918 [truth_or_dare adult romantic] What do you wish you had the courage to ask for in love?
+R0919 [truth_or_dare adult awkward] Which of you would crumble first if a rival couple asked trick questions about us?
+R0920 [truth_or_dare adult funny] What would you do with a whole day that nobody would ever ask about?
+R0921 [truth_or_dare adult deep] Look at {target_name} and ask, "Is there anything you wish I had defended you on?"
+R0922 [truth_or_dare adult mysterious] What have you kept doing for a person long after they stopped asking?
+R0923 [truth_or_dare adult mysterious] What question would you ask if the answer vanished from everyone's memory after?
+R0924 [truth_or_dare adult awkward] Ask someone here for a small favour in the most formal way imaginable.
+R0925 [truth_or_dare adult mysterious] What would you want to know about a friend's loyalty, and why not ask?
+R0926 [truth_or_dare adult mysterious] Let someone ask one private yes-or-no question and answer with only a gesture you choose.
+R0927 [truth_or_dare adult awkward] Ask {target_name} to repeat their nicest memory of you, then survive hearing it.
+R0928 [truth_or_dare adult wholesome] Who in your life would you help without even asking what the problem is?
+R0929 [truth_or_dare adult awkward] {player_name}, ask {partner_name} out again as if you had no idea they'd say yes.
+R0930 [truth_or_dare adult reckless] Volunteer yourself for any tiny job at the table before anyone asks.
+R0931 [truth_or_dare teen mysterious] What part did you secretly want but never asked for?
+R0932 [truth_or_dare teen mysterious] What do you think classmates assume about you that is completely wrong?
+R0933 [truth_or_dare adult icebreaker] Name a quality you assume {target_name} has, and let them correct you.
+R0934 [truth_or_dare adult nostalgic] {player_name}, what did you wrongly assume about {partner_name} in your first week?
+R0935 [truth_or_dare adult funny] {player_name}, who gets attached to objects and who throws things out in secret?
+R0936 [truth_or_dare adult romantic] What is the most courageous thing you have ever done to win someone's attention?
+R0937 [truth_or_dare adult romantic] What gesture would prove to you that someone paid real attention?
+R0938 [truth_or_dare adult spicy] Say "I can explain" in the most attractive way you can manage.
+R0939 [truth_or_dare adult funny] Have you ever saved something so long to avoid sharing that it went bad?
+R0940 [truth_or_dare adult funny] What is the most elaborate way you have avoided returning something borrowed?
+R0941 [truth_or_dare adult awkward] What is the weakest excuse you have used to avoid doing something brave?
+R0942 [truth_or_dare adult romantic] {player_name}, award {partner_name} a title for their best loving signal, with ceremony.
+R0943 [truth_or_dare adult romantic] Each couple describes each other in one image; the rival couple awards the dreamiest.
+R0944 [truth_or_dare adult savage] Give an award speech thanking everyone who has ever disappointed you, without naming them.
+R0945 [truth_or_dare adult funny] Guard a random object like treasure while the player beside you tries to charm it away from you.
+R0946 [truth_or_dare adult spicy] {player_name}, what does {partner_name}'s breathing give away when you move closer?
+R0947 [truth_or_dare adult wholesome] What do you give away easily, and what do you cling to?
+R0948 [truth_or_dare adult funny] All couples: who pretends to know where you're going, and what gives it away?
+R0949 [truth_or_dare adult nostalgic] {player_name}, which goodbye with {partner_name} was hardest to walk away from?
+R0950 [truth_or_dare adult reckless] What would you challenge if you knew your friends would back you?
+R0951 [truth_or_dare adult funny] What is the silliest thing you have refused to back down on in front of family?
+R0952 [truth_or_dare adult romantic] {couple_2_player_2} names what their partner's smile means right now; couple one answers back.
+R0953 [truth_or_dare adult deep] {player_name}, how does {partner_name} want bad news delivered: straight, soft or later?
+R0954 [truth_or_dare adult mysterious] What would you learn in secret if nobody could watch you being bad at it?
+R0955 [truth_or_dare adult reckless] What is one thing you want to try badly but fear being seen as a beginner?
+R0956 [truth_or_dare adult wholesome] {player_name}, what does {partner_name} balance in you that you'd be lost without?
+R0957 [truth_or_dare teen awkward] When did you boast about beating someone and then lose the very next round?
+R0958 [truth_or_dare adult chaotic] {couple_2_player_1} closes eyes and lists what {couple_2_player_2} is wearing; beat couple one.
+R0959 [truth_or_dare adult savage] Which couple here do you honestly think you could beat at reading each other, and why?
+R0960 [truth_or_dare adult chaotic] {couple_1_player_2}, finish three of your partner's sentences; couple two tries to beat two.
+R0961 [truth_or_dare adult funny] {couple_2_player_1}, what tactic would your partner secretly use to beat couple one?
+R0962 [truth_or_dare adult deep] Couples, one at a time: what does your partner do when work has beaten them?
+R0963 [truth_or_dare adult romantic] {player_name}, what would you miss noticing if {partner_name} became impossible to read?
+R0964 [truth_or_dare adult nostalgic] Couples: which shared mistake has become your favourite thing to retell?
+R0965 [truth_or_dare adult wholesome] {player_name}, which of {partner_name}'s routines has quietly become your favourite?
+R0966 [truth_or_dare adult chaotic] Start refusing a gift and end up begging for it, all in one breath.
+R0967 [truth_or_dare adult funny] Give a safety briefing on how to behave when your friend is about to sulk.
+R0968 [truth_or_dare adult romantic] Give {partner_name} three looks: "missed you", "behave" and "come closer". They name each.
+R0969 [truth_or_dare adult reckless] Which of your friends' firm beliefs would you dismantle if you had the nerve?
+R0970 [truth_or_dare adult awkward] Praise an ordinary chair until someone believes you really love it.
+R0971 [truth_or_dare adult deep] {player_name}, what unspoken promise do you believe the two of you have made?
+R0972 [truth_or_dare adult funny] {couple_1_player_2} plays "judge" on the rival couple's chemistry; then swap benches.
+R0973 [truth_or_dare adult funny] Defend the only comfy cushion from the whole table with your best speech.
+R0974 [truth_or_dare adult chaotic] Which couple knows more useless facts about each other? Give your best three as evidence.
+R0975 [truth_or_dare teen wholesome] Who here would get the best scene in your life story, and what happens?
+R0976 [truth_or_dare adult romantic] {player_name}, when did a silence with {partner_name} last feel better than talking?
+R0977 [truth_or_dare adult nostalgic] Who was generous to you when you were young in a way you understand better now?
+R0978 [truth_or_dare adult chaotic] What is the biggest mess your own good intentions have caused?
+R0979 [truth_or_dare teen awkward] {player_name}, what did you blame on {sibling_name} with a very convincing performance?
+R0980 [truth_or_dare adult awkward] When did you keep quiet about a mistake that someone else was blamed for?
+R0981 [truth_or_dare adult chaotic] Each couple: re-enact the last time something got lost and who blamed whom.
+R0982 [truth_or_dare adult chaotic] {couple_2_player_2} leads a conga of two gestures; partner copies blindly, then couple one.
+R0983 [truth_or_dare adult chaotic] Each couple: sell your most ordinary evening together as a blockbuster premise.
+R0984 [truth_or_dare adult nostalgic] All couples: which story do you keep telling because your partner blushes every time?
+R0985 [truth_or_dare adult romantic] Gaze at {partner_name} until they blush or laugh, then explain what you were thinking.
+R0986 [truth_or_dare adult wholesome] Each couple: predict which praise your partner would blush at, then say it.
+R0987 [truth_or_dare adult wholesome] Whose courage do you quietly borrow when you are nervous?
+R0988 [truth_or_dare adult reckless] Improvise a short poem about your own cowardice and take a full bow.
+R0989 [truth_or_dare adult wholesome] Let {target_name} brag for twenty seconds and cheer every sentence.
+R0990 [truth_or_dare adult reckless] Lead everyone in a brand-new handshake, with total seriousness.
+R0991 [truth_or_dare adult chaotic] When did you say something brave and then completely ruin your grand exit?
+R0992 [truth_or_dare adult spicy] How brave are you when the person you like looks directly at you?
+R0993 [truth_or_dare adult romantic] Which brave thing has someone done for you that you never expected from them?
+R0994 [truth_or_dare adult deep] {player_name}, which of {partner_name}'s brave moments did only you recognise as brave?
+R0995 [truth_or_dare adult reckless] Nominate yourself as tonight's bravest and campaign for twenty seconds.
+R0996 [truth_or_dare adult romantic] Each couple states the bravest thing the other has done this year; no contact needed.
+R0997 [truth_or_dare adult spicy] What is the bravest way you have ever shown interest in someone?
+R0998 [truth_or_dare adult nostalgic] What was the bravest thing you did before you were ten?
+R0999 [truth_or_dare adult awkward] Break up gently with a habit of yours, speaking to it directly.
+R1000 [truth_or_dare adult funny] What small rule do you break only when the house is empty?
+R1001 [truth_or_dare teen chaotic] What did you break, hide or "fix" before anyone could notice?
+R1002 [truth_or_dare adult reckless] What long-held silence would you break at work if you could not be punished?
+R1003 [truth_or_dare adult deep] What would it take for you to give a burned bridge a second look?
+R1004 [truth_or_dare adult mysterious] What have you fixed for someone who still does not know it was broken?
+R1005 [truth_or_dare adult awkward] How did you react the last time someone was generous and you had brought nothing?
+R1006 [truth_or_dare adult chaotic] Each couple builds a handshake that tells your story; the other couple guesses the chapters.
+R1007 [truth_or_dare adult funny] What did you once do to look calm while secretly wanting to run?
+R1008 [truth_or_dare adult chaotic] Let two players name opposite causes, and campaign for both at once.
+R1009 [truth_or_dare adult deep] {player_name}, what matters to {partner_name} that you're still learning to care about?
+R1010 [truth_or_dare teen mysterious] What is a plan you made in great detail and never carried out?
+R1011 [truth_or_dare adult mysterious] Each couple: what is one signal between you that nobody has ever caught?
+R1012 [truth_or_dare adult funny] What would your private celebration of a tiny win look like?
+R1013 [truth_or_dare adult mysterious] What secret talent would you practise if certain nobody was listening?
+R1014 [truth_or_dare teen chaotic] Play a dramatic farewell with a chair as if it were leaving forever.
+R1015 [truth_or_dare adult reckless] What would you each change about how the other makes decisions? Say it kindly.
+R1016 [truth_or_dare adult deep] {player_name}, what would you never want to change to make the relationship easier?
+R1017 [truth_or_dare adult icebreaker] What made you change your mind about someone at this gathering or a past one?
+R1018 [truth_or_dare adult deep] {player_name}, what change in {partner_name} have you watched happen with real pride?
+R1019 [truth_or_dare adult deep] What did you do that made someone change their opinion of you for the worse?
+R1020 [truth_or_dare adult romantic] What chapter title would you give the month the two of you got serious?
+R1021 [truth_or_dare teen deep] Which character's choice would you have been too scared to make?
+R1022 [truth_or_dare adult icebreaker] Each couple: introduce your partner as if presenting a character in a novel.
+R1023 [truth_or_dare teen funny] What character could you stay in for a whole meal?
+R1024 [truth_or_dare adult nostalgic] Which early misunderstanding between you two now sounds completely charming?
+R1025 [truth_or_dare adult funny] {player_name}, pretend you just met {partner_name} and use your worst charm.
+R1026 [truth_or_dare teen savage] What does {sibling_name} do that they think is charming but is not?
+R1027 [truth_or_dare teen savage] Who here do you think cheats a little, and what makes you suspect it?
+R1028 [truth_or_dare adult wholesome] Each couple: name your partner's proudest week without conferring, then check.
+R1029 [truth_or_dare adult chaotic] Each couple: thumbs up or down, secretly, on whether your partner is hungry. Check.
+R1030 [truth_or_dare adult mysterious] What small thing do you do to check that a friend is really listening?
+R1031 [truth_or_dare adult nostalgic] Recite a promise you made as a kid and grade how well you kept it.
+R1032 [truth_or_dare teen funny] What did you overact as a little kid to get your own way?
+R1033 [truth_or_dare adult funny] Each couple re-enacts choosing a paint colour; the group votes who would actually finish.
+R1034 [truth_or_dare adult deep] Say what you would do if nobody ever found out, choosing something kind.
+R1035 [truth_or_dare adult romantic] When did you feel completely chosen by someone?
+R1036 [truth_or_dare adult chaotic] Defend two sides of a fierce cushion dispute until a judge is chosen.
+R1037 [truth_or_dare adult savage] Give {target_name} a mock eviction notice from your circle of trust, then withdraw it.
+R1038 [truth_or_dare adult awkward] {player_name}, what did you claim to love because {partner_name} loved it?
+R1039 [truth_or_dare adult wholesome] Praise {target_name} for something they are too modest to claim.
+R1040 [truth_or_dare adult deep] {player_name}, what does {partner_name} need when they claim they need nothing?
+R1041 [truth_or_dare adult chaotic] Take both sides of a debate on whether secrets can be kind, switching at each clap.
+R1042 [truth_or_dare adult romantic] What did you both pretend was a coincidence but was clearly planned?
+R1043 [truth_or_dare adult savage] What have you secretly compared between yourself and a close friend?
+R1044 [truth_or_dare adult romantic] {partner_name} closes their eyes; {player_name} tells them three things their face is saying.
+R1045 [truth_or_dare adult spicy] Give {partner_name} your most convincing "come closer" look and hold it until they react.
+R1046 [truth_or_dare teen mysterious] Which habit of yours would be a huge clue in a detective story?
+R1047 [truth_or_dare adult mysterious] What part of yourself only comes out when you are sure it will not be judged?
+R1048 [truth_or_dare adult wholesome] Give your comfiest seat to whoever you think has earned it, and say why.
+R1049 [truth_or_dare adult chaotic] Each couple: list each other's three comfort foods before anyone finishes counting to ten.
+R1050 [truth_or_dare adult deep] When did you choose your own comfort over someone who needed you?
+R1051 [truth_or_dare teen funny] Be a football commentator for someone pouring a glass of water.
+R1052 [truth_or_dare adult romantic] Each names a dream for the two of you in five words; compare.
+R1053 [truth_or_dare adult funny] What unnecessary competition have you secretly been having with someone for years?
+R1054 [truth_or_dare teen funny] If your week got a review, what would it complain about most?
+R1055 [truth_or_dare adult wholesome] {player_name}, which small noise tells you {partner_name} is completely content?
+R1056 [truth_or_dare adult savage] What is the stingiest thing you have done with a completely straight face?
+R1057 [truth_or_dare adult spicy] Which quality can rescue a person you had completely ruled out romantically?
+R1058 [truth_or_dare adult deep] {player_name}, what compromise did you pretend was easy?
+R1059 [truth_or_dare adult chaotic] Hold a three-second election for group coward, then give your concession speech.
+R1060 [truth_or_dare adult chaotic] Each couple: tap out the rhythm of your partner's footsteps; they confirm or protest.
+R1061 [truth_or_dare adult wholesome] {player_name}, state what you think {partner_name} needs after conflict; they correct you gently.
+R1062 [truth_or_dare adult deep] What did you once mistake for kindness that was really fear of conflict?
+R1063 [truth_or_dare adult awkward] {player_name}, maintain flirty eye contact while describing {partner_name}'s funniest habit.
+R1064 [truth_or_dare adult funny] What is the most cowardly way you have ended a conversation?
+R1065 [truth_or_dare teen savage] Who here is the least convincing when they say nothing is wrong?
+R1066 [truth_or_dare teen funny] Give the villain laugh you would use after stealing the last biscuit.
+R1067 [truth_or_dare adult funny] {player_name}, which of you reads instructions, and how does the other cope?
+R1068 [truth_or_dare adult wholesome] What is a generous habit you copied from somebody else?
+R1069 [truth_or_dare adult deep] All couples: when did you last read your partner correctly and save the whole evening?
+R1070 [truth_or_dare adult wholesome] Each couple: give a thirty-second tribute using only details others couldn't know.
+R1071 [truth_or_dare adult funny] Each couple: pull your partner's "I told you so" face on the count of three.
+R1072 [truth_or_dare adult funny] Couples: what face does your partner make when you take the long way explaining?
+R1073 [truth_or_dare adult funny] Couples, which of you would be the weak link in a twin-style telepathy test?
+R1074 [truth_or_dare adult deep] What did you learn about someone during a crisis that you could not have guessed?
+R1075 [truth_or_dare adult funny] Sell {target_name} a single crisp as the most generous offer of their life.
+R1076 [truth_or_dare adult wholesome] {player_name}, how do you two recharge differently after a crowd?
+R1077 [truth_or_dare adult romantic] What did you once do to make a crush think you were fearless?
+R1078 [truth_or_dare adult romantic] Read {partner_name}'s posture and offer the seat, stretch or cuddle they need, optional.
+R1079 [truth_or_dare adult spicy] What would a daring version of you do on a first date?
+R1080 [truth_or_dare adult spicy] What is the most daring thought you have had while someone was just talking normally?
+R1081 [truth_or_dare adult wholesome] Offer one real favour to the person on your left, with a date.
+R1082 [truth_or_dare adult romantic] Offer your partner your hand like a nervous first date; optional hold until your next turn.
+R1083 [truth_or_dare adult nostalgic] {player_name}, which trip home after a date did you spend replaying every word?
+R1084 [truth_or_dare adult chaotic] {player_name} and {partner_name}, retell your first date at the same time, loudly.
+R1085 [truth_or_dare adult funny] {player_name}, how would {partner_name} spend a surprise day off, and would you join?
+R1086 [truth_or_dare adult icebreaker] What tiny thing instantly makes you decide someone is probably good?
+R1087 [truth_or_dare adult chaotic] {player_name}, what decision do you two keep reopening like a sequel?
+R1088 [truth_or_dare adult awkward] Make an elaborate excuse to decline an invitation nobody has given you.
+R1089 [truth_or_dare adult funny] {player_name}, deliver {partner_name}'s "I'm fine" in three different meanings. They decode.
+R1090 [truth_or_dare adult wholesome] What did someone defend about you when you were not there?
+R1091 [truth_or_dare adult nostalgic] Which friend from the past did you defend most fiercely, and was it deserved?
+R1092 [truth_or_dare adult icebreaker] Trade seats with someone and defend their likely opinion about you.
+R1093 [truth_or_dare adult awkward] When did you try to stand up for someone who did not want defending?
+R1094 [truth_or_dare teen awkward] Deliver a heartfelt monologue to the nearest spoon.
+R1095 [truth_or_dare adult reckless] What did you once demand, politely but firmly, that shocked even you?
+R1096 [truth_or_dare adult chaotic] {couple_2_player_1} describes a memory without nouns; partner names it before couple one can.
+R1097 [truth_or_dare adult spicy] Who made you nervous at first for all the right reasons? A description is enough.
+R1098 [truth_or_dare adult wholesome] Who has been patient with you longer than you deserved?
+R1099 [truth_or_dare adult savage] What do you secretly think you deserve more thanks for?
+R1100 [truth_or_dare adult romantic] What is the one detail of your story you hope never gets forgotten?
+R1101 [truth_or_dare adult funny] What is the most detailed revenge you have imagined over something very small?
+R1102 [truth_or_dare adult deep] {player_name}, how did {partner_name} learn the difference between your tears and your tiredness?
+R1103 [truth_or_dare adult nostalgic] {player_name}, which early sign that {partner_name} was different do you now see everywhere?
+R1104 [truth_or_dare adult chaotic] {couple_1_player_1} shrugs five different meanings; partner labels them, then couple two.
+R1105 [truth_or_dare adult reckless] Say "I was wrong" in five different voices, meaning it at least once.
+R1106 [truth_or_dare adult wholesome] {player_name}, which word does {partner_name} say differently when they are talking to you?
+R1107 [truth_or_dare adult deep] {player_name}, when you disagree, who needs time and who needs talking?
+R1108 [truth_or_dare adult awkward] What did you discover about yourself from the way you treated someone you disliked?
+R1109 [truth_or_dare teen savage] Whose drama do you secretly enjoy watching from a safe distance?
+R1110 [truth_or_dare adult wholesome] {player_name}, fix something tiny on {partner_name} the way you secretly enjoy doing, optional.
+R1111 [truth_or_dare adult spicy] What do you find yourself doing when you want someone to notice you but not know it?
+R1112 [truth_or_dare adult mysterious] What is something you have quietly stopped doing for someone, and have they noticed?
+R1113 [truth_or_dare adult awkward] What is something you were too polite to refuse and are still doing?
+R1114 [truth_or_dare adult funny] {player_name}, what face tells you {partner_name} is about to say "don't laugh"?
+R1115 [truth_or_dare adult chaotic] What was the most dramatic overreaction you have had to feeling left out?
+R1116 [truth_or_dare adult reckless] Recite one dramatic line about love straight to the lamp.
+R1117 [truth_or_dare adult funny] {player_name}, what is the most dramatic thing {partner_name} can say with one sigh?
+R1118 [truth_or_dare adult mysterious] {player_name}, what do you sense {partner_name} is dreaming about but hasn't said yet?
+R1119 [truth_or_dare adult wholesome] Fetch a drink of water for someone before they realise they want it.
+R1120 [truth_or_dare teen funny] Say "I will take it from here" like a hero, then drop your pencil.
+R1121 [truth_or_dare adult romantic] {player_name}, what makes a dull evening feel good only with {partner_name}?
+R1122 [truth_or_dare adult chaotic] {couple_2_player_1} tells a tale; {couple_2_player_2} supplies sound effects. Couple one must top it.
+R1123 [truth_or_dare adult savage] What success of your own did you exaggerate after someone else did well?
+R1124 [truth_or_dare adult awkward] Hold a very serious silence until someone else surrenders and speaks.
+R1125 [truth_or_dare adult funny] {player_name}, when did you lean in and {partner_name} thought you wanted something else?
+R1126 [truth_or_dare adult romantic] Make {partner_name} smile using only a reference no one else here would understand.
+R1127 [truth_or_dare adult funny] Every couple answer: which of you embellishes your shared stories, and by how much?
+R1128 [truth_or_dare teen deep] What ending do you hope your friend group never has?
+R1129 [truth_or_dare teen deep] What story helped you through a week you did not enjoy?
+R1130 [truth_or_dare adult romantic] {partner_name} picks an era of your story; {player_name} recalls one feeling from it.
+R1131 [truth_or_dare adult chaotic] {couple_2_player_2} recites their partner's morning routine; couple one spots errors, then swaps.
+R1132 [truth_or_dare adult chaotic] Each couple: which small event turned into your longest-running saga?
+R1133 [truth_or_dare adult savage] Play a lawyer proving you are the most generous person present, with weak evidence.
+R1134 [truth_or_dare adult funny] {player_name}, greet {partner_name} exactly the way you did when you first met.
+R1135 [truth_or_dare adult romantic] {player_name}, read {partner_name}'s pulse of excitement: name what thrills them this month, optional.
+R1136 [truth_or_dare adult deep] Who stayed when you expected them to leave?
+R1137 [truth_or_dare adult wholesome] {player_name}, which of your moods does {partner_name} handle like an expert?
+R1138 [truth_or_dare teen funny] What is the oddest thing you have pretended to be an expert on?
+R1139 [truth_or_dare adult savage] Is there someone you help mainly so they owe you? Explain without naming them.
+R1140 [truth_or_dare adult awkward] {couple_1_player_1}, explain your partner's job; partner scores it out of ten, then couple two.
+R1141 [truth_or_dare adult awkward] Stand like someone who has just said "you too" at the worst moment, and explain.
+R1142 [truth_or_dare teen wholesome] Give {player_name} a standing ovation and explain what it is for.
+R1143 [truth_or_dare adult mysterious] Which habit would you return to if you knew no one would raise an eyebrow?
+R1144 [truth_or_dare adult awkward] {player_name}, which of {partner_name}'s traditions took you longest to join with a straight face?
+R1145 [truth_or_dare teen funny] Keep a straight face while the whole group performs at you for twenty seconds.
+R1146 [truth_or_dare adult funny] {player_name}, imitate {partner_name} trying to wake you gently and failing.
+R1147 [truth_or_dare teen awkward] What was the longest you stayed quiet after your joke failed?
+R1148 [truth_or_dare adult wholesome] {player_name}, whose family habits sneaked into your shared life, and do you mind?
+R1149 [truth_or_dare teen deep] Which family story would you want to pass on when you are older?
+R1150 [truth_or_dare teen funny] How far have you gone to win something that had no prize?
+R1151 [truth_or_dare adult deep] Name one grudge you are ready to retire and give it a short farewell.
+R1152 [truth_or_dare adult deep] {player_name}, which of your feelings does {partner_name} spot faster than you do?
+R1153 [truth_or_dare adult spicy] Give {target_name} a mysterious, smouldering look while naming your favourite vegetable.
+R1154 [truth_or_dare adult deep] What do you fear people would think if you said no more often?
+R1155 [truth_or_dare adult romantic] What has someone you loved forgiven that you still feel shy about?
+R1156 [truth_or_dare adult mysterious] {player_name}, which of your feelings do you think {partner_name} has never spotted?
+R1157 [truth_or_dare adult romantic] {player_name}, when does {partner_name} look most like the person you first fell for?
+R1158 [truth_or_dare adult deep] When have you been generous mainly because you felt guilty?
+R1159 [truth_or_dare teen wholesome] What did someone here do that felt properly heroic to you?
+R1160 [truth_or_dare adult mysterious] {player_name}, what about {partner_name} have you still not managed to figure out?
+R1161 [truth_or_dare adult mysterious] If your partner kept a secret file on your moods, what would page one say?
+R1162 [truth_or_dare adult spicy] What is something innocent that you find secretly irresistible in a person?
+R1163 [truth_or_dare adult chaotic] Each couple: hold up fingers for your partner's stress level today, then verify.
+R1164 [truth_or_dare adult deep] {player_name}, how do your two ways of worrying fit together?
+R1165 [truth_or_dare adult spicy] If nobody would ever tease you, how openly would you flirt with someone you liked?
+R1166 [truth_or_dare adult spicy] Read the words "you again" in three increasingly flirtatious ways.
+R1167 [truth_or_dare adult funny] {player_name}, what did {partner_name} take as a flirty hint that was purely practical?
+R1168 [truth_or_dare normal funny] Forecast the weather inside {player_name}'s head for the next hour.
+R1169 [truth_or_dare adult savage] Which friendship would survive total honesty from you, and which might wobble?
+R1170 [truth_or_dare adult funny] {player_name}, translate three of {partner_name}'s grunts or hums into full sentences.
+R1171 [truth_or_dare adult chaotic] Each couple: name your partner's order at your usual place, sides and fussiness included.
+R1172 [truth_or_dare adult romantic] {player_name}, pick a word for your future together; {partner_name} guesses it in three tries.
+R1173 [truth_or_dare adult funny] If your generosity had a limit sign, what would be written on it?
+R1174 [truth_or_dare adult wholesome] {player_name}, what gesture from {partner_name} translates to "I'm on your side"?
+R1175 [truth_or_dare adult funny] {player_name}, what is the giveaway that {partner_name} has rehearsed something romantic?
+R1176 [truth_or_dare adult romantic] Each couple: what moment made you think "we'd be good at growing old"?
+R1177 [truth_or_dare adult mysterious] What good thing have you done that you would hate to have praised?
+R1178 [truth_or_dare teen deep] When did losing actually turn out to be good for you?
+R1179 [truth_or_dare adult funny] {player_name}, which of your habits did {partner_name} learn to read as a warning?
+R1180 [truth_or_dare adult deep] Each couple: which silent habit of support would you miss most if it stopped?
+R1181 [truth_or_dare adult wholesome] What is the nicest thing you heard about yourself second-hand?
+R1182 [truth_or_dare adult awkward] When did you last pretend not to notice that someone needed a hand?
+R1183 [truth_or_dare adult chaotic] What happened when you tried to be loyal to two plans at once?
+R1184 [truth_or_dare adult funny] Each couple: what does your partner do that means the washing-up is not happening?
+R1185 [truth_or_dare adult romantic] {player_name}, which of your weak spots does {partner_name} happen to be strong in?
+R1186 [truth_or_dare adult romantic] Each couple has one look to say "proud of you"; rivals judge which lands harder.
+R1187 [truth_or_dare teen savage] Whose story at home do you pretend to be hearing for the first time?
+R1188 [truth_or_dare teen wholesome] Which person here did you misjudge until you heard their story?
+R1189 [truth_or_dare adult romantic] Choose from memory how {partner_name} likes to be kissed hello, or pass, optional.
+R1190 [truth_or_dare adult savage] What do you notice about people who never offer to help?
+R1191 [truth_or_dare adult wholesome] {player_name}, when did {partner_name} step in before you even signalled for help?
+R1192 [truth_or_dare adult funny] What have you hidden in an odd place purely to keep it for yourself?
+R1193 [truth_or_dare adult savage] Name the player most likely to hide snacks and interrogate them warmly.
+R1194 [truth_or_dare adult chaotic] {couple_1_player_1} gets {couple_1_player_2} to say "penguin" using hints; time it, then couple two.
+R1195 [truth_or_dare adult awkward] {player_name}, try your smoothest wink and let {partner_name} interpret it honestly.
+R1196 [truth_or_dare adult romantic] Make a solemn promise to {target_name} that you can honestly keep this week.
+R1197 [truth_or_dare adult deep] When did somebody's honesty sting and then turn out to be a gift?
+R1198 [truth_or_dare adult awkward] {player_name}, what did you think was universal until {partner_name} looked horrified?
+R1199 [truth_or_dare adult romantic] Each couple: give your story a theme tune and hum it in unison, no planning.
+R1200 [truth_or_dare adult funny] React to winning a tiny prize with wildly unnecessary humility.
+R1201 [truth_or_dare teen funny] Who do you imitate without noticing until someone points it out?
+R1202 [truth_or_dare adult deep] What would make you trust your own first impressions less?
+R1203 [truth_or_dare adult romantic] What made you trust someone with the version of you that is not impressive?
+R1204 [truth_or_dare adult deep] When has keeping your word been really inconvenient?
+R1205 [truth_or_dare adult funny] {player_name}, sound out {partner_name}'s inner monologue while they look at you.
+R1206 [truth_or_dare adult funny] {player_name}, pretend to read {partner_name}'s palm, inventing your past together.
+R1207 [truth_or_dare teen savage] Whose talent here have you secretly been jealous of?
+R1208 [truth_or_dare adult romantic] When were you most tempted to say something tender and joked instead?
+R1209 [truth_or_dare adult nostalgic] {player_name}, what was the first private joke that only the two of you understood?
+R1210 [truth_or_dare adult chaotic] {couple_2_player_1}, list your partner's top worries for a trip; they tick how many landed.
+R1211 [truth_or_dare adult reckless] What plan have you wanted to veto for months but keep praising?
+R1212 [truth_or_dare adult savage] Whom have you secretly kept off a list, and what did they do?
+R1213 [truth_or_dare adult romantic] {player_name}, what proves to you that {partner_name} and you want the same kind of life?
+R1214 [truth_or_dare adult wholesome] What is a kindness you still want to repay and have not managed to?
+R1215 [truth_or_dare adult deep] Whose pain did you pretend not to see because you did not know what to say?
+R1216 [truth_or_dare teen wholesome] Whose performance made you unexpectedly proud to know them?
+R1217 [truth_or_dare adult romantic] {player_name}, how do you know {partner_name} is about to reach for you?
+R1218 [truth_or_dare adult mysterious] {player_name}, what were you secretly testing for when you first got to know {partner_name}?
+R1219 [truth_or_dare teen deep] Which side of a story did you only understand much later?
+R1220 [truth_or_dare adult savage] What did a friend do that you laughed off but still replay?
+R1221 [truth_or_dare adult deep] {player_name}, when have you read {partner_name} wrong and learned something lovely from it?
+R1222 [truth_or_dare adult funny] {player_name}, what is the least romantic thing {partner_name} has murmured during a tender moment?
+R1223 [truth_or_dare adult romantic] Recite three things {partner_name} does that you read as love letters.
+R1224 [truth_or_dare teen funny] Do a ten-second trailer for the person on your right's life.
+R1225 [truth_or_dare adult chaotic] {couple_2_player_1}, predict what your partner packs that they never use; rivals do likewise.
+R1226 [truth_or_dare adult funny] {player_name} and {partner_name}, point together to who would survive longer without a to-do list.
+R1227 [truth_or_dare adult funny] {player_name}, who makes the lists and who loses them?
+R1228 [truth_or_dare teen funny] Which object did you treat as a trusted co-star when you were little?
+R1229 [truth_or_dare adult chaotic] {couple_1_player_1} mouths a sentence silently; partner repeats it. Couple two tries a longer one.
+R1230 [truth_or_dare adult romantic] What do you two do that looks like nothing but means "us"?
+R1231 [truth_or_dare adult romantic] What would you risk looking silly for, if it made one person smile?
+R1232 [truth_or_dare teen awkward] Have you ever practised how to look surprised, and for what?
+R1233 [truth_or_dare adult romantic] {player_name}, what look from {partner_name} still works on you every single time?
+R1234 [truth_or_dare adult deep] Who did you once write off who now matters a lot to you?
+R1235 [truth_or_dare adult romantic] What did you once give up quietly so someone you loved could have it?
+R1236 [truth_or_dare adult romantic] What is one small loyal thing you want from someone you love?
+R1237 [truth_or_dare adult deep] What has someone done that you could never do, even for a person you love?
+R1238 [truth_or_dare adult romantic] {player_name}, what is the quietest way {partner_name} has ever said they love you?
+R1239 [truth_or_dare adult deep] What did loyalty once make you do that you are not proud of?
+R1240 [truth_or_dare adult romantic] What did someone do that turned your "never them" into "maybe them"?
+R1241 [truth_or_dare adult wholesome] Each couple: trace a memory on your partner's palm until they name it, optional.
+R1242 [truth_or_dare adult deep] {player_name}, what has {partner_name} taught you to notice that you used to miss?
+R1243 [truth_or_dare adult chaotic] Name your partner's next likely sentence; the couple to nail it first takes the round.
+R1244 [truth_or_dare adult funny] Teach the table how to vanish politely when volunteers are needed.
+R1245 [truth_or_dare adult reckless] What did you do once that took all your nerve and only two seconds?
+R1246 [truth_or_dare adult funny] {player_name}, what is {partner_name} usually about to do when they suddenly get very nice?
+R1247 [truth_or_dare adult mysterious] Pick someone without saying why, and give them a slow respectful nod.
+R1248 [truth_or_dare adult wholesome] Swap one "I noticed you..." each about something from this past week.
+R1249 [truth_or_dare adult savage] What is the pettiest thing you have done to someone who never noticed?
+R1250 [truth_or_dare adult romantic] {player_name}, what do you pretend not to notice because watching it is too sweet?
+R1251 [truth_or_dare adult savage] Who taught you pettiness, and have you now surpassed them?
+R1252 [truth_or_dare adult deep] {player_name}, where do you and {partner_name} want opposite things but make it work?
+R1253 [truth_or_dare adult deep] Say one thing you were wrong about to the person here who was right.
+R1254 [truth_or_dare adult romantic] What is the softest thing you have done while pretending it was practical?
+R1255 [truth_or_dare adult chaotic] {couple_1_player_2} tells a story while {couple_1_player_1} must react before each twist.
+R1256 [truth_or_dare adult awkward] Each couple: replay the last "no, you choose" standoff in real time.
+R1257 [truth_or_dare adult funny] {couple_1_player_1} must sell {couple_1_player_2} to the room in twenty seconds; couple two replies.
+R1258 [truth_or_dare adult romantic] {player_name}, what made you trust {partner_name}'s smile the first time?
+R1259 [truth_or_dare adult mysterious] If you could watch how one friend speaks about you, would you dare to?
+R1260 [truth_or_dare adult deep] What did you think was weakness in someone that turned out to be strength?
+R1261 [truth_or_dare adult deep] {player_name}, when did {partner_name} understand you before you understood yourself?
+R1262 [truth_or_dare teen mysterious] Which story about yourself have you never told anyone at this table?
+R1263 [truth_or_dare adult awkward] What did you lie about liking to avoid disagreeing with someone attractive?
+R1264 [truth_or_dare adult chaotic] Couples co-narrate an invented origin story; the one with fewer contradictions wins.
+R1265 [truth_or_dare adult chaotic] Which lie meant to protect a surprise nearly destroyed it?
+R1266 [truth_or_dare adult chaotic] When did one white lie force you to recruit other people to keep it going?
+R1267 [truth_or_dare teen awkward] Which lie did you perform so well that you had to keep it going?
+R1268 [truth_or_dare adult funny] {couple_2_player_1} gives a toast to {couple_2_player_2} using three lies and one truth; spot it.
+R1269 [truth_or_dare adult chaotic] Couples build a tower of gestures: each adds one inside move, first to forget loses.
+R1270 [truth_or_dare adult romantic] Draw a heart in the air at the size {partner_name}'s mood deserves tonight.
+R1271 [truth_or_dare adult chaotic] {couple_2_player_1} tells how a minor crisis unfolded; partner fills blanks. Most accurate couple wins.
+R1272 [truth_or_dare adult chaotic] Each couple: predict which of you will answer this out loud first. Accurate couples score.
+R1273 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1} read their partner's eyes for one wish; accurate reader wins.
+R1274 [truth_or_dare adult funny] Each couple acts "the moment the instructions were ignored"; best chemistry wins.
+R1275 [truth_or_dare adult awkward] Each couple acts one "I definitely listened" recap after zoning out; most believable wins.
+R1276 [truth_or_dare adult chaotic] Each couple has ten seconds to agree an animal for your relationship; defend it, rivals vote.
+R1277 [truth_or_dare adult chaotic] Each couple performs one sentence together, alternating words, about their messiest day; smoothest wins.
+R1278 [truth_or_dare adult chaotic] Both couples argue who has the best "we got lost" story; the group crowns a winner.
+R1279 [truth_or_dare adult romantic] Each couple gets thirty seconds to tell a tender story; loudest "aww" wins.
+R1280 [truth_or_dare teen funny] Have an eyebrow battle with {target_name}. The table picks a winner.
+R1281 [truth_or_dare adult chaotic] {couple_1_player_1} pulls three faces; {couple_1_player_2} names each. Couple two must beat that score.
+R1282 [truth_or_dare adult funny] Couples swap turns guessing each other's partner's yawn meaning; the pair best decoded wins.
+R1283 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1}: name the outfit your partner feels best in. Most exact wins.
+R1284 [truth_or_dare adult wholesome] Each couple: point to the body part where your partner stores their stress.
+R1285 [truth_or_dare adult chaotic] One per couple leaves eyes shut while the other changes one thing; spot it to score.
+R1286 [truth_or_dare adult chaotic] Couples improvise a shopping trip where only eyebrows talk; clearest outcome wins.
+R1287 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_2} name their partner's eye colour with eyes closed; vivid wins.
+R1288 [truth_or_dare adult chaotic] Name the last thing your partner complained about; rivals keep score for three rounds.
+R1289 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_2} point to your partner's ticklish spot without touching; partners confirm.
+R1290 [truth_or_dare adult chaotic] {couple_1_player_2} lists {couple_1_player_1}'s favourite five sounds; couple two replies; longest correct list wins.
+R1291 [truth_or_dare adult chaotic] Both couples: hold one hand up if you'd wake your partner for a sunrise. Predictions score.
+R1292 [truth_or_dare adult awkward] Each couple performs "you go, no you go" at a doorway; politest disaster wins.
+R1293 [truth_or_dare adult chaotic] Each couple tells their worst gift saga as a duet; most dramatic duet wins.
+R1294 [truth_or_dare adult chaotic] {couple_1_player_1} hums a memory; {couple_1_player_2} has three guesses. Then couple two. Fastest wins.
+R1295 [truth_or_dare adult chaotic] {couple_1_player_1} thinks of a meal; partner gets five yes-or-no questions. Couple with fewer wins.
+R1296 [truth_or_dare adult chaotic] Each couple gives a weather report of your home this week; liveliest forecast wins.
+R1297 [truth_or_dare adult romantic] Each couple stares and smiles; the pair who holds it longest without laughing wins.
+R1298 [truth_or_dare adult romantic] Each couple gives a ten-word version of their love story; rivals pick the winner.
+R1299 [truth_or_dare adult romantic] Each couple recounts a small rescue one did for the other; most touching wins.
+R1300 [truth_or_dare adult chaotic] Play charades with your shared memories: one acts, only the partner may guess.
+R1301 [truth_or_dare adult wholesome] Guess the last thing that made your partner feel adored, then repeat it small.
+R1302 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_2}: guess what your partner wanted to be aged ten.
+R1303 [truth_or_dare adult chaotic] Each couple: guess your partner's rating of tonight so far, from their face alone.
+R1304 [truth_or_dare adult mysterious] Close your eyes while others decide your secret reward, then guess who argued for more.
+R1305 [truth_or_dare adult icebreaker] Guess whether {target_name} would confess to breaking a vase, and make your case.
+R1306 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1}: guess your partner's dream breakfast; closest couple wins.
+R1307 [truth_or_dare adult icebreaker] Give the group your first guess about who would return extra change.
+R1308 [truth_or_dare adult nostalgic] {player_name}, what were you wearing in your partner's favourite memory of you? Guess and check.
+R1309 [truth_or_dare adult romantic] {partner_name} thinks of a cheek; {player_name} kisses a guess, optional.
+R1310 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_2_player_1}: guess your partners' favourite season. Closest reasoning wins.
+R1311 [truth_or_dare adult wholesome] Offer {partner_name} the comfort you think they'd pick today; they grade your guess.
+R1312 [truth_or_dare adult chaotic] {couple_1_player_2} and {couple_2_player_2}: guess your partner's favourite smell; most specific correct wins.
+R1313 [truth_or_dare adult mysterious] Couples: what did your partner guess about your past before you told them?
+R1314 [truth_or_dare adult romantic] {player_name}, what would {partner_name} never guess you still remember in detail?
+R1315 [truth_or_dare adult romantic] Each couple: lock eyes; the first to guess the other's happiest recent memory wins.
+R1316 [truth_or_dare adult wholesome] Rest your forehead on your partner's and each guess the other's feeling, optional.
+R1317 [truth_or_dare adult chaotic] {couple_1_player_1}, guess the one question your partner hates most; rival couple follows.
+R1318 [truth_or_dare adult romantic] Hold {partner_name}'s hands and guess their mood from the grip, optional.
+R1319 [truth_or_dare adult mysterious] Write a number for your honesty on your palm and let others guess it.
+R1320 [truth_or_dare adult funny] {player_name}, guess {partner_name}'s next word as they tell how you met.
+R1321 [truth_or_dare adult icebreaker] Point to someone you first read wrongly and tell them your original guess.
+R1322 [truth_or_dare adult reckless] Stand up and announce your most ambitious plan like it has already succeeded.
+R1323 [truth_or_dare adult wholesome] Give up your next turn to someone and announce it grandly.
+R1324 [truth_or_dare teen funny] Invent a catchphrase now and use it three times before the round ends.
+R1325 [truth_or_dare adult funny] Invent a medal for the pettiest person here and pin it with ceremony.
+R1326 [truth_or_dare adult reckless] Pitch the group on your worst-ever idea as though it deserves a second chance.
+R1327 [truth_or_dare adult romantic] Send {partner_name} a silent "I love you" signal; invent one right now.
+R1328 [truth_or_dare adult funny] What tiny act of courage were you absurdly proud of this year?
+R1329 [truth_or_dare adult spicy] Demonstrate your "accidentally charming" move on an imaginary admirer.
+R1330 [truth_or_dare adult funny] All couples: who is the unreliable narrator in your household, according to the other?
+R1331 [truth_or_dare adult funny] {couple_1_player_1} narrates {couple_1_player_2} making tea, unseen; couple two rates the accuracy.
+R1332 [truth_or_dare teen nostalgic] Where did you go to act out your secret adventures when you were small?
+R1333 [truth_or_dare teen reckless] Which family member's arguing style could you act out perfectly, right now?
+R1334 [truth_or_dare teen deep] Do you ever act less clever than you are, and around whom?
+R1335 [truth_or_dare adult chaotic] Each couple: act one inside joke without words and watch the others stay baffled.
+R1336 [truth_or_dare adult funny] {player_name}, act the role you play in a crisis; {partner_name} acts theirs beside you.
+R1337 [truth_or_dare adult spicy] When did you act far bolder than you felt, and did anyone fall for it?
+R1338 [truth_or_dare adult spicy] Give your boldest wink to an empty chair and then act overcome.
+R1339 [truth_or_dare adult savage] Act out the moment you pretend not to see someone carrying something heavy.
+R1340 [truth_or_dare adult spicy] Act out being unimpressed by a compliment while clearly melting.
+R1341 [truth_or_dare adult spicy] {player_name}, lean close and let {partner_name} guess your intention before you act, optional.
+R1342 [truth_or_dare adult funny] Couple one and couple two: act "where did you put it?" without words; most convincing wins.
+R1343 [truth_or_dare adult funny] {player_name}, act out how {partner_name} wakes up, and let them correct one detail.
+R1344 [truth_or_dare adult wholesome] Salute a person here for a quiet act of courage and describe it.
+R1345 [truth_or_dare adult wholesome] What small act of courage did you witness and never mention to the person?
+R1346 [truth_or_dare adult funny] Act out how you investigate a creak upstairs, sound effects included.
+R1347 [truth_or_dare adult nostalgic] Each of you hum or act what nervousness looked like on your first date.
+R1348 [truth_or_dare adult awkward] Each couple: act how your partner looks while pretending to enjoy your hobby.
+R1349 [truth_or_dare adult chaotic] Each couple: act one memory using only your faces; others guess it.
+R1350 [truth_or_dare adult funny] Each couple: act the handover when one of you takes over a failing job.
+R1351 [truth_or_dare adult funny] {player_name}, act as {partner_name}'s personal subtitle writer for one full minute.
+R1352 [truth_or_dare teen funny] Act like you have just spotted yourself on a giant screen.
+R1353 [truth_or_dare adult chaotic] {couple_1_player_1} narrates while {couple_1_player_2} acts their first holiday; then couple two tries.
+R1354 [truth_or_dare teen awkward] What did you do that you hoped nobody would ever act out?
+R1355 [truth_or_dare teen savage] Act out how {target_name} reacts when they are losing. Stay kind.
+R1356 [truth_or_dare adult romantic] Trade places: each act how the other looked when saying "I love you" first.
+R1357 [truth_or_dare adult deep] {player_name}, how does {partner_name} act when they are scared but pretending to be practical?
+R1358 [truth_or_dare adult funny] Each couple: demonstrate how you each announce that you're feeling slightly ill.
+R1359 [truth_or_dare adult funny] Each couple: perform your partner greeting guests while secretly still annoyed with you.
+R1360 [truth_or_dare adult funny] Perform a nature documentary about a person approaching the last slice.
+R1361 [truth_or_dare adult funny] Each couple: perform your typical argument about directions, using only the word "okay".
+R1362 [truth_or_dare adult nostalgic] Recreate your first hug exactly as it happened, awkward arms included, optional.
+R1363 [truth_or_dare adult wholesome] Ask the quietest voice for their view and back them for one minute.
+R1364 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2}: demonstrate your partner's "I'm nearly asleep" defence. Vote.
+R1365 [truth_or_dare adult chaotic] Each couple: mime assembling a wardrobe, staying exactly in your usual roles.
+R1366 [truth_or_dare adult romantic] Recreate the face you made when someone you liked first paid you attention.
+R1367 [truth_or_dare adult funny] Couples mime their own bedtime routine at double speed; others guess who is who.
+R1368 [truth_or_dare adult funny] {couple_1_player_1} and {couple_2_player_1}: predict your partner's excuse for being late; best impression wins.
+R1369 [truth_or_dare adult romantic] Tell the story of your best kiss, pausing where it happens to reenact, or skip.
+R1370 [truth_or_dare adult funny] Mime discovering that someone else brought a much better present than yours.
+R1371 [truth_or_dare adult funny] Each couple: demonstrate your partner's expression when the bill is bigger than expected.
+R1372 [truth_or_dare adult chaotic] Each couple: invent a sound meaning "I'm bored" and demonstrate it innocently.
+R1373 [truth_or_dare adult romantic] {player_name}, what tone of {partner_name}'s voice do you wish you could bottle?
+R1374 [truth_or_dare adult funny] Do your impression of someone brave on the outside and squeaking on the inside.
+R1375 [truth_or_dare adult funny] {player_name}, perform the walk {partner_name} does when trying to look casual.
+R1376 [truth_or_dare adult funny] {player_name}, mime {partner_name} choosing what to wear, hesitations included.
+R1377 [truth_or_dare adult awkward] Both couples demonstrate their polite code for "that story isn't yours to tell". Subtlest wins.
+R1378 [truth_or_dare adult funny] {player_name}, demonstrate {partner_name}'s sleepy "come here" mumble.
+R1379 [truth_or_dare adult funny] {player_name}, how long could you fool {partner_name} by copying their happy voice?
+R1380 [truth_or_dare adult chaotic] One per couple traces a route from your home day; partner narrates it correctly.
+R1381 [truth_or_dare adult funny] Each couple: perform how your partner reacts to "we need to talk about the cupboard".
+R1382 [truth_or_dare adult funny] Each couple: mime how you two decide who gets up to switch things off.
+R1383 [truth_or_dare adult savage] In your sweetest voice, deliver a perfectly polite refusal to share anything with {target_name}.
+R1384 [truth_or_dare adult romantic] {player_name}, describe {partner_name}'s flirting style, then let them demonstrate on you.
+R1385 [truth_or_dare adult awkward] Each couple: demonstrate how your partner reacts to a gift they secretly dislike.
+R1386 [truth_or_dare adult funny] Each couple demonstrates how they split the last dumpling, pretend version; fairest wins.
+R1387 [truth_or_dare adult spicy] {player_name}, demonstrate the look you use on {partner_name} when you want your own way.
+R1388 [truth_or_dare adult funny] {player_name}, impersonate {partner_name} describing you to a new friend.
+R1389 [truth_or_dare teen chaotic] Tell a one-minute story using a different voice for every sentence.
+R1390 [truth_or_dare teen funny] Narrate what {target_name} is doing right now like a nature expert.
+R1391 [truth_or_dare adult chaotic] {player_name}, voice both sides of a typical "where shall we eat" between you.
+R1392 [truth_or_dare adult savage] Do a generous impression of your own worst excuse for being late.
+R1393 [truth_or_dare adult funny] Each couple: perform your "we're running late" faces at the same time.
+R1394 [truth_or_dare adult savage] Reenact your own most sulky face and let the group score it.
+R1395 [truth_or_dare adult reckless] Strike your most fearless pose and hold it while others try to make you laugh.
+R1396 [truth_or_dare adult romantic] Tell {partner_name} how your first kiss really felt, then recreate it, or skip.
+R1397 [truth_or_dare adult romantic] {player_name}, read {partner_name}'s mind: fetch or mime what they want right now.
+R1398 [truth_or_dare adult savage] Impersonate yourself being "totally fine" after not being invited.
+R1399 [truth_or_dare adult funny] {player_name}, what would a narrator say about how you two first flirted?
+R1400 [truth_or_dare adult funny] {couple_2_player_1}, voice what {couple_2_player_2} is thinking right now; they grade it.
