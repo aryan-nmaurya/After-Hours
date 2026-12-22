@@ -276,8 +276,8 @@ def build() -> None:
     pairs = sorted(zip(checked, fresh_cards, strict=True), key=lambda pair: fingerprint(pair[0]) not in kept)
     for row, card in pairs:
         stem = normalize_stem(card["text"])
-        opener = re.sub(r"^(never have i ever|would you rather|who is most likely to|wrong answers only|"
-                        r"two truths and a lie)\W*", "", row["localizations"]["en"].lower())
+        opener = re.sub(r"^(never have i ever|would you rather|(who|which couple) is most likely to|"
+                        r"wrong answers only|two truths and a lie)\W*", "", row["localizations"]["en"].lower())
         words = re.findall(r"[a-z{}_0-9']+", opener)[:5]
         frame = (row["game_id"], " ".join(words))
         score, shared, other = index.nearest(card)
