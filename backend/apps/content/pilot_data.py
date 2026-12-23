@@ -562,7 +562,7 @@ PILOT_PROMPTS = [
         "placeholders": ["couple_1_player_1", "couple_1_player_2", "couple_2_player_1", "couple_2_player_2"],
         "mood_tags": ["romantic", "chaotic"],
         "intensity": 4,
-        "en": "Optional within each couple — skip anytime: {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, give your own partner a forehead or cheek kiss if you both want.",
+        "en": "{couple_1_player_1} & {couple_1_player_2}. {couple_2_player_1} & {couple_2_player_2}. Each couple may share a cheek or forehead kiss. Only if you both want. Skip anytime.",
         "review_status": "draft",
     },
     {

@@ -88,30 +88,20 @@ def resolve_pair_from_map(
     source_id: str,
     target_id: str,
 ) -> PairRelationResolution:
-    if str(source_id) <= str(target_id):
-        rel = rel_map.get((str(source_id), str(target_id)))
-        if not rel:
-            return PairRelationResolution(
-                label_a_to_b=RelationshipType.UNSPECIFIED,
-                label_b_to_a=RelationshipType.UNSPECIFIED,
-                all_labels={RelationshipType.UNSPECIFIED},
-                confirmation_state=ConfirmationState.UNCONFIRMED,
-                is_romantic_eligible=False,
-                is_known=False,
-            )
-        ab, ba = rel.label_a_to_b, rel.label_b_to_a
-    else:
-        rel = rel_map.get((str(target_id), str(source_id)))
-        if not rel:
-            return PairRelationResolution(
-                label_a_to_b=RelationshipType.UNSPECIFIED,
-                label_b_to_a=RelationshipType.UNSPECIFIED,
-                all_labels={RelationshipType.UNSPECIFIED},
-                confirmation_state=ConfirmationState.UNCONFIRMED,
-                is_romantic_eligible=False,
-                is_known=False,
-            )
-        ab, ba = rel.label_b_to_a, rel.label_a_to_b
+    # Look in both orders: a pair stored the other way round must still protect family members.
+    rel = rel_map.get((str(source_id), str(target_id)))
+    forward = rel is not None
+    rel = rel or rel_map.get((str(target_id), str(source_id)))
+    if not rel:
+        return PairRelationResolution(
+            label_a_to_b=RelationshipType.UNSPECIFIED,
+            label_b_to_a=RelationshipType.UNSPECIFIED,
+            all_labels={RelationshipType.UNSPECIFIED},
+            confirmation_state=ConfirmationState.UNCONFIRMED,
+            is_romantic_eligible=False,
+            is_known=False,
+        )
+    ab, ba = (rel.label_a_to_b, rel.label_b_to_a) if forward else (rel.label_b_to_a, rel.label_a_to_b)
 
     all_labels = {ab, ba, *(str(x) for x in (rel.additional_labels or []))}
     has_prohibited = bool(all_labels & PROHIBITED_ROMANTIC_RELATIONSHIPS)

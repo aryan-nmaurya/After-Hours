@@ -145,19 +145,20 @@ def report() -> None:
         review_status__in=[ReviewStatus.DRAFT, ReviewStatus.APPROVED], is_synthetic=False,
     ).exclude(provenance="gemini").prefetch_related("localizations"))
     tables: dict[str, Counter] = {name: Counter() for name in (
-        "Category", "Game", "Mood", "Intensity", "Who plays", "Relationship allowed", "Physical contact",
-        "Plain English", "Status")}
+        "Category", "Physical contact", "Plain English", "Status")}
+    cross: dict[str, Counter] = {name: Counter() for name in
+                                 ("Game", "Mood", "Intensity", "Who plays", "Relationship allowed")}
     unsafe, leaks, age, wording = [], [], [], Counter()
     for card in cards:
         loc = next(x for x in card.localizations.all() if x.locale == "en")
         options = loc.options_localized or []
-        couples = "5k" in str(card.content_pack)
-        tables["Category"]["adult couples" if couples else card.maturity_bucket] += 1
-        tables["Game"][card.game_id] += 1
-        tables["Mood"][card.primary_mood] += 1
-        tables["Intensity"][f"I{card.intensity}"] += 1
-        tables["Who plays"][card.targeting_type] += 1
-        tables["Relationship allowed"].update(card.allowed_relationships or ["any"])
+        category = "couples" if "5k" in str(card.content_pack) else card.maturity_bucket
+        tables["Category"][category] += 1
+        for name, value in (("Game", card.game_id), ("Mood", card.primary_mood), ("Intensity", f"I{card.intensity}"),
+                            ("Who plays", card.targeting_type)):
+            cross[name][(value, category)] += 1
+        for relationship in card.allowed_relationships or ["any"]:
+            cross["Relationship allowed"][(relationship, category)] += 1
         tables["Physical contact"][card.physical_contact_type] += 1
         tables["Plain English"][reading_report(loc.prompt_text, options).level] += 1
         tables["Status"][card.review_status] += 1
@@ -193,6 +194,29 @@ def report() -> None:
         lines += [f"## {title}", "", f"| {title} | Cards |", "|---|---:|"]
         lines += [f"| {name} | {number:,} |" for name, number in counter.most_common()]
         lines.append("")
+    columns = ["normal", "teen", "adult", "couples"]
+    for title, counter in cross.items():
+        lines += [f"## {title} by category", "", f"| {title} | " + " | ".join(columns) + " | Total |",
+                  "|---|" + "---:|" * (len(columns) + 1)]
+        totals = Counter()
+        for (value, _), number in counter.items():
+            totals[value] += number
+        for value, total in totals.most_common():
+            lines.append(f"| {value} | " + " | ".join(f"{counter[(value, c)]:,}" for c in columns) + f" | {total:,} |")
+        lines.append("")
+    seen, kept = library.reviewed()
+    lines += ["## How the cards were checked", "",
+              f"1. Automatic import rules (safety, family, age, game shape, reading level, exact and near wording) on every "
+              f"new card: {len(library.new_rows()):,} passed.",
+              f"2. A separate AI reviewer judged the passing cards for fun, clarity and fit: {len(seen):,} judged, "
+              f"{len(kept):,} kept.",
+              "3. Repeat passes: shared-word groups, the whole library read with look-alikes side by side, and a "
+              "meaning-level comparison of every card using a local sentence-embedding model "
+              "(BAAI/bge-small-en-v1.5), with an AI reviewer deciding each group.",
+              "4. A final read of the whole library for hard English, broken cards, unsafe content and repeats.",
+              f"5. {len(library.dropped()):,} cards were removed by passes 3 and 4. A further surplus was held back to "
+              "meet the exact category counts.", "",
+              "Reviewers are AI models. They miss things: treat the count of unique ideas as checked, not proven.", ""]
     target = library.BACKEND.parent / "docs" / "CONTENT_REPORT.md"
     target.write_text("\n".join(lines), encoding="utf-8")
     print(f"{len(cards):,} cards; unsafe {len(unsafe)}, family leaks {len(leaks)}, age {len(age)}")

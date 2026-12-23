@@ -55,3 +55,12 @@ Tests went 211 to 152: 53 variants exercised the deleted selector (same cases st
 - Local `.env` still has unused `GEMINI_*` lines; delete them and revoke the key.
 - Run `npm install` to prune local packages.
 - Fixed afterwards: the sound/haptics toggles that had no effect and the broken `run_pg_benchmarks.sh` were removed.
+
+## Follow-up, 2026-12-23
+- Removed: the sound and haptics switches (they did nothing), `infra/scripts/run_pg_benchmarks.sh` (it called a
+  file missing from the image), and the reading copies in `content/staging/review` and `repeats` (verdicts and
+  id maps stay).
+- Upgraded `pytest` to 9, `pytest-asyncio` to 1, `vitest` and `jsdom` to their latest releases to clear known
+  vulnerabilities.
+- Added: `manage.py approve_library` with tests; order-independent relationship lookup with a test; a guard
+  against starting production with a default secret key.

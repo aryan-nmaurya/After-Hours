@@ -3,8 +3,10 @@
 import pytest
 
 from apps.accounts.models import UserAccount
+from apps.content.eligibility import room_has_family
 from apps.content.models import MaturityBucket, QuestionLocalization, QuestionTemplate, ReviewStatus
 from apps.content.retrieval import QuestionRetrievalEngine
+from apps.content.selector import _build_relationship_map
 from apps.content.validators import compute_canonical_hash, compute_semantic_fingerprint
 from apps.game_sessions.services import create_session_draft
 from apps.players.models import PlayerProfile
@@ -172,3 +174,19 @@ def test_kiss_card_is_never_offered_to_two_people_who_are_not_a_couple():
     couple_card(allowed_relationships=["friends", "partners"], **INTIMATE["kiss"])
     owner, players = make_group("friends", ages=(28, 27))
     assert engine_pick(owner, players) is None
+
+
+@pytest.mark.django_db
+def test_family_pair_stored_in_reverse_order_still_counts():
+    """Rows written before pairs were kept in a fixed order must not switch family protection off."""
+    owner = UserAccount.objects.create_user(display_name="Reverse")
+    pair = sorted(
+        (PlayerProfile.objects.create(owner=owner, display_name=f"R{i}", age=30) for i in range(2)),
+        key=lambda p: str(p.id),
+    )
+    PlayerRelationship.objects.create(
+        owner=owner, player_a=pair[1], player_b=pair[0], label_a_to_b="siblings", label_b_to_a="siblings",
+        confirmation_state=ConfirmationState.CONFIRMED,
+    )
+    ids = [str(p.id) for p in pair]
+    assert room_has_family(_build_relationship_map(owner, ids), ids)

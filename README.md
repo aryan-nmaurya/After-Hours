@@ -50,17 +50,43 @@ npm run test:e2e
 
 ## Question library
 
-Cards are written and reviewed offline, then imported with `manage.py import_authored_jsonl`.
-Only approved cards are playable.
+15,000 cards: 2,400 family, 4,800 teen, 4,800 adult and 3,000 for adult couples. They are written and reviewed
+offline, imported as **drafts**, and only **approved** cards can be played.
+
+### Turn the library on
+
+In `backend`, with the virtual environment active:
+
+```powershell
+python manage.py createsuperuser
+```
+```powershell
+python manage.py approve_library --reviewer YOUR_NAME --sample 60
+```
+
+The second command changes nothing: it runs every safety check, prints a sample to read and the number of cards
+that would be approved. When you are happy, run it again with that number:
+
+```powershell
+python manage.py approve_library --reviewer YOUR_NAME --commit --confirm NUMBER
+```
+
+Approve one group at a time with `--category normal|teen|adult|couples`. Each approval is recorded with your name
+and a batch id; `--revoke BATCH --commit` puts that batch back to draft. Cards with an open player report, or that
+fail any check, stay drafts.
+
+### Rebuild or extend it
 
 | Path | Holds |
 |---|---|
 | `content/authored/batches` | earlier authored question files |
-| `content/staging` | the library rebuild in progress: written cards and review results |
-| `content/authored/library.py` | `build`, `review N`, `status` for the rebuild |
+| `content/staging` | written cards, reviewer verdicts and repeat verdicts |
+| `content/authored/library.py` | `build`, `review`, `pairs`, `sweep`, `select`, `status` |
+| `content/authored/semantic.py` | meaning-level repeat audit (needs `fastembed` in its own virtual environment) |
+| `content/authored/apply.py` | loads the selected library; `--commit`, `--report` |
 | `content/authored/export.py` | writes the Excel workbook to `content/exports` (needs `openpyxl`) |
 
-Third-party source: `itsbrunodev/party-game-sentences` (MIT), licence kept in `content/external`.
+Third-party source evaluated: `itsbrunodev/party-game-sentences` (MIT), licence kept in `content/external`.
 
 ## Documentation
-[Status](IMPLEMENTATION_STATUS.md) · [Deployment](docs/DEPLOYMENT_GUIDE.md) · [Architecture](docs/SYSTEM_ARCHITECTURE.md) · [API](docs/openapi.yaml) · [Cleanup report](docs/CLEANUP_REPORT.md)
+[Status](IMPLEMENTATION_STATUS.md) · [Deployment](docs/DEPLOYMENT_GUIDE.md) · [Architecture](docs/SYSTEM_ARCHITECTURE.md) · [API](docs/openapi.yaml) · [Content report](docs/CONTENT_REPORT.md) · [Cleanup report](docs/CLEANUP_REPORT.md)
