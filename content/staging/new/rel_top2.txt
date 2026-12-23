@@ -1,0 +1,63 @@
+## dare cat=couple_vs_couple_competitions
+funny|1|{couple_1_player_1} and {couple_2_player_1}, fake a yawn. Whichever partner catches it first wins the round.||couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, silently mouth a sentence to your partner. First correct lip-read wins.||couple
+savage|2|{couple_2_player_1} accuses {couple_1_player_1} of a household crime. {couple_1_player_2} defends, then swap couples. Best defence wins.||couple
+mysterious|2|Show your secret "can we go home" signal. If the other couple could never spot it, you win.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, say "fine" three ways. A partner who spots the dangerous one scores.||couple
+funny|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2}, decide with your partner, eyebrows only, who makes tea. Fastest clear decision wins.||couple
+savage|2|{couple_1_player_1} and {couple_2_player_1}, present your partner as a rare houseplant with care instructions. Most accurate care guide wins.||couple
+chaotic|2|Share one pen between you and draw a pig together without talking. The other couple's finer pig wins.||multi,couple
+competitive|2|Invent a couple handshake in twenty seconds, then repeat it twice. The couple with no mistakes wins.||multi,couple
+competitive|2|Count to twelve as a couple, taking turns at random with no signals. Whoever gets furthest before overlapping wins.||multi,couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, hold your hands as wide as your partner's shoulders. Closest guess wins.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, announce the title of your partner's life story and its first line. Better opening wins.||couple
+chaotic|2|{couple_1_player_1} guides {couple_1_player_2}'s finger, eyes shut, to a spoon using only voice. Couple two follows. Quickest wins.||couple
+savage|3|{couple_1_player_1} complains about a chore while {couple_1_player_2} answers like customer service. Then couple two. Calmest helpline wins.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, predict your partner's next words aloud. First prediction to come true wins.||couple
+romantic|2|{couple_1_player_1} and {couple_2_player_1}, hum the mood of your first date. The partner who names that mood first scores.||couple
+chaotic|2|Carry a spoon between one finger each, once around your chairs. The couple that never drops it wins.||multi,couple
+wholesome|2|Hug your partner, optional, and both guess when the other will let go. The closest couple wins, skipping is fine.||multi,couple,hug
+spicy|4|{couple_1_player_1} and {couple_2_player_1}, optional: give your partner an old-film cheek kiss, or skip. Most dramatic scene wins.||couple,cheek
+spicy|3|{couple_1_player_2} and {couple_2_player_2}, call your partner over using only your eyes. The partner who moves first wins it for you.||couple
+## truth cat=couple_romantic_questions
+romantic|2|Which everyday noise your partner makes tells you that you are home?||couple
+nostalgic|2|{player_name}, what would you call the chapter of your life where {partner_name} appeared?||couple
+romantic|1|What have you started enjoying only because your partner loves it so much?||couple
+romantic|2|Which tiny detail did your partner remember that quietly melted you?||couple
+romantic|2|{player_name}, what do you still do to impress {partner_name}, hoping it looks effortless?||couple
+deep|2|When did you first catch yourself saying "we" without meaning to?||couple
+funny|1|Who in your family fell for your partner before you had fully decided?||couple
+deep|3|What object would you save to show your partner when you are both eighty?||couple
+romantic|2|Which face does your partner make that still ends an argument for you?||couple
+wholesome|1|{player_name}, which nickname from {partner_name} would you miss most if it stopped?||couple
+romantic|2|What did your partner do on a very dull day that you still think about?||couple
+nostalgic|2|If your first year together had a smell, what would it be and why?||couple
+deep|3|What have you never once needed to explain to your partner?||couple
+deep|3|Which life plan did you happily redraw after your partner came along?||couple
+romantic|3|{player_name}, describe a look from {partner_name} that you can still picture perfectly.||couple
+wholesome|2|What do you do for your partner when you think they will never notice?||couple
+romantic|2|Which of your flaws has your partner somehow turned into something charming?||couple
+deep|2|What small ritual of yours would you defend if life became twice as busy?||couple
+nostalgic|2|Who did you first tell about your partner, and how did you describe them?||couple
+romantic|2|Which of your partner's stories would you happily hear for the hundredth time?||couple
+## mlt cat=multi_couple_challenges
+savage|3|Which couple is most likely to argue in whispers while smiling at the hosts?||couple
+funny|2|Which couple is most likely to finish each other's sentences and get every one wrong?||couple
+chaotic|2|Which couple is most likely to still be debating the route after they arrive?||couple
+funny|2|Which couple is most likely to buy one plant and then argue over custody?||couple
+mysterious|2|Which couple is most likely to leave early just to discuss everyone in comfort?||couple
+competitive|2|Which couple is most likely to be secretly tracking who apologised last?||couple
+savage|3|Which couple is most likely to turn building one shelf into a relationship review?||couple
+funny|2|Which couple is most likely to both claim to be the easy one to live with?||couple
+awkward|2|Which couple is most likely to mention "our song" and then name two different songs?||couple
+funny|2|Which couple is most likely to rehearse a story together before telling it at dinner?||couple
+savage|2|Which couple is most likely to agree to plans and then blame each other for agreeing?||couple
+competitive|2|Which couple is most likely to run a business together and still be speaking afterwards?||couple
+romantic|2|Which couple is most likely to be holding hands under the table right now?||couple
+mysterious|2|Which couple is most likely to invent an excellent excuse so one of them can stay home?||couple
+chaotic|2|Which couple is most likely to agree on no pets and come home with two?||couple
+wholesome|2|Which couple is most likely to celebrate a date that means nothing to anyone else?||couple
+competitive|3|Which couple is most likely to lose a board game and drive home in silence?||couple
+romantic|2|Which couple is most likely to slow dance in the kitchen while dinner overcooks?||couple
+awkward|3|Which couple is most likely to give relationship advice the morning after their own big fight?||couple
+romantic|3|Which couple is most likely to flirt as if they are still trying to win each other?||couple

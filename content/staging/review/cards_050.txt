@@ -1,0 +1,544 @@
+R0001 [truth_or_dare adult wholesome] What would you like other couples here to remember about the way you treat each other?
+R0002 [truth_or_dare adult romantic] Couples each pick a word for the next year together, then reveal at the same time.
+R0003 [truth_or_dare adult mysterious] What do you think about your relationship but have never dared to share?
+R0004 [truth_or_dare adult deep] Who did you love deeply and never once tell?
+R0005 [truth_or_dare adult icebreaker] Describe your ideal partner in five words, then explain the strangest one.
+R0006 [truth_or_dare adult romantic] {player_name}, gaze at {partner_name} for twenty seconds, then describe what you saw.
+R0007 [truth_or_dare adult nostalgic] Describe what {partner_name} wore when you first noticed them, even if guessing.
+R0008 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1}, describe how your partner smells when ready to go out, poetically. Partners rate it, ties spray imaginary perfume.
+R0009 [truth_or_dare adult romantic] Tell {partner_name} the exact moment you knew, with every detail you remember.
+R0010 [truth_or_dare adult romantic] Tell each person here one thing that could make someone fall for them.
+R0011 [truth_or_dare teen deep] {selected_subgroup}, what worry about the future do you secretly share?
+R0012 [truth_or_dare adult deep] Share one thing you nearly gave up on as a couple and what kept it going.
+R0013 [truth_or_dare adult wholesome] {couple_1_player_2} and {couple_2_player_2}, name a tiny habit of your partner you would miss. The room picks softer, ties share a sigh.
+R0014 [truth_or_dare adult deep] What hard truth did your partner tell you, and were they right?
+R0015 [truth_or_dare adult reckless] Share the opinion about marriage you normally keep to yourself.
+R0016 [truth_or_dare normal chaotic] {selected_subgroup}, tell one story, a word each, until somebody laughs.
+R0017 [truth_or_dare normal wholesome] {selected_subgroup}, share one thing each you learned from someone here.
+R0018 [truth_or_dare teen icebreaker] {selected_subgroup}, which unpopular opinion do at least two of you share?
+R0019 [truth_or_dare adult chaotic] {selected_subgroup}, plan a surprise party out loud while disagreeing about absolutely everything.
+R0020 [truth_or_dare adult icebreaker] Partners state each other's best party story in five words, and the table picks one to hear.
+R0021 [truth_or_dare adult wholesome] Thumbs up or down behind your back: would your partner like a surprise party? Couples guessing right score, two rights tie.
+R0022 [truth_or_dare normal chaotic] {selected_subgroup}, find words rhyming with "cake". Last person with one wins.
+R0023 [truth_or_dare adult funny] Guess whether your partner would rather assemble furniture or plan a party. Then act it out. Right guess wins, two right judge acting.
+R0024 [truth_or_dare adult funny] All couples at once: act out how you leave a party, then vote on the slowest exit.
+R0025 [truth_or_dare adult funny] Act out your couple's typical goodbye at a party. Rivals time it. The longer goodbye wins, a tie means nobody ever leaves.
+R0026 [truth_or_dare normal chaotic] {selected_subgroup}, sing "Happy Birthday" using only animal noises, one note each.
+R0027 [truth_or_dare adult romantic] What pet name would you secretly adore but never request?
+R0028 [truth_or_dare teen funny] {selected_subgroup}, hold a board meeting about the dog's poor performance.
+R0029 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2} balance a spoon on a finger while partners recite pet names. Longest wins, tie switches hands.
+R0030 [truth_or_dare normal chaotic] {selected_subgroup}, draw a cat with eyes closed. Others pick the winner.
+R0031 [truth_or_dare normal funny] {selected_subgroup}, decide what our pet would say at dinner and perform it.
+R0032 [truth_or_dare adult nostalgic] Each couple, tell how your pet names began, if you both agree.
+R0033 [truth_or_dare normal chaotic] {selected_subgroup}, do opposite actions of whatever the others call out.
+R0034 [truth_or_dare adult reckless] Which romantic choice would you still defend, though everyone called it madness?
+R0035 [truth_or_dare adult savage] Have you ever called a partner jealous while being far worse yourself?
+R0036 [truth_or_dare adult spicy] What do you find irresistible that most people would call strange?
+R0037 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2}, order an imaginary meal for your partner, fussy changes included. Fewest corrections wins, ties call the chef.
+R0038 [truth_or_dare adult funny] Each pair performs a silent sitcom scene called "who left this here". Table scores timing. Higher wins, equal pairs get a spin-off.
+R0039 [truth_or_dare adult chaotic] {couple_1_player_1} and {couple_1_player_2} trade favourite phrases and chat using them, then {couple_2_player_1} and {couple_2_player_2}. Longest unbroken chat wins, ties swap again.
+R0040 [truth_or_dare adult funny] {couple_1_player_1} and {couple_2_player_1}, tell your partner "time to leave" with only eyebrows. First partner to decode it wins, ties get harder messages.
+R0041 [truth_or_dare adult awkward] {selected_subgroup}, recreate a video call where everyone has frozen mid-expression.
+R0042 [truth_or_dare adult nostalgic] {couple_1_player_1} and {couple_1_player_2} reenact your first really long chat, then couple two. Table picks sweeter, equal sweetness ties.
+R0043 [truth_or_dare normal funny] {selected_subgroup}, make a band without instruments and name your first album.
+R0044 [truth_or_dare adult romantic] When did you realise you could no longer picture life without your partner?
+R0045 [truth_or_dare teen awkward] {selected_subgroup}, pose for an imaginary album cover and explain the meaning.
+R0046 [truth_or_dare teen chaotic] {selected_subgroup}, list school subjects from best to worst. Others pick the boldest ranking.
+R0047 [truth_or_dare teen chaotic] {selected_subgroup}, rap one line each about homework. Others crown a champion.
+R0048 [truth_or_dare teen funny] {selected_subgroup}, compare exam rituals: whose is the strangest?
+R0049 [truth_or_dare teen funny] {selected_subgroup}, sell school detention as an exclusive wellness retreat.
+R0050 [truth_or_dare normal awkward] {selected_subgroup}, smile like it's a school photo and hold for ten seconds.
+R0051 [truth_or_dare normal funny] {selected_subgroup}, pitch a new school subject that nobody could fail.
+R0052 [truth_or_dare teen chaotic] {selected_subgroup}, act out the school bell ringing in five different centuries.
+R0053 [truth_or_dare adult nostalgic] {selected_subgroup}, recreate the dance that ruled your school years. Others vote.
+R0054 [truth_or_dare normal funny] {selected_subgroup}, tell the others off gently, like a very patient teacher.
+R0055 [truth_or_dare adult deep] {player_name}, show {partner_name} a wordless apology with one optional kiss.
+R0056 [truth_or_dare teen wholesome] {selected_subgroup}, agree on a title for this friendship if it were a film.
+R0057 [truth_or_dare adult awkward] Each pair shows how they say goodnight when slightly annoyed. Others pick the chilliest.
+R0058 [truth_or_dare normal funny] {selected_subgroup}, show how each of you looks when homework appears.
+R0059 [truth_or_dare teen savage] {selected_subgroup}, assign each other roles in a disaster movie. Defend yours.
+R0060 [truth_or_dare adult awkward] Each partner shows the face they make when the other begins "so, funny story". Others compare.
+R0061 [truth_or_dare adult funny] Show your reaction if your crush suddenly sat down right beside you.
+R0062 [truth_or_dare adult nostalgic] Couples compare first impressions of each other's families by giving one film genre each.
+R0063 [truth_or_dare adult chaotic] {selected_subgroup}, improvise a cooking show where the hosts secretly hate each other.
+R0064 [truth_or_dare adult romantic] What quality in your partner shows most when you two are with other couples?
+R0065 [truth_or_dare normal funny] {selected_subgroup}, show how a penguin, a crab and a sloth would queue.
+R0066 [truth_or_dare teen mysterious] {selected_subgroup}, show one emoji each with your face. Others decode the sentence.
+R0067 [truth_or_dare teen funny] What would the prize be on a game show designed only to tempt you?
+R0068 [truth_or_dare teen funny] {selected_subgroup}, show how five different people react to a surprise test.
+R0069 [truth_or_dare adult deep] Give your love life a film title and explain how you want it to end.
+R0070 [truth_or_dare adult awkward] {selected_subgroup}, show how you exit a party without saying goodbye.
+R0071 [truth_or_dare adult romantic] Show {partner_name} your face when you miss them, then explain it.
+R0072 [truth_or_dare teen awkward] {selected_subgroup}, show your unprepared face when the teacher picks you.
+R0073 [truth_or_dare teen chaotic] {selected_subgroup}, talk in movie-trailer voices about what happens after this game.
+R0074 [truth_or_dare adult funny] {player_name}, which film couple are you and {partner_name} honestly most like?
+R0075 [truth_or_dare normal funny] {selected_subgroup}, show three ways to sit down like a king or queen.
+R0076 [truth_or_dare teen wholesome] {selected_subgroup}, when did your group show up for one of its own?
+R0077 [truth_or_dare adult awkward] {couple_1_player_2} and {couple_2_player_2}, describe your partner's kissing style as a movie genre. Accepted genre wins, two appeals mean a draw.
+R0078 [truth_or_dare adult spicy] {selected_subgroup}, do your best slow, dramatic movie entrance. Others score the heat.
+R0079 [truth_or_dare adult savage] {couple_1_player_1} and {couple_2_player_1}, explain why your partner is first voted off a cooking show. Kindest stinging roast wins, ties go to dessert.
+R0080 [truth_or_dare teen funny] {selected_subgroup}, describe one famous film badly. Others guess the title.
+R0081 [truth_or_dare adult funny] Make your partner guess a film from three sound effects only. Fewer sounds needed wins, equal tries move to cartoons.
+R0082 [truth_or_dare adult icebreaker] Partners show fingers for how many cups of tea or coffee the other drinks daily. Exact guess wins, two exact pairs toast.
+R0083 [truth_or_dare adult funny] Make up the name of your couple's reality show and act its opening titles. Judges are rivals. Better theme tune breaks ties.
+R0084 [truth_or_dare adult awkward] {couple_1_player_1} and {couple_2_player_1}, show how you act when your partner is right. Least graceful wins, two gracious ones draw.
+R0085 [truth_or_dare adult funny] Perform a group sneeze-and-blessing where each couple shows their household's usual response.
+R0086 [truth_or_dare adult funny] {player_name}, narrate how you met {partner_name} like a blockbuster film trailer.
+R0087 [truth_or_dare adult spicy] {couple_1_player_1} and {couple_2_player_1}, compliment your partner in a movie-trailer voice about a surprising body part. Sweetest wins, ties pick another.
+R0088 [truth_or_dare adult funny] Narrate another couple's evening as a cooking show, ending with the finished dish of their relationship.
+R0089 [truth_or_dare adult funny] All couples perform the same scene, "you forgot the milk", each in a different film style.
+R0090 [truth_or_dare adult awkward] {couple_1_player_1} and {couple_2_player_1}, show your dance floor move for impressing your partner. Partners vote for the rival, draws dance again.
+R0091 [truth_or_dare normal funny] {selected_subgroup}, narrate what the other players are doing like a nature show.
+R0092 [truth_or_dare adult funny] {couple_1_player_2} and {couple_2_player_2}, narrate your partner's sofa nap like a wildlife film. Partners rate it, higher wins, ties whisper on.
+R0093 [truth_or_dare normal funny] {selected_subgroup}, perform the opening music of a pretend show about your kitchen.
+R0094 [truth_or_dare adult funny] Which group activity exposes your weaknesses as a team faster than anything?
+R0095 [truth_or_dare normal funny] {selected_subgroup}, choose a team animal and show its victory noise.
+R0096 [truth_or_dare adult funny] {selected_subgroup}, give the eulogy for your shared commitment to going to the gym.
+R0097 [truth_or_dare adult icebreaker] First partners and second partners form two teams and name shared complaints in turns until one stalls.
+R0098 [truth_or_dare adult wholesome] Make a team crest for all couples present, each pair contributing one symbol and its meaning.
+R0099 [truth_or_dare teen funny] {selected_subgroup}, pick a team mascot that describes your sleep schedules.
+R0100 [truth_or_dare teen funny] {selected_subgroup}, name your dream trip on three. Matching pairs win.
+R0101 [truth_or_dare normal funny] {selected_subgroup}, name your sibling's habit at once. Matching answers win.
+R0102 [truth_or_dare adult spicy] First partners name what makes their other half irresistible in one word. Second partners match the words.
+R0103 [truth_or_dare adult chaotic] Couples build a pretend tent with arms and words, no contact. Describe it at once. Matching details win, ties pick who sleeps outside it.
+R0104 [truth_or_dare normal chaotic] {selected_subgroup}, do a slow-motion race across the room. The slowest winner wins.
+R0105 [truth_or_dare adult chaotic] Couples race to agree on an imaginary pet's name, job and crime-free hobby. First complete profile wins, ties adopt both.
+R0106 [truth_or_dare adult chaotic] Play rock-paper-scissors against your own partner until you have matched three times. Quickest couple wins, simultaneous means rematch.
+R0107 [truth_or_dare adult wholesome] Each couple chooses a team animal by silent miming. Agreement wins. Both agreeing means the animals must greet each other.
+R0108 [truth_or_dare adult chaotic] Each pair has ten seconds to agree on the villain of your household. Point at it together. Matching points score, ties name its crime.
+R0109 [truth_or_dare adult romantic] {couple_1_player_1} and {couple_2_player_1} write your partner's best quality on a slip. Read them aloud, widest smile wins, matching grins tie.
+R0110 [truth_or_dare adult funny] Pairs name animals that match each other, at the same moment. More matching answers in five tries wins, tie does the animal noises.
+R0111 [truth_or_dare adult wholesome] {couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} write your anniversary secretly. A matching pair wins. If both match, faster hands take it.
+R0112 [truth_or_dare adult icebreaker] One partner says a word, the other says the first thing back. Couples repeat until you match. Fewest tries wins, tie changes word.
+R0113 [truth_or_dare adult deep] Each of you writes what your partner needs after a bad day. Closer match wins, ties teach the other couple their trick.
+R0114 [truth_or_dare adult funny] {couple_1_player_1} and {couple_2_player_1}, coach your partner through making an imaginary bed like a drill sergeant. Toughest coach wins, ties inspect.
+R0115 [truth_or_dare adult deep] Both partners secretly name your biggest win as a team this year. Matching answers score. If nobody matches, couple with better reason wins.
+R0116 [truth_or_dare adult funny] {couple_2_player_1}, commentate like a sports final while {couple_2_player_2} ties an imaginary tie. Then {couple_1_player_1} calls {couple_1_player_2}. Better drama wins, tie replays.
+R0117 [truth_or_dare adult chaotic] {couple_1_player_1} invents a sport for the living room, {couple_1_player_2} referees. Rivals copy it. Better scorer wins, ties rewrite rules.
+R0118 [truth_or_dare adult icebreaker] Find two things in this room that match your partner's personality. First couple done wins, tie goes to the better explanation.
+R0119 [truth_or_dare teen chaotic] {selected_subgroup}, race to untie and retie one shoelace. Quickest tidy bow wins.
+R0120 [truth_or_dare adult mysterious] Silently pick a room of your home as your favourite. Couple one then couple two reveal. A match wins, double match doubles bragging.
+R0121 [truth_or_dare adult icebreaker] Couples race to line up by height of their childhood home floor number. First honest order wins, shared floors count as a tie.
+R0122 [truth_or_dare adult chaotic] Each partner shouts a holiday spot at the same time. Couple with a match or neighbouring countries wins, tie consults an imaginary map.
+R0123 [truth_or_dare adult wholesome] Write three words your partner would use for home. Count matches. Most wins, tie keeps one word as the house motto.
+R0124 [truth_or_dare adult mysterious] Each partner secretly picks one of left, right, up or down. Couples matching most in five rounds win, tie does a sixth.
+R0125 [truth_or_dare adult spicy] Pick a flavour that matches your partner's flirting and defend it. Rivals vote. Tastiest defence wins, ties order both.
+R0126 [truth_or_dare adult chaotic] Partners must answer "what are we having?" in the same made-up dish. Three tries. First match wins, no match means it stays a mystery.
+R0127 [truth_or_dare adult icebreaker] {couple_1_player_1} and {couple_1_player_2} say your favourite season together on three, then {couple_2_player_1} and {couple_2_player_2}. A match wins, two matches pick a month.
+R0128 [truth_or_dare adult funny] Each pair names a fruit, then a matching pet name from it. First sensible pet name wins, two sensible ones must be used all night.
+R0129 [truth_or_dare adult funny] Guess which table object your partner would rescue first. Partner places a finger on it. Matching touches score, double matches tie.
+R0130 [truth_or_dare teen funny] {selected_subgroup}, announce your own lives as a sleepy sports commentator.
+R0131 [truth_or_dare adult icebreaker] Couples race to find a shared letter in both first names and name a shared hobby with it. First wins, none means invent one.
+R0132 [truth_or_dare teen chaotic] {selected_subgroup}, narrate a football match where the ball is a hamster.
+R0133 [truth_or_dare adult wholesome] Make a two-person team cheer in thirty seconds that uses both names. Loudest clear cheer wins, ties perform together.
+R0134 [truth_or_dare teen funny] {selected_subgroup}, invent the sport of competitive napping and demonstrate one move.
+R0135 [truth_or_dare adult wholesome] Couples whisper a number of pets they want someday. Matching pair wins, two matches must name the first pet together.
+R0136 [truth_or_dare adult nostalgic] {couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} whisper the first film you watched as a couple. Matching pair wins, double mismatch loses only pride.
+R0137 [truth_or_dare normal funny] {selected_subgroup}, secretly pick 1 to 5 and reveal together. Matching numbers win.
+R0138 [truth_or_dare teen awkward] {selected_subgroup}, pretend to run into a teacher at the supermarket.
+R0139 [truth_or_dare adult funny] {couple_2_player_1} reads a grocery list as a love poem, then {couple_1_player_1} tries. Partners pick the swoonier one, split votes tie.
+R0140 [truth_or_dare adult funny] {selected_subgroup}, perform a relay rant about self-checkout machines without repeating complaints.
+R0141 [truth_or_dare adult chaotic] {selected_subgroup}, act as cats attending a serious company training day.
+R0142 [truth_or_dare normal chaotic] {selected_subgroup}, act like your chairs are a bus going over bumps.
+R0143 [truth_or_dare teen funny] {selected_subgroup}, perform a dramatic goodbye scene at a bus stop.
+R0144 [truth_or_dare normal funny] {selected_subgroup}, pretend the floor is deep snow and cross the room.
+R0145 [truth_or_dare normal chaotic] {selected_subgroup}, act out a whole storm using only hands and mouths.
+R0146 [truth_or_dare adult chaotic] {selected_subgroup}, be a wedding planner team whose client wants a circus theme.
+R0147 [truth_or_dare adult reckless] What opinion about weddings would start a fight between couples right here?
+R0148 [truth_or_dare adult reckless] {selected_subgroup}, deliver an unfiltered speech about weddings. Others judge the courage.
+R0149 [truth_or_dare adult awkward] Every couple says which of them would cry first at a wedding. Disagreeing pairs must present evidence.
+R0150 [truth_or_dare adult funny] Say the most heartfelt wedding vow you can to a spoon.
+R0151 [truth_or_dare adult deep] Do you want a marriage, or mostly a wonderful wedding party?
+R0152 [truth_or_dare adult chaotic] {selected_subgroup}, guess the price of a fancy wedding cake. Closest wins.
+R0153 [two_truths_and_a_lie adult nostalgic] Share three memories of a childhood hiding place, with one lie tucked inside.
+R0154 [two_truths_and_a_lie normal nostalgic] Share three memories of a favourite soft toy, hiding one lie.
+R0155 [two_truths_and_a_lie normal chaotic] Give the table two truths and one lie about cooking disasters you caused.
+R0156 [two_truths_and_a_lie adult funny] Give the table three claims about your cooking, hiding one complete lie.
+R0157 [two_truths_and_a_lie adult chaotic] Name two truths and a lie about kitchen experiments that nearly worked.
+R0158 [two_truths_and_a_lie normal funny] Present two truths and one lie about battles you lost against furniture.
+R0159 [two_truths_and_a_lie adult funny] {player_name}, two truths and one lie about your boldest moves in love.
+R0160 [two_truths_and_a_lie adult funny] Invent one lie and add two truths about competitions you took far too seriously.
+R0161 [two_truths_and_a_lie adult nostalgic] Recall two truths and invent one lie about your teenage idea of adulthood.
+R0162 [two_truths_and_a_lie adult funny] Deliver two truths and a lie about famous people you almost met.
+R0163 [two_truths_and_a_lie adult icebreaker] Say three things about your first pay, hiding one lie among them.
+R0164 [two_truths_and_a_lie adult chaotic] Mix two truths with one lie about plans that fell apart at the very last minute.
+R0165 [two_truths_and_a_lie teen funny] Present two truths and one lie about arguments you won with strange logic.
+R0166 [two_truths_and_a_lie adult awkward] Make two truths and a lie from your worst attempts at seeming relaxed.
+R0167 [two_truths_and_a_lie adult deep] Give two truths and one lie about fears you have quietly beaten.
+R0168 [two_truths_and_a_lie teen deep] Give three claims about how you have changed this year, hiding one lie.
+R0169 [two_truths_and_a_lie adult deep] With two truths and one lie, tell us about risks that quietly changed your life.
+R0170 [two_truths_and_a_lie teen deep] Times you changed your mind about someone's side: one lie, two truths.
+R0171 [two_truths_and_a_lie adult mysterious] Offer two truths and one lie about coincidences that still give you chills.
+R0172 [two_truths_and_a_lie normal mysterious] Make three claims about your dreams, with one of them a lie.
+R0173 [two_truths_and_a_lie adult chaotic] Three claims about group holidays you have survived, with exactly one lie.
+R0174 [two_truths_and_a_lie normal mysterious] Three claims about secrets you kept for a surprise, exactly one of them a lie.
+R0175 [two_truths_and_a_lie adult icebreaker] List two truths and a lie about unusual things you have collected.
+R0176 [two_truths_and_a_lie teen chaotic] Spin two truths and a lie about sleepovers that went completely off course.
+R0177 [two_truths_and_a_lie normal awkward] Offer two truths and a lie about costumes you wore and regretted.
+R0178 [two_truths_and_a_lie normal awkward] Deliver two truths and a lie about your first day somewhere new.
+R0179 [two_truths_and_a_lie adult mysterious] Describe three things your family never discusses, making one of them a lie.
+R0180 [two_truths_and_a_lie normal awkward] List two truths and a lie about times you waved, sang or spoke too early.
+R0181 [two_truths_and_a_lie adult icebreaker] Present two truths and a lie about hidden skills only an emergency would reveal.
+R0182 [two_truths_and_a_lie normal icebreaker] Say two truths and a lie about things you can do with your face.
+R0183 [two_truths_and_a_lie normal icebreaker] Tell three facts about your name or nickname, one of which is a lie.
+R0184 [two_truths_and_a_lie adult awkward] Tell us three stories of gifts you faked loving, one being a lie.
+R0185 [two_truths_and_a_lie adult awkward] Give us two truths and a lie about how someone once flirted with you.
+R0186 [two_truths_and_a_lie normal funny] Tell us two truths and a lie about foods you refused as a toddler.
+R0187 [two_truths_and_a_lie normal deep] Say three things that once frightened you, with one lie mixed in.
+R0188 [two_truths_and_a_lie teen mysterious] Secrets about how you play games: offer two truths and a lie.
+R0189 [two_truths_and_a_lie normal chaotic] About haircuts done at home, serve two truths and one lie.
+R0190 [two_truths_and_a_lie normal nostalgic] Name two truths and a lie about holidays that went unexpectedly sideways.
+R0191 [two_truths_and_a_lie normal funny] Mix two truths with one lie about what you do when nobody is home.
+R0192 [two_truths_and_a_lie adult nostalgic] Share two truths and one lie about rules your household treated as law.
+R0193 [two_truths_and_a_lie teen deep] Tell three things you once misjudged about someone, including one lie.
+R0194 [two_truths_and_a_lie normal awkward] Recall two truths and invent one lie about presents you pretended to love.
+R0195 [two_truths_and_a_lie adult icebreaker] Give two truths and one lie about jobs you secretly tried to get.
+R0196 [two_truths_and_a_lie adult mysterious] Serve two truths and one lie about secrets you have kept longer than a year.
+R0197 [two_truths_and_a_lie normal deep] Two truths, one lie: kind things you did that nobody saw.
+R0198 [two_truths_and_a_lie adult mysterious] Tell us two truths and one lie about rooms you were not meant to be in.
+R0199 [two_truths_and_a_lie adult chaotic] Spin two truths and one lie about the worst plan you ever made sound sensible.
+R0200 [two_truths_and_a_lie normal icebreaker] With two truths and a lie, tell us about prizes you have won.
+R0201 [two_truths_and_a_lie adult funny] Share two truths and a lie about things you have said to your reflection.
+R0202 [two_truths_and_a_lie normal funny] Spin two truths and a lie about your most unusual skill.
+R0203 [two_truths_and_a_lie teen mysterious] Make two truths and a lie about places at school with stories attached.
+R0204 [two_truths_and_a_lie normal nostalgic] Grown-ups, give two truths and one lie about your own school days.
+R0205 [two_truths_and_a_lie teen nostalgic] Describe three things from your old classroom, with one of them a lie.
+R0206 [two_truths_and_a_lie teen chaotic] Serve two truths and one lie about school trips that did not go to plan.
+R0207 [would_you_rather normal mysterious] Would you rather follow a trail of buttons or a trail of tiny footprints? (Buttons; Footprints)
+R0208 [would_you_rather adult deep] Would you rather have had a calmer childhood or a more interesting one? (Calmer; More interesting)
+R0209 [would_you_rather adult chaotic] Would you rather answer to a childhood nickname at work, or to your work title at home? (Nickname at work; Title at home)
+R0210 [would_you_rather adult savage] Would you rather find out your signature dish is tolerated, or your best story is skipped? (Dish tolerated; Story skipped)
+R0211 [would_you_rather normal savage] Would you rather have your drawing mistaken for a potato or your costume for a laundry pile? (Potato drawing; Laundry costume)
+R0212 [would_you_rather adult savage] Would you rather be banned from choosing films or banned from choosing restaurants by your friends? (No films; No restaurants)
+R0213 [would_you_rather teen chaotic] Would you rather have lessons outside every day or lunch that lasts two hours? (Outdoor lessons; Long lunch)
+R0214 [would_you_rather normal chaotic] Would you rather eat dinner under the table like a den or on the floor like a picnic? (Table den; Floor picnic)
+R0215 [would_you_rather normal chaotic] Would you rather let the youngest plan dinner or the oldest plan the games? (Youngest plans dinner; Oldest plans games)
+R0216 [would_you_rather adult funny] Would you rather host a dinner where nobody leaves, or one where nobody stops talking about parking? (Nobody leaves; Endless parking talk)
+R0217 [would_you_rather normal funny] Would you rather talk like a newsreader at dinner or like a nature narrator at bedtime? (Newsreader dinner; Narrator bedtime)
+R0218 [would_you_rather normal mysterious] Would you rather visit the house your parent grew up in at their age, or your own house in fifty years? (Parent's childhood home; Mine in fifty years)
+R0219 [would_you_rather adult reckless] Would you rather ask your crush out in front of friends, or ask their parent for help? (In front of friends; Ask their parent)
+R0220 [would_you_rather teen savage] Would you rather be roasted by your best friend or praised very awkwardly by your dad? (Roasted by friend; Awkward dad praise)
+R0221 [would_you_rather normal chaotic] Would you rather swap jobs with a parent for a day or swap bedtimes for a week? (Swap jobs; Swap bedtimes)
+R0222 [would_you_rather teen chaotic] Would you rather get a substitute parent or a substitute best friend for a day? (Substitute parent; Substitute friend)
+R0223 [would_you_rather adult savage] Would you rather be roasted kindly by a child or politely by an elderly relative? (By a child; By a relative)
+R0224 [would_you_rather adult wholesome] Would you rather plan a perfect day for your mum or be surprised by her plan for you? (Plan hers; Her plan for me)
+R0225 [would_you_rather teen mysterious] Would you rather discover your town hides a secret society or your grandma used to be a spy? (Secret society; Spy grandma)
+R0226 [would_you_rather normal mysterious] Would you rather discover a hidden talent in yourself or in a parent? (In me; In my parent)
+R0227 [would_you_rather teen wholesome] Would you rather make your parents proud quietly or your friends laugh loudly? (Proud parents; Laughing friends)
+R0228 [would_you_rather teen savage] Would you rather your cousins remember your worst tantrum or your worst haircut? (Tantrum; Haircut)
+R0229 [would_you_rather teen reckless] Would you rather debate your headteacher or compete against your parent on stage? (Debate the head; Stage contest)
+R0230 [would_you_rather normal deep] Would you rather be known for being fair or being generous? (Fair; Generous)
+R0231 [would_you_rather adult funny] Would you rather beat your partner at their best game, or their parent at theirs? (Beat my partner; Beat their parent)
+R0232 [would_you_rather adult funny] Would you rather your dating history become a board game or a school lesson? (Board game; School lesson)
+R0233 [would_you_rather teen funny] Would you rather your report card was delivered as a rap or as a weather forecast? (Rap; Weather forecast)
+R0234 [would_you_rather normal savage] Would you rather your parents tell your babyhood stories or your report card stories? (Baby stories; Report stories)
+R0235 [would_you_rather normal wholesome] Would you rather plant a tree you will climb one day or bake bread you eat today? (Plant the tree; Bake the bread)
+R0236 [would_you_rather normal funny] Would you rather keep a sheep in the bathroom or a goat in the car? (Bathroom sheep; Car goat)
+R0237 [would_you_rather normal mysterious] Would you rather find a tiny door in your bedroom or a ladder in your wardrobe? (Tiny door; Wardrobe ladder)
+R0238 [would_you_rather normal chaotic] Would you rather live in a house with a slide for stairs or nets for floors? (Slide stairs; Net floors)
+R0239 [would_you_rather adult wholesome] Would you rather inherit your friend's optimism or their ability to cook from nothing? (Optimism; Cooking from nothing)
+R0240 [would_you_rather normal chaotic] Would you rather wake up to a kitchen full of ducklings or a hallway full of bubbles? (Ducklings; Bubbles)
+R0241 [would_you_rather adult savage] Would you rather hear your friends' honest ranking of your cooking or your driving? (Cooking; Driving)
+R0242 [would_you_rather adult wholesome] Would you rather relive your happiest meal, or cook it for everyone here? (Relive it; Cook it for all)
+R0243 [would_you_rather adult wholesome] Would you rather learn your mum's secret recipe or your dad's secret story? (Secret recipe; Secret story)
+R0244 [would_you_rather normal mysterious] Would you rather find an old letter in the loft or an old map in a library book? (Loft letter; Library map)
+R0245 [would_you_rather normal chaotic] Would you rather have to do the weekly shop by guessing or cook by guessing? (Shop by guessing; Cook by guessing)
+R0246 [would_you_rather adult mysterious] Would you rather know why your first love really moved on, or never find out? (Know why; Never know)
+R0247 [would_you_rather normal awkward] Would you rather be praised in assembly for tidiness or for singing you never did? (For tidiness; For imaginary singing)
+R0248 [would_you_rather adult romantic] Would you rather be written into a song or painted badly with great devotion? (A song; Devoted bad painting)
+R0249 [would_you_rather normal savage] Would you rather your family voted your jokes "nice try" or your dancing "interesting"? (Jokes: nice try; Dancing: interesting)
+R0250 [would_you_rather normal funny] Would you rather have your stomach announce your hunger in words, or in song? (Spoken words; Sung aloud)
+R0251 [would_you_rather adult spicy] Would you rather get a slow dance in the kitchen or a bold compliment across a crowded room? (Kitchen dance; Bold compliment)
+R0252 [would_you_rather normal funny] Would you rather your shadow did a different dance or your reflection pulled faces? (Dancing shadow; Cheeky reflection)
+R0253 [would_you_rather teen savage] Would you rather your friends review your drawings or your dance moves with full honesty? (Drawings; Dance moves)
+R0254 [would_you_rather normal mysterious] Would you rather have a secret family recipe or a secret family dance? (Secret recipe; Secret dance)
+R0255 [would_you_rather normal funny] Would you rather laugh backwards or yawn so loudly the neighbours ask what happened? (Backward laugh; Giant yawn)
+R0256 [would_you_rather adult wholesome] Would you rather be someone's favourite neighbour or their favourite cousin? (Favourite neighbour; Favourite cousin)
+R0257 [would_you_rather teen savage] Would you rather be known as the group's alarm clock or the group's excuse maker? (Alarm clock; Excuse maker)
+R0258 [would_you_rather normal funny] Would you rather your lunchbox gave compliments or your alarm told riddles? (Kind lunchbox; Riddle alarm)
+R0259 [would_you_rather adult spicy] Would you rather your partner took charge of date night or followed your every wish? (They take charge; My every wish)
+R0260 [would_you_rather adult spicy] Would you rather have a whole night of compliments or one very daring whisper? (Night of compliments; One whisper)
+R0261 [would_you_rather adult funny] Would you rather your parents narrate your next date, or your boss grade it? (Parents narrate; Boss grades)
+R0262 [would_you_rather adult wholesome] Would you rather receive an apology you stopped expecting, or a thank you you never expected? (The apology; The thank you)
+R0263 [would_you_rather adult funny] Would you rather have every lie make you hiccup, or every crush make you sneeze? (Lies give hiccups; Crushes make me sneeze)
+R0264 [would_you_rather adult mysterious] Would you rather be impossible to read, or able to read one person perfectly? (Impossible to read; Read one person)
+R0265 [would_you_rather adult deep] Would you rather be remembered accurately or remembered a little better than you were? (Accurately; Slightly better)
+R0266 [would_you_rather adult deep] Would you rather your partner admired your mind or could not stop looking at you? (Admired my mind; Kept looking)
+R0267 [would_you_rather teen deep] Would you rather your friends admit they sometimes envy you or admit they worry about you? (Envy; Worry)
+R0268 [would_you_rather adult reckless] Would you rather admit you never liked a friend's favourite place, or keep going forever? (Admit it; Keep going)
+R0269 [would_you_rather teen deep] Would you rather have adults ask your opinion more or interrupt you less? (Ask me more; Interrupt less)
+R0270 [would_you_rather adult awkward] Would you rather laugh uncontrollably during a silence, or cry at a perfume advert with friends watching? (Laugh in silence; Cry at advert)
+R0271 [would_you_rather adult funny] Would you rather only give advice in rhymes, or only receive it from a puppet? (Rhyme my advice; Puppet advice)
+R0272 [would_you_rather adult savage] Would you rather play against a ruthless partner or alongside a hopeless one? (Ruthless rival; Hopeless teammate)
+R0273 [would_you_rather normal deep] Would you rather always know when someone needs help or always know what to say? (Know who needs help; Know what to say)
+R0274 [would_you_rather normal deep] Would you rather have one friend who always listens or five who always play? (One listener; Five players)
+R0275 [would_you_rather normal funny] Would you rather have to moo before answering or spin before sitting down? (Moo first; Spin first)
+R0276 [would_you_rather adult funny] Would you rather win the argument and apologise anyway, or lose it and be proven right later? (Win and apologise; Lose, proven right)
+R0277 [would_you_rather adult chaotic] Would you rather referee your two most competitive friends or be the prize they argue over? (Referee; Be the prize)
+R0278 [would_you_rather normal deep] Would you rather your family laughed more often or argued for a much shorter time? (More laughing; Shorter arguments)
+R0279 [would_you_rather teen deep] Would you rather learn to stay calm in any argument or to speak up in any room? (Stay calm; Speak up)
+R0280 [would_you_rather teen awkward] Would you rather be asked to repeat your wrong answer or be praised for someone else's? (Repeat mine; Praised for theirs)
+R0281 [would_you_rather adult reckless] Would you rather ask for a raise in front of this table or practise it on the grumpiest person here? (In front of all; On the grumpiest)
+R0282 [would_you_rather teen deep] Would you rather be excellent and lonely at something or average and surrounded by friends at it? (Excellent, alone; Average, together)
+R0283 [would_you_rather adult deep] Would you rather undo one thing you said or finally say one thing you held back? (Undo one; Say one)
+R0284 [would_you_rather teen funny] Would you rather have a backpack that complains or shoes that gossip? (Moaning backpack; Gossiping shoes)
+R0285 [would_you_rather teen wholesome] Would you rather save one brilliant day to replay or lend it to a friend having a bad one? (Replay it; Lend it)
+R0286 [would_you_rather adult romantic] Would you rather get a love letter with bad spelling or a perfect one someone helped write? (Bad spelling; Helped writing)
+R0287 [would_you_rather adult savage] Would you rather be told your taste in partners is predictable, or completely baffling? (Predictable; Baffling)
+R0288 [would_you_rather normal chaotic] Would you rather every spoon became a fork or every chair became a beanbag? (Only forks; Only beanbags)
+R0289 [would_you_rather normal wholesome] Would you rather have an extra hour of bedtime stories or an extra hour of morning cuddles? (Stories; Cuddles)
+R0290 [would_you_rather adult awkward] Would you rather have to finish a handshake you got wrong, or restart it from the beginning? (Finish it; Restart it)
+R0291 [would_you_rather teen deep] Would you rather be forgiven for something big or finally be believed about something small? (Forgiven; Believed)
+R0292 [would_you_rather adult mysterious] Would you rather discover your best friend is secretly famous, or secretly very rich? (Secretly famous; Secretly rich)
+R0293 [would_you_rather teen savage] Would you rather have your best excuse fail or your best joke get silence? (Excuse fails; Joke dies)
+R0294 [would_you_rather adult spicy] Would you rather have someone lean in every time you speak or blush every time you look? (Lean in; Blush)
+R0295 [would_you_rather normal deep] Would you rather be brave enough to try or patient enough to finish? (Brave to try; Patient to finish)
+R0296 [would_you_rather normal wholesome] Would you rather have breakfast made for you or make someone else's day with yours? (Get breakfast; Make theirs)
+R0297 [would_you_rather normal wholesome] Would you rather get a hand-drawn medal or a standing ovation at breakfast? (Drawn medal; Breakfast ovation)
+R0298 [would_you_rather normal savage] Would you rather have your sibling choose your outfit or your breakfast forever? (My outfit; My breakfast)
+R0299 [would_you_rather adult awkward] Would you rather be caught practising a breakup speech or a proposal speech? (Breakup speech; Proposal speech)
+R0300 [would_you_rather normal wholesome] Would you rather spend a rainy day building something or remembering things together? (Building; Remembering)
+R0301 [would_you_rather adult chaotic] Would you rather trust the group with your calendar for a month or your wardrobe for a week? (Calendar for a month; Wardrobe for a week)
+R0302 [would_you_rather normal deep] Would you rather be really good at cheering people up or at calming them down? (Cheering up; Calming down)
+R0303 [would_you_rather adult romantic] Would you rather be someone's calm after a long day or their reason to stay out? (Their calm; Their adventure)
+R0304 [would_you_rather adult romantic] Would you rather grow old with someone funny or someone calm? (Funny; Calm)
+R0305 [would_you_rather adult funny] Would you rather sigh like an opera singer or celebrate like a football commentator? (Operatic sighs; Commentator joy)
+R0306 [would_you_rather adult funny] Would you rather every chair squeaked for you, or every door refused you once? (Squeaky chairs; Stubborn doors)
+R0307 [would_you_rather adult romantic] Would you rather be chased a little, or be the one doing the chasing? (Be chased; Do the chasing)
+R0308 [would_you_rather adult spicy] Would you rather your partner be slightly jealous or completely unbothered when you get compliments? (Slightly jealous; Unbothered)
+R0309 [would_you_rather adult savage] Would you rather lose a friendly contest by one point or by a mile? (By one point; By a mile)
+R0310 [would_you_rather normal savage] Would you rather your sibling copied everything you said or corrected everything you said? (Copy me; Correct me)
+R0311 [would_you_rather adult deep] Would you rather have your patience doubled or your courage doubled for one year? (Patience; Courage)
+R0312 [would_you_rather adult awkward] Would you rather wave at your crush and miss, or answer their wave meant for someone else? (Wave and miss; Answer wrong wave)
+R0313 [would_you_rather adult mysterious] Would you rather learn who once had a crush on you here, or keep the mystery? (Learn who; Keep the mystery)
+R0314 [would_you_rather adult spicy] Would you rather be someone's secret crush for a year or their open obsession for a week? (Secret for a year; Obvious for a week)
+R0315 [would_you_rather adult chaotic] Would you rather swap wardrobes with the person on your left, or daily routines? (Wardrobes; Routines)
+R0316 [would_you_rather normal funny] Would you rather have a nose that glows in the dark or feet that squeak on floors? (Glowing nose; Squeaky feet)
+R0317 [would_you_rather adult romantic] Would you rather have a partner who remembers dates or one who remembers tiny details? (Remembers dates; Remembers details)
+R0318 [would_you_rather adult romantic] Would you rather repeat your first date exactly, or redo it knowing what you know now? (Repeat it; Redo it)
+R0319 [would_you_rather teen awkward] Would you rather be the only one dressed up for a theme day or the only one who forgot? (Only one dressed; Only one who forgot)
+R0320 [would_you_rather normal wholesome] Would you rather have one long day with your whole family or short visits every week? (One long day; Weekly visits)
+R0321 [would_you_rather teen awkward] Would you rather discover you have been mispronouncing your friend's surname or their town for years? (Their surname; Their town)
+R0322 [would_you_rather normal savage] Would you rather be the family's worst singer or its most dramatic one? (Worst singer; Most dramatic)
+R0323 [would_you_rather teen funny] Would you rather have to end every sentence politely or start each one dramatically? (Polite endings; Dramatic openings)
+R0324 [would_you_rather adult deep] Would you rather hear the truth that ends a friendship, or keep the friendship and never know? (Hear it; Keep the friendship)
+R0325 [would_you_rather adult spicy] Would you rather be teased all evening by your partner or do all the teasing yourself? (Be teased; Do the teasing)
+R0326 [would_you_rather adult deep] Would you rather be the friend people trust or the friend people find exciting? (Trusted; Exciting)
+R0327 [would_you_rather adult awkward] Would you rather explain your search for a gift failed, or give an obviously recycled one? (Admit I failed; Recycled gift)
+R0328 [would_you_rather normal wholesome] Would you rather be the family storyteller or the family fixer? (Storyteller; Fixer)
+R0329 [would_you_rather normal funny] Would you rather sneeze every time you fib or giggle every time you are told off? (Sneeze at fibs; Giggle when told off)
+R0330 [would_you_rather adult mysterious] Would you rather find a sealed letter from your past self or your future self? (Past self; Future self)
+R0331 [would_you_rather adult savage] Would you rather be known as the flaky friend or the friend who never stops planning? (Flaky; Over-planner)
+R0332 [would_you_rather adult savage] Would you rather lose to your sibling forever, or win only when they let you? (Lose forever; Only when allowed)
+R0333 [would_you_rather adult deep] Would you rather be forgiven quickly without a talk, or slowly after a real one? (Quickly, no talk; Slowly, with talk)
+R0334 [would_you_rather teen mysterious] Would you rather have one true prediction about your future or three about your friends'? (One about me; Three about them)
+R0335 [would_you_rather normal deep] Would you rather be great at starting friendships or at keeping them? (Starting; Keeping)
+R0336 [would_you_rather adult awkward] Would you rather get the giggles during a serious talk or hiccups during a sweet one? (Giggles when serious; Hiccups when sweet)
+R0337 [would_you_rather adult reckless] Would you rather pick tonight's topic of gossip, or be tonight's topic of gossip? (Pick it; Be it)
+R0338 [would_you_rather normal deep] Would you rather keep a happy memory perfectly or make a new one every week? (Keep one perfectly; A new one weekly)
+R0339 [would_you_rather adult awkward] Would you rather your partner hear your shower speeches, or see your mirror practice? (Shower speeches; Mirror practice)
+R0340 [would_you_rather adult wholesome] Would you rather get one heartfelt speech or a year of small kind jokes about you? (One speech; Year of jokes)
+R0341 [would_you_rather adult mysterious] Would you rather keep a secret room in your home, or a secret second name? (Secret room; Secret name)
+R0342 [would_you_rather teen deep] Would you rather be trusted with a huge secret or trusted with a huge job? (Huge secret; Huge job)
+R0343 [would_you_rather teen wholesome] Would you rather be the friend who plans the surprise or the friend who keeps it secret? (Plan it; Keep it secret)
+R0344 [would_you_rather adult mysterious] Would you rather know who here talks about you most, or what they say? (Who talks most; What they say)
+R0345 [would_you_rather normal awkward] Would you rather have everyone watch you learn to skate or learn to whistle? (Watch me skate; Watch me whistle)
+R0346 [would_you_rather adult chaotic] Would you rather let your sibling answer all personal questions for you, or your partner? (My sibling; My partner)
+R0347 [would_you_rather teen wholesome] Would you rather get a letter from your ten-year-old self or your thirty-year-old self? (Ten-year-old me; Thirty-year-old me)
+R0348 [would_you_rather adult deep] Would you rather be really understood by one person or warmly liked by everyone? (Understood by one; Liked by all)
+R0349 [would_you_rather adult savage] Would you rather be the one everyone teases or the one nobody thinks to tease? (Always teased; Never teased)
+R0350 [would_you_rather teen mysterious] Would you rather have a friend nobody understands or be that friend yourself? (Have one; Be one)
+R0351 [would_you_rather adult mysterious] Would you rather understand why people like you, or why some people do not? (Why they like me; Why some don't)
+R0352 [would_you_rather adult chaotic] Would you rather this group vote on your next job or your next hairstyle colour? (Next job; Next colour)
+R0353 [would_you_rather adult funny] Would you rather be crowned funniest by strict judges or kindest by a rigged vote? (Funniest, fairly; Kindest, rigged)
+R0354 [would_you_rather adult funny] Would you rather be the strategist who loses or the lucky fool who wins? (Losing strategist; Lucky winner)
+R0355 [would_you_rather adult romantic] Would you rather be surprised by a plan, or secretly help design the surprise? (Total surprise; Help design it)
+R0356 [would_you_rather normal wholesome] Would you rather invent a new hug or a new way to say goodnight? (New hug; New goodnight)
+R0357 [would_you_rather teen funny] Would you rather have to announce every sneeze or narrate every time you sit down? (Announce sneezes; Narrate sitting)
+R0358 [would_you_rather normal awkward] Would you rather trip while carrying a trophy or lose your voice during your own speech? (Trip with trophy; Lose my voice)
+R0359 [would_you_rather adult spicy] Would you rather be undone by someone's voice or by the way they concentrate? (Their voice; Their focus)
+R0360 [would_you_rather teen reckless] Would you rather tell your friends their band name is bad or agree to join the band? (Say it is bad; Join the band)
+R0361 [would_you_rather adult chaotic] Would you rather share a flat with the loudest person here or the most organised one? (Loudest; Most organised)
+R0362 [would_you_rather adult reckless] Would you rather tell your friend their new look is wrong, or praise it and watch them commit? (Tell them; Praise it)
+R0363 [would_you_rather adult reckless] Would you rather reveal your most recent crush or your most embarrassing rejection? (Recent crush; Worst rejection)
+R0364 [would_you_rather adult savage] Would you rather your friends describe you as high maintenance or easily replaced at quizzes? (High maintenance; Easily replaced)
+R0365 [would_you_rather normal wholesome] Would you rather be the one who makes the birthday cake or the one who hides the presents? (Make the cake; Hide presents)
+R0366 [would_you_rather normal awkward] Would you rather forget the words to your own party song or blow out the candles early? (Forget the words; Blow early)
+R0367 [would_you_rather normal funny] Would you rather have to bow to every adult or curtsy to every pet? (Bow to adults; Curtsy to pets)
+R0368 [would_you_rather normal mysterious] Would you rather understand babies or understand dogs for one afternoon? (Babies; Dogs)
+R0369 [would_you_rather normal chaotic] Would you rather your house rules were written by a toddler or a very strict cat? (Toddler rules; Cat rules)
+R0370 [would_you_rather normal mysterious] Would you rather know what your pet dreams about or what your house remembers? (Pet dreams; House memories)
+R0371 [would_you_rather adult wholesome] Would you rather be the person friends call with good news, or with bad news? (Good news; Bad news)
+R0372 [would_you_rather normal savage] Would you rather be called "the slow one" at cards or "the noisy one" at bedtime? (Slow at cards; Noisy at bedtime)
+R0373 [would_you_rather adult awkward] Would you rather forget your host's name or call them by their pet's name? (Forget it; Use the pet's name)
+R0374 [would_you_rather adult spicy] Would you rather be called gorgeous by a stylish friend or irresistible by your partner's smile? (Stylish praise; That smile)
+R0375 [would_you_rather teen deep] Would you rather be allowed to redo one school year or skip straight past one? (Redo one; Skip one)
+R0376 [would_you_rather teen funny] Would you rather have a commentator during exams or during arguments with your sibling? (During exams; During sibling fights)
+R0377 [would_you_rather teen funny] Would you rather every teacher knew your nickname or every friend knew your baby name? (Teachers know nickname; Friends know baby name)
+R0378 [would_you_rather normal chaotic] Would you rather let a squirrel pack your school bag or a puppy tidy your room? (Squirrel packs; Puppy tidies)
+R0379 [would_you_rather normal awkward] Would you rather your teacher saw your bedroom or your parents saw your school desk? (Teacher sees bedroom; Parents see desk)
+R0380 [would_you_rather teen mysterious] Would you rather know what teachers say in the staff room or what parents say after bedtime? (Staff room; After bedtime)
+R0381 [would_you_rather normal funny] Would you rather your parent did your school run dressed as a chicken or singing opera? (Chicken costume; Loud opera)
+R0382 [would_you_rather teen chaotic] Would you rather run the school for a day with your friends or with your family? (With friends; With family)
+R0383 [would_you_rather teen funny] Would you rather your mum join your class for a week or your headteacher join your dinner? (Mum in class; Headteacher at dinner)
+R0384 [would_you_rather teen chaotic] Would you rather keep a goldfish's memory for homework or an elephant's for embarrassment? (Goldfish for homework; Elephant for cringe)
+R0385 [would_you_rather teen mysterious] Would you rather learn why a friendship from primary school ended or leave it unexplained? (Learn why; Leave it)
+R0386 [would_you_rather teen mysterious] Would you rather find a hidden room in your school or a hidden level in your house? (School room; House level)
+R0387 [would_you_rather teen savage] Would you rather your sibling be your teacher or your boss? (Sibling teacher; Sibling boss)
+R0388 [would_you_rather normal awkward] Would you rather sing your homework answers to the class or act them out? (Sing them; Act them out)
+R0389 [would_you_rather adult chaotic] Would you rather let an ex-flatmate describe you, or a former teacher? (Ex-flatmate; Former teacher)
+R0390 [would_you_rather normal chaotic] Would you rather do chores as a slow-motion scene or like a cooking show? (Slow motion; Cooking show)
+R0391 [would_you_rather adult wholesome] Would you rather have a friend who shows up early to help or stays late to clean? (Early helper; Late cleaner)
+R0392 [would_you_rather teen reckless] Would you rather give a speech with no notes or join a talent show with one day's practice? (No-notes speech; One-day talent)
+R0393 [would_you_rather adult mysterious] Would you rather dream the same dream as your partner, or read theirs like a film review? (Share the dream; Read the review)
+R0394 [would_you_rather adult funny] Would you rather have a film trailer voice announce your entrances, or your excuses? (My entrances; My excuses)
+R0395 [would_you_rather teen reckless] Would you rather try out for a team you know nothing about or lead a club you just invented? (Unknown team; Invented club)
+R0396 [would_you_rather adult funny] Would you rather have your inner critic sound like a tired grandmother or a sports commentator? (Grandmother; Commentator)
+R0397 [would_you_rather teen awkward] Would you rather your parents chaperone your school trip in matching hats or sing on the coach? (Matching hats; Coach singing)
+R0398 [would_you_rather teen awkward] Would you rather wave at the whole bus by mistake or answer the register twice? (Wave at bus; Answer twice)
+R0399 [would_you_rather adult spicy] Would you rather kiss in the rain and catch a cold, or in the warm with an audience teasing? (Rain and a cold; Warm and teased)
+R0400 [would_you_rather normal awkward] Would you rather wear your pyjamas to a wedding or your wedding clothes to bed all week? (Pyjamas to wedding; Fancy clothes to bed)
+R0401 [would_you_rather adult awkward] Would you rather sit between your two exes at a wedding, or give the speech? (Sit between them; Give the speech)
+R0402 [would_you_rather adult chaotic] Would you rather move house with this group, or plan a wedding with this group? (Move house; Plan a wedding)
+R0403 [wrong_answers_only adult spicy] Wrong answers only: defend bins as the sexiest household chore.
+R0404 [wrong_answers_only adult chaotic] Wrong answers only: the fastest way to defrost a tense family dinner?
+R0405 [wrong_answers_only adult chaotic] Wrong answers only: how does your couple decide dinner? Act the process in twenty seconds. Most chaotic system wins, draws order twice.
+R0406 [wrong_answers_only adult reckless] Wrong answers only: how do you win over a partner's very protective aunt?
+R0407 [wrong_answers_only normal chaotic] Wrong answers only: the best way to wake a parent on Sunday.
+R0408 [wrong_answers_only teen funny] Wrong answers only: translate "we'll see" from parent language.
+R0409 [wrong_answers_only adult awkward] Wrong answers only: {couple_2_player_1} and {couple_1_player_1}, what should never be said to your partner's parents? Most painful wince wins.
+R0410 [wrong_answers_only normal awkward] Wrong answers only: how should you greet a relative you do not remember?
+R0411 [wrong_answers_only adult chaotic] Wrong answers only: why were {selected_subgroup} banned from the garden centre?
+R0412 [wrong_answers_only normal funny] Wrong answers only: describe, {selected_subgroup}, what a dentist does at lunch.
+R0413 [wrong_answers_only normal savage] Wrong answers only: name the real reason {sibling_name} takes so long in the bathroom.
+R0414 [wrong_answers_only normal awkward] Wrong answers only: why is {selected_subgroup} hiding behind the sofa?
+R0415 [wrong_answers_only adult savage] Wrong answers only: why does your partner take so long in the bathroom? Alternate theories. First dry mind loses, long chains tie.
+R0416 [wrong_answers_only adult spicy] Wrong answers only: what does "come over, I'll cook" really mean?
+R0417 [wrong_answers_only normal chaotic] Wrong answers only: act as guides, {selected_subgroup}, and explain our fridge.
+R0418 [wrong_answers_only adult savage] Wrong answers only: describe {player_name}'s cooking using only kind words that sound suspicious.
+R0419 [wrong_answers_only adult funny] Wrong answers only: what did your partner last buy that they "needed"? Pairs alternate guesses. Longest run without real items wins.
+R0420 [wrong_answers_only adult chaotic] Wrong answers only: advise, {selected_subgroup}, someone moving in with all of you.
+R0421 [wrong_answers_only adult chaotic] Wrong answers only: perform your couple's theme dance from your chairs, arms only. The least coordinated pair wins, ties encore.
+R0422 [wrong_answers_only normal funny] Wrong answers only: what is the moon up to during the day?
+R0423 [wrong_answers_only adult spicy] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, what does your partner mean by "we should talk"? Most alarming wins, ties discuss snacks.
+R0424 [wrong_answers_only adult spicy] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, plan your perfect date night as badly as possible. Least romantic wins, ties share blame.
+R0425 [wrong_answers_only adult reckless] Wrong answers only: suggest an opening line for meeting your partner's strictest uncle.
+R0426 [wrong_answers_only normal chaotic] Wrong answers only: how did {selected_subgroup} all meet each other?
+R0427 [wrong_answers_only adult awkward] Wrong answers only: what should you say when you walk into the wrong meeting?
+R0428 [wrong_answers_only adult reckless] Wrong answers only: what should you never admit on an anniversary?
+R0429 [wrong_answers_only normal funny] Wrong answers only: what do adults talk about when they say "quickly catching up"?
+R0430 [wrong_answers_only teen savage] Wrong answers only: why is {target_name} the designated group advisor?
+R0431 [wrong_answers_only adult awkward] Wrong answers only: what is the correct reaction to a present you already own?
+R0432 [wrong_answers_only normal savage] Wrong answers only: why is {player_name} always last to the table?
+R0433 [wrong_answers_only adult savage] Wrong answers only: why does {target_name} always have the best seat?
+R0434 [wrong_answers_only adult spicy] Wrong answers only: name the move that always gets a second date.
+R0435 [wrong_answers_only adult funny] Wrong answers only: which ancient wisdom do {selected_subgroup} live by?
+R0436 [wrong_answers_only teen awkward] Wrong answers only: apologise, {selected_subgroup}, for the thing you "did" last summer.
+R0437 [wrong_answers_only normal funny] Wrong answers only: give a safety briefing for Grandpa's armchair.
+R0438 [wrong_answers_only teen reckless] Wrong answers only: the best thing to say when asked why you were late.
+R0439 [wrong_answers_only normal savage] Wrong answers only: what award would this family definitely not win, and why?
+R0440 [wrong_answers_only normal chaotic] Wrong answers only: your plan for when the baby takes over the house.
+R0441 [wrong_answers_only adult funny] Wrong answers only: what do houseplants discuss after we go to bed?
+R0442 [wrong_answers_only normal funny] Wrong answers only: where does {selected_subgroup} go after bedtime?
+R0443 [wrong_answers_only adult savage] Wrong answers only: what would {sibling_name} put in your official biography?
+R0444 [wrong_answers_only adult reckless] Wrong answers only: give, {selected_subgroup}, a toast to your former bosses.
+R0445 [wrong_answers_only adult savage] Wrong answers only: explain {target_name}'s filing system to a brave visitor.
+R0446 [wrong_answers_only adult awkward] Wrong answers only: how do you break a silence you caused yourself?
+R0447 [wrong_answers_only adult reckless] Wrong answers only: {couple_2_player_1} and {couple_1_player_2}, give your partner a brutally wrong review. Partner who laughs most scores.
+R0448 [wrong_answers_only adult chaotic] Wrong answers only: your tips for building a wardrobe without ending the relationship?
+R0449 [wrong_answers_only normal funny] Wrong answers only: why does the dishwasher need such careful loading?
+R0450 [wrong_answers_only adult savage] Wrong answers only: what makes {selected_subgroup} such a catch?
+R0451 [wrong_answers_only adult savage] Wrong answers only: give our group's official motto for collapsed plans.
+R0452 [wrong_answers_only adult awkward] Wrong answers only: comfort a friend who waved at a mirror.
+R0453 [wrong_answers_only adult funny] Wrong answers only: {couple_2_player_1}, how long have you known your partner, and what have you learned? {couple_1_player_1} competes.
+R0454 [wrong_answers_only adult funny] Wrong answers only: where does all the missing confidence go on a Monday?
+R0455 [wrong_answers_only teen chaotic] Wrong answers only: where were {selected_subgroup} when the last biscuit vanished?
+R0456 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, read out the warranty terms for your partner. Strictest exclusions win, ties extend coverage.
+R0457 [wrong_answers_only normal funny] Wrong answers only: {selected_subgroup}, explain why the sky goes dark.
+R0458 [wrong_answers_only teen savage] Wrong answers only: what does {sibling_name} actually do all day?
+R0459 [wrong_answers_only adult chaotic] Wrong answers only: as plumbers, {selected_subgroup}, diagnose a marriage between two taps.
+R0460 [wrong_answers_only teen chaotic] Wrong answers only: as scientists, {selected_subgroup}, explain why socks disappear.
+R0461 [wrong_answers_only adult spicy] Wrong answers only: what is the most seductive way to discuss a tax form?
+R0462 [wrong_answers_only normal funny] Wrong answers only: what is the tooth fairy doing with all those teeth?
+R0463 [wrong_answers_only teen savage] Wrong answers only: give a tour of {player_name}'s excuses.
+R0464 [wrong_answers_only normal savage] Wrong answers only: name the one thing {selected_subgroup} are truly experts at.
+R0465 [wrong_answers_only normal funny] Wrong answers only: explain where all the lost socks have gone.
+R0466 [wrong_answers_only adult spicy] Wrong answers only: {selected_subgroup}, explain how to seduce a vending machine.
+R0467 [wrong_answers_only adult funny] Wrong answers only: which skill should be taught before anyone gets a flatmate?
+R0468 [wrong_answers_only adult spicy] Wrong answers only: where did {selected_subgroup} learn to flirt like that?
+R0469 [wrong_answers_only teen chaotic] Wrong answers only: your survival guide for a group project.
+R0470 [wrong_answers_only teen funny] Wrong answers only: what happens inside the staff room kettle?
+R0471 [wrong_answers_only adult savage] Wrong answers only: why does {selected_subgroup} never host anything?
+R0472 [wrong_answers_only adult funny] Wrong answers only: what is {player_name} thinking while they say "that's so interesting"?
+R0473 [wrong_answers_only normal awkward] Wrong answers only: recover after laughing during a very serious speech.
+R0474 [wrong_answers_only adult chaotic] Wrong answers only: how did this friend group survive so long?
+R0475 [wrong_answers_only teen chaotic] Wrong answers only: what are {selected_subgroup} planning with all those looks?
+R0476 [wrong_answers_only teen funny] Wrong answers only: which talent will make {selected_subgroup} millionaires?
+R0477 [wrong_answers_only adult awkward] Wrong answers only: how should you respond when someone says "we need to talk"?
+R0478 [wrong_answers_only teen awkward] Wrong answers only: what did {selected_subgroup} say to the principal?
+R0479 [wrong_answers_only adult spicy] Wrong answers only: when should {selected_subgroup} never wink at anyone?
+R0480 [wrong_answers_only adult funny] Wrong answers only: what do {selected_subgroup} actually do at work?
+R0481 [wrong_answers_only normal funny] Wrong answers only: announce why vegetables were invented.
+R0482 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_1}, list reasons your partner would fail a lie detector. {couple_2_player_1} outdoes it. Partners judge.
+R0483 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what is your partner's favourite thing about you? Most absurd answer wins.
+R0484 [wrong_answers_only adult spicy] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, name what instantly gets your partner's full attention. Funniest dull thing wins, ties add another.
+R0485 [wrong_answers_only adult chaotic] Wrong answers only: how did your couple solve its last disagreement? Each partner adds a line. Most outrageous peace treaty wins.
+R0486 [wrong_answers_only adult reckless] Wrong answers only: give a relationship seminar as a pair, one tip each. Worst advice that sounds confident wins, ties take questions.
+R0487 [wrong_answers_only adult chaotic] Wrong answers only: what is in your partner's secret drawer? Pairs alternate items until someone repeats. Longest nonsense list wins.
+R0488 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_1} and {couple_2_player_2}, why is your partner always right? Sneakiest backhanded reason wins.
+R0489 [wrong_answers_only adult savage] Wrong answers only: {couple_2_player_2}, read your partner's imaginary complaint about you. {couple_1_player_2} follows. Most dramatic wins, ties appeal.
+R0490 [wrong_answers_only adult awkward] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, what did your partner first say about your friends? Longest awkward silence wins.
+R0491 [wrong_answers_only adult funny] Wrong answers only: read your partner's horoscope for tonight. Best doom or glory reading wins, equal prophecies both come true.
+R0492 [wrong_answers_only adult chaotic] Wrong answers only: what happens if your partner is left in charge for a day? Build the catastrophe in turns. Bigger one wins.
+R0493 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_1}, why did your partner marry, date or keep you? {couple_2_player_1} competes. Biggest laugh wins, ties rematch.
+R0494 [wrong_answers_only adult chaotic] Wrong answers only: sell the rival couple a vacation inside your own home. Least tempting brochure wins, a tie books both.
+R0495 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what is your partner's hidden talent? Cheekiest answer wins, tie means a demo.
+R0496 [wrong_answers_only adult funny] Wrong answers only: name your future children's grumbles about you both. Pair with more believable nonsense wins, ties ground them.
+R0497 [wrong_answers_only adult savage] Wrong answers only: {couple_1_player_1} and {couple_2_player_2} describe their partner's morning routine as a disaster report. Partners crown the winner.
+R0498 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, give your partner's job its honest title. First partner to laugh loses, double grins tie.
+R0499 [wrong_answers_only adult chaotic] Wrong answers only: {couple_2_player_2} guesses what {couple_2_player_1} dreams about, then couple one. Weirdest dream wins, ties dream together.
+R0500 [wrong_answers_only adult chaotic] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} explain how you met, then {couple_2_player_1} and {couple_2_player_2}. Wilder origin story wins, ties merge them.
+R0501 [wrong_answers_only adult awkward] Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, introduce your partner at a job interview. Fastest rejection wins, ties get second round.
+R0502 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, translate your partner's grumpy sigh. The table's favourite wins, ties sigh again.
+R0503 [wrong_answers_only adult awkward] Wrong answers only: {couple_1_player_1}, react to a romantic surprise from {couple_1_player_2}. {couple_2_player_1} answers with {couple_2_player_2}. Worst reaction wins, ties gasp again.
+R0504 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, why does your partner own so much of one thing? Wildest theory wins, ties investigate.
+R0505 [wrong_answers_only adult awkward] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what does your partner do when you leave the room? Strangest sighting wins.
+R0506 [wrong_answers_only adult funny] Wrong answers only: why did the adults ever invent small talk?
+R0507 [wrong_answers_only adult reckless] Wrong answers only: announce your couple's new house rules as dictators. Rivals pretend to revolt. Calmest ruling pair wins.
+R0508 [wrong_answers_only teen chaotic] Wrong answers only: announce the new timetable designed by a five-year-old.
+R0509 [wrong_answers_only adult chaotic] Wrong answers only: announce something helpful just as everyone is leaving.
+R0510 [wrong_answers_only adult chaotic] Wrong answers only: pitch a couples retreat that would end every couple.
+R0511 [wrong_answers_only normal funny] Wrong answers only: invent, {selected_subgroup}, what fish think about all day.
+R0512 [wrong_answers_only teen funny] Wrong answers only: when did {selected_subgroup} invent the wheel?
+R0513 [wrong_answers_only adult spicy] Wrong answers only: {couple_1_player_2} and {couple_2_player_1}, how do you know your partner is flirting? Silliest clue wins, ties act it.
+R0514 [wrong_answers_only teen chaotic] Wrong answers only: act as historians, {selected_subgroup}, and explain this family.
+R0515 [wrong_answers_only adult awkward] Wrong answers only: how does {couple_1_player_1} say sorry? {couple_1_player_2} demonstrates, then {couple_2_player_2} demonstrates {couple_2_player_1}. Worst apology wins the round.
+R0516 [wrong_answers_only normal funny] Wrong answers only: what are {selected_subgroup} really doing when they whisper?
+R0517 [wrong_answers_only normal savage] Wrong answers only: describe {target_name}'s room as an estate agent.
+R0518 [wrong_answers_only adult reckless] Wrong answers only: how do you tell your best friend their partner plan is nonsense?
+R0519 [wrong_answers_only teen funny] Wrong answers only: tell us, {selected_subgroup}, what cows gossip about.
+R0520 [wrong_answers_only adult spicy] Wrong answers only: how can you tell someone is definitely into you?
+R0521 [wrong_answers_only adult funny] Wrong answers only: describe, {selected_subgroup}, a perfectly normal Tuesday together.
+R0522 [wrong_answers_only teen savage] Wrong answers only: describe, {selected_subgroup}, what makes your group so organised.
+R0523 [wrong_answers_only adult funny] Wrong answers only: reveal, {selected_subgroup}, the secret to a happy home.
+R0524 [wrong_answers_only adult spicy] Wrong answers only: reveal the secret to a truly irresistible wink.
+R0525 [wrong_answers_only teen funny] Wrong answers only: reveal, {selected_subgroup}, how Wi-Fi actually travels.
+R0526 [wrong_answers_only adult funny] Wrong answers only: explain why grown adults still need a birthday.
+R0527 [wrong_answers_only normal chaotic] Wrong answers only: teach us how to make a perfectly calm birthday party.
+R0528 [wrong_answers_only normal funny] Wrong answers only: translate what the dog means by that look.
+R0529 [wrong_answers_only adult awkward] Wrong answers only: tell us, {selected_subgroup}, what to whisper at a funeral for a goldfish.
+R0530 [wrong_answers_only adult funny] Wrong answers only: what does your boss do the moment the video call ends?
+R0531 [wrong_answers_only teen reckless] Wrong answers only: give, {selected_subgroup}, your advice for the first day of school.
+R0532 [wrong_answers_only normal chaotic] Wrong answers only: advise a penguin on its first day at school.
+R0533 [wrong_answers_only teen funny] Wrong answers only: why do teachers say the bell does not dismiss you?
+R0534 [wrong_answers_only teen awkward] Wrong answers only: how to react when your parent starts dancing at school.
+R0535 [wrong_answers_only teen funny] Wrong answers only: {selected_subgroup}, explain why homework exists.
+R0536 [wrong_answers_only teen awkward] Wrong answers only: explain to your teacher why your homework is in another language.
+R0537 [wrong_answers_only teen funny] Wrong answers only: invent the history behind your school's strangest rule.
+R0538 [wrong_answers_only teen chaotic] Wrong answers only: how to choose a film that pleases everyone.
+R0539 [wrong_answers_only teen savage] Wrong answers only: why did nobody else want {selected_subgroup} on their team?
+R0540 [wrong_answers_only adult chaotic] Wrong answers only: name the sport your couple would dominate and prove it. Least believable proof wins, ties share a fake medal.
+R0541 [wrong_answers_only adult reckless] Wrong answers only: {couple_1_player_1} coaches couple two on staying in love. {couple_2_player_1} coaches back. Worst wisdom wins.
+R0542 [wrong_answers_only normal chaotic] Wrong answers only: invent the rules of a brand new sport using a sponge.
+R0543 [wrong_answers_only adult awkward] Wrong answers only: how did {selected_subgroup} ruin the last wedding?
+R0544 [wrong_answers_only adult funny] Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, recite your partner's wedding vow. The most broken promise wins, ties renew with a bow.

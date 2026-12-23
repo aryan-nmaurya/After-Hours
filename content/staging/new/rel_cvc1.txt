@@ -1,0 +1,707 @@
+## dare cat=couple_vs_couple_competitions
+funny|1|{couple_1_player_1} and {couple_2_player_1}, guess your partner's shoe size. Closest wins, a tie means both bow.||couple
+funny|2|Guess how many minutes your partner needs to get ready. {couple_1_player_2} and {couple_2_player_2} judge honestly. Closest couple wins, tie replays.||couple
+wholesome|1|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} write your anniversary secretly. A matching pair wins. If both match, faster hands take it.||couple
+romantic|2|{couple_1_player_2} and {couple_2_player_2}, finish your partner's favourite phrase. Right wins the round, two rights share it.||couple
+savage|3|{couple_1_player_1}, do a ten-second impression of {couple_1_player_2} losing an argument. Then {couple_2_player_1} does {couple_2_player_2}. Higher score wins, tie goes again.||couple
+funny|2|{couple_1_player_1} hums a song for {couple_1_player_2} to name, then couple two tries. Fastest wins, tie means a duet.||couple
+nostalgic|2|{couple_1_player_1} and {couple_1_player_2} retell your first meeting, a sentence each, then {couple_2_player_1} and {couple_2_player_2}. Fewer contradictions wins, equal pairs both score.||couple
+funny|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} point without talking at your partner if they snore more. Couples that agree score, tie asks who hogs blankets.||couple
+chaotic|2|Couples build one sentence about love, one word each, alternating. Longest sensible sentence wins, tie goes to the funniest.||couple
+awkward|3|{couple_1_player_1} and {couple_2_player_1}, give a toast to your partner's worst habit. Biggest laugh wins, tie means both toast again.||couple
+wholesome|1|{couple_1_player_1}, shut your eyes and describe your partner's eye colour. Couple two follows. Better shade name wins, ties blink.||couple
+funny|1|{couple_1_player_1} and {couple_1_player_2} clap once in unison, backs turned. {couple_2_player_1} and {couple_2_player_2} answer. Cleanest clap wins, a tie tries two claps.||couple
+romantic|2|{couple_1_player_1} and {couple_2_player_1}, praise your partner without repeating a word. Longest run wins, tie shares the crown.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, draw your partner from memory in thirty seconds. {couple_1_player_2} and {couple_2_player_2} score the likeness. Ties redraw the nose.||couple
+chaotic|2|One partner describes a household object without naming it, the other guesses. Most guesses in a minute wins, tie adds ten seconds.||multi,couple
+spicy|3|{couple_1_player_2} and {couple_2_player_2}, deliver your best pick-up line to your own partner. Bigger blush wins, tie means round two.||couple
+funny|2|{couple_1_player_2}, act out how {couple_1_player_1} reacts to a spider, then {couple_2_player_2} does {couple_2_player_1}. The table picks the better act, draws replay.||couple
+deep|2|Both partners secretly name your biggest win as a team this year. Matching answers score. If nobody matches, couple with better reason wins.||couple
+reckless|3|{couple_1_player_1} and {couple_2_player_1}, serenade your partner with an invented chorus. Couples vote on rhyme. Tie ends in harmony.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, sell your partner to the room as a used car. Most imaginary bidders wins, tie brings a counter-offer.||couple
+icebreaker|1|Count to twenty as a couple, alternating, skipping multiples of three. Furthest pair wins, tie restarts backwards.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2} balance a spoon on a finger while partners recite pet names. Longest wins, tie switches hands.||couple
+romantic|2|{couple_1_player_1} and {couple_1_player_2} each write "our song" separately, then {couple_2_player_1} and {couple_2_player_2}. A matching couple wins, two matches must sing.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, name three things your partner claims to be good at. Honest nods score, tie asks the partner.||couple
+funny|1|Pairs fold one paper plane, each using one hand only. Longest flight wins, a tie flies again blindfolded by closed eyes.||multi,couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, hold a straight face while your partner tells their worst joke. Last to laugh wins, a double crack draws.||couple
+chaotic|2|{couple_1_player_1} and {couple_1_player_2} speak as one person, word by word, about your mornings. Couple two follows. Smoother pair wins, tie repeats.||couple
+wholesome|2|Guess the thing your partner would save first from a moving-house box pile. Correct scores. Both correct means a second treasure.||multi,couple
+funny|2|{couple_2_player_1} reads a grocery list as a love poem, then {couple_1_player_1} tries. Partners pick the swoonier one, split votes tie.||couple
+nostalgic|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} whisper the first film you watched as a couple. Matching pair wins, double mismatch loses only pride.||couple
+chaotic|2|Each partner writes a number from one to ten for tidiness, then guesses the other's. Smallest total error wins, tie compares sock drawers.||multi,couple
+funny|2|With eyes closed, {couple_1_player_1} and {couple_2_player_1} describe their partner's outfit. Most correct details wins, tie checks socks.||couple
+mysterious|2|Silently pick a room of your home as your favourite. Couple one then couple two reveal. A match wins, double match doubles bragging.||multi,couple
+romantic|3|{couple_1_player_2} and {couple_2_player_2}, whisper a reason you fancy your partner. Widest smile wins it, a tie whispers another.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, give a weather forecast for your partner's mood this week. Partners rate accuracy, equal ratings forecast next weekend.||couple
+chaotic|3|One partner gives drawing orders, the other draws blind with eyes shut. Couple whose house looks most like a house wins, ties add windows.||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, imitate your partner saying "I'm fine". Scariest version wins, a tie goes to the partners.||couple
+icebreaker|1|Find two things in this room that match your partner's personality. First couple done wins, tie goes to the better explanation.||multi,couple
+wholesome|2|{couple_1_player_1} and {couple_1_player_2} invent a silent handshake without touching. {couple_2_player_1} and {couple_2_player_2} must copy it. Uncopyable wins, a perfect copy ties.||couple
+funny|2|{couple_1_player_2} gives a museum tour of {couple_1_player_1}'s habits, then couple two answers. Best exhibit wins, tie opens a gift shop.||couple
+deep|3|Say what your partner was most worried about this month. Correct guess wins. If both couples are right, both pairs share a proud nod.||multi,couple
+funny|1|Pairs name animals that match each other, at the same moment. More matching answers in five tries wins, tie does the animal noises.||multi,couple
+spicy|3|{couple_1_player_1} and {couple_2_player_1}, give your best smoulder from across the table. Partners judge. Laughing disqualifies, double laughs draw.||couple
+chaotic|2|Couples negotiate a pretend holiday budget split in twenty seconds. First handshake between partners' words wins, both slow means no holiday.||multi,couple
+funny|2|{couple_2_player_1}, commentate like a sports final while {couple_2_player_2} ties an imaginary tie. Then {couple_1_player_1} calls {couple_1_player_2}. Better drama wins, tie replays.||couple
+romantic|2|List five dates you have had, alternating, no pauses over three seconds. Longest streak wins, tie plans a sixth date.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_2} are judges. Other two act out their partner's morning alarm routine. Funnier wins, split verdict ties.||couple
+funny|2|Stack coins in turns as a pair, no talking. Tallest tower after one minute wins, a tie counts the shinier coins.||multi,couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, recreate how you acted when you first liked your partner. Most awkward wins, tie replays slow motion.||couple
+wholesome|1|Without looking, guess what your partner has in their left pocket. Right guess wins, two empty pockets count as a tie.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, pitch a theme park ride about your partner. {couple_1_player_2} and {couple_2_player_2} join whichever queue they'd brave. Split queues tie.||couple
+nostalgic|2|{couple_1_player_1} names a gift {couple_1_player_2} gave, with the occasion, then couple two. Alternate until someone stalls. Tie after ten rounds.||couple
+savage|3|{couple_1_player_2}, say why {couple_1_player_1} is running late, in {couple_1_player_1}'s words. {couple_2_player_2} does the same for {couple_2_player_1}. Closer impression wins, tie hears excuses.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, tell your partner "time to leave" with only eyebrows. First partner to decode it wins, ties get harder messages.||couple
+mysterious|2|Each partner secretly picks one of left, right, up or down. Couples matching most in five rounds win, tie does a sixth.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1} argue that their partner is the real chef. Ten seconds each. Couple judges swap, tie means takeaway.||couple
+romantic|3|{couple_1_player_2} and {couple_2_player_2}, describe your partner's smile like a fancy food critic. Fanciest description wins, a tie adds tasting notes.||couple
+funny|1|Balance a paperback on your head and walk to your partner. Both partners take turns. Faster pair wins, a drop from each ties.||multi,couple
+chaotic|2|{couple_1_player_2} and {couple_2_player_2}, spell your partner's middle name backwards. First correct wins, no middle name means use surname.||couple
+deep|2|Say one way your partner changed you. The table picks the most surprising answer. That pair wins, a draw shares it.||multi,couple
+funny|2|{couple_1_player_1} mimes a chore, {couple_1_player_2} names who usually does it. Then couple two. Most mimes in a minute wins, tie ends folding.||couple
+wholesome|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} secretly rate today out of ten. The couple with closer numbers wins, a tie hears why.||couple
+awkward|3|{couple_1_player_1} and {couple_2_player_1}, show your dance floor move for impressing your partner. Partners vote for the rival, draws dance again.||couple
+chaotic|2|Sing your partner's name to any nursery tune, both couples at once. The pair still on tune wins, two wrecks tie.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, explain your partner's job as if to a five-year-old. Fewest corrections wins, tie goes to the best sound effect.||couple
+savage|3|{couple_1_player_2} lists what {couple_1_player_1} always loses, then couple two. Alternate until someone runs dry. Endless lists tie.||couple
+icebreaker|1|{couple_1_player_1} and {couple_1_player_2} say your favourite season together on three, then {couple_2_player_1} and {couple_2_player_2}. A match wins, two matches pick a month.||couple
+romantic|2|Write a two-line poem together, each writing one line unseen. The table picks the pair that fits best. Ties rhyme a third.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1} act as customer service for their partner's complaints. Calmest agent wins, two meltdowns draw.||couple
+chaotic|1|Touch nothing and no one: first pair to sit in exactly mirrored poses wins. A tie freezes until someone blinks.||multi,couple
+spicy|3|{couple_1_player_2} and {couple_2_player_2}, name the outfit your partner looks best in. A partner who agrees scores, double agreement earns two model walks.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, narrate your partner's sofa nap like a wildlife film. Partners rate it, higher wins, ties whisper on.||couple
+nostalgic|2|Each pair names the worst meal you cooked together. Faster agreement wins. If neither agrees, the table picks the sadder story.||multi,couple
+chaotic|3|{couple_1_player_1} and {couple_1_player_2} swap roles and argue about the thermostat, then {couple_2_player_1} and {couple_2_player_2}. Truer impressions win, draws turn it down.||couple
+wholesome|1|Thumbs up or down behind your back: would your partner like a surprise party? Couples guessing right score, two rights tie.||multi,couple
+funny|2|Invent a couple's workout without touching and demonstrate it. The other pair must follow. Whoever quits first loses, tie does cool-down.||multi,couple
+mysterious|3|{couple_1_player_1} writes what {couple_1_player_2} dreams of doing, then couple two. Partner reveals. Bullseye wins, two misses plan dreams aloud.||couple
+romantic|3|{couple_1_player_1} and {couple_2_player_1}, propose again in mime using one object. Partners judge the rival proposal. A tie gets two yeses.||couple
+funny|1|Fit as many partner-related words as you can from the letter your partner picks. Most in thirty seconds wins, tie takes a new letter.||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, demonstrate your partner's worst dance move. {couple_1_player_2} and {couple_2_player_2} may defend it. Loudest laugh wins, ties dance together.||couple
+chaotic|2|{couple_1_player_1} hides a coin in one fist and {couple_1_player_2} picks. Then couple two. Longer lucky streak wins, ties swap coins.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2} give a product review of their partner with star rating. Best written review wins, ties need a sequel.||couple
+deep|3|Name the moment you knew your partner was staying. The table picks the story that hits harder. If it cannot, both win.||multi,couple
+awkward|2|{couple_1_player_2} and {couple_2_player_2}, plan dinner with your partner in baby talk only. Longest without cracking wins, a tie orders dessert that way.||couple
+chaotic|2|Each partner shouts a holiday spot at the same time. Couple with a match or neighbouring countries wins, tie consults an imaginary map.||multi,couple
+wholesome|2|{couple_1_player_1} and {couple_2_player_1}, thank your partner for something tiny they never notice. Most surprised face wins, two surprises tie.||couple
+funny|2|{couple_2_player_1}, hold a press conference as famous {couple_2_player_2}, then {couple_1_player_1} plays {couple_1_player_2}. Rivals ask awkward questions. Fewer slips wins, ties end early.||couple
+icebreaker|1|Couples race to line up by height of their childhood home floor number. First honest order wins, shared floors count as a tie.||multi,couple
+chaotic|3|{couple_1_player_2} and {couple_2_player_2}, stare at your partner while they flatter you. Last to grin wins, double grin draws.||couple
+spicy|4|{couple_1_player_1} and {couple_2_player_1}, describe your ideal slow evening without saying "bed". First to say it loses, two clean stories tie.||couple
+funny|2|{couple_1_player_1} speaks, {couple_1_player_2} does the hand gestures from behind a chair. Explain your weekend. Then couple two, best sync wins.||couple
+nostalgic|2|{couple_1_player_2} and {couple_2_player_2}, name three places you kissed your partner, no city names. Most confirmed wins, ties keep the best one secret.||couple
+romantic|2|Each pair plans a free date in sixty seconds. The rival couple picks which they would steal. Two steals mean a double date.||multi,couple
+funny|2|Make up the name of your couple's reality show and act its opening titles. Judges are rivals. Better theme tune breaks ties.||multi,couple
+savage|3|{couple_1_player_1}, impersonate {couple_1_player_2} giving directions while lost. {couple_2_player_1} does {couple_2_player_2}. Rated partners decide, a tie asks for directions back.||couple
+chaotic|2|Guess a number from one to fifty your partner is thinking, using "higher" and "lower". Fewest tries wins, equal tries replay to hundred.||multi,couple
+wholesome|1|{couple_1_player_2} and {couple_2_player_2}, make your partner a crown from paper in one minute. Wearers vote on comfort, ties swap compliments.||couple
+awkward|3|{couple_1_player_1} and {couple_2_player_1}, say "I love you" in three accents. {couple_1_player_2} and {couple_2_player_2} must not laugh. Longest survivor wins, both surviving ties.||couple
+funny|1|Each pair names a fruit, then a matching pet name from it. First sensible pet name wins, two sensible ones must be used all night.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_1_player_2} alternate capital cities while couple two counts. Then reverse. Longer chain wins, equal chains move to rivers.||couple
+mysterious|2|Send your partner a one-word clue for a shared memory. Pair who names the memory first wins, ties trade the story.||multi,couple
+deep|2|Each of you writes what your partner needs after a bad day. Closer match wins, ties teach the other couple their trick.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, deliver a breaking news report about your partner's latest purchase. Juiciest headline wins, draws go live again.||couple
+romantic|1|{couple_1_player_2} and {couple_2_player_2}, tell your partner what colour they are and why. A partner who agrees scores, two agreements go to a table vote.||couple
+chaotic|3|{couple_1_player_1} and {couple_1_player_2} fake a tiny fight and make up in ten seconds, then {couple_2_player_1} and {couple_2_player_2}. Better makeup wins, ties encore.||couple
+funny|2|Guess which cartoon face your partner would be today and pull it. The partner accepts or refuses. Acceptance scores, double acceptance ties.||multi,couple
+wholesome|2|{couple_1_player_2} recalls what {couple_1_player_1} ate yesterday, then couple two tries. Fuller menu wins, two blanks share the shame fairly.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, explain why your partner is first voted off a cooking show. Kindest stinging roast wins, ties go to dessert.||couple
+icebreaker|1|One partner says a word, the other says the first thing back. Couples repeat until you match. Fewest tries wins, tie changes word.||multi,couple
+chaotic|2|Without speaking, arrange yourselves by who woke first today. Then plan who wakes first tomorrow. Faster pair wins, tie sets two alarms.||multi,couple
+spicy|3|{couple_1_player_1} and {couple_2_player_1}, give your partner a wink they must rate. Highest rating wins, tied winks go to slow motion.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, teach your partner an invented dance using only words. Closest performance to your plan wins, equal chaos ties.||couple
+nostalgic|2|Name the song that was everywhere when you got together. First pair agreeing wins, no agreement means both hum their guess.||multi,couple
+romantic|2|{couple_1_player_2} and {couple_2_player_2}, list what you would pack if your partner planned a surprise trip. Partner approves more items, ties unpack.||couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, apologise formally to your partner for something from last week. Table picks the sincerest, ties accept each other's.||couple
+chaotic|2|Pairs toss a cushion between partners while naming sweet nicknames. Repeat or drop ends your run. Longest wins, tie uses two cushions.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, describe your partner as a kitchen appliance. Partners choose whose insult-compliment is better, a split ties.||couple
+deep|3|Guess which childhood story your partner tells most. Partner confirms. Right guess wins, two right tell both stories in one minute.||multi,couple
+wholesome|1|Pairs clap a rhythm, one partner leads, one follows eyes shut. Longer rhythm copied wins, ties clap it together.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, open an imaginary disappointing present as your partner would. The face that fools more people wins, ties unwrap again.||couple
+chaotic|2|{couple_1_player_2} and {couple_2_player_2}, say the alphabet with a compliment on every fifth letter. Furthest without stalling wins, tie finishes at Z.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, tell us your partner's most dramatic illness performance, acted out. Better drama wins, ties let both patients bow.||couple
+mysterious|3|Each partner writes one thing the other does not know they noticed. More "how did you know" reactions wins, ties keep secrets.||multi,couple
+funny|1|{couple_1_player_1} and {couple_1_player_2} name your couple like a band, then {couple_2_player_1} and {couple_2_player_2}. Catchier name wins, a tie means a joint tour.||couple
+romantic|3|{couple_1_player_1} and {couple_2_player_1}, tell your partner the last time they looked irresistible. Fastest honest answer wins, both instant ties.||couple
+chaotic|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} sit back to back from your partner and draw a cat. The most similar pair wins, ties add whiskers.||couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, flirt with your partner using only tax or work words. Best line wins, ties file an extension.||couple
+funny|2|Guess your partner's weekend budget for fun. Closest without going over wins, both over means the table picks the braver guess.||multi,couple
+wholesome|2|Build a tower from anything on the table while only complimenting each other. Tallest wins, silence for five seconds knocks a point, ties stand.||multi,couple
+nostalgic|2|{couple_1_player_1} and {couple_1_player_2} reenact your first really long chat, then couple two. Table picks sweeter, equal sweetness ties.||couple
+spicy|3|{couple_1_player_2} and {couple_2_player_2}, say what your partner does that pleasantly distracts you. Reddest listener wins, two red faces share it.||couple
+chaotic|1|First couple to say a word each that together make a compound word wins. Both at once means do three more.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, coach your partner through making an imaginary bed like a drill sergeant. Toughest coach wins, ties inspect.||couple
+deep|2|Each pair names a rule that makes you work. The other couple votes which they will borrow. Two borrowed rules tie.||multi,couple
+chaotic|3|{couple_1_player_1} and {couple_1_player_2} add alternate lines to a fake story of how you met, then {couple_2_player_1} and {couple_2_player_2}. Longest without giggling wins, ties vote.||couple
+romantic|2|{couple_1_player_2} and {couple_2_player_2}, give an award speech thanking your partner, with play-off music from rivals. Longest survival wins.||couple
+funny|2|Guess what your partner said they wanted to be at eight. Partner reveals. Correct pair wins, tie requires both to act the jobs.||multi,couple
+savage|4|{couple_1_player_1} and {couple_2_player_1}, confess one thing you only pretend to like for your partner. Braver confession wins, ties negotiate.||couple
+icebreaker|1|Couples race to find a shared letter in both first names and name a shared hobby with it. First wins, none means invent one.||multi,couple
+wholesome|2|Describe your partner using three hand-drawn symbols. Rivals guess who is kind, funny or stubborn. More correct guesses wins, ties explain.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, perform your partner's morning voice and night voice. {couple_1_player_2} and {couple_2_player_2} score it, a draw needs the afternoon voice.||couple
+chaotic|2|{couple_1_player_2} and {couple_2_player_2}, hold a plank of silence: your partner tries to make you speak. Longest quiet wins, ties swap roles.||couple
+mysterious|2|One partner thinks of a shared place, the other gets five yes-no questions. Fewest questions wins, ties try a shared person.||multi,couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, describe your partner's kissing style as a movie genre. Accepted genre wins, two appeals mean a draw.||couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, run a pretend shop where your partner returns you. Best refund excuse wins, ties offer store credit.||couple
+funny|1|Without fingers, pairs pick up a paper slip between two pencils together. First to move it across the table wins, ties go longer.||multi,couple
+romantic|2|{couple_1_player_1} and {couple_2_player_1} write your partner's best quality on a slip. Read them aloud, widest smile wins, matching grins tie.||couple
+nostalgic|3|{couple_1_player_1} and {couple_2_player_1}, do your partner's face during your first argument. Partner judges truthfulness, two truthful faces tie.||couple
+deep|3|Guess your partner's answer to "what would you redo about this year". Closer guess wins, ties name one thing to keep instead.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, order an imaginary meal for your partner, fussy changes included. Fewest corrections wins, ties call the chef.||couple
+wholesome|1|Couples whisper a number of pets they want someday. Matching pair wins, two matches must name the first pet together.||multi,couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, write your partner's warning label. The table picks the most useful one, ties print both.||couple
+chaotic|2|Play rock-paper-scissors against your own partner until you have matched three times. Quickest couple wins, simultaneous means rematch.||multi,couple
+spicy|3|{couple_1_player_1} and {couple_2_player_1}, compliment your partner in a movie-trailer voice about a surprising body part. Sweetest wins, ties pick another.||couple
+chaotic|2|Make up a secret language of three words with your partner, then use it. Rivals decode. Harder code wins, two cracked codes tie.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, sell your partner's side of the bed like an estate agent. Highest pretend bid wins, ties include furniture.||couple
+awkward|2|{couple_1_player_2} and {couple_2_player_2}, read your partner a bedtime story about your own day. Better fake snore wins it, two snorers draw.||couple
+romantic|3|{couple_1_player_2} and {couple_2_player_2}, say what you would whisper on a tenth anniversary. Rivals vote on goosebumps, ties share the line.||couple
+icebreaker|1|Each partner holds up fingers for hours slept last night, at once. Couple with the closest hands wins, ties compare yawns.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, name every colour your partner wore this week. More days right wins, a tie goes to whoever recalls Monday.||couple
+wholesome|2|Couples swap stories of a kind thing your partner did for your family. The rival pair votes "aww" or "wow", split votes mean both win.||multi,couple
+funny|2|{couple_1_player_1} must keep a teaspoon on the nose while {couple_1_player_2} asks questions. Then couple two. More answers wins, ties use forks.||couple
+mysterious|2|Draw the symbol your partner would choose for your family crest. Partner approves or rejects. Approval wins, two approvals merge crests.||multi,couple
+deep|2|{couple_1_player_2} and {couple_2_player_2}, say a sentence your partner uses that calms you. Partners guess it, faster wins, equal speed both score.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, perform your partner parking a car badly. Rivals judge drama, ties add the reversing beeps.||couple
+chaotic|2|Pairs have ten seconds to agree who is captain, then captain gives silly orders. Couple that obeys five wins, ties swap captains.||multi,couple
+funny|1|Make your partner guess a film from three sound effects only. Fewer sounds needed wins, equal tries move to cartoons.||multi,couple
+romantic|2|Each pair describes a perfect rainy Sunday together, alternating details. First contradiction ends it. Longer description wins, ties stay indoors.||multi,couple
+nostalgic|2|{couple_1_player_2} and {couple_2_player_2}, repeat the first compliment your partner gave you. Partner confirms. Accurate wins, forgotten ones are reinvented.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, guess how often your partner says "actually" per story, then ask for one. Closest wins, ties demand a sequel.||couple
+chaotic|2|{couple_1_player_1} invents a sport for the living room, {couple_1_player_2} referees. Rivals copy it. Better scorer wins, ties rewrite rules.||couple
+romantic|3|{couple_2_player_1} and {couple_1_player_1}, give your partner a new title fit for royalty. They accept the grander one, ties rule jointly.||couple
+funny|1|Pairs take turns saying words that rhyme with a partner's name. Last to find a rhyme wins, ties try the surname.||multi,couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, ask your partner out as if you were fifteen. The sweeter in-character "yes" wins, two yeses tie.||couple
+wholesome|2|Write three words your partner would use for home. Count matches. Most wins, tie keeps one word as the house motto.||multi,couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, narrate your partner's thought process at a menu. Rivals time it. Longer believable rambling wins, ties order.||couple
+funny|2|Each pair performs a silent sitcom scene called "who left this here". Table scores timing. Higher wins, equal pairs get a spin-off.||multi,couple
+deep|3|{couple_1_player_1} and {couple_2_player_1}, name your partner's hardest year and what got them through. Truer answer wins by partner verdict, ties share a smile.||couple
+chaotic|2|Partners must answer "what are we having?" in the same made-up dish. Three tries. First match wins, no match means it stays a mystery.||multi,couple
+romantic|2|{couple_1_player_1} and {couple_1_player_2} take turns finishing "we are best when". Rivals follow. First pause over three seconds loses.||couple
+funny|2|Guess which table object your partner would rescue first. Partner places a finger on it. Matching touches score, double matches tie.||multi,couple
+nostalgic|2|Recreate how you stood the first time someone introduced you as a couple. Rivals judge believability, ties hold it until someone laughs.||multi,couple
+icebreaker|1|{couple_1_player_1} and {couple_2_player_1}, introduce your partner as if to a new neighbour. Most surprising fact wins, ties add one more.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, make your partner say "banana" without saying it yourself. Quickest trick wins, two stubborn partners mean a draw.||couple
+wholesome|1|Each couple chooses a team animal by silent miming. Agreement wins. Both agreeing means the animals must greet each other.||multi,couple
+spicy|4|{couple_1_player_2} and {couple_2_player_2}, tell your partner what you noticed first about them physically. Braver honesty wins, ties add the second.||couple
+mysterious|3|One partner draws a clue to a private joke. The other explains it without details. Faster recognition wins, ties stay secret forever.||multi,couple
+funny|2|{couple_1_player_1}, be {couple_1_player_2} on hold with a company, growing crosser. {couple_2_player_1} copies for {couple_2_player_2}. Better sigh wins, tie replays the music.||couple
+chaotic|2|Pairs invent a new holiday only for the two of you. Name, food and one rule in thirty seconds. Rivals pick, ties celebrate both.||multi,couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, show how you act when your partner is right. Least graceful wins, two gracious ones draw.||couple
+deep|2|Each partner names something the other does better. Couple whose answers surprise both wins, ties thank each other out loud.||multi,couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, give three chapter titles from your partner's autobiography. Funnier contents page wins, ties get a second edition.||couple
+funny|1|Pairs have one minute to make each other laugh using only vowels. Faster laugh wins, a double laugh instantly ties.||multi,couple
+romantic|2|{couple_2_player_1} and {couple_2_player_2} list things you do "only with each other". Couple one answers back. Longer list wins, ties keep one private.||couple
+nostalgic|2|{couple_1_player_1} and {couple_2_player_2}, tell how your partner looked on an important day. Partners correct mistakes. Fewest corrections wins, ties toast it.||couple
+chaotic|3|{couple_1_player_1} and {couple_1_player_2} trade favourite phrases and chat using them, then {couple_2_player_1} and {couple_2_player_2}. Longest unbroken chat wins, ties swap again.||couple
+funny|2|Guess whether your partner would rather assemble furniture or plan a party. Then act it out. Right guess wins, two right judge acting.||multi,couple
+wholesome|2|{couple_1_player_2} and {couple_2_player_2}, name a tiny habit of your partner you would miss. The room picks softer, ties share a sigh.||couple
+spicy|3|Pick a flavour that matches your partner's flirting and defend it. Rivals vote. Tastiest defence wins, ties order both.||multi,couple
+funny|2|{couple_2_player_1} and {couple_1_player_1}, make your partner's most used sound. {couple_2_player_2} and {couple_1_player_2} guess its meaning. Better translation wins, ties add another.||couple
+mysterious|2|Without speaking, both partners touch the table where "our spot" would be on a map. Closest fingers win, ties name the place.||multi,couple
+icebreaker|1|Each pair names one thing you both bought and never used. Quickest agreement wins, two quick ones vote on the dustier.||multi,couple
+awkward|3|{couple_1_player_1} and {couple_2_player_1}, rehearse how you would ask your partner for a whole weekend alone. Smoothest pitch wins, ties get approval.||couple
+chaotic|2|Couples build a pretend tent with arms and words, no contact. Describe it at once. Matching details win, ties pick who sleeps outside it.||multi,couple
+romantic|2|{couple_1_player_1} and {couple_2_player_1}, describe how your partner smells when ready to go out, poetically. Partners rate it, ties spray imaginary perfume.||couple
+funny|1|{couple_1_player_2} and {couple_2_player_2}, give your partner directions to the kettle with eyes closed. Clearest route wins, ties add a detour.||couple
+deep|3|Each partner writes what "a good year" looks like. Couple whose visions overlap most wins, ties promise one shared item.||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, do your partner's "I told you so" face. Rivals award smugness points, ties let the partners demonstrate.||couple
+wholesome|2|Make a two-person team cheer in thirty seconds that uses both names. Loudest clear cheer wins, ties perform together.||multi,couple
+funny|2|Pairs estimate how long one minute lasts, counting silently together. Partner says stop. Closest to sixty wins, ties try ninety.||multi,couple
+nostalgic|2|{couple_1_player_2} and {couple_2_player_2}, mime the worst hairstyle your partner has admitted to. Partners confirm, better mime wins, ties reveal their own.||couple
+romantic|3|{couple_1_player_1} and {couple_2_player_1}, explain why you would pick your partner again. Fifteen seconds. Rivals vote sincerity, ties are beautiful and stand.||couple
+chaotic|2|One partner counts aloud randomly to distract while the other recites your address backwards. Faster accurate couple wins, ties use postcode.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, act out your partner discovering you finished their snack. Rivals rate the betrayal. Draws reenact forgiveness.||couple
+icebreaker|1|Partners show fingers for how many cups of tea or coffee the other drinks daily. Exact guess wins, two exact pairs toast.||multi,couple
+spicy|3|{couple_1_player_1} and {couple_2_player_1}, share a compliment you've been saving for your partner. Most speechless listener wins, two speechless ties.||couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, use your partner's full name to ask them to do dishes. Quicker surrender wins, two rebels draw.||couple
+wholesome|2|{couple_1_player_1} and {couple_1_player_2} name three people who root for your relationship. Couple two next. Faster agreement wins, ties raise a wave.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, pitch your partner's snoring as a showroom product. Rivals pick what they'd buy, split buyers mean a tie.||couple
+chaotic|2|Pairs choose a secret signal in ten seconds, then use it during small talk. Rivals try to spot it. Unspotted wins, both spotted tie.||multi,couple
+mysterious|3|Each partner guesses the other's secret small ambition for this house. Closest wins, ties agree to try one this month.||multi,couple
+deep|2|{couple_1_player_2} and {couple_2_player_2}, say what your partner taught you about patience. Table picks the realer one, ties count double.||couple
+romantic|2|{couple_1_player_2} and {couple_2_player_2}, give the toast your partner would make at your fiftieth. Partners grade it, equal grades deliver it together.||couple
+funny|1|Partners face each other and name breakfast foods without smiling. First smile loses the round, last serious pair wins.||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, name the hill your partner will defend forever. Partner defends it live. Better defence wins the pair.||couple
+nostalgic|2|Each pair recalls a time you got lost together. Rival couple picks the bigger disaster. Equal disasters both earn a medal.||multi,couple
+chaotic|2|Couples race to agree on an imaginary pet's name, job and crime-free hobby. First complete profile wins, ties adopt both.||multi,couple
+awkward|2|{couple_1_player_2} and {couple_2_player_2}, speak to your partner only in questions for one minute. Longest run wins, two full minutes draw.||couple
+funny|2|{couple_1_player_1}, say {couple_1_player_2}'s latest complaint in their voice. Then {couple_2_player_1} does {couple_2_player_2}. First correct impression wins, ties complain together.||couple
+wholesome|1|Make a pair portrait with objects from the table. Rivals guess who is who. Clearer likeness wins, ties hang both.||multi,couple
+romantic|3|{couple_1_player_2} and {couple_2_player_2}, tell your partner the one sentence you hope they remember. Rivals pick, a tie keeps both.||couple
+spicy|4|{couple_1_player_1} and {couple_2_player_1}, describe a date you would plan after the guests leave, keeping it classy. Most tempted partner wins.||couple
+funny|2|Pairs make a jingle for your household's most annoying appliance. Catchiest wins, ties must sing it twice.||multi,couple
+deep|3|Each partner says what they are proud of the other for. Speak at once, then repeat what you heard. Most accurate repeat wins.||multi,couple
+chaotic|2|{couple_1_player_1} must whisper a silly sentence down a chain: partner, rival, rival. Then couple two. Closest final version wins, ties decode.||couple
+icebreaker|1|Each pair names a thing you disagree on that is harmless. The quickest pair to name it wins, ties debate ten seconds.||multi,couple
+funny|2|Act out your couple's typical goodbye at a party. Rivals time it. The longer goodbye wins, a tie means nobody ever leaves.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, draw your partner's Saturday in three boxes. {couple_1_player_2} and {couple_2_player_2} guess the plot, ties add a fourth box.||couple
+romantic|2|{couple_2_player_1} and {couple_2_player_2}, finish each other's sentences about your future. Couple one follows. More smooth finishes wins, ties continue.||couple
+chaotic|2|Each pair has ten seconds to agree on the villain of your household. Point at it together. Matching points score, ties name its crime.||multi,couple
+## five cat=couple_vs_couple_competitions
+funny|2|{couple_1_player_1}, name 3 things your partner says before leaving home. {couple_2_player_1} next. Partner vetoes fakes, most true wins.||couple
+chaotic|2|{couple_1_player_2} and {couple_2_player_2}, name 3 excuses your partner uses to skip exercise. Faster clean list wins, ties stretch.||couple
+competitive|2|{couple_1_player_1} and {couple_1_player_2} alternate to name 3 films you both finished, then {couple_2_player_1} and {couple_2_player_2}. First pair without a pause wins.||couple
+awkward|2|{couple_2_player_1}, name 3 things your partner does while pretending to listen. Then {couple_1_player_1}. Longer guilty grin decides ties.||couple
+funny|1|{couple_1_player_2} and {couple_2_player_2}, name 3 foods your partner refuses while rivals count down. Zero mistakes wins, equal errors tie.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, name 3 times your partner was confidently wrong. Faster wins. A tie lets partners appeal.||couple
+reckless|3|{couple_1_player_2}, name 3 rival-couple habits you would borrow. Then {couple_2_player_2}. Couple that gets more blushes wins.||couple
+icebreaker|1|Each pair must name 3 hobbies they could share, without repeating rivals. Couple finishing first wins, ties try hobbies to quit.||multi,couple
+chaotic|2|Name 3 animals your partner could be on Monday, while they act each one. Couple two follows. Best three performances win.||multi,couple
+funny|2|{couple_1_player_1} and {couple_1_player_2}, name 3 shops you argued in, alternating. Couple two answers with car rides. Speed breaks ties.||couple
+competitive|2|{couple_1_player_1} and {couple_2_player_1}, shut your eyes and name 3 colours your partner is wearing. Most correct wins, tie goes to socks.||couple
+funny|2|{couple_2_player_2}, name 3 words your partner mispronounces. {couple_1_player_2} goes after. Partner repeating one adds a point to rivals.||couple
+chaotic|3|{couple_1_player_2} picks a letter for {couple_1_player_1}, who must name 3 loving nicknames. Same letter for {couple_2_player_1}. Faster wins, draws take Z.||couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, name 3 things your partner finds attractive about you. Partner nods or not. Most nods wins.||couple
+icebreaker|1|Without consulting, both partners name 3 weekend plans. Couple with the most overlap wins, no overlap means a surprise plan.||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, name 3 ways your partner reacts to losing. Rivals pick the truer list, ties demonstrate live.||couple
+competitive|2|{couple_1_player_1} names 3 birthdays in your partner's family. {couple_2_player_1} answers for theirs. Partners check dates, ties name ages.||couple
+funny|1|Name 3 things on your fridge door from memory, one partner starting each. The other couple doubts one, a fair doubt steals it.||multi,couple
+chaotic|2|Relay it: {couple_2_player_1}, name 3 rooms, then your partner names a mess in each. Couple one copies. Quicker chain wins.||couple
+reckless|2|Stand up and name 3 reasons your couple should win this game. Rivals interrupt once. Most convincing wins, ties share a trophy.||multi,couple
+funny|2|{couple_1_player_2}, name 3 songs your partner sings wrong. They must sing one. Couple two repeats. Funnier chorus settles ties.||couple
+competitive|3|{couple_1_player_1} and {couple_1_player_2} alternate naming 3 chores you did this week, then {couple_2_player_1} and {couple_2_player_2}. Longer undisputed list wins, ties tidy something.||couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, name 3 compliments you gave this month. Partner verifies each. All three verified wins, ties add one right now.||couple
+icebreaker|2|{couple_1_player_2} and {couple_2_player_2}, name 3 people your partner would invite to a tiny dinner. Point per match, ties add a dessert guest.||couple
+funny|2|Give your partner five seconds to name 3 gadgets you wasted money on. Rival couple too. Fastest confession wins.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, name 3 sounds your partner makes at night. Rivals pick the most believable set, ties perform in stereo.||couple
+savage|3|{couple_2_player_2}, name 3 things your partner "was just about to do". {couple_1_player_2} follows. Loudest partner protest wins it.||couple
+funny|2|{couple_1_player_2} claims {couple_1_player_1} can name 3 of {couple_1_player_2}'s favourite things, and {couple_2_player_2} says the same of {couple_2_player_1}. Zero errors wins, ties raise it to six.||couple
+competitive|2|{couple_1_player_1}, name 3 countries your partner wants to visit. Then couple two. More approved answers wins, ties pick a flag colour.||couple
+chaotic|2|Name 3 things you could both shout in a queue. Pairs shout alternately. Couple still going after three rounds wins.||multi,couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, name 3 signs your partner wants a kiss. Partner rates accuracy. Higher wins, ties skip the demo.||couple
+funny|1|Using one word each, partners name 3 sandwich names that describe their relationship. Table picks tastier. Ties eat nothing and smile.||multi,couple
+icebreaker|1|{couple_1_player_1} and {couple_2_player_1}, name 3 numbers that matter to your couple and explain one. Faster wins, ties let rivals pick the best story.||couple
+savage|3|{couple_2_player_1} and {couple_1_player_1}, name 3 things your partner is secretly competitive about. Rivals judge the most savage.||couple
+competitive|2|Freeze-frame: name 3 things your partner touched on this table. Rivals watched. More confirmed touches wins, ties replay next turn.||multi,couple
+chaotic|2|While your partner tickles the air near your ear, name 3 capitals. No contact. Couple with fewer giggles wins.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_2}, name 3 things your partner keeps "for later". Rival partners judge hoarding. Bigger pile wins.||couple
+reckless|3|{couple_1_player_2} and {couple_2_player_2}, name 3 things you want more of from your partner. Partner approves, most yeses wins, ties pick one tonight.||couple
+competitive|2|Each partner holds up fingers while naming 3 board or card games. Mismatched finger counts lose. Last synced pair wins.||multi,couple
+funny|2|{couple_1_player_2}, name 3 things your partner reads aloud for no reason. Couple two replies. Better voices break ties.||couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, name 3 moments you pretended to like a gift. Calmest listening partner wins it, two calm faces tie.||couple
+icebreaker|2|Name 3 tastes you share and 3 you dread, partners alternating. Couple completing both lists first wins, ties trade one.||multi,couple
+chaotic|3|{couple_1_player_1} and {couple_2_player_1}, name 3 crimes your partner commits against the dishwasher. The partner pleads. Guiltier verdict wins.||couple
+funny|2|Rivals pick a season. Name 3 things your partner wears, eats or moans about then. Fastest complete set wins.||multi,couple
+competitive|2|{couple_2_player_2}, name 3 facts about your partner's first job. {couple_1_player_2} next. Partner marks them, ties name a boss.||couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, name 3 topics your partner lectures on uninvited. Partners start one, longest lecture wins, ties overlap.||couple
+chaotic|2|Back to back with your partner, both name 3 pizza-free dinner ideas aloud. Matching ideas score. Most matches wins.||multi,couple
+funny|1|{couple_1_player_1}, name 3 items in your partner's bag or wallet. Then {couple_2_player_1}. Partner checks, right answers decide, ties stand.||couple
+awkward|3|{couple_1_player_1} and {couple_2_player_1}, name 3 moods your partner has and each warning sign. Rivals vote most useful, draws swap survival tips.||couple
+icebreaker|1|{couple_1_player_2} and {couple_2_player_2}, name 3 things you learned about your partner this year. Freshest fact wins the tie.||couple
+competitive|3|Alternate with your partner to name 3 pet names you would ban. Rival couple hisses at repeats. Cleanest run wins.||multi,couple
+funny|2|Name 3 things your partner does faster than you. They may argue one. Couple with no argument wins, two peaceful pairs draw.||multi,couple
+chaotic|2|Count backwards from your partner's age while they name 3 animals. Swap. Couple finishing both without errors wins.||multi,couple
+savage|3|{couple_2_player_1}, name 3 reasons your partner would fail as a spy. {couple_1_player_1} replies. Partners vote for the other's list.||couple
+reckless|2|{couple_1_player_2} and {couple_2_player_2}, name 3 rules you'd add to the rival couple's home. More accepted wins, ties impose one each.||couple
+funny|2|Whisper to the rivals what your partner will say. Partner then names 3 comfort items. Couple with more predictions wins.||multi,couple
+competitive|2|{couple_1_player_1} and {couple_2_player_2}, name 3 ways your partner says no without saying it. Faster wins, ties mime one.||couple
+awkward|2|Name 3 things that happened on your worst date together. If never, invent nothing: name your shakiest day. Quicker honest pair wins.||multi,couple
+icebreaker|1|Partners take turns to name 3 local places you both like. Rivals shout "boring" once. Couple surviving with more wins.||multi,couple
+chaotic|3|{couple_1_player_2}, name 3 noises your partner makes getting out of a chair. {couple_2_player_2} competes. Best imitation settles it.||couple
+funny|2|{couple_1_player_1} and {couple_2_player_1}, name 3 laws your partner would pass as ruler of the house. Fewest vetoes wins, ties crown both.||couple
+competitive|2|{couple_1_player_1} and {couple_2_player_1}, name 3 ways your partner is different since year one. Partner approves, most approvals wins.||couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, name 3 gifts that would make your partner fake a smile. Best demonstrated smile wins, equal smiles tie.||couple
+funny|2|{couple_1_player_2} and {couple_2_player_1}, name 3 things your partner swears they will fix. Older unfixed promise wins ties.||couple
+chaotic|2|Partners name 3 ways to wake each other, one holding the others' attention by humming. Rivals score clarity, ties hum louder.||multi,couple
+awkward|3|Name 3 things about you that your partner's family noticed first. Partner confirms. Most confirmations wins, ties call it family.||multi,couple
+competitive|2|{couple_2_player_1} and {couple_1_player_1}, name 3 things your partner has a strong opinion on. Partner states agreement. Perfect set wins.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, name 3 signs your partner is hungry and dangerous. Rivals rate threat level, ties share snacks.||couple
+reckless|2|Each pair must name 3 flaws you secretly find sweet. Couple whose partner looks most touched wins, ties swap one more.||multi,couple
+icebreaker|1|Both partners name 3 things you would teach the other couple. They pick one lesson to hear, and that pair wins.||multi,couple
+## rapid cat=couple_vs_couple_competitions
+funny|2|Quick fire for {couple_1_player_1} and {couple_2_player_1}: partner's side of bed, worst chore, favourite mug. Partners mark, most right wins.||couple
+chaotic|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} answer at once: who cooks, plans, apologises? Most matching couple wins, ties add "who drives".||couple
+romantic|2|No thinking: first trip, first gift, first fight. {couple_1_player_2} and {couple_2_player_2} race, partner confirms, fastest correct pair wins.||couple
+competitive|2|Five quick choices about your partner, hands up left or right. Partner shows truth after. Most hits wins, ties take a sixth.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, three seconds each: your partner as a weather, vehicle and snack. Rivals vote, split votes tie.||couple
+savage|3|{couple_2_player_1}, rapid answers: partner's weakest skill, loudest habit, proudest nonsense. {couple_1_player_1} goes next. Cheekier set wins ties.||couple
+icebreaker|1|{couple_1_player_1} and {couple_1_player_2} answer on three: favourite meal, day and corner. Then {couple_2_player_1} and {couple_2_player_2}. Most identical wins, ties replay one.||couple
+spicy|3|Quick: partner's best look, best voice moment, best move to get your attention. Couple with most smiles wins, ties keep going.||multi,couple
+chaotic|2|Yes or no, ten seconds: {couple_1_player_2} answers for {couple_1_player_1}, then couple two. Partner buzzes wrong ones. Fewest buzzes wins.||couple
+competitive|1|Alternate quick answers: tea order, shirt size, preferred seat, usual bedtime. A pause passes to rivals, most points wins.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_2}, quickly give your partner a job title, a nickname and a warning. Partners pick the winner.||couple
+reckless|3|Race through: who said "I love you" first, who was more nervous, who flirted worse. Fastest honest pair wins, disputes tie.||multi,couple
+chaotic|2|{couple_1_player_1} and {couple_2_player_1}, answer only with animals: your partner tired, hungry, happy. Most partner approval wins, ties growl it out.||couple
+romantic|2|Say the first word that comes for your partner's hands, laugh and voice. Rival couple crowns the sweetest, ties get applause.||multi,couple
+competitive|2|{couple_2_player_2} has ten seconds: partner's eye colour, birth month, favourite drink, first pet. {couple_1_player_2} repeats. Accuracy wins.||couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, blurt what your partner always "almost" does. The louder protest wins the couple a point, ties protest again.||couple
+funny|1|Point, no words: who is louder, neater, hungrier, sillier? Couple agreeing on all four wins, three each goes to a fifth.||multi,couple
+icebreaker|2|Speed swap: {couple_1_player_1} asks couple two quick questions, then the reverse. Pair answering more in twenty seconds wins.||couple
+chaotic|2|One partner says hot or cold, the other names a matching date idea. Five rounds. Fewer stumbles wins, ties take warm.||multi,couple
+spicy|4|Fast answers: your partner's most tempting habit, outfit and sentence. {couple_1_player_2} and {couple_2_player_2} first. Boldest set wins.||couple
+competitive|2|{couple_1_player_1} and {couple_2_player_1}, whisper your partner's lucky number, film and dessert to a judge. All three right wins, ties guess colour.||couple
+funny|2|{couple_2_player_1} and {couple_1_player_1}, finish fast: "My partner's alarm is...", "their fridge rule is...". Funnier pair wins ties.||couple
+awkward|3|{couple_1_player_2} and {couple_2_player_2}, who in your couple snoozes, sulks and sings? Point together with your partners. Fewer arguments wins.||couple
+romantic|2|Three quick ones for both of you: best hour, best season, best room for talking. More matches wins, ties choose a song.||multi,couple
+chaotic|3|Answer as your partner would: "Where are my keys?", "Who left the light?", "Are we late?". Rivals score impressions, ties swap.||multi,couple
+competitive|2|{couple_1_player_2}, five facts about {couple_1_player_1} before {couple_2_player_2} finishes five about theirs. Wrong facts do not count.||couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, rate your partner's parking, packing and patience. {couple_1_player_2} and {couple_2_player_2} reveal their own ratings. Closest wins, ties debate.||couple
+icebreaker|1|Say together on three: a dream holiday, a dull holiday, a disaster holiday. Couple matching two or more wins, ties pack anyway.||multi,couple
+funny|2|Quick: if your partner were a sound, a day and a kitchen tool. {couple_2_player_2} against {couple_1_player_1}. Loudest laugh wins.||couple
+reckless|3|No pauses: name your partner's flaw, then turn it into a perk. {couple_1_player_1} and {couple_2_player_1}. Best spin wins.||couple
+chaotic|2|Couples shout answers in turns: things you say in bed that are about sleep. Longest run without repeating wins, ties yawn.||multi,couple
+romantic|3|{couple_1_player_2} and {couple_2_player_2}, lightning round: your partner's most romantic act, smallest kindness, best apology. Longest "aww" wins, ties share.||couple
+competitive|3|Buzzer game: {couple_1_player_1} says "beep", answers where partners met. Fastest beeper answering rival partner's job wins. Wrong answers freeze.||couple
+funny|2|Both pairs, one minute: who is the planner, packer, map reader and pillow thief? Quickest agreed set wins.||multi,couple
+awkward|2|{couple_1_player_1} and {couple_2_player_1}, finish fast: "My partner thinks I am ___ but I am ___." First agreed by partner wins.||couple
+icebreaker|1|{couple_1_player_2} and {couple_2_player_1}, quick: partner's first job, best subject at school, childhood hero. Partners mark, most ticks wins.||couple
+chaotic|2|Each pair alternates "love" and "annoy" items about the other, no gaps. Couple keeping rhythm longest wins, ties clap.||multi,couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, give your partner's best excuse, worst joke, weakest argument. Partners rebut in one word, better rebuttal wins.||couple
+competitive|2|Hands up race: partner asks sums about your shared life, like years together plus pets. First correct couple wins.||multi,couple
+spicy|3|Three fast ones: a look, a word and a place that make you melt. Couple whose partner guesses one first wins.||multi,couple
+funny|1|{couple_1_player_1} and {couple_2_player_1}, perform your partner's "five minutes", "nearly ready" and "not hungry". Table picks the truest, ties overlap.||couple
+romantic|2|{couple_2_player_2}, rapid fire: partner's comfort film, sweet habit, dream weekend. {couple_1_player_2} follows. Ties add a favourite memory.||couple
+chaotic|3|Truth at speed: who drops things, who forgets, who blames? Both partners point simultaneously. Disagreement gives rivals the point.||multi,couple
+icebreaker|2|Quickly agree on your couple's colour, motto and snack. The pair finished first and still friends wins.||multi,couple
+competitive|2|{couple_1_player_1} asks couple two: capital of Japan, seven times eight, their anniversary. Then swap. First to stumble loses, ties add spelling.||couple
+savage|4|Unfiltered and kind: your partner's most overrated skill, loved story and favourite opinion. Cheekiest set that stays sweet wins.||multi,couple
+funny|2|{couple_1_player_2} and {couple_2_player_2}, turn your partner into a film title, trailer line and rating. Best rating wins, equal stars tie.||couple
+reckless|2|Answer now: what would your partner do with a free Saturday, a mystery box, a surprise guest? Closest couple wins.||multi,couple
+awkward|3|{couple_2_player_1} and {couple_1_player_2}, three quick: your last sulk, your last sorry, your last soppy moment. Honest partner decides.||couple
+chaotic|2|Couple one asks one, couple two answers, swap without pause: any question about home. First hesitation loses the point, first to three wins.||multi,couple
+romantic|3|Speed hearts: say one thing you want to do again with your partner. Alternate until someone stalls. Longest couple wins.||multi,couple
+competitive|2|Estimate fast: steps from your bed to kettle, minutes to work, forks at home. Partner referees, nearest total wins.||multi,couple
+funny|2|{couple_1_player_1} and {couple_2_player_2}, instant: the emotion your partner's eyebrow shows, then act it. Partner approves, faster wins.||couple
+icebreaker|1|Favourite things ping-pong: partners swap sweet, salty, loud, quiet. Couple with more matches wins, ties pick "cosy".||multi,couple
+savage|3|{couple_1_player_1} and {couple_2_player_1}, make three quick accusations your partner will deny. Most confessions from your side wins, ties plead innocent.||couple
+chaotic|2|Each partner gets five seconds to spell the other's full name, both talking. Both right first wins, ties spell surname backwards.||multi,couple
+spicy|3|{couple_1_player_2} and {couple_2_player_2}, answer fast: what makes your partner blush? Prove it with one sentence. Pinker partner decides.||couple
+competitive|2|Alphabet dash: partners alternate A, B, C with things you have done together. Furthest letter in thirty seconds wins.||multi,couple
+funny|2|Say instantly who in your couple would win a staring contest, argument and nap race. Matching couples score, rivals break ties.||multi,couple
+romantic|2|{couple_1_player_1}, {couple_1_player_2}, {couple_2_player_1} and {couple_2_player_2} recall weather, clothes and first words when you met. The couple agreeing most wins.||couple
+awkward|2|{couple_2_player_1}, three speedy answers about your partner's in-laws' habits. {couple_1_player_1} follows. Fewest nervous laughs wins.||couple
+chaotic|2|Contradict me: rivals state a fact about your couple, you answer "yes and" instantly. Longest chain wins, ties stack.||multi,couple
+icebreaker|1|Guess your partner's answer to "beach, hill or sofa?" plus two more you invent. Most correct wins the round.||multi,couple
+competitive|2|{couple_1_player_1} and {couple_2_player_1}, shout your partner's favourite three artists, then their least. First clean six wins.||couple
+reckless|3|Lightning dare of words: one compliment, one tease, one promise in seven seconds. Partner picks which rival did better.||multi,couple
+funny|1|Sound round: make the noise your partner makes when pleased, confused and caught. Rivals match each to meaning.||multi,couple
+savage|3|{couple_1_player_2} and {couple_2_player_2}, rank your partner's cooking, driving and dancing in five seconds. Partners reorder, fewest swaps wins.||couple
+romantic|3|{couple_1_player_1} and {couple_2_player_2}, no thinking: a reason you stayed, a reason you smile, a reason you wait. Sweetest wins.||couple
+spicy|3|Quick-fire: best thing your partner says late at night, classy version only. Rivals vote. Draws both get a blush point.||multi,couple
+chaotic|2|Fast swap: {couple_2_player_1} names a problem, partner fixes it in five words. Couple one tries. Silliest working fix wins, ties stand.||couple
+## wrong cat=couple_vs_couple_competitions
+funny|2|Wrong answers only: {couple_1_player_1}, why did your partner marry, date or keep you? {couple_2_player_1} competes. Biggest laugh wins, ties rematch.||couple
+chaotic|2|Wrong answers only: {couple_1_player_1} and {couple_1_player_2} explain how you met, then {couple_2_player_1} and {couple_2_player_2}. Wilder origin story wins, ties merge them.||couple
+savage|3|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what is your partner's hidden talent? Cheekiest answer wins, tie means a demo.||couple
+spicy|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, what does your partner mean by "we should talk"? Most alarming wins, ties discuss snacks.||couple
+awkward|3|Wrong answers only: {couple_2_player_1} and {couple_1_player_1}, what should never be said to your partner's parents? Most painful wince wins.||couple
+reckless|3|Wrong answers only: give a relationship seminar as a pair, one tip each. Worst advice that sounds confident wins, ties take questions.||multi,couple
+funny|1|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, translate your partner's grumpy sigh. The table's favourite wins, ties sigh again.||couple
+chaotic|2|Wrong answers only: what is in your partner's secret drawer? Pairs alternate items until someone repeats. Longest nonsense list wins.||multi,couple
+savage|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_2} describe their partner's morning routine as a disaster report. Partners crown the winner.||couple
+awkward|2|Wrong answers only: how does {couple_1_player_1} say sorry? {couple_1_player_2} demonstrates, then {couple_2_player_2} demonstrates {couple_2_player_1}. Worst apology wins the round.||couple
+funny|2|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, give your partner's job its honest title. First partner to laugh loses, double grins tie.||couple
+chaotic|3|Wrong answers only: sell the rival couple a vacation inside your own home. Least tempting brochure wins, a tie books both.||multi,couple
+spicy|3|Wrong answers only: {couple_1_player_2} and {couple_2_player_1}, how do you know your partner is flirting? Silliest clue wins, ties act it.||couple
+funny|2|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, recite your partner's wedding vow. The most broken promise wins, ties renew with a bow.||couple
+savage|3|Wrong answers only: why does your partner take so long in the bathroom? Alternate theories. First dry mind loses, long chains tie.||multi,couple
+reckless|3|Wrong answers only: announce your couple's new house rules as dictators. Rivals pretend to revolt. Calmest ruling pair wins.||multi,couple
+chaotic|2|Wrong answers only: {couple_2_player_2} guesses what {couple_2_player_1} dreams about, then couple one. Weirdest dream wins, ties dream together.||couple
+awkward|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, what did your partner first say about your friends? Longest awkward silence wins.||couple
+funny|1|Wrong answers only: read your partner's horoscope for tonight. Best doom or glory reading wins, equal prophecies both come true.||multi,couple
+savage|3|Wrong answers only: {couple_1_player_1}, list reasons your partner would fail a lie detector. {couple_2_player_1} outdoes it. Partners judge.||couple
+chaotic|2|Wrong answers only: how does your couple decide dinner? Act the process in twenty seconds. Most chaotic system wins, draws order twice.||multi,couple
+spicy|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, name what instantly gets your partner's full attention. Funniest dull thing wins, ties add another.||couple
+funny|2|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, why does your partner own so much of one thing? Wildest theory wins, ties investigate.||couple
+awkward|2|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, introduce your partner at a job interview. Fastest rejection wins, ties get second round.||couple
+reckless|3|Wrong answers only: {couple_2_player_1} and {couple_1_player_2}, give your partner a brutally wrong review. Partner who laughs most scores.||couple
+chaotic|3|Wrong answers only: what happens if your partner is left in charge for a day? Build the catastrophe in turns. Bigger one wins.||multi,couple
+savage|3|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, read out the warranty terms for your partner. Strictest exclusions win, ties extend coverage.||couple
+funny|2|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what is your partner's favourite thing about you? Most absurd answer wins.||couple
+chaotic|2|Wrong answers only: name the sport your couple would dominate and prove it. Least believable proof wins, ties share a fake medal.||multi,couple
+awkward|3|Wrong answers only: {couple_1_player_1}, react to a romantic surprise from {couple_1_player_2}. {couple_2_player_1} answers with {couple_2_player_2}. Worst reaction wins, ties gasp again.||couple
+funny|1|Wrong answers only: what did your partner last buy that they "needed"? Pairs alternate guesses. Longest run without real items wins.||multi,couple
+savage|4|Wrong answers only: {couple_2_player_2}, read your partner's imaginary complaint about you. {couple_1_player_2} follows. Most dramatic wins, ties appeal.||couple
+spicy|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_1}, plan your perfect date night as badly as possible. Least romantic wins, ties share blame.||couple
+chaotic|2|Wrong answers only: how did your couple solve its last disagreement? Each partner adds a line. Most outrageous peace treaty wins.||multi,couple
+reckless|2|Wrong answers only: {couple_1_player_1} coaches couple two on staying in love. {couple_2_player_1} coaches back. Worst wisdom wins.||couple
+funny|2|Wrong answers only: name your future children's grumbles about you both. Pair with more believable nonsense wins, ties ground them.||multi,couple
+awkward|2|Wrong answers only: {couple_1_player_2} and {couple_2_player_2}, what does your partner do when you leave the room? Strangest sighting wins.||couple
+savage|3|Wrong answers only: {couple_1_player_1} and {couple_2_player_2}, why is your partner always right? Sneakiest backhanded reason wins.||couple
+chaotic|2|Wrong answers only: perform your couple's theme dance from your chairs, arms only. The least coordinated pair wins, ties encore.||multi,couple
+funny|2|Wrong answers only: {couple_2_player_1}, how long have you known your partner, and what have you learned? {couple_1_player_1} competes.||couple
+## dare cat=multi_couple_challenges
+wholesome|1|Every couple gives the pair on their left one honest compliment about how they treat each other.||multi,couple
+funny|2|All couples at once: act out how you leave a party, then vote on the slowest exit.||multi,couple
+chaotic|2|Go round the table building one love story, each couple adding a disaster and its rescue.||multi,couple
+romantic|2|Each couple creates a ten-word motto for the couple on their right to live by.||multi,couple
+funny|2|Each couple freezes as a film poster about another pair. The others guess who inspired it.||multi,couple
+spicy|3|In turn, each couple reveals the nickname they would never use in front of parents, or invents one.||multi,couple
+awkward|3|All first partners close their eyes and point to where their partner sits. Second partners quietly move seats first.||team
+icebreaker|1|Each couple introduces the couple beside them using only what they have noticed tonight.||multi,couple
+chaotic|2|All couples whisper one household rule to a chain, then see which rule arrives completely changed.||multi,couple
+funny|2|First partners form a choir and second partners conduct it. The song is about doing laundry.||team
+wholesome|2|Name one thing another couple does that you want to copy, then promise a date to try it.||multi,couple
+nostalgic|2|Arrange every couple in order of how long you've been together, without saying any numbers.||multi,couple
+funny|2|Each couple performs an advert selling their relationship to the others in fifteen seconds.||multi,couple
+romantic|2|Make a table-wide playlist: each couple hums the song that would open their story.||multi,couple
+savage|3|Couples take turns predicting how another pair will argue on the way home. That pair grades it.||multi,couple
+chaotic|2|Everyone's partner speaks for them for one full round. Correct yourself only with a finger wag.||multi,couple
+mysterious|2|Each couple agrees on one secret gesture. Use it during the next turn and see who spots it.||multi,couple
+funny|1|Build a single imaginary house together, each couple naming one room and its strict rule.||multi,couple
+deep|3|Each couple shares advice they wish they had heard in their first month together.||multi,couple
+awkward|2|Second partners reenact how first partners react to "can we talk". Guess who each one is playing.||team
+spicy|3|Every couple answers in a whisper what "a late night" means for you now, then announce both versions.||multi,couple
+wholesome|2|Raise an empty hand like a toast and name the couple here you'd trust with advice.||multi,couple
+funny|2|Couples mime a flat-pack assembly together. The others decide which marriage survives the instructions.||multi,couple
+chaotic|2|Count to thirty as a whole table, partners never speaking twice in a row. Restart on any clash.||multi,couple
+reckless|2|Each couple nominates one opinion on relationships and defends it against every other pair.||multi,couple
+romantic|3|All first partners say one thing they adore, and second partners guess which sentence belongs to theirs.||team
+funny|2|Act out your couple's personal weather system. Other pairs issue a forecast for the weekend.||multi,couple
+icebreaker|1|Without talking, couples sort themselves from early birds to night owls in one line.||multi,couple
+nostalgic|2|Each couple tells one tiny detail from their beginning that no one at the table knows.||multi,couple
+savage|3|First partners vote together on the most universal partner complaint. Second partners must defend themselves.||team
+chaotic|3|Build a factory of sounds at the table, each couple adding two noises on the beat.||multi,couple
+funny|2|Each couple gives their relationship a video game level name and describes the final boss.||multi,couple
+wholesome|2|Every couple writes a kind prediction for another pair and reads it like a fortune teller.||multi,couple
+spicy|4|Couples each describe their signature flirting move without demonstrating. The table names it like a wrestling finisher.||multi,couple
+awkward|3|All couples state the first thing they assumed about each other's relationship. Each pair rules true or false.||multi,couple
+funny|1|Play partner charades: one couple mimes another couple's habit, and everyone guesses which pair.||multi,couple
+deep|2|Go round: each pair names the hardest ordinary thing about sharing a life, then one fix.||multi,couple
+chaotic|2|Invent a table language for "I'm tired", "rescue me" and "good story". Couples must use it all game.||multi,couple
+romantic|2|Each couple completes "you feel like home when" and others guess who said which line.||multi,couple
+funny|2|Second partners hold a union meeting about their grievances. First partners negotiate one concession.||team
+mysterious|3|Every couple writes a fake memory and a real one. The table hunts for the invention.||multi,couple
+wholesome|1|Make a team crest for all couples present, each pair contributing one symbol and its meaning.||multi,couple
+savage|3|Couples award one another silly titles like "most likely to fake a yawn" and give acceptance speeches.||multi,couple
+icebreaker|1|Each partner names a talent of their other half, and the next couple must compete with a different one.||multi,couple
+reckless|3|Go round revealing one dating rule you broke for your partner. Nobody may judge aloud.||multi,couple
+funny|2|All couples perform the same scene, "you forgot the milk", each in a different film style.||multi,couple
+chaotic|2|Couples link stories without pausing: each new couple must start with the last word said.||multi,couple
+nostalgic|3|Each pair recreates the voice they used on each other in the first weeks. Rivals cringe fondly.||multi,couple
+romantic|2|Vote together on which couple here tells their story best, and ask them for the unedited version.||multi,couple
+spicy|3|First partners name what makes their other half irresistible in one word. Second partners match the words.||team
+awkward|2|Each couple must disagree politely about something trivial while everyone else scores the passive aggression.||multi,couple
+funny|2|Pretend the table is a homeowners' meeting. Each couple raises one petty motion and votes.||multi,couple
+deep|3|Couples in turn say what they used to believe about love, and what changed it.||multi,couple
+chaotic|2|All couples close eyes and hold up fingers for how often they say sorry weekly. Compare.||multi,couple
+wholesome|2|Each pair gives a thirty-second thank you to the couple who has taught them something.||multi,couple
+savage|3|Second partners impersonate first partners telling a long story. First partners interrupt to correct the facts.||team
+funny|1|Make every couple choose a cartoon pair they resemble. Others may overrule with evidence.||multi,couple
+icebreaker|1|Couples take turns naming something you share, like a hobby, until only one pair has something new.||multi,couple
+romantic|3|Each couple rates how mushy they are from one to ten, then the table sets the true number.||multi,couple
+mysterious|2|One couple leaves the story blank. Everyone guesses how they met before they reveal it.||multi,couple
+chaotic|3|Run a table auction: each couple bids imaginary chores for one another pair's best habit.||multi,couple
+funny|2|Couples form a queue and give marriage-style advice as very old people, one line each.||multi,couple
+spicy|3|Each couple names a date they'd recommend to the others, with one detail they keep to themselves.||multi,couple
+awkward|3|All couples state who initiates making up, pointing at the same moment. Explain any mismatch.||multi,couple
+wholesome|1|Do a round of applause for each couple's best quality, chosen by the pair sitting opposite.||multi,couple
+reckless|2|Every couple bans one phrase for the night. Whoever says another pair's banned phrase does their impression.||multi,couple
+funny|2|Second partners stage a silent protest against something first partners do. First partners guess the cause.||team
+nostalgic|2|Each couple names the oldest joke between them and attempts to explain it to outsiders.||multi,couple
+deep|3|Share one thing you nearly gave up on as a couple and what kept it going.||multi,couple
+chaotic|2|Appoint each couple a department of the household government and give a sixty-second budget speech.||multi,couple
+romantic|2|Every pair describes another couple's love in one gentle metaphor. That couple picks a favourite.||multi,couple
+savage|4|Couples vote openly on which pair bickers most entertainingly, then beg for a live sample.||multi,couple
+funny|2|Draw one couple portrait together, each person adding a single feature. The subjects rate it.||multi,couple
+icebreaker|1|Partners state each other's best party story in five words, and the table picks one to hear.||multi,couple
+mysterious|3|Couples silently agree on a number. The next pair guesses it from how long they look at each other.||multi,couple
+awkward|2|Each couple recreates their most formal polite voices as if meeting partners' bosses.||multi,couple
+chaotic|2|Switch to slow motion for one minute: every couple reacts to "the food is here".||multi,couple
+wholesome|2|Around the circle, finish "what I learnt from watching you two" for another couple.||multi,couple
+funny|1|Invent a couples' Olympics event tonight. Each pair adds one rule, then demonstrates from their chairs.||multi,couple
+spicy|3|All first partners reveal what their other half does that ends an argument fastest. Second partners react.||team
+reckless|3|Each couple asks another pair one bold, kind question. Answer it or offer a story instead.||multi,couple
+nostalgic|2|Couples compare first impressions of each other's families by giving one film genre each.||multi,couple
+deep|2|Go round stating what "support" looks like from your partner, then check if they knew.||multi,couple
+savage|3|Choose one couple to be interviewed as sworn enemies of chores. Other pairs are journalists.||multi,couple
+romantic|3|Each partner gives a one-line review of tonight's version of their other half.||multi,couple
+funny|2|Perform a group sneeze-and-blessing where each couple shows their household's usual response.||multi,couple
+chaotic|2|Couples trade a chore verbally: each explains their method, and the others vote it lawful or not.||multi,couple
+mysterious|2|Each couple nominates a topic they agree never to reopen. Others guess the winner of it.||multi,couple
+awkward|3|Every couple says which of them would cry first at a wedding. Disagreeing pairs must present evidence.||multi,couple
+wholesome|1|Couples create a silent thank-you signal for the host pair and perform it together.||multi,couple
+funny|2|Each pair brings a phrase only they use, and the whole table must slip it into sentences.||multi,couple
+icebreaker|1|First partners and second partners form two teams and name shared complaints in turns until one stalls.||team
+chaotic|3|All couples talk at once about their day for ten seconds, then repeat what a rival said.||multi,couple
+romantic|2|Compose a group poem about staying together, one line per couple, no line starting with "love".||multi,couple
+spicy|4|Each couple says what would be on the cover of their private romance novel, keeping it tasteful.||multi,couple
+savage|3|Every pair diagnoses another couple with a harmless made-up condition and prescribes a treatment.||multi,couple
+deep|3|Ask the longest-standing couple one question each. They must answer separately before comparing.||multi,couple
+funny|2|Each couple demonstrates how they share a narrow sofa, using only chairs and complaints.||multi,couple
+nostalgic|2|Couples name what they were like single, in one sentence each, and their partner adds "until".||multi,couple
+reckless|2|Stand as couples and declare the most unpopular thing you two agree on.||multi,couple
+wholesome|2|Each pair describes a tradition they invented. The table votes which to borrow for a month.||multi,couple
+funny|2|Couples interrogate each other like border officers about how well they know their own partner.||multi,couple
+chaotic|2|Play "yes, and" as couples planning one group trip. The first couple to say "no" hosts it.||multi,couple
+romantic|2|Every couple shares the last time they laughed until helpless, and tries to restart it.||multi,couple
+awkward|2|Each partner shows the face they make when the other begins "so, funny story". Others compare.||multi,couple
+mysterious|3|Couples write which pair they think will outlast everyone at karaoke night, then reveal and explain.||multi,couple
+icebreaker|1|Say a number of years. Each couple predicts what another pair will be doing by then.||multi,couple
+spicy|3|Each couple rates their own flirting out of ten, and another pair demands proof in one sentence.||multi,couple
+savage|3|Table court: one couple accuses another of being too sweet. Present evidence and a verdict.||multi,couple
+funny|1|Couples make a three-sound doorbell that describes them, and others guess the personality.||multi,couple
+deep|2|Each pair names something they're learning together right now, and one couple offers a tip.||multi,couple
+chaotic|2|Move through couples saying one item for a time capsule about tonight. Forget one and sing.||multi,couple
+wholesome|2|Give another couple an imaginary anniversary gift, described in detail, and watch their reaction.||multi,couple
+nostalgic|2|All couples act out the moment they realised they were officially together, in ten seconds.||multi,couple
+funny|2|A first partner starts a complaint and every other first partner adds to it. Second partners rebut.||team
+romantic|3|Couples each pick a word for the next year together, then reveal at the same time.||multi,couple
+reckless|3|Every pair tells the rest one thing they'd like to be asked about more often.||multi,couple
+awkward|3|Each couple confesses a plan they cancelled by pretending to be busy. Others rate the alibi.||multi,couple
+chaotic|2|Couples exchange their last harmless argument as a script. Another pair performs it back.||multi,couple
+funny|2|Elect a president couple for five minutes. They issue one decree per pair.||multi,couple
+icebreaker|1|Find the two couples with the most similar Sunday. Each states one difference that ruins it.||multi,couple
+savage|3|Couples take turns guessing what another pair pretends to enjoy together. Honest reaction required.||multi,couple
+wholesome|1|Round of small gratitude: each pair names something a friend-couple here did that mattered.||multi,couple
+spicy|3|Second partners describe the look their other half gives when they want attention. First partners demonstrate.||team
+deep|3|Each couple answers what they would tell a younger pair about money fights.||multi,couple
+mysterious|2|One partner per couple gives a single clue about their honeymoon or dream trip. Guess the place.||multi,couple
+romantic|2|Couples pass around one sentence, "I knew when", and finish it in under ten seconds each.||multi,couple
+chaotic|3|Every couple picks an emergency role: panicker, planner, blamer, snacker. Act out a power cut.||multi,couple
+funny|2|Narrate another couple's evening as a cooking show, ending with the finished dish of their relationship.||multi,couple
+nostalgic|2|Name the worst advice your couple ever got, and have another pair act the adviser.||multi,couple
+awkward|2|Each pair shows how they say goodnight when slightly annoyed. Others pick the chilliest.||multi,couple
+wholesome|2|Couples form a circle of compliments, partners alternating, until one repeats a word.||multi,couple
+reckless|2|Each couple challenges the next to agree on something in five seconds, choosing the topic.||multi,couple
+funny|2|Each pair demonstrates their signature disagreement over opening a window, fully in mime.||multi,couple
+chaotic|2|Couples take one minute to agree on a shared villain from daily life, then boo it together.||multi,couple
+romantic|2|Every couple says which song they'd dance to right now, and the table hums it.||multi,couple
+funny|2|First partners read the room's mind about who'll nod off first tonight. Second partners defend the accused.||team
+wholesome|2|Each pair teaches the table one phrase that stops a quarrel at home.||multi,couple
+awkward|3|Couples reveal who rehearses hard conversations alone first, then demonstrate the rehearsal.||multi,couple
+mysterious|2|Go round, each couple naming a place that means something, without saying why until asked.||multi,couple
+## mlt cat=multi_couple_challenges
+funny|2|Which couple is most likely to arrive an hour late and blame the same cushion search?
+chaotic|2|Which couple is most likely to start redecorating at midnight because one person sighed at a wall?
+savage|3|Which couple is most likely to correct each other's version of a story until nobody remembers it?
+romantic|2|Which couple is most likely to still hold a reserved seat for each other at eighty?
+awkward|3|Which couple is most likely to have a silent argument while smiling at everyone here?
+funny|2|Which couple is most likely to get lost inside a furniture store and leave as enemies?
+spicy|3|Which couple is most likely to leave early with a very unconvincing headache?
+wholesome|1|Which couple is most likely to notice you're sad before you've said a word?
+mysterious|3|Which couple is most likely to be planning something big that they haven't told us?
+competitive|2|Which couple is most likely to turn a friendly quiz into a week of silent treatment?
+reckless|3|Which couple is most likely to announce a career change together over dessert?
+savage|3|Which couple is most likely to say "we're fine" in a voice that means otherwise?
+funny|2|Which couple is most likely to give their houseplant a full name and a birthday party?
+chaotic|2|Which couple is most likely to double-book two dinners and try to attend both?
+romantic|2|Which couple is most likely to turn washing up into a slow dance?
+awkward|3|Which couple is most likely to overshare a sweet detail that makes the whole table stare?
+funny|1|Which couple is most likely to argue about directions while already standing at the right place?
+wholesome|2|Which couple is most likely to be secretly saving for each other's dream?
+savage|3|Which couple is most likely to return a gift to the person who gave it to them?
+competitive|2|Which couple is most likely to practise for a party game at home beforehand?
+spicy|3|Which couple is most likely to flirt so hard that someone else changes the subject?
+mysterious|2|Which couple is most likely to have a story about us that they never tell?
+chaotic|3|Which couple is most likely to adopt a third pet "just to visit" and keep it forever?
+funny|2|Which couple is most likely to have a full meeting about where the scissors live?
+reckless|2|Which couple is most likely to tell their in-laws the honest opinion at a celebration?
+romantic|2|Which couple is most likely to recreate their first meeting for no special reason?
+awkward|2|Which couple is most likely to forget a friend's name and nudge each other to say it?
+savage|3|Which couple is most likely to keep a mental scoreboard of who last took out the recycling?
+wholesome|2|Which couple is most likely to host everyone when someone's week falls apart?
+funny|2|Which couple is most likely to invent their own words that relatives now use?
+chaotic|2|Which couple is most likely to burn dinner and proudly call it a new recipe?
+competitive|3|Which couple is most likely to race each other to tell the good news first?
+spicy|4|Which couple is most likely to have a secret code word for "let's go home now"?
+romantic|2|Which couple is most likely to write each other notes and hide them in coat pockets?
+mysterious|3|Which couple is most likely to have nearly never met, by about five minutes?
+funny|2|Which couple is most likely to spend their whole holiday arguing about the best spot to sit?
+savage|3|Which couple is most likely to get matching outfits by accident and insist it was planned?
+awkward|3|Which couple is most likely to narrate their sweetest memory and remember two different people?
+wholesome|2|Which couple is most likely to apologise to each other at the same moment?
+reckless|2|Which couple is most likely to say yes to hosting twelve people with two chairs?
+chaotic|2|Which couple is most likely to leave a party saying goodbye for forty minutes each?
+funny|1|Which couple is most likely to put something away so safely that it's gone forever?
+competitive|2|Which couple is most likely to treat a jigsaw as a serious workplace deadline?
+romantic|3|Which couple is most likely to still get nervous before a date night?
+savage|3|Which couple is most likely to finish each other's sentences and get every one wrong?
+spicy|3|Which couple is most likely to disappear into the kitchen and come back looking pleased?
+awkward|2|Which couple is most likely to ask a waiter to settle their disagreement?
+mysterious|2|Which couple is most likely to surprise us by being the calmest in a crisis?
+funny|2|Which couple is most likely to have a dramatic disagreement about the correct way to load cutlery?
+wholesome|2|Which couple is most likely to remember everyone's small news and ask about it later?
+chaotic|3|Which couple is most likely to plan a quiet weekend and end up with a full house?
+reckless|3|Which couple is most likely to tell us what they really thought of our gift?
+romantic|2|Which couple is most likely to choose each other's company over any invitation?
+savage|3|Which couple is most likely to pretend they've read the recipe and improvise into chaos?
+funny|2|Which couple is most likely to talk in baby voices to something that cannot hear them?
+competitive|2|Which couple is most likely to remember exactly who won their last card game, years later?
+awkward|3|Which couple is most likely to accidentally reveal they were talking about you earlier?
+wholesome|1|Which couple is most likely to become everyone's emergency contact without being asked?
+spicy|4|Which couple is most likely to still have a honeymoon glow on a random Wednesday?
+chaotic|2|Which couple is most likely to start a heated debate then both switch sides halfway?
+mysterious|3|Which couple is most likely to have a secret goal they're quietly working towards?
+funny|2|Which couple is most likely to keep a broken appliance out of pure loyalty?
+savage|3|Which couple is most likely to say "you never listen" while neither is listening?
+romantic|2|Which couple is most likely to make ordinary errands look like a date?
+reckless|2|Which couple is most likely to announce their new dance routine without warning anyone?
+awkward|2|Which couple is most likely to laugh at the wrong moment and have to blame each other?
+wholesome|2|Which couple is most likely to send everyone home with leftovers and advice?
+chaotic|2|Which couple is most likely to pack for one night as if moving abroad?
+funny|2|Which couple is most likely to rehearse their anecdote and still argue about the ending?
+competitive|3|Which couple is most likely to compete over who got more sleep and suffered more?
+spicy|3|Which couple is most likely to whisper something that makes one of them go pink?
+savage|3|Which couple is most likely to volunteer each other for jobs without asking first?
+romantic|3|Which couple is most likely to marry each other again just for the party?
+mysterious|2|Which couple is most likely to know something about tonight that we don't?
+funny|1|Which couple is most likely to nap through the event they planned for months?
+wholesome|2|Which couple is most likely to make a new person here feel like old family?
+chaotic|3|Which couple is most likely to lose a whole evening to a harmless argument about a film ending?
+awkward|3|Which couple is most likely to keep saying "tell them the story" to an unwilling partner?
+reckless|3|Which couple is most likely to challenge us all to a rematch at the worst time?
+funny|2|Which couple is most likely to turn a simple question into a twenty-minute joint biography?
+## truth cat=multi_couple_challenges
+deep|3|What have you seen another couple here do that made you rethink your own habits?||couple
+funny|2|Which couple here would survive sharing one small kitchen with you two, and why?||couple
+wholesome|2|Who at this table gives relationship advice you have actually followed?||couple
+awkward|3|What did you wrongly assume about this group's couples when you first met them?||couple
+savage|3|If another couple had to run your home for a week, what would horrify them?||couple
+romantic|2|What did you two learn from watching another pair that you quietly started doing?||couple
+mysterious|3|What do you suspect your friends say about you two on the way home?||couple
+funny|2|Which couple here would you pick as rivals in a cooking contest, and what's your weak spot?||couple
+nostalgic|2|When did spending time as couples first feel like more than polite company?||couple
+deep|4|What is something couples rarely admit about staying close that you wish more would?||couple
+spicy|3|What romantic habit of yours would surprise every other couple at this table?||couple
+chaotic|2|What is the most chaotic thing that has happened to you two on a double date?||couple
+awkward|3|Have you ever secretly taken your partner's side while nodding along with friends?||couple
+icebreaker|1|What would the other couples here be shocked you two never argue about?||couple
+wholesome|1|Which small kindness between another pair here have you noticed tonight?||couple
+funny|2|What would your couple's warning sign say to guests who stay too late?||couple
+deep|3|When did friends' support help you two through a rough patch, if you're happy to say?||couple
+savage|3|Which of your couple habits would the others have the right to complain about?||couple
+romantic|3|What do you do as a pair that you'd be sad to see other couples skip?||couple
+reckless|3|What opinion about weddings would start a fight between couples right here?||couple
+mysterious|2|What is one thing about your relationship that friends always get slightly wrong?||couple
+nostalgic|2|What was your first night out with another couple like, and who nearly ruined it?||couple
+awkward|2|What couple invitation have you accepted and then tried very hard to escape?||couple
+chaotic|2|Which of you would cause the most trouble on a group holiday, and doing what?||couple
+spicy|3|What do you two do to make a group evening secretly feel like a date?||couple
+deep|3|What does your partner do in company that makes you feel proud to be theirs?||couple
+funny|1|Which group activity exposes your weaknesses as a team faster than anything?||couple
+wholesome|2|What would you like other couples here to remember about the way you treat each other?||couple
+savage|4|What is the pettiest reason you've privately ranked your couple above another one?||couple
+icebreaker|1|What do you two usually bring to a gathering, apart from food?||couple
+romantic|2|What moment with friends made you look across the room and feel lucky?||couple
+awkward|3|What argument did you have to pause because guests arrived, and did it survive?||couple
+chaotic|3|Who between you has revealed the most private detail to friends without warning?||couple
+mysterious|3|Which question would you dread the other couples asking you two tonight?||couple
+funny|2|If couples had report cards, which subject would you two be failing this term?||couple
+deep|2|What has this group of couples taught you about what normal really looks like?||couple
+spicy|4|What would you never admit about your love life, except the sweetest, mildest part?||couple
+nostalgic|2|Which early story about your relationship do old friends love more than you do?||couple
+wholesome|2|What would you happily do for another couple here if their week fell apart?||couple
+savage|3|Which of you performs "perfect partner" hardest when others are watching?||couple
+reckless|2|What popular couple advice do you think is completely wrong?||couple
+romantic|3|Which part of your story would you want a friend to tell at your anniversary?||couple
+awkward|2|What habit did you hide from other couples until a holiday together exposed it?||couple
+funny|2|What would the neighbouring couple in an imaginary sitcom complain about you two?||couple
+deep|4|Where do you two differ from most couples here, and are you glad about it?||couple
+chaotic|2|Which shared plan with other couples has been postponed so long it's now legend?||couple
+wholesome|1|What compliment about your relationship has stayed with you both?||couple
+spicy|3|Who in your couple gets more affectionate when friends are around, and why?||couple
+icebreaker|1|What is the most ordinary thing you two love doing with other couples?||couple
+mysterious|2|What did you once promise each other about how you'd behave in company?||couple
+savage|3|What do you two secretly judge about how some couples plan their weekends?||couple
+nostalgic|2|Who introduced you to your partner, or nearly did, and what do you owe them?||couple
+funny|2|What phrase do you two use that means "rescue me from this conversation"?||couple
+deep|3|What do you find hardest about keeping couple friendships alive as life gets busy?||couple
+romantic|2|What quality in your partner shows most when you two are with other couples?||couple
+awkward|3|When have you laughed along at a couple's story and then disagreed all the way home?||couple
+chaotic|2|What is the worst game, trip or plan your couple ever talked others into?||couple
+wholesome|3|Which pair here would you ask to help you make a hard decision?||couple
+reckless|3|What would you honestly change about how couples in this group spend time together?||couple
+spicy|3|What did your partner do at a group event that made you want to be alone with them?||couple

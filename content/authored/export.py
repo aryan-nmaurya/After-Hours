@@ -1,8 +1,8 @@
-"""Export the staged library (retained + reviewer-kept new cards) to Excel. Read-only on the database.
+"""Export the library in the database to Excel. Read-only.
 
     python content/authored/export.py     # system Python with openpyxl
 
-Run `library.py build` first. Writes content/exports/after_hours_library_staged.xlsx.
+Run `apply.py --commit` first. Writes content/exports/after_hours_library.xlsx.
 """
 
 from __future__ import annotations
@@ -17,55 +17,32 @@ from openpyxl.styles import Alignment, Font
 import concepts
 import library
 
-EXPORT = library.STAGING.parent / "exports" / "after_hours_library_staged.xlsx"
+EXPORT = library.STAGING.parent / "exports" / "after_hours_library.xlsx"
 HEADER = ["#", "Age group", "Pack", "Game", "Mood", "Intensity", "Who plays", "Relationships", "Question",
           "Options", "Origin", "Review", "Card ID"]
 SOURCE_URL = "https://github.com/itsbrunodev/party-game-sentences"
-ORIGIN = {"library": "Existing library (kept)", "wave6": "Existing replacement draft",
-          "source": "itsbrunodev/party-game-sentences (MIT)", "new": "Written for this rebuild (Claude)"}
+ORIGIN = {"library": "Existing library (kept)", "curated": "Hand curated", "new": "Written for this rebuild (Claude)"}
 
 
-def database_metadata() -> dict[str, dict]:
+def library_cards() -> list[dict]:
+    """The library as it stands in the database: every draft and approved card."""
     db = sqlite3.connect(f"file:{concepts.DB.as_posix()}?mode=ro", uri=True)
     rows = db.execute(
-        "select canonical_key, maturity_bucket, content_pack, primary_mood, intensity, targeting_type, "
-        "allowed_relationships from content_questiontemplate").fetchall()
+        "select t.canonical_key, t.maturity_bucket, t.content_pack, t.primary_mood, t.intensity, t.targeting_type, "
+        "t.allowed_relationships, t.game_id, l.prompt_text, l.options_localized, t.provenance, t.review_status "
+        "from content_questiontemplate t join content_questionlocalization l on l.template_id = t.id "
+        "where t.review_status in ('draft', 'approved') and t.provenance != 'gemini' and t.is_synthetic = 0 "
+        "and l.locale = 'en' and l.is_archived = 0 order by t.maturity_bucket, t.game_id, t.canonical_key").fetchall()
     db.close()
-    return {r[0]: {"bucket": r[1], "pack": r[2], "mood": r[3], "intensity": r[4], "targeting": r[5],
-                   "relationships": json.loads(r[6] or "[]")} for r in rows}
-
-
-def staged() -> list[dict]:
-    database = database_metadata()
-    wave6 = {}
-    for path in library.SHARDS.glob("w06_*.jsonl"):
-        for line in path.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                row = json.loads(line)
-                wave6[row["canonical_key"]] = row
-    cards = []
-    for card in json.loads((library.OUT / "retained.json").read_text(encoding="utf-8")):
-        meta = database.get(card["key"])
-        if not meta and card["key"] in wave6:
-            row = wave6[card["key"]]
-            meta = {"bucket": row["maturity_bucket"], "pack": row.get("content_pack", "core_20k"),
-                    "mood": row["primary_mood"], "intensity": row["intensity"], "targeting": row["targeting_type"],
-                    "relationships": row.get("allowed_relationships", [])}
-        # Source cards get their age group and mood before import.
-        meta = meta or {"bucket": "unassigned", "pack": "", "mood": "", "intensity": "", "targeting": "",
-                        "relationships": []}
-        cards.append({**meta, "game": card["game"], "text": card["text"], "options": card["options"],
-                      "origin": card["origin"], "key": card["key"], "review": "kept by model judge"})
-    _, kept = library.reviewed()
-    gone = library.dropped()
-    cards = [c for c in cards if c["key"] not in gone]
-    for row in library.new_rows():
-        if library.fingerprint(row) in kept and library.fingerprint(row) not in gone:
-            cards.append({"bucket": row["maturity_bucket"], "pack": row["content_pack"], "mood": row["primary_mood"],
-                          "intensity": row["intensity"], "targeting": row["targeting_type"],
-                          "relationships": row["allowed_relationships"], "game": row["game_id"],
-                          "text": row["localizations"]["en"], "options": row["options"]["en"], "origin": "new",
-                          "key": row["canonical_key"], "review": "kept by model judge"})
+    keys = ("key", "bucket", "pack", "mood", "intensity", "targeting", "relationships", "game", "text", "options",
+            "origin", "review")
+    cards = [dict(zip(keys, row, strict=True)) for row in rows]
+    for card in cards:
+        card["relationships"] = json.loads(card["relationships"] or "[]")
+        card["options"] = json.loads(card["options"] or "[]")
+        if card["origin"] != "curated":
+            card["origin"] = "new" if card["key"].startswith("ag6_") else "library"
+        card["review"] = "approved" if card["review"] == "approved" else "kept by AI reviewer, not yet approved"
     return cards
 
 
@@ -87,17 +64,17 @@ def pack_group(card: dict) -> str:
 
 
 def main() -> None:
-    cards = staged()
+    cards = library_cards()
     book = Workbook()
     about = book.active
     about.title = "About"
     counts = Counter(pack_group(c) for c in cards)
     for line in [
-        "After Hours - staged library export",
+        "After Hours - question library",
         f"Cards in this file: {len(cards):,} of a 15,000 target.",
-        "Status: staged drafts. Nothing here is approved and the live database is unchanged.",
-        "Review: a model judge kept these cards. No human playtest has been run.",
-        f"Licence: cards marked MIT come from {SOURCE_URL}, Copyright (c) 2023 brunolepis (see Sources).",
+        "Status: see the Review column. Only approved cards can be played.",
+        "Review: an AI reviewer kept these cards. No human playtest has been run.",
+        f"Source: {SOURCE_URL} (MIT) was evaluated; none of its cards are in this file (see Sources).",
     ]:
         about.append([line])
     about.column_dimensions["A"].width = 110
@@ -109,11 +86,11 @@ def main() -> None:
              c["key"]] for n, c in enumerate(cards, 1)]
     sheet(book, "Questions", HEADER, rows, [7, 11, 14, 22, 13, 9, 17, 24, 90, 40, 34, 20, 24])
     names = {"normal": "Normal", "teen": "Teenagers", "adult": "Adult 18+", "rel": "Adult relationships"}
-    sheet(book, "Coverage", ["Category", "Staged", "Target", "Still needed"],
+    sheet(book, "Coverage", ["Category", "Cards", "Target", "Still needed"],
           [[names[k], counts.get(k, 0), v, max(v - counts.get(k, 0), 0)] for k, v in library.BUCKETS.items()],
           [24, 10, 10, 14])
     for title, field in (("Games", "game"), ("Moods", "mood")):
-        sheet(book, title, [title[:-1], "Staged"], sorted(map(list, Counter(c[field] for c in cards).items())),
+        sheet(book, title, [title[:-1], "Cards"], sorted(map(list, Counter(c[field] for c in cards).items())),
               [28, 10])
     source = library.STAGING.parent / "external" / "party-game-sentences"
     sources = [[SOURCE_URL], [f"Pinned commit {(source / 'PINNED_COMMIT').read_text(encoding='utf-8').strip()}"], [""]]

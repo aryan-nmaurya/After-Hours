@@ -1,0 +1,518 @@
+R0001 [finish_the_sentence adult funny] The hill I will defend at any dinner table is that ___
+R0002 [finish_the_sentence teen funny] The thing my parents do in public that ages me ten years is ___
+R0003 [finish_the_sentence teen awkward] When a relative says "you've grown", my brain replies with ___
+R0004 [finish_the_sentence teen funny] A sentence that has never once worked on my parents is ___
+R0005 [finish_the_sentence teen nostalgic] The game I invented as a child had one unbreakable rule: ___
+R0006 [finish_the_sentence teen wholesome] I would happily lose a game if it meant ___
+R0007 [finish_the_sentence adult funny] If my salary were paid in compliments, I would currently be able to afford ___
+R0008 [finish_the_sentence adult romantic] A kiss is always better when ___
+R0009 [finish_the_sentence teen awkward] The fake laugh I use comes out whenever someone ___
+R0010 [finish_the_sentence teen nostalgic] The adult sentence I once believed completely was ___
+R0011 [finish_the_sentence teen deep] The kindest thing someone my age ever did for me was ___
+R0012 [finish_the_sentence teen deep] I knew {player_name} and I would get along when ___
+R0013 [finish_the_sentence teen savage] If {target_name} wrote a guide to winning arguments, chapter one would be ___
+R0014 [finish_the_sentence teen savage] The award this friend group should give {target_name} is "Most Likely to ___
+R0015 [finish_the_sentence adult savage] {target_name}'s idea of a compromise is basically ___
+R0016 [finish_the_sentence teen deep] I have become more patient about everything except ___
+R0017 [finish_the_sentence teen chaotic] My plan for becoming rich by Friday involves ___
+R0018 [finish_the_sentence teen funny] My villain story would begin on the day somebody ___
+R0019 [finish_the_sentence adult savage] My partner or best friend claims to be low maintenance, yet ___
+R0020 [finish_the_sentence teen funny] The one item I would refuse to lend even to my best friend is ___
+R0021 [finish_the_sentence teen awkward] The worst time my body chose to get hiccups was ___
+R0022 [finish_the_sentence adult romantic] The most romantic thing that looks completely boring from outside is ___
+R0023 [finish_the_sentence teen chaotic] My family would descend into total chaos within an hour without ___
+R0024 [finish_the_sentence teen chaotic] A rule our household clearly made because of me is ___
+R0025 [finish_the_sentence teen chaotic] {selected_subgroup}, take turns: "Our table would collapse without someone who ___
+R0026 [finish_the_sentence teen awkward] My most confident wrong answer ever was ___
+R0027 [finish_the_sentence teen funny] My most useless talent that I will defend forever is ___
+R0028 [finish_the_sentence teen funny] The excuse I am saving for a real emergency is ___
+R0029 [finish_the_sentence teen nostalgic] The family story that gets longer every year is the one where ___
+R0030 [finish_the_sentence adult nostalgic] The phase I put my family through that they still mention is ___
+R0031 [finish_the_sentence teen funny] The fastest way to make me suspicious in my own home is ___
+R0032 [finish_the_sentence teen wholesome] A tiny thing that makes me feel properly included is ___
+R0033 [finish_the_sentence teen wholesome] This group feels most like itself when we are ___
+R0034 [finish_the_sentence adult deep] I still have not forgiven myself for the time I ___
+R0035 [finish_the_sentence teen deep] The hardest thing to say to a good friend is ___
+R0036 [finish_the_sentence teen chaotic] A warning sign that should hang on this group is ___
+R0037 [finish_the_sentence teen nostalgic] I am suddenly seven again the moment I smell or hear ___
+R0038 [finish_the_sentence teen wholesome] At home, you know someone is sorry without saying it when they ___
+R0039 [finish_the_sentence teen savage] This table would go silent immediately if I mentioned ___
+R0040 [finish_the_sentence teen funny] I would volunteer for any job if the uniform included ___
+R0041 [finish_the_sentence adult romantic] {player_name}: I knew I was in trouble when {partner_name} started ___
+R0042 [finish_the_sentence teen savage] {player_name} thinks they are mysterious, but everyone knows they are ___
+R0043 [finish_the_sentence adult chaotic] The one thing our group should never be trusted to organise again is ___
+R0044 [finish_the_sentence teen savage] The person here who would sell me for snacks is ___ and the price is ___
+R0045 [finish_the_sentence teen deep] I act like I don't care, but I really do care about ___
+R0046 [finish_the_sentence teen savage] You can tell {sibling_name} has been in my room because ___
+R0047 [finish_the_sentence adult awkward] The worst moment to remember my most embarrassing crush is during ___
+R0048 [finish_the_sentence teen funny] My autobiography's most disputed chapter would be called ___
+R0049 [finish_the_sentence adult awkward] I have been nodding at work for months about something called ___
+R0050 [finish_the_sentence teen awkward] When the teacher picks me and I was daydreaming, I always ___
+R0051 [finish_the_sentence teen deep] A new person at school should always be told ___
+R0052 [finish_the_sentence teen chaotic] If I ran this school for one week, the first announcement would be ___
+R0053 [finish_the_sentence teen savage] If {player_name} were a teacher, the class would rebel over ___
+R0054 [finish_the_sentence teen funny] In a zombie movie, this group would fail because ___
+R0055 [finish_the_sentence teen wholesome] I want {target_name} on my team because they are secretly brilliant at ___
+R0056 [finish_the_sentence teen funny] If my laziness were a sport, my winning move would be ___
+R0057 [five_second_rule teen chaotic] Name 3 terrible names for a family boat.
+R0058 [five_second_rule teen funny] Name 3 things a grandparent can fix with only a rubber band.
+R0059 [five_second_rule teen funny] Name 3 things your parents say that they definitely got from their parents.
+R0060 [five_second_rule adult awkward] Name 3 terrible things to mumble in your sleep beside someone new.
+R0061 [five_second_rule teen funny] Name 3 noises a wardrobe could make that would end your sleep.
+R0062 [five_second_rule teen reckless] Name 3 things adults do that would get a child told off.
+R0063 [five_second_rule adult reckless] Name 3 adult rules that everyone follows and nobody actually respects.
+R0064 [five_second_rule adult funny] Name 3 things that prove you are now officially middle-aged.
+R0065 [five_second_rule adult chaotic] {selected_subgroup}, name 3 businesses this table should never be allowed to open.
+R0066 [five_second_rule teen chaotic] {selected_subgroup}, name 3 reasons your spaceship has to turn back already.
+R0067 [five_second_rule teen savage] Name 3 ways {sibling_name} announces that they have entered a room.
+R0068 [five_second_rule teen awkward] Name 3 ways to leave a room without anyone asking where you are going.
+R0069 [five_second_rule teen funny] Name 3 words you would ban from your family for one week.
+R0070 [five_second_rule teen competitive] Name 3 games where {target_name} becomes a completely different human.
+R0071 [five_second_rule teen competitive] {player_name}, name 3 things your best friend would grab first at a buffet.
+R0072 [five_second_rule teen chaotic] Name 3 useless items you would bring to lead a rescue mission.
+R0073 [five_second_rule teen funny] Name 3 warnings that should come printed on you.
+R0074 [five_second_rule teen competitive] {selected_subgroup}, name 3 things everyone here has in common, before the others do.
+R0075 [five_second_rule teen funny] {player_name}, name 3 excuses you have heard {sibling_name} use more than once.
+R0076 [five_second_rule teen icebreaker] Name 3 things people guess wrong about you from your face.
+R0077 [five_second_rule teen awkward] Name 3 moments when you do not know what to do with your hands.
+R0078 [five_second_rule teen savage] Name 3 things {target_name} says when they know they are wrong.
+R0079 [five_second_rule adult savage] Name 3 signs that {target_name} has stopped listening to you.
+R0080 [five_second_rule teen icebreaker] Name 3 small things that can rescue a terrible Monday.
+R0081 [five_second_rule teen reckless] Name 3 opinions that would start a riot at this table.
+R0082 [five_second_rule adult awkward] Name 3 things you should not say during a performance review.
+R0083 [five_second_rule adult funny] Name 3 sounds you make when standing up that you never used to.
+R0084 [five_second_rule teen savage] Name 3 things {player_name} has sworn they would do and never has.
+R0085 [five_second_rule teen funny] Name 3 jobs a cat would quit on its first morning.
+R0086 [five_second_rule teen savage] Name 3 reasons this group would be rejected from a talent show.
+R0087 [five_second_rule teen funny] Each team, name 3 inventions the other team clearly needs.
+R0088 [five_second_rule teen competitive] Teams take turns: name 3 words that are fun to say but hard to spell.
+R0089 [five_second_rule adult icebreaker] Name 3 jobs you are certain you could do without any training.
+R0090 [five_second_rule adult chaotic] Name 3 reasons a wedding could be delayed that involve a relative.
+R0091 [hot_seat teen awkward] {player_name}, whose parent makes you suddenly forget how to speak normally?
+R0092 [hot_seat adult awkward] {player_name}, what did your parents walk into that they have never mentioned since?
+R0093 [hot_seat teen funny] {player_name}, what would your bedroom say about you if it could testify?
+R0094 [hot_seat adult spicy] {player_name}, which compliment works on you so well that it is almost unfair?
+R0095 [hot_seat teen deep] {player_name}, which compliment do you still think about far more than you should?
+R0096 [hot_seat teen funny] {player_name}, what did you get praised for that was actually a complete accident?
+R0097 [hot_seat teen savage] {player_name}, which of your "talents" are your friends only pretending to admire?
+R0098 [hot_seat teen funny] {player_name}, which adult believes something about you that is completely untrue?
+R0099 [hot_seat adult funny] {player_name}, which adult skill are you still faking with impressive confidence?
+R0100 [hot_seat adult savage] {player_name}, whose life advice here would you follow only to see what goes wrong?
+R0101 [hot_seat teen savage] {player_name}, which person here gives advice you politely ignore every single time?
+R0102 [hot_seat teen funny] {player_name}, what would the household complain about if they formed a union against you?
+R0103 [hot_seat teen awkward] {player_name}, when did you laugh along even though the joke actually stung?
+R0104 [hot_seat teen deep] {player_name}, what are you tired of being "the one who always" does?
+R0105 [hot_seat teen savage] {player_name}, what would {sibling_name} say is your most annoying "helpful" habit?
+R0106 [hot_seat adult deep] {player_name}, what have you stopped apologising for, and who here noticed first?
+R0107 [hot_seat teen funny] {player_name}, what imaginary award have you definitely given yourself this month?
+R0108 [hot_seat adult romantic] {player_name}, which of your dealbreakers did you throw away for {partner_name}?
+R0109 [hot_seat teen funny] {player_name}, which object do you blame whenever you are late?
+R0110 [hot_seat teen savage] {player_name}, what is the group's worst plan you secretly thought was brilliant?
+R0111 [hot_seat adult savage] {player_name}, who here talks the most about changing and changes the least?
+R0112 [hot_seat teen funny] {player_name}, what have you claimed to have finished when you had not even started?
+R0113 [hot_seat adult savage] {player_name}, what do you secretly think you are the only competent person at?
+R0114 [hot_seat adult spicy] {player_name}, what does {partner_name} do without realising that completely distracts you?
+R0115 [hot_seat teen deep] {player_name}, who here did you completely misjudge when you first met them?
+R0116 [hot_seat teen awkward] {player_name}, which conversation did you escape in the most obvious way?
+R0117 [hot_seat teen savage] {player_name}, who here copies you, and what did they take first?
+R0118 [hot_seat teen funny] {player_name}, which of your old phrases makes you want to move to another country?
+R0119 [hot_seat teen funny] {player_name}, which pointless debate do you restart whenever the family sits down to eat?
+R0120 [hot_seat adult savage] {player_name}, which habit of {sibling_name}'s have you now picked up despite mocking it?
+R0121 [hot_seat teen deep] {player_name}, what would the ten-year-old you be disappointed you stopped doing?
+R0122 [hot_seat teen funny] {player_name}, what totally normal job would you turn into a disaster?
+R0123 [hot_seat adult reckless] {player_name}, what do you honestly think {target_name} is too good to be doing?
+R0124 [hot_seat teen deep] {player_name}, what reputation do you have here that you have not really earned?
+R0125 [hot_seat adult romantic] {player_name}, what would you want {partner_name} to do again exactly as before?
+R0126 [hot_seat adult romantic] {player_name}, when did you last fall for {partner_name} all over again?
+R0127 [hot_seat adult deep] {player_name}, what did you need to hear from your family and never did?
+R0128 [hot_seat adult deep] {player_name}, which friendship did you have to fight for, and were you right to?
+R0129 [hot_seat teen savage] {player_name}, if this group put you on trial, what would you be found guilty of?
+R0130 [hot_seat adult mysterious] {player_name}, what would surprise people here about how you spend a free Sunday?
+R0131 [hot_seat adult funny] {player_name}, what minor inconvenience would you give a full public speech about?
+R0132 [hot_seat teen deep] {player_name}, what did you give up on just before you might have got good?
+R0133 [hot_seat adult reckless] {player_name}, which of this group's traditions would you quietly kill if you could?
+R0134 [hot_seat adult awkward] {player_name}, when did you give a heartfelt answer to someone who was only being polite?
+R0135 [hot_seat teen deep] {player_name}, when did someone here help you without ever realising they had?
+R0136 [hot_seat teen funny] {player_name}, which rule at home do you obey only when someone is watching?
+R0137 [hot_seat teen reckless] {player_name}, what popular thing here do you honestly think is overrated?
+R0138 [hot_seat adult romantic] {player_name}, what ordinary thing did {partner_name} do that made you think "keeper"?
+R0139 [hot_seat teen funny] {player_name}, whose side do you pretend to take until they leave the room?
+R0140 [hot_seat adult deep] {player_name}, what are you pretending to be relaxed about right now?
+R0141 [hot_seat teen mysterious] {player_name}, what is one side of you that only {target_name} has really seen?
+R0142 [hot_seat adult awkward] {player_name}, which lie on your CV are you now expected to live up to?
+R0143 [hot_seat teen savage] {player_name}, when have you said "I don't care who wins" and been lying badly?
+R0144 [hot_seat teen funny] {player_name}, how do you act when you know you are losing an argument?
+R0145 [hot_seat teen mysterious] {player_name}, which person here do you act most differently around, and why?
+R0146 [hot_seat adult awkward] {player_name}, when did you act far more grown-up than you felt and get caught?
+R0147 [hot_seat teen funny] {player_name}, what would {sibling_name} charge the family to reveal about you?
+R0148 [hot_seat teen mysterious] {player_name}, who here could probably get you to confess anything, and how?
+R0149 [hot_seat teen funny] {player_name}, which teacher would be most shocked by how you behave with friends?
+R0150 [hot_seat teen deep] {player_name}, whose opinion here matters to you more than you normally show?
+R0151 [most_likely_to teen funny] Who is most likely to write a dramatic resignation letter from doing the dishes?
+R0152 [most_likely_to teen reckless] Who is most likely to tell an adult they are wrong at a full dinner table?
+R0153 [most_likely_to teen wholesome] Who is most likely to be quietly adopted by a friend's parents without anyone noticing?
+R0154 [most_likely_to teen wholesome] Who is most likely to be everyone's little cousin's favourite without trying?
+R0155 [most_likely_to teen funny] Who is most likely to have a totally different personality in front of grandparents?
+R0156 [most_likely_to teen funny] Who is most likely to make a presentation to persuade their parents to get a lizard?
+R0157 [most_likely_to adult savage] Who is most likely to keep a partner's old mistake as a permanent negotiation card?
+R0158 [most_likely_to adult wholesome] Who is most likely to cook for you and pretend they made too much by accident?
+R0159 [most_likely_to adult savage] Who is most likely to "quickly check" on your cooking and then take over completely?
+R0160 [most_likely_to teen savage] Who is most likely to "help" with cooking by standing nearby and tasting things?
+R0161 [most_likely_to adult funny] Who is most likely to become best friends with the landlord and get the rent raised anyway?
+R0162 [most_likely_to teen mysterious] Who is most likely to know the neighbours' daily routine better than the neighbours?
+R0163 [most_likely_to adult awkward] Who is most likely to hug a colleague who was only reaching for a stapler?
+R0164 [most_likely_to adult romantic] Which couple is most likely to hold a full meeting about where to put one lamp?
+R0165 [most_likely_to adult reckless] Who is most likely to tell the boss the honest answer in a friendly meeting?
+R0166 [most_likely_to adult romantic] Which couple is most likely to still hold hands while in the middle of a disagreement?
+R0167 [most_likely_to teen savage] Who is most likely to claim they invented a slang word everyone already used?
+R0168 [most_likely_to adult funny] Who is most likely to fake knowing about mortgages until someone asks a follow-up?
+R0169 [most_likely_to teen funny] Who is most likely to fake a yawn to escape a conversation and then start yawning?
+R0170 [most_likely_to teen mysterious] Who is most likely to overhear one sentence and build a whole theory from it?
+R0171 [most_likely_to teen competitive] Who is most likely to celebrate a win that turns out to be a draw?
+R0172 [most_likely_to adult funny] Who is most likely to announce a new personality after finishing one self-help book?
+R0173 [most_likely_to teen savage] Who is most likely to announce they are leaving the group over a snack dispute?
+R0174 [most_likely_to teen savage] Who is most likely to hear your opinion and announce it as theirs five minutes later?
+R0175 [most_likely_to adult mysterious] Who is most likely to have a five-year plan they have told absolutely nobody?
+R0176 [most_likely_to teen reckless] Who is most likely to volunteer to speak first with absolutely nothing prepared?
+R0177 [most_likely_to teen funny] Who is most likely to refuse help for an hour and then accept the same help?
+R0178 [most_likely_to teen awkward] Who is most likely to cheer loudly for the other side by accident?
+R0179 [most_likely_to teen funny] Who is most likely to start a family tradition by accident after one weird Tuesday?
+R0180 [most_likely_to adult awkward] Who is most likely to say "love you" by accident while waving off the plumber?
+R0181 [most_likely_to teen chaotic] Who is most likely to accidentally become the leader of a group they just joined?
+R0182 [most_likely_to adult chaotic] Who is most likely to accidentally start a feud between two sides of a family?
+R0183 [most_likely_to teen savage] Who is most likely to quote your own words from three years ago to win today?
+R0184 [most_likely_to teen awkward] Who is most likely to agree to a plan and then pray it gets cancelled?
+R0185 [most_likely_to teen awkward] Who is most likely to nod along to an inside joke from before they arrived?
+R0186 [most_likely_to teen funny] Who is most likely to mouth along to a speech they have been practising in secret?
+R0187 [most_likely_to teen mysterious] Who is most likely to deny something while already holding the evidence?
+R0188 [most_likely_to teen wholesome] Who is most likely to apologise first even when it was clearly your fault?
+R0189 [most_likely_to teen competitive] Who is most likely to become the unofficial lawyer whenever this group argues?
+R0190 [most_likely_to teen chaotic] Who is most likely to get two friends arguing and then quietly leave the room?
+R0191 [most_likely_to teen competitive] Who is most likely to argue with a quiz answer even after seeing proof?
+R0192 [most_likely_to teen funny] Who is most likely to be caught practising an autograph nobody has asked for?
+R0193 [most_likely_to teen funny] Who is most likely to become suspiciously helpful right before asking for something?
+R0194 [most_likely_to adult chaotic] Who is most likely to plan a group holiday and then be unable to attend?
+R0195 [most_likely_to adult competitive] Who is most likely to keep a secret spreadsheet of who hosts and who only attends?
+R0196 [most_likely_to teen mysterious] Who is most likely to choose their seat based on who they are avoiding?
+R0197 [most_likely_to teen funny] Who is most likely to use "research" as a reason to avoid doing any work?
+R0198 [most_likely_to teen funny] Who is most likely to use a big word wrong and refuse to back down?
+R0199 [most_likely_to adult competitive] Who is most likely to start secretly meal-prepping to beat a friend's healthy streak?
+R0200 [most_likely_to teen competitive] Who is most likely to negotiate bedtime like two countries signing a peace deal?
+R0201 [most_likely_to teen funny] Who is most likely to believe an obvious joke and pass it on as news?
+R0202 [most_likely_to teen funny] Who is most likely to claim the best chair by leaving one sock on it?
+R0203 [most_likely_to teen funny] Who is most likely to take the blame for a friend and send them the bill later?
+R0204 [most_likely_to teen savage] Who is most likely to say they studied "a bit" and then finish first?
+R0205 [most_likely_to teen mysterious] Who is most likely to be blamed first even when they were not in the building?
+R0206 [most_likely_to adult romantic] Who is most likely to plan a proposal so complicated that the partner gets bored?
+R0207 [most_likely_to teen savage] Who is most likely to borrow something so long they start lending it to others?
+R0208 [most_likely_to teen chaotic] Who is most likely to suggest a brilliant plan with no second step?
+R0209 [most_likely_to adult awkward] Who is most likely to bring up their ex's hobby like it is their own?
+R0210 [most_likely_to adult reckless] Who is most likely to propose a brutal honesty round and then cry first?
+R0211 [most_likely_to teen funny] Who is most likely to get their excuse ready before they even cause the problem?
+R0212 [most_likely_to teen funny] Who is most likely to get the giggles during the most serious part of a ceremony?
+R0213 [most_likely_to teen savage] Who is most likely to say "I'm not mad" while clearly planning revenge?
+R0214 [most_likely_to teen funny] Who is most likely to make a tiny cold sound like the end of an era?
+R0215 [most_likely_to teen chaotic] Who is most likely to say "watch this" and then completely forget what comes next?
+R0216 [most_likely_to adult savage] Who is most likely to say "no worries" while drafting a very long mental complaint?
+R0217 [most_likely_to teen competitive] Who is most likely to turn a friendly quiz into a formal complaint?
+R0218 [most_likely_to adult mysterious] Who is most likely to have a completely different reputation at work than here?
+R0219 [most_likely_to adult romantic] Who is most likely to save the ticket stub from a completely forgettable evening?
+R0220 [most_likely_to teen funny] Who is most likely to give confident directions to a place they have never been?
+R0221 [most_likely_to teen competitive] Who is most likely to count their steps of victory out loud after winning?
+R0222 [most_likely_to teen chaotic] Who is most likely to turn a five-minute job into a three-day event?
+R0223 [most_likely_to adult savage] Who is most likely to rank their friends and deny the list exists?
+R0224 [most_likely_to teen savage] Who is most likely to say "don't be offended" right before saying something very offensive?
+R0225 [most_likely_to teen mysterious] Who is most likely to be recognised by their footsteps before they reach the door?
+R0226 [most_likely_to adult spicy] Who is most likely to turn "can you help me with this zip" into an event?
+R0227 [most_likely_to teen awkward] Who is most likely to answer a question nobody expected an answer to, at full length?
+R0228 [most_likely_to adult awkward] Who is most likely to laugh at a sad part and then try explaining why?
+R0229 [most_likely_to adult chaotic] Who is most likely to repaint a whole room because one friend made a face?
+R0230 [most_likely_to teen savage] Who is most likely to secretly keep a list of who owes them favours?
+R0231 [most_likely_to adult spicy] Who is most likely to flirt with their own partner as if they just met?
+R0232 [most_likely_to teen funny] Who is most likely to be trusted with secrets only because they forget them all?
+R0233 [most_likely_to teen funny] Who is most likely to say goodbye three times and still be here an hour later?
+R0234 [most_likely_to teen mysterious] Who is most likely to be hiding the most impressive talent in this room?
+R0235 [most_likely_to teen savage] Who is most likely to get a sibling into trouble with just one innocent question?
+R0236 [most_likely_to teen mysterious] Who is most likely to know something about everyone here and never use it?
+R0237 [most_likely_to teen mysterious] Who is most likely to have a secret second friend group with its own nickname for them?
+R0238 [most_likely_to teen wholesome] Who is most likely to notice you are upset before you have even sat down?
+R0239 [most_likely_to teen mysterious] Who is most likely to start a rumour about themselves just to see how it returns?
+R0240 [most_likely_to teen mysterious] Who is most likely to be running this whole group without anyone voting for them?
+R0241 [most_likely_to teen wholesome] Who is most likely to stand up for someone they do not even like?
+R0242 [most_likely_to teen chaotic] Who is most likely to volunteer you for something while you are out of the room?
+R0243 [most_likely_to teen funny] Who is most likely to hide something broken and act amazed when it is found?
+R0244 [most_likely_to teen savage] Who is most likely to act like an expert after reading one fact this morning?
+R0245 [most_likely_to teen funny] Who is most likely to narrate their own life when they think the house is empty?
+R0246 [most_likely_to adult spicy] Who is most likely to whisper something in public just to watch their partner lose focus?
+R0247 [most_likely_to adult funny] Who is most likely to describe their job so vaguely that the family assumes spying?
+R0248 [most_likely_to teen savage] Who is most likely to tell a heroic story and get corrected by a witness?
+R0249 [most_likely_to teen awkward] Who is most likely to forget a name seconds after saying "of course I remember you"?
+R0250 [most_likely_to teen funny] Who is most likely to ruin a surprise party by acting far too normal?
+R0251 [most_likely_to adult mysterious] Who is most likely to vanish from a party and leave no evidence they attended?
+R0252 [most_likely_to teen wholesome] Who is most likely to keep a birthday card long after everyone else would?
+R0253 [most_likely_to teen wholesome] Who is most likely to make the shy person at the party feel like the guest of honour?
+R0254 [most_likely_to adult savage] Who is most likely to RSVP "maybe" to their own surprise party?
+R0255 [most_likely_to teen funny] Who is most likely to rename a pet and expect the whole house to obey?
+R0256 [most_likely_to teen funny] Who is most likely to blame the dog for something when they do not own one?
+R0257 [most_likely_to teen awkward] Who is most likely to stand up for the wrong name being called out?
+R0258 [most_likely_to teen funny] Who is most likely to be taken for the teacher's assistant on the first day?
+R0259 [most_likely_to teen chaotic] Who is most likely to begin redecorating their room at midnight before an exam?
+R0260 [most_likely_to teen chaotic] Who is most likely to be the reason the whole class gets a longer deadline?
+R0261 [most_likely_to teen funny] Who is most likely to be elected class representative after promising something impossible?
+R0262 [most_likely_to teen competitive] Who is most likely to train in private for a game they claimed not to care about?
+R0263 [most_likely_to adult savage] Who is most likely to give a wedding speech that is mostly about themselves?
+R0264 [never_have_i_ever adult mysterious] Never have I ever had a fake name ready for coffee orders with its own backstory.
+R0265 [never_have_i_ever teen nostalgic] Never have I ever believed my stuffed toys felt jealous of each other.
+R0266 [never_have_i_ever adult nostalgic] Never have I ever visited my childhood home in a dream and rearranged it.
+R0267 [never_have_i_ever teen savage] Never have I ever finished a sibling's chore badly so nobody would ask me again.
+R0268 [never_have_i_ever teen funny] Never have I ever escaped a chore by asking a very long question about it.
+R0269 [never_have_i_ever teen reckless] Never have I ever bet my chores on something I was not actually sure about.
+R0270 [never_have_i_ever adult romantic] Never have I ever rehearsed "I love you" and then said something about dinner instead.
+R0271 [never_have_i_ever adult awkward] Never have I ever met a partner's parents while wearing something deeply unsuitable.
+R0272 [never_have_i_ever teen mysterious] Never have I ever had a nickname for a relative that they must never discover.
+R0273 [never_have_i_ever teen savage] Never have I ever timed how long a relative could talk about one topic.
+R0274 [never_have_i_ever teen nostalgic] Never have I ever been certain that a move in a playground game gave real powers.
+R0275 [never_have_i_ever teen icebreaker] Never have I ever pretended to know the rules of a game until someone noticed.
+R0276 [never_have_i_ever teen funny] Never have I ever delivered an entire acceptance speech to the bathroom mirror.
+R0277 [never_have_i_ever adult nostalgic] Never have I ever missed a flat I complained about the entire time I lived there.
+R0278 [never_have_i_ever adult funny] Never have I ever cleaned the whole home for guests who never left the kitchen.
+R0279 [never_have_i_ever adult savage] Never have I ever stayed friendly with someone only for their excellent cooking.
+R0280 [never_have_i_ever teen nostalgic] Never have I ever run a pretend shop where my relatives were forced to overpay.
+R0281 [never_have_i_ever adult savage] Never have I ever "forgotten" my wallet with impressive timing.
+R0282 [never_have_i_ever teen funny] Never have I ever moved the clock to win extra time from my family.
+R0283 [never_have_i_ever teen funny] Never have I ever been the only one dancing when the music had already ended.
+R0284 [never_have_i_ever teen deep] Never have I ever given away something I loved and regretted it that night.
+R0285 [never_have_i_ever adult icebreaker] Never have I ever laughed at a colleague's joke three separate times because it was retold.
+R0286 [never_have_i_ever adult reckless] Never have I ever handed in my notice in my head during a smiling meeting.
+R0287 [never_have_i_ever teen icebreaker] Never have I ever been given a role in a group project I invented myself.
+R0288 [never_have_i_ever teen funny] Never have I ever given a fake reason for laughing because the real one was worse.
+R0289 [never_have_i_ever teen icebreaker] Never have I ever invented a hobby on the spot to sound more interesting.
+R0290 [never_have_i_ever teen funny] Never have I ever acted sleepy to get out of saying goodbye to guests.
+R0291 [never_have_i_ever teen savage] Never have I ever rooted against my own teammate because they were being unbearable.
+R0292 [never_have_i_ever teen funny] Never have I ever built a whole argument and then realised I agreed with them.
+R0293 [never_have_i_ever teen savage] Never have I ever agreed "that's so true" without hearing a single word.
+R0294 [never_have_i_ever teen nostalgic] Never have I ever held a serious funeral for something that was not alive.
+R0295 [never_have_i_ever teen awkward] Never have I ever thanked someone for a present while already planning who gets it next.
+R0296 [never_have_i_ever teen awkward] Never have I ever answered to someone else's name just to keep things simple.
+R0297 [never_have_i_ever adult deep] Never have I ever envied a friend's life and then helped them improve it anyway.
+R0298 [never_have_i_ever adult deep] Never have I ever been the calm one outside while completely falling apart inside.
+R0299 [never_have_i_ever teen awkward] Never have I ever explained a joke for so long that someone apologised for asking.
+R0300 [never_have_i_ever teen funny] Never have I ever run a whole debate where I secretly argued both sides.
+R0301 [never_have_i_ever adult savage] Never have I ever predicted a couple's argument before either of them saw it coming.
+R0302 [never_have_i_ever teen funny] Never have I ever started crying in an argument and then lost track of my point.
+R0303 [never_have_i_ever adult spicy] Never have I ever been caught checking my reflection right before someone specific arrived.
+R0304 [never_have_i_ever teen reckless] Never have I ever sung a solo nobody asked for at a family gathering.
+R0305 [never_have_i_ever teen awkward] Never have I ever asked who sang something while the singer was standing there.
+R0306 [never_have_i_ever teen funny] Never have I ever treated a minor spelling mistake as a personal attack.
+R0307 [never_have_i_ever teen awkward] Never have I ever joined the wrong queue and stayed there to avoid looking lost.
+R0308 [never_have_i_ever adult romantic] Never have I ever stayed awake just to keep a conversation going until sunrise.
+R0309 [never_have_i_ever teen nostalgic] Never have I ever planned to run away and packed only snacks and socks.
+R0310 [never_have_i_ever adult mysterious] Never have I ever quit something and let people believe I was still doing it.
+R0311 [never_have_i_ever teen mysterious] Never have I ever guessed someone's secret and watched them believe it was still safe.
+R0312 [never_have_i_ever teen funny] Never have I ever blamed a noise on an old chair that was innocent.
+R0313 [never_have_i_ever adult savage] Never have I ever let a group blame the missing person because it was convenient.
+R0314 [never_have_i_ever teen funny] Never have I ever worn something inside out all day and then blamed fashion.
+R0315 [never_have_i_ever teen funny] Never have I ever been told off for something while eating a snack very calmly.
+R0316 [never_have_i_ever teen awkward] Never have I ever carried on a conversation for minutes with someone talking to another person.
+R0317 [never_have_i_ever teen deep] Never have I ever changed my laugh because someone once commented on it.
+R0318 [never_have_i_ever teen reckless] Never have I ever started a clap in a quiet room to see who followed.
+R0319 [never_have_i_ever teen icebreaker] Never have I ever introduced two friends and then felt jealous when they clicked.
+R0320 [never_have_i_ever teen icebreaker] Never have I ever joined a club mainly because a friend needed a second person.
+R0321 [never_have_i_ever teen mysterious] Never have I ever had a code word that only one other person understands.
+R0322 [never_have_i_ever adult spicy] Never have I ever used "I'm cold" as a strategy rather than a weather report.
+R0323 [never_have_i_ever teen savage] Never have I ever supported a friend's hopeless plan with a completely straight face.
+R0324 [never_have_i_ever adult mysterious] Never have I ever been two people's confidant about each other at once.
+R0325 [never_have_i_ever adult awkward] Never have I ever congratulated someone on a pregnancy that did not exist.
+R0326 [never_have_i_ever teen deep] Never have I ever copied how a friend talks without meaning to.
+R0327 [never_have_i_ever adult funny] Never have I ever told a tradesperson "yes, of course" about something in my own home.
+R0328 [never_have_i_ever adult spicy] Never have I ever delayed leaving for work because someone made staying very persuasive.
+R0329 [never_have_i_ever adult spicy] Never have I ever picked an outfit purely to make one particular person regret leaving early.
+R0330 [never_have_i_ever teen savage] Never have I ever been relieved when a friend's plan failed before it involved me.
+R0331 [never_have_i_ever teen deep] Never have I ever wished I could swap families for just one weekend.
+R0332 [never_have_i_ever teen savage] Never have I ever pretended a gift I made had taken me far longer.
+R0333 [never_have_i_ever teen mysterious] Never have I ever had a hiding spot so good that I forgot it myself.
+R0334 [never_have_i_ever teen deep] Never have I ever stayed friends with someone mostly because of who we used to be.
+R0335 [never_have_i_ever adult reckless] Never have I ever made the first move and then pretended it was a joke.
+R0336 [never_have_i_ever teen nostalgic] Never have I ever kept a "rare" stone that was obviously an ordinary stone.
+R0337 [never_have_i_ever adult funny] Never have I ever said I knew a neighbourhood well and then got us thoroughly lost.
+R0338 [never_have_i_ever teen reckless] Never have I ever told the truth to "how was my performance?" and survived.
+R0339 [never_have_i_ever teen awkward] Never have I ever told the same story to the person who was actually in it.
+R0340 [never_have_i_ever teen funny] Never have I ever been outsmarted by a child who could not tie their shoes.
+R0341 [never_have_i_ever adult awkward] Never have I ever greeted a client in a voice my friends would not recognise.
+R0342 [never_have_i_ever teen savage] Never have I ever let someone tell my story wrong because their version was better.
+R0343 [never_have_i_ever teen savage] Never have I ever offered to share only after checking it was nearly empty.
+R0344 [never_have_i_ever teen deep] Never have I ever been proud of myself and had nobody to tell.
+R0345 [never_have_i_ever teen awkward] Never have I ever laughed alone at a memory during a silent exam.
+R0346 [never_have_i_ever teen awkward] Never have I ever hidden behind a shelf to avoid saying hello to a teacher.
+R0347 [never_have_i_ever teen reckless] Never have I ever corrected a teacher and turned out to be completely wrong.
+R0348 [never_have_i_ever teen nostalgic] Never have I ever been completely sure my teacher slept at the school.
+R0349 [never_have_i_ever teen funny] Never have I ever pretended my homework was done while writing it under the table.
+R0350 [never_have_i_ever teen mysterious] Never have I ever been the secret reason a school rule had to be repeated.
+R0351 [never_have_i_ever teen awkward] Never have I ever sat in the wrong classroom until the register was taken.
+R0352 [never_have_i_ever adult funny] Never have I ever bought a gym outfit and considered that the exercise.
+R0353 [truth_or_dare teen funny] Sell the table a ticket to the most boring theme park ever built.
+R0354 [truth_or_dare normal icebreaker] Guess the childhood dream job of the person next to you and act it.
+R0355 [truth_or_dare teen nostalgic] {selected_subgroup}, recreate a cartoon opening from memory and hum the missing bits.
+R0356 [truth_or_dare teen funny] Say one sentence three ways: villain, newsreader and sleepy grandparent.
+R0357 [truth_or_dare teen funny] {selected_subgroup}, perform the same greeting as royals, then as very tired parents.
+R0358 [truth_or_dare teen savage] {selected_subgroup}, stage a short play about how this group decides anything.
+R0359 [truth_or_dare adult chaotic] Stage a soap opera moment with {target_name} over who finished the milk.
+R0360 [truth_or_dare teen nostalgic] Teach the table a clapping game or chant you knew when you were little.
+R0361 [truth_or_dare teen wholesome] Make up a secret handshake with {target_name} that has exactly three moves.
+R0362 [truth_or_dare adult funny] Demonstrate how you assemble furniture, narrating every stage of losing hope.
+R0363 [truth_or_dare teen funny] Be a museum guide and explain one object near you as an ancient treasure.
+R0364 [truth_or_dare teen chaotic] Turn the next thing someone says into the chorus of a song.
+R0365 [truth_or_dare teen funny] What do you sing when you believe the whole house is empty?
+R0366 [truth_or_dare adult nostalgic] Dance the move you were once genuinely proud of, with the explanation it deserves.
+R0367 [truth_or_dare teen funny] Act out how you sneak into the kitchen at night without waking anyone.
+R0368 [truth_or_dare adult awkward] Recreate your most professional meeting voice and use it to request a cushion.
+R0369 [truth_or_dare teen funny] Accept an award for "most dramatic sigh" and thank at least three people.
+R0370 [truth_or_dare adult wholesome] Thank one person here for something from years ago that you never mentioned.
+R0371 [truth_or_dare adult romantic] {player_name}, kiss the back of {partner_name}'s hand, then their cheek, or skip.
+R0372 [truth_or_dare adult romantic] {player_name}, optional: kiss {partner_name} on the cheek and say why, or skip.
+R0373 [truth_or_dare adult romantic] {player_name}, kiss {partner_name} on the cheek and name the reason, or skip.
+R0374 [truth_or_dare adult romantic] Optional hug: each couple holds it while each names a favourite ordinary day, or skip.
+R0375 [truth_or_dare adult spicy] Optional: each couple shares one slow kiss, judged by nobody, or you may skip.
+R0376 [truth_or_dare teen chaotic] Keep one hand on your head until you make someone else copy you by accident.
+R0377 [truth_or_dare adult funny] Read your most recent excuse aloud again as a government statement.
+R0378 [truth_or_dare adult savage] Deliver {target_name}'s honest annual performance review as a friend, with one promotion.
+R0379 [truth_or_dare teen wholesome] Start a round of applause for someone here and explain what they did to earn it.
+R0380 [truth_or_dare adult chaotic] Couples: argue about a pretend goat for thirty seconds, then make up beautifully.
+R0381 [truth_or_dare teen chaotic] Argue passionately that {target_name} is secretly three hamsters in a coat.
+R0382 [truth_or_dare teen reckless] Ask the oldest person here for their most outdated opinion, then respectfully debate it.
+R0383 [truth_or_dare adult savage] {selected_subgroup}, re-enact how the last group plan collapsed, assigning everyone parts.
+R0384 [truth_or_dare teen chaotic] Challenge {target_name} to say "rubber baby buggy bumpers" five times, table judges.
+R0385 [truth_or_dare teen funny] Walk to the nearest door and back like someone trying not to be noticed.
+R0386 [truth_or_dare teen awkward] Introduce yourself to the table as if it is your first day and it goes badly.
+R0387 [truth_or_dare teen chaotic] {selected_subgroup}, become a vending machine that has clearly had enough of everyone.
+R0388 [truth_or_dare teen funny] Be a sleepy bedtime-story reader telling what happened to this group today.
+R0389 [truth_or_dare adult reckless] Make your strongest case for why you deserve the best seat in the room.
+R0390 [truth_or_dare adult spicy] {player_name}, look at {partner_name} the way you did early on until one of you breaks.
+R0391 [truth_or_dare teen reckless] {selected_subgroup}, campaign for head of the table with one ridiculous promise each.
+R0392 [truth_or_dare teen chaotic] Choose a word the table must not say, and catch anyone who does.
+R0393 [truth_or_dare teen reckless] Give a thirty-second speech on why you should be in charge of everyone here.
+R0394 [truth_or_dare adult spicy] {player_name}, which of your own signals do you use when you want to be chased?
+R0395 [truth_or_dare adult savage] Mimic how {player_name} says they are "not competitive" while clearly competing.
+R0396 [truth_or_dare adult romantic] {player_name}, teach the table how {partner_name} likes to be comforted, using a volunteer cushion.
+R0397 [truth_or_dare teen mysterious] {selected_subgroup}, secretly copy one person's posture until they work out who.
+R0398 [truth_or_dare teen awkward] Laugh like {player_name} until someone guesses who you are doing.
+R0399 [truth_or_dare teen funny] {selected_subgroup}, line up by who sneezes most dramatically, without speaking.
+R0400 [truth_or_dare teen funny] Interview a spoon about everything it has seen in this house.
+R0401 [truth_or_dare teen chaotic] {selected_subgroup}, freeze as a painting and let the table give it a title.
+R0402 [truth_or_dare adult savage] Give your partner an honest performance review, one star and one warning.
+R0403 [truth_or_dare teen wholesome] Sell {player_name} to the table as if they were a rare and precious invention.
+R0404 [truth_or_dare teen mysterious] Pick a secret signal with {player_name} and use it until someone notices.
+R0405 [truth_or_dare adult mysterious] Give a tarot reading for {player_name} using any four objects on the table.
+R0406 [truth_or_dare teen chaotic] Speak only in questions until it is your turn again.
+R0407 [truth_or_dare teen chaotic] {selected_subgroup}, face off: most convincing slow-motion celebration wins the table's vote.
+R0408 [truth_or_dare teen mysterious] Arrange three things on the table and let others guess which person it describes.
+R0409 [truth_or_dare teen icebreaker] Guess everyone's middle name, inventing confidently wherever you have no idea.
+R0410 [truth_or_dare teen icebreaker] Find one odd thing you share with {target_name} and announce it like breaking news.
+R0411 [truth_or_dare teen wholesome] Give {target_name} a title they have earned this year and announce it formally.
+R0412 [truth_or_dare teen wholesome] Invent a holiday in honour of {target_name} and describe how everyone celebrates it.
+R0413 [truth_or_dare teen funny] Let {target_name} design you a new walk, then use it to cross the room.
+R0414 [truth_or_dare teen savage] Do your impression of how {sibling_name} acts when they want something.
+R0415 [truth_or_dare teen funny] Perform a dramatic reading of the last thing {target_name} said, as ancient poetry.
+R0416 [truth_or_dare adult funny] Perform a job interview for the position of your own current relationship or friendship.
+R0417 [truth_or_dare teen savage] Recreate the face {player_name} makes when they lose, and let the table rate it.
+R0418 [truth_or_dare teen mysterious] Whisper a completely false rumour about yourself and let it travel round the table.
+R0419 [truth_or_dare teen reckless] Tell the person on your right one rule of theirs you have never agreed with.
+R0420 [truth_or_dare adult romantic] {player_name}, describe how {partner_name} looks right now as a very devoted poet would.
+R0421 [truth_or_dare teen wholesome] Tell {player_name} which small habit of theirs the group would miss most.
+R0422 [truth_or_dare adult reckless] Tell {target_name} one opinion of theirs you have been politely tolerating.
+R0423 [truth_or_dare teen funny] Say your own name as if five different annoyed relatives are calling you.
+R0424 [truth_or_dare teen funny] Call a meeting to discuss a missing sock as if it were a national crisis.
+R0425 [truth_or_dare teen chaotic] Become a strict teacher and give everyone here a one-line school report.
+R0426 [truth_or_dare teen savage] Pitch a film about {player_name}'s life, including the actor and the worst scene.
+R0427 [truth_or_dare teen mysterious] Teams: agree a silent signal and see whether your teammate gets your number.
+R0428 [truth_or_dare teen wholesome] Teams: compose a two-line tribute to the other team that rhymes, however badly.
+R0429 [truth_or_dare teen savage] Give an honest sports commentary on how {target_name} has been playing tonight.
+R0430 [truth_or_dare teen chaotic] Teams: build a human machine with one sound and one movement per person.
+R0431 [truth_or_dare adult chaotic] Teams: invent a perfume from someone here and film its advert with no camera.
+R0432 [truth_or_dare teen chaotic] Teams: each sends one actor to mime a household appliance, fastest correct guess wins.
+R0433 [truth_or_dare adult funny] {selected_subgroup}, perform a team-building exercise led by someone who hates teams.
+R0434 [truth_or_dare teen funny] Teams: invent a victory dance, then the other team must copy it exactly.
+R0435 [truth_or_dare teen funny] Deliver your next three sentences as an announcer at a very quiet train station.
+R0436 [would_you_rather adult funny] {selected_subgroup}, would you rather run a failing cafe together, or a suspiciously successful one? (Failing cafe; Suspicious success)
+R0437 [would_you_rather teen funny] Would you rather fight one pillow the size of a car, or fifty angry cushions? (Giant pillow; Fifty cushions)
+R0438 [would_you_rather adult romantic] Would you rather be surprised with breakfast, or with a chore already done? (Breakfast; Chore done)
+R0439 [would_you_rather adult chaotic] Would you rather have honest subtitles during dinner with in-laws, or during work reviews? (In-laws; Work reviews)
+R0440 [would_you_rather teen funny] Would you rather your parents join every group project, or every friendship argument? (Group projects; Friendship arguments)
+R0441 [would_you_rather teen mysterious] Would you rather discover a relative was a secret champion, or a secret troublemaker? (Champion; Troublemaker)
+R0442 [would_you_rather adult wholesome] Would you rather inherit a grandparent's patience, or their talent for feeding people? (Patience; Feeding people)
+R0443 [would_you_rather teen funny] Would you rather be grounded with your funniest relative, or free with your strictest one? (Grounded and laughing; Free and supervised)
+R0444 [would_you_rather teen chaotic] Would you rather wake to your mum saying your full name, or a trumpet? (Full name; Trumpet)
+R0445 [would_you_rather teen savage] Would you rather lose to a child at chess, or to a parent at video games? (Child at chess; Parent at gaming)
+R0446 [would_you_rather teen mysterious] Would you rather sit beside {target_name} during a power cut, or during a long wait? (Power cut; Long wait)
+R0447 [would_you_rather adult funny] Would you rather age like a cheese that gets stronger, or a sofa that gets comfier? (Stronger cheese; Comfier sofa)
+R0448 [would_you_rather teen chaotic] Would you rather live in a house where stairs move or doors argue? (Moving stairs; Arguing doors)
+R0449 [would_you_rather adult mysterious] Would you rather everyone guess your salary, or your most embarrassing purchase? (Salary; Purchase)
+R0450 [would_you_rather teen savage] Would you rather have {player_name} rate your cooking honestly, or your singing? (Cooking; Singing)
+R0451 [would_you_rather teen savage] Would you rather have your family copy your slang, or your dance moves? (Slang; Dance moves)
+R0452 [would_you_rather adult spicy] Would you rather slow dance in the kitchen, or get dressed up for nowhere? (Kitchen dance; Dress up at home)
+R0453 [would_you_rather teen chaotic] Would you rather host a sleepover where nobody sleeps, or everyone snores? (No sleep; All snore)
+R0454 [would_you_rather adult awkward] Would you rather meet your partner's family mid-argument, or mid-reunion with many tears? (Mid-argument; Mid-weeping)
+R0455 [would_you_rather adult funny] Would you rather your boss attend your family dinner, or your parents your staff meeting? (Boss at dinner; Parents at work)
+R0456 [would_you_rather adult wholesome] Would you rather live next door to your friends, or meet them for one perfect week? (Next door; Perfect week)
+R0457 [would_you_rather adult romantic] Would you rather replay your first meeting as yourself, or watch it as them? (Relive it; See their view)
+R0458 [would_you_rather teen savage] Would you rather the table guess your lies easily, or doubt all your truths? (Easy lies; Doubted truths)
+R0459 [would_you_rather adult funny] Would you rather have your inner accountant or your inner toddler handle holidays? (Accountant; Toddler)
+R0460 [would_you_rather adult spicy] Would you rather get a lingering look across the room, or a whispered promise? (Lingering look; Whispered promise)
+R0461 [would_you_rather teen deep] Would you rather have friends who always agree, or who argue and then stay? (Always agree; Argue and stay)
+R0462 [would_you_rather teen awkward] Would you rather have your inner commentary read aloud, or your search for words subtitled? (Commentary aloud; Struggle subtitled)
+R0463 [would_you_rather teen awkward] Would you rather give a gift your friend already owns, or forget one entirely? (Already owned; Forget it)
+R0464 [would_you_rather teen deep] Would you rather always be believed but never consulted, or consulted but often doubted? (Believed; Consulted)
+R0465 [would_you_rather teen funny] Would you rather have every sneeze announced, or every yawn applauded? (Sneezes announced; Yawns applauded)
+R0466 [would_you_rather adult savage] Would you rather your partner win every argument fairly, or you win by cheating? (They win fairly; I cheat and win)
+R0467 [would_you_rather teen awkward] Would you rather be the first to arrive, or walk in as everyone turns around? (First there; Grand entrance)
+R0468 [would_you_rather teen reckless] Would you rather ask your family one brutal question, or answer one from them? (Ask; Answer)
+R0469 [would_you_rather teen awkward] Would you rather be praised in assembly for nothing, or ignored after something great? (Praised for nothing; Ignored for greatness)
+R0470 [would_you_rather adult romantic] Would you rather have your partner's full attention for an hour or company all day? (Full attention; All day)
+R0471 [would_you_rather teen deep] Would you rather relive your proudest day, or fix your most awkward one? (Relive proud; Fix awkward)
+R0472 [would_you_rather teen wholesome] Would you rather cheer someone up with a bad joke, or by just sitting there? (Bad joke; Sitting quietly)
+R0473 [would_you_rather adult deep] Would you rather be loved for who you were, or for who you might become? (Who I was; Who I may be)
+R0474 [would_you_rather teen chaotic] Would you rather have three clones who disagree, or one clone who is better liked? (Three arguers; One popular clone)
+R0475 [would_you_rather teen deep] Would you rather be trusted with big things or included in small silly ones? (Big things; Silly ones)
+R0476 [would_you_rather teen funny] Would you rather have to bow after every sentence, or clap after every bite? (Bow; Clap)
+R0477 [would_you_rather teen reckless] Would you rather take the blame for a friend, or own up for yourself loudly? (Friend's blame; My own, loudly)
+R0478 [would_you_rather adult spicy] Would you rather make your partner blush in company, or speechless in private? (Blush in company; Speechless alone)
+R0479 [would_you_rather teen mysterious] Would you rather be a mystery to your friends, or an open book to your family? (Mystery; Open book)
+R0480 [would_you_rather teen funny] Would you rather shrink whenever you fib, or squeak whenever you brag? (Shrink; Squeak)
+R0481 [would_you_rather adult deep] Would you rather have a partner who challenges you, or one who calms you? (Challenges me; Calms me)
+R0482 [would_you_rather teen funny] Would you rather every chair you choose squeaks, or every door you open groans? (Squeaking chairs; Groaning doors)
+R0483 [would_you_rather teen awkward] Would you rather discover your family has a fan club for you, or a complaints committee? (A fan club; A complaints committee)
+R0484 [would_you_rather teen awkward] Would you rather restart a conversation from the top, or end it mid-sentence and leave? (Restart it; Flee mid-sentence)
+R0485 [would_you_rather teen wholesome] Would you rather get a standing ovation from a crowd, or one quiet "proud of you"? (Standing ovation; Quiet proud)
+R0486 [would_you_rather teen awkward] Would you rather wave at the wrong person daily, or answer to the wrong name? (Wrong wave; Wrong name)
+R0487 [would_you_rather teen savage] Would you rather be the group's running joke, or the one nobody dares to joke about? (Running joke; Off limits)
+R0488 [would_you_rather adult romantic] {player_name}, would you rather {partner_name} remembered every date, or every tiny story? (Every date; Every story)
+R0489 [would_you_rather teen savage] Would you rather have {target_name} choose your outfit, or speak for you all day? (Choose outfit; Speak for me)
+R0490 [would_you_rather teen chaotic] Would you rather every decision here be made by dice, or by the loudest person? (Dice; Loudest person)
+R0491 [would_you_rather teen funny] Would you rather be followed by a duck that judges you, or a goose that defends you? (Judging duck; Defending goose)
+R0492 [would_you_rather adult mysterious] Would you rather find your partner's old diary entry about you, or an unsent love letter? (Diary entry; Unsent letter)
+R0493 [would_you_rather teen mysterious] Would you rather find a secret door at home, or a secret drawer at grandma's? (Door at home; Drawer at grandma's)
+R0494 [would_you_rather teen savage] Would you rather be "the dramatic one" or "the one who says nothing useful"? (Dramatic; Useless comments)
+R0495 [would_you_rather adult spicy] Would you rather be slowly teased all evening, or surprised once without any warning? (All evening tease; One surprise)
+R0496 [would_you_rather teen funny] {selected_subgroup}, would you rather swap surnames with this table, or swap families' rules? (Surnames; House rules)
+R0497 [would_you_rather teen awkward] Would you rather hold a silence for two minutes, or fill it with nonsense? (Hold silence; Talk nonsense)
+R0498 [would_you_rather teen deep] Would you rather be the friend people ring in trouble, or invite for fun? (Called in trouble; Invited for fun)
+R0499 [would_you_rather teen mysterious] Would you rather hear the future of this friend group, or keep the surprise? (Hear it; Keep the surprise)
+R0500 [would_you_rather teen chaotic] Would you rather let {target_name} pick your nickname or your haircut for a year? (Nickname; Haircut)
+R0501 [would_you_rather teen chaotic] Would you rather everyone here swap voices, or swap laughs, for one hour? (Voices; Laughs)
+R0502 [would_you_rather teen mysterious] Would you rather keep a huge secret for a friend, or have them keep yours? (Keep theirs; They keep mine)
+R0503 [would_you_rather teen deep] Would you rather know why someone stopped being your friend, or never wonder again? (Know why; Never wonder)
+R0504 [would_you_rather teen chaotic] Would you rather have to say yes to every suggestion, or no to every plan? (All yes; All no)
+R0505 [would_you_rather adult chaotic] Would you rather furnish your home by group vote, or let {target_name} do it alone? (Group vote; Their choice)
+R0506 [would_you_rather teen wholesome] Would you rather be remembered by this group for one brave act, or daily kindness? (One brave act; Daily kindness)
+R0507 [would_you_rather adult reckless] Would you rather confess your pettiest grudge tonight, or act on it very mildly? (Confess it; Mild revenge)
+R0508 [would_you_rather adult chaotic] Would you rather share one diary with this group, or one wardrobe? (Diary; Wardrobe)
+R0509 [would_you_rather teen wholesome] Would you rather have one huge party, or ten tiny adventures with the same people? (Huge party; Ten adventures)
+R0510 [would_you_rather teen chaotic] Would you rather have {player_name} plan your birthday with no budget, or no warning? (No budget; No warning)
+R0511 [would_you_rather adult reckless] Would you rather quit with a speech, or vanish leaving only a very good cake? (Speech; Cake and vanish)
+R0512 [would_you_rather teen reckless] Would you rather sing your apology to the whole family, or write it on a cake? (Sing it; Cake it)
+R0513 [would_you_rather teen mysterious] Would you rather be able to talk to the house, or to the family pet? (The house; The pet)
+R0514 [would_you_rather adult savage] Would you rather friends call you high maintenance, or low effort? (High maintenance; Low effort)
+R0515 [would_you_rather teen funny] Would you rather your stomach growl in exams, or your shoes squeak at assemblies? (Growling stomach; Squeaking shoes)
+R0516 [would_you_rather teen funny] Would you rather have to narrate your homework, or act out your chores? (Narrate homework; Act out chores)
+R0517 [would_you_rather teen reckless] Would you rather tell your teacher their joke failed, or pretend it was brilliant forever? (Tell them; Pretend forever)
+R0518 [would_you_rather adult savage] Would you rather {sibling_name} give your wedding speech, or plan your retirement? (Speech; Retirement)

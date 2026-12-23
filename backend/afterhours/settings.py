@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 
 import dj_database_url
+from django.core.exceptions import ImproperlyConfigured
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -23,6 +24,9 @@ SECRET_KEY = os.environ.get(
     "dev-insecure-afterhours-key-replace-in-production-env",
 )
 DEBUG = os.environ.get("DJANGO_DEBUG", "true").lower() in {"1", "true", "yes"}
+if not DEBUG and (not SECRET_KEY or SECRET_KEY.startswith("dev-")):
+    # Refuse to run production with a published key: anyone could forge sessions and tokens with it.
+    raise ImproperlyConfigured("Set DJANGO_SECRET_KEY to a long random value before running with DEBUG off.")
 ALLOWED_HOSTS = [
     h.strip()
     for h in os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,testserver").split(",")

@@ -28,7 +28,7 @@ def staged_rows() -> tuple[list[dict], set[str]]:
                 row = json.loads(line)
                 wave6[row["canonical_key"]] = row
     rows, keep = [], set()
-    for card in library.kept_cards():
+    for card in library.final_cards():
         if "row" in card:
             rows.append(card["row"])
         elif card["old"]["origin"] == "library":
@@ -108,6 +108,10 @@ def main(commit: bool) -> None:
             backup()
         with transaction.atomic():
             retired = replaced.update(review_status=ReviewStatus.RETIRED, lifecycle_state=LifecycleState.RETIRED)
+            revived = QuestionTemplate.objects.filter(
+                canonical_key__in=[*wanted, *keep], review_status=ReviewStatus.RETIRED,
+            ).update(review_status=ReviewStatus.DRAFT, lifecycle_state=LifecycleState.HUMAN_REVIEW_PENDING)
+            print(f"returned {revived:,} previously retired cards to draft")
             relabelled = relabel(rows, live)
             summary = agent_authoring.validate_and_import_authored_files([scratch], dry_run=not commit)
             print(f"eligibility labels updated on {relabelled:,} cards imported earlier")

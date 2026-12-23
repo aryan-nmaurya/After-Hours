@@ -1,0 +1,44 @@
+## mlt
+funny|1|Who is most likely to say thank you to an automatic door?
+mysterious|1|Who is most likely to hide a present so well that it turns up next year?||fam
+funny|2|Who is most likely to open the instructions only after finding three spare screws?
+savage|2|Who is most likely to give away the ending while promising not to spoil it?
+competitive|2|Who is most likely to demand a rematch of something that was never a contest?||sib
+chaotic|1|Who is most likely to pack six books and zero socks for a weekend away?
+awkward|1|Who is most likely to laugh at a joke and then ask what it meant?||acq
+wholesome|1|Who is most likely to apologise to a soft toy after sitting on it?
+funny|1|Who is most likely to narrate the rest of us at breakfast like a wildlife film?||fam
+savage|2|Who is most likely to correct your grammar in the middle of your exciting news?||fam
+## dare
+funny|1|{player_name}, present {target_name} as a priceless museum piece, using your best tour guide voice.
+funny|1|Give a weather forecast for the mood of everyone at this table.||fam
+savage|2|{player_name}, copy how {sibling_name} asks for something they will never get.||sib
+chaotic|1|Sell us a teaspoon as if it were the greatest invention of the century.
+wholesome|1|Thank someone here for something they probably think nobody noticed.||fam
+savage|2|Show us how one grown-up here gets up from the sofa, sound effects included.||fam
+competitive|2|{player_name}, keep a straight face while {target_name} repeats one silly word at you.
+chaotic|2|Replay our morning rush in slow motion, with a sports commentator explaining every mistake.||fam
+mysterious|1|Invent a secret signal that means "rescue me from this chat" and teach everyone.
+icebreaker|1|Conduct the whole table as an orchestra that only plays kitchen noises.||acq
+## hot
+funny|1|{player_name}, which family rule would you cancel first, and who would complain loudest?||fam
+awkward|2|What do you pretend to be bad at so someone else will do it?
+deep|2|Whose side do you usually take in arguments at home, and why?||fam
+mysterious|2|What have you broken and quietly put back as if nothing happened?
+savage|2|Which thing that grown-ups love do you secretly find incredibly boring?
+deep|2|{player_name}, when were you really proud of yourself but told nobody?
+funny|1|Who here can talk you into almost anything, and how do they manage it?
+funny|1|What did you believe for ages because someone said it with a serious face?
+savage|2|{player_name}, what would your first note in a family complaints box say?||fam
+deep|2|Which of your own habits would annoy you most in somebody else?
+## five
+funny|1|Name 3 things grown-ups say when they really mean no.||fam
+competitive|1|{player_name}, name 3 sounds that tell you who is coming down the stairs.||fam
+chaotic|1|Quick, name 3 things that could be hiding under our sofa cushions.
+funny|1|Can you name 3 excuses for not having brushed your teeth yet?
+savage|2|{player_name}, name 3 things {target_name} says at least once a day.
+funny|1|Name 3 jobs a dog would be truly terrible at.
+competitive|2|Name 3 things that get smaller the more you use them.
+icebreaker|1|Tell us your name, then name 3 words that are fun to say slowly.||acq
+chaotic|2|{player_name}, name 3 things never to say to someone building a tall block tower.
+funny|1|Name 3 animals that always look like they are hiding a secret.

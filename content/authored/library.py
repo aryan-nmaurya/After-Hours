@@ -245,6 +245,11 @@ def build() -> None:
                     "options": item["options"], "bucket": live["bucket"] if live else None})
 
     new, problems = authored()
+    # The database stores each wording once, retired cards included.
+    from apps.content.models import QuestionTemplate
+    from apps.content.validators import compute_canonical_hash
+
+    stored = dict(QuestionTemplate.objects.values_list("canonical_hash", "canonical_key"))
     checked = []
     for row in new:
         text, options = row["localizations"]["en"], row["options"]["en"]
@@ -257,6 +262,9 @@ def build() -> None:
             reasons.append("; ".join(report.reasons))
         if row["maturity_bucket"] == "teen" and row["primary_mood"] == "romantic":
             reasons.append("no romantic cards for teenagers in new content")
+        owner = stored.get(compute_canonical_hash(row["game_id"], text), row["canonical_key"])
+        if owner != row["canonical_key"]:
+            reasons.append("same wording as a card already stored")
         shape = game_shape_problem(row["game_id"], text, options)
         if shape and shape not in reasons:
             reasons.append(shape)
@@ -449,6 +457,97 @@ def pairs(per_file: int) -> None:
     print(f"{len(groups)} groups, {sum(map(len, groups))} cards")
 
 
+SPECIAL_TARGETING = {"SUBGROUP", "TEAM", "MULTI_PAIR", "COUPLE_VS_COUPLE"}
+FINAL = STAGING / "final_selection.json"
+FACTS = ("content_pack", "maturity_bucket", "targeting_type", "intensity", "game_id", "adult_category",
+         "primary_mood", "physical_contact_type")
+
+
+def category_of(facts: dict) -> str:
+    return "rel" if "5k" in str(facts["content_pack"]) else facts["maturity_bucket"]
+
+
+def described() -> tuple[list[dict], Counter]:
+    """Every staged card with its category and coverage facts, and how many curated cards already fill each."""
+    import sqlite3
+
+    db = sqlite3.connect(f"file:{concepts.DB.as_posix()}?mode=ro", uri=True)
+    live = {r[0]: r[1:] for r in db.execute(
+        f"select canonical_key, {', '.join(FACTS)}, provenance, review_status from content_questiontemplate")}
+    db.close()
+    wave6 = {}
+    for path in SHARDS.glob("w06_*.jsonl"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                row = json.loads(line)
+                wave6[row["canonical_key"]] = row
+    cards = []
+    for card in kept_cards():
+        facts = card.get("row")
+        if facts is None:
+            key = card["old"]["key"]
+            facts = dict(zip(FACTS, live[key], strict=False)) if key in live else wave6.get(key)
+        if facts is not None:  # the one source sentence never got an age group or mood
+            cards.append({**card, "category": category_of(facts), "facts": facts})
+    curated = Counter(category_of(dict(zip(FACTS, values, strict=False))) for values in live.values()
+                      if values[-2] == "curated" and values[-1] in {"draft", "approved"})
+    return cards, curated
+
+
+def select() -> None:
+    """Choose exactly the target number per category and write the chosen ids.
+
+    Cards for rare mechanics (small groups, couple contests, contact, intensity 4-5) are always taken. The rest
+    are interleaved by game (couples pack: by category) in proportion to the planned mix, so any surplus comes
+    out of the most over-represented group first. Plain wording and rarer moods go first within a group.
+    """
+    sys.path.insert(0, str(BACKEND))
+    from apps.content.quotas import EXPANSION_5K_QUOTAS, QUOTA_MATRIX
+    from apps.content.readability import reading_report
+
+    cards, curated = described()
+    weight: Counter = Counter()
+    for (game, _), per_bucket in QUOTA_MATRIX.items():
+        for bucket, count in per_bucket.items():
+            weight[(bucket, game)] += count
+    for name, count in EXPANSION_5K_QUOTAS.items():
+        weight[("rel", name)] = count
+
+    chosen = []
+    for category, target in BUCKETS.items():
+        pool = [c for c in cards if c["category"] == category]
+        moods = Counter(c["facts"]["primary_mood"] for c in pool)
+        groups: defaultdict[str, list] = defaultdict(list)
+        ranked = []
+        for card in pool:
+            facts = card["facts"]
+            if (facts["targeting_type"] in SPECIAL_TARGETING or facts["intensity"] >= 4
+                    or facts["physical_contact_type"] != "none"):
+                ranked.append((-1.0, card["entry"]))
+            else:
+                groups[facts["adult_category"] if category == "rel" else facts["game_id"]].append(card)
+        for name, members in groups.items():
+            members.sort(key=lambda c: (reading_report(c["text"], c["options"]).level != "plain",
+                                        moods[c["facts"]["primary_mood"]], sha256(c["entry"].encode()).hexdigest()))
+            share = weight[(category, name)] or 1
+            ranked += [((position + 1) / share, card["entry"]) for position, card in enumerate(members)]
+        ranked.sort()
+        need = target - curated[category]
+        chosen += [entry for _, entry in ranked[:need]]
+        print(f"{category}: {len(pool):,} available, {curated[category]} curated, need {need:,}, "
+              f"chosen {min(need, len(ranked)):,}" + (f", SHORT {need - len(ranked)}" if need > len(ranked) else ""))
+    write_json(FINAL, chosen)
+    print(f"{len(chosen) + sum(curated.values()):,} cards in the final library")
+
+
+def final_cards() -> list[dict]:
+    """The selected cards, or every kept card before `select` has run."""
+    if not FINAL.is_file():
+        return kept_cards()
+    chosen = set(json.loads(FINAL.read_text(encoding="utf-8")))
+    return [c for c in kept_cards() if c["entry"] in chosen]
+
+
 def status() -> None:
     old = json.loads((OUT / "retained.json").read_text(encoding="utf-8"))
     rows = new_rows()
@@ -477,6 +576,8 @@ if __name__ == "__main__":
         review(int(args[0]) if args else 800)
     elif command == "status":
         status()
+    elif command == "select":
+        select()
     elif command == "pairs":
         pairs(int(args[0]) if args else 1200)
     elif command == "sweep":
