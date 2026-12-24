@@ -13,7 +13,7 @@ Needs Android 8.0 or newer on a 64-bit phone. To check the download, compare its
 release page:
 
 ```powershell
-Get-FileHash .\after-hours-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\after-hours-1.0.2.apk -Algorithm SHA256
 ```
 
 ## What works offline, and what does not
@@ -81,7 +81,7 @@ uninstall and lose their history. Raise `versionCode` and `versionName` in `fron
 each release. An update keeps the player's database and therefore its original cards; refreshing the cards of an
 installed app is not implemented yet.
 
-## Changes after 1.0.0 (not yet published as a release)
+## 1.0.2 (released 2026-12-24)
 
 1.0.2 fixes what the owner found on a Samsung phone and adds what had been left out: the keyboard no longer covers
 fields, long names stay on screen, buttons sit above the tab bar, relationships are set by tapping two faces, rounds

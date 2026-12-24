@@ -86,3 +86,4 @@ support the advertised play.
 - Now: left-out pieces (edit player/group, Back closes pop-ups, transitions, Content Studio redesign).
 - Phone check: emulator `wm density 480`, `font_scale 1.15`, three-button navigation.
 - DONE: left-out pieces built; 1.0.2 (versionCode 3) in `dist/`, not published. Publishing it needs the owner's yes.
+- RELEASED: `v1.0.2` published on 2026-12-24 on the owner's instruction; anonymous download verified.
