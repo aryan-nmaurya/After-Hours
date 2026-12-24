@@ -134,7 +134,7 @@ function MostLikelyTo({ round, players, act, busy, selfId }: GameViewProps) {
     <div className="space-y-4">
       <VoterStrip voters={voters} selfId={selfId} label="Secret vote from" />
       {!voters.finished && (
-        <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+        <div className="grid grid-cols-4 gap-2">
           {players.map((p) => (
             <button
               key={p.id}
@@ -145,9 +145,9 @@ function MostLikelyTo({ round, players, act, busy, selfId }: GameViewProps) {
                 act("submit_vote", { target_player_id: p.id }, voters.voterId);
                 voters.record();
               }}
-              className="lip glass flex flex-col items-center gap-1.5 rounded-3xl px-2 py-3 text-sm font-bold"
+              className="lip glass flex min-w-0 flex-col items-center gap-1.5 rounded-3xl px-1 py-3 text-sm font-bold"
             >
-              <Avatar name={p.display_name} size={56} />
+              <Avatar name={p.display_name} size={48} />
               <span className="w-full truncate">{p.display_name}</span>
             </button>
           ))}
@@ -177,7 +177,7 @@ function WouldYouRather({ round, players, options, act, busy, selfId }: GameView
                 act("cast_choice", { option: code }, voters.voterId);
                 voters.record();
               }}
-              className={cx("relative flex min-h-24 w-full items-center gap-3 overflow-hidden rounded-3xl p-5 text-left text-xl font-extrabold", i === 0 ? "paper" : "glass-on", !revealed && "lip", !revealed && voters.finished && "opacity-60")}
+              className={cx("relative flex min-h-20 w-full items-center gap-3 overflow-hidden rounded-3xl px-5 py-3 text-left text-xl font-extrabold", i === 0 ? "paper" : "glass-on", !revealed && "lip", !revealed && voters.finished && "opacity-60")}
             >
               {revealed && (
                 <motion.span aria-hidden initial={{ width: 0 }} animate={{ width: `${pct}%` }} className="absolute inset-y-0 left-0 bg-current opacity-15" />

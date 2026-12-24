@@ -5,6 +5,7 @@ import { QRCodeSVG } from "qrcode.react";
 import { useParams, useRouter } from "next/navigation";
 import { useState } from "react";
 import { GameplayStage } from "@/components/games/GameplayStage";
+import { Button, ButtonLink, Sheet, Skeleton } from "@/components/ui";
 import { apiFetch } from "@/lib/api";
 import { GameSessionSnapshot, MoodMode } from "@/lib/types";
 
@@ -12,12 +13,26 @@ export default function PlaySessionPage() {
   const { sessionId } = useParams<{ sessionId: string }>();
   const router = useRouter();
   const qc = useQueryClient();
-  const [roomInfo, setRoomInfo] = useState<{ code: string } | null>(null);
+  const [room, setRoom] = useState<{ code: string; display_token: string } | null>(null);
+  const [roomShown, setRoomShown] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
 
   const { data: session, isLoading, error } = useQuery({
     queryKey: ["session", sessionId],
     queryFn: () => apiFetch<GameSessionSnapshot>(`/sessions/${sessionId}/`),
+    // Once others can act from their own phones, keep the host's screen current.
+    refetchInterval: room ? 3000 : false,
   });
+
+  const applied = (updated: GameSessionSnapshot) => {
+    setProblem(null);
+    qc.setQueryData(["session", sessionId], updated);
+  };
+  // Show what went wrong and reload, in case the screen was simply out of date.
+  const failed = (err: Error) => {
+    setProblem(err.message);
+    qc.invalidateQueries({ queryKey: ["session", sessionId] });
+  };
 
   const actionMutation = useMutation({
     mutationFn: ({
@@ -39,7 +54,8 @@ export default function PlaySessionPage() {
           idempotency_key: crypto.randomUUID(),
         }),
       }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const skipMutation = useMutation({
@@ -51,7 +67,8 @@ export default function PlaySessionPage() {
           idempotency_key: crypto.randomUUID(),
         }),
       }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const declineMutation = useMutation({
@@ -63,22 +80,26 @@ export default function PlaySessionPage() {
           idempotency_key: crypto.randomUUID(),
         }),
       }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const pauseMutation = useMutation({
     mutationFn: () => apiFetch<GameSessionSnapshot>(`/sessions/${sessionId}/pause/`, { method: "POST" }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const resumeMutation = useMutation({
     mutationFn: () => apiFetch<GameSessionSnapshot>(`/sessions/${sessionId}/resume/`, { method: "POST" }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const finishMutation = useMutation({
     mutationFn: () => apiFetch<GameSessionSnapshot>(`/sessions/${sessionId}/finish/`, { method: "POST" }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const replayMutation = useMutation({
@@ -95,11 +116,15 @@ export default function PlaySessionPage() {
 
   const openRoomMutation = useMutation({
     mutationFn: () =>
-      apiFetch<{ code: string }>("/rooms/", {
+      apiFetch<{ code: string; display_token: string }>("/rooms/", {
         method: "POST",
         body: JSON.stringify({ session_id: sessionId }),
       }),
-    onSuccess: (data) => setRoomInfo(data),
+    onSuccess: (data) => {
+      setRoom(data);
+      setRoomShown(true);
+    },
+    onError: failed,
   });
 
   const reportMutation = useMutation({
@@ -120,7 +145,8 @@ export default function PlaySessionPage() {
         method: "POST",
         body: JSON.stringify({ mood_mode: moodMode, selected_moods: selectedMoods }),
       }),
-    onSuccess: (updated) => qc.setQueryData(["session", sessionId], updated),
+    onSuccess: applied,
+    onError: failed,
   });
 
   const playtestMutation = useMutation({
@@ -136,49 +162,43 @@ export default function PlaySessionPage() {
 
   if (isLoading) {
     return (
-      <div className="min-h-dvh flex items-center justify-center text-sm text-[var(--text-secondary)]">
-        Loading session stage...
+      <div className="mx-auto max-w-2xl space-y-4 p-4" aria-label="Loading game">
+        <Skeleton className="h-12" />
+        <Skeleton className="h-96" />
       </div>
     );
   }
 
   if (error || !session) {
     return (
-      <div className="min-h-dvh flex flex-col items-center justify-center gap-4 p-6 text-center">
-        <p className="text-sm text-rose-400">Could not load session.</p>
-        <a href="/home" className="min-h-[44px] px-5 rounded-xl bg-violet-600 text-white flex items-center">
-          Return Home
-        </a>
+      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 p-6 text-center">
+        <p className="text-xl font-bold">We couldn&apos;t open that game.</p>
+        <ButtonLink href="/home">Back Home</ButtonLink>
       </div>
     );
   }
 
-  const origin = typeof window !== "undefined" ? window.location.origin : "http://localhost:3000";
+  const origin = typeof window !== "undefined" ? window.location.origin : "";
 
   return (
-    <div className="min-h-dvh bg-[var(--bg-canvas)]">
-      {roomInfo && (
-        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
-          <div className="rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 max-w-sm w-full text-center space-y-4">
-            <h2 className="font-[family-name:var(--font-display)] text-xl font-bold">
-              Room Code: {roomInfo.code}
-            </h2>
-            <div className="bg-white p-4 rounded-2xl inline-block">
-              <QRCodeSVG value={`${origin}/room/${roomInfo.code}`} size={168} />
+    <>
+      <Sheet open={roomShown && room !== null} onClose={() => setRoomShown(false)} title={`Room ${room?.code ?? ""}`}>
+        {room && (
+          <div className="space-y-4 text-center">
+            <div className="inline-block rounded-3xl bg-white p-4">
+              <QRCodeSVG value={`${origin}/room/${room.code}`} size={176} />
             </div>
-            <p className="text-xs text-[var(--text-secondary)]">
-              TV Display: <span className="text-violet-300">/display/{roomInfo.code}</span>
-            </p>
-            <button
-              type="button"
-              onClick={() => setRoomInfo(null)}
-              className="w-full min-h-[44px] rounded-xl bg-violet-600 text-white font-semibold text-sm"
+            <p className="text-soft">Friends scan this to play from their own phones.</p>
+            <Button
+              variant="secondary"
+              className="w-full"
+              onClick={() => navigator.clipboard?.writeText(`${origin}/display/${room.code}#${room.display_token}`)}
             >
-              Close
-            </button>
+              Copy the TV screen link
+            </Button>
           </div>
-        </div>
-      )}
+        )}
+      </Sheet>
 
       <GameplayStage
         session={session}
@@ -192,7 +212,8 @@ export default function PlaySessionPage() {
         onFinish={() => finishMutation.mutate()}
         onReplay={() => replayMutation.mutate()}
         onReport={(reason) => reportMutation.mutate(reason)}
-        onOpenRoom={() => openRoomMutation.mutate()}
+        onOpenRoom={() => (room ? setRoomShown(true) : openRoomMutation.mutate())}
+        errorMessage={problem}
         onUpdateMoods={(moodMode, selectedMoods) =>
           moodMutation.mutate({ moodMode, selectedMoods })
         }
@@ -204,6 +225,6 @@ export default function PlaySessionPage() {
           moodMutation.isPending
         }
       />
-    </div>
+    </>
   );
 }

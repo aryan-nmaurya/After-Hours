@@ -3,6 +3,7 @@
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { GameplayStage } from "@/components/games/GameplayStage";
+import { Button, Notice, fieldClass } from "@/components/ui";
 import { apiFetch } from "@/lib/api";
 import { GameSessionSnapshot } from "@/lib/types";
 
@@ -10,7 +11,7 @@ export default function RoomPage() {
   const { code } = useParams<{ code: string }>();
   const [name, setName] = useState("");
   const [token, setToken] = useState<string | null>(null);
-  const [sessionPlayerId, setSessionPlayerId] = useState<string | null>(null);
+  const [selfId, setSelfId] = useState<string | null>(null);
   const [session, setSession] = useState<GameSessionSnapshot | null>(null);
   const [error, setError] = useState("");
 
@@ -56,13 +57,14 @@ export default function RoomPage() {
       const res = await apiFetch<{
         participant_token: string;
         session_player_id: string | null;
+        participant_id: string;
         session: GameSessionSnapshot;
       }>("/rooms/join/", {
         method: "POST",
         body: JSON.stringify({ code, display_name: name }),
       });
       setToken(res.participant_token);
-      setSessionPlayerId(res.session_player_id);
+      setSelfId(res.session_player_id ?? res.participant_id);
       setSession(res.session);
     } catch (err) {
       setError((err as Error).message);
@@ -81,12 +83,13 @@ export default function RoomPage() {
         roomToken: token,
         body: JSON.stringify({
           action_type: actionType,
-          actor_id: actorId ?? sessionPlayerId,
+          actor_id: actorId ?? selfId,
           payload,
           expected_revision: session.state_revision,
           idempotency_key: crypto.randomUUID(),
         }),
       });
+      setError("");
       setSession(updated);
     } catch (err) {
       setError((err as Error).message);
@@ -95,28 +98,15 @@ export default function RoomPage() {
 
   if (!token || !session) {
     return (
-      <div className="min-h-dvh flex items-center justify-center p-4">
-        <form
-          onSubmit={joinRoom}
-          className="w-full max-w-md rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 space-y-4"
-        >
-          <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold">
-            Join Room {code}
-          </h1>
-          <input
-            required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder="Your display name"
-            className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2.5 text-sm min-h-[44px]"
-          />
-          {error && <p className="text-xs text-rose-400">{error}</p>}
-          <button
-            type="submit"
-            className="w-full min-h-[48px] rounded-xl bg-violet-600 text-white font-semibold text-sm"
-          >
+      <div className="flex min-h-dvh items-center justify-center p-5">
+        <form onSubmit={joinRoom} className="w-full max-w-sm space-y-4 text-center">
+          <h1 className="text-4xl font-extrabold">Join room</h1>
+          <p className="text-5xl font-extrabold tracking-[0.25em] text-brand">{code}</p>
+          <input required aria-label="Your name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name, as in the game" className={fieldClass} />
+          {error && <Notice>{error}</Notice>}
+          <Button type="submit" size="lg" className="w-full">
             Join Party
-          </button>
+          </Button>
         </form>
       </div>
     );
@@ -125,9 +115,10 @@ export default function RoomPage() {
   return (
     <GameplayStage
       session={session}
+      selfPlayerId={selfId}
+      errorMessage={error || null}
       onAction={sendRoomAction}
       onSkip={() => sendRoomAction("skip")}
-      onFinish={() => undefined}
     />
   );
 }

@@ -67,7 +67,7 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   min-height: 100dvh;
-  overflow-x: hidden;
+  overflow-x: clip; /* "hidden" would break the sticky action bars */
   -webkit-tap-highlight-color: transparent;
 }
 

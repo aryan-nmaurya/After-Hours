@@ -131,7 +131,7 @@ function Round({
           initial={{ opacity: 0, y: 18, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.18 }}
-          className="flex flex-1 flex-col justify-center gap-6 py-4"
+          className="flex flex-1 flex-col justify-center gap-4 py-2"
           aria-live="polite"
         >
           {handoff ? (
@@ -198,6 +198,7 @@ function Round({
           )}
         </motion.main>
 
+        <div className="sticky bottom-0 z-10 -mx-4 px-4 pt-4 [background:linear-gradient(transparent,var(--g2)_45%)]">
         {errorMessage && (
           <p role="alert" className="paper mb-2 rounded-2xl px-4 py-3 text-center text-sm font-bold">
             {errorMessage}
@@ -228,6 +229,7 @@ function Round({
             </Button>
           )}
         </footer>
+        </div>
       </div>
 
       <Sheet open={sheet === "end"} onClose={() => setSheet(null)} title="End the session?">
@@ -373,7 +375,9 @@ function Results({ session, onReplay }: GameplayStageProps) {
   // Second, first, third: the winner stands in the middle.
   const podium = [ranked[1], ranked[0], ranked[2]].filter(Boolean);
 
-  useEffect(() => feedback("win"), []);
+  useEffect(() => {
+    feedback("win");
+  }, []);
 
   return (
     <div className="relative mx-auto flex min-h-dvh max-w-md flex-col justify-center gap-6 overflow-hidden px-5 py-8">

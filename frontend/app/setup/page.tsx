@@ -310,6 +310,10 @@ function SetupWizardInner() {
     },
   });
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [step]);
+
   const readyPlayers = totalParticipants >= 2;
   const canStart = readyPlayers && eligibleSelectedGames.length >= 1;
   const canAdvance = step === 0 ? readyPlayers : eligibleSelectedGames.length >= 1;
@@ -422,7 +426,7 @@ function SetupWizardInner() {
                 }}
               >
                 <h2 className="text-lg font-bold">Add someone</h2>
-                <div className="grid grid-cols-[1fr_8rem] gap-2">
+                <div className="grid grid-cols-[1fr_10rem] gap-2">
                   <input aria-label="Name" value={quickPlayerName} onChange={(e) => setQuickPlayerName(e.target.value)} placeholder="Name" className={cx(fieldClass, "min-w-0")} />
                   <input aria-label="Age" type="number" inputMode="numeric" min={5} max={120} value={quickPlayerAge} onChange={(e) => setQuickPlayerAge(e.target.value)} placeholder="Age (optional)" className={cx(fieldClass, "min-w-0")} />
                 </div>

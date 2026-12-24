@@ -29,7 +29,8 @@ export function setFeedbackPrefs(next: { sound: boolean; haptics: boolean }) {
 }
 
 export function feedback(cue: Cue) {
-  if (typeof window === "undefined") return;
+  // Browsers block vibration and audio until the person has touched the page.
+  if (typeof window === "undefined" || navigator.userActivation?.hasBeenActive === false) return;
   if (prefs.haptics) navigator.vibrate?.(VIBRATION[cue]);
   if (!prefs.sound || !window.AudioContext) return;
   audio ??= new AudioContext();

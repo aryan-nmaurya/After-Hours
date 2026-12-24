@@ -59,14 +59,14 @@ export function VoterStrip({ voters, selfId, label }: { voters: ReturnType<typeo
       <p role="status" className="text-center text-sm font-bold">
         {label}: <span className="text-lg font-extrabold">{voters.eligible.find((p) => p.id === voters.voterId)?.display_name}</span>
       </p>
-      <div className="flex flex-wrap justify-center gap-2">
+      <div className="mx-auto flex w-fit max-w-full gap-2 overflow-x-auto p-1 [scrollbar-width:none]">
         {voters.eligible.map((p) => (
           <button
             key={p.id}
             type="button"
             aria-pressed={p.id === voters.voterId}
             onClick={() => voters.select(p.id)}
-            className={cx("tap flex min-h-11 items-center gap-2 rounded-full py-1 pl-1 pr-3 text-sm font-bold", p.id === voters.voterId ? "glass-on" : "glass opacity-80")}
+            className={cx("tap flex min-h-11 shrink-0 items-center gap-1.5 rounded-full py-1 pl-1 pr-3 text-sm font-bold", p.id === voters.voterId ? "glass-on" : "glass opacity-80")}
           >
             <Avatar name={p.display_name} size={32} />
             {p.display_name}

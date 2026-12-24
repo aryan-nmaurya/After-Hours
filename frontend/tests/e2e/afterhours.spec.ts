@@ -68,11 +68,7 @@ test("end-to-end online setup, gameplay, pause/resume, and finish flow", async (
   await page.goto("/setup");
   await page.getByRole("button", { name: /Aarav/i }).click();
   await page.getByRole("button", { name: /Mira/i }).click();
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Relationships
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Choose Games
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Rotation & Mode
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Review & Launch
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Games
   await page.getByRole("button", { name: /Start Session/i }).click();
 
   // 3. Active Gameplay Stage
@@ -98,10 +94,12 @@ test("end-to-end online setup, gameplay, pause/resume, and finish flow", async (
   await page.getByRole("button", { name: /Pause session/i }).click();
   await expect(page.getByRole("heading", { name: /Session Paused/i })).toBeVisible();
   await page.getByRole("button", { name: /Resume/i }).click();
+  await expect(page.getByRole("button", { name: /Pause session/i })).toBeVisible();
   await expect(page.getByText(/Round 2/i)).toBeVisible();
 
   // End session & verify leaderboard
   await page.getByRole("button", { name: /End session/i }).click();
+  await page.getByRole("button", { name: /Yes, show the results/i }).click();
   await expect(page.getByRole("heading", { name: /Session Complete/i })).toBeVisible();
 });
 
@@ -132,18 +130,13 @@ test("setup mood mixing and mid-session vibe adjustment work seamlessly", async 
   await page.goto("/setup");
   await page.getByRole("button", { name: /Kabir/i }).click();
   await page.getByRole("button", { name: /Riya/i }).click();
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Pair Relationships
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Games
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Vibe
 
   // Select Mix Moods + Reckless card (Spicy disabled since normal mode)
   await expect(page.getByRole("button", { name: /Spicy \(18\+\)/i })).toBeDisabled();
   await page.getByRole("button", { name: /Mix Moods/i }).click();
   await page.getByRole("button", { name: /Reckless/i }).click();
-  await expect(page.getByRole("button", { name: /^Next$/i })).toBeEnabled();
-
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Choose Games
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Rotation & Mode
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Review & Launch
   await page.getByRole("button", { name: /Start Session/i }).click();
 
   await page.waitForURL(/\/play\/.+/);
@@ -176,38 +169,53 @@ test("setup prunes ineligible preselected game and strips spicy when safety cap 
   await page.getByRole("button", { name: /Add Player/i }).click();
   await expect(page.getByRole("button", { name: /Tara \(adult\)/i })).toBeVisible();
 
-  // Select Adult + Single Mood + Spicy
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Relationships
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
+  // Most Likely To needs 3+ players: it is disabled, pruned, and nothing can start
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Games
+  await expect(page.getByRole("button", { name: /Most Likely To/i })).toBeDisabled();
+  await expect(page.getByRole("button", { name: /^Next$/i })).toBeDisabled();
+  await expect(page.getByRole("button", { name: /Start Session/i })).toBeDisabled();
+
+  // Choose an eligible game, then Adult + Single Mood + Spicy
+  await page.getByRole("button", { name: /Never Have I Ever/i }).click();
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Vibe
   await page.getByRole("button", { name: /adult.*18\+ verified/i }).click();
   await page.getByRole("button", { name: /Single Mood/i }).click();
   await page.getByRole("button", { name: /Spicy \(18\+\)/i }).click();
 
-  // Choose Games: Most Likely To requires 3+ players, so it must be disabled and Next must stay disabled
-  await page.getByRole("button", { name: /^Next$/i }).click();
-  await expect(page.getByRole("button", { name: /Most Likely To/i })).toBeDisabled();
-  await expect(page.getByRole("button", { name: /^Next$/i })).toBeDisabled();
-
-  // Go back to Step 1 and add a guest -> caps to normal and strips spicy
-  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Safety & Vibe
-  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Relationships
-  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Select Players
+  // Back to the players: adding a guest caps to normal and strips spicy
+  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Games
+  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Players
   await page.getByPlaceholder("Guest name").fill("GuestKid");
   await page.getByRole("button", { name: /Add Guest/i }).click();
 
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Relationships
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Games
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Vibe
   await expect(page.getByRole("button", { name: /Spicy \(18\+\)/i })).toBeDisabled();
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Choose Games
-  await page.getByRole("button", { name: /Never Have I Ever/i }).click();
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Rotation & Mode
-  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Review & Launch
-  await expect(page.getByText(/NORMAL/)).toBeVisible();
-  await expect(page.getByText(/Single — funny/)).toBeVisible();
-  await expect(page.getByText(/never_have_i_ever/)).toBeVisible();
+  await expect(page.getByTestId("setup-summary")).toContainText(/normal · Funny · Never Have I Ever/i);
   await page.getByRole("button", { name: /Start Session/i }).click();
   await page.waitForURL(/\/play\/.+/);
   await expect(page.getByText(/Round 1/i)).toBeVisible();
+});
+
+test("pass-the-phone votes are collected from every player and can be revealed", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/offline");
+  await page.getByRole("button", { name: /Never Have I Ever/i }).click();
+  await page.getByRole("button", { name: /Start Offline Game/i }).click();
+  for (const choice of ["have", "never", "have"]) {
+    await page.getByRole("button", { name: choice, exact: true }).click();
+  }
+  await page.getByRole("button", { name: "Reveal Totals (3)" }).click();
+  await expect(page.getByText("Have", { exact: true })).toBeVisible();
+
+  await page.goto("/offline");
+  await page.getByRole("button", { name: /Would You Rather/i }).click();
+  await page.getByRole("button", { name: /Start Offline Game/i }).click();
+  for (let voter = 0; voter < 3; voter++) {
+    await page.locator("main button.paper").first().click();
+  }
+  await page.getByRole("button", { name: "Reveal Split (3)" }).click();
+  await expect(page.getByText("100%")).toBeVisible();
 });
 
 test("reviewer can facilitate a saved-group draft playtest", async ({ page }) => {

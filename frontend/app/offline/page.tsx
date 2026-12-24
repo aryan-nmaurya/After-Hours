@@ -1,9 +1,10 @@
 "use client";
 
-import { WifiOff } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
+import { GameEmblem } from "@/components/games/GameArtwork";
 import { GameplayStage } from "@/components/games/GameplayStage";
+import { Button, Notice, PageTitle, cx, fieldClass } from "@/components/ui";
 import { pickOfflinePrompt } from "@/features/games/pilotPack";
 import { getOfflineEngine, listOfflineGameDefinitions } from "@/features/games/registry";
 import { GameSessionSnapshot } from "@/lib/types";
@@ -13,6 +14,7 @@ export default function OfflineClassicPage() {
   const [selectedGame, setSelectedGame] = useState("truth_or_dare");
   const [session, setSession] = useState<GameSessionSnapshot | null>(null);
   const [scores, setScores] = useState<Record<string, number>>({});
+  const [problem, setProblem] = useState<string | null>(null);
 
   const games = listOfflineGameDefinitions();
   const names = playersInput
@@ -106,7 +108,14 @@ export default function OfflineClassicPage() {
       score_deltas: {} as Record<string, number>,
     };
 
-    const res = engine.applyAction(rs, { action_type: actionType, actor_id: actorId, payload });
+    let res: ReturnType<typeof engine.applyAction>;
+    try {
+      res = engine.applyAction(rs, { action_type: actionType, actor_id: actorId, payload });
+      setProblem(null);
+    } catch (err) {
+      setProblem((err as Error).message);
+      return;
+    }
     const nextScores = { ...scores };
     Object.entries(res.round_state.score_deltas).forEach(([pid, d]) => {
       nextScores[pid] = (nextScores[pid] || 0) + d;
@@ -184,6 +193,7 @@ export default function OfflineClassicPage() {
       <GameplayStage
         session={session}
         isOffline
+        errorMessage={problem}
         onAction={applyOfflineAction}
         onSkip={() => applyOfflineAction("skip")}
         onFinish={() => setSession({ ...session, status: "COMPLETED" })}
@@ -194,57 +204,33 @@ export default function OfflineClassicPage() {
 
   return (
     <AppShell>
-      <div className="max-w-xl mx-auto space-y-6">
-        <div className="flex items-center gap-3">
-          <WifiOff className="h-6 w-6 text-teal-400" />
-          <div>
-            <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold">
-              Offline Classic Mode
-            </h1>
-            <p className="text-xs text-[var(--text-secondary)]">
-              Runs 100% locally in your browser using the deterministic TypeScript parity engines.
-            </p>
+      <div className="mx-auto max-w-2xl space-y-5">
+        <PageTitle title="No signal, no problem" sub="Pass one phone around. Nothing leaves this device." />
+        <label className="block font-bold">
+          Players, separated by commas
+          <input value={playersInput} onChange={(e) => setPlayersInput(e.target.value)} className={cx(fieldClass, "mt-2")} />
+        </label>
+        <fieldset>
+          <legend className="mb-2 font-bold">Game</legend>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+            {games.map((g) => (
+              <button
+                key={g.slug}
+                type="button"
+                aria-pressed={selectedGame === g.slug}
+                onClick={() => setSelectedGame(g.slug)}
+                className={cx("tap flex items-center gap-3 rounded-3xl p-3 text-left text-sm font-extrabold", selectedGame === g.slug ? "bg-raised ring-4 ring-brand" : "bg-surface")}
+              >
+                <GameEmblem slug={g.slug} size="sm" />
+                {g.name}
+              </button>
+            ))}
           </div>
-        </div>
-
-        <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
-          <label className="block space-y-1 text-sm font-medium">
-            <span>Players (comma separated)</span>
-            <input
-              value={playersInput}
-              onChange={(e) => setPlayersInput(e.target.value)}
-              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-            />
-          </label>
-          <label className="block space-y-1 text-sm font-medium">
-            <span>Game</span>
-            <select
-              value={selectedGame}
-              onChange={(e) => setSelectedGame(e.target.value)}
-              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-            >
-              {games.map((g) => (
-                <option key={g.slug} value={g.slug}>
-                  {g.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          {names.length < minPlayers && (
-            <p role="alert" className="text-xs text-amber-300">
-              Add at least {minPlayers} players for this game.
-            </p>
-          )}
-
-          <button
-            type="button"
-            onClick={startOffline}
-            disabled={names.length < minPlayers}
-            className="w-full min-h-[48px] rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm disabled:opacity-40"
-          >
-            Start Offline Game
-          </button>
-        </div>
+        </fieldset>
+        {names.length < minPlayers && <Notice>Add at least {minPlayers} players for this game.</Notice>}
+        <Button size="lg" className="sticky bottom-20 w-full md:bottom-4" disabled={names.length < minPlayers} onClick={startOffline}>
+          Start Offline Game
+        </Button>
       </div>
     </AppShell>
   );
