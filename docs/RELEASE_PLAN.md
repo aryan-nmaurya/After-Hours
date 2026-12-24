@@ -66,3 +66,15 @@ support the advertised play.
 
 ## Progress
 (update as work lands)
+
+2026-12-24
+- DONE: screen audit in `docs/UI_AUDIT.md` (from code reading, not yet visually checked). Its section 0 lists 18
+  defects to fix during the rebuild, not merely restyle.
+- DONE: baseline in `docs/PERFORMANCE_BASELINE.md`. The production build is already near the navigation targets;
+  `next dev` is the largest source of slowness. Measurement scripts: copy kept outside the repo in
+  `Documents/AfterHours-backups/perf-scripts/` (re-run them for the "after" numbers).
+- DONE: JDK 21 in `C:\Users\aryan\Android\jdk21`, Android SDK 35 + emulator + x86_64 image in
+  `C:\Users\aryan\Android\Sdk` (about 5.7 GB). `JAVA_HOME`/`ANDROID_HOME` are not set system-wide: set per command.
+  Gradle comes from the project wrapper once the Android project exists.
+- NEXT: design system, then screens (start by fixing the audit's section 0 defects with tests), performance fixes,
+  Android, release, QA.
