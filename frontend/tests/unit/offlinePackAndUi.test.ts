@@ -21,6 +21,6 @@ describe("Offline pilot pack and PWA manifest", () => {
     expect(m.name).toContain("After Hours");
     expect(m.short_name).toBe("After Hours");
     expect(m.display).toBe("standalone");
-    expect(m.background_color).toBe("#0D0D14");
+    expect(m.background_color).toBe("#140d22");
   });
 });

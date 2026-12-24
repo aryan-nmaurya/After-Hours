@@ -45,7 +45,7 @@ rules are the same code as on the web, not a second implementation.
 
 ## Build it yourself
 
-Needs JDK 21, the Android SDK (platform 37), Node 22 or newer, Python 3.14 and the backend's requirements. Gradle
+Needs JDK 21, the Android SDK (platform 37), Node 24 or newer, Python 3.14 and the backend's requirements. Gradle
 downloads itself.
 
 ```powershell
