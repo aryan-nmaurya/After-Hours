@@ -164,6 +164,17 @@ h3 {
   position: static;
 }
 
+/* Each screen arrives with a short rise; only opacity and transform, so it stays smooth. */
+.page-in {
+  animation: page-in 180ms ease-out;
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
 @keyframes confetti-fall {
   from {
     transform: translate3d(0, -10vh, 0) rotate(0deg);

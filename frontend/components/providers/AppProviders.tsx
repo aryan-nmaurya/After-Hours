@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig } from "motion/react";
 import { useEffect, useState } from "react";
 import { apiFetch, ensureWorkspaceReady } from "@/lib/api";
+import { handleBack } from "@/lib/back";
 import { setFeedbackPrefs } from "@/lib/feedback";
 import { NATIVE } from "@/lib/platform";
 import { useKeyboard } from "@/lib/useKeyboard";
@@ -57,6 +58,7 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
     if (!NATIVE) return;
     // Android's back button goes back a screen, and leaves the app from the first one.
     const listener = CapacitorApp.addListener("backButton", ({ canGoBack }) => {
+      if (handleBack()) return;
       if (canGoBack && !window.location.pathname.startsWith("/home")) window.history.back();
       else void CapacitorApp.exitApp();
     });

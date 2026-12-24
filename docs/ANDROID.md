@@ -81,6 +81,17 @@ uninstall and lose their history. Raise `versionCode` and `versionName` in `fron
 each release. An update keeps the player's database and therefore its original cards; refreshing the cards of an
 installed app is not implemented yet.
 
+## Changes after 1.0.0 (not yet published as a release)
+
+1.0.2 fixes what the owner found on a Samsung phone and adds what had been left out: the keyboard no longer covers
+fields, long names stay on screen, buttons sit above the tab bar, relationships are set by tapping two faces, rounds
+(including no limit) and illustrated moods are chosen before Start, players and groups can be edited, and Back closes
+pop-ups. It installs over 1.0.0 and keeps players and history.
+
+Checked on the emulator set like a small phone (360 dp wide, three-button navigation, large text) with five long
+names: 37 screens with nothing off screen, cut off or under the tab bar; 20 of 20 game flows. Version 1.0.0 missed
+these because it was only checked at the emulator's default size. Version 1.0.2 has not been run on a physical phone.
+
 ## Verified for 1.0.0 (2026-12-24)
 
 On an Android 15 emulator (x86_64, Pixel 6 profile) in airplane mode:

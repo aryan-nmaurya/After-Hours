@@ -78,7 +78,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-4 pb-[calc(var(--tabbar-height,0px)+2.5rem)] pt-4 sm:px-6 md:pb-12">{children}</main>
+      <main className="page-in mx-auto max-w-5xl px-4 pb-[calc(var(--tabbar-height,0px)+2.5rem)] pt-4 sm:px-6 md:pb-12">{children}</main>
 
       <nav ref={tabBar} aria-label="Mobile navigation" className="tab-bar safe-b fixed inset-x-0 bottom-0 z-40 bg-surface/95 px-2 pt-1.5 backdrop-blur-md md:hidden">
         <div className="grid grid-cols-5">

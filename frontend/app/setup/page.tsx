@@ -13,6 +13,7 @@ import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
 import { gameTheme } from "@/features/games/theme";
 import { apiFetch } from "@/lib/api";
+import { useBackHandler } from "@/lib/back";
 import { NATIVE } from "@/lib/platform";
 import { loadLocalDraft, saveLocalDraft } from "@/lib/offline-db";
 import { shortNames } from "@/lib/names";
@@ -308,6 +309,8 @@ function SetupWizardInner() {
   }, [step]);
 
   const firstNames = shortNames(players);
+  useBackHandler(step > 0, () => setStep((v) => v - 1));
+
   const readyPlayers = totalParticipants >= 2;
   const canStart = readyPlayers && eligibleSelectedGames.length >= 1;
   const canAdvance = step > 0 || readyPlayers;

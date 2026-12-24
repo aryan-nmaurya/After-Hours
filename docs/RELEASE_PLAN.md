@@ -80,3 +80,9 @@ support the advertised play.
   owner's app icon (`frontend/assets/app-icon.webp`); Android app, signed release, emulator tests (ANDROID.md).
   Signing key: `C:\Users\aryan\Android\signing` (back it up).
 - Release: GitHub Release `v1.0.0`.
+- 2026-12-24 (evening): owner tested 1.0.0 on a Samsung phone and sent screenshots. Fixed and pushed (`7126d18`), APK
+  `dist/after-hours-1.0.1.apk` given to them: keyboard overlap, names off screen, buttons under the tab bar,
+  relationship picking, rounds, moods before games, blank screen after reload. 1.0.1 is NOT published: ask first.
+- Now: left-out pieces (edit player/group, Back closes pop-ups, transitions, Content Studio redesign).
+- Phone check: emulator `wm density 480`, `font_scale 1.15`, three-button navigation.
+- DONE: left-out pieces built; 1.0.2 (versionCode 3) in `dist/`, not published. Publishing it needs the owner's yes.

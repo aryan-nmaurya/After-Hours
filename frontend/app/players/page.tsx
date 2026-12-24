@@ -1,7 +1,7 @@
 "use client";
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Trash2 } from "lucide-react";
+import { Pencil, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { Avatar, Button, EmptyState, IconButton, Notice, PageTitle, Sheet, Skeleton, cx, fieldClass } from "@/components/ui";
@@ -18,6 +18,7 @@ export default function PlayersPage() {
   const [allowPhysicalContact, setAllowPhysicalContact] = useState(true);
   const [excludedTopics, setExcludedTopics] = useState("");
   const [removing, setRemoving] = useState<PlayerProfile | null>(null);
+  const [editing, setEditing] = useState<PlayerProfile | null>(null);
 
   const { data: players = [], isLoading } = useQuery({
     queryKey: ["players"],
@@ -80,6 +81,22 @@ export default function PlayersPage() {
 
   const canVerifyAdult = age !== "" && Number(age) >= 18;
   const error = createPlayer.error || archivePlayer.error || saveRelationship.error || forgetRelationship.error;
+  const saveEdit = useMutation({
+    mutationFn: (p: PlayerProfile) =>
+      apiFetch<PlayerProfile>(`/players/${p.id}/`, {
+        method: "PATCH",
+        body: JSON.stringify({
+          display_name: p.display_name.trim(),
+          age: p.age,
+          adult_verified: p.age !== null && p.age >= 18 && p.adult_verified,
+          comfort_boundaries: p.comfort_boundaries,
+        }),
+      }),
+    onSuccess: () => {
+      setEditing(null);
+      qc.invalidateQueries({ queryKey: ["players"] });
+    },
+  });
   const present = new Set(players.map((p) => p.id));
   const known = relationships.filter((r) => present.has(r.player_a) && present.has(r.player_b));
   const rowFor = (a: string, b: string) => known.find((r) => pairKey(r.player_a, r.player_b) === pairKey(a, b));
@@ -109,6 +126,9 @@ export default function PlayersPage() {
                     {p.adult_verified ? " · 18+ confirmed" : ""}
                   </span>
                 </span>
+                <IconButton variant="ghost" label={`Edit ${p.display_name}`} onClick={() => { saveEdit.reset(); setEditing(p); }}>
+                  <Pencil className="h-4 w-4" />
+                </IconButton>
                 <IconButton variant="ghost" label={`Remove ${p.display_name}`} onClick={() => setRemoving(p)}>
                   <Trash2 className="h-4 w-4" />
                 </IconButton>
@@ -191,6 +211,79 @@ export default function PlayersPage() {
           )}
         </div>
       </div>
+
+      <Sheet open={editing !== null} onClose={() => setEditing(null)} title="Edit player">
+        {editing && (
+          <form
+            className="space-y-3"
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (editing.display_name.trim()) saveEdit.mutate(editing);
+            }}
+          >
+            <label className="block text-sm font-bold">
+              Name
+              <input required value={editing.display_name} maxLength={60} onChange={(e) => setEditing({ ...editing, display_name: e.target.value })} className={cx(fieldClass, "mt-1")} />
+            </label>
+            <label className="block text-sm font-bold">
+              Age <span className="font-medium text-soft">(blank keeps cards family-friendly)</span>
+              <input
+                type="number"
+                inputMode="numeric"
+                min={5}
+                max={120}
+                value={editing.age ?? ""}
+                onChange={(e) => setEditing({ ...editing, age: e.target.value ? Number(e.target.value) : null })}
+                className={cx(fieldClass, "mt-1")}
+              />
+            </label>
+            {editing.age !== null && editing.age >= 18 && (
+              <label className="flex min-h-11 items-center gap-3 text-sm font-semibold">
+                <input type="checkbox" checked={editing.adult_verified} onChange={(e) => setEditing({ ...editing, adult_verified: e.target.checked })} className="h-5 w-5 accent-[var(--brand)]" />
+                Confirm 18+ Adult Mode eligibility and opt-in
+              </label>
+            )}
+            <label className="block text-sm font-bold">
+              Intensity up to {editing.comfort_boundaries?.max_intensity ?? 5} of 5
+              <input
+                type="range"
+                min={1}
+                max={5}
+                value={editing.comfort_boundaries?.max_intensity ?? 5}
+                onChange={(e) => setEditing({ ...editing, comfort_boundaries: { ...editing.comfort_boundaries, max_intensity: Number(e.target.value) } })}
+                className="mt-2 w-full accent-[var(--brand)]"
+              />
+            </label>
+            <label className="flex min-h-11 items-center gap-3 text-sm font-semibold">
+              <input
+                type="checkbox"
+                checked={editing.comfort_boundaries?.allow_physical_contact ?? true}
+                onChange={(e) => setEditing({ ...editing, comfort_boundaries: { ...editing.comfort_boundaries, allow_physical_contact: e.target.checked } })}
+                className="h-5 w-5 accent-[var(--brand)]"
+              />
+              Dares with optional physical contact are OK
+            </label>
+            <label className="block text-sm font-bold">
+              Private topics to avoid
+              <input
+                defaultValue={(editing.comfort_boundaries?.excluded_topics ?? []).join(", ")}
+                onChange={(e) =>
+                  setEditing({
+                    ...editing,
+                    comfort_boundaries: { ...editing.comfort_boundaries, excluded_topics: e.target.value.split(",").map((t) => t.trim()).filter(Boolean) },
+                  })
+                }
+                placeholder="Separated by commas"
+                className={cx(fieldClass, "mt-1")}
+              />
+            </label>
+            {saveEdit.isError && <Notice>{(saveEdit.error as Error).message}</Notice>}
+            <Button type="submit" size="lg" className="w-full" disabled={saveEdit.isPending}>
+              {saveEdit.isPending ? "Saving…" : "Save changes"}
+            </Button>
+          </form>
+        )}
+      </Sheet>
 
       <Sheet open={removing !== null} onClose={() => setRemoving(null)} title={`Remove ${removing?.display_name ?? ""}?`}>
         <p className="mb-4 text-soft">Past games keep their scores.</p>

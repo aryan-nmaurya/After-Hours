@@ -277,6 +277,34 @@ test("long names never push a screen sideways", async ({ page }) => {
   }
 });
 
+test("a player and a group can be edited", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/players");
+  for (const name of ["Nila", "Omar"]) {
+    await page.getByPlaceholder("e.g. Aarav").fill(name);
+    await page.getByPlaceholder("e.g. 22").fill("30");
+    await page.getByRole("button", { name: /Save Player/i }).click();
+    await expect(page.getByTestId("player-card-name").filter({ hasText: name })).toBeVisible();
+  }
+  await page.getByRole("button", { name: "Edit Nila" }).click();
+  const sheet = page.getByRole("dialog", { name: "Edit player" });
+  await sheet.getByLabel("Name", { exact: true }).fill("Nilanjana");
+  await sheet.getByLabel(/^Age/).fill("16");
+  await sheet.getByRole("button", { name: "Save changes" }).click();
+  await expect(page.getByTestId("player-card-name").filter({ hasText: "Nilanjana" })).toBeVisible();
+  await expect(page.getByRole("listitem").filter({ hasText: "Nilanjana" })).toContainText("teen");
+
+  await page.goto("/groups");
+  await page.getByLabel("Group name").fill("Duo");
+  await page.getByRole("button", { name: /Nilanjana/ }).click();
+  await page.getByRole("button", { name: /Omar/ }).click();
+  await page.getByRole("button", { name: "Save Group" }).click();
+  await page.getByRole("button", { name: "Edit Duo" }).click();
+  await page.getByLabel("New group name").fill("Night Owls");
+  await page.getByRole("button", { name: "Save changes" }).click();
+  await expect(page.getByRole("heading", { name: "Night Owls" })).toBeVisible();
+});
+
 test("reviewer can facilitate a saved-group draft playtest", async ({ page }) => {
   const fixtureApi = process.env.PLAYWRIGHT_STUDIO_FIXTURE_API;
   test.skip(!fixtureApi, "Requires the isolated reviewer and saved-group fixture");

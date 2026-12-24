@@ -4,6 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { X } from "lucide-react";
 import { useEffect, useId, useRef, type ButtonHTMLAttributes, type ComponentProps, type ReactNode } from "react";
+import { useBackHandler } from "@/lib/back";
 import { feedback } from "@/lib/feedback";
 
 export function cx(...parts: (string | false | null | undefined)[]): string {
@@ -172,6 +173,7 @@ export function Sheet({
   const panel = useRef<HTMLDivElement>(null);
   const close = useRef(onClose);
   close.current = onClose;
+  useBackHandler(open, onClose);
 
   useEffect(() => {
     if (!open) return;

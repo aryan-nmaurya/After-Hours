@@ -95,3 +95,15 @@ def test_joiner_whose_name_matches_no_player_can_still_vote():
     )
     assert response.status_code == 200
     assert response.json()["current_round"]["public_state"]["vote_count"] == 1
+
+
+@pytest.mark.django_db
+@pytest.mark.parametrize("new_age,band", [(None, "unknown"), (15, "teen")])
+def test_editing_an_age_away_from_adult_removes_the_adult_confirmation(new_age, band):
+    client = APIClient()
+    client.get("/api/v1/auth/me/")
+    player = client.post("/api/v1/players/", {"display_name": "Sam", "age": 30, "adult_verified": True},
+                         format="json").json()
+    assert player["adult_verified"]
+    edited = client.patch(f"/api/v1/players/{player['id']}/", {"age": new_age}, format="json").json()
+    assert (edited["age_band"], edited["adult_verified"]) == (band, False)

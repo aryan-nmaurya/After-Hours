@@ -1,7 +1,7 @@
 "use client";
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Play, Trash2 } from "lucide-react";
+import { Pencil, Play, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { Avatar, Button, ButtonLink, Chip, EmptyState, IconButton, Notice, PageTitle, Sheet, Skeleton, fieldClass } from "@/components/ui";
@@ -13,6 +13,7 @@ export default function GroupsPage() {
   const [name, setName] = useState("");
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [removing, setRemoving] = useState<SavedGroup | null>(null);
+  const [editing, setEditing] = useState<{ id: string; name: string; ids: string[] } | null>(null);
 
   const { data: players = [] } = useQuery({ queryKey: ["players"], queryFn: () => apiFetch<PlayerProfile[]>("/players/") });
   const { data: groups = [], isLoading } = useQuery({ queryKey: ["groups"], queryFn: () => apiFetch<SavedGroup[]>("/groups/") });
@@ -37,6 +38,14 @@ export default function GroupsPage() {
     },
   });
 
+  const saveEdit = useMutation({
+    mutationFn: (g: { id: string; name: string; ids: string[] }) =>
+      apiFetch<SavedGroup>(`/groups/${g.id}/`, { method: "PATCH", body: JSON.stringify({ name: g.name.trim(), player_ids: g.ids }) }),
+    onSuccess: () => {
+      setEditing(null);
+      qc.invalidateQueries({ queryKey: ["groups"] });
+    },
+  });
   const toggle = (id: string) => setSelectedIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
   const error = createGroup.error || deleteGroup.error;
 
@@ -59,6 +68,16 @@ export default function GroupsPage() {
                     <h2 className="break-words text-2xl font-extrabold">{g.name}</h2>
                     <p className="text-sm text-soft">{g.players.map((p) => p.display_name).join(", ")}</p>
                   </div>
+                  <IconButton
+                    variant="ghost"
+                    label={`Edit ${g.name}`}
+                    onClick={() => {
+                      saveEdit.reset();
+                      setEditing({ id: g.id, name: g.name, ids: g.players.filter((p) => !p.is_archived).map((p) => p.id) });
+                    }}
+                  >
+                    <Pencil className="h-4 w-4" />
+                  </IconButton>
                   <IconButton variant="ghost" label={`Delete ${g.name}`} onClick={() => setRemoving(g)}>
                     <Trash2 className="h-4 w-4" />
                   </IconButton>
@@ -104,6 +123,38 @@ export default function GroupsPage() {
           </Button>
         </form>
       </div>
+
+      <Sheet open={editing !== null} onClose={() => setEditing(null)} title="Edit group">
+        {editing && (
+          <form
+            className="space-y-3"
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (editing.name.trim() && editing.ids.length >= 2) saveEdit.mutate(editing);
+            }}
+          >
+            <input required aria-label="New group name" value={editing.name} onChange={(e) => setEditing({ ...editing, name: e.target.value })} className={fieldClass} />
+            <div className="flex flex-wrap gap-2">
+              {players.map((p) => (
+                <Chip
+                  key={p.id}
+                  selected={editing.ids.includes(p.id)}
+                  onClick={() => setEditing({ ...editing, ids: editing.ids.includes(p.id) ? editing.ids.filter((x) => x !== p.id) : [...editing.ids, p.id] })}
+                  className="!pl-1"
+                >
+                  <Avatar name={p.display_name} size={32} />
+                  {p.display_name}
+                </Chip>
+              ))}
+            </div>
+            {editing.ids.length < 2 && <p className="text-sm font-semibold text-sun">A group needs at least two players.</p>}
+            {saveEdit.isError && <Notice>{(saveEdit.error as Error).message}</Notice>}
+            <Button type="submit" size="lg" className="w-full" disabled={!editing.name.trim() || editing.ids.length < 2 || saveEdit.isPending}>
+              {saveEdit.isPending ? "Saving…" : "Save changes"}
+            </Button>
+          </form>
+        )}
+      </Sheet>
 
       <Sheet open={removing !== null} onClose={() => setRemoving(null)} title={`Delete ${removing?.name ?? ""}?`}>
         <p className="mb-4 text-soft">The players themselves stay.</p>

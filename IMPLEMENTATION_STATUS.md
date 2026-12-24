@@ -29,7 +29,7 @@ Updated 2026-12-24. English-only party game, 12 games.
 - Excel: `content/exports/after_hours_library.xlsx` (local, not in git).
 
 ## Verification (2026-12-24)
-- Backend: ruff clean, 176 tests pass. Frontend: lint, type check, 7 unit tests, production build and 12 browser
+- Backend: ruff clean, 178 tests pass. Frontend: lint, type check, 7 unit tests, production build and 15 browser
   tests pass (the reviewer test needs its own fixture; it passed on 2026-12-23).
 - Android: 20 of 20 automated flows on an emulator in airplane mode.
 - Gameplay simulation on a copy of the playtest database: six kinds of group, each game, single, mixed and

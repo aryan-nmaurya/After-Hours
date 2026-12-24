@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from apps.players.models import PlayerProfile
+from apps.players.models import AgeBand, PlayerProfile
 
 
 class PlayerProfileSerializer(serializers.ModelSerializer):
@@ -30,6 +30,13 @@ class PlayerProfileSerializer(serializers.ModelSerializer):
         if not cleaned:
             raise serializers.ValidationError("Display name cannot be empty.")
         return cleaned
+
+    def update(self, instance, validated_data):
+        # The model derives the age band from the age, so removing the age has to reset it explicitly.
+        if "age" in validated_data and validated_data["age"] is None:
+            validated_data["age_band"] = AgeBand.UNKNOWN
+            validated_data["adult_verified"] = False
+        return super().update(instance, validated_data)
 
     def validate_age(self, value):
         if value is not None and (value < 5 or value > 120):

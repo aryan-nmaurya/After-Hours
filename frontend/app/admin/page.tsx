@@ -1,9 +1,10 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
-import { Activity, ShieldCheck, Sparkles } from "lucide-react";
+import { Activity, Sparkles } from "lucide-react";
 import { DraftReviewStudio } from "@/components/admin/DraftReviewStudio";
 import { AppShell } from "@/components/layout/AppShell";
+import { PageTitle } from "@/components/ui";
 import { apiFetch } from "@/lib/api";
 
 interface CoverageResponse {
@@ -85,19 +86,10 @@ export default function AdminStudioPage() {
   return (
     <AppShell>
       <div className="space-y-6">
-        <div>
-          <h1 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold flex items-center gap-2">
-            <ShieldCheck className="h-6 w-6 text-violet-400" />
-            Content Operations &amp; Question Intelligence
-          </h1>
-          <p className="text-sm text-[var(--text-secondary)] mt-1">
-            15,000 English templates (12,000 core + 3,000 adult relationship), retrieval metrics,
-            and review queue.
-          </p>
-        </div>
+        <PageTitle title="Content Studio" sub="15,000 cards: 12,000 core and 3,000 for adult couples. Coverage, delivery and review." />
 
         {authErr ? (
-          <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-6 text-sm text-amber-200">
+          <div className="rounded-2xl border border-line bg-raised p-6 text-sm text-sun">
             Reviewer or Staff permissions are required to access Content Operations. Sign in with a
             reviewer account.
           </div>
@@ -108,25 +100,25 @@ export default function AdminStudioPage() {
               {(["normal", "teen", "adult"] as const).map((tier) => (
                 <div
                   key={tier}
-                  className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4"
+                  className="rounded-3xl bg-surface p-4"
                 >
-                  <p className="text-xs uppercase text-[var(--text-secondary)]">
+                  <p className="text-xs uppercase text-soft">
                     Core {tier}
                   </p>
-                  <p className="font-[family-name:var(--font-display)] text-xl font-bold mt-1">
+                  <p className="[font-family:var(--font-display)] text-xl font-bold mt-1">
                     {coverage.approved_totals[tier]} / {coverage.targets[tier]}
                   </p>
                 </div>
               ))}
-              <div className="rounded-2xl border border-pink-500/40 bg-pink-500/10 p-4">
-                <p className="text-xs uppercase text-pink-300">5K Adult Expansion</p>
-                <p className="font-[family-name:var(--font-display)] text-xl font-bold mt-1">
+              <div className="rounded-2xl border border-line bg-raised p-4">
+                <p className="text-xs uppercase text-brand">Adult couples</p>
+                <p className="[font-family:var(--font-display)] text-xl font-bold mt-1">
                   {coverage.expansion_5k.approved_total} / {coverage.targets.expansion_5k.total}
                 </p>
               </div>
-              <div className="rounded-2xl border border-violet-500/40 bg-violet-500/10 p-4">
-                <p className="text-xs uppercase text-violet-300">Combined Localized</p>
-                <p className="font-[family-name:var(--font-display)] text-xl font-bold mt-1">
+              <div className="rounded-2xl border border-line bg-raised p-4">
+                <p className="text-xs uppercase text-brand">All approved</p>
+                <p className="[font-family:var(--font-display)] text-xl font-bold mt-1">
                   {coverage.approved_totals.localized_total} /{" "}
                   {coverage.targets.combined.localized_total}
                 </p>
@@ -135,30 +127,30 @@ export default function AdminStudioPage() {
 
             {/* Question Retrieval & Caching Intelligence */}
             {intel && (
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
+              <div className="rounded-3xl bg-surface p-5 space-y-3">
                 <h2 className="font-bold text-base flex items-center gap-2">
-                  <Activity className="h-4 w-4 text-teal-400" />
-                  Retrieval &amp; Anti-Repetition Telemetry
+                  <Activity className="h-4 w-4 text-ok" />
+                  Card delivery
                 </h2>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Retrieval p95</p>
-                    <p className="text-lg font-bold text-teal-300">
+                  <div className="rounded-2xl bg-raised p-3">
+                    <p className="text-soft">Slowest 1 in 20</p>
+                    <p className="text-lg font-bold text-ok">
                       {intel.retrieval_metrics.p95_latency_ms} ms
                     </p>
                   </div>
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Cache Hit Rate</p>
+                  <div className="rounded-2xl bg-raised p-3">
+                    <p className="text-soft">Served from memory</p>
                     <p className="text-lg font-bold">
                       {Math.round(intel.retrieval_metrics.cache_hit_rate * 100)}%
                     </p>
                   </div>
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Pool Exhaustions</p>
+                  <div className="rounded-2xl bg-raised p-3">
+                    <p className="text-soft">Times a deck ran out</p>
                     <p className="text-lg font-bold">{intel.retrieval_metrics.exhaustions}</p>
                   </div>
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Underutilized Prompts</p>
+                  <div className="rounded-2xl bg-raised p-3">
+                    <p className="text-soft">Rarely shown cards</p>
                     <p className="text-lg font-bold">{intel.underutilized_count}</p>
                   </div>
                 </div>
@@ -167,14 +159,14 @@ export default function AdminStudioPage() {
 
             {/* Quality QA & Playtesting Calibration Panel */}
             {qualityOv && (
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
+              <div className="rounded-3xl bg-surface p-5 space-y-3">
                 <h2 className="font-bold text-base flex items-center gap-2">
-                  <Sparkles className="h-4 w-4 text-pink-400" />
+                  <Sparkles className="h-4 w-4 text-brand" />
                   Playtest Calibration
                 </h2>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-                  <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                    <p className="text-[var(--text-secondary)]">Feedback submissions</p>
+                  <div className="rounded-2xl bg-raised p-3">
+                    <p className="text-soft">Feedback submissions</p>
                     <p className="font-bold text-base mt-0.5">{qualityOv.playtesting_summary.total_feedback}</p>
                   </div>
                 </div>
@@ -199,8 +191,8 @@ export default function AdminStudioPage() {
               </div>
             )}
 
-            {/* 5K Adult Expansion Breakdown */}
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
+            {/* Adult couples Breakdown */}
+            <div className="rounded-3xl bg-surface p-5 space-y-3">
               <h2 className="font-bold text-base">
                 5,000 Adult Relationship Expansion Breakdown
               </h2>
@@ -208,7 +200,7 @@ export default function AdminStudioPage() {
                 {Object.entries(coverage.expansion_5k.targets).map(([cat, target]) => (
                   <div
                     key={cat}
-                    className="flex justify-between rounded-xl bg-[var(--bg-elevated)] px-3 py-2"
+                    className="flex justify-between rounded-2xl bg-raised px-3 py-2"
                   >
                     <span className="capitalize">{cat.replaceAll("_", " ")}</span>
                     <span className="font-semibold">
@@ -220,9 +212,9 @@ export default function AdminStudioPage() {
             </div>
 
             {/* Core 20K Coverage Matrix Table */}
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] overflow-x-auto">
+            <div className="rounded-3xl bg-surface overflow-x-auto">
               <table className="w-full text-left text-xs sm:text-sm">
-                <thead className="border-b border-[var(--border-subtle)] text-[var(--text-secondary)]">
+                <thead className="border-b border-line text-soft">
                   <tr>
                     <th className="p-3">Core 20K Game / Kind</th>
                     <th className="p-3">Normal</th>
@@ -234,7 +226,7 @@ export default function AdminStudioPage() {
                   {coverage.cells.map((c) => (
                     <tr
                       key={`${c.game_id}-${c.prompt_kind}`}
-                      className="border-b border-[var(--border-subtle)] last:border-0"
+                      className="border-b border-line last:border-0"
                     >
                       <td className="p-3 font-medium">
                         {c.game_id} ({c.prompt_kind})
