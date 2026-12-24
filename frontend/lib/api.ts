@@ -39,6 +39,9 @@ export function resetWorkspace(): void {
 
 export async function ensureWorkspaceReady(): Promise<void> {
   if (typeof window === "undefined" || bootstrapped) return;
+  // A CSRF cookie means this browser has a workspace already, so do not hold requests back for a
+  // round trip. If the login has expired, apiFetch notices the 401/403, resets and retries.
+  if (getCookie("csrftoken")) return;
   if (!bootstrapPromise) {
     bootstrapPromise = fetch(`${getApiBaseUrl()}/auth/me/`, {
       credentials: "include",
@@ -78,11 +81,15 @@ export async function apiFetch<T>(
     }
   }
 
-  const res = await fetch(`${getApiBaseUrl()}${path}`, {
-    ...options,
-    headers,
-    credentials: "include",
-  });
+  const send = () => fetch(`${getApiBaseUrl()}${path}`, { ...options, headers, credentials: "include" });
+  let res = await send();
+  if ((res.status === 401 || res.status === 403) && !isBootstrap && !options.roomToken) {
+    // Sign in again and try once more.
+    await fetch(`${getApiBaseUrl()}/auth/me/`, { credentials: "include" }).catch(() => undefined);
+    const csrf = getCookie("csrftoken");
+    if (csrf && headers.has("X-CSRFToken")) headers.set("X-CSRFToken", csrf);
+    res = await send();
+  }
 
   if (res.status === 204) {
     return undefined as T;

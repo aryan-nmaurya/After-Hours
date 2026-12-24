@@ -3,7 +3,7 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig } from "motion/react";
 import { useEffect, useState } from "react";
-import { ensureWorkspaceReady } from "@/lib/api";
+import { apiFetch, ensureWorkspaceReady } from "@/lib/api";
 import { setFeedbackPrefs } from "@/lib/feedback";
 import { useAppStore } from "@/stores/useAppStore";
 
@@ -35,10 +35,19 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
     // Bootstrap guest workspace + CSRF cookie once; ignore failures when offline
     ensureWorkspaceReady().catch(() => undefined);
 
-    if ("serviceWorker" in navigator) {
+    // Fetch what the next screens need while the browser is idle, so they open with data.
+    const idle = window.requestIdleCallback ?? ((run: () => void) => window.setTimeout(run, 200));
+    idle(() => {
+      for (const key of ["games", "players", "groups", "history"]) {
+        void queryClient.prefetchQuery({ queryKey: [key], queryFn: () => apiFetch(`/${key}/`) });
+      }
+    });
+
+    // In development the worker would serve stale code.
+    if ("serviceWorker" in navigator && process.env.NODE_ENV === "production") {
       navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => undefined);
     }
-  }, []);
+  }, [queryClient]);
 
   return (
     <QueryClientProvider client={queryClient}>

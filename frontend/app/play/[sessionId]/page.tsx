@@ -98,7 +98,10 @@ export default function PlaySessionPage() {
 
   const finishMutation = useMutation({
     mutationFn: () => apiFetch<GameSessionSnapshot>(`/sessions/${sessionId}/finish/`, { method: "POST" }),
-    onSuccess: applied,
+    onSuccess: (updated) => {
+      applied(updated);
+      qc.invalidateQueries({ queryKey: ["history"] });
+    },
     onError: failed,
   });
 

@@ -14,7 +14,7 @@ class GameLibraryListView(APIView):
         counts_qs = (
             QuestionTemplate.objects.filter(review_status=ReviewStatus.APPROVED, is_synthetic=False)
             .values("game_id", "maturity_bucket")
-            .annotate(total=Count("id"))
+            .annotate(total=Count("*"))  # "*" lets idx_library_counts answer without reading rows
         )
         counts_map: dict[str, dict[str, int]] = {}
         for row in counts_qs:

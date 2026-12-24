@@ -1,4 +1,4 @@
-const CACHE_NAME = "after-hours-v2-english";
+const CACHE_NAME = "after-hours-v3";
 const SHELL_URLS = ["/", "/home", "/games", "/players", "/history", "/offline"];
 
 self.addEventListener("install", (event) => {
@@ -20,6 +20,23 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== "GET" || url.pathname.startsWith("/api/")) {
+    return;
+  }
+  // Build files have content hashes in their names, so a cached copy is never out of date.
+  if (url.origin === self.location.origin && url.pathname.startsWith("/_next/static/")) {
+    event.respondWith(
+      caches.match(event.request).then(
+        (cached) =>
+          cached ||
+          fetch(event.request).then((response) => {
+            if (response.ok) {
+              const clone = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+            }
+            return response;
+          })
+      )
+    );
     return;
   }
   event.respondWith(

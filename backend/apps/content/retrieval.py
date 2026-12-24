@@ -598,13 +598,15 @@ class QuestionRetrievalEngine:
             mood = mood_plan.mood if mood_plan.mood in counts else rng.choice(sorted(counts))
             queue = rng.sample(unused[mood], len(unused[mood]))
             for start in range(0, len(queue), DRAW_BATCH):
-                templates = list(
-                    # Re-checked here: a card rejected or retired since the pool was cached must not be dealt.
-                    QuestionTemplate.objects.filter(id__in=queue[start:start + DRAW_BATCH],
-                                                    review_status=ReviewStatus.APPROVED)
+                # Approval is re-checked: a card rejected or retired since the pool was cached must not
+                # be dealt. In Python, because a status filter makes SQLite pick the wrong index.
+                templates = [
+                    t
+                    for t in QuestionTemplate.objects.filter(id__in=queue[start:start + DRAW_BATCH])
                     .order_by("id")
                     .prefetch_related("localizations")
-                )
+                    if t.review_status == ReviewStatus.APPROVED
+                ]
                 rng.shuffle(templates)  # ties must not always go to the same cards
                 for tmpl in templates:
                     if tmpl.semantic_cluster_id and tmpl.semantic_cluster_id in exposed_clusters:

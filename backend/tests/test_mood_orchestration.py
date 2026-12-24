@@ -231,7 +231,19 @@ def test_mid_session_mood_adjustment_preserves_exposure_history():
             "selected_moods": ["funny", "savage", "reckless"],
         },
     )
-    start_session(sess)
+    sess = start_session(sess)
+    first = sess.rounds.get()
+    if first.game_slug == "truth_or_dare":
+        # No card is used up until the player has chosen.
+        assert not QuestionExposure.objects.filter(session=sess).exists()
+        sess = apply_round_action(
+            sess,
+            action_type="choose_kind",
+            actor_id=str(first.active_player_id),
+            payload={"kind": "truth"},
+            expected_revision=sess.state_revision,
+            idempotency_key="mid-mood-choose",
+        )
     exposures_before = QuestionExposure.objects.filter(session=sess).count()
     assert exposures_before >= 1
 

@@ -158,6 +158,11 @@ class QuestionTemplate(models.Model):
                 condition=Q(review_status="approved", is_synthetic=False),
                 name="idx_approved_retrieval",
             ),
+            # Covers the per-game approved counts shown in the game library.
+            models.Index(
+                fields=["review_status", "is_synthetic", "game_id", "maturity_bucket"],
+                name="idx_library_counts",
+            ),
             models.Index(
                 fields=["game_id", "exposure_count", "id"],
                 condition=Q(review_status="approved", is_synthetic=False),

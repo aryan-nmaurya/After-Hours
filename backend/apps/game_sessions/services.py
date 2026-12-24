@@ -165,6 +165,7 @@ def _bind_prompt_for_round(
     active_sp: SessionPlayer | None,
     prompt_kind: str | None = None,
     rng: random.Random | None = None,
+    record: bool = True,
 ) -> tuple[QuestionTemplate | None, SessionPlayer | None, dict]:
     profiles = session_profiles(session)
     active_profile = None
@@ -190,6 +191,8 @@ def _bind_prompt_for_round(
             "pool_exhausted": True,
         }
 
+    if not record:
+        return picked.template, None, {}
     retrieval.record_exposure(picked, active_player=active_profile)
 
     # Update recent topic/intensity diversity trackers
@@ -259,9 +262,15 @@ def create_next_round(session: GameSession) -> GameRound:
         engine = get_engine(slug)
         engine_state = (session.engine_state or {}).get(slug) or engine.initialize(ctx)
         active_sp = _choose_active_player(session, slug, rng)
-        kind = "truth" if slug == "truth_or_dare" else None
-        template, target_sp, payload = _bind_prompt_for_round(session, slug, active_sp, prompt_kind=kind, rng=rng)
-        return slug, engine, engine_state, active_sp, template, target_sp, payload
+        if slug != "truth_or_dare":
+            template, target_sp, payload = _bind_prompt_for_round(session, slug, active_sp, rng=rng)
+            return slug, engine, engine_state, active_sp, template is not None, template, target_sp, payload
+        # The card is drawn once the player picks Truth or Dare. Drawing one now would use it up unseen,
+        # so only look when another game could take this turn instead.
+        available = len(order) == 1 or _bind_prompt_for_round(
+            session, slug, active_sp, prompt_kind="truth", rng=rng, record=False
+        )[0] is not None
+        return slug, engine, engine_state, active_sp, available, None, None, {}
 
     # A game with nothing left in the chosen moods is passed over; if none has anything, the first one says so.
     order = _rotation_order(session, _choose_next_game(session, rng), rng)
@@ -269,16 +278,16 @@ def create_next_round(session: GameSession) -> GameRound:
     for slug in order:
         dealt = deal(slug)
         first = first or dealt
-        if dealt[4] is not None:
+        if dealt[4]:
             break
     else:
         dealt = first
-    game_slug, engine, engine_state, active_sp, template, target_sp, prompt_payload = dealt
+    game_slug, engine, engine_state, active_sp, _available, template, target_sp, prompt_payload = dealt
     round_state = engine.create_round(
         engine_state,
         active_player_id=str(active_sp.id) if active_sp else None,
         target_player_id=str(target_sp.id) if target_sp else None,
-        prompt_payload=prompt_payload if game_slug != "truth_or_dare" else {},
+        prompt_payload=prompt_payload,
     )
 
     if active_sp and not engine.is_group_round:
@@ -292,10 +301,10 @@ def create_next_round(session: GameSession) -> GameRound:
         round_number=next_number,
         game_slug=game_slug,
         status=round_state.status,
-        template=template if game_slug != "truth_or_dare" else None,
+        template=template,
         active_player=active_sp,
         target_player=target_sp,
-        rendered_payload=prompt_payload if game_slug != "truth_or_dare" else {},
+        rendered_payload=prompt_payload,
         public_state=round_state.public_state,
         private_state=round_state.private_state,
     )
