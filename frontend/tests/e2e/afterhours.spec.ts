@@ -157,6 +157,59 @@ test("setup mood mixing and mid-session vibe adjustment work seamlessly", async 
   await expect(page.getByText(/Round 2/i)).toBeVisible();
 });
 
+test("setup prunes ineligible preselected game and strips spicy when safety cap drops", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto("/setup?game=most_likely_to");
+
+  // Quick-create two verified adult players
+  await page.getByPlaceholder("Name", { exact: true }).fill("Dev");
+  await page.getByPlaceholder("Age (optional)").fill("24");
+  await page.getByLabel(/Confirm 18\+ Adult Mode opt-in/i).check();
+  await page.getByRole("button", { name: /Add Player/i }).click();
+  await expect(page.getByRole("button", { name: /Dev \(adult\)/i })).toBeVisible();
+
+  await page.getByPlaceholder("Name", { exact: true }).fill("Tara");
+  await page.getByPlaceholder("Age (optional)").fill("23");
+  await page.getByLabel(/Confirm 18\+ Adult Mode opt-in/i).check();
+  await page.getByRole("button", { name: /Add Player/i }).click();
+  await expect(page.getByRole("button", { name: /Tara \(adult\)/i })).toBeVisible();
+
+  // Select Adult + Single Mood + Spicy
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Relationships
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
+  await page.getByRole("button", { name: /adult.*18\+ verified/i }).click();
+  await page.getByRole("button", { name: /Single Mood/i }).click();
+  await page.getByRole("button", { name: /Spicy \(18\+\)/i }).click();
+
+  // Choose Games: Most Likely To requires 3+ players, so it must be disabled and Next must stay disabled
+  await page.getByRole("button", { name: /^Next$/i }).click();
+  await expect(page.getByRole("button", { name: /Most Likely To/i })).toBeDisabled();
+  await expect(page.getByRole("button", { name: /^Next$/i })).toBeDisabled();
+
+  // Go back to Step 1 and add a guest -> caps to normal and strips spicy
+  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Safety & Vibe
+  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Relationships
+  await page.getByRole("button", { name: /^Back$/i }).click(); // -> Select Players
+  await page.getByPlaceholder("Guest name").fill("GuestKid");
+  await page.getByRole("button", { name: /Add Guest/i }).click();
+
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Relationships
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Safety & Vibe
+  await expect(page.getByRole("button", { name: /Spicy \(18\+\)/i })).toBeDisabled();
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Choose Games
+  await page.getByRole("button", { name: /Never Have I Ever/i }).click();
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Rotation & Mode
+  await page.getByRole("button", { name: /^Next$/i }).click(); // -> Review & Launch
+  await expect(page.getByText(/NORMAL/)).toBeVisible();
+  await expect(page.getByText(/Single — funny/)).toBeVisible();
+  await expect(page.getByText(/never_have_i_ever/)).toBeVisible();
+  await page.getByRole("button", { name: /Start Session/i }).click();
+  await page.waitForURL(/\/play\/.+/);
+  await expect(page.getByText(/Round 1/i)).toBeVisible();
+});
+
 test("reviewer can facilitate a saved-group draft playtest", async ({ page }) => {
   const fixtureApi = process.env.PLAYWRIGHT_STUDIO_FIXTURE_API;
   test.skip(!fixtureApi, "Requires the isolated reviewer and saved-group fixture");

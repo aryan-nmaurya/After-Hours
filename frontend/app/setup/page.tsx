@@ -12,7 +12,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { GameEmblem } from "@/components/games/GameArtwork";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
@@ -90,29 +90,46 @@ function SetupWizardInner() {
     placeholderData: listOfflineGameDefinitions(),
   });
 
-  // Restore draft from IndexedDB or group param
+  const draftLoadedRef = useRef(false);
+  const groupAppliedRef = useRef(false);
+
+  // Restore draft from IndexedDB or group param (once)
   useEffect(() => {
-    if (preGroup && groups.length > 0) {
+    if (preGroup) {
+      if (groupAppliedRef.current || groups.length === 0) return;
       const grp = groups.find((g) => g.id === preGroup);
       if (grp) {
+        groupAppliedRef.current = true;
         setSelectedPlayerIds(grp.players.map((p) => p.id));
         const cfg = grp.default_config || {};
         if (cfg.maturity_mode) setMaturityMode(cfg.maturity_mode as MaturityMode);
+        draftLoadedRef.current = true;
       }
       return;
     }
-    loadLocalDraft<Record<string, unknown>>("setup_wizard_draft").then((d) => {
-      if (!d) return;
-      if (Array.isArray(d.selectedPlayerIds)) setSelectedPlayerIds(d.selectedPlayerIds as string[]);
-      if (Array.isArray(d.guestNames)) setGuestNames(d.guestNames as string[]);
-      if (d.maturityMode) setMaturityMode(d.maturityMode as MaturityMode);
-      if (Array.isArray(d.selectedGames) && !preGame)
-        setSelectedGames(d.selectedGames as string[]);
-    });
+    if (draftLoadedRef.current) return;
+    let cancelled = false;
+    loadLocalDraft<Record<string, unknown>>("setup_wizard_draft")
+      .then((d) => {
+        if (cancelled || !d) return;
+        if (Array.isArray(d.selectedPlayerIds))
+          setSelectedPlayerIds(d.selectedPlayerIds as string[]);
+        if (Array.isArray(d.guestNames)) setGuestNames(d.guestNames as string[]);
+        if (d.maturityMode) setMaturityMode(d.maturityMode as MaturityMode);
+        if (Array.isArray(d.selectedGames) && !preGame)
+          setSelectedGames(d.selectedGames as string[]);
+      })
+      .finally(() => {
+        if (!cancelled) draftLoadedRef.current = true;
+      });
+    return () => {
+      cancelled = true;
+    };
   }, [preGroup, groups, preGame]);
 
-  // Autosave wizard draft
+  // Autosave wizard draft after initial hydration completes
   useEffect(() => {
+    if (!draftLoadedRef.current) return;
     saveLocalDraft("setup_wizard_draft", {
       selectedPlayerIds,
       guestNames,
@@ -153,7 +170,31 @@ function SetupWizardInner() {
     if (order.indexOf(maturityMode) > order.indexOf(maxAllowedMaturity)) {
       setMaturityMode(maxAllowedMaturity);
     }
+    if (maxAllowedMaturity !== "adult") {
+      setMoods((prev) => {
+        if (!prev.includes("spicy")) return prev;
+        const cleaned = prev.filter((x) => x !== "spicy");
+        return cleaned.length ? cleaned : ["funny"];
+      });
+    }
   }, [maxAllowedMaturity, maturityMode]);
+
+  const eligibleSelectedGames = useMemo(() => {
+    if (games.length === 0) return selectedGames;
+    const minPlayersBySlug = new Map(games.map((g) => [g.slug, g.min_players]));
+    return selectedGames.filter((slug) => {
+      const minP = minPlayersBySlug.get(slug);
+      return minP !== undefined && totalParticipants >= minP;
+    });
+  }, [games, selectedGames, totalParticipants]);
+
+  // Drop games that become ineligible when players are removed or preselected with too few players
+  useEffect(() => {
+    if (games.length === 0 || totalParticipants < 2) return;
+    if (eligibleSelectedGames.length !== selectedGames.length) {
+      setSelectedGames(eligibleSelectedGames);
+    }
+  }, [games.length, totalParticipants, eligibleSelectedGames, selectedGames.length]);
 
   const missingPairs = useMemo(() => {
     const mapped = new Set(
@@ -197,15 +238,12 @@ function SetupWizardInner() {
       setLaunchError("");
       // Save any pair drafts
       const relPayloads = missingPairs
-        .filter((pair) => pairDrafts[pair.key])
+        .filter((pair) => pairDrafts[pair.key] && pairDrafts[pair.key] !== "unspecified")
         .map((pair) => ({
           player_a: pair.a.id,
           player_b: pair.b.id,
           label_a_to_b: pairDrafts[pair.key],
-          confirmation_state:
-            pairDrafts[pair.key] === "partners" || pairDrafts[pair.key] === "spouses"
-              ? "confirmed"
-              : "confirmed",
+          confirmation_state: "confirmed",
         }));
       if (relPayloads.length > 0) {
         await apiFetch("/relationships/bulk/", {
@@ -232,8 +270,8 @@ function SetupWizardInner() {
           player_ids: selectedPlayerIds,
           guest_names: guestNames,
           maturity_mode: maturityMode,
-          selected_games: selectedGames,
-          rotation_mode: selectedGames.length === 1 ? "single" : rotationMode,
+          selected_games: eligibleSelectedGames,
+          rotation_mode: eligibleSelectedGames.length === 1 ? "single" : rotationMode,
           round_limit: roundLimit,
           device_mode: deviceMode,
           mood_mode: moodMode,
@@ -257,7 +295,7 @@ function SetupWizardInner() {
 
   const canProceedFromStep = () => {
     if (step === 0) return totalParticipants >= 2;
-    if (step === 3) return selectedGames.length >= 1;
+    if (step === 3) return eligibleSelectedGames.length >= 1;
     return true;
   };
 
@@ -367,6 +405,11 @@ function SetupWizardInner() {
                       />
                       Confirm 18+ Adult Mode opt-in for this player
                     </label>
+                  )}
+                  {addQuickPlayer.isError && (
+                    <p className="text-xs text-rose-400">
+                      {(addQuickPlayer.error as Error)?.message || "Could not add player."}
+                    </p>
                   )}
                 </div>
 
@@ -770,7 +813,8 @@ function SetupWizardInner() {
                     Max intensity {maxIntensity}/5
                   </p>
                   <p>
-                    <strong>Games ({selectedGames.length}):</strong> {selectedGames.join(", ")}
+                    <strong>Games ({eligibleSelectedGames.length}):</strong>{" "}
+                    {eligibleSelectedGames.join(", ")}
                   </p>
                   <p>
                     <strong>Mood Vibe:</strong>{" "}
@@ -780,7 +824,7 @@ function SetupWizardInner() {
                   </p>
                   <p>
                     <strong>Rotation:</strong>{" "}
-                    {selectedGames.length === 1 ? "single" : rotationMode} ·{" "}
+                    {eligibleSelectedGames.length === 1 ? "single" : rotationMode} ·{" "}
                     {roundLimit ? `${roundLimit} rounds` : "Unlimited"}
                   </p>
                 </div>
@@ -832,7 +876,11 @@ function SetupWizardInner() {
               ) : (
                 <button
                   type="button"
-                  disabled={startSessionMutation.isPending || totalParticipants < 2}
+                  disabled={
+                    startSessionMutation.isPending ||
+                    totalParticipants < 2 ||
+                    eligibleSelectedGames.length < 1
+                  }
                   onClick={() => startSessionMutation.mutate()}
                   className="min-h-[48px] px-6 rounded-xl bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-violet-600/25"
                 >
@@ -861,7 +909,7 @@ function SetupWizardInner() {
               <div className="flex justify-between">
                 <span>Selected Games</span>
                 <span className="text-[var(--text-primary)] font-medium">
-                  {selectedGames.length}
+                  {eligibleSelectedGames.length}
                 </span>
               </div>
             </div>
