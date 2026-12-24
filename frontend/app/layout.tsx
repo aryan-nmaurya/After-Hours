@@ -1,17 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Bricolage_Grotesque, Figtree } from "next/font/google";
 import "./globals.css";
 import { AppProviders } from "@/components/providers/AppProviders";
 
-const spaceGrotesk = Space_Grotesk({
+const display = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-bricolage",
 });
 
-const inter = Inter({
+const body = Figtree({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-figtree",
 });
+
+// Apply the saved theme before first paint.
+const THEME_SCRIPT = `try{var t=JSON.parse(localStorage.getItem("afterhours_ui")).state.theme;if(t)document.documentElement.dataset.theme=t}catch(e){}`;
 
 export const metadata: Metadata = {
   title: {
@@ -32,7 +35,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#0D0D14",
+  themeColor: "#140D22",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -40,10 +43,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       data-theme="dark"
-      className={`${spaceGrotesk.variable} ${inter.variable}`}
+      className={`${display.variable} ${body.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased selection:bg-violet-500/30">
+      <body className="antialiased selection:bg-brand/30">
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <AppProviders>{children}</AppProviders>
       </body>
     </html>

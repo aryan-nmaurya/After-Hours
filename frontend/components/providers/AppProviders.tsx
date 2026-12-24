@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig } from "motion/react";
 import { useEffect, useState } from "react";
 import { ensureWorkspaceReady } from "@/lib/api";
+import { setFeedbackPrefs } from "@/lib/feedback";
 import { useAppStore } from "@/stores/useAppStore";
 
 export function AppProviders({ children }: { children: React.ReactNode }) {
@@ -18,11 +19,17 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
         },
       })
   );
-  const theme = useAppStore((s) => s.theme);
+  const { theme, sound, haptics } = useAppStore();
 
   useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
+    void useAppStore.persist.rehydrate();
+  }, []);
+
+  useEffect(() => {
+    if (useAppStore.persist.hasHydrated()) document.documentElement.setAttribute("data-theme", theme);
   }, [theme]);
+
+  useEffect(() => setFeedbackPrefs({ sound, haptics }), [sound, haptics]);
 
   useEffect(() => {
     // Bootstrap guest workspace + CSRF cookie once; ignore failures when offline

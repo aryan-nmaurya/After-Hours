@@ -2,31 +2,20 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useQuery } from "@tanstack/react-query";
-import {
-  ArrowRight,
-  Flame,
-  Play,
-  QrCode,
-  RotateCcw,
-  Sparkles,
-  UsersRound,
-  WifiOff,
-} from "lucide-react";
+import { useMutation, useQuery } from "@tanstack/react-query";
+import { Play, RotateCcw, UsersRound, WifiOff } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
-import { GameEmblem, getGameArt } from "@/components/games/GameArtwork";
+import { Avatar, Button, ButtonLink, Notice, cx, fieldClass } from "@/components/ui";
+import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
 import { apiFetch } from "@/lib/api";
-import { GameDefinition, SavedGroup } from "@/lib/types";
+import { GameDefinition, GameSessionSnapshot, SavedGroup } from "@/lib/types";
 
 interface HistorySummary {
   id: string;
   status: string;
-  maturity_mode: string;
-  locale: string;
   current_round_number: number;
-  selected_games: string[];
   players: { id: string; display_name: string; score: number }[];
 }
 
@@ -34,266 +23,140 @@ export default function HomePage() {
   const router = useRouter();
   const [roomCode, setRoomCode] = useState("");
 
-  const { data: games } = useQuery({
+  const { data: games = [] } = useQuery({
     queryKey: ["games"],
     queryFn: () => apiFetch<GameDefinition[]>("/games/"),
     placeholderData: listOfflineGameDefinitions(),
   });
+  const { data: groups = [] } = useQuery({ queryKey: ["groups"], queryFn: () => apiFetch<SavedGroup[]>("/groups/") });
+  const { data: history = [] } = useQuery({ queryKey: ["history"], queryFn: () => apiFetch<HistorySummary[]>("/history/") });
 
-  const { data: groups } = useQuery({
-    queryKey: ["groups"],
-    queryFn: () => apiFetch<SavedGroup[]>("/groups/"),
+  const active = history.find((s) => s.status === "ACTIVE" || s.status === "PAUSED");
+  const last = history.find((s) => s.status === "COMPLETED");
+
+  // Same players and games again, dealt straight into round one.
+  const replay = useMutation({
+    mutationFn: async (id: string) => {
+      const copy = await apiFetch<GameSessionSnapshot>(`/sessions/${id}/replay/`, { method: "POST" });
+      return apiFetch<GameSessionSnapshot>(`/sessions/${copy.id}/start/`, { method: "POST" });
+    },
+    onSuccess: (session) => router.push(`/play/${session.id}`),
   });
 
-  const { data: history } = useQuery({
-    queryKey: ["history"],
-    queryFn: () => apiFetch<HistorySummary[]>("/history/"),
-  });
-
-  const activeSession = history?.find((s) => s.status === "ACTIVE" || s.status === "PAUSED");
-  const lastCompleted = history?.find((s) => s.status === "COMPLETED");
+  const names = (s: HistorySummary) => s.players.map((p) => p.display_name).join(", ");
 
   return (
     <AppShell>
       <div className="space-y-8">
-        {/* Hero */}
-        <section className="relative overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-gradient-to-br from-violet-950/60 via-[var(--bg-surface)] to-pink-950/40 p-6 sm:p-8">
-          <div className="max-w-2xl space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/15 px-3 py-1 text-xs font-medium text-violet-300">
-              <Sparkles className="h-3.5 w-3.5" />
-              <span>Relationship-Aware Social Party Platform</span>
-            </div>
-            <h1 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-              Turn every hangout into{" "}
-              <span className="bg-gradient-to-r from-violet-400 via-pink-400 to-teal-300 bg-clip-text text-transparent">
-                After Hours
-              </span>
-            </h1>
-            <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
-              12 curated party games built for friends, couples, siblings, and mixed crowds. Smart
-              eligibility, pass-the-phone privacy shields, and English decks.
-            </p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <Link
-                href="/setup"
-                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 rounded-2xl bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white font-semibold text-sm shadow-lg shadow-violet-600/25 transition-all"
-              >
-                <Flame className="h-4 w-4" />
-                <span>Start New Game</span>
-              </Link>
-              <Link
-                href="/offline"
-                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] hover:border-teal-400/50 text-sm font-medium transition-colors"
-              >
-                <WifiOff className="h-4 w-4 text-teal-400" />
-                <span>Offline Classic Mode</span>
-              </Link>
-            </div>
-          </div>
+        <section className="space-y-4">
+          <h1 className="text-5xl font-extrabold leading-[0.95] tracking-tight sm:text-7xl">
+            After Hours
+            <span className="block text-brand">starts now.</span>
+          </h1>
+          <p className="max-w-md text-lg text-soft">One phone, your people, twelve ways to make the night memorable.</p>
+          <ButtonLink href="/setup" size="lg" className="w-full sm:w-auto">
+            <Play className="h-5 w-5 fill-current" aria-hidden /> Start a game
+          </ButtonLink>
         </section>
 
-        {/* Resume / Play Again / Join Room Strip */}
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {activeSession ? (
-            <Link
-              href={`/play/${activeSession.id}`}
-              className="group rounded-2xl border border-teal-500/40 bg-teal-500/10 p-5 flex flex-col justify-between gap-3 hover:border-teal-400 transition-colors"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-wider text-teal-300">
-                  {activeSession.status === "PAUSED" ? "Paused Session" : "Live Session"}
+        {(active || last) && (
+          <section className="grid gap-3 sm:grid-cols-2">
+            {active && (
+              <Link href={`/play/${active.id}`} className="lip flex items-center gap-3 rounded-3xl bg-raised p-4">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-ok text-bg">
+                  <Play className="h-6 w-6 fill-current" aria-hidden />
                 </span>
-                <Play className="h-4 w-4 text-teal-300 group-hover:translate-x-0.5 transition-transform" />
-              </div>
-              <div>
-                <p className="font-[family-name:var(--font-display)] font-semibold text-lg">
-                  Resume Round {activeSession.current_round_number}
-                </p>
-                <p className="text-xs text-[var(--text-secondary)] mt-1">
-                  {activeSession.players.map((p) => p.display_name).join(", ")}
-                </p>
-              </div>
-            </Link>
-          ) : (
-            <Link
-              href="/players"
-              className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3 hover:border-violet-500/40 transition-colors"
-            >
-              <span className="text-xs font-semibold uppercase tracking-wider text-violet-300">
-                Player Roster
-              </span>
-              <div>
-                <p className="font-[family-name:var(--font-display)] font-semibold text-lg">
-                  Profiles &amp; Relationships
-                </p>
-                <p className="text-xs text-[var(--text-secondary)] mt-1">
-                  Set ages, comfort limits, and pair tags once—reuse forever.
-                </p>
-              </div>
-            </Link>
-          )}
-
-          {lastCompleted ? (
-            <Link
-              href={`/setup?replay=${lastCompleted.id}`}
-              className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3 hover:border-pink-500/40 transition-colors"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-wider text-pink-300">
-                  Play Again
+                <span className="min-w-0">
+                  <span className="block font-extrabold">Resume round {active.current_round_number}</span>
+                  <span className="block truncate text-sm text-soft">{names(active)}</span>
                 </span>
-                <RotateCcw className="h-4 w-4 text-pink-300" />
-              </div>
-              <div>
-                <p className="font-[family-name:var(--font-display)] font-semibold text-lg">
-                  Replay Last Crew
-                </p>
-                <p className="text-xs text-[var(--text-secondary)] mt-1">
-                  {lastCompleted.players.map((p) => p.display_name).join(", ")}
-                </p>
-              </div>
-            </Link>
-          ) : (
-            <Link
-              href="/groups"
-              className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3 hover:border-pink-500/40 transition-colors"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-wider text-pink-300">
-                  Saved Groups
+              </Link>
+            )}
+            {last && (
+              <button type="button" disabled={replay.isPending} onClick={() => replay.mutate(last.id)} className="lip flex items-center gap-3 rounded-3xl bg-raised p-4 text-left disabled:opacity-60">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sun text-bg">
+                  <RotateCcw className="h-6 w-6" aria-hidden />
                 </span>
-                <UsersRound className="h-4 w-4 text-pink-300" />
-              </div>
-              <div>
-                <p className="font-[family-name:var(--font-display)] font-semibold text-lg">
-                  {groups && groups.length > 0 ? `${groups.length} Saved Crews` : "Create a Group"}
-                </p>
-                <p className="text-xs text-[var(--text-secondary)] mt-1">
-                  Save your college squad, family, or couple defaults.
-                </p>
-              </div>
-            </Link>
-          )}
-
-          {/* Join Multi-Device Room */}
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              if (roomCode.trim()) router.push(`/room/${roomCode.trim().toUpperCase()}`);
-            }}
-            className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3"
-          >
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-semibold uppercase tracking-wider text-amber-300">
-                Join Room
-              </span>
-              <QrCode className="h-4 w-4 text-amber-300" />
-            </div>
-            <div className="flex gap-2">
-              <input
-                type="text"
-                value={roomCode}
-                onChange={(e) => setRoomCode(e.target.value.toUpperCase())}
-                placeholder="ROOM CODE"
-                maxLength={8}
-                aria-label="Room code"
-                className="min-w-0 flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm uppercase tracking-widest min-h-[44px]"
-              />
-              <button
-                type="submit"
-                className="min-h-[44px] px-4 rounded-xl bg-amber-500 text-slate-950 font-semibold text-sm hover:bg-amber-400 transition-colors"
-              >
-                Join
+                <span className="min-w-0">
+                  <span className="block font-extrabold">{replay.isPending ? "Dealing…" : "Same crew again"}</span>
+                  <span className="block truncate text-sm text-soft">{names(last)}</span>
+                </span>
               </button>
-            </div>
-          </form>
-        </section>
+            )}
+          </section>
+        )}
+        {replay.isError && <Notice>{(replay.error as Error).message}</Notice>}
 
-        {/* Recent Groups */}
-        {groups && groups.length > 0 && (
+        {groups.length > 0 && (
           <section className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold">
-                Quick Launch Groups
-              </h2>
-              <Link href="/groups" className="text-sm text-violet-400 hover:underline">
-                Manage groups
-              </Link>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {groups.slice(0, 3).map((g) => (
-                <Link
-                  key={g.id}
-                  href={`/setup?group=${g.id}`}
-                  className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-center justify-between hover:border-violet-500/40 transition-colors min-h-[68px]"
-                >
-                  <div>
-                    <p className="font-semibold">{g.name}</p>
-                    <p className="text-xs text-[var(--text-secondary)]">
-                      {g.players.length} players
-                    </p>
-                  </div>
-                  <ArrowRight className="h-4 w-4 text-violet-400" />
+            <h2 className="text-2xl font-bold">Your groups</h2>
+            <div className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none]">
+              {groups.map((g) => (
+                <Link key={g.id} href={`/setup?group=${g.id}`} className="lip w-40 shrink-0 rounded-3xl bg-surface p-4">
+                  <span className="flex -space-x-2">
+                    {g.players.slice(0, 4).map((p) => (
+                      <Avatar key={p.id} name={p.display_name} size={32} className="ring-2 ring-surface" />
+                    ))}
+                  </span>
+                  <span className="mt-3 block truncate font-extrabold">{g.name}</span>
+                  <span className="text-xs text-soft">{g.players.length} players</span>
                 </Link>
               ))}
             </div>
           </section>
         )}
 
-        {/* 12 Core Games */}
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
-            <div>
-              <h2 className="font-[family-name:var(--font-display)] text-xl sm:text-2xl font-bold">
-                12 Core Party Games
-              </h2>
-              <p className="text-xs sm:text-sm text-[var(--text-secondary)]">
-                Play solo or mix any compatible subset into one seamless session.
-              </p>
-            </div>
-            <Link
-              href="/games"
-              className="text-sm font-medium text-violet-400 hover:text-violet-300"
-            >
-              View all &rarr;
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {(games || []).map((game) => {
-              const art = getGameArt(game.slug);
+        <section className="space-y-3">
+          <h2 className="text-2xl font-bold">Pick a game</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {games.map((g) => {
+              const theme = gameTheme(g.slug);
+              const Icon = theme.icon;
               return (
-                <Link
-                  key={game.slug}
-                  href={`/setup?game=${game.slug}`}
-                  className="group rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-4 hover:border-violet-500/50 transition-all"
-                >
-                  <div className="flex items-start gap-3.5">
-                    <GameEmblem slug={game.slug} />
-                    <div className="min-w-0">
-                      <span
-                        className={`inline-block text-[11px] font-medium px-2 py-0.5 rounded-full border mb-1.5 ${art.accent}`}
-                      >
-                        {art.badge}
-                      </span>
-                      <h3 className="font-[family-name:var(--font-display)] font-bold text-base leading-snug">
-                        {game.name}
-                      </h3>
-                    </div>
-                  </div>
-                  <p className="text-xs sm:text-sm text-[var(--text-secondary)] line-clamp-2">
-                    {game.tagline}
-                  </p>
-                  <div className="flex items-center justify-between text-xs text-[var(--text-secondary)] pt-1 border-t border-[var(--border-subtle)]">
-                    <span>{game.min_players}+ players</span>
-                    <span className="text-violet-400 font-medium group-hover:translate-x-0.5 transition-transform">
-                      Play &rarr;
-                    </span>
-                  </div>
+                <Link key={g.slug} href={`/setup?game=${g.slug}`} className="lip field relative flex min-h-36 flex-col justify-end overflow-hidden rounded-3xl p-4" style={fieldStyle(g.slug)}>
+                  <Icon aria-hidden className="absolute -right-3 -top-3 h-24 w-24 rotate-12 opacity-25" />
+                  <span className="text-lg font-extrabold leading-tight [font-family:var(--font-display)]">{g.name}</span>
+                  <span className="text-xs font-semibold opacity-90">{theme.hook}</span>
                 </Link>
               );
             })}
           </div>
+        </section>
+
+        <section className="grid gap-3 sm:grid-cols-2">
+          <form
+            className="rounded-3xl bg-surface p-4"
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (roomCode.trim()) router.push(`/room/${roomCode.trim().toUpperCase()}`);
+            }}
+          >
+            <label htmlFor="room-code" className="font-extrabold">
+              Join a friend&apos;s room
+            </label>
+            <div className="mt-2 flex gap-2">
+              <input id="room-code" value={roomCode} onChange={(e) => setRoomCode(e.target.value.toUpperCase())} placeholder="CODE" autoCapitalize="characters" autoComplete="off" maxLength={8} className={cx(fieldClass, "min-w-0 font-extrabold uppercase tracking-[0.3em]")} />
+              <Button type="submit" variant="secondary" disabled={!roomCode.trim()}>
+                Join
+              </Button>
+            </div>
+          </form>
+          <Link href="/offline" className="lip flex items-center gap-3 rounded-3xl bg-surface p-4">
+            <WifiOff className="h-7 w-7 text-ok" aria-hidden />
+            <span>
+              <span className="block font-extrabold">No internet?</span>
+              <span className="text-sm text-soft">Play pass-the-phone offline</span>
+            </span>
+          </Link>
+          {groups.length === 0 && (
+            <Link href="/groups" className="lip flex items-center gap-3 rounded-3xl bg-surface p-4">
+              <UsersRound className="h-7 w-7 text-brand" aria-hidden />
+              <span>
+                <span className="block font-extrabold">Save your crew</span>
+                <span className="text-sm text-soft">Start in one tap next time</span>
+              </span>
+            </Link>
+          )}
         </section>
       </div>
     </AppShell>

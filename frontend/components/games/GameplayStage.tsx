@@ -1,35 +1,26 @@
 "use client";
 
-import {
-  Check,
-  Eye,
-  Flag,
-  Pause,
-  Play,
-  QrCode,
-  RotateCcw,
-  SkipForward,
-  SlidersHorizontal,
-  Sparkles,
-  Square,
-  ThumbsUp,
-  Timer,
-  Trophy,
-} from "lucide-react";
 import { motion } from "motion/react";
+import { Eye, Flag, MoreHorizontal, Pause, Play, QrCode, RotateCcw, SkipForward, SlidersHorizontal, ThumbsUp, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { GameEmblem, getGameArt } from "@/components/games/GameArtwork";
+import { GameEmblem } from "@/components/games/GameArtwork";
+import { GAME_VIEWS } from "@/components/games/stage/games";
+import type { Act } from "@/components/games/stage/shared";
+import { Avatar, Button, ButtonLink, Chip, IconButton, Sheet, cx } from "@/components/ui";
+import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
-import { GameSessionSnapshot, MoodMode, SessionPlayer } from "@/lib/types";
+import { feedback } from "@/lib/feedback";
+import type { GameSessionSnapshot, MoodMode, SessionPlayer } from "@/lib/types";
 
 interface GameplayStageProps {
   session: GameSessionSnapshot;
-  onAction: (actionType: string, payload?: Record<string, unknown>, actorId?: string | null) => void;
+  onAction: Act;
   onSkip: () => void;
   onDecline?: () => void;
   onPause?: () => void;
   onResume?: () => void;
-  onFinish: () => void;
+  /** Omit on screens that may not end the session, such as a room member's phone. */
+  onFinish?: () => void;
   onReplay?: () => void;
   onReport?: (reason: string) => void;
   onOpenRoom?: () => void;
@@ -37,1188 +28,412 @@ interface GameplayStageProps {
   onPlaytestRate?: (liked: boolean) => void;
   isBusy?: boolean;
   isOffline?: boolean;
+  selfPlayerId?: string | null;
+  errorMessage?: string | null;
 }
 
-export function GameplayStage({
+const REPORT_REASONS = ["Awkward phrasing", "Inappropriate for group", "Unclear wording"];
+
+const label = (value: string) => value.replaceAll("_", " ").replace(/^\w/, (c) => c.toUpperCase());
+
+export function GameplayStage(props: GameplayStageProps) {
+  const { session } = props;
+  if (session.status === "COMPLETED") return <Results {...props} />;
+  if (session.status === "PAUSED") return <Paused {...props} />;
+  if (!session.current_round) return null;
+  return <Round {...props} />;
+}
+
+function Round({
   session,
   onAction,
   onSkip,
   onDecline,
   onPause,
-  onResume,
   onFinish,
-  onReplay,
   onReport,
   onOpenRoom,
   onUpdateMoods,
   onPlaytestRate,
   isBusy = false,
   isOffline = false,
+  selfPlayerId,
+  errorMessage,
 }: GameplayStageProps) {
-  const round = session.current_round;
+  const round = session.current_round!;
   const players = useMemo(() => session.players || [], [session.players]);
-  const playerMap: Record<string, SessionPlayer> = Object.fromEntries(
-    players.map((p) => [p.id, p])
-  );
-
-  const [handoffUnlocked, setHandoffUnlocked] = useState(false);
-  const [statements, setStatements] = useState(["", "", ""]);
-  const [lieIndex, setLieIndex] = useState<number>(0);
-  const [secretAnswer, setSecretAnswer] = useState("");
-  const [guessText, setGuessText] = useState("");
-  const [selectedGuesserId, setSelectedGuesserId] = useState("");
-  const [shortText, setShortText] = useState("");
-  const [reportOpen, setReportOpen] = useState(false);
-  const [reportReason, setReportReason] = useState("Awkward phrasing");
-  const [ratedRoundId, setRatedRoundId] = useState<string | null>(null);
-  const [moodDrawerOpen, setMoodDrawerOpen] = useState(false);
-  const [draftMoodMode, setDraftMoodMode] = useState<MoodMode>(session.mood_mode || "mix");
-  const [draftMoods, setDraftMoods] = useState<string[]>(
-    session.selected_moods?.length ? session.selected_moods : ["funny"]
-  );
-  const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
-
-  const roundKey = `${round?.id}:${round?.round_number}`;
-  const activePlayerId = round?.active_player_id;
-  const isSurpriseRound = Boolean(round?.rendered_payload?.is_surprise_round);
-  const resetRoundKey = useRef<string | null>(null);
-
-  // Reset local turn form state whenever round changes. Snapshot updates within a round
-  // (scores, votes) re-run this effect, so the ref keeps half-typed input from being cleared.
-  useEffect(() => {
-    if (resetRoundKey.current === roundKey) return;
-    resetRoundKey.current = roundKey;
-    setHandoffUnlocked(false);
-    setStatements(["", "", ""]);
-    setLieIndex(0);
-    setSecretAnswer("");
-    setGuessText("");
-    setShortText("");
-    const nonActive = players.find((p) => p.id !== activePlayerId);
-    setSelectedGuesserId(nonActive?.id || players[0]?.id || "");
-    if (isSurpriseRound && typeof navigator !== "undefined") {
-      try {
-        navigator.vibrate?.(40);
-      } catch {
-        // Ignore if unsupported
-      }
-    }
-  }, [roundKey, activePlayerId, isSurpriseRound, players]);
-
-  // Countdown timer for Rapid Fire / 5 Second Rule
-  const timerStarted = Boolean(round?.public_state?.timer_started);
-  const timerTotal = Number(round?.public_state?.timer_seconds || 0);
-  useEffect(() => {
-    if (!timerStarted || !timerTotal || round?.status !== "COLLECTING") {
-      setSecondsLeft(null);
-      return;
-    }
-    setSecondsLeft(timerTotal);
-    const interval = setInterval(() => {
-      setSecondsLeft((prev) => {
-        if (prev === null || prev <= 1) {
-          clearInterval(interval);
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-    return () => clearInterval(interval);
-  }, [round?.id, round?.status, timerStarted, timerTotal]);
-
-  // Completed / Results Screen
-  if (session.status === "COMPLETED") {
-    const ranked = [...players].sort((a, b) => b.score - a.score || a.seat_order - b.seat_order);
-    return (
-      <div className="max-w-2xl mx-auto py-8 px-4 space-y-6">
-        <div className="rounded-3xl border border-violet-500/40 bg-[var(--bg-surface)] p-6 sm:p-8 text-center space-y-4">
-          <div className="mx-auto h-14 w-14 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center">
-            <Trophy className="h-7 w-7 text-amber-300" />
-          </div>
-          <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold">
-            Session Complete
-          </h1>
-          <p className="text-sm text-[var(--text-secondary)]">
-            {session.current_round_number} rounds played · {session.maturity_mode.toUpperCase()}{" "}
-            mode
-          </p>
-        </div>
-
-        <div className="rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-3">
-          <h2 className="font-[family-name:var(--font-display)] font-bold text-lg">Leaderboard</h2>
-          <div className="space-y-2">
-            {ranked.map((p, idx) => (
-              <div
-                key={p.id}
-                className="flex items-center justify-between rounded-2xl bg-[var(--bg-elevated)] px-4 py-3"
-              >
-                <div className="flex items-center gap-3">
-                  <span className="text-xs font-bold w-6 text-violet-300">#{idx + 1}</span>
-                  <span className="font-semibold">{p.display_name}</span>
-                </div>
-                <span className="font-[family-name:var(--font-display)] font-bold text-teal-300">
-                  {p.score} pts
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="flex flex-wrap gap-3">
-          {onReplay && (
-            <button
-              type="button"
-              onClick={onReplay}
-              className="flex-1 min-h-[48px] rounded-2xl bg-gradient-to-r from-violet-600 to-pink-600 text-white font-semibold flex items-center justify-center gap-2"
-            >
-              <RotateCcw className="h-4 w-4" />
-              Play Again
-            </button>
-          )}
-          <a
-            href="/home"
-            className="flex-1 min-h-[48px] rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] font-semibold flex items-center justify-center"
-          >
-            Back Home
-          </a>
-        </div>
-      </div>
-    );
-  }
-
-  // Paused Screen
-  if (session.status === "PAUSED") {
-    return (
-      <div className="max-w-lg mx-auto py-16 px-4 text-center space-y-5">
-        <div className="rounded-3xl border border-amber-500/40 bg-[var(--bg-surface)] p-8 space-y-4">
-          <Pause className="h-10 w-10 text-amber-400 mx-auto" />
-          <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold">
-            Session Paused
-          </h1>
-          <p className="text-sm text-[var(--text-secondary)]">
-            Take a breather. Resume anytime right at Round {session.current_round_number}.
-          </p>
-          <div className="flex gap-3 pt-2">
-            {onResume && (
-              <button
-                type="button"
-                onClick={onResume}
-                className="flex-1 min-h-[48px] rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-semibold flex items-center justify-center gap-2"
-              >
-                <Play className="h-4 w-4" />
-                Resume
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={onFinish}
-              className="flex-1 min-h-[48px] rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] font-semibold"
-            >
-              End Session
-            </button>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  if (!round) return null;
-
-  const activePlayer = round.active_player_id ? playerMap[round.active_player_id] : null;
-  const art = getGameArt(round.game_slug);
-  const promptText =
-    (round.rendered_payload?.prompt_text as string) ||
-    ((round.public_state?.prompt as Record<string, unknown>)?.prompt_text as string) ||
-    "";
-  const options =
-    (round.rendered_payload?.options as string[]) ||
-    ((round.public_state?.prompt as Record<string, unknown>)?.options as string[]) ||
-    [];
-  const relationshipBadge = round.rendered_payload?.relationship_badge as string | undefined;
-  const currentMoodLabel = round.rendered_payload?.mood_label as string | undefined;
-  const optionalContactNotice = round.rendered_payload?.optional_contact_notice as
-    | string
-    | undefined;
-  const coordinationMode = round.rendered_payload?.coordination_mode as string | undefined;
-  const cvcMeta = round.rendered_payload?.cvc_meta as
-    | {
-        couple_a_label?: string;
-        couple_b_label?: string;
-        matchup_label?: string;
-        instructions?: string;
-        scoring_rule?: string;
-        tie_breaker?: string;
-      }
+  const theme = gameTheme(round.game_slug);
+  const View = GAME_VIEWS[round.game_slug];
+  const payload = round.rendered_payload || {};
+  const prompt = (round.public_state?.prompt || {}) as Record<string, unknown>;
+  const promptText = (payload.prompt_text || (prompt.prompt_text as string) || "") as string;
+  const options = (payload.options || (prompt.options as string[]) || []) as string[];
+  const cvc = payload.cvc_meta as
+    | { couple_a_label?: string; couple_b_label?: string; instructions?: string; scoring_rule?: string; tie_breaker?: string }
     | null
     | undefined;
-  const handoffNeeded =
-    Boolean(round.public_state?.handoff_required) && !handoffUnlocked && round.status === "SELECTING";
+  const exhausted = Boolean(payload.pool_exhausted);
+  const active = players.find((p) => p.id === round.active_player_id);
+  const target = players.find((p) => p.id === round.target_player_id);
+  const choosing = round.game_slug === "truth_or_dare" && round.status === "SELECTING";
 
-  const otherPlayers = players.filter((p) => p.id !== round.active_player_id);
+  const [unlockedRound, setUnlockedRound] = useState<string | null>(null);
+  const [sheet, setSheet] = useState<"menu" | "mood" | "end" | "report" | null>(null);
+  const [ratedRound, setRatedRound] = useState<string | null>(null);
+  const completion = useRef("");
+
+  useEffect(() => {
+    completion.current = "";
+    if (payload.is_surprise_round) feedback("reveal");
+  }, [round.id, payload.is_surprise_round]);
+
+  const handoff = Boolean(round.public_state?.handoff_required) && round.status === "SELECTING" && !selfPlayerId && unlockedRound !== round.id;
+  const canComplete = round.allowed_actions.includes("complete") && !exhausted && !handoff;
 
   return (
-    <div className="min-h-dvh flex flex-col justify-between max-w-5xl mx-auto px-4 py-4 sm:py-6 gap-4">
-      {/* Top Bar */}
-      <header className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-3 min-w-0">
-          <GameEmblem slug={round.game_slug} size="sm" />
-          <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wider text-violet-300">
-                Round {round.round_number}
-                {session.round_limit ? ` / ${session.round_limit}` : ""}
-              </span>
-              <span className="text-[11px] px-2 py-0.5 rounded-full bg-[var(--bg-elevated)] text-[var(--text-secondary)]">
-                {session.maturity_mode.toUpperCase()}
-              </span>
-              {isOffline && (
-                <span className="text-[11px] px-2 py-0.5 rounded-full bg-teal-500/20 text-teal-300">
-                  Offline Classic
-                </span>
-              )}
-            </div>
-            <p className="font-[family-name:var(--font-display)] font-bold text-sm sm:text-base truncate capitalize">
-              {round.game_slug.replaceAll("_", " ")}
+    <div className="field flex min-h-dvh flex-col" style={fieldStyle(round.game_slug)}>
+      <div className="safe-t mx-auto flex w-full max-w-2xl flex-1 flex-col px-4">
+        <header className="flex items-center gap-2">
+          {onFinish ? (
+            <IconButton variant="glass" label="End session" onClick={() => setSheet("end")}>
+              <X className="h-5 w-5" />
+            </IconButton>
+          ) : null}
+          <div className="min-w-0 flex-1 text-center">
+            <h1 className="truncate text-lg font-extrabold leading-tight">{theme.name}</h1>
+            <p className="text-xs font-bold opacity-85">
+              Round {round.round_number}
+              {session.round_limit ? ` of ${session.round_limit}` : ""}
+              {isOffline ? " · Offline Classic" : ""}
             </p>
           </div>
-        </div>
-
-        <div className="flex items-center gap-2">
           {onUpdateMoods && (
-            <button
-              type="button"
-              onClick={() => {
-                setDraftMoodMode(session.mood_mode || "mix");
-                setDraftMoods(
-                  session.selected_moods?.length ? session.selected_moods : ["funny"]
-                );
-                setMoodDrawerOpen((v) => !v);
-              }}
-              aria-label="Adjust session moods"
-              className="min-h-[44px] px-3 flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs font-medium"
-            >
-              <SlidersHorizontal className="h-4 w-4 text-pink-400" />
-              <span className="hidden sm:inline">Vibe</span>
-            </button>
-          )}
-          {onOpenRoom && (
-            <button
-              type="button"
-              onClick={onOpenRoom}
-              aria-label="Room QR and join code"
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]"
-            >
-              <QrCode className="h-4 w-4" />
-            </button>
+            <IconButton variant="glass" label="Adjust session moods" onClick={() => setSheet("mood")}>
+              <SlidersHorizontal className="h-5 w-5" />
+            </IconButton>
           )}
           {onPause && (
-            <button
-              type="button"
-              onClick={onPause}
-              aria-label="Pause session"
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]"
-            >
-              <Pause className="h-4 w-4" />
-            </button>
+            <IconButton variant="glass" label="Pause session" onClick={onPause}>
+              <Pause className="h-5 w-5" />
+            </IconButton>
           )}
-          <button
-            type="button"
-            onClick={onFinish}
-            aria-label="End session"
-            className="min-h-[44px] px-3 rounded-xl border border-rose-500/30 bg-rose-500/10 text-rose-300 text-xs font-semibold flex items-center gap-1.5"
-          >
-            <Square className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">End</span>
-          </button>
-        </div>
-      </header>
-
-      {moodDrawerOpen && onUpdateMoods && (
-        <div className="rounded-2xl border border-pink-500/40 bg-[var(--bg-surface)] p-4 space-y-3 shadow-xl">
-          <div className="flex items-center justify-between gap-2">
-            <div>
-              <p className="text-sm font-semibold">Adjust Active Vibes</p>
-              <p className="text-xs text-[var(--text-secondary)]">
-                Switch modes or remove moods anytime without resetting played questions.
-              </p>
-            </div>
-            <div className="flex gap-1.5">
-              {(["single", "mix", "surprise"] as MoodMode[]).map((modeOpt) => (
-                <button
-                  key={modeOpt}
-                  type="button"
-                  onClick={() => setDraftMoodMode(modeOpt)}
-                  className={`min-h-[36px] px-2.5 rounded-lg text-xs capitalize border ${
-                    draftMoodMode === modeOpt
-                      ? "bg-pink-500/20 border-pink-400 text-pink-100"
-                      : "bg-[var(--bg-elevated)] border-[var(--border-subtle)] text-[var(--text-secondary)]"
-                  }`}
-                >
-                  {modeOpt}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {draftMoodMode !== "surprise" && (
-            <div className="flex flex-wrap gap-1.5">
-              {MOOD_CATALOGUE.filter((m) => !m.adultOnly || session.maturity_mode === "adult").map(
-                (m) => {
-                  const active = draftMoods.includes(m.id);
-                  return (
-                    <button
-                      key={m.id}
-                      type="button"
-                      onClick={() => {
-                        if (draftMoodMode === "single") {
-                          setDraftMoods([m.id]);
-                        } else {
-                          setDraftMoods((prev) =>
-                            prev.includes(m.id)
-                              ? prev.length > 1
-                                ? prev.filter((x) => x !== m.id)
-                                : prev
-                              : [...prev, m.id]
-                          );
-                        }
-                      }}
-                      className={`min-h-[36px] px-3 rounded-full text-xs border ${
-                        active
-                          ? "bg-pink-500/20 border-pink-400 text-pink-100"
-                          : "bg-[var(--bg-elevated)] border-[var(--border-subtle)] text-[var(--text-secondary)]"
-                      }`}
-                    >
-                      {m.label}
-                    </button>
-                  );
-                }
-              )}
-            </div>
+          {(onOpenRoom || onReport || onPlaytestRate) && (
+            <IconButton variant="glass" label="More options" onClick={() => setSheet("menu")}>
+              <MoreHorizontal className="h-5 w-5" />
+            </IconButton>
           )}
+        </header>
 
-          <div className="flex justify-end gap-2">
-            <button
-              type="button"
-              onClick={() => setMoodDrawerOpen(false)}
-              className="min-h-[38px] px-3 rounded-xl border border-[var(--border-subtle)] text-xs"
-            >
-              Cancel
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                onUpdateMoods(draftMoodMode, draftMoodMode === "surprise" ? [] : draftMoods);
-                setMoodDrawerOpen(false);
-              }}
-              className="min-h-[38px] px-4 rounded-xl bg-pink-600 hover:bg-pink-500 text-white text-xs font-semibold"
-            >
-              Apply Vibes
-            </button>
-          </div>
-        </div>
-      )}
+        <PlayerStrip players={players} activeId={round.active_player_id} />
 
-      {/* Main Card + Optional Desktop Player Rail */}
-      <div className="flex-1 grid grid-cols-1 lg:grid-cols-4 gap-5 items-center">
-        <motion.div
-          key={`${round.id}-${round.status}`}
-          initial={{ opacity: 0.9, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="lg:col-span-3 rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-6 shadow-2xl"
+        <motion.main
+          key={`${round.id}-${round.status === "SELECTING" ? "pick" : "play"}`}
+          initial={{ opacity: 0, y: 18, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.18 }}
+          className="flex flex-1 flex-col justify-center gap-6 py-4"
           aria-live="polite"
         >
-          {/* Active Player Spotlight */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap items-center gap-2">
-              {activePlayer ? (
-                <span className="inline-flex items-center gap-2 rounded-full bg-violet-500/20 border border-violet-400/40 px-3.5 py-1.5 text-sm font-semibold text-violet-200">
-                  <Sparkles className="h-4 w-4" />
-                  {activePlayer.display_name}&apos;s Turn
-                </span>
-              ) : (
-                <span className="inline-flex items-center gap-2 rounded-full bg-teal-500/20 border border-teal-400/40 px-3.5 py-1.5 text-sm font-semibold text-teal-200">
-                  Group Round · Everyone Plays
-                </span>
-              )}
-              {relationshipBadge && (
-                <span className="text-xs px-2.5 py-1 rounded-full bg-pink-500/15 border border-pink-400/30 text-pink-200 capitalize">
-                  {relationshipBadge.replaceAll("_", " ")}
-                </span>
-              )}
-              {currentMoodLabel && (
-                <span className="text-xs px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200">
-                  {currentMoodLabel}
-                </span>
-              )}
-              {isSurpriseRound && (
-                <span className="text-xs px-2.5 py-1 rounded-full bg-gradient-to-r from-fuchsia-500/25 to-pink-500/25 border border-fuchsia-400/40 text-fuchsia-200 font-semibold animate-pulse">
-                  Surprise Twist
-                </span>
-              )}
-            </div>
-
-            <div className="flex items-center gap-1">
-              {onPlaytestRate && Boolean(round.rendered_payload?.template_id) && ratedRoundId !== round.id && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setRatedRoundId(round.id);
-                    onPlaytestRate(true);
-                  }}
-                  aria-label="Mark prompt entertaining"
-                  className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[var(--text-secondary)] hover:text-teal-300"
-                >
-                  <ThumbsUp className="h-4 w-4" />
-                </button>
-              )}
-              {onReport && (
-                <button
-                  type="button"
-                  onClick={() => setReportOpen((v) => !v)}
-                  aria-label="Report prompt"
-                  className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[var(--text-secondary)] hover:text-amber-300"
-                >
-                  <Flag className="h-4 w-4" />
-                </button>
-              )}
-            </div>
-          </div>
-
-          {reportOpen && onReport && (
-            <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3 flex flex-wrap items-center gap-2">
-              <select
-                value={reportReason}
-                onChange={(e) => setReportReason(e.target.value)}
-                className="flex-1 rounded-xl bg-[var(--bg-surface)] px-3 py-2 text-xs min-h-[40px]"
-              >
-                <option>Awkward phrasing</option>
-                <option>Inappropriate for group</option>
-                <option>Unclear wording</option>
-              </select>
-              <button
-                type="button"
-                onClick={() => {
-                  onReport(reportReason);
-                  setReportOpen(false);
-                }}
-                className="min-h-[40px] px-3 rounded-xl bg-amber-500 text-slate-950 text-xs font-semibold"
-              >
-                Submit Report
-              </button>
-            </div>
-          )}
-
-          {/* Privacy Handoff Curtain */}
-          {handoffNeeded ? (
-            <div className="rounded-2xl border border-pink-500/40 bg-gradient-to-br from-pink-950/40 to-[var(--bg-elevated)] p-6 text-center space-y-4">
-              <Eye className="h-8 w-8 text-pink-400 mx-auto" />
-              <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold">
-                Pass the phone to {activePlayer?.display_name || "Active Player"}
-              </h2>
-              <p className="text-sm text-[var(--text-secondary)]">
-                Make sure nobody else is peeking at the screen before continuing.
-              </p>
-              <button
-                type="button"
-                onClick={() => setHandoffUnlocked(true)}
-                className="min-h-[48px] px-6 rounded-2xl bg-pink-600 hover:bg-pink-500 text-white font-semibold text-sm"
-              >
-                I&apos;m {activePlayer?.display_name} — Reveal
-              </button>
+          {handoff ? (
+            <div className="space-y-5 text-center">
+              <Eye className="mx-auto h-14 w-14" aria-hidden />
+              <h2 className="text-4xl font-extrabold">Pass the phone to {active?.display_name || "the player"}</h2>
+              <p className="font-semibold">Everyone else, eyes away.</p>
+              <Button variant="paper" size="lg" className="w-full" onClick={() => setUnlockedRound(round.id)}>
+                I&apos;m {active?.display_name} — show me
+              </Button>
             </div>
           ) : (
-            <div className="space-y-5">
-              {/* Game-Specific Interactive Stage */}
-              {round.game_slug === "truth_or_dare" && round.status === "SELECTING" ? (
-                <div className="space-y-4 text-center py-4">
-                  <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold">
-                    Choose your path
-                  </h2>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <button
-                      type="button"
-                      disabled={isBusy}
-                      onClick={() => onAction("choose_kind", { kind: "truth" }, round.active_player_id)}
-                      className="min-h-[96px] rounded-2xl border border-teal-400/50 bg-teal-500/15 hover:bg-teal-500/25 font-[family-name:var(--font-display)] text-2xl font-bold text-teal-200 transition-colors"
-                    >
-                      TRUTH
-                    </button>
-                    <button
-                      type="button"
-                      disabled={isBusy}
-                      onClick={() => onAction("choose_kind", { kind: "dare" }, round.active_player_id)}
-                      className="min-h-[96px] rounded-2xl border border-pink-400/50 bg-pink-500/15 hover:bg-pink-500/25 font-[family-name:var(--font-display)] text-2xl font-bold text-pink-200 transition-colors"
-                    >
-                      DARE
-                    </button>
-                  </div>
+            <>
+              <div className="space-y-3 text-center">
+                <p className="text-sm font-extrabold">
+                  {active ? `${active.display_name}'s turn` : "Everyone plays"}
+                  {target ? ` · with ${target.display_name}` : ""}
+                </p>
+                <div className="flex flex-wrap justify-center gap-1.5 text-xs font-bold">
+                  {round.public_state?.chosen_kind ? <Tag strong>{label(String(round.public_state.chosen_kind))}</Tag> : null}
+                  {payload.mood_label && <Tag>{payload.mood_label}</Tag>}
+                  {payload.relationship_badge && <Tag>{label(payload.relationship_badge)}</Tag>}
+                  {payload.coordination_mode === "table_coordinated" && <Tag>Played at the table</Tag>}
+                  {payload.is_surprise_round && <Tag strong>Surprise twist</Tag>}
                 </div>
-              ) : (
-                <>
-                  {/* Main Prompt Text (with Structured Couple vs Couple UI Presentation) */}
-                  {promptText && (
-                    <div className="space-y-3">
-                      <div className="flex flex-wrap items-center gap-2">
-                        {round.public_state?.chosen_kind ? (
-                          <span
-                            className={`inline-block text-xs font-bold uppercase px-2.5 py-0.5 rounded-full border ${art.accent}`}
-                          >
-                            {String(round.public_state.chosen_kind)}
-                          </span>
-                        ) : null}
-                        {coordinationMode === "table_coordinated" && (
-                          <span className="inline-block text-[11px] font-semibold uppercase tracking-wide px-2.5 py-0.5 rounded-full border border-indigo-400/35 bg-indigo-500/15 text-indigo-200">
-                            Table Coordinated
-                          </span>
-                        )}
-                      </div>
 
-                      {cvcMeta?.couple_a_label && cvcMeta?.couple_b_label && (
-                        <div className="rounded-2xl border border-pink-500/35 bg-gradient-to-r from-pink-500/12 via-[var(--bg-elevated)] to-violet-500/12 p-3 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
-                          <span className="px-3 py-1 rounded-full bg-pink-500/20 border border-pink-400/40 text-xs sm:text-sm font-bold text-pink-100">
-                            {cvcMeta.couple_a_label}
-                          </span>
-                          <span className="text-[11px] font-black uppercase tracking-widest text-amber-300">
-                            VS
-                          </span>
-                          <span className="px-3 py-1 rounded-full bg-violet-500/20 border border-violet-400/40 text-xs sm:text-sm font-bold text-violet-100">
-                            {cvcMeta.couple_b_label}
-                          </span>
-                        </div>
-                      )}
+                {cvc?.couple_a_label && cvc?.couple_b_label && (
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    <span className="glass rounded-full px-4 py-2 font-extrabold">{cvc.couple_a_label}</span>
+                    <span className="text-2xl font-extrabold italic">vs</span>
+                    <span className="glass rounded-full px-4 py-2 font-extrabold">{cvc.couple_b_label}</span>
+                  </div>
+                )}
 
-                      <h2 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl font-bold leading-snug">
-                        {cvcMeta?.instructions || promptText}
-                      </h2>
-
-                      {(cvcMeta?.scoring_rule || cvcMeta?.tie_breaker) && (
-                        <div className="flex flex-wrap items-center gap-2 text-xs">
-                          {cvcMeta.scoring_rule && (
-                            <span className="inline-flex items-center gap-1.5 rounded-xl border border-teal-400/35 bg-teal-500/10 px-3 py-1.5 font-semibold text-teal-200">
-                              Scoring: {cvcMeta.scoring_rule}
-                            </span>
-                          )}
-                          {cvcMeta.tie_breaker && (
-                            <span className="inline-flex items-center gap-1.5 rounded-xl border border-amber-400/35 bg-amber-500/10 px-3 py-1.5 font-semibold text-amber-200">
-                              Tie-Breaker: {cvcMeta.tie_breaker}
-                            </span>
-                          )}
-                        </div>
-                      )}
-
-                      {optionalContactNotice && (
-                        <p className="text-xs text-teal-300/90 bg-teal-500/10 border border-teal-500/25 rounded-xl px-3 py-2">
-                          {optionalContactNotice}
-                        </p>
-                      )}
-                    </div>
-                  )}
-
-                  {/* Would You Rather / This or That Options */}
-                  {(round.game_slug === "would_you_rather" || round.game_slug === "this_or_that") &&
-                    options.length >= 2 && (
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        {options.slice(0, 2).map((opt, idx) => {
-                          const code = idx === 0 ? "A" : "B";
-                          return (
-                            <button
-                              key={code}
-                              type="button"
-                              disabled={isBusy || round.status === "REVEAL"}
-                              onClick={() =>
-                                onAction(
-                                  round.game_slug === "this_or_that" ? "pick_option" : "cast_choice",
-                                  { option: code },
-                                  selectedGuesserId || players[0]?.id
-                                )
-                              }
-                              className="min-h-[72px] rounded-2xl border border-violet-400/40 bg-[var(--bg-elevated)] hover:border-violet-400 p-4 text-left font-semibold text-sm sm:text-base transition-colors"
-                            >
-                              <span className="text-xs text-violet-300 block mb-1">Option {code}</span>
-                              {opt}
-                            </button>
-                          );
-                        })}
-                      </div>
+                {exhausted ? (
+                  <>
+                    <h2 className="text-3xl font-extrabold">That deck is empty</h2>
+                    <p className="font-semibold">{promptText}</p>
+                    {onUpdateMoods && (
+                      <Button variant="paper" onClick={() => setSheet("mood")}>
+                        Change the vibe
+                      </Button>
                     )}
-
-                  {round.game_slug === "would_you_rather" && round.status === "REVEAL" && (
-                    <div className="rounded-2xl bg-[var(--bg-elevated)] p-4 flex justify-between text-sm font-semibold">
-                      <span>Option A: {String(round.public_state.pct_a || 0)}%</span>
-                      <span>Option B: {String(round.public_state.pct_b || 0)}%</span>
-                    </div>
-                  )}
-
-                  {/* Never Have I Ever */}
-                  {round.game_slug === "never_have_i_ever" && round.status !== "REVEAL" && (
-                    <div className="space-y-3">
-                      <div className="flex flex-wrap gap-2">
-                        {["have", "never", "pass"].map((choice) => (
-                          <button
-                            key={choice}
-                            type="button"
-                            onClick={() =>
-                              onAction("submit_response", { choice }, selectedGuesserId)
-                            }
-                            className="min-h-[44px] px-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] capitalize text-sm font-medium"
-                          >
-                            {choice}
-                          </button>
-                        ))}
-                        <button
-                          type="button"
-                          onClick={() => onAction("reveal")}
-                          className="min-h-[44px] px-4 rounded-xl bg-teal-600 text-white text-sm font-semibold"
-                        >
-                          Reveal Totals ({Number(round.public_state.response_count || 0)})
-                        </button>
-                      </div>
-                    </div>
-                  )}
-                  {round.game_slug === "never_have_i_ever" && round.status === "REVEAL" && (
-                    <div className="grid grid-cols-3 gap-2 text-center">
-                      <div className="rounded-xl bg-pink-500/15 p-3">
-                        <p className="text-xs text-pink-300">Have</p>
-                        <p className="text-xl font-bold">{String(round.public_state.have_count || 0)}</p>
-                      </div>
-                      <div className="rounded-xl bg-teal-500/15 p-3">
-                        <p className="text-xs text-teal-300">Never</p>
-                        <p className="text-xl font-bold">{String(round.public_state.never_count || 0)}</p>
-                      </div>
-                      <div className="rounded-xl bg-[var(--bg-elevated)] p-3">
-                        <p className="text-xs text-[var(--text-secondary)]">Pass</p>
-                        <p className="text-xl font-bold">{String(round.public_state.pass_count || 0)}</p>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Most Likely To */}
-                  {round.game_slug === "most_likely_to" && round.status !== "REVEAL" && (
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-2 text-xs text-[var(--text-secondary)]">
-                        <span>Voter:</span>
-                        <select
-                          value={selectedGuesserId}
-                          onChange={(e) => setSelectedGuesserId(e.target.value)}
-                          className="rounded-lg bg-[var(--bg-elevated)] px-2 py-1 text-xs min-h-[36px]"
-                        >
-                          {players.map((p) => (
-                            <option key={p.id} value={p.id}>
-                              {p.display_name}
-                            </option>
-                          ))}
-                        </select>
-                      </div>
-                      <div className="flex flex-wrap gap-2">
-                        {players.map((p) => (
-                          <button
-                            key={p.id}
-                            type="button"
-                            onClick={() =>
-                              onAction("submit_vote", { target_player_id: p.id }, selectedGuesserId)
-                            }
-                            className="min-h-[44px] px-4 rounded-xl border border-amber-500/30 bg-[var(--bg-elevated)] hover:bg-amber-500/20 text-sm font-medium"
-                          >
-                            Nominate {p.display_name}
-                          </button>
-                        ))}
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => onAction("reveal")}
-                        className="min-h-[44px] px-5 rounded-xl bg-amber-500 text-slate-950 font-semibold text-sm"
-                      >
-                        Reveal Votes ({Number(round.public_state.vote_count || 0)})
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "most_likely_to" && round.status === "REVEAL" && (
-                    <div className="rounded-2xl bg-amber-500/15 border border-amber-400/40 p-4">
-                      <p className="text-xs uppercase font-bold text-amber-300">Most Likely Winner</p>
-                      <p className="text-lg font-bold mt-1">
-                        {((round.public_state.winner_ids as string[]) || [])
-                          .map((id) => playerMap[id]?.display_name || "Player")
-                          .join(", ") || "Tie / Verbal"}
-                      </p>
-                    </div>
-                  )}
-
-                  {/* Rapid Fire */}
-                  {round.game_slug === "rapid_fire" && (
-                    <div className="space-y-4">
-                      <div className="flex items-center gap-4 text-sm font-semibold">
-                        <span className="inline-flex items-center gap-1.5 text-rose-300">
-                          <Timer className="h-4 w-4" />
-                          {secondsLeft !== null
-                            ? `${secondsLeft}s remaining`
-                            : `${String(round.public_state.timer_seconds || 30)}s Burst`}
-                        </span>
-                        <span className="text-teal-300">
-                          Answered: {String(round.public_state.items_answered || 0)}
-                        </span>
-                      </div>
-                      {round.status === "PRESENTED" && (
-                        <button
-                          type="button"
-                          onClick={() => onAction("start_timer")}
-                          className="min-h-[48px] px-6 rounded-2xl bg-rose-600 text-white font-semibold text-sm"
-                        >
-                          Start Timer
-                        </button>
-                      )}
-                      {round.status === "COLLECTING" && (
-                        <div className="flex flex-wrap gap-3">
-                          <button
-                            type="button"
-                            onClick={() => onAction("answer_item")}
-                            className="min-h-[48px] px-5 rounded-xl bg-teal-600 text-white font-semibold text-sm"
-                          >
-                            Answered (+1)
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => onAction("pass_item")}
-                            className="min-h-[48px] px-5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-sm font-medium"
-                          >
-                            Pass Card
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => onAction("finish_burst")}
-                            className="min-h-[48px] px-5 rounded-xl bg-violet-600 text-white font-semibold text-sm"
-                          >
-                            Finish Burst
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  )}
-
-                  {/* 5 Second Rule */}
-                  {round.game_slug === "five_second_rule" && (
-                    <div className="space-y-4">
-                      <div className="flex items-center gap-3 text-sm font-semibold text-amber-300">
-                        <Timer className="h-4 w-4" />
-                        <span>
-                          {secondsLeft !== null
-                            ? `${secondsLeft}s left!`
-                            : `${String(round.public_state.timer_seconds || 5)}s Timer`}
-                        </span>
-                      </div>
-                      {round.status === "PRESENTED" && (
-                        <button
-                          type="button"
-                          onClick={() => onAction("start_timer")}
-                          className="min-h-[48px] px-6 rounded-2xl bg-amber-500 text-slate-950 font-semibold text-sm"
-                        >
-                          Start 5s Timer
-                        </button>
-                      )}
-                      {(round.status === "PRESENTED" || round.status === "COLLECTING") && (
-                        <div className="flex gap-3">
-                          <button
-                            type="button"
-                            onClick={() => onAction("judge", { outcome: "success" })}
-                            className="min-h-[48px] px-5 rounded-xl bg-teal-600 text-white font-semibold text-sm"
-                          >
-                            Nailed 3! (+1)
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => onAction("judge", { outcome: "failed" })}
-                            className="min-h-[48px] px-5 rounded-xl bg-[var(--bg-elevated)] text-sm font-medium"
-                          >
-                            Time&apos;s Up
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  )}
-
-                  {/* Hot Seat */}
-                  {round.game_slug === "hot_seat" && (
-                    <div className="space-y-3">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-pink-300">
-                        Hot Seat Question {Number(round.public_state.seat_index || 0) + 1} of{" "}
-                        {Number(round.public_state.seat_prompts_total || 3)}
-                      </p>
-                      <div className="flex flex-wrap gap-3">
-                        <button
-                          type="button"
-                          onClick={() => onAction("answer_prompt")}
-                          className="min-h-[48px] px-5 rounded-xl bg-pink-600 text-white font-semibold text-sm"
-                        >
-                          Answered (+1)
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onAction("skip_prompt")}
-                          className="min-h-[48px] px-5 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] text-sm font-medium"
-                        >
-                          Skip This Question
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onAction("finish_seat")}
-                          className="min-h-[48px] px-4 rounded-xl border border-[var(--border-subtle)] text-xs font-medium"
-                        >
-                          End Seat Early
-                        </button>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Wrong Answers Only */}
-                  {round.game_slug === "wrong_answers_only" && round.status !== "REVEAL" && (
-                    <div className="space-y-3">
-                      <div className="flex gap-2">
-                        <select
-                          value={selectedGuesserId}
-                          onChange={(e) => setSelectedGuesserId(e.target.value)}
-                          className="rounded-xl bg-[var(--bg-elevated)] px-3 py-2 text-xs min-h-[44px]"
-                        >
-                          {players.map((p) => (
-                            <option key={p.id} value={p.id}>
-                              {p.display_name}
-                            </option>
-                          ))}
-                        </select>
-                        <input
-                          value={shortText}
-                          onChange={(e) => setShortText(e.target.value)}
-                          placeholder="Type a terrible wrong answer..."
-                          className="flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                        />
-                        <button
-                          type="button"
-                          onClick={() => {
-                            if (shortText.trim()) {
-                              onAction("submit_answer", { text: shortText }, selectedGuesserId);
-                              setShortText("");
-                            }
-                          }}
-                          className="min-h-[44px] px-4 rounded-xl bg-teal-600 text-white text-sm font-semibold"
-                        >
-                          Submit
-                        </button>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => onAction("reveal")}
-                        className="min-h-[44px] px-4 rounded-xl bg-violet-600 text-white text-sm font-semibold"
-                      >
-                        Reveal Answers ({Number(round.public_state.submission_count || 0)})
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "wrong_answers_only" && round.status === "REVEAL" && (
-                    <div className="space-y-2">
-                      {Object.entries(
-                        (round.public_state.submissions as Record<string, string>) || {}
-                      ).map(([pid, ans]) => (
-                        <button
-                          key={pid}
-                          type="button"
-                          onClick={() => onAction("pick_winner", { winner_id: pid })}
-                          className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] hover:border-teal-400 p-3 text-left flex justify-between items-center text-sm"
-                        >
-                          <span>&ldquo;{ans}&rdquo;</span>
-                          <span className="text-xs text-teal-300 font-semibold">
-                            Pick {playerMap[pid]?.display_name || "Player"} (+1)
-                          </span>
-                        </button>
-                      ))}
-                    </div>
-                  )}
-
-                  {/* Finish the Sentence */}
-                  {round.game_slug === "finish_the_sentence" && (
-                    <div className="flex gap-2">
-                      <input
-                        value={shortText}
-                        onChange={(e) => setShortText(e.target.value)}
-                        placeholder="Optional: type your ending or say it aloud..."
-                        className="flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                      />
-                    </div>
-                  )}
-
-                  {/* Two Truths and a Lie */}
-                  {round.game_slug === "two_truths_and_a_lie" && round.status === "SELECTING" && (
-                    <div className="space-y-3">
-                      {statements.map((val, idx) => (
-                        <div key={idx} className="flex items-center gap-2">
-                          <input
-                            type="radio"
-                            name="lie_idx"
-                            checked={lieIndex === idx}
-                            onChange={() => setLieIndex(idx)}
-                            aria-label={`Mark statement ${idx + 1} as the lie`}
-                            className="h-4 w-4 accent-pink-500"
-                          />
-                          <input
-                            value={val}
-                            onChange={(e) => {
-                              const next = [...statements];
-                              next[idx] = e.target.value;
-                              setStatements(next);
-                            }}
-                            placeholder={`Statement ${idx + 1} ${lieIndex === idx ? "(THE LIE)" : "(Truth)"}`}
-                            className="flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                          />
-                        </div>
-                      ))}
-                      <button
-                        type="button"
-                        disabled={statements.some((s) => !s.trim())}
-                        onClick={() =>
-                          onAction(
-                            "submit_statements",
-                            { statements, lie_index: lieIndex },
-                            round.active_player_id
-                          )
-                        }
-                        className="min-h-[44px] px-5 rounded-xl bg-fuchsia-600 text-white text-sm font-semibold disabled:opacity-40"
-                      >
-                        Lock Statements &amp; Hide Lie
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "two_truths_and_a_lie" && round.status === "COLLECTING" && (
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-2 text-xs">
-                        <span>Guesser:</span>
-                        <select
-                          value={selectedGuesserId}
-                          onChange={(e) => setSelectedGuesserId(e.target.value)}
-                          className="rounded-lg bg-[var(--bg-elevated)] px-2 py-1 min-h-[36px]"
-                        >
-                          {otherPlayers.map((p) => (
-                            <option key={p.id} value={p.id}>
-                              {p.display_name}
-                            </option>
-                          ))}
-                        </select>
-                      </div>
-                      <div className="space-y-2">
-                        {((round.public_state.statements as string[]) || []).map((st, idx) => (
-                          <button
-                            key={idx}
-                            type="button"
-                            onClick={() =>
-                              onAction("submit_guess", { guess_index: idx }, selectedGuesserId)
-                            }
-                            className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] hover:border-fuchsia-400 p-3 text-left text-sm"
-                          >
-                            {idx + 1}. {st}
-                          </button>
-                        ))}
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => onAction("reveal")}
-                        className="min-h-[44px] px-5 rounded-xl bg-fuchsia-600 text-white text-sm font-semibold"
-                      >
-                        Reveal The Lie ({Number(round.public_state.guess_count || 0)} guesses)
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "two_truths_and_a_lie" && round.status === "REVEAL" && (
-                    <div className="rounded-2xl bg-fuchsia-500/15 border border-fuchsia-400/40 p-4">
-                      <p className="text-xs uppercase font-bold text-fuchsia-300">The Lie Was</p>
-                      <p className="text-lg font-bold mt-1">
-                        {
-                          ((round.public_state.statements as string[]) || [])[
-                            Number(round.public_state.lie_index || 0)
-                          ]
-                        }
-                      </p>
-                    </div>
-                  )}
-
-                  {/* Friendship Test */}
-                  {round.game_slug === "friendship_test" && round.status === "SELECTING" && (
-                    <div className="space-y-3">
-                      {options.length > 0 && (
-                        <div className="flex flex-wrap gap-2">
-                          {options.map((opt) => (
-                            <button
-                              key={opt}
-                              type="button"
-                              onClick={() => setSecretAnswer(opt)}
-                              className={`min-h-[44px] px-4 rounded-xl border text-sm ${
-                                secretAnswer === opt
-                                  ? "border-teal-400 bg-teal-500/20"
-                                  : "border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
-                              }`}
-                            >
-                              {opt}
-                            </button>
-                          ))}
-                        </div>
-                      )}
-                      <input
-                        value={secretAnswer}
-                        onChange={(e) => setSecretAnswer(e.target.value)}
-                        placeholder="Lock your secret answer..."
-                        className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                      />
-                      <button
-                        type="button"
-                        disabled={!secretAnswer.trim()}
-                        onClick={() =>
-                          onAction(
-                            "submit_secret_answer",
-                            { answer: secretAnswer },
-                            round.active_player_id
-                          )
-                        }
-                        className="min-h-[44px] px-5 rounded-xl bg-teal-600 text-white text-sm font-semibold disabled:opacity-40"
-                      >
-                        Lock Secret Answer
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "friendship_test" && round.status === "COLLECTING" && (
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-2 text-xs">
-                        <span>Guesser:</span>
-                        <select
-                          value={selectedGuesserId}
-                          onChange={(e) => setSelectedGuesserId(e.target.value)}
-                          className="rounded-lg bg-[var(--bg-elevated)] px-2 py-1 min-h-[36px]"
-                        >
-                          {otherPlayers.map((p) => (
-                            <option key={p.id} value={p.id}>
-                              {p.display_name}
-                            </option>
-                          ))}
-                        </select>
-                      </div>
-                      {options.length > 0 ? (
-                        <div className="flex flex-wrap gap-2">
-                          {options.map((opt) => (
-                            <button
-                              key={opt}
-                              type="button"
-                              onClick={() =>
-                                onAction("submit_guess", { guess: opt }, selectedGuesserId)
-                              }
-                              className="min-h-[44px] px-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-sm"
-                            >
-                              Guess: {opt}
-                            </button>
-                          ))}
-                        </div>
-                      ) : (
-                        <div className="flex gap-2">
-                          <input
-                            value={guessText}
-                            onChange={(e) => setGuessText(e.target.value)}
-                            placeholder="Type guess..."
-                            className="flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm min-h-[44px]"
-                          />
-                          <button
-                            type="button"
-                            onClick={() => {
-                              if (guessText.trim()) {
-                                onAction("submit_guess", { guess: guessText }, selectedGuesserId);
-                                setGuessText("");
-                              }
-                            }}
-                            className="min-h-[44px] px-4 rounded-xl bg-teal-600 text-white text-sm font-semibold"
-                          >
-                            Lock Guess
-                          </button>
-                        </div>
-                      )}
-                      <button
-                        type="button"
-                        onClick={() => onAction("reveal")}
-                        className="min-h-[44px] px-5 rounded-xl bg-violet-600 text-white text-sm font-semibold"
-                      >
-                        Reveal Answer ({Number(round.public_state.guess_count || 0)} guesses)
-                      </button>
-                    </div>
-                  )}
-                  {round.game_slug === "friendship_test" && round.status === "REVEAL" && (
-                    <div className="rounded-2xl bg-teal-500/15 border border-teal-400/40 p-4">
-                      <p className="text-xs uppercase font-bold text-teal-300">True Answer</p>
-                      <p className="text-lg font-bold mt-1">
-                        {String(round.public_state.secret_answer || "")}
-                      </p>
-                    </div>
-                  )}
-                </>
-              )}
-            </div>
-          )}
-        </motion.div>
-
-        {/* Desktop Player & Score Rail */}
-        <aside className="hidden lg:block rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 space-y-3">
-          <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
-            Players
-          </h3>
-          <div className="space-y-2">
-            {players.map((p) => (
-              <div
-                key={p.id}
-                className={`rounded-xl px-3 py-2 flex items-center justify-between text-xs ${
-                  p.id === round.active_player_id
-                    ? "bg-violet-500/20 border border-violet-400/40 font-semibold"
-                    : "bg-[var(--bg-elevated)]"
-                }`}
-              >
-                <span className="truncate">{p.display_name}</span>
-                <span className="text-teal-300 font-bold">{p.score}</span>
+                  </>
+                ) : (
+                  !choosing && (
+                    <h2 className={cx("mx-auto max-w-xl font-extrabold leading-[1.15]", promptText.length > 110 ? "text-2xl sm:text-3xl" : "text-3xl sm:text-5xl")}>
+                      {cvc?.instructions || promptText}
+                    </h2>
+                  )
+                )}
+                {choosing && <h2 className="text-4xl font-extrabold">Choose your path</h2>}
+                {payload.secondary_text && !exhausted && <p className="font-semibold opacity-90">{payload.secondary_text}</p>}
+                {(cvc?.scoring_rule || cvc?.tie_breaker) && (
+                  <p className="glass mx-auto w-fit rounded-2xl px-4 py-2 text-sm font-semibold">
+                    {[cvc.scoring_rule && `Scoring: ${cvc.scoring_rule}`, cvc.tie_breaker && `Tie-breaker: ${cvc.tie_breaker}`].filter(Boolean).join(" · ")}
+                  </p>
+                )}
+                {payload.optional_contact_notice && <p className="glass mx-auto w-fit rounded-2xl px-4 py-2 text-sm font-semibold">{payload.optional_contact_notice}</p>}
               </div>
-            ))}
-          </div>
-        </aside>
+
+              {!exhausted && View && <View key={round.id} round={round} players={players} options={options} act={onAction} busy={isBusy} selfId={selfPlayerId} completion={completion} />}
+            </>
+          )}
+        </motion.main>
+
+        {errorMessage && (
+          <p role="alert" className="paper mb-2 rounded-2xl px-4 py-3 text-center text-sm font-bold">
+            {errorMessage}
+          </p>
+        )}
+
+        <footer className="safe-b flex items-center gap-2">
+          <Button variant="glass" disabled={isBusy} onClick={onSkip} className={cx(!canComplete && "flex-1")}>
+            <SkipForward className="h-4 w-4" aria-hidden /> Skip
+          </Button>
+          {onDecline && payload.optional_contact_notice && (
+            <Button variant="glass" disabled={isBusy} onClick={onDecline}>
+              Decline Challenge
+            </Button>
+          )}
+          {canComplete && (
+            <Button
+              variant="paper"
+              size="lg"
+              className="flex-1"
+              disabled={isBusy}
+              onClick={() => {
+                const text = completion.current.trim();
+                onAction("complete", round.game_slug === "finish_the_sentence" && text ? { text } : {});
+              }}
+            >
+              Next Round
+            </Button>
+          )}
+        </footer>
       </div>
 
-      {/* Thumb-Friendly Action Bar */}
-      <footer className="flex flex-wrap items-center justify-between gap-3 pt-2 pb-[env(safe-area-inset-bottom)]">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            disabled={isBusy}
-            onClick={onSkip}
-            className="min-h-[48px] px-4 sm:px-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:bg-[var(--bg-elevated)] text-sm font-medium flex items-center gap-2"
-          >
-            <SkipForward className="h-4 w-4" />
-            Skip (No Penalty)
-          </button>
-          {onDecline && optionalContactNotice && (
-            <button
-              type="button"
-              disabled={isBusy}
-              onClick={onDecline}
-              className="min-h-[48px] px-4 rounded-2xl border border-pink-500/35 bg-pink-500/10 hover:bg-pink-500/20 text-pink-200 text-sm font-medium"
-            >
-              Decline Challenge
-            </button>
+      <Sheet open={sheet === "end"} onClose={() => setSheet(null)} title="End the session?">
+        <p className="mb-4 text-soft">Scores are saved to history.</p>
+        <div className="grid gap-2">
+          <Button variant="danger" size="lg" onClick={() => { setSheet(null); onFinish?.(); }}>
+            Yes, show the results
+          </Button>
+          <Button variant="secondary" onClick={() => setSheet(null)}>
+            Keep playing
+          </Button>
+        </div>
+      </Sheet>
+
+      <Sheet open={sheet === "menu"} onClose={() => setSheet(null)} title="Options">
+        <div className="grid gap-2">
+          {onOpenRoom && (
+            <Button variant="secondary" onClick={() => { setSheet(null); onOpenRoom(); }}>
+              <QrCode className="h-5 w-5" aria-hidden /> Room code for other phones
+            </Button>
+          )}
+          {onPlaytestRate && payload.template_id != null && (
+            <Button variant="secondary" disabled={ratedRound === round.id} onClick={() => { setRatedRound(round.id); onPlaytestRate(true); }}>
+              <ThumbsUp className="h-5 w-5" aria-hidden /> {ratedRound === round.id ? "Thanks!" : "Great card"}
+            </Button>
+          )}
+          {onReport && (
+            <Button variant="secondary" onClick={() => setSheet("report")}>
+              <Flag className="h-5 w-5" aria-hidden /> Report this card
+            </Button>
           )}
         </div>
+      </Sheet>
 
-        {round.allowed_actions.includes("complete") && (
-          <button
-            type="button"
-            disabled={isBusy}
-            onClick={() =>
-              onAction(
-                "complete",
-                round.game_slug === "finish_the_sentence" && shortText ? { text: shortText } : {}
-              )
-            }
-            className="min-h-[48px] px-6 rounded-2xl bg-gradient-to-r from-violet-600 to-teal-600 text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-violet-600/20"
-          >
-            <Check className="h-4 w-4" />
-            Next Round
-          </button>
+      <Sheet open={sheet === "report"} onClose={() => setSheet(null)} title="What's wrong with it?">
+        <div className="grid gap-2">
+          {REPORT_REASONS.map((reason) => (
+            <Button key={reason} variant="secondary" onClick={() => { onReport?.(reason); setSheet(null); }}>
+              {reason}
+            </Button>
+          ))}
+        </div>
+      </Sheet>
+
+      {onUpdateMoods && <MoodSheet open={sheet === "mood"} onClose={() => setSheet(null)} session={session} onApply={onUpdateMoods} />}
+    </div>
+  );
+}
+
+function Tag({ children, strong }: { children: React.ReactNode; strong?: boolean }) {
+  return <span className={cx("rounded-full px-3 py-1", strong ? "paper" : "glass")}>{children}</span>;
+}
+
+function PlayerStrip({ players, activeId }: { players: SessionPlayer[]; activeId: string | null }) {
+  return (
+    <ul aria-label="Scores" className="mt-3 flex justify-center gap-3 overflow-x-auto py-1 [scrollbar-width:none]">
+      {players.map((p) => (
+        <li key={p.id} className={cx("flex w-14 shrink-0 flex-col items-center gap-0.5 transition-transform", p.id === activeId ? "scale-110" : activeId && "opacity-70")}>
+          <span className={cx("rounded-full p-0.5", p.id === activeId && "paper")}>
+            <Avatar name={p.display_name} size={36} />
+          </span>
+          <span className="w-full truncate text-center text-[11px] font-bold">{p.display_name}</span>
+          <span className="text-xs font-extrabold tabular-nums">{p.score}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function MoodSheet({
+  open,
+  onClose,
+  session,
+  onApply,
+}: {
+  open: boolean;
+  onClose: () => void;
+  session: GameSessionSnapshot;
+  onApply: (mode: MoodMode, moods: string[]) => void;
+}) {
+  const current = session.selected_moods?.length ? session.selected_moods : ["funny"];
+  const [mode, setMode] = useState<MoodMode>(session.mood_mode || "mix");
+  const [moods, setMoods] = useState<string[]>(current);
+
+  useEffect(() => {
+    if (!open) return;
+    setMode(session.mood_mode || "mix");
+    setMoods(session.selected_moods?.length ? session.selected_moods : ["funny"]);
+  }, [open, session.mood_mode, session.selected_moods]);
+
+  const toggle = (id: string) => {
+    if (mode === "single") return setMoods([id]);
+    setMoods((prev) => (prev.includes(id) ? (prev.length > 1 ? prev.filter((m) => m !== id) : prev) : [...prev, id]));
+  };
+
+  return (
+    <Sheet open={open} onClose={onClose} title="Change the vibe">
+      <div className="mb-4 flex gap-2">
+        {(["single", "mix", "surprise"] as MoodMode[]).map((m) => (
+          <Chip key={m} selected={mode === m} onClick={() => setMode(m)} className="flex-1 justify-center capitalize">
+            {m}
+          </Chip>
+        ))}
+      </div>
+      {mode !== "surprise" && (
+        <div className="mb-4 flex flex-wrap gap-2">
+          {MOOD_CATALOGUE.filter((m) => !m.adultOnly || session.maturity_mode === "adult").map((m) => (
+            <Chip key={m.id} selected={moods.includes(m.id)} onClick={() => toggle(m.id)}>
+              {m.label}
+            </Chip>
+          ))}
+        </div>
+      )}
+      <Button size="lg" className="w-full" onClick={() => { onApply(mode, mode === "surprise" ? [] : moods); onClose(); }}>
+        Apply Vibes
+      </Button>
+    </Sheet>
+  );
+}
+
+function Paused({ session, onResume, onFinish }: GameplayStageProps) {
+  return (
+    <div className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-5 px-6 text-center">
+      {session.current_game_slug && <GameEmblem slug={session.current_game_slug} size="lg" />}
+      <h1 className="text-4xl font-extrabold">Session Paused</h1>
+      <p className="text-soft">Round {session.current_round_number} is waiting for you.</p>
+      {onResume && (
+        <Button size="lg" className="w-full" onClick={onResume}>
+          <Play className="h-5 w-5" aria-hidden /> Resume
+        </Button>
+      )}
+      {onFinish && (
+        <Button variant="secondary" className="w-full" onClick={onFinish}>
+          End Session
+        </Button>
+      )}
+    </div>
+  );
+}
+
+function Results({ session, onReplay }: GameplayStageProps) {
+  const ranked = [...(session.players || [])].sort((a, b) => b.score - a.score || a.seat_order - b.seat_order);
+  // Second, first, third: the winner stands in the middle.
+  const podium = [ranked[1], ranked[0], ranked[2]].filter(Boolean);
+
+  useEffect(() => feedback("win"), []);
+
+  return (
+    <div className="relative mx-auto flex min-h-dvh max-w-md flex-col justify-center gap-6 overflow-hidden px-5 py-8">
+      <div aria-hidden className="pointer-events-none fixed inset-0">
+        {Array.from({ length: 28 }, (_, i) => (
+          <span
+            key={i}
+            className="absolute top-0 h-3 w-2 rounded-sm"
+            style={{
+              left: `${(i * 37) % 100}%`,
+              background: ["#ff6b95", "#ffc15e", "#4be0a0", "#6fc8ff", "#b794ff"][i % 5],
+              animation: `confetti-fall ${2.4 + (i % 5) * 0.4}s ${(i % 7) * 0.12}s ease-in forwards`,
+              transform: "translateY(-10vh)",
+            }}
+          />
+        ))}
+      </div>
+      <div className="text-center">
+        <h1 className="text-4xl font-extrabold">Session Complete</h1>
+        <p className="text-soft">
+          That&apos;s a wrap after {session.current_round_number} {session.current_round_number === 1 ? "round" : "rounds"}.
+        </p>
+      </div>
+      <ol className="flex items-end justify-center gap-3">
+        {podium.map((p) => {
+          const place = ranked.indexOf(p) + 1;
+          return (
+            <motion.li key={p.id} initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: (3 - place) * 0.12 }} className="flex w-24 flex-col items-center gap-1">
+              <Avatar name={p.display_name} size={place === 1 ? 72 : 52} />
+              <span className="w-full truncate text-center font-extrabold">{p.display_name}</span>
+              <span className={cx("flex w-full flex-col items-center rounded-t-3xl pt-2 font-extrabold", place === 1 ? "h-28 bg-brand text-onbrand" : place === 2 ? "h-20 bg-raised" : "h-14 bg-surface")}>
+                <span className="text-2xl">{place}</span>
+                <span className="text-xs">{p.score} pts</span>
+              </span>
+            </motion.li>
+          );
+        })}
+      </ol>
+      {ranked.length > 3 && (
+        <ol start={4} className="space-y-2">
+          {ranked.slice(3).map((p, i) => (
+            <li key={p.id} className="flex items-center gap-3 rounded-2xl bg-surface px-4 py-2">
+              <span className="w-6 font-bold text-soft">{i + 4}</span>
+              <Avatar name={p.display_name} size={32} />
+              <span className="flex-1 font-bold">{p.display_name}</span>
+              <span className="font-extrabold tabular-nums">{p.score} pts</span>
+            </li>
+          ))}
+        </ol>
+      )}
+      <div className="relative grid gap-2">
+        {onReplay && (
+          <Button size="lg" onClick={onReplay}>
+            <RotateCcw className="h-5 w-5" aria-hidden /> Play Again
+          </Button>
         )}
-      </footer>
+        <ButtonLink href="/home" variant="secondary">
+          Back Home
+        </ButtonLink>
+      </div>
     </div>
   );
 }
