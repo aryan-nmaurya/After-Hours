@@ -138,6 +138,32 @@ h3 {
   padding-top: max(0.75rem, env(safe-area-inset-top));
 }
 
+@layer base {
+  /* A grid column must not stretch to fit one long name: let it shrink so the text can cut off or wrap. */
+  .grid > * {
+    min-width: 0;
+  }
+}
+
+@layer components {
+  /* The bar of main buttons that stays in reach, just above the tab bar (AppShell measures it). */
+  .action-bar {
+    position: sticky;
+    bottom: var(--tabbar-height, 0px);
+    z-index: 20;
+    background: var(--bg);
+    padding-block: 0.5rem;
+  }
+}
+
+/* With the keyboard up there is little room: the field being typed in comes first. */
+[data-keyboard] .tab-bar {
+  display: none;
+}
+[data-keyboard] .action-bar {
+  position: static;
+}
+
 @keyframes confetti-fall {
   from {
     transform: translate3d(0, -10vh, 0) rotate(0deg);

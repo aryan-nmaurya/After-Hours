@@ -6,6 +6,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { GameEmblem } from "@/components/games/GameArtwork";
+import { MoodGrid } from "@/components/MoodArt";
+import { RelationshipPicker, labelFrom, pairKey, type Connection } from "@/components/RelationshipPicker";
 import { Avatar, Button, Chip, IconButton, Notice, Skeleton, cx, fieldClass } from "@/components/ui";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
@@ -13,6 +15,7 @@ import { gameTheme } from "@/features/games/theme";
 import { apiFetch } from "@/lib/api";
 import { NATIVE } from "@/lib/platform";
 import { loadLocalDraft, saveLocalDraft } from "@/lib/offline-db";
+import { shortNames } from "@/lib/names";
 import {
   DeviceMode,
   GameDefinition,
@@ -26,18 +29,7 @@ import {
   SavedGroup,
 } from "@/lib/types";
 
-const STEP_TITLES = ["Who's playing?", "Pick your games", "Set the vibe"];
-
-const RELATION_CHOICES: [RelationshipType, string][] = [
-  ["unspecified", "Not saying"],
-  ["friends", "Friends"],
-  ["best_friends", "Best friends"],
-  ["partners", "Partners"],
-  ["spouses", "Married"],
-  ["siblings", "Siblings"],
-  ["parent_child", "Parent & child"],
-  ["colleagues", "Colleagues"],
-];
+const STEP_TITLES = ["Who's playing?", "Set the vibe", "Pick your games"];
 
 const MATURITY_HINT: Record<MaturityMode, string> = {
   normal: "All ages",
@@ -70,7 +62,9 @@ function SetupWizardInner() {
   const [roundLimit, setRoundLimit] = useState<number | null>(10);
   const [deviceMode, setDeviceMode] = useState<DeviceMode>("pass_the_phone");
   const [saveAsGroupName, setSaveAsGroupName] = useState("");
-  const [pairDrafts, setPairDrafts] = useState<Record<string, RelationshipType>>({});
+  // Connections chosen on this screen, saved when the game starts.
+  const [links, setLinks] = useState<Record<string, Connection>>({});
+  const [everyoneFriends, setEveryoneFriends] = useState(false);
   const [launchError, setLaunchError] = useState("");
 
   const { data: players = [], refetch: refetchPlayers, isFetched: playersLoaded } = useQuery({
@@ -214,23 +208,22 @@ function SetupWizardInner() {
     }
   }, [games.length, totalParticipants, eligibleSelectedGames, selectedGames.length]);
 
-  const missingPairs = useMemo(() => {
-    const mapped = new Set(
-      relationships.map((r) =>
-        r.player_a < r.player_b ? `${r.player_a}:${r.player_b}` : `${r.player_b}:${r.player_a}`
-      )
-    );
-    const out: { a: PlayerProfile; b: PlayerProfile; key: string }[] = [];
-    for (let i = 0; i < selectedProfiles.length; i++) {
-      for (let j = i + 1; j < selectedProfiles.length; j++) {
-        const pA = selectedProfiles[i];
-        const pB = selectedProfiles[j];
-        const key = pA.id < pB.id ? `${pA.id}:${pB.id}` : `${pB.id}:${pA.id}`;
-        if (!mapped.has(key)) out.push({ a: pA, b: pB, key });
-      }
-    }
-    return out;
-  }, [selectedProfiles, relationships]);
+  const saved = useMemo<Record<string, Connection>>(
+    () => Object.fromEntries(relationships.map((r) => [pairKey(r.player_a, r.player_b), { a: r.player_a, b: r.player_b, label: r.label_a_to_b }])),
+    [relationships]
+  );
+  const pairs = useMemo(
+    () => selectedProfiles.flatMap((a, i) => selectedProfiles.slice(i + 1).map((b) => [a.id, b.id] as const)),
+    [selectedProfiles]
+  );
+  const baseLabel: RelationshipType = everyoneFriends ? "friends" : "unspecified";
+  const labelFor = (a: string, b: string): RelationshipType => {
+    const known = links[pairKey(a, b)] ?? saved[pairKey(a, b)];
+    return known ? labelFrom(known, a) : baseLabel;
+  };
+  const connections = pairs
+    .map(([a, b]) => links[pairKey(a, b)] ?? saved[pairKey(a, b)])
+    .filter((c): c is Connection => Boolean(c) && c.label !== baseLabel && c.label !== "unspecified");
 
   const addQuickPlayer = useMutation({
     mutationFn: () =>
@@ -254,15 +247,14 @@ function SetupWizardInner() {
   const startSessionMutation = useMutation({
     mutationFn: async () => {
       setLaunchError("");
-      // Save any pair drafts
-      const relPayloads = missingPairs
-        .filter((pair) => pairDrafts[pair.key] && pairDrafts[pair.key] !== "unspecified")
-        .map((pair) => ({
-          player_a: pair.a.id,
-          player_b: pair.b.id,
-          label_a_to_b: pairDrafts[pair.key],
-          confirmation_state: "confirmed",
-        }));
+      // Save what was chosen about each pair; "all friends" only fills in pairs nobody has described.
+      const relPayloads = pairs.flatMap(([a, b]) => {
+        const key = pairKey(a, b);
+        const chosen: Connection | undefined =
+          links[key] ?? (everyoneFriends && !saved[key] ? { a, b, label: "friends" } : undefined);
+        if (!chosen || (chosen.label === "unspecified" && !saved[key])) return [];
+        return [{ player_a: chosen.a, player_b: chosen.b, label_a_to_b: chosen.label, confirmation_state: "confirmed" }];
+      });
       if (relPayloads.length > 0) {
         await apiFetch("/relationships/bulk/", {
           method: "POST",
@@ -315,9 +307,10 @@ function SetupWizardInner() {
     window.scrollTo(0, 0);
   }, [step]);
 
+  const firstNames = shortNames(players);
   const readyPlayers = totalParticipants >= 2;
   const canStart = readyPlayers && eligibleSelectedGames.length >= 1;
-  const canAdvance = step === 0 ? readyPlayers : eligibleSelectedGames.length >= 1;
+  const canAdvance = step > 0 || readyPlayers;
 
   const togglePlayer = (id: string) =>
     setSelectedPlayerIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
@@ -389,10 +382,10 @@ function SetupWizardInner() {
                       aria-pressed={on}
                       aria-label={`${p.display_name} (${p.age_band})`}
                       onClick={() => togglePlayer(p.id)}
-                      className={cx("tap relative flex w-20 flex-col items-center gap-1 rounded-3xl py-3", on ? "bg-raised" : "opacity-60")}
+                      className={cx("tap relative flex min-w-20 max-w-32 flex-col items-center gap-1 rounded-3xl px-2 py-3", on ? "bg-raised" : "opacity-60")}
                     >
                       <Avatar name={p.display_name} size={48} />
-                      <span className="w-full truncate px-1 text-sm font-bold">{p.display_name}</span>
+                      <span className="w-full break-words px-1 text-sm font-bold leading-tight">{firstNames[p.id]}</span>
                       {on && (
                         <span className="absolute right-1 top-1 flex h-5 w-5 items-center justify-center rounded-full bg-brand text-onbrand">
                           <Check className="h-3.5 w-3.5" aria-hidden />
@@ -402,6 +395,23 @@ function SetupWizardInner() {
                   );
                 })}
               </div>
+            )}
+
+            {selectedProfiles.length >= 2 && (
+              <section className="space-y-3">
+                <h2 className="text-lg font-bold">How do you know each other?</h2>
+                <Chip selected={everyoneFriends} onClick={() => setEveryoneFriends((v) => !v)}>
+                  We&apos;re all friends
+                </Chip>
+                <p className="text-sm text-soft">Optional. Then add any couples or family: their cards only appear when you tell us.</p>
+                <RelationshipPicker
+                  players={selectedProfiles}
+                  connections={connections}
+                  labelFor={labelFor}
+                  onSet={(c) => setLinks((prev) => ({ ...prev, [pairKey(c.a, c.b)]: c }))}
+                  onRemove={(c) => setLinks((prev) => ({ ...prev, [pairKey(c.a, c.b)]: { ...c, label: "unspecified" } }))}
+                />
+              </section>
             )}
 
             {guestNames.length > 0 && (
@@ -457,65 +467,10 @@ function SetupWizardInner() {
               <p className="text-xs text-soft">Guests keep the game family-friendly.</p>
             </div>
 
-            {missingPairs.length > 0 && (
-              <section className="space-y-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h2 className="text-lg font-bold">How do you know each other?</h2>
-                  <Button variant="ghost" onClick={() => setPairDrafts(Object.fromEntries(missingPairs.map((p) => [p.key, "friends" as RelationshipType])))}>
-                    All friends
-                  </Button>
-                </div>
-                <p className="text-sm text-soft">Optional. Couple and family cards only appear when you tell us.</p>
-                {missingPairs.map((pair) => (
-                  <label key={pair.key} className="flex items-center justify-between gap-3 rounded-2xl bg-surface py-2 pl-4 pr-2">
-                    <span className="min-w-0 truncate font-bold">
-                      {pair.a.display_name} &amp; {pair.b.display_name}
-                    </span>
-                    <select
-                      value={pairDrafts[pair.key] || "unspecified"}
-                      onChange={(e) => setPairDrafts((prev) => ({ ...prev, [pair.key]: e.target.value as RelationshipType }))}
-                      className="min-h-11 rounded-xl bg-raised px-3 text-sm font-semibold"
-                    >
-                      {RELATION_CHOICES.map(([value, text]) => (
-                        <option key={value} value={value}>
-                          {text}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                ))}
-              </section>
-            )}
           </div>
         )}
 
         {step === 1 && (
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {games.map((g) => {
-              const ineligible = totalParticipants < g.min_players;
-              const on = selectedGames.includes(g.slug) && !ineligible;
-              return (
-                <button
-                  key={g.slug}
-                  type="button"
-                  disabled={ineligible}
-                  aria-pressed={on}
-                  onClick={() => setSelectedGames((prev) => (prev.includes(g.slug) ? prev.filter((x) => x !== g.slug) : [...prev, g.slug]))}
-                  className={cx("tap relative flex min-h-36 flex-col items-start justify-between gap-2 rounded-3xl p-4 text-left disabled:opacity-40", on ? "bg-raised ring-4 ring-brand" : "bg-surface")}
-                >
-                  <GameEmblem slug={g.slug} />
-                  <span>
-                    <span className="block font-extrabold leading-tight">{g.name}</span>
-                    <span className="text-xs font-semibold text-soft">{ineligible ? `Needs ${g.min_players}+ players` : gameTheme(g.slug).hook}</span>
-                  </span>
-                  {on && <Check className="absolute right-3 top-3 h-6 w-6 text-brand" aria-hidden />}
-                </button>
-              );
-            })}
-          </div>
-        )}
-
-        {step === 2 && (
           <div className="space-y-7">
             <section className="space-y-2">
               <h2 className="text-lg font-bold">Who is it for?</h2>
@@ -546,10 +501,10 @@ function SetupWizardInner() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-lg font-bold">Mood</h2>
+              <h2 className="text-lg font-bold">Pick the mood</h2>
               <div className="grid grid-cols-3 gap-2">
                 {([["single", "Single Mood"], ["mix", "Mix Moods"], ["surprise", "Surprise Me"]] as [MoodMode, string][]).map(([id, text]) => (
-                  <Chip key={id} selected={moodMode === id} onClick={() => pickMoodMode(id)} className="justify-center !px-2">
+                  <Chip key={id} selected={moodMode === id} onClick={() => pickMoodMode(id)} className="justify-center !px-2 text-center leading-tight">
                     {text}
                   </Chip>
                 ))}
@@ -557,68 +512,91 @@ function SetupWizardInner() {
               {moodMode === "surprise" ? (
                 <p className="text-sm text-soft">Every mood your group is allowed, in a random order.</p>
               ) : (
-                <div className="flex flex-wrap gap-2">
-                  {MOOD_CATALOGUE.map((m) => {
-                    const locked = m.adultOnly && maturityMode !== "adult";
-                    return (
-                      <Chip key={m.id} selected={moods.includes(m.id) && !locked} disabled={locked} title={m.tagline} onClick={() => pickMood(m.id)}>
-                        {m.label}
-                      </Chip>
-                    );
-                  })}
-                </div>
+                <MoodGrid moods={MOOD_CATALOGUE} selected={moods} isLocked={(m) => m.adultOnly && maturityMode !== "adult"} onPick={pickMood} />
               )}
             </section>
 
-            <details className="rounded-3xl bg-surface p-4">
-              <summary className="min-h-8 cursor-pointer text-lg font-bold">More options</summary>
-              <div className="mt-4 space-y-5">
-                <label className="block font-bold">
-                  Intensity: {maxIntensity} of 5
-                  <input type="range" min={1} max={5} value={maxIntensity} onChange={(e) => setMaxIntensity(Number(e.target.value))} className="mt-2 w-full accent-[var(--brand)]" />
-                </label>
-                <div>
-                  <p className="mb-2 font-bold">Rounds</p>
-                  <div className="flex flex-wrap gap-2">
-                    {[5, 10, 15, 25, null].map((cap) => (
-                      <Chip key={String(cap)} selected={roundLimit === cap} onClick={() => setRoundLimit(cap)}>
-                        {cap ?? "No limit"}
-                      </Chip>
-                    ))}
-                  </div>
-                </div>
-                {eligibleSelectedGames.length > 1 && (
-                  <div>
-                    <p className="mb-2 font-bold">Game order</p>
-                    <div className="flex flex-wrap gap-2">
-                      {([["random", "Shuffle"], ["sequential", "In order"], ["weighted", "Favour fresh ones"]] as [RotationMode, string][]).map(([id, text]) => (
-                        <Chip key={id} selected={rotationMode === id} onClick={() => setRotationMode(id)}>
-                          {text}
-                        </Chip>
-                      ))}
-                    </div>
-                  </div>
-                )}
-                {!NATIVE && (
-<div>
-                  <p className="mb-2 font-bold">Screens</p>
-                  <div className="flex flex-wrap gap-2">
-                    {([["pass_the_phone", "One phone"], ["multi_device", "Everyone's phones"], ["tv_display", "With a TV"]] as [DeviceMode, string][]).map(([id, text]) => (
-                      <Chip key={id} selected={deviceMode === id} onClick={() => setDeviceMode(id)}>
-                        {text}
-                      </Chip>
-                    ))}
-                  </div>
-                </div>
-)}
-                {selectedPlayerIds.length >= 2 && (
-                  <label className="block font-bold">
-                    Save this group as
-                    <input value={saveAsGroupName} onChange={(e) => setSaveAsGroupName(e.target.value)} placeholder="Friday Crew (optional)" className={cx(fieldClass, "mt-2")} />
-                  </label>
-                )}
+            <label className="block rounded-3xl bg-surface p-4 font-bold">
+              How bold: {maxIntensity} of 5
+              <input type="range" min={1} max={5} value={maxIntensity} onChange={(e) => setMaxIntensity(Number(e.target.value))} className="mt-2 w-full accent-[var(--brand)]" />
+            </label>
+          </div>
+        )}
+
+        {step === 2 && (
+          <div className="space-y-5">
+            <section className="space-y-2">
+              <h2 className="text-lg font-bold">How many rounds?</h2>
+              <div className="flex flex-wrap gap-2">
+                {[5, 10, 15, 25, null].map((cap) => (
+                  <Chip key={String(cap)} selected={roundLimit === cap} onClick={() => setRoundLimit(cap)}>
+                    {cap ?? "Until we stop"}
+                  </Chip>
+                ))}
               </div>
-            </details>
+            </section>
+
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {games.map((g) => {
+                const ineligible = totalParticipants < g.min_players;
+                const on = selectedGames.includes(g.slug) && !ineligible;
+                return (
+                  <button
+                    key={g.slug}
+                    type="button"
+                    disabled={ineligible}
+                    aria-pressed={on}
+                    onClick={() => setSelectedGames((prev) => (prev.includes(g.slug) ? prev.filter((x) => x !== g.slug) : [...prev, g.slug]))}
+                    className={cx("tap relative flex min-h-36 flex-col items-start justify-between gap-2 rounded-3xl p-4 text-left disabled:opacity-40", on ? "bg-raised ring-4 ring-brand" : "bg-surface")}
+                  >
+                    <GameEmblem slug={g.slug} />
+                    <span>
+                      <span className="block font-extrabold leading-tight">{g.name}</span>
+                      <span className="text-xs font-semibold text-soft">{ineligible ? `Needs ${g.min_players}+ players` : gameTheme(g.slug).hook}</span>
+                    </span>
+                    {on && <Check className="absolute right-3 top-3 h-6 w-6 text-brand" aria-hidden />}
+                  </button>
+                );
+              })}
+            </div>
+
+            {(eligibleSelectedGames.length > 1 || !NATIVE || selectedPlayerIds.length >= 2) && (
+              <details className="rounded-3xl bg-surface p-4">
+                <summary className="min-h-8 cursor-pointer text-lg font-bold">More options</summary>
+                <div className="mt-4 space-y-5">
+                  {eligibleSelectedGames.length > 1 && (
+                    <div>
+                      <p className="mb-2 font-bold">Game order</p>
+                      <div className="flex flex-wrap gap-2">
+                        {([["random", "Shuffle"], ["sequential", "In order"], ["weighted", "Favour fresh ones"]] as [RotationMode, string][]).map(([id, text]) => (
+                          <Chip key={id} selected={rotationMode === id} onClick={() => setRotationMode(id)}>
+                            {text}
+                          </Chip>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {!NATIVE && (
+                    <div>
+                      <p className="mb-2 font-bold">Screens</p>
+                      <div className="flex flex-wrap gap-2">
+                        {([["pass_the_phone", "One phone"], ["multi_device", "Everyone's phones"], ["tv_display", "With a TV"]] as [DeviceMode, string][]).map(([id, text]) => (
+                          <Chip key={id} selected={deviceMode === id} onClick={() => setDeviceMode(id)}>
+                            {text}
+                          </Chip>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {selectedPlayerIds.length >= 2 && (
+                    <label className="block font-bold">
+                      Save this group as
+                      <input value={saveAsGroupName} onChange={(e) => setSaveAsGroupName(e.target.value)} placeholder="Friday Crew (optional)" className={cx(fieldClass, "mt-2")} />
+                    </label>
+                  )}
+                </div>
+              </details>
+            )}
 
             <p data-testid="setup-summary" className="text-center text-sm font-semibold text-soft">
               <span className="capitalize">{maturityMode}</span> · {moodSummary} · {eligibleSelectedGames.map((g) => gameTheme(g).name).join(", ")} · {names.join(", ")}
@@ -628,18 +606,17 @@ function SetupWizardInner() {
 
         {launchError && <Notice>{launchError}</Notice>}
 
-        <div className="sticky bottom-20 z-20 flex gap-2 md:bottom-4">
+        <div className="action-bar flex gap-2">
           {step > 0 && (
-            <Button variant="secondary" size="lg" aria-label="Back" onClick={() => setStep((s) => s - 1)}>
+            <Button variant="secondary" size="lg" aria-label="Back" className="shrink-0" onClick={() => setStep((s) => s - 1)}>
               <ArrowLeft className="h-5 w-5" aria-hidden />
             </Button>
           )}
-          {step < 2 && (
-            <Button variant={step === 0 ? "primary" : "secondary"} size="lg" className="flex-1" disabled={!canAdvance} onClick={() => setStep((s) => s + 1)}>
+          {step < 2 ? (
+            <Button size="lg" className="flex-1" disabled={!canAdvance} onClick={() => setStep((v) => v + 1)}>
               Next <ArrowRight className="h-5 w-5" aria-hidden />
             </Button>
-          )}
-          {step > 0 && (
+          ) : (
             <Button size="lg" className="flex-1" disabled={!canStart || startSessionMutation.isPending} onClick={() => startSessionMutation.mutate()}>
               <Play className="h-5 w-5 fill-current" aria-hidden />
               {startSessionMutation.isPending ? "Dealing…" : "Start Session"}

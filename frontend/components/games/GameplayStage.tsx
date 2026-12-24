@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import { Eye, Flag, MoreHorizontal, Pause, Play, QrCode, RotateCcw, SkipForward, SlidersHorizontal, ThumbsUp, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { GameEmblem } from "@/components/games/GameArtwork";
+import { MoodArt, MoodGrid } from "@/components/MoodArt";
 import { GAME_VIEWS } from "@/components/games/stage/games";
 import type { Act } from "@/components/games/stage/shared";
 import { Avatar, Button, ButtonLink, Chip, IconButton, Sheet, cx } from "@/components/ui";
@@ -11,6 +12,7 @@ import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { Engine } from "@/lib/engine";
 import { feedback } from "@/lib/feedback";
+import { shortNames } from "@/lib/names";
 import { NATIVE } from "@/lib/platform";
 import type { GameSessionSnapshot, MoodMode, SessionPlayer } from "@/lib/types";
 
@@ -151,7 +153,7 @@ function Round({
               <h2 className="text-4xl font-extrabold">Pass the phone to {active?.display_name || "the player"}</h2>
               <p className="font-semibold">Everyone else, eyes away.</p>
               <Button variant="paper" size="lg" className="w-full" onClick={() => setUnlockedRound(round.id)}>
-                I&apos;m {active?.display_name}, show me
+                I&apos;m {active ? shortNames(players)[active.id] : "ready"}, show me
               </Button>
             </div>
           ) : (
@@ -163,7 +165,14 @@ function Round({
                 </p>
                 <div className="flex flex-wrap justify-center gap-1.5 text-xs font-bold">
                   {round.public_state?.chosen_kind ? <Tag strong>{label(String(round.public_state.chosen_kind))}</Tag> : null}
-                  {payload.mood_label && <Tag>{payload.mood_label}</Tag>}
+                  {payload.mood_label && (
+                    <Tag>
+                      <span className="inline-flex items-center gap-1.5">
+                        <MoodArt mood={payload.selected_mood ?? "funny"} size={18} />
+                        {payload.mood_label}
+                      </span>
+                    </Tag>
+                  )}
                   {payload.relationship_badge && <Tag>{label(payload.relationship_badge)}</Tag>}
                   {payload.coordination_mode === "table_coordinated" && <Tag>Played at the table</Tag>}
                   {payload.is_surprise_round && <Tag strong>Surprise twist</Tag>}
@@ -189,7 +198,7 @@ function Round({
                   </>
                 ) : (
                   !choosing && (
-                    <h2 className={cx("mx-auto max-w-xl font-extrabold leading-[1.15]", promptText.length > 110 ? "text-2xl sm:text-3xl" : "text-3xl sm:text-5xl")}>
+                    <h2 className={cx("mx-auto max-w-xl font-extrabold leading-[1.15]", promptText.length > 70 ? "text-[length:clamp(1.25rem,5.8vw,2.25rem)]" : "text-[length:clamp(1.6rem,7.5vw,3rem)]")}>
                       {cvc?.instructions || promptText}
                     </h2>
                   )
@@ -209,7 +218,7 @@ function Round({
           )}
         </motion.main>
 
-        <div className="sticky bottom-0 z-10 -mx-4 px-4 pt-4 [background:linear-gradient(transparent,var(--g2)_45%)]">
+        <div className="action-bar bottom-0 -mx-4 !pb-0 px-4 !pt-4 ![background:linear-gradient(transparent,var(--g2)_45%)]">
         {errorMessage && (
           <p role="alert" className="paper mb-2 rounded-2xl px-4 py-3 text-center text-sm font-bold">
             {errorMessage}
@@ -295,14 +304,15 @@ function Tag({ children, strong }: { children: React.ReactNode; strong?: boolean
 }
 
 function PlayerStrip({ players, activeId }: { players: SessionPlayer[]; activeId: string | null }) {
+  const short = shortNames(players);
   return (
-    <ul aria-label="Scores" className="mt-3 flex justify-center gap-3 overflow-x-auto py-1 [scrollbar-width:none]">
+    <ul aria-label="Scores" className="mx-auto mt-2 flex w-full max-w-md justify-center gap-1 overflow-x-auto py-1 [scrollbar-width:none]">
       {players.map((p) => (
-        <li key={p.id} className={cx("flex w-14 shrink-0 flex-col items-center gap-0.5 transition-transform", p.id === activeId ? "scale-110" : activeId && "opacity-70")}>
+        <li key={p.id} className={cx("flex min-w-12 max-w-24 flex-1 basis-0 flex-col items-center gap-0.5 transition-transform", p.id === activeId ? "scale-110" : activeId && "opacity-70")}>
           <span className={cx("rounded-full p-0.5", p.id === activeId && "paper")}>
             <Avatar name={p.display_name} size={36} />
           </span>
-          <span className="w-full truncate text-center text-[11px] font-bold">{p.display_name}</span>
+          <span className="w-full truncate text-center text-[10px] font-bold">{short[p.id]}</span>
           <span className="text-xs font-extrabold tabular-nums">{p.score}</span>
         </li>
       ))}
@@ -346,12 +356,8 @@ function MoodSheet({
         ))}
       </div>
       {mode !== "surprise" && (
-        <div className="mb-4 flex flex-wrap gap-2">
-          {MOOD_CATALOGUE.filter((m) => !m.adultOnly || session.maturity_mode === "adult").map((m) => (
-            <Chip key={m.id} selected={moods.includes(m.id)} onClick={() => toggle(m.id)}>
-              {m.label}
-            </Chip>
-          ))}
+        <div className="mb-4">
+          <MoodGrid moods={MOOD_CATALOGUE.filter((m) => !m.adultOnly || session.maturity_mode === "adult")} selected={moods} onPick={toggle} idle="bg-raised/60" />
         </div>
       )}
       <Button size="lg" className="w-full" onClick={() => { onApply(mode, mode === "surprise" ? [] : moods); onClose(); }}>
@@ -385,6 +391,7 @@ function Results({ session, onReplay }: GameplayStageProps) {
   const ranked = [...(session.players || [])].sort((a, b) => b.score - a.score || a.seat_order - b.seat_order);
   // Second, first, third: the winner stands in the middle.
   const podium = [ranked[1], ranked[0], ranked[2]].filter(Boolean);
+  const short = shortNames(session.players || []);
 
   useEffect(() => {
     feedback("win");
@@ -418,7 +425,7 @@ function Results({ session, onReplay }: GameplayStageProps) {
           return (
             <motion.li key={p.id} initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: (3 - place) * 0.12 }} className="flex w-24 flex-col items-center gap-1">
               <Avatar name={p.display_name} size={place === 1 ? 72 : 52} />
-              <span className="w-full truncate text-center font-extrabold">{p.display_name}</span>
+              <span className="w-full break-words text-center font-extrabold leading-tight">{short[p.id]}</span>
               <span className={cx("flex w-full flex-col items-center rounded-t-3xl pt-2 font-extrabold", place === 1 ? "h-28 bg-brand text-onbrand" : place === 2 ? "h-20 bg-raised" : "h-14 bg-surface")}>
                 <span className="text-2xl">{place}</span>
                 <span className="text-xs">{p.score} pts</span>

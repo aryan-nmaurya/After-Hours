@@ -5,6 +5,7 @@ import { Check, Crown, Heart, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Avatar, Button, cx } from "@/components/ui";
 import { feedback } from "@/lib/feedback";
+import { shortNames } from "@/lib/names";
 import { TimerRing, VoterStrip, playerName, useCountdown, useVoters, type GameViewProps } from "./shared";
 
 const reveals = (n: number) => `${n} ${n === 1 ? "vote" : "votes"}`;
@@ -99,7 +100,7 @@ function NeverHaveIEver({ round, players, act, busy, selfId }: GameViewProps) {
                 act("submit_response", { choice }, voters.voterId);
                 voters.record();
               }}
-              className={cx("lip flex aspect-square max-h-28 w-full flex-col items-center justify-center rounded-3xl text-xl font-extrabold capitalize", choice === "pass" ? "glass" : "paper")}
+              className={cx("lip flex h-20 w-full flex-col items-center justify-center rounded-3xl text-xl font-extrabold capitalize", choice === "pass" ? "glass" : "paper")}
             >
               {choice}
             </button>
@@ -134,7 +135,7 @@ function MostLikelyTo({ round, players, act, busy, selfId }: GameViewProps) {
     <div className="space-y-4">
       <VoterStrip voters={voters} selfId={selfId} label="Secret vote from" />
       {!voters.finished && (
-        <div className="grid grid-cols-4 gap-2">
+        <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
           {players.map((p) => (
             <button
               key={p.id}
@@ -148,7 +149,7 @@ function MostLikelyTo({ round, players, act, busy, selfId }: GameViewProps) {
               className="lip glass flex min-w-0 flex-col items-center gap-1.5 rounded-3xl px-1 py-3 text-sm font-bold"
             >
               <Avatar name={p.display_name} size={48} />
-              <span className="w-full truncate">{p.display_name}</span>
+              <span className="w-full break-words leading-tight">{shortNames(players)[p.id]}</span>
             </button>
           ))}
         </div>

@@ -99,7 +99,7 @@ export default function HomePage() {
                       <Avatar key={p.id} name={p.display_name} size={32} className="ring-2 ring-surface" />
                     ))}
                   </span>
-                  <span className="mt-3 block truncate font-extrabold">{g.name}</span>
+                  <span className="mt-3 line-clamp-2 break-words font-extrabold leading-tight">{g.name}</span>
                   <span className="text-xs text-soft">{g.players.length} players</span>
                 </Link>
               ))}

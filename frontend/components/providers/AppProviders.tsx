@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { apiFetch, ensureWorkspaceReady } from "@/lib/api";
 import { setFeedbackPrefs } from "@/lib/feedback";
 import { NATIVE } from "@/lib/platform";
+import { useKeyboard } from "@/lib/useKeyboard";
 import { useAppStore } from "@/stores/useAppStore";
 
 export function AppProviders({ children }: { children: React.ReactNode }) {
@@ -22,6 +23,7 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
       })
   );
   const { theme, sound, haptics } = useAppStore();
+  useKeyboard();
 
   useEffect(() => {
     void useAppStore.persist.rehydrate();

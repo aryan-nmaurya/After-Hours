@@ -23,7 +23,7 @@ type Variant = keyof typeof BUTTON;
 
 export function buttonClass(variant: Variant = "primary", size: "md" | "lg" = "md") {
   return cx(
-    "inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-2xl font-bold disabled:opacity-45 disabled:shadow-none",
+    "inline-flex select-none items-center justify-center gap-2 rounded-2xl py-2 text-center font-bold leading-tight disabled:opacity-45 disabled:shadow-none",
     size === "lg" ? "min-h-14 px-5 text-lg sm:px-7" : "min-h-12 px-4 text-[15px] sm:px-5",
     BUTTON[variant]
   );

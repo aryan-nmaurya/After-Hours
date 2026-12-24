@@ -56,8 +56,8 @@ export default function GroupsPage() {
               <li key={g.id} className="space-y-4 rounded-[2rem] bg-surface p-5">
                 <div className="flex items-start gap-3">
                   <div className="min-w-0 flex-1">
-                    <h2 className="truncate text-2xl font-extrabold">{g.name}</h2>
-                    <p className="truncate text-sm text-soft">{g.players.map((p) => p.display_name).join(", ")}</p>
+                    <h2 className="break-words text-2xl font-extrabold">{g.name}</h2>
+                    <p className="text-sm text-soft">{g.players.map((p) => p.display_name).join(", ")}</p>
                   </div>
                   <IconButton variant="ghost" label={`Delete ${g.name}`} onClick={() => setRemoving(g)}>
                     <Trash2 className="h-4 w-4" />

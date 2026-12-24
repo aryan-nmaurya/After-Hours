@@ -228,9 +228,11 @@ export default function OfflineClassicPage() {
           </div>
         </fieldset>
         {names.length < minPlayers && <Notice>Add at least {minPlayers} players for this game.</Notice>}
-        <Button size="lg" className="sticky bottom-20 w-full md:bottom-4" disabled={names.length < minPlayers} onClick={startOffline}>
-          Start Offline Game
-        </Button>
+        <div className="action-bar">
+          <Button size="lg" className="w-full" disabled={names.length < minPlayers} onClick={startOffline}>
+            Start Offline Game
+          </Button>
+        </div>
       </div>
     </AppShell>
   );

@@ -4,6 +4,7 @@ import { Check } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Avatar, cx } from "@/components/ui";
 import { feedback } from "@/lib/feedback";
+import { shortNames } from "@/lib/names";
 import type { GameRoundPublic, SessionPlayer } from "@/lib/types";
 
 export type Act = (actionType: string, payload?: Record<string, unknown>, actorId?: string | null) => void;
@@ -28,7 +29,8 @@ export const playerName = (players: SessionPlayer[], id: string | null | undefin
  * On a member's own phone the voter is fixed.
  */
 export function useVoters(players: SessionPlayer[], selfId: string | null | undefined, excludeId?: string | null) {
-  const eligible = players.filter((p) => p.id !== excludeId);
+  const short = shortNames(players);
+  const eligible = players.filter((p) => p.id !== excludeId).map((p) => ({ ...p, display_name: short[p.id] }));
   const [done, setDone] = useState<string[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const next = eligible.find((p) => !done.includes(p.id));
@@ -59,18 +61,22 @@ export function VoterStrip({ voters, selfId, label }: { voters: ReturnType<typeo
       <p role="status" className="text-center text-sm font-bold">
         {label}: <span className="text-lg font-extrabold">{voters.eligible.find((p) => p.id === voters.voterId)?.display_name}</span>
       </p>
-      <div className="mx-auto flex w-fit max-w-full gap-2 overflow-x-auto p-1 [scrollbar-width:none]">
+      <div className="flex flex-wrap justify-center gap-2">
         {voters.eligible.map((p) => (
           <button
             key={p.id}
             type="button"
             aria-pressed={p.id === voters.voterId}
+            aria-label={voters.done.includes(p.id) ? `${p.display_name}, voted` : p.display_name}
             onClick={() => voters.select(p.id)}
-            className={cx("tap flex min-h-11 shrink-0 items-center gap-1.5 rounded-full py-1 pl-1 pr-3 text-sm font-bold", p.id === voters.voterId ? "glass-on" : "glass opacity-80")}
+            className={cx("tap relative rounded-full p-1", p.id === voters.voterId ? "paper" : "opacity-75")}
           >
-            <Avatar name={p.display_name} size={32} />
-            {p.display_name}
-            {voters.done.includes(p.id) && <Check aria-label="voted" className="h-4 w-4" />}
+            <Avatar name={p.display_name} size={36} />
+            {voters.done.includes(p.id) && (
+              <span className="paper absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full">
+                <Check aria-hidden className="h-3.5 w-3.5" />
+              </span>
+            )}
           </button>
         ))}
       </div>
@@ -116,7 +122,7 @@ export function TimerRing({ total, left }: { total: number; left: number | null 
   const shown = left ?? total;
   const fraction = total ? shown / total : 0;
   return (
-    <div className="relative mx-auto h-44 w-44" role="timer" aria-label={`${shown} seconds`}>
+    <div className="relative mx-auto size-[min(11rem,19vh)]" role="timer" aria-label={`${shown} seconds`}>
       <svg viewBox="0 0 100 100" className="h-full w-full -rotate-90">
         <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" strokeOpacity="0.2" strokeWidth="9" />
         <circle
@@ -132,7 +138,7 @@ export function TimerRing({ total, left }: { total: number; left: number | null 
           className="transition-[stroke-dashoffset] duration-1000 ease-linear"
         />
       </svg>
-      <span className="absolute inset-0 flex items-center justify-center text-7xl font-extrabold tabular-nums [font-family:var(--font-display)]">
+      <span className="absolute inset-0 flex items-center justify-center text-[length:min(4.5rem,8vh)] font-extrabold tabular-nums [font-family:var(--font-display)]">
         {shown === 0 ? "0!" : shown}
       </span>
     </div>

@@ -43,3 +43,6 @@ content/staging/library/
 
 # One-off helper scripts from authoring sessions
 .*_temp.py
+
+# Built app packages handed to the owner
+dist/

@@ -5,21 +5,9 @@ import { Trash2 } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { Avatar, Button, EmptyState, IconButton, Notice, PageTitle, Sheet, Skeleton, cx, fieldClass } from "@/components/ui";
+import { RelationshipPicker, labelFrom, pairKey, type Connection } from "@/components/RelationshipPicker";
 import { apiFetch } from "@/lib/api";
-import { PlayerProfile, PlayerRelationship, RelationshipType } from "@/lib/types";
-
-const RELATIONSHIP_LABELS: { value: RelationshipType; label: string }[] = [
-  { value: "friends", label: "Friends" },
-  { value: "best_friends", label: "Best friends" },
-  { value: "partners", label: "Partners" },
-  { value: "spouses", label: "Married" },
-  { value: "siblings", label: "Siblings" },
-  { value: "parent_child", label: "Parent and child" },
-  { value: "relatives", label: "Relatives" },
-  { value: "colleagues", label: "Colleagues" },
-  { value: "acquaintances", label: "Acquaintances" },
-  { value: "unspecified", label: "Not saying" },
-];
+import { PlayerProfile, PlayerRelationship } from "@/lib/types";
 
 export default function PlayersPage() {
   const qc = useQueryClient();
@@ -29,10 +17,6 @@ export default function PlayersPage() {
   const [maxIntensity, setMaxIntensity] = useState(5);
   const [allowPhysicalContact, setAllowPhysicalContact] = useState(true);
   const [excludedTopics, setExcludedTopics] = useState("");
-  const [relA, setRelA] = useState("");
-  const [relB, setRelB] = useState("");
-  const [relType, setRelType] = useState<RelationshipType>("friends");
-  const [relConfirmed, setRelConfirmed] = useState(true);
   const [removing, setRemoving] = useState<PlayerProfile | null>(null);
 
   const { data: players = [], isLoading } = useQuery({
@@ -80,21 +64,26 @@ export default function PlayersPage() {
     },
   });
 
+  const reload = () => qc.invalidateQueries({ queryKey: ["relationships"] });
   const saveRelationship = useMutation({
-    mutationFn: () =>
+    mutationFn: (c: Connection) =>
       apiFetch("/relationships/bulk/", {
         method: "POST",
-        body: JSON.stringify({
-          relationships: [{ player_a: relA, player_b: relB, label_a_to_b: relType, confirmation_state: relConfirmed ? "confirmed" : "unconfirmed" }],
-        }),
+        body: JSON.stringify({ relationships: [{ player_a: c.a, player_b: c.b, label_a_to_b: c.label, confirmation_state: "confirmed" }] }),
       }),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ["relationships"] }),
+    onSuccess: reload,
+  });
+  const forgetRelationship = useMutation({
+    mutationFn: (id: string) => apiFetch(`/relationships/${id}/`, { method: "DELETE" }),
+    onSuccess: reload,
   });
 
-  const playerMap = Object.fromEntries(players.map((p) => [p.id, p]));
   const canVerifyAdult = age !== "" && Number(age) >= 18;
-  const error = createPlayer.error || archivePlayer.error || saveRelationship.error;
-  const relationLabel = (value: RelationshipType) => RELATIONSHIP_LABELS.find((r) => r.value === value)?.label ?? value;
+  const error = createPlayer.error || archivePlayer.error || saveRelationship.error || forgetRelationship.error;
+  const present = new Set(players.map((p) => p.id));
+  const known = relationships.filter((r) => present.has(r.player_a) && present.has(r.player_b));
+  const rowFor = (a: string, b: string) => known.find((r) => pairKey(r.player_a, r.player_b) === pairKey(a, b));
+  const asConnection = (r: PlayerRelationship): Connection => ({ a: r.player_a, b: r.player_b, label: r.label_a_to_b });
 
   return (
     <AppShell>
@@ -112,7 +101,7 @@ export default function PlayersPage() {
               <li key={p.id} className="flex items-center gap-3 rounded-3xl bg-surface p-3">
                 <Avatar name={p.display_name} size={52} />
                 <span className="min-w-0 flex-1">
-                  <span data-testid="player-card-name" className="block truncate text-lg font-extrabold">
+                  <span data-testid="player-card-name" className="block break-words text-lg font-extrabold leading-tight">
                     {p.display_name}
                   </span>
                   <span className="text-sm text-soft">
@@ -181,57 +170,24 @@ export default function PlayersPage() {
           </form>
 
           {players.length >= 2 && (
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (relA && relB && relA !== relB) saveRelationship.mutate();
-              }}
-              className="space-y-3 rounded-3xl bg-surface p-5"
-            >
+            <section className="space-y-3 rounded-3xl bg-surface p-5">
               <h2 className="text-2xl font-bold">How they know each other</h2>
-              <p className="text-sm text-soft">Couple and family cards only appear for pairs you describe.</p>
-              <div className="grid grid-cols-2 gap-2">
-                {([[relA, setRelA, "First player"], [relB, setRelB, "Second player"]] as const).map(([value, set, label]) => (
-                  <select key={label} value={value} onChange={(e) => set(e.target.value)} aria-label={label} className={fieldClass}>
-                    <option value="">{label}</option>
-                    {players.map((p) => (
-                      <option key={p.id} value={p.id}>
-                        {p.display_name}
-                      </option>
-                    ))}
-                  </select>
-                ))}
-              </div>
-              <select value={relType} onChange={(e) => setRelType(e.target.value as RelationshipType)} aria-label="Relationship type" className={fieldClass}>
-                {RELATIONSHIP_LABELS.map((r) => (
-                  <option key={r.value} value={r.value}>
-                    {r.label}
-                  </option>
-                ))}
-              </select>
-              <label className="flex min-h-11 items-center gap-3 text-sm font-semibold">
-                <input type="checkbox" checked={relConfirmed} onChange={(e) => setRelConfirmed(e.target.checked)} className="h-5 w-5 accent-[var(--brand)]" />
-                Both players confirm this
-              </label>
-              <Button type="submit" variant="secondary" className="w-full" disabled={!relA || !relB || relA === relB || saveRelationship.isPending}>
-                Save relationship
-              </Button>
-              {relationships.length > 0 && (
-                <ul className="space-y-1 pt-2">
-                  {relationships.map((r) => (
-                    <li key={r.id} className="flex items-center justify-between gap-2 rounded-2xl bg-raised px-4 py-2 text-sm">
-                      <span className="min-w-0 truncate font-bold">
-                        {playerMap[r.player_a]?.display_name ?? "Removed player"} &amp; {playerMap[r.player_b]?.display_name ?? "Removed player"}
-                      </span>
-                      <span className="shrink-0 text-soft">
-                        {relationLabel(r.label_a_to_b)}
-                        {r.confirmation_state === "confirmed" ? "" : " · unconfirmed"}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </form>
+              <p className="text-sm text-soft">Couple and family cards only appear for pairs you describe. Only pick what both are happy with.</p>
+              <RelationshipPicker
+                players={players}
+                connections={known.filter((r) => r.label_a_to_b !== "unspecified").map(asConnection)}
+                labelFor={(a, b) => {
+                  const row = rowFor(a, b);
+                  return row ? labelFrom(asConnection(row), a) : "unspecified";
+                }}
+                onSet={(c) => saveRelationship.mutate(c)}
+                onRemove={(c) => {
+                  const row = rowFor(c.a, c.b);
+                  if (row) forgetRelationship.mutate(row.id);
+                }}
+                busy={saveRelationship.isPending || forgetRelationship.isPending}
+              />
+            </section>
           )}
         </div>
       </div>
