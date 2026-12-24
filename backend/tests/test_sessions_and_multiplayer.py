@@ -73,6 +73,7 @@ def test_mixed_session_play_concurrency_idempotency_pause_resume_replay_and_hist
             "maturity_mode": "adult",
             "locale": "en",
             "selected_games": ["truth_or_dare", "two_truths_and_a_lie"],
+            "mood_mode": "surprise",
             "rotation_mode": "sequential",
             "round_limit": 4,
         },

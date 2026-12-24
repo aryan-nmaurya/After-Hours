@@ -519,10 +519,13 @@ def select() -> None:
         moods = Counter(c["facts"]["primary_mood"] for c in pool)
         groups: defaultdict[str, list] = defaultdict(list)
         ranked = []
+        pairs_here = Counter((c["facts"]["game_id"], c["facts"]["primary_mood"]) for c in pool)
         for card in pool:
             facts = card["facts"]
+            # A game and mood pair with very few cards would run out in one sitting, so none of them is held back.
             if (facts["targeting_type"] in SPECIAL_TARGETING or facts["intensity"] >= 4
-                    or facts["physical_contact_type"] != "none"):
+                    or facts["physical_contact_type"] != "none"
+                    or pairs_here[(facts["game_id"], facts["primary_mood"])] <= 20):
                 ranked.append((-1.0, card["entry"]))
             else:
                 groups[facts["adult_category"] if category == "rel" else facts["game_id"]].append(card)

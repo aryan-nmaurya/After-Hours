@@ -1,0 +1,39 @@
+R0001 [finish_the_sentence normal savage] {player_name}, finish this kindly but honestly: your cooking is brave because ___
+R0002 [finish_the_sentence normal savage] {player_name}, finish it: your dancing reminds me of ___
+R0003 [finish_the_sentence normal savage] If our family had a prize for worst excuse, it would go to ___
+R0004 [finish_the_sentence normal savage] The person here who loses games most loudly is ___
+R0005 [finish_the_sentence normal savage] {player_name}, your idea of tidying your room is really just ___
+R0006 [finish_the_sentence normal savage] If one of us got lost in our own street, it would surely be ___
+R0007 [finish_the_sentence normal savage] {player_name}, finish it: the way you say five more minutes really means ___
+R0008 [finish_the_sentence normal savage] The worst singer at this table thinks they sound like ___
+R0009 [finish_the_sentence normal savage] {player_name}, your selfie face in real life would look like ___
+R0010 [this_or_that normal icebreaker] Sing when you arrive, or bow when you leave? (Sing hello; Bow goodbye)
+R0011 [this_or_that normal icebreaker] Say a joke first or ask a question first? (Joke; Question)
+R0012 [this_or_that normal icebreaker] Be introduced by your funniest story or your best talent? (Funny story; Best talent)
+R0013 [this_or_that normal icebreaker] First at the table for food, or last one still chatting? (First for food; Last chatting)
+R0014 [this_or_that normal icebreaker] High five or secret handshake with a new friend? (High five; Secret handshake)
+R0015 [this_or_that normal icebreaker] Wave like a king or like a windmill? (King wave; Windmill wave)
+R0016 [this_or_that normal icebreaker] Would your nickname today be Sunshine or Trouble? (Sunshine; Trouble)
+R0017 [this_or_that normal icebreaker] Draw your mood or act it out? (Draw it; Act it)
+R0018 [this_or_that normal icebreaker] Tell everyone your favourite smell or your favourite sound? (Smell; Sound)
+R0019 [this_or_that normal icebreaker] Best at making friends with dogs or with babies? (Dogs; Babies)
+R0020 [two_truths_and_a_lie normal deep] Times someone believed in you: tell two truths and one lie.
+R0021 [two_truths_and_a_lie normal deep] Ways you have changed since last year: two truths, one lie.
+R0022 [two_truths_and_a_lie normal deep] Things you quietly feel proud of: two truths and one lie.
+R0023 [two_truths_and_a_lie normal deep] Things you hope you never forget: two truths, one lie.
+R0024 [two_truths_and_a_lie normal deep] Things you were wrong about for a long time: two truths, one lie.
+R0025 [two_truths_and_a_lie normal deep] Promises that mattered to you: two truths and one lie.
+R0026 [two_truths_and_a_lie normal deep] Small things that once made you very sad: two truths and a lie.
+R0027 [two_truths_and_a_lie normal deep] Times you wished you had said thank you: two truths, one lie.
+R0028 [would_you_rather normal wholesome] Would you rather be thanked out loud at dinner or secretly find a thank you in your shoe? (Out loud; Note in my shoe)
+R0029 [would_you_rather normal mysterious] Would you rather follow a treasure map drawn by Grandma or by your baby cousin? (Grandma's map; Baby cousin's map)
+R0030 [would_you_rather normal wholesome] Would you rather plant a family tree together or paint a family wall? (Plant a tree; Paint a wall)
+R0031 [would_you_rather normal mysterious] Would you rather read your family's secret recipe book or their old secret diary page? (Secret recipes; One diary page)
+R0032 [would_you_rather normal mysterious] Would you rather find a locked box in your house or a key that fits nothing? (A locked box; A key with no lock)
+R0033 [would_you_rather normal mysterious] Would you rather hear footsteps upstairs or find your shoes moved every morning? (Footsteps upstairs; Moving shoes)
+R0034 [would_you_rather normal wholesome] Would you rather have one long hug from someone here or a week of kind notes? (One long hug; A week of notes)
+R0035 [would_you_rather normal mysterious] Would you rather know who ate the last biscuit or where all the odd socks go? (The biscuit thief; The lost socks)
+R0036 [would_you_rather normal wholesome] Would you rather get a surprise breakfast or make one that everyone cheers for? (Get the surprise; Make it)
+R0037 [would_you_rather normal wholesome] Would you rather relive our funniest family day or our calmest one? (Funniest day; Calmest day)
+R0038 [would_you_rather normal wholesome] Would you rather fix an old quarrel for someone or give them a free happy day? (Fix the quarrel; Give a happy day)
+R0039 [would_you_rather normal mysterious] Would you rather have a talking cat who keeps secrets or a dog who tells them all? (Secret keeper cat; Gossip dog)

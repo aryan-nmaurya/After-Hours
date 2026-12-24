@@ -278,14 +278,19 @@ class QuestionRetrievalEngine:
         min_group_age: int,
         group_size: int,
         max_intensity: int,
-    ) -> tuple[list[str], bool]:
+        moods: list[str],
+    ) -> tuple[dict[str, list[str]], bool]:
+        """Every approved card this room could be dealt in the allowed moods, grouped by mood.
+
+        The whole eligible set, never a slice: a limit applied before the mood filter hides most of a large library.
+        """
         pool_key = f"ah:pool:{self.session.id}:{game_id}"
-        scope = ("en", prompt_kind, effective_mode, min_group_age, group_size, max_intensity)
+        scope = ("en", prompt_kind, effective_mode, min_group_age, group_size, max_intensity, tuple(sorted(moods)))
         cached = cache.get(pool_key)
         if isinstance(cached, dict) and cached.get("scope") == scope:
-            return list(cached["ids"]), True
+            return cached["by_mood"], True
 
-        allowed_buckets = allowed_maturity_buckets(effective_mode)
+        stored_names = [*moods, *(old for old, new in LEGACY_MOOD_ALIASES.items() if new in moods)]
         qs = QuestionTemplate.objects.filter(
             game_id=game_id,
             review_status=ReviewStatus.APPROVED,
@@ -293,19 +298,32 @@ class QuestionRetrievalEngine:
             localizations__locale="en",
             localizations__is_archived=False,
             localizations__review_status=ReviewStatus.APPROVED,
-            maturity_bucket__in=allowed_buckets,
+            maturity_bucket__in=allowed_maturity_buckets(effective_mode),
             minimum_age__lte=min_group_age,
             intensity__lte=max_intensity,
             group_size_min__lte=group_size,
             group_size_max__gte=group_size,
+            primary_mood__in=stored_names,
         )
         if prompt_kind:
             qs = qs.filter(prompt_kind=prompt_kind)
 
-        # Bounded index-ordered fetch; never ORDER BY RANDOM()
-        ids = [str(tid) for tid in qs.distinct().order_by("exposure_count", "id").values_list("id", flat=True)[:500]]
-        cache.set(pool_key, {"scope": scope, "ids": ids}, timeout=1800)
-        return ids, False
+        by_mood: dict[str, list[str]] = {}
+        for template_id, mood in qs.order_by("id").values_list("id", "primary_mood").distinct():
+            by_mood.setdefault(LEGACY_MOOD_ALIASES.get(mood, mood), []).append(str(template_id))
+        cache.set(pool_key, {"scope": scope, "by_mood": by_mood}, timeout=1800)
+        return by_mood, False
+
+    def session_moods(self, effective_mode: str, has_couples: bool) -> list[str]:
+        """The moods a card may have this round. Empty when none of the chosen moods is allowed for this room."""
+        mood_mode = getattr(self.session, "mood_mode", "single") or "single"
+        if mood_mode == "surprise":
+            return MoodOrchestrationEngine.eligible_moods_for_session(
+                mood_mode="surprise", selected_moods=None, maturity_mode=effective_mode, has_couples=has_couples)
+        chosen = list(self.session.selected_moods or (self.session.configuration or {}).get("moods") or ["funny"])
+        if mood_mode == "single":
+            chosen = chosen[:1]
+        return MoodOrchestrationEngine.normalize_mood_list(chosen, maturity_mode=effective_mode)
 
     def _resolve_targeting_and_vars(
         self,
@@ -514,62 +532,24 @@ class QuestionRetrievalEngine:
         rel_map = _build_relationship_map(self.session.owner, [str(p.id) for p in profiles])
         couples = extract_confirmed_couples(rel_map, profiles, require_adult_verified=True)
 
-        # Load cached candidate pool
-        candidate_ids, cache_hit = self._load_or_build_pool(
+        moods = self.session_moods(effective_mode, bool(couples))
+        if not moods:
+            _record_retrieval_metric((time.perf_counter() - t_start) * 1000.0, False, exhausted=True)
+            return None
+        by_mood, cache_hit = self._load_or_build_pool(
             game_id=game_id,
             prompt_kind=prompt_kind,
             effective_mode=effective_mode,
             min_group_age=min_group_age,
             group_size=len(profiles),
             max_intensity=max_intensity,
+            moods=moods,
         )
-
-        # Subtract exposed and declined IDs before DB fetch
-        remaining_ids = [
-            cid for cid in candidate_ids if cid not in exposed_tpl_ids and cid not in declined_tpl_ids
-        ]
-        if not remaining_ids:
-            # Exhaustion step: look outside initial cached slice (never relaxing age/relationship/consent or same-session exclusions)
-            fallback_qs = QuestionTemplate.objects.filter(
-                game_id=game_id,
-                review_status=ReviewStatus.APPROVED,
-                is_synthetic=False,
-                localizations__locale="en",
-                localizations__is_archived=False,
-                localizations__review_status=ReviewStatus.APPROVED,
-                maturity_bucket__in=allowed_maturity_buckets(effective_mode),
-                minimum_age__lte=min_group_age,
-                intensity__lte=max_intensity,
-                group_size_min__lte=len(profiles),
-                group_size_max__gte=len(profiles),
-            ).exclude(id__in=(exposed_tpl_ids | declined_tpl_ids))
-            if prompt_kind:
-                fallback_qs = fallback_qs.filter(prompt_kind=prompt_kind)
-            remaining_ids = [str(x) for x in fallback_qs.distinct().order_by("id").values_list("id", flat=True)[:250]]
-
-        if not remaining_ids:
-            _record_retrieval_metric((time.perf_counter() - t_start) * 1000.0, cache_hit, exhausted=True)
-            return None
-
-        templates = list(
-            QuestionTemplate.objects.filter(
-                id__in=remaining_ids[:200], review_status=ReviewStatus.APPROVED,
-                localizations__locale="en", localizations__is_archived=False,
-                localizations__review_status=ReviewStatus.APPROVED,
-            ).distinct().order_by("id").prefetch_related(
-                "localizations"
-            )
-        )
-
-        # Historical exposure lookup across active participants for 4-tier novelty ranking
-        profile_ids = [p.id for p in profiles if p.id]
-        hist_rows = QuestionExposure.objects.filter(
-            player_id__in=profile_ids,
-            template_id__in=[t.id for t in templates],
-        ).values_list("template_id", "player_id")
-        seen_by_map: dict[str, set[str]] = {}
-        for tid, pid in hist_rows:
-            seen_by_map.setdefault(str(tid), set()).add(str(pid))
+        unused = {
+            mood: [cid for cid in ids if cid not in exposed_tpl_ids and cid not in declined_tpl_ids]
+            for mood, ids in by_mood.items()
+        }
+        unused = {mood: ids for mood, ids in unused.items() if ids}
 
         preferred_moods = {
             MoodOrchestrationEngine.normalize_mood(m)
@@ -586,82 +566,101 @@ class QuestionRetrievalEngine:
             .order_by("-round_number")
             .values_list("template__targeting_type", "template__prompt_kind", "game_slug")[:1]
         )
+        profile_ids = [p.id for p in profiles if p.id]
+        round_num = int(self.session.current_round_number or 0) + 1
 
-        eligible = []
-        eligible_mood_counts: dict[str, int] = {}
-
-        scored: list[tuple[float, QuestionTemplate, QuestionLocalization, dict[str, str], PlayerProfile | None, list[str], str | None]] = []
-
-        for tmpl in templates:
-            if tmpl.semantic_cluster_id and tmpl.semantic_cluster_id in exposed_clusters:
-                continue
-            if tmpl.maximum_age_if_applicable is not None and max_group_age > tmpl.maximum_age_if_applicable:
-                continue
-            raw_moods = {
-                LEGACY_MOOD_ALIASES.get(str(m).lower(), str(m).lower())
-                for m in ([tmpl.primary_mood] + list(tmpl.mood_tags or []))
-                if m
-            }
-            if effective_mode != MaturityBucket.ADULT and "spicy" in raw_moods:
-                continue
-            if tmpl.physical_contact_type != "none":
-                if not allow_physical_contact or tmpl.physical_contact_type in declined_contacts:
-                    continue
-            topics = {str(t).lower() for t in (tmpl.topic_tags or [])}
-            if topics & excluded_topics:
-                continue
-
-            loc = next(
-                (
-                    l_obj
-                    for l_obj in tmpl.localizations.all()
-                    if l_obj.locale == "en"
-                    and not getattr(l_obj, "is_archived", False)
-                    and l_obj.review_status == ReviewStatus.APPROVED
+        # Pick a mood that still has cards, then draw from all of them until some suit this room.
+        eligible: list = []
+        seen_by_map: dict[str, set[str]] = {}
+        mood_plan = None
+        counts = {mood: len(ids) for mood, ids in unused.items()}
+        while counts and not eligible:
+            mood_plan = mood_engine.plan_next_round(
+                mood_mode=getattr(self.session, "mood_mode", "single") or "single",
+                selected_moods=list(
+                    self.session.selected_moods
+                    or (self.session.configuration or {}).get("moods")
+                    or []
                 ),
-                None,
-            )
-            if not loc:
-                continue
-
-            ok, vars_map, target_p, couple_keys, badge = self._resolve_targeting_and_vars(
-                tmpl,
-                profiles=profiles,
-                active_player=active_player,
-                rel_map=rel_map,
-                couples=couples,
+                maturity_mode=effective_mode,
+                round_number=round_num,
+                recent_moods=list(getattr(self.session, "recent_moods", []) or []),
+                recent_intensities=list(self.session.recent_intensities or []),
+                has_couples=bool(couples),
+                max_intensity=max_intensity,
+                eligible_mood_counts=counts,
                 rng=rng,
             )
-            if not ok:
-                continue
+            mood = mood_plan.mood if mood_plan.mood in counts else rng.choice(sorted(counts))
+            queue = rng.sample(unused[mood], len(unused[mood]))
+            for start in range(0, len(queue), 200):
+                templates = list(
+                    QuestionTemplate.objects.filter(id__in=queue[start:start + 200])
+                    .order_by("id")
+                    .prefetch_related("localizations")
+                )
+                rng.shuffle(templates)  # ties must not always go to the same cards
+                for tmpl in templates:
+                    if tmpl.semantic_cluster_id and tmpl.semantic_cluster_id in exposed_clusters:
+                        continue
+                    if tmpl.maximum_age_if_applicable is not None and max_group_age > tmpl.maximum_age_if_applicable:
+                        continue
+                    raw_moods = {
+                        LEGACY_MOOD_ALIASES.get(str(m).lower(), str(m).lower())
+                        for m in ([tmpl.primary_mood] + list(tmpl.mood_tags or []))
+                        if m
+                    }
+                    if effective_mode != MaturityBucket.ADULT and "spicy" in raw_moods:
+                        continue
+                    if tmpl.physical_contact_type != "none":
+                        if not allow_physical_contact or tmpl.physical_contact_type in declined_contacts:
+                            continue
+                    topics = {str(t).lower() for t in (tmpl.topic_tags or [])}
+                    if topics & excluded_topics:
+                        continue
 
-            rendered_text = _render_with_vars(loc.prompt_text, vars_map)
-            # Step 14: Validate no unresolved placeholder tokens remain
-            if re.search(r"\{[a-z0-9_]+\}", rendered_text):
-                continue
+                    loc = next(
+                        (
+                            l_obj
+                            for l_obj in tmpl.localizations.all()
+                            if l_obj.locale == "en"
+                            and not getattr(l_obj, "is_archived", False)
+                            and l_obj.review_status == ReviewStatus.APPROVED
+                        ),
+                        None,
+                    )
+                    if not loc:
+                        continue
 
-            for mood in raw_moods:
-                eligible_mood_counts[mood] = eligible_mood_counts.get(mood, 0) + 1
-            eligible.append((tmpl, loc, vars_map, target_p, couple_keys, badge, raw_moods, topics))
+                    ok, vars_map, target_p, couple_keys, badge = self._resolve_targeting_and_vars(
+                        tmpl,
+                        profiles=profiles,
+                        active_player=active_player,
+                        rel_map=rel_map,
+                        couples=couples,
+                        rng=rng,
+                    )
+                    if not ok:
+                        continue
 
-        round_num = int(self.session.current_round_number or 0) + 1
-        mood_plan = mood_engine.plan_next_round(
-            mood_mode=getattr(self.session, "mood_mode", "single") or "single",
-            selected_moods=list(
-                self.session.selected_moods
-                or (self.session.configuration or {}).get("moods")
-                or []
-            ),
-            maturity_mode=effective_mode,
-            round_number=round_num,
-            recent_moods=list(getattr(self.session, "recent_moods", []) or []),
-            recent_intensities=list(self.session.recent_intensities or []),
-            has_couples=bool(couples),
-            max_intensity=max_intensity,
-            eligible_mood_counts=eligible_mood_counts,
-            rng=rng,
-        )
-        target_intensity = mood_plan.target_intensity
+                    rendered_text = _render_with_vars(loc.prompt_text, vars_map)
+                    # Step 14: Validate no unresolved placeholder tokens remain
+                    if re.search(r"\{[a-z0-9_]+\}", rendered_text):
+                        continue
+
+                    eligible.append((tmpl, loc, vars_map, target_p, couple_keys, badge, raw_moods, topics))
+                if eligible:
+                    break
+            del counts[mood]
+
+        if eligible:
+            for tid, pid in QuestionExposure.objects.filter(
+                player_id__in=profile_ids, template_id__in=[item[0].id for item in eligible],
+            ).values_list("template_id", "player_id"):
+                seen_by_map.setdefault(str(tid), set()).add(str(pid))
+
+        scored: list[tuple[float, QuestionTemplate, QuestionLocalization, dict[str, str], PlayerProfile | None, list[str], str | None]] = []
+        target_intensity = mood_plan.target_intensity if mood_plan else 1
         if self.session.recent_intensities and self.session.recent_intensities[-1] >= 4:
             lighter = [item for item in eligible if item[0].intensity <= min(3, target_intensity + 1)]
             if lighter:
@@ -752,11 +751,7 @@ class QuestionRetrievalEngine:
             relationship_badge=badge,
             optional_contact_notice=notice,
             targeting_type=chosen_tmpl.targeting_type,
-            selected_mood=mood_plan.mood if mood_plan.mood in {
-                LEGACY_MOOD_ALIASES.get(str(m).lower(), str(m).lower())
-                for m in ([chosen_tmpl.primary_mood] + list(chosen_tmpl.mood_tags or []))
-                if m
-            } else MoodOrchestrationEngine.normalize_mood(chosen_tmpl.primary_mood),
+            selected_mood=MoodOrchestrationEngine.normalize_mood(chosen_tmpl.primary_mood),
             targeting_variables=vars_map,
             target_intensity=target_intensity,
             is_surprise_round=mood_plan.is_surprise_round,

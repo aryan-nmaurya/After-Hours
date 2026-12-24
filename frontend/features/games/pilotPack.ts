@@ -184,13 +184,20 @@ export function pickOfflinePrompt(
     if (unseen.length) candidates = unseen;
   }
   if (opts.moodMode && opts.moodMode !== "surprise" && opts.selectedMoods?.length) {
-    const moodMatched = candidates.filter((p) =>
+    candidates = candidates.filter((p) =>
       (p.mood_tags || ["funny"]).some((m) => opts.selectedMoods?.includes(m))
     );
-    if (moodMatched.length) candidates = moodMatched;
   }
+  // Nothing fits: say so. Another mood or an older age group is never substituted.
   if (!candidates.length) {
-    candidates = OFFLINE_PILOT_PACK.filter((p) => p.game_id === opts.gameId);
+    return {
+      id: `off_none_${opts.gameId}`,
+      game_id: opts.gameId,
+      prompt_kind: opts.kind || "notice",
+      maturity_bucket: "normal",
+      mood_tags: [],
+      en: "No offline card fits this mood and age group. Change the mood or pick another game.",
+    };
   }
-  return candidates[Math.floor(Math.random() * candidates.length)] || OFFLINE_PILOT_PACK[0];
+  return candidates[Math.floor(Math.random() * candidates.length)];
 }

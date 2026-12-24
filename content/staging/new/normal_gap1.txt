@@ -1,0 +1,50 @@
+## wyr
+mysterious|2|Would you rather find a locked box in your house or a key that fits nothing?|A locked box;A key with no lock
+mysterious|1|Would you rather know who ate the last biscuit or where all the odd socks go?|The biscuit thief;The lost socks
+mysterious|2|Would you rather read your family's secret recipe book or their old secret diary page?|Secret recipes;One diary page
+mysterious|1|Would you rather hear footsteps upstairs or find your shoes moved every morning?|Footsteps upstairs;Moving shoes
+mysterious|2|Would you rather open a letter from your future self or send one to your past self?|Open a future letter;Send one back
+mysterious|1|Would you rather have a talking cat who keeps secrets or a dog who tells them all?|Secret keeper cat;Gossip dog
+mysterious|1|Would you rather follow a treasure map drawn by Grandma or by your baby cousin?|Grandma's map;Baby cousin's map
+mysterious|2|Would you rather discover a hidden door at home or a hidden talent in yourself?|A hidden door;A hidden talent
+wholesome|1|Would you rather get a surprise breakfast or make one that everyone cheers for?|Get the surprise;Make it
+wholesome|1|Would you rather teach Grandpa your favourite game or learn his?|Teach mine;Learn his
+wholesome|1|Would you rather have one long hug from someone here or a week of kind notes?|One long hug;A week of notes
+wholesome|2|Would you rather relive our funniest family day or our calmest one?|Funniest day;Calmest day
+wholesome|1|Would you rather plant a family tree together or paint a family wall?|Plant a tree;Paint a wall
+wholesome|1|Would you rather be thanked out loud at dinner or secretly find a thank you in your shoe?|Out loud;Note in my shoe
+wholesome|2|Would you rather fix an old quarrel for someone or give them a free happy day?|Fix the quarrel;Give a happy day
+wholesome|1|Would you rather cook for the whole family or clean up so someone else can rest?|Cook;Clean up
+## tot
+icebreaker|1|Sing when you arrive, or bow when you leave?|Sing hello;Bow goodbye
+icebreaker|1|Best at making friends with dogs or with babies?|Dogs;Babies
+icebreaker|1|Say a joke first or ask a question first?|Joke;Question
+icebreaker|1|Be introduced by your funniest story or your best talent?|Funny story;Best talent
+icebreaker|1|Wave like a king or like a windmill?|King wave;Windmill wave
+icebreaker|1|Would your nickname today be Sunshine or Trouble?|Sunshine;Trouble
+icebreaker|1|First at the table for food, or last one still chatting?|First for food;Last chatting
+icebreaker|1|High five or secret handshake with a new friend?|High five;Secret handshake
+icebreaker|1|Tell everyone your favourite smell or your favourite sound?|Smell;Sound
+icebreaker|1|Draw your mood or act it out?|Draw it;Act it
+## finish
+savage|2|{player_name}, finish this kindly but honestly: your cooking is brave because ___
+savage|2|The person here who loses games most loudly is ___
+savage|2|{player_name}, finish it: your dancing reminds me of ___
+savage|2|If our family had a prize for worst excuse, it would go to ___
+savage|2|{player_name}, your idea of tidying your room is really just ___
+savage|2|The person here who tells the longest story with no ending is ___
+savage|2|{player_name}, finish it: the way you say five more minutes really means ___
+savage|2|The worst singer at this table thinks they sound like ___
+savage|2|If one of us got lost in our own street, it would surely be ___
+savage|2|{player_name}, your selfie face in real life would look like ___
+## ttl
+deep|2|Times someone believed in you: tell two truths and one lie.|
+deep|2|Things you were wrong about for a long time: two truths, one lie.|
+deep|2|Lessons an older person taught you: share two truths and one lie.|
+deep|2|Moments you felt brave on the inside: two truths and a lie.|
+deep|2|Ways you have changed since last year: two truths, one lie.|
+deep|2|Things you quietly feel proud of: two truths and one lie.|
+deep|2|Times you wished you had said thank you: two truths, one lie.|
+deep|2|Small things that once made you very sad: two truths and a lie.|
+deep|2|Promises that mattered to you: two truths and one lie.|
+deep|2|Things you hope you never forget: two truths, one lie.|

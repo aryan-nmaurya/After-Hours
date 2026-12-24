@@ -1,6 +1,6 @@
 # After Hours - implementation status
 
-Updated 2026-12-23. English-only party game, 12 games.
+Updated 2026-12-24. English-only party game, 12 games.
 
 ## Question library: complete, waiting for your approval
 | Category | Cards |
@@ -11,20 +11,32 @@ Updated 2026-12-23. English-only party game, 12 games.
 | Adult couples | 3,000 |
 | **Total** | **15,000** |
 
-- 14,953 are **drafts**; 47 are approved and playable. Approve with `manage.py approve_library` (see README).
+- In `backend/db.sqlite3`, 14,953 are **drafts** and 47 are approved. Approve with `manage.py approve_library` (see README).
+- 53 of the 15,000 are hand-curated: the 47 approved ones plus 6 reworded ones that are drafts again until
+  re-approved. The other 14,947 are agent-written.
+- `backend/playtest.sqlite3` is a local copy with all 15,000 approved, for playtesting only.
 - Reviewed by AI reviewers only. **No human playtest has been run.**
 - Coverage, safety and duplicate figures: [docs/CONTENT_REPORT.md](docs/CONTENT_REPORT.md).
 - Excel: `content/exports/after_hours_library.xlsx` (local, not in git).
 
-## Verification (2026-12-23)
-- Backend: ruff clean, 157 tests pass, no missing migrations. Frontend: lint, type check, 6 unit tests,
-  production build and 11 of 11 browser tests pass.
-- Gameplay simulation on a database copy with the library approved: six kinds of group, each of the 12 games,
-  mixed games and each mood; 3,267 mixed and mood cards with no repeats in any 150-card session, no unfilled
-  names and no restricted card. Next card: median 41 ms, 95th percentile 77 ms (SQLite).
-- Bulk approval of 14,953 cards took under 4 seconds on a copy and was revoked cleanly.
-- Security: `pip` packages checked against OSV and `npm audit` report no known vulnerabilities; production
-  refuses to start with a missing or default secret key.
+## Verification (2026-12-24)
+- Backend: ruff clean, 167 tests pass. Frontend: lint, type check, 7 unit tests, production build and 11 browser
+  tests pass (the reviewer test needs its own fixture; it passed on 2026-12-23).
+- Gameplay simulation on a copy of the playtest database: six kinds of group, each game, single, mixed and
+  surprise moods; 3,923 rounds with no card outside the chosen moods. Next card: median 40 ms, 95th percentile
+  91 ms (SQLite).
+- Bulk approval and revoke tested on a copy.
+- Security (2026-12-23): no known vulnerabilities from OSV or `npm audit`; production refuses a default secret key.
+
+## Mood behaviour (2026-12-24)
+- Cards are drawn from the whole eligible library, filtered by mood before anything else (it used to look at the
+  first 500 per game).
+- Single and mix moods deal only the chosen moods; Surprise rotates through every mood the room allows.
+- A mixed session passes over a game with nothing left in the chosen moods. When no chosen game has a card, the
+  screen says so. An 18+ mood in a younger room is refused, never swapped.
+- Offline mode no longer substitutes another mood or age group.
+- Some pairs are not allowed by design (for example Deep in Most Likely To). With relatives in the room, Spicy
+  and Romantic may have no card in any game.
 
 ## Fixed on 2026-12-23
 - Family protection was skipped for relationship pairs stored in reverse order (14 older rows in the local

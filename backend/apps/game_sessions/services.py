@@ -101,6 +101,44 @@ def _choose_next_game(session: GameSession, rng: random.Random) -> str:
     return rng.choice(alternatives)
 
 
+def _mood_labels(moods: list[str]) -> str:
+    return ", ".join(str(MOOD_DEFINITIONS.get(m, {}).get("label", m.title())) for m in moods)
+
+
+def _no_prompt_message(session: GameSession, game_slug: str) -> str:
+    """Say which choice ran out, so the table knows what to change. Never substitute another mood."""
+    game = game_slug.replace("_", " ").title()
+    if session.rotation_mode not in {"single", "manual"} and len((session.configuration or {}).get("selected_games") or []) > 1:
+        game = "any of the chosen games"
+    moods = list(session.selected_moods or [])
+    if session.mood_mode == "surprise" or not moods:
+        return f"No unused {game} cards are left for this group. Pick another game."
+    if session.mood_mode == "single":
+        moods = moods[:1]
+    return f"No unused {_mood_labels(moods)} cards are left for {game} in this group. Change the mood or pick another game."
+
+
+def _rotation_order(session: GameSession, game_slug: str, rng: random.Random) -> list[str]:
+    """The game to play, then the others to try if it has nothing left in the chosen moods (mixed play only)."""
+    selected = list((session.configuration or {}).get("selected_games") or [])
+    if session.rotation_mode in {"single", "manual"} or len(selected) < 2:
+        return [game_slug]
+    eligible = {g["slug"] for g in validate_session_eligibility(session) if g["eligible"]}
+    after = selected[selected.index(game_slug) + 1:] + selected[:selected.index(game_slug)] \
+        if game_slug in selected else selected
+    others = [slug for slug in after if slug in eligible and slug != game_slug]
+    if session.rotation_mode != "sequential":
+        rng.shuffle(others)
+    return [game_slug, *others]
+
+
+def _refuse_adult_only(requested: list, allowed: list[str]) -> None:
+    """A chosen mood is never swapped for another: if none of them may be played, say so."""
+    if requested and not allowed:
+        names = _mood_labels(MoodOrchestrationEngine.normalize_mood_list(list(requested), maturity_mode="adult"))
+        raise DomainRuleError(f"{names or 'That mood'} is for adults only. Choose another mood for this group.")
+
+
 def _choose_active_player(session: GameSession, game_slug: str, rng: random.Random) -> SessionPlayer | None:
     engine = get_engine(game_slug)
     if engine.is_group_round:
@@ -146,7 +184,7 @@ def _bind_prompt_for_round(
 
     if not picked:
         return None, None, {
-            "prompt_text": "No matching unseen prompt left in current filter—skip or switch to another eligible game.",
+            "prompt_text": _no_prompt_message(session, game_slug),
             "options": [],
             "fallback": True,
             "pool_exhausted": True,
@@ -209,8 +247,6 @@ def create_next_round(session: GameSession) -> GameRound:
     seed_val = f"{session.random_seed}:{session.current_round_number + 1}"
     rng = random.Random(seed_val)
 
-    game_slug = _choose_next_game(session, rng)
-    engine = get_engine(game_slug)
     players = list(session.players.filter(is_active=True).order_by("seat_order"))
     ctx = EngineContext(
         players=[str(p.id) for p in players],
@@ -218,13 +254,26 @@ def create_next_round(session: GameSession) -> GameRound:
         device_mode=session.device_mode,
         configuration=session.configuration or {},
     )
-    engine_state = (session.engine_state or {}).get(game_slug) or engine.initialize(ctx)
-    active_sp = _choose_active_player(session, game_slug, rng)
 
-    initial_kind = "truth" if game_slug == "truth_or_dare" else None
-    template, target_sp, prompt_payload = _bind_prompt_for_round(
-        session, game_slug, active_sp, prompt_kind=initial_kind, rng=rng
-    )
+    def deal(slug: str):
+        engine = get_engine(slug)
+        engine_state = (session.engine_state or {}).get(slug) or engine.initialize(ctx)
+        active_sp = _choose_active_player(session, slug, rng)
+        kind = "truth" if slug == "truth_or_dare" else None
+        template, target_sp, payload = _bind_prompt_for_round(session, slug, active_sp, prompt_kind=kind, rng=rng)
+        return slug, engine, engine_state, active_sp, template, target_sp, payload
+
+    # A game with nothing left in the chosen moods is passed over; if none has anything, the first one says so.
+    order = _rotation_order(session, _choose_next_game(session, rng), rng)
+    first = None
+    for slug in order:
+        dealt = deal(slug)
+        first = first or dealt
+        if dealt[4] is not None:
+            break
+    else:
+        dealt = first
+    game_slug, engine, engine_state, active_sp, template, target_sp, prompt_payload = dealt
     round_state = engine.create_round(
         engine_state,
         active_player_id=str(active_sp.id) if active_sp else None,
@@ -302,6 +351,8 @@ def create_session_draft(owner, validated_data: dict) -> GameSession:
     selected_moods = MoodOrchestrationEngine.normalize_mood_list(
         list(raw_moods), maturity_mode=effective_mode
     )
+    if mood_mode != "surprise":
+        _refuse_adult_only(list(raw_moods), selected_moods)
     if not selected_moods and mood_mode != "surprise":
         selected_moods = ["funny"]
     if mood_mode == "single" and len(selected_moods) > 1:
@@ -761,6 +812,8 @@ def update_session_moods(
     normalized = MoodOrchestrationEngine.normalize_mood_list(
         list(raw_moods), maturity_mode=session.maturity_mode
     )
+    if new_mode != "surprise":
+        _refuse_adult_only(list(raw_moods), normalized)
     if new_mode == "single":
         normalized = [normalized[0]] if normalized else ["funny"]
     elif new_mode == "mix" and not normalized:

@@ -63,7 +63,7 @@ def make_group(*labels_between_first_two, ages=(46, 21, 30)):
 def engine_pick(owner, players, mode="adult", active=0):
     session = create_session_draft(owner, {
         "player_ids": [str(p.id) for p in players], "maturity_mode": mode, "locale": "en",
-        "selected_games": ["never_have_i_ever"],
+        "selected_games": ["never_have_i_ever"], "mood_mode": "surprise",  # relationship rules, whatever the mood
     })
     return QuestionRetrievalEngine(session).select_next_prompt(
         game_id="never_have_i_ever", active_player=players[active],

@@ -49,4 +49,15 @@ describe("Mood Catalogue & Offline Unpredictability", () => {
       expect(p2.id).not.toBe(p1.id);
     }
   });
+
+  it("says so instead of swapping in another mood or age group", () => {
+    const pick = pickOfflinePrompt({
+      gameId: "truth_or_dare",
+      maturityMode: "normal",
+      moodMode: "single",
+      selectedMoods: ["spicy"],
+    });
+    expect(pick.id).toBe("off_none_truth_or_dare");
+    expect(pick.en).toContain("Change the mood");
+  });
 });
