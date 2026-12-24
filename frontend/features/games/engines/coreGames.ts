@@ -2,7 +2,6 @@ import {
   addScore,
   BaseOfflineGameEngine,
   EngineState,
-  escapeUserText,
   RoundActionInput,
   RoundState,
   RoundTransitionResult,
@@ -482,7 +481,7 @@ export class WrongAnswersOnlyOfflineEngine extends BaseOfflineGameEngine {
     if (action.action_type === "submit_answer") {
       const raw = String(action.payload?.text || "").trim();
       if (!raw) throw new Error("Answer cannot be empty");
-      subs[action.actor_id || "guest"] = escapeUserText(raw.slice(0, 240));
+      subs[action.actor_id || "guest"] = raw.slice(0, 240);
       roundState.private_state.submissions = subs;
       roundState.public_state.submission_count = Object.keys(subs).length;
       roundState.status = "COLLECTING";
@@ -523,7 +522,7 @@ export class FinishTheSentenceOfflineEngine extends BaseOfflineGameEngine {
     }
     if (action.action_type === "complete") {
       const text = String(action.payload?.text || "").trim();
-      if (text) roundState.public_state.completion_preview = escapeUserText(text.slice(0, 240));
+      if (text) roundState.public_state.completion_preview = text.slice(0, 240);
       roundState.status = "COMPLETED";
       return { round_state: roundState, finished: true };
     }
@@ -570,7 +569,7 @@ export class TwoTruthsAndALieOfflineEngine extends BaseOfflineGameEngine {
       const statements = action.payload?.statements;
       const lieIndex = action.payload?.lie_index;
       if (!Array.isArray(statements) || statements.length !== 3) throw new Error("3 statements required");
-      const cleaned = statements.map((s) => escapeUserText(String(s).trim().slice(0, 200)));
+      const cleaned = statements.map((s) => String(s).trim().slice(0, 200));
       if (cleaned.some((s) => !s)) throw new Error("All 3 statements required");
       if (lieIndex !== 0 && lieIndex !== 1 && lieIndex !== 2) throw new Error("Invalid lie_index");
       roundState.public_state.statements = cleaned;
@@ -652,7 +651,7 @@ export class FriendshipTestOfflineEngine extends BaseOfflineGameEngine {
     if (action.action_type === "submit_secret_answer") {
       const ans = String(action.payload?.answer || "").trim();
       if (!ans) throw new Error("Secret answer required");
-      roundState.private_state.secret_answer = escapeUserText(ans.slice(0, 160));
+      roundState.private_state.secret_answer = ans.slice(0, 160);
       roundState.public_state.handoff_required = false;
       roundState.public_state.subject_answered = true;
       roundState.status = "COLLECTING";
@@ -665,7 +664,7 @@ export class FriendshipTestOfflineEngine extends BaseOfflineGameEngine {
       const actor = action.actor_id || "guesser";
       if (actor === roundState.active_player_id) throw new Error("Subject cannot guess");
       const guesses = (roundState.private_state.guesses || {}) as Record<string, string>;
-      guesses[actor] = escapeUserText(guess.slice(0, 160));
+      guesses[actor] = guess.slice(0, 160);
       roundState.private_state.guesses = guesses;
       roundState.public_state.guess_count = Object.keys(guesses).length;
       return { round_state: roundState, finished: false };

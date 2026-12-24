@@ -521,7 +521,10 @@ def apply_round_action(
     seq = current_round.actions.count() + 1
     RoundAction.objects.create(
         round=current_round,
-        session_player_id=actor_id if actor_id else None,
+        # A room guest who matched no session player acts under their participant id.
+        session_player_id=(
+            actor_id if actor_id and session.players.filter(id=actor_id).exists() else None
+        ),
         action_type=action_type,
         payload=payload or {},
         idempotency_key=idempotency_key or uuid.uuid4().hex,

@@ -32,6 +32,11 @@ export class ApiError extends Error {
 let bootstrapPromise: Promise<void> | null = null;
 let bootstrapped = false;
 
+/** Call after deleting the workspace so the next request creates a new guest. */
+export function resetWorkspace(): void {
+  bootstrapped = false;
+}
+
 export async function ensureWorkspaceReady(): Promise<void> {
   if (typeof window === "undefined" || bootstrapped) return;
   if (!bootstrapPromise) {
@@ -89,7 +94,8 @@ export async function apiFetch<T>(
     throw new ApiError(
       res.status,
       err?.code || "API_ERROR",
-      err?.message || `Request failed (${res.status})`,
+      // Some views answer with a bare {detail} instead of the {error} envelope.
+      err?.message || body?.detail || `Request failed (${res.status})`,
       err?.details ?? body
     );
   }

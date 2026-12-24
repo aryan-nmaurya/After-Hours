@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import html
-
 from apps.games.engines.base import (
     BaseGameEngine,
     RoundState,
@@ -432,7 +430,7 @@ class WrongAnswersOnlyEngine(BaseGameEngine):
                 raise ValueError("Answer text cannot be empty.")
             actor = action.actor_id or "guest"
             submissions = round_state.private_state.setdefault("submissions", {})
-            submissions[actor] = html.escape(raw_text[:240])
+            submissions[actor] = raw_text[:240]
             round_state.public_state["submission_count"] = len(submissions)
             round_state.status = "COLLECTING"
             return RoundTransitionResult(round_state=round_state, finished=False)
@@ -468,7 +466,7 @@ class FinishTheSentenceEngine(BaseGameEngine):
         if action.action_type == "complete":
             text = str(action.payload.get("text", "")).strip()
             if text:
-                round_state.public_state["completion_preview"] = html.escape(text[:240])
+                round_state.public_state["completion_preview"] = text[:240]
             round_state.status = "COMPLETED"
             return RoundTransitionResult(round_state=round_state, finished=True)
         raise ValueError(f"Unsupported action '{action.action_type}' for {self.slug}.")
@@ -511,7 +509,7 @@ class TwoTruthsAndALieEngine(BaseGameEngine):
             lie_index = action.payload.get("lie_index")
             if not isinstance(statements, list) or len(statements) != 3:
                 raise ValueError("Exactly 3 statements are required.")
-            cleaned = [html.escape(str(s).strip()[:200]) for s in statements]
+            cleaned = [str(s).strip()[:200] for s in statements]
             if any(not s for s in cleaned):
                 raise ValueError("All 3 statements must be non-empty.")
             if lie_index not in {0, 1, 2}:
@@ -590,7 +588,7 @@ class FriendshipTestEngine(BaseGameEngine):
             ans = str(action.payload.get("answer", "")).strip()
             if not ans:
                 raise ValueError("Secret answer cannot be empty.")
-            round_state.private_state["secret_answer"] = html.escape(ans[:160])
+            round_state.private_state["secret_answer"] = ans[:160]
             round_state.public_state["handoff_required"] = False
             round_state.public_state["subject_answered"] = True
             round_state.status = "COLLECTING"
@@ -606,7 +604,7 @@ class FriendshipTestEngine(BaseGameEngine):
             if actor == round_state.active_player_id:
                 raise ValueError("Subject cannot guess on their own question.")
             guesses = round_state.private_state.setdefault("guesses", {})
-            guesses[actor] = html.escape(guess[:160])
+            guesses[actor] = guess[:160]
             round_state.public_state["guess_count"] = len(guesses)
             return RoundTransitionResult(round_state=round_state, finished=False)
 

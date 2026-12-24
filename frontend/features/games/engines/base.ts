@@ -48,15 +48,6 @@ export interface EngineState {
   rounds_played: number;
 }
 
-export function escapeUserText(raw: string): string {
-  return raw
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("'", "&#x27;");
-}
-
 export function addScore(roundState: RoundState, playerId: string | null, delta = 1): void {
   if (!playerId) return;
   roundState.score_deltas[playerId] = (roundState.score_deltas[playerId] || 0) + delta;

@@ -177,6 +177,16 @@ class RoomActionView(APIView):
         serializer = SessionActionSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
 
+        # A secret belongs to the player whose turn it is; other phones may only guess.
+        secret_actions = {"submit_statements", "submit_secret_answer"}
+        if serializer.validated_data["action_type"] in secret_actions and not participant.is_host:
+            current = room.session.rounds.order_by("-round_number").first()
+            if not current or participant.session_player_id != current.active_player_id:
+                return Response(
+                    {"detail": "Only the player whose turn it is can do that."},
+                    status=status.HTTP_403_FORBIDDEN,
+                )
+
         actor_id = (
             str(participant.session_player_id)
             if participant.session_player_id
