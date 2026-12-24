@@ -457,7 +457,7 @@ PILOT_PROMPTS = [
         "allowed_relationships": ["any"],
         "mood_tags": ["icebreaker", "funny"],
         "intensity": 1,
-        "en": "Theme: Travel & Food — share two real stories and one believable bluff.",
+        "en": "Theme: Travel & Food. Share two real stories and one believable bluff.",
     },
     {
         "canonical_key": "pilot_2t1l_teen_1",
@@ -468,7 +468,7 @@ PILOT_PROMPTS = [
         "allowed_relationships": ["any"],
         "mood_tags": ["nostalgic", "funny"],
         "intensity": 2,
-        "en": "Theme: Childhood & School Mishaps — slip one clever lie past the group.",
+        "en": "Theme: Childhood & School Mishaps. Slip one clever lie past the group.",
     },
     {
         "canonical_key": "pilot_2t1l_adult_1",
@@ -479,7 +479,7 @@ PILOT_PROMPTS = [
         "allowed_relationships": ["any"],
         "mood_tags": ["icebreaker"],
         "intensity": 2,
-        "en": "Theme: Career, Wild Luck & Late Nights — hide one fiction among two facts.",
+        "en": "Theme: Career, Wild Luck & Late Nights. Hide one fiction among two facts.",
         "primary_mood": "icebreaker",
     },
     # --- FRIENDSHIP TEST (Normal & Teen only per 300/300/0 quota; adult sessions use compatible cards) ---
@@ -541,7 +541,7 @@ PILOT_PROMPTS = [
         "placeholders": ["player_name", "partner_name"],
         "mood_tags": ["romantic", "mature"],
         "intensity": 5,
-        "en": "Optional — skip anytime: {player_name} and {partner_name}, share a sweet 3-second lip kiss only if you both feel like it.",
+        "en": "Optional, skip anytime: {player_name} and {partner_name}, share a sweet 3-second lip kiss only if you both feel like it.",
         "review_status": "draft",
     },
     {

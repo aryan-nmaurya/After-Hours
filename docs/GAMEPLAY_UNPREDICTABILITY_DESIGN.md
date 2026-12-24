@@ -1,4 +1,4 @@
-# After Hours — Gameplay Unpredictability Design
+# After Hours: Gameplay Unpredictability Design
 
 ## 1. Core Principles
 After Hours blends mood rotation, non-linear intensity pacing, couple/player fairness, and surprise twists so sessions feel lively and spontaneous without breaking safety or setup simplicity:

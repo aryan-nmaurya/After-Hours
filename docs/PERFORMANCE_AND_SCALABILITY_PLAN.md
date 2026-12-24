@@ -1,4 +1,4 @@
-# After Hours — Performance and Scalability Plan
+# After Hours: Performance and Scalability Plan
 
 ## 1. Measurable Targets
 - Cached candidate retrieval: `5–30 ms`

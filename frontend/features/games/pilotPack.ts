@@ -119,7 +119,7 @@ export const OFFLINE_PILOT_PACK: OfflinePromptItem[] = [
     game_id: "two_truths_and_a_lie",
     prompt_kind: "theme",
     maturity_bucket: "normal",
-    en: "Theme: Travel & Food — share two real stories and one believable bluff.",
+    en: "Theme: Travel & Food. Share two real stories and one believable bluff.",
   },
   {
     id: "off_ft_1",

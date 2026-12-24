@@ -1,4 +1,4 @@
-# After Hours — Player & Relationship Engine
+# After Hours: Player & Relationship Engine
 
 ## 1. Player Profiles & Age Eligibility
 - `age_band`: `child` (`<13`), `teen` (`13–17`), `adult` (`18+`), `unknown`.

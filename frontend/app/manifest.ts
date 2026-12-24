@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "After Hours — Social Party Games",
+    name: "After Hours: Social Party Games",
     short_name: "After Hours",
     description:
       "Relationship-aware social party games with pass-the-phone, mixed rotation, and English prompts.",

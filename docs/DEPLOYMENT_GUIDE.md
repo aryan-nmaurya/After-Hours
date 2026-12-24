@@ -1,4 +1,4 @@
-# After Hours — Deployment Guide
+# After Hours: Deployment Guide
 
 ## 1. Local Development
 ### Option A: Full Stack via Docker Compose

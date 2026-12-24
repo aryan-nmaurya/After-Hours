@@ -1,4 +1,4 @@
-# After Hours — Database Design
+# After Hours: Database Design
 
 All primary keys are UUIDv4. PostgreSQL is the authoritative durable store in production/Compose; Django migrations remain compatible with SQLite for isolated fast unit/CI checks.
 
@@ -16,7 +16,7 @@ All primary keys are UUIDv4. PostgreSQL is the authoritative durable store in pr
 8. **GameSession (`sessions_gamesession`)**: `id`, `owner_id`, `saved_group_id (nullable)`, `status` (`DRAFT|READY|ACTIVE|PAUSED|COMPLETED|ABANDONED`), `device_mode` (`pass_the_phone|multi_device|tv_display`), `maturity_mode` (`normal|teen|adult`), `locale`, `rotation_mode` (`single|random|sequential|weighted|manual`), `mood_mode` (`single|mix|surprise`), `selected_moods` (JSON), `recent_moods` (JSON), `mood_exposure_counts` (JSON), `round_limit` (nullable), `current_round_number`, `current_game_slug`, `state_revision` (monotonic int), `random_seed`, `configuration` (JSON), `engine_state` (JSON), `started_at`, `completed_at`.
 9. **SessionPlayer (`sessions_sessionplayer`)**: `id`, `session_id`, `source_profile_id (nullable)`, `display_name`, `age_snapshot`, `age_band_snapshot`, `adult_confirmed`, `comfort_boundaries_snapshot`, `turn_count`, `targeted_count`, `score`, `seat_order`, `is_active`.
 10. **GameRound (`sessions_gameround`)**, **RoundAction**, **Vote**:
-    - `GameRound`: `id`, `session_id`, `round_number`, `game_slug`, `status` (`SELECTING|PRESENTED|COLLECTING|REVEAL|COMPLETED|SKIPPED`), `template_id (nullable)`, `active_player_id`, `target_player_id`, `rendered_payload` (JSON), `round_state` (JSON — private state stripped from public projections), `deadline_at`, `started_at`, `completed_at`.
+    - `GameRound`: `id`, `session_id`, `round_number`, `game_slug`, `status` (`SELECTING|PRESENTED|COLLECTING|REVEAL|COMPLETED|SKIPPED`), `template_id (nullable)`, `active_player_id`, `target_player_id`, `rendered_payload` (JSON), `round_state` (JSON, private state stripped from public projections), `deadline_at`, `started_at`, `completed_at`.
     - `RoundAction`: `id`, `round_id`, `session_player_id (nullable)`, `action_type`, `payload` (JSON), `idempotency_key` (unique per round), `sequence_number`, `created_at`.
     - `Vote`: `id`, `round_id`, `voter_id`, `target_player_id (nullable)`, `choice_value`, `created_at`. Unique `(round_id, voter_id)`.
 11. **QuestionExposure (`history_questionexposure`)**: `id`, `session_id`, `player_id (nullable)`, `template_id`, `cluster_id`, `exposed_at`. Enforces DB `UniqueConstraint(fields=["session", "template"], condition=Q(template__isnull=False))` for zero same-session repetition.

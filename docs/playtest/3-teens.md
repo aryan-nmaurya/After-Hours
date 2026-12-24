@@ -9,7 +9,7 @@ For each card: **Laughed or reacted** (Y/N) · **How many joined in** · **Under
 | # | Game | Card | Laughed | Joined | Understood | Fun 1-5 | Skip |
 |---|---|---|---|---|---|---|---|
 | 1 | Never Have I Ever | Never have I ever gotten into an unexpected 20-minute chat with a total stranger and still thought about their story weeks later. | | | | | |
-| 2 | Two Truths And A Lie | Theme: Quirky collections you proudly displayed on your bookshelf—like smooth pebbles, stickers, or comic books. Two real, one bluff. | | | | | |
+| 2 | Two Truths And A Lie | Theme: Quirky collections you proudly displayed on your bookshelf, like smooth pebbles, stickers, or comic books. Two real, one bluff. | | | | | |
 | 3 | Truth Or Dare | What small family or friend tradition sounds totally ordinary to outsiders yet instantly makes you feel right at home? | | | | | |
 | 4 | This Or That | More charming in a teammate: they cheer your worst bowling throw or they save you the lucky ball? *(Cheers the gutter ball / Saves the lucky ball)* | | | | | |
 | 5 | Five Second Rule | In 5s, name 3 weirdly specific genres your streaming algorithm exposes. | | | | | |

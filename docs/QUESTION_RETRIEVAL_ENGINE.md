@@ -1,4 +1,4 @@
-# After Hours — Centralized Question Retrieval Engine
+# After Hours: Centralized Question Retrieval Engine
 
 ## 1. Purpose
 Shared deterministic `QuestionRetrievalEngine` serving all 12 game engines across the **15,000-template English** library (active English only) without external model calls or `ORDER BY RANDOM()` full-table scans.
@@ -10,7 +10,7 @@ Shared deterministic `QuestionRetrievalEngine` serving all 12 game engines acros
 4. Resolve pairwise relationships (`resolve_pair_from_map`) and extract mutually confirmed couples (`partners`/`spouses`, non-prohibited).
 5. Filter by age ceiling (`minimum_age <= min_age`, `maximum_age_if_applicable`, `maturity_bucket`).
 6. Filter by relationship compatibility (`allowed_relationships` / `prohibited_relationships` / `min_eligible_pairs`).
-7. Filter by private participant boundaries (`excluded_topics`, `max_intensity`, `declined_contact_types` — never exposing whose boundary filtered a card).
+7. Filter by private participant boundaries (`excluded_topics`, `max_intensity`, `declined_contact_types`, never exposing whose boundary filtered a card).
 8. Filter by `group_size_min <= N <= group_size_max` and `min_eligible_pairs`.
 9. Exclude all `template_id` and `semantic_cluster_id` values in the session exposure registry and declined template set.
 10. Apply `MoodOrchestrationEngine` (`single`, `mix`, or `surprise`) cooldowns, contrast transitions, and non-linear wave intensity target (`1..5`, never exceeding maturity or boundary caps).

@@ -1,4 +1,4 @@
-# After Hours — Product Requirements Document (PRD)
+# After Hours: Product Requirements Document (PRD)
 
 ## 1. Vision & Audience
 **After Hours** is a mobile-first responsive web application and installable PWA for relationship-aware social party games. Target audiences: college students, teenagers, adults, friend groups, couples, siblings, families, and mixed-relationship gatherings.

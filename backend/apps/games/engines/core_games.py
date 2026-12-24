@@ -63,7 +63,7 @@ class NeverHaveIEverEngine(BaseGameEngine):
     slug = "never_have_i_ever"
     name = "Never Have I Ever"
     tagline = "Shared confessions with zero forced spotlight."
-    description = "React aloud or privately with Have, Never, or Pass—only group totals are ever revealed."
+    description = "React aloud or privately with Have, Never, or Pass; only group totals are ever revealed."
     is_group_round = True
     accent_color = "#14B8A6"
 
@@ -453,7 +453,7 @@ class WrongAnswersOnlyEngine(BaseGameEngine):
 class FinishTheSentenceEngine(BaseGameEngine):
     slug = "finish_the_sentence"
     name = "Finish the Sentence"
-    tagline = "Complete the setup—sweet, chaotic, or nostalgic."
+    tagline = "Complete the setup: sweet, chaotic, or nostalgic."
     description = "Finish the sentence aloud or type a punchline; nothing private is stored after the round."
     accent_color = "#A855F7"
 
@@ -475,7 +475,7 @@ class FinishTheSentenceEngine(BaseGameEngine):
 class TwoTruthsAndALieEngine(BaseGameEngine):
     slug = "two_truths_and_a_lie"
     name = "Two Truths and a Lie"
-    tagline = "Three claims, one bluff—can your group spot it?"
+    tagline = "Three claims, one bluff. Can your group spot it?"
     description = "Prompts give a theme while you invent two truths and one lie behind a privacy shield."
     accent_color = "#D946EF"
 

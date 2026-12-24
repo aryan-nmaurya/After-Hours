@@ -1,7 +1,7 @@
-# After Hours — UI/UX Design System
+# After Hours: UI/UX Design System
 
 ## 1. Brand Identity
-**After Hours** feels like a curated late-night lounge & social card table — energetic, tactile, expressive, and never sterile or spreadsheet-like.
+**After Hours** feels like a curated late-night lounge & social card table, energetic, tactile, expressive, and never sterile or spreadsheet-like.
 
 ## 2. Color Tokens
 | Token | Dark (Default) | Light Theme | Usage |
@@ -27,7 +27,7 @@
 
 ## 4. Core Component Primitives
 - **Game Artwork Cards:** Custom SVG/gradient emblem per game (12 distinct color/icon signatures).
-- **Prompt Stage Card:** High-legibility card showing the prompt, active mood pill, and optional animated Surprise Twist badge naturally without exposing upcoming mood sequences or relationship math; discreet `Skip`, `Decline`, and mid-session `Vibe` adjustment controls; subtle optionality reminder on physical-contact challenges (`"Optional — both partners must be willing"`).
+- **Prompt Stage Card:** High-legibility card showing the prompt, active mood pill, and optional animated Surprise Twist badge naturally without exposing upcoming mood sequences or relationship math; discreet `Skip`, `Decline`, and mid-session `Vibe` adjustment controls; subtle optionality reminder on physical-contact challenges (`"Optional; both partners must be willing"`).
 - **Mood Mode Selector:** Mobile-first `Single Mood`, `Mix Moods`, and `Surprise Me` selector + interactive 13-mood cards (zero manual weight/cooldown knobs; `Spicy (18+)` disabled unless Adult mode is active).
-- **Privacy Handoff Curtain:** Full-card opaque shield ("Pass the phone to [Name] — Tap to reveal") preventing shoulder-surfing in pass-and-play private rounds.
+- **Privacy Handoff Curtain:** Full-card opaque shield ("Pass the phone to [Name], Tap to reveal") preventing shoulder-surfing in pass-and-play private rounds.
 - **Discreet Boundary Controls:** Players can privately exclude topics or decline contact types without revealing who triggered the boundary.

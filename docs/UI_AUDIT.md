@@ -249,7 +249,7 @@ breakage will not turn CI red; run it by hand.
 | `Pause session`, heading `Session Paused`, `Resume`, `End session`, heading `Session Complete` | 107-114 |
 | `/offline`: `/Start Offline Game/`, text `Offline Classic`, `/Next Round/` | 119-124 |
 | `Spicy (18+)` disabled, `Mix Moods`, `Reckless`, `Adjust session moods`, `^surprise$`, `Apply Vibes` | 146-163 |
-| placeholders `Name` (exact), `Age (optional)`, `Guest name`; label `Confirm 18+ Adult Mode opt-in`; `Add Player`, `Add Guest`, `Dev (adult)`, `adult.*18+ verified`, `Single Mood`, `Back`, `Most Likely To` disabled, `Never Have I Ever`; text `NORMAL`, `Single — funny`, `never_have_i_ever` | 172-216 |
+| placeholders `Name` (exact), `Age (optional)`, `Guest name`; label `Confirm 18+ Adult Mode opt-in`; `Add Player`, `Add Guest`, `Dev (adult)`, `adult.*18+ verified`, `Single Mood`, `Back`, `Most Likely To` disabled, `Never Have I Ever`; text `NORMAL`, `Single, funny`, `never_have_i_ever` | 172-216 |
 | studio: `Open Draft Playtest Deck`, `Playtest group`, `Start 10s timer`, `role=timer`, dialog `Draft playtest`, `Optional playtest feedback`, group `Was it entertaining?`, `Send feedback`, `Feedback saved.` (skipped without fixture) | 219-232 |
 
 The review text `never_have_i_ever` and the lowercase mood ids are technical strings the redesign should replace;

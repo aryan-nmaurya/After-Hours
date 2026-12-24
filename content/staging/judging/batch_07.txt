@@ -15,7 +15,7 @@ P00654 [finish_the_sentence] Finish this honestly, {player_name}: A perfect even
 P03649 [never_have_i_ever] Never have I ever been in a paragliding tandem flight.
 P00936 [finish_the_sentence] {player_name}, movie-hall tension peaks when both strangers reach for ___ at once.
 P03150 [most_likely_to] Who is most likely to dance too enthusiastically during musical chairs and forget the music paused?
-P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper—yet you would happily replay tonight.
+P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper, yet you would happily replay tonight.
 P02842 [hot_seat] {player_name}, recall the wildest shared risk you took alongside {target_name} that left both of you laughing hard afterward.
 P02633 [hot_seat] Real talk, {player_name}: when schedules get noisy, what single small promise helps you and {partner_name} protect calm time together?
 P06217 [truth_or_dare] Have you ever peed in a pool?
@@ -35,7 +35,7 @@ P06638 [truth_or_dare] Each player thank someone for one small moment that made 
 P04766 [rapid_fire] 15 seconds: list breakfast foods that would be hilarious to serve at a fancy banquet.
 P01802 [five_second_rule] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 5s each, name 3 monsoon snacks. Trio=1pt; tie: bonus snack!
 P04590 [rapid_fire] 15s: midnight road trip or concert barricade, dare first or truth first, bluff big or confess fast?
-P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns — give two genuine furniture catastrophes and one wildly invented build.
+P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns. Give two genuine furniture catastrophes and one wildly invented build.
 P00295 [finish_the_sentence] The best tradition shared when {couple_1_player_1} & {couple_1_player_2} travel alongside {couple_2_player_1} & {couple_2_player_2} is always ___.
 P08556 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about tiffin trades, spilled dal, or hidden Maggi!
 P06028 [this_or_that] Each couple, on three, point: if you eloped, who drives and who cracks and texts a parent? (The one driving; The one texting home)
@@ -166,13 +166,13 @@ P06152 [this_or_that] Which team wins a weekend away: the friends who plan every
 P06153 [this_or_that] Slowest-cycle balance race down the lane vs hopping-on-one-foot finish-line sprint? (Slowest-cycle race; One-foot hop sprint)
 P06154 [this_or_that] Hopping furiously in a sack race or running the final baton leg of a team relay? (Frantic sack race hops; Final relay baton leg)
 P06155 [this_or_that] Glow-stick tag in a dim room or a timed couch-cushion obstacle race with blind turns? (Glow-stick tag indoors; Couch-cushion obstacle race)
-P06156 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync — breakfast-for-dinner or dessert-first? Match=1pt; tie: room vote! (Breakfast for dinner; Dessert first tonight)
-P06157 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync — trivia showdown or silent charades? Match=1pt; tie: coin toss! (Trivia showdown; Silent charades)
+P06156 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync, breakfast-for-dinner or dessert-first? Match=1pt; tie: room vote! (Breakfast for dinner; Dessert first tonight)
+P06157 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync, trivia showdown or silent charades? Match=1pt; tie: coin toss! (Trivia showdown; Silent charades)
 P06158 [this_or_that] Which race would you rather referee: first person to say three colors nobody else picked or last person to make the group laugh? (Color race; Last laugh)
 P06159 [this_or_that] Improv comedy open mic vs midnight mystery escape race? (Improv open mic; Midnight escape race)
 P06160 [this_or_that] As couples: high-energy spontaneous road-trip race or a thrilling midnight mystery walk with zero phone maps? (Adrenaline road-trip race; Low-key midnight mystery walk)
-P06161 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync — handwritten letter or rooftop picnic? Match=1pt; tie: sweet line! (Handwritten letter; Rooftop picnic)
-P06162 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 20s sync — slow salsa class or live jazz? Match=1pt; tie: 5s spin! (Slow salsa class; Live rooftop jazz)
+P06161 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 15s sync, handwritten letter or rooftop picnic? Match=1pt; tie: sweet line! (Handwritten letter; Rooftop picnic)
+P06162 [this_or_that] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 20s sync, slow salsa class or live jazz? Match=1pt; tie: 5s spin! (Slow salsa class; Live rooftop jazz)
 P06163 [this_or_that] Match your partner's radar: daring compliment whispered in public vs lingering slow-dance eye contact across the room? (Daring whispered compliment; Lingering eye contact)
 P06164 [this_or_that] Airplane loyalty check: window seat nap bunker or aisle seat bathroom freedom? (Window bunker; Aisle freedom)
 P06165 [this_or_that] Window seat looking at tiny clouds below or aisle seat for easy legroom? (Window seat clouds; Aisle seat legroom)
@@ -219,12 +219,12 @@ P06205 [this_or_that] Wedding dessert showdown: piping hot gulab jamun or ice-cr
 P06206 [this_or_that] At a wedding, what wins you over: someone who drags you dancing or someone who finds two chairs outside? (Drags you dancing; Finds two chairs)
 P06207 [this_or_that] Wedding rival clash: out-dance the other squad on dhol or win every antakshari tiebreaker? (Out-dance them on dhol; Dominate every antakshari round)
 P06208 [this_or_that] Wedding guest mission: front row of the dessert line vs dramatic uncle dance circle? (Dessert line champion; Dance circle icon)
-P06209 [truth_or_dare] At airport security, which of you — you or {partner_name} — acts like a calm pilot while the other drops four items in the bin?
+P06209 [truth_or_dare] At airport security, which of you, you or {partner_name}, acts like a calm pilot while the other drops four items in the bin?
 P06210 [truth_or_dare] Give a calm airline captain announcement explaining why the luggage carousel is now hosting a surprise mystery swap.
 P06211 [truth_or_dare] Which completely normal carry-on item convinced you airport security was about to question your entire life story?
 P06212 [truth_or_dare] Be honest: during trip packing, does {partner_name} actually help or just offer bold luggage commentary from the bed?
 P06213 [truth_or_dare] Optional dare: announce boarding for a flight to the kitchen as a gate agent who has clearly given up. You're done when somebody queues.
-P06214 [truth_or_dare] {player_name}, act out {partner_name} packing a suitcase twenty minutes before a flight — room scores your accuracy.
+P06214 [truth_or_dare] {player_name}, act out {partner_name} packing a suitcase twenty minutes before a flight; room scores your accuracy.
 P06215 [truth_or_dare] Each couple has 20 seconds to silently mime how they actually act after missing a flight; rivals judge whose drama wins.
 P06216 [truth_or_dare] Mime aggressively emptying your pockets into three plastic airport trays while maintaining polite eye contact.
 P06218 [truth_or_dare] Dare: give a ferry safety announcement for this room, including where the snacks are kept in an emergency.
@@ -282,7 +282,7 @@ P06269 [truth_or_dare] What is the most dramatic voice note you recorded, replay
 P06270 [truth_or_dare] {player_name}, tell {target_name} which family meal you used to complain about and would now happily accept without warning. Ask for the side dish they remember you eating.
 P06271 [truth_or_dare] {selected_subgroup}, name an ordinary chore as if it's a top-secret operation. Describe the ending without naming the chore. The room has two guesses.
 P06272 [truth_or_dare] {player_name}, tell the room what kind of everyday chore {partner_name} handles so smoothly that you feel spoiled.
-P06273 [truth_or_dare] {player_name}, mimic {partner_name} trying to pick a restaurant when neither of you will commit — the room rates accuracy.
+P06273 [truth_or_dare] {player_name}, mimic {partner_name} trying to pick a restaurant when neither of you will commit, the room rates accuracy.
 P06274 [truth_or_dare] What blunt, fearless truth did you almost speak out loud during a tense dinner before deciding silence spoke louder?
 P06275 [truth_or_dare] Each player announces what they would have taken off the menu at an imaginary restaurant that only serves one thing. The table guesses what stayed.
 P06276 [truth_or_dare] {player_name}, deliver a breathless corporate press release apologizing for cancelling dinner plans twenty minutes beforehand.
@@ -291,7 +291,7 @@ P06278 [truth_or_dare] When a group splits a dinner bill down to pennies, which 
 P06279 [truth_or_dare] Translate 'let us circle back offline after lunch' into brutally honest dramatic soap-opera dialogue for 15 seconds.
 P06280 [truth_or_dare] What ridiculous lunch-table swap or snack bet sparked the loudest friendly rivalry your friend group still brings up?
 P06281 [truth_or_dare] What is the pettiest restaurant-bill injustice you still silently keep track of years later?
-P06282 [truth_or_dare] Each couple crafts a sneaky three-word warning code for boring dinners and pitches it live—loudest cheers take the crown.
+P06282 [truth_or_dare] Each couple crafts a sneaky three-word warning code for boring dinners and pitches it live, loudest cheers take the crown.
 P06283 [truth_or_dare] Which overpriced fancy restaurant dish left you secretly chewing breadsticks on the way home out of pure regret?
 P06284 [truth_or_dare] {player_name} and {target_name}, trade one playful ten-second imitation of how the other orders at a busy restaurant.
 P06285 [truth_or_dare] {player_name}, what is the pettiest, most harmless hill you will defend at a dinner table like your career depends on it?
@@ -310,7 +310,7 @@ P06297 [truth_or_dare] {player_name}, pitch a spontaneous Sunday morning brunch 
 P06298 [truth_or_dare] Do a 15-second dead-accurate impression of {partner_name} trying to decide what to eat for dinner.
 P06299 [truth_or_dare] Both couples ({couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}): act out who turns into a grumpy goblin when dinner runs 20 minutes late.
 P06300 [truth_or_dare] Do an affectionate ten-second impression of {target_name} realizing the restaurant just ran out of their top pick.
-P06301 [truth_or_dare] With zero contact, {player_name} quietly describes one dreamy private dinner-date plot just for {partner_name} — keep your voice calm and slow.
+P06301 [truth_or_dare] With zero contact, {player_name} quietly describes one dreamy private dinner-date plot just for {partner_name}, keep your voice calm and slow.
 P06302 [truth_or_dare] {couple_1_player_1} and {couple_1_player_2} mime a dinner while {couple_2_player_1} and {couple_2_player_2} dub their voices, then swap.
 P06303 [truth_or_dare] {player_name}, do your fondest impression of {partner_name} scanning a restaurant menu before ordering the exact usual.
 P06304 [truth_or_dare] {player_name}, what is the cheekiest compliment you have secretly wanted to whisper to {partner_name} during a boring group dinner?
@@ -351,7 +351,7 @@ P06338 [truth_or_dare] {player_name}, confess to {target_name}: have you ever qu
 P06339 [truth_or_dare] {player_name}, remind {target_name} of one game you kept playing after everyone else got bored of it. Compare the ending you each remember.
 P06340 [truth_or_dare] {player_name}, tell {target_name} one car-trip game or silly family tradition you still grin about years later.
 P06341 [truth_or_dare] {player_name}, remember a time you were sure {sibling_name} was cheating at a game. Tell the harmless evidence, then let them say what they were really doing.
-P06342 [truth_or_dare] {selected_subgroup}, freeze like wax detectives! Invent a shared three-clue mystery story about the nearest lamp in 20s — the room votes on which player planted the fake clue.
+P06342 [truth_or_dare] {selected_subgroup}, freeze like wax detectives! Invent a shared three-clue mystery story about the nearest lamp in 20s, the room votes on which player planted the fake clue.
 P06344 [truth_or_dare] {player_name}, when did {friend_name} turn waiting around into something you wanted to keep doing? Let them name one detail you missed.
 P06345 [truth_or_dare] {player_name}, who in this room makes even ordinary errands or boring waits feel lighter?
 P06346 [truth_or_dare] {player_name}, what secret detail about {target_name} did you notice during your very first week together that you waited months to bring up?
@@ -381,7 +381,7 @@ P06369 [truth_or_dare] {player_name}, what is one tiny thing nobody warned you a
 P06370 [truth_or_dare] Pitch the nearest sofa cushion like an overly intense luxury mattress salesperson justifying a three-grand price tag.
 P06371 [truth_or_dare] Split into two squads. Each squad has fifteen seconds to silently mime herding three stubborn flamingos across a living-room river before the rivals guess the animal.
 P06372 [truth_or_dare] Each couple takes 20 seconds to reenact their classic peaceful negotiation over the bedroom thermostat.
-P06373 [truth_or_dare] {player_name}, describe the most charged 'almost' moment you've lived—the second where the whole room seemed to go quiet.
+P06373 [truth_or_dare] {player_name}, describe the most charged 'almost' moment you've lived, the second where the whole room seemed to go quiet.
 P06374 [truth_or_dare] {player_name}, tell {friend_name} about one worry you carried alone for months that melted away the second you heard it out loud in their living room.
 P06375 [truth_or_dare] {player_name}, what did you and {target_name} once think lived behind a door you were too short to open? Describe the real thing and the thing you imagined.
 P06376 [truth_or_dare] {player_name}, tell {partner_name} about one tiny early gift or souvenir from them that still lives in a special spot on your shelf.
@@ -401,7 +401,7 @@ P06389 [truth_or_dare] What did someone once cook for you that mattered far more
 P06390 [truth_or_dare] {player_name}, invent the title and opening scene of a cooking show starring {target_name} where every recipe uses leftovers.
 P06391 [truth_or_dare] Do a 15-second impression of {partner_name} insisting the kitchen is 'totally clean' while one pan stays soaking.
 P06392 [truth_or_dare] Dare: mime a kitchen move you picked up from a relative, hands only, until somebody guesses the dish.
-P06393 [truth_or_dare] {player_name}, recall the very first meal you cooked with {partner_name} — did it taste amazing or turn into takeout?
+P06393 [truth_or_dare] {player_name}, recall the very first meal you cooked with {partner_name}: did it taste amazing or turn into takeout?
 P06394 [truth_or_dare] {player_name}, tell us about the friend's house where you feel comfortable enough to open the fridge for water without asking first.
 P06395 [truth_or_dare] {player_name}, tell the room how you know {sibling_name} has looked in the fridge without seeing them open it. {sibling_name}, explain what evidence they missed.
 P06396 [truth_or_dare] {player_name}, you're a lovestruck silent-film hero. Pantomime passing a note across a library without the librarian noticing.
@@ -414,7 +414,7 @@ P06402 [truth_or_dare] Which ambitious adult hobby did you buy deluxe starter ge
 P06403 [truth_or_dare] {couple_1_player_1} with {couple_1_player_2} and {couple_2_player_1} with {couple_2_player_2}: each couple acts out how your own partner enters a coffee shop before morning caffeine kicks in.
 P06404 [truth_or_dare] {player_name}, what belief about money did you inherit growing up that you have had to consciously unlearn as an adult?
 P06405 [truth_or_dare] {player_name}, what is one street, shop, or terrace from your old neighborhood that does not look the same anymore, yet still lives rent-free in your head?
-P06406 [truth_or_dare] {player_name}, what did your parents say—or not know how to say—the day you handed them something bought with your very first salary?
+P06406 [truth_or_dare] {player_name}, what did your parents say, or not know how to say, the day you handed them something bought with your very first salary?
 P06407 [truth_or_dare] {selected_subgroup}, deliver your mildest, funniest unpopular opinion about brunch or coffee shops in ten seconds.
 P06408 [truth_or_dare] {player_name}, name a completely impractical thing you would buy from a vending machine. {target_name}, give its very persuasive instruction label.
 P06409 [truth_or_dare] {player_name}, what was the first thing you saved up your own pocket money to buy and did it live up to the hype?
@@ -456,7 +456,7 @@ P06444 [truth_or_dare] Pitch a badly wrapped rectangular gift to the table like 
 P06445 [truth_or_dare] {player_name}, act like a snooty museum guide explaining the deep artistic meaning behind {target_name}'s shoes or water bottle.
 P06446 [truth_or_dare] Everyone freeze in a dramatic museum statue pose for five seconds. {player_name} invents the gallery title for the weirdest one.
 P06447 [truth_or_dare] {player_name}, describe a plain household object without naming what it does. {target_name}, explain why a museum would put it under glass.
-P06448 [truth_or_dare] Optional — skip anytime: Elevator hush! Pretend soft lobby music just started behind closing doors; {player_name} flashes {partner_name} a teasing smirk and adds a light cheek kiss if welcome.
+P06448 [truth_or_dare] Optional, skip anytime: Elevator hush! Pretend soft lobby music just started behind closing doors; {player_name} flashes {partner_name} a teasing smirk and adds a light cheek kiss if welcome.
 P06449 [truth_or_dare] {player_name}, pick one upbeat pop song title and turn it into a cheeky one-line compliment directed at {target_name}.
 P06450 [truth_or_dare] Which song makes you suddenly forget your actual vocal range the instant a crowd starts clapping along?
 P06451 [truth_or_dare] Which wildly ambitious karaoke song choice instantly drained all flirtation energy from the entire booth?
@@ -523,29 +523,29 @@ P06511 [truth_or_dare] {player_name}, suggest a clearly unromantic place for a d
 P06512 [truth_or_dare] {player_name}, what neighbor or local shop regular always makes your day brighter in under ten seconds?
 P06513 [truth_or_dare] {player_name}, give hyper-confusing Desi landmarks guiding a delivery rider to this exact chair for ten seconds.
 P06514 [truth_or_dare] Read your most recent harmless food-delivery order like it is a passionate soap-opera monologue.
-P06515 [truth_or_dare] Alibi game! {selected_subgroup} step aside for 10s to craft one fake rumor about a fictional neighbor — then pitch it separately while the room hunts for the contradiction!
+P06515 [truth_or_dare] Alibi game! {selected_subgroup} step aside for 10s to craft one fake rumor about a fictional neighbor; then pitch it separately while the room hunts for the contradiction!
 P06516 [truth_or_dare] Which neighbour did you once build a whole theory about, and what finally proved the real person different?
 P06517 [truth_or_dare] {player_name}, deliver a smooth late-night radio DJ compliment to the player sitting directly across from you.
 P06518 [truth_or_dare] What absurdly impulsive trip, ticket, or purchase did you lock in past midnight with zero consulting beforehand?
 P06519 [truth_or_dare] {player_name}, what is the most absurdly random topic you fell into researching past midnight this past month?
 P06520 [truth_or_dare] {player_name}, make {partner_name} your most tempting offer in exchange for bin night. They may accept, decline or haggle.
-P06521 [truth_or_dare] What reckless late-night impulse did you come within sixty seconds of acting on—and what stopped you at the exact last heartbeat?
+P06521 [truth_or_dare] What reckless late-night impulse did you come within sixty seconds of acting on, and what stopped you at the exact last heartbeat?
 P06522 [truth_or_dare] What is the fastest you have ever dropped sensible plans to chase a completely unpredictable late-night adventure?
 P06523 [truth_or_dare] {player_name}, what thrilling adventure or late-night plan have you secretly wanted {target_name} to surprise you with for months?
 P06524 [truth_or_dare] Read out loud how you would explain your last impulsive midnight online order to a disappointed financial advisor.
-P06525 [truth_or_dare] {player_name}, expose the funniest household disagreement you and {partner_name} keep renegotiating—thermostat setting, dishwasher loading, or alarm snoozes.
+P06525 [truth_or_dare] {player_name}, expose the funniest household disagreement you and {partner_name} keep renegotiating, thermostat setting, dishwasher loading, or alarm snoozes.
 P06526 [truth_or_dare] What is the wildest streak of snoozed alarms you ever set before finally sprinting out the door in total panic?
 P06527 [truth_or_dare] Improvise a dead-serious 20-second midnight alibi explaining why the whole table should trust you with a locked briefcase. Survive one heckle without grinning.
 P06528 [truth_or_dare] {selected_subgroup}: improvise a ruthless late-night infomercial selling an alibi for sneaking home at 4 AM with zero witnesses. Use every nearby prop like evidence.
-P06529 [truth_or_dare] Late-night RJ mode! {player_name}, dedicate an imaginary midnight radio track to {partner_name} in silky FM host style — zero giggling allowed!
+P06529 [truth_or_dare] Late-night RJ mode! {player_name}, dedicate an imaginary midnight radio track to {partner_name} in silky FM host style; zero giggling allowed!
 P06530 [truth_or_dare] Be honest: how many times have you nudged the thermostat after {partner_name} already went to sleep?
 P06531 [truth_or_dare] {player_name}, what is one playful romantic fantasy or dreamy night-in with {partner_name} you have not actually asked for yet?
 P06532 [truth_or_dare] {player_name}, what completely random internet rabbit hole kept you awake way past midnight recently?
 P06533 [truth_or_dare] Play the sleeping bag on trial for refusing to fit back into its sack. Deliver your own passionate defence.
 P06534 [truth_or_dare] {player_name}, remind {friend_name} about an old night out or late-night errand you two barely had the budget for that still outranks pricier plans.
-P06535 [truth_or_dare] {player_name} and {target_name}, draft a spontaneous mystery-date pact right now—each partner writes one bold twist, zero clues until the night begins.
-P06536 [truth_or_dare] Truth volley: Between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, which duo seems to bend house rules more after midnight — and what makes you suspect it?
-P06537 [truth_or_dare] Count down from three—everyone points at who holds the biggest untold wild night story. Whoever gets the most fingers spills a teaser line immediately.
+P06535 [truth_or_dare] {player_name} and {target_name}, draft a spontaneous mystery-date pact right now, each partner writes one bold twist, zero clues until the night begins.
+P06536 [truth_or_dare] Truth volley: Between {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, which duo seems to bend house rules more after midnight, and what makes you suspect it?
+P06537 [truth_or_dare] Count down from three; everyone points at who holds the biggest untold wild night story. Whoever gets the most fingers spills a teaser line immediately.
 P06538 [truth_or_dare] Each couple has 15 seconds to shout three items they'd grab if handed surprise midnight flight tickets. Slowest pair owes the next bold dare.
 P06539 [truth_or_dare] Midnight playlist! {player_name} picks three tracks that match late-night vibes with {partner_name} and lip-syncs the boldest chorus hook.
 P06540 [truth_or_dare] What was the most wonderfully impulsive trip, concert, or midnight detour you booked on less than twelve hours' notice?
@@ -559,7 +559,7 @@ P06547 [truth_or_dare] Optional within each couple: {couple_1_player_1} murmurs 
 P06548 [truth_or_dare] {player_name}, what makes a quiet night in feel just as thrilling and special as a dressed-up night out?
 P06549 [truth_or_dare] {player_name}, order a midnight takeaway for {partner_name} from memory, sides and all. They mark it out of ten.
 P06550 [truth_or_dare] {player_name} and {target_name}: each makes one bold cold-read prediction about the other's wildest secret bucket-list night. Score a point for making the room gasp.
-P06551 [truth_or_dare] {player_name} and {target_name}: flip a coin right now—winner picks one wild mystery twist for your next weekend date, runner-up plans the midnight snack.
+P06551 [truth_or_dare] {player_name} and {target_name}: flip a coin right now; winner picks one wild mystery twist for your next weekend date, runner-up plans the midnight snack.
 P06552 [truth_or_dare] Name the strangest thing you ever bought late at night. Others guess why.
 P06553 [truth_or_dare] {player_name} and {target_name}, trade one unforgettable memory without using nouns for twenty seconds. The room has to guess the exact night you are hinting at.
 P06554 [truth_or_dare] Pitch an alarm clock that yells mildly insulting life advice instead of ringing, like a proud infomercial host.
@@ -572,13 +572,13 @@ P06560 [truth_or_dare] {selected_subgroup}, pitch your weekend sleep schedule li
 P06561 [truth_or_dare] {player_name}, act out your exact facial expression during the first ten seconds after your alarm rings.
 P06562 [truth_or_dare] Each couple takes fifteen seconds to mime how their own partner acts when running ten minutes late to a big night out. Rival couples score realism.
 P06563 [truth_or_dare] {couple_1_player_1} with {couple_1_player_2} and {couple_2_player_1} with {couple_2_player_2}: confess together which partner sets six morning alarms only for their own partner to mute them all.
-P06564 [truth_or_dare] Within each couple—{couple_1_player_1} & {couple_1_player_2}, and {couple_2_player_1} & {couple_2_player_2}—confess which date night outfit your partner wears that always makes you stare a beat too long.
+P06564 [truth_or_dare] Within each couple ({couple_1_player_1} & {couple_1_player_2}, and {couple_2_player_1} & {couple_2_player_2}) confess which date night outfit your partner wears that always makes you stare a beat too long.
 P06565 [truth_or_dare] {player_name}, share one completely unplanned night with friends that still beats every carefully booked vacation you have taken.
-P06566 [truth_or_dare] {player_name}, tell {partner_name} one bold date-night idea you have been daydreaming about for just the two of you — no playing it safe.
-P06567 [truth_or_dare] {player_name}, stop playing safe: tell {partner_name} the boldest late-night fantasy plan you've pictured with them — out loud here, or in their ear!
+P06566 [truth_or_dare] {player_name}, tell {partner_name} one bold date-night idea you have been daydreaming about for just the two of you; no playing it safe.
+P06567 [truth_or_dare] {player_name}, stop playing safe: tell {partner_name} the boldest late-night fantasy plan you've pictured with them, out loud here, or in their ear!
 P06568 [truth_or_dare] {player_name}, describe a late-night café, hostel rooftop, or diner from your twenties that felt like the center of the world.
 P06569 [truth_or_dare] {player_name}, describe a small decision you used to tackle immediately that you now know is worth sleeping on. What did seeing {partner_name} make the same choice teach you?
-P06570 [truth_or_dare] Tell a twenty-second cliffhanger story about a wild late-night encounter—stopping right before the ending. Let the table interrogate you with two yes-or-no questions.
+P06570 [truth_or_dare] Tell a twenty-second cliffhanger story about a wild late-night encounter, stopping right before the ending. Let the table interrogate you with two yes-or-no questions.
 P06571 [truth_or_dare] {player_name}, describe one deliciously indulgent surprise date night you have been quietly plotting for {partner_name}.
 P06572 [truth_or_dare] When did you stride confidently into the wrong venue, event, or meeting and stay way too long before admitting it?
 P06573 [truth_or_dare] {player_name}, read aloud an outrageously honest imaginary out-of-office email auto-reply for next Monday.
@@ -600,9 +600,9 @@ P06588 [truth_or_dare] {player_name}, tell {friend_name} one quality you think t
 P06589 [truth_or_dare] {player_name}, tell the story of a neighbor, coworker, or teammate who unexpectedly became a real friend.
 P06590 [truth_or_dare] {player_name}, give {partner_name} an outrageously formal compliment about one thing you find attractive. If they want, they can accept it like an award and thank the outfit.
 P06591 [truth_or_dare] {player_name}, accept an award for "Most Obvious Crush in a Fictional Musical" and thank three imaginary people.
-P06592 [truth_or_dare] Optional — skip anytime: Victory podium! {player_name} and {partner_name} accept an imaginary gold medal for best errand teammates, take one bow, and share a happy squeeze hug if mutual.
+P06592 [truth_or_dare] Optional, skip anytime: Victory podium! {player_name} and {partner_name} accept an imaginary gold medal for best errand teammates, take one bow, and share a happy squeeze hug if mutual.
 P06593 [truth_or_dare] {player_name}, start an acceptance speech for a prize nobody has named. {target_name}, tell the room what they won right before the thank-yous.
-P06594 [truth_or_dare] {player_name}, give the person across from you one genuinely thoughtful compliment about their energy — zero cheese, full warmth.
+P06594 [truth_or_dare] {player_name}, give the person across from you one genuinely thoughtful compliment about their energy; zero cheese, full warmth.
 P06595 [truth_or_dare] Which hilariously botched gift-wrapping attempt from {partner_name} did you compliment with heroic acting skills?
 P06596 [truth_or_dare] {player_name}, what compliment from someone your own age still gives you a tiny confidence boost months later?
 P06597 [truth_or_dare] Play a celebrity who just reheated leftovers. Give one person an autograph in the air and thank the microwave as if it's your oldest friend.
@@ -611,25 +611,25 @@ P06599 [truth_or_dare] Optional dare: {player_name}, greet {partner_name} as if 
 P06600 [truth_or_dare] {player_name}, what is a genuine compliment or apology you have been meaning to send someone before this month ends?
 P06601 [truth_or_dare] {player_name}, give a fifteen-second appreciation toast for {partner_name} highlighting a funny strength nobody else would guess.
 P06602 [truth_or_dare] {player_name}, give the person sitting on your left one specific compliment about how they make this group better to be around.
-P06603 [truth_or_dare] Optional — skip anytime: within each couple ({couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}), share a cozy wrap-around hug if both partners want in.
-P06604 [truth_or_dare] Optional — skip anytime: Audiobook pause! {player_name} invents two calm cozy lines about coming home together, then offers {partner_name} a snug hug if mutual.
+P06603 [truth_or_dare] Optional, skip anytime: within each couple ({couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}), share a cozy wrap-around hug if both partners want in.
+P06604 [truth_or_dare] Optional, skip anytime: Audiobook pause! {player_name} invents two calm cozy lines about coming home together, then offers {partner_name} a snug hug if mutual.
 P06605 [truth_or_dare] {player_name}, share one fearless compliment about the magnetic aura {target_name} brings whenever they enter a room.
-P06606 [truth_or_dare] {player_name}, give {target_name} a genuinely smooth compliment about their laugh or style—no dodging behind a joke.
+P06606 [truth_or_dare] {player_name}, give {target_name} a genuinely smooth compliment about their laugh or style; no dodging behind a joke.
 P06607 [truth_or_dare] {player_name}, what is one compliment you still struggle to believe when people say it straight to your face?
 P06608 [truth_or_dare] {player_name}, craft a warm, witty compliment about someone's laugh and presence that feels bold without sounding rehearsed.
-P06609 [truth_or_dare] Optional — skip anytime: Quiet bookmark! {player_name} names one honest way {partner_name} made this season gentler, then offers a tender kiss on the cheek if both smile yes.
+P06609 [truth_or_dare] Optional, skip anytime: Quiet bookmark! {player_name} names one honest way {partner_name} made this season gentler, then offers a tender kiss on the cheek if both smile yes.
 P06610 [truth_or_dare] {player_name}, what is one playful compliment you wish {target_name} whispered to you more often during ordinary busy weeks?
-P06611 [truth_or_dare] {player_name}, say your funniest, sweetest fictional café order compliment — like someone just wrote your crush's name on a cup with a tiny heart.
+P06611 [truth_or_dare] {player_name}, say your funniest, sweetest fictional café order compliment, like someone just wrote your crush's name on a cup with a tiny heart.
 P06612 [truth_or_dare] {player_name}, what flattering compliment still replays in your head months after someone casually dropped it?
 P06613 [truth_or_dare] {player_name}, what charming compliment caught you completely off guard recently and lingered in your head all evening?
 P06614 [truth_or_dare] Optional, decline anytime: within each pair, flip a coin with your own partner. The winner picks a cheek, and it gets one kiss only if you both want.
-P06615 [truth_or_dare] Optional — skip anytime: if {partner_name} smiles yes, {player_name} follows a playful wink with a warm, lingering kiss on their cheek.
+P06615 [truth_or_dare] Optional, skip anytime: if {partner_name} smiles yes, {player_name} follows a playful wink with a warm, lingering kiss on their cheek.
 P06616 [truth_or_dare] Which cheeky compliment has {partner_name} tossed at you lately, {player_name}, that stayed echoing in your head for the rest of the week?
 P06617 [truth_or_dare] {player_name}, drop your warmest, zero-cheese compliment for the person to your left like you just thought of it out of nowhere.
 P06618 [truth_or_dare] {player_name}, give {target_name} a sincere compliment and then read out its imaginary terms and conditions. They can dispute one clause.
 P06619 [truth_or_dare] {player_name}, give a glowing reference for {target_name} using only things you'd usually complain about. {target_name}, choose which compliment you would actually put on a plaque.
 P06620 [truth_or_dare] {player_name}, confess one compliment you gave someone here that was actually a polite warning.
-P06621 [truth_or_dare] {player_name}, give {target_name} a specific compliment about something they did this month — no vague words like nice or cool.
+P06621 [truth_or_dare] {player_name}, give {target_name} a specific compliment about something they did this month; no vague words like nice or cool.
 P06622 [truth_or_dare] {player_name}, what is the sweetest tiny compliment a friend or crush ever gave you that still pops into your head randomly?
 P06623 [truth_or_dare] {player_name}, improvise a poetic one-line compliment about someone's curiosity and warmth that sounds effortlessly sincere.
 P06624 [truth_or_dare] Optional duel: each couple whispers one daring sweet compliment strictly to their own partner; skip anytime.
@@ -640,15 +640,15 @@ P06628 [truth_or_dare] Optional within each couple: {couple_1_player_1} whispers
 P06629 [truth_or_dare] {player_name}, give {target_name} the kind of sincere compliment someone writes inside a yearbook and actually keeps forever.
 P06630 [truth_or_dare] {player_name}, share one kind compliment someone gave you about your personality that still makes you smile.
 P06631 [truth_or_dare] {player_name}, give {target_name} one genuine compliment about their personality that has nothing to do with looks or marks.
-P06632 [truth_or_dare] {player_name}, say your smoothest one-line compliment straight to the room like you genuinely mean it — no nervous giggling halfway through.
+P06632 [truth_or_dare] {player_name}, say your smoothest one-line compliment straight to the room like you genuinely mean it; no nervous giggling halfway through.
 P06633 [truth_or_dare] {player_name}, what is a genuinely thoughtful compliment someone could give you that would stay stuck in your head all week?
 P06634 [truth_or_dare] Within each couple, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2}, trade one specific compliment that still makes your own partner grin.
 P06635 [truth_or_dare] {player_name}, tell {target_name} about a sweet, simple compliment from someone that unexpectedly stayed with you for months.
 P06636 [truth_or_dare] Optional, skip anytime: {player_name} and {target_name}, negotiate your next kiss like a peace treaty, one silly demand each. If you both want, sign it with a lip kiss.
 P06637 [truth_or_dare] {player_name}, tell {partner_name} one thing they improved about your life that you probably don't thank them for nearly enough.
-P06639 [truth_or_dare] Optional — skip anytime: {player_name} and {partner_name}, share a sweet 3-second lip kiss only if you both feel like it.
+P06639 [truth_or_dare] Optional, skip anytime: {player_name} and {partner_name}, share a sweet 3-second lip kiss only if you both feel like it.
 P06640 [truth_or_dare] {player_name}, tell the room about your very first kiss with {partner_name}.
-P06641 [truth_or_dare] Optional — skip anytime: {player_name} and {target_name}, if both want, name the exact moment you knew the spark was real and seal it with a soft lip kiss.
+P06641 [truth_or_dare] Optional, skip anytime: {player_name} and {target_name}, if both want, name the exact moment you knew the spark was real and seal it with a soft lip kiss.
 P06642 [truth_or_dare] When did one completely ordinary sound make you abandon a fantastic theory about what was happening?
 P06643 [truth_or_dare] What is the absolute cringiest pickup line or opener you have ever sent or received with a straight face?
 P06644 [truth_or_dare] Stand up and deliver a twenty-second emergency press conference announcing that your favorite hoodie has gone rogue. Answer one absurd question from the table in character.
@@ -694,7 +694,7 @@ P06683 [truth_or_dare] What simple clue tells you immediately that two people se
 P06684 [truth_or_dare] What did you agree to do before admitting you had never done it, and how did the first five minutes go?
 P06685 [truth_or_dare] What weird little floor-number habit do you adopt the instant an elevator goes dead silent with strangers?
 P06686 [truth_or_dare] {player_name}, what personal quirk used to make you shy around dates until someone genuinely adored it?
-P06687 [truth_or_dare] {player_name}, what quiet habit of {target_name} totally threw you off at first—before becoming something you secretly adore?
+P06687 [truth_or_dare] {player_name}, what quiet habit of {target_name} totally threw you off at first, before becoming something you secretly adore?
 P06688 [truth_or_dare] When was the last time you broke your own strict personal rule purely for the adrenaline rush of seeing what would happen?
 P06689 [truth_or_dare] {player_name}, who in your adult life turned a stressful move, job hunt, or rough week around with one practical favor?
 P06690 [truth_or_dare] Truth: what did you once believe an adult job involved that was hilariously far from reality?
@@ -707,7 +707,7 @@ P06696 [truth_or_dare] {player_name}, what part of your twenties or early adulth
 P06697 [truth_or_dare] What very ordinary object would make a terrible quiz prize until you started listing its unexpected advantages?
 P06698 [truth_or_dare] {player_name}, sell the nearest ordinary object as a perfume in a slow, smouldering advert.
 P06699 [truth_or_dare] What strange piece of advice or ominous warning from a total stranger stayed stuck in your head for years afterward?
-P06700 [truth_or_dare] When did you gamble on a bold gut instinct—ignoring cautious advice—and watch the plot twist pay off wildly?
+P06700 [truth_or_dare] When did you gamble on a bold gut instinct, ignoring cautious advice, and watch the plot twist pay off wildly?
 P06701 [truth_or_dare] {player_name}, how has the way you give or receive affection changed since the first month you and {partner_name} started dating?
 P06702 [truth_or_dare] {player_name}, replay one rainy afternoon or delayed ride with {partner_name} that looked chaotic at first yet still glows in your memory.
 P06703 [truth_or_dare] {player_name}, what quiet weekday gesture from {partner_name} instantly grounds you even after the most chaotic afternoon?
@@ -735,7 +735,7 @@ P06724 [truth_or_dare] {player_name}, when did you and {target_name} both hear s
 P06725 [truth_or_dare] {player_name}, deliver a breaking-news weather alert about the ceiling fan speed in this room.
 P06726 [truth_or_dare] {player_name} and {target_name}: count to three and each give an alibi for last Saturday. Defend every mismatch as if a detective is listening.
 P06727 [truth_or_dare] Pick an object in the room and give it an alibi. The group guesses which object you're secretly defending.
-P06728 [truth_or_dare] Stand in a tight circle and silently wink to form one secret two-person alliance in ten seconds. Everyone points simultaneously—unspotted allies win instant bragging rights.
+P06728 [truth_or_dare] Stand in a tight circle and silently wink to form one secret two-person alliance in ten seconds. Everyone points simultaneously, unspotted allies win instant bragging rights.
 P06729 [truth_or_dare] {player_name}, what unexpected conversation topic makes someone immediately ten times more alluring to you?
 P06730 [truth_or_dare] {player_name}, offer {target_name} a coupon for something you always do anyway. They can redeem it only by proposing one almost reasonable upgrade.
 P06731 [truth_or_dare] {player_name}, what is one tiny quirk where you and {partner_name} balance each other out almost suspiciously well?
@@ -772,7 +772,7 @@ P06762 [truth_or_dare] {player_name}, commentate while {target_name} packs an im
 P06763 [truth_or_dare] {player_name}, what stubbornly useless keepsake from an old trip or apartment have you hauled through every single move?
 P06764 [truth_or_dare] {player_name}, deliver a dead-serious apology speech on behalf of a pen that keeps running out of ink.
 P06765 [truth_or_dare] What is the most dramatic apology you have ever offered to an inanimate object after bumping into it?
-P06766 [truth_or_dare] Double-date duel: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2} — deliver a dramatic apology for the other couple's pettiest habit.
+P06766 [truth_or_dare] Double-date duel: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}, deliver a dramatic apology for the other couple's pettiest habit.
 P06767 [truth_or_dare] Give a dramatic courtroom apology defending the worst haircut or fashion phase you ever voluntarily paid for.
 P06768 [truth_or_dare] Which tiny mistake on a first date made you deliver an unnecessarily poetic apology speech on the spot?
 P06769 [truth_or_dare] Deliver a painfully earnest influencer apology video for finishing the last snack in the room.
@@ -797,7 +797,7 @@ P06787 [truth_or_dare] {player_name}, deliver a cheerful breaking-news bulletin 
 P06788 [truth_or_dare] {player_name}, what silly ongoing mystery around the house still gets blamed on {target_name} even though nobody has real proof?
 P06789 [truth_or_dare] {player_name}, what habit around rest or guilt do you catch yourself repeating from the home you grew up in?
 P06790 [truth_or_dare] Give {target_name} a genuinely loud 10-second hypeman intro celebrating one real reason people love having them around.
-P06791 [truth_or_dare] {player_name}, what is a petty hill you will cheerfully defend around strangers—like how to load a dishwasher or cut a sandwich?
+P06791 [truth_or_dare] {player_name}, what is a petty hill you will cheerfully defend around strangers, like how to load a dishwasher or cut a sandwich?
 P06792 [truth_or_dare] {player_name} and {partner_name}, each name a place in your home that runs smoother when the other is around. Compare whether you were picturing the same place.
 P06793 [truth_or_dare] {player_name}, when did it first feel easy to be quiet around {target_name}? A little memory counts. Let them say when they noticed it, if they did.
 P06794 [truth_or_dare] {player_name}, what quiet trait makes someone feel both wildly exciting and genuinely safe to open up around?
@@ -857,12 +857,12 @@ P06847 [truth_or_dare] {player_name}, what did {partner_name} do early on that g
 P06848 [truth_or_dare] {player_name}, what everyday gesture from a friend makes you feel genuinely included right away?
 P06849 [truth_or_dare] {player_name}, what unmistakable expression gives away instantly that {target_name} is quietly plotting a surprise for you?
 P06850 [truth_or_dare] {player_name}, what tiny thing {partner_name} does without noticing makes the room feel warmer for you right away?
-P06851 [truth_or_dare] Re-enact for 15 seconds the most awkward goodbye you've ever survived — {target_name} plays the confused other person.
+P06851 [truth_or_dare] Re-enact for 15 seconds the most awkward goodbye you've ever survived, {target_name} plays the confused other person.
 P06852 [truth_or_dare] {player_name}, what tiny giveaway tells you instantly that {target_name} is planning a mischievous surprise behind your back?
 P06853 [truth_or_dare] {player_name}, which journey with {partner_name} would you book again, delays and all, and which moment are you going back for?
 P06854 [truth_or_dare] {player_name}, what two words would bring {target_name} straight back to a good day you shared? Let them say which day they thought of.
 P06855 [truth_or_dare] {player_name}, what tiny everyday upgrade makes you refuse to go back to the budget version?
-P06856 [truth_or_dare] Name the one person in this circle who is clearly holding back an opinion tonight — and dare them to say it in ten seconds.
+P06856 [truth_or_dare] Name the one person in this circle who is clearly holding back an opinion tonight, and dare them to say it in ten seconds.
 P06857 [truth_or_dare] {player_name}, what rare emotional honesty instantly makes you feel magnetic closeness to someone rather than pulling back?
 P06858 [truth_or_dare] {player_name}, what completely impulsive idea of yours did {target_name} back up so fast that it shocked you both?
 P06859 [truth_or_dare] {player_name}, what is the oldest jar or spice sitting in the back of your pantry right now that you refuse to discard?
@@ -872,11 +872,11 @@ P06862 [truth_or_dare] Try to do a backflip (safely) or do a somersault.
 P06863 [truth_or_dare] What bizarre item did you once find in your backpack or jacket pocket with zero memory of how it ended up there?
 P06864 [truth_or_dare] What is the weirdest nickname your friends or family stuck you with and the chaotic backstory behind it?
 P06865 [truth_or_dare] {player_name}, if you could unlock the full backstory behind one mysterious old photograph in your house, which one would you choose first?
-P06866 [truth_or_dare] What high-stakes leap did you take with zero backup plan that could have blown up spectacularly—and somehow paid off?
+P06866 [truth_or_dare] What high-stakes leap did you take with zero backup plan that could have blown up spectacularly, and somehow paid off?
 P06867 [truth_or_dare] {player_name} and {target_name}, cut the ribbon on an imaginary bench dedicated to one of your shared bad ideas. Give it a plaque that sounds very respectable.
 P06868 [truth_or_dare] Who here would you want beside you the first time you tried something you were bad at, and what would they say at your worst moment?
 P06869 [truth_or_dare] {player_name}, when did {partner_name} try something they were bad at just because you liked it?
-P06870 [truth_or_dare] Who caught you mid-celebration over something totally petty — and how badly did you try to play it cool?
+P06870 [truth_or_dare] Who caught you mid-celebration over something totally petty, and how badly did you try to play it cool?
 P06871 [truth_or_dare] Optional: {player_name}, hum any chorus as badly as you like and hold {partner_name} until it ends. Either of you may decline or stop.
 P06872 [truth_or_dare] What ordinary thing from your bag would require the funniest warning label if someone borrowed it?
 P06873 [truth_or_dare] What completely harmless snack or charger made you sweat like an international spy at a bag-check line?
@@ -900,7 +900,7 @@ P06890 [truth_or_dare] {player_name}, present a weather report for what's on you
 P06891 [truth_or_dare] {player_name}, what is {partner_name}'s most effective way of talking you into another five minutes in bed?
 P06892 [truth_or_dare] Pick a utensil and count down to the moment it does its job. Keep pausing at one until the table starts begging for the big finish.
 P06893 [truth_or_dare] {player_name}, briefly explain what {target_name} has made sound fun today. {target_name}, offer the group a sixty-second beginner version they could actually try another time.
-P06894 [truth_or_dare] Everyone name one unexpected good thing that happened to the person on your right this year — brag on their behalf.
+P06894 [truth_or_dare] Everyone name one unexpected good thing that happened to the person on your right this year, brag on their behalf.
 P06895 [truth_or_dare] {player_name}, how can someone behave in a boring queue that makes you want to know them better?
 P06896 [truth_or_dare] Be honest with {partner_name}: have you ever hidden your favorite snack behind healthy veggies so it would survive the weekend?
 P06897 [truth_or_dare] {player_name}, what was the silliest misunderstanding you believed completely when you were younger?
@@ -922,7 +922,7 @@ P06912 [truth_or_dare] Give a weather forecast for a bird trying to land on the 
 P06913 [truth_or_dare] {player_name}, which shared outing looked completely ruined until {target_name} suggested something else? Let them name the bit that was worth saving.
 P06914 [truth_or_dare] Have you ever broken something and blamed someone else?
 P06915 [truth_or_dare] {player_name}, what tiny household mystery have you and {target_name} blamed on each other for months with zero solid proof?
-P06916 [truth_or_dare] {player_name}, spill the most harmless daily tug-of-war you and {partner_name} keep losing to each other—thermostat, blanket edge, or dishwasher layout.
+P06916 [truth_or_dare] {player_name}, spill the most harmless daily tug-of-war you and {partner_name} keep losing to each other, thermostat, blanket edge, or dishwasher layout.
 P06917 [truth_or_dare] {player_name}, what did you pretend to enjoy for {partner_name}, and what finally blew your cover?
 P06918 [truth_or_dare] Optional friendly stare-down: each couple locks eyes with their own partner without smiling or blinking first; skip anytime.
 P06919 [truth_or_dare] {selected_subgroup}: broadcast a frantic fifteen-second breaking news bulletin about a runaway inflatable dinosaur blocking the neighborhood sidewalk.
@@ -938,37 +938,37 @@ P06928 [truth_or_dare] {player_name}, what is one bold risk you pulled off purel
 P06929 [truth_or_dare] {player_name}, look {target_name} straight in the eye and name one bold risk you think they keep postponing that could completely upgrade their year.
 P06930 [truth_or_dare] {player_name}, what bold weekend date idea have you been quietly saving for the right moment with {partner_name}?
 P06931 [truth_or_dare] {player_name}, what quiet thrill or bold move from {target_name} still sends an instant rush down your spine every time they pull it?
-P06932 [truth_or_dare] {player_name} and {target_name}, lock eyes for fifteen silent seconds—whoever cracks a grin first whispers the boldest thrill you want to chase together next.
+P06932 [truth_or_dare] {player_name} and {target_name}, lock eyes for fifteen silent seconds; whoever cracks a grin first whispers the boldest thrill you want to chase together next.
 P06933 [truth_or_dare] {player_name}, what is the boldest, most shamelessly confident move you've ever pulled to let someone know the spark was mutual?
 P06934 [truth_or_dare] {player_name}, what is the boldest 'wow that is crazy' nod {target_name} has delivered right after zoning out mid-story?
 P06935 [truth_or_dare] What is the boldest flirtatious opener you ever tried in real life that unexpectedly worked?
-P06936 [truth_or_dare] {player_name}, what is the boldest, most shameless first move you have ever pulled off—and did it work?
+P06936 [truth_or_dare] {player_name}, what is the boldest, most shameless first move you have ever pulled off, and did it work?
 P06937 [truth_or_dare] Every couple secretly locks in a boldness number from 1 to 5 on their fingers. Highest pair on three takes the room's wildest harmless partner dare immediately.
 P06938 [truth_or_dare] {player_name}, name one tiny thoughtful habit someone could do that would instantly earn them bonus points in your book.
 P06939 [truth_or_dare] {player_name}, what harmless snack opinion will you happily defend even if the entire room boos?
 P06940 [truth_or_dare] {player_name}, if you got one quiet Sunday morning on a breezy terrace with zero errands, which hobby or book would you pick up first?
-P06941 [truth_or_dare] {player_name}, what sweet little surprise—like a pressed flower or a book recommendation—would make your whole day brighter?
+P06941 [truth_or_dare] {player_name}, what sweet little surprise, like a pressed flower or a book recommendation, would make your whole day brighter?
 P06942 [truth_or_dare] Which hoodie or cozy shirt of {target_name}'s has officially graduated from borrowed to permanently yours?
 P06943 [truth_or_dare] Which small tradition does your couple protect fiercely that the other pair should honestly borrow immediately?
 P06944 [truth_or_dare] What tiny flaw in something you bought made you like it more? Treat the flaw like the person who sold it to you was counting on it.
 P06945 [truth_or_dare] What is the most wonderfully pointless gadget or novelty item you ever bought with zero regrets?
 P06946 [truth_or_dare] {player_name}, what personal boundary felt scary to set the first time, yet immediately upgraded your peace?
 P06947 [truth_or_dare] Use your elbows to eat a bowl of cereal without using a spoon.
-P06948 [truth_or_dare] {player_name}, brag about one person in this room for fifteen seconds — mention something they are too modest to bring up.
+P06948 [truth_or_dare] {player_name}, brag about one person in this room for fifteen seconds, mention something they are too modest to bring up.
 P06949 [truth_or_dare] {player_name}, brag about {target_name} for twenty seconds like you are introducing them to a room full of strangers.
 P06950 [truth_or_dare] {player_name}, brag to the room about one hilariously tiny thing {partner_name} does every morning that would make anyone grin.
 P06951 [truth_or_dare] What did you once see through a keyhole or door crack that your young brain explained completely wrong?
 P06952 [truth_or_dare] {player_name}, what part of yourself has grown kinder or braver simply because of how {partner_name} loves you?
 P06953 [truth_or_dare] Which meal did {partner_name} serve with chef-level confidence that you still chewed with sheer bravery?
-P06954 [truth_or_dare] {couple_1_player_1} and {couple_1_player_2} challenge {couple_2_player_1} and {couple_2_player_2} to a stone-cold poker-face duel while the room tries to break them—first pair to grin loses.
+P06954 [truth_or_dare] {couple_1_player_1} and {couple_1_player_2} challenge {couple_2_player_1} and {couple_2_player_2} to a stone-cold poker-face duel while the room tries to break them; first pair to grin loses.
 P06955 [truth_or_dare] {player_name}, what outfit or effortless look on {partner_name} completely breaks your focus the moment they walk into the room?
-P06956 [truth_or_dare] Pick one player secretly with your eyes. When the host says go, stare right at them—first person to break into a grin confesses their wildest harmless rumor.
-P06957 [truth_or_dare] {player_name}, send {partner_name} a flirty one-liner right now without breaking eye contact — watch who cracks a smile first.
+P06956 [truth_or_dare] Pick one player secretly with your eyes. When the host says go, stare right at them; first person to break into a grin confesses their wildest harmless rumor.
+P06957 [truth_or_dare] {player_name}, send {partner_name} a flirty one-liner right now without breaking eye contact, watch who cracks a smile first.
 P06958 [truth_or_dare] Which rule that you made for yourself have you most enjoyed breaking?
-P06959 [truth_or_dare] 20-second remix! {player_name} and {target_name} each drop their side of the same old memory in one breath — the room votes who is exaggerating more!
+P06959 [truth_or_dare] 20-second remix! {player_name} and {target_name} each drop their side of the same old memory in one breath, the room votes who is exaggerating more!
 P06960 [truth_or_dare] {player_name}, what everyday smell on a walk makes you stop and take one extra slow breath?
 P06961 [truth_or_dare] {player_name}, deliver a breathless TV weather report forecasting the exact chaos of {target_name}'s upcoming Monday morning.
-P06962 [truth_or_dare] Optional — skip anytime: {player_name}, brief {target_name} like a getaway driver on how you two would escape a dull gala, with one job each.
+P06962 [truth_or_dare] Optional, skip anytime: {player_name}, brief {target_name} like a getaway driver on how you two would escape a dull gala, with one job each.
 P06963 [truth_or_dare] {player_name}, deliver a cheerful ten-second TV weather forecast predicting how bright {target_name}'s coming week will be.
 P06964 [truth_or_dare] {player_name}, compose a cute two-line rhyme about {target_name}'s bright style and deliver it like a gentle poet.
 P06965 [truth_or_dare] {player_name}, recite a cheerful one-sentence sticky note you would leave on {target_name}'s notebook to brighten a rainy Tuesday.
@@ -1031,8 +1031,8 @@ P07021 [truth_or_dare] {player_name}, which goofy comfort habit of {partner_name
 P07022 [truth_or_dare] {player_name}, what is the most charming way someone ever made you forget what you were complaining about mid-sentence?
 P07023 [truth_or_dare] {player_name}, flashback truth: which early evening with {partner_name} flipped your thoughts from 'they are cute' straight to 'I am hopelessly charmed'?
 P07024 [truth_or_dare] Which terrible gift-wrapping job did you hand over while insisting the extra tape gave it rustic charm?
-P07025 [truth_or_dare] {player_name}, what harmless tiny habit—like tapping a pen or fixing a sleeve—makes someone instantly more charming to you?
-P07026 [truth_or_dare] {player_name}, what quiet kindness makes you realize someone isn't just charming—they're genuinely rare?
+P07025 [truth_or_dare] {player_name}, what harmless tiny habit, like tapping a pen or fixing a sleeve, makes someone instantly more charming to you?
+P07026 [truth_or_dare] {player_name}, what quiet kindness makes you realize someone isn't just charming, they're genuinely rare?
 P07027 [truth_or_dare] {player_name}, what is one dream or standard you chased hard for years that you are genuinely proud to have rewritten on your own terms?
 P07028 [truth_or_dare] Have you ever cheated in a competition?
 P07029 [truth_or_dare] Have you ever cheated in a relationship?

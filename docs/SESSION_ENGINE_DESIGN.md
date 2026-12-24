@@ -1,4 +1,4 @@
-# After Hours — Session Engine Design
+# After Hours: Session Engine Design
 
 ## 1. Session & Round State Machines
 - **Session Lifecycle:** `DRAFT -> READY -> ACTIVE <-> PAUSED -> COMPLETED | ABANDONED`

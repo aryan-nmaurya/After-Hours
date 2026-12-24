@@ -1,4 +1,4 @@
-# After Hours — Game Engine Specification
+# After Hours: Game Engine Specification
 
 ## 1. Engine Interface Contract
 Implemented identically in Python (`backend/apps/games/engines/base.py`) and mirrored in TypeScript (`frontend/features/games/engines/base.ts`):

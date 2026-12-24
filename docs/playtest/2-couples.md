@@ -18,12 +18,12 @@ For each card: **Laughed or reacted** (Y/N) · **How many joined in** · **Under
 | 8 | Most Likely To | Which couple is most likely to drive out for late-night takeout and return three hours later from an impromptu coastal stop? | | | | | |
 | 9 | Five Second Rule | In 5s, name 3 kinds of trouble your partner could talk you into. | | | | | |
 | 10 | Rapid Fire | [you], predict three things [your partner] secretly craves on a Friday night: the exact mood lighting, the music tempo, and the snack on the table. | | | | | |
-| 11 | Hot Seat | Rival showdown: each pair shares who made the bolder first move with their own partner—room crowns the most fearless opener. | | | | | |
+| 11 | Hot Seat | Rival showdown: each pair shares who made the bolder first move with their own partner; room crowns the most fearless opener. | | | | | |
 | 12 | Truth Or Dare | [you], tell us about a moment you sent a dangerously flirty message meant for someone special and instantly realized it landed on the wrong chat. | | | | | |
 | 13 | This Or That | Pick the winning date vibe: competitive bowling banter or late-night street food wander? *(Competitive bowling / Street-food wander)* | | | | | |
-| 14 | Most Likely To | Which pair is most likely to adopt a puppy mid-drive — [Couple A: one] & [Couple A: two] or [Couple B: one] & [Couple B: two]? 15s vote=1pt; tie: puppy name! | | | | | |
-| 15 | Two Truths And A Lie | Theme: Places to take [your partner] — name two you truly want to show them and one you're inventing. | | | | | |
-| 16 | Truth Or Dare | [Couple A: one] with [Couple A: two] and [Couple B: one] with [Couple B: two]: each couple shares who made the very first bold move with their own partner—and whether the other partner admits it. | | | | | |
+| 14 | Most Likely To | Which pair is most likely to adopt a puppy mid-drive, [Couple A: one] & [Couple A: two] or [Couple B: one] & [Couple B: two]? 15s vote=1pt; tie: puppy name! | | | | | |
+| 15 | Two Truths And A Lie | Theme: Places to take [your partner]. Name two you truly want to show them and one you're inventing. | | | | | |
+| 16 | Truth Or Dare | [Couple A: one] with [Couple A: two] and [Couple B: one] with [Couple B: two]: each couple shares who made the very first bold move with their own partner, and whether the other partner admits it. | | | | | |
 | 17 | Never Have I Ever | Never have I ever stretched a five-minute goodbye at [your partner]'s front door into an extra forty minutes leaning against the railing. | | | | | |
 | 18 | Rapid Fire | [Couple A: one] & [Couple A: two] vs [Couple B: one] & [Couple B: two]: 20s guess partner's childhood cartoon hero. Match=1pt; tie: act it! | | | | | |
 | 19 | Truth Or Dare | [you], which harmless double meaning could make [your partner] stop following a perfectly ordinary conversation? Give the harmless line, then see if they catch the same second meaning. | | | | | |
@@ -38,7 +38,7 @@ For each card: **Laughed or reacted** (Y/N) · **How many joined in** · **Under
 | 28 | Rapid Fire | [you], ask [your partner] three quick-answer questions right now: your best outfit on them, the boldest compliment they'd love tonight, and one surprise date they'd instantly say yes to. | | | | | |
 | 29 | Rapid Fire | [Couple A: one] & [Couple A: two] vs [Couple B: one] & [Couple B: two]: 15s, sync-guess partner's comfort movie genre. Match=1pt; tie: 5s tagline! | | | | | |
 | 30 | Finish The Sentence | If [you] and [someone you pick] could frame one single photograph from our relationship right by the front door, it would be ___. | | | | | |
-| 31 | Two Truths And A Lie | Theme: Things [your partner] predicted — share two times they were weirdly right and one that never happened. | | | | | |
+| 31 | Two Truths And A Lie | Theme: Things [your partner] predicted. Share two times they were weirdly right and one that never happened. | | | | | |
 | 32 | Rapid Fire | 10s: daring first move or cheeky grin, mystery hotel or starlit tent, confess now or tease later? | | | | | |
 
 **After the session:** the best three cards were ______. The worst three were ______. Would you play again? ______

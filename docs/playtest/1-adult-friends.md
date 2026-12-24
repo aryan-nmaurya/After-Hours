@@ -15,7 +15,7 @@ For each card: **Laughed or reacted** (Y/N) · **How many joined in** · **Under
 | 5 | Wrong Answers Only | Wrong answers only: why does the human voice magically jump up two octaves right after the voicemail beep? | | | | | |
 | 6 | Never Have I Ever | Never have I ever slammed my phone face down right after sending a risky joke and waited five agonizing minutes to look back. | | | | | |
 | 7 | Truth Or Dare | [you], read your morning alarm time and label in the voice of a sports commentator calling the final lap of a championship race. | | | | | |
-| 8 | Truth Or Dare | What blunt truth did you finally drop during a tense moment that shocked the whole room silent—and felt wildly liberating afterward? | | | | | |
+| 8 | Truth Or Dare | What blunt truth did you finally drop during a tense moment that shocked the whole room silent, and felt wildly liberating afterward? | | | | | |
 | 9 | This Or That | Crispy onion pakoras with green chutney or lemon-spiced roasted corn on the rainy veranda? *(Crispy onion pakoras / Lemon-spiced roasted corn)* | | | | | |
 | 10 | Friendship Test | [someone you pick], which after-school snack would bring [you] straight back to age ten? *(Paratha rolled with mango pickle / Cream biscuit dipped in warm milk / Maggi cooked with extra peas / Roasted peanuts from a paper cone)* | | | | | |
 | 11 | Rapid Fire | 10 seconds: worst texting habit, most overhyped snack, and fastest way to ruin a movie. | | | | | |
@@ -31,7 +31,7 @@ For each card: **Laughed or reacted** (Y/N) · **How many joined in** · **Under
 | 21 | Would You Rather | Would you rather sing your answers or rap them for two rounds? *(Sing my answers / Rap my answers)* | | | | | |
 | 22 | Truth Or Dare | [you], tell [someone you pick] about one time you felt deeply misunderstood by someone you care about - and what single question you wished they had asked instead of handing you advice. | | | | | |
 | 23 | Would You Rather | Would you rather have a friend who brings a toolbag and fixes your leaky sink without preaching, or one who remembers your tough medical appointment and checks in at noon? *(Brings a toolbag to fix things / Remembers the tough appointment)* | | | | | |
-| 24 | Truth Or Dare | Share one quiet home moment — a cracked phone kept for years, the better mango slice passed to your plate, or half a roti left behind — when you suddenly noticed an adult giving you the better half. | | | | | |
+| 24 | Truth Or Dare | Share one quiet home moment (a cracked phone kept for years, the better mango slice passed to your plate, or half a roti left behind) when you suddenly noticed an adult giving you the better half. | | | | | |
 | 25 | Finish The Sentence | When the classroom screen suddenly goes pitch black mid-presentation, [you] awkwardly fills the silence by saying ___ | | | | | |
 | 26 | Would You Rather | Would you rather attend a daily 7 AM team meeting with no agenda or sit on hold with airline support twice a week? *(7 AM meeting / Airline hold music)* | | | | | |
 | 27 | Finish The Sentence | One ordinary thing I'd happily teach somebody at this table, just because I think they would enjoy it, is ___. | | | | | |

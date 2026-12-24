@@ -15,7 +15,7 @@ P00654 [finish_the_sentence] Finish this honestly, {player_name}: A perfect even
 P03649 [never_have_i_ever] Never have I ever been in a paragliding tandem flight.
 P00936 [finish_the_sentence] {player_name}, movie-hall tension peaks when both strangers reach for ___ at once.
 P03150 [most_likely_to] Who is most likely to dance too enthusiastically during musical chairs and forget the music paused?
-P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper—yet you would happily replay tonight.
+P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper, yet you would happily replay tonight.
 P02842 [hot_seat] {player_name}, recall the wildest shared risk you took alongside {target_name} that left both of you laughing hard afterward.
 P02633 [hot_seat] Real talk, {player_name}: when schedules get noisy, what single small promise helps you and {partner_name} protect calm time together?
 P06217 [truth_or_dare] Have you ever peed in a pool?
@@ -35,45 +35,45 @@ P06638 [truth_or_dare] Each player thank someone for one small moment that made 
 P04766 [rapid_fire] 15 seconds: list breakfast foods that would be hilarious to serve at a fancy banquet.
 P01802 [five_second_rule] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 5s each, name 3 monsoon snacks. Trio=1pt; tie: bonus snack!
 P04590 [rapid_fire] 15s: midnight road trip or concert barricade, dare first or truth first, bluff big or confess fast?
-P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns — give two genuine furniture catastrophes and one wildly invented build.
+P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns. Give two genuine furniture catastrophes and one wildly invented build.
 P00295 [finish_the_sentence] The best tradition shared when {couple_1_player_1} & {couple_1_player_2} travel alongside {couple_2_player_1} & {couple_2_player_2} is always ___.
 P08556 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about tiffin trades, spilled dal, or hidden Maggi!
 P08035 [truth_or_dare] Give a breathless sports-broadcast play-by-play of someone parallel-parking into a spot that is clearly two inches too short.
 P08036 [truth_or_dare] {player_name}, name one velvety song that matches {target_name}'s effortless evening charm and explain your pick in one sentence.
 P08037 [truth_or_dare] Give a dramatic 15-second sports commentary describing the last person who grabbed a snack.
 P08038 [truth_or_dare] {player_name}, give a ten-second excited sports commentary describing the nearest glass of water.
-P08039 [truth_or_dare] Each couple gets ten quiet seconds to lock in one thrilling dream stunt together. Count down and shout—matching pairs rule the table.
+P08039 [truth_or_dare] Each couple gets ten quiet seconds to lock in one thrilling dream stunt together. Count down and shout, matching pairs rule the table.
 P08040 [truth_or_dare] Sync sprint: couples quietly nod and shout one travel destination together until a pair matches.
 P08041 [truth_or_dare] What is your most embarrassing sports moment?
-P08042 [truth_or_dare] {player_name}, what ridiculously tiny win — like finding a matching lid — makes you feel unstoppable?
+P08042 [truth_or_dare] {player_name}, what ridiculously tiny win, like finding a matching lid, makes you feel unstoppable?
 P08043 [truth_or_dare] {player_name}, what is one funny opposite trait between you and {partner_name} that somehow makes you two an even stronger team?
 P08044 [truth_or_dare] Each team nominates a spokesperson. One presents a minute-by-minute schedule for the perfect nap. The other objects to three of the minutes.
-P08045 [truth_or_dare] Each couple gets 15 silent seconds to lock in a matching fake alibi for last night. Then the other couple cross-examines both partners separately—mismatch loses!
+P08045 [truth_or_dare] Each couple gets 15 silent seconds to lock in a matching fake alibi for last night. Then the other couple cross-examines both partners separately, mismatch loses!
 P08046 [truth_or_dare] {player_name}, pitch a fake motivational speech justifying why paying for twelve unused gym months was actually self-care.
 P08047 [truth_or_dare] {player_name}, deliver a brisk ten-second sports replay of you and {partner_name} trying to fold a fitted bedsheet cleanly.
 P08048 [truth_or_dare] {player_name}, what exact unexpected moment with {target_name} made your heart race before you ever admitted the spark out loud?
 P08049 [truth_or_dare] What impulsive last-second detour with friends turned a boring errand into an unforgettable race against the clock?
 P08050 [truth_or_dare] {selected_subgroup}, judge an imaginary game by announcing one unusual score each. The other players decide which sport has somehow managed to need all three scores.
-P08051 [truth_or_dare] Mind-meld battle: each couple secretly counts down and shouts a beach item together—keep firing until one pair matches.
+P08051 [truth_or_dare] Mind-meld battle: each couple secretly counts down and shouts a beach item together, keep firing until one pair matches.
 P08052 [truth_or_dare] Blind sync race: {couple_1_player_1} and {couple_1_player_2} versus {couple_2_player_1} and {couple_2_player_2}. On three, hold up fingers for your ideal surprise-trip risk level (1-5). Exact match scores double.
 P08053 [truth_or_dare] One referee calls 'thunder.' Each team makes a different quiet weather sound until the call. The first team to go completely silent wins.
 P08054 [truth_or_dare] What harmless dare made your heart race the hardest right before you pulled it off in front of a crowd?
 P08055 [truth_or_dare] Split into two teams. Each team makes a three-note jingle for a different imaginary product. Vote for the tune that could sell the worse product.
-P08056 [truth_or_dare] Divide into two teams! One player acts out a chaotic morning routine using zero words for 20 seconds while their squad shouts rapid guesses — fastest correct guess wins!
+P08056 [truth_or_dare] Divide into two teams! One player acts out a chaotic morning routine using zero words for 20 seconds while their squad shouts rapid guesses, fastest correct guess wins!
 P08057 [truth_or_dare] One team names two sounds from an ordinary place without saying where. The other guesses the place, then adds a third sound that would make the guess wrong.
 P08058 [truth_or_dare] {player_name}, ask {partner_name} to name a tiny first when the two of you felt like a team. Give your own guess before they answer.
-P08059 [truth_or_dare] {player_name}, quietly write one bold guess about {target_name}'s next rapid-round pick before the timer starts—exact match wins bragging rights for the night.
+P08059 [truth_or_dare] {player_name}, quietly write one bold guess about {target_name}'s next rapid-round pick before the timer starts, exact match wins bragging rights for the night.
 P08060 [truth_or_dare] {player_name}, give {target_name} a one-word reminder of a time you were glad to be on the same team. Let them guess the moment before you explain.
 P08061 [truth_or_dare] Teams invent a ridiculous product and pitch it in alternating single words; table crowns the boldest commercial.
 P08062 [truth_or_dare] SUPERVILLAIN SUMMIT: split into two teams. Each side gets 25 seconds to deliver a dramatic evil laugh and announce their silly plan to take over the snack table.
 P08063 [truth_or_dare] {player_name}, invent a one-sentence pitch for a sport that should never be televised. {target_name}, defend the idea as its most apologetic announcer.
 P08064 [truth_or_dare] Two teams: pitch a wildly unnecessary app that solves one tiny problem from tonight's hangout. Fifteen seconds each.
-P08065 [truth_or_dare] 20 seconds! Both teams invent a completely useless safety briefing for surviving this exact group tonight — best applause wins!
+P08065 [truth_or_dare] 20 seconds! Both teams invent a completely useless safety briefing for surviving this exact group tonight, best applause wins!
 P08066 [truth_or_dare] Split into two teams! Each side gets 30 seconds to invent a catchy TV jingle selling a brand-new gadget that magically puts wet towels back on the hook.
 P08067 [truth_or_dare] {player_name}, choose one letter from your first name. {target_name}, invent an imaginary team whose name begins with it. Let the table decide what game they play.
 P08068 [truth_or_dare] Each team has thirty seconds to pitch the room a blockbuster thriller trailer starring the other team as clueless spies. The loudest dramatic pause wins the round.
 P08069 [truth_or_dare] Two teams: take fifteen seconds to name a ridiculous new mascot for tonight's group and invent its one-line cheer.
-P08070 [truth_or_dare] Double-date duel: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2} — pitch your partner's worst sleep habit like a thrilling sports highlight.
+P08070 [truth_or_dare] Double-date duel: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}. Pitch your partner's worst sleep habit like a thrilling sports highlight.
 P08071 [truth_or_dare] Give each team an ordinary landmark in this room. Both have to pitch their landmark as the first thing a tourist should visit on Earth.
 P08072 [truth_or_dare] Two teams: each side gets twenty seconds to pitch the wildest realistic group weekend trip for this table. Room votes on the winner.
 P08073 [truth_or_dare] Strike your absolute worst overconfident gym mirror pose and hold it completely straight-faced for 8 seconds.
@@ -82,7 +82,7 @@ P08075 [truth_or_dare] Team up in pairs and act out escaping an imaginary bouncy
 P08076 [truth_or_dare] Split into two crews. Each crew has fifteen seconds to act out a tiny submarine tilting sideways without talking while the other team plays mission control.
 P08077 [truth_or_dare] Split into two teams. Each team invents a tiny celebration dance for an invisible point. The other team has to decide what was scored from the celebration alone.
 P08078 [truth_or_dare] {player_name}, announce a race {target_name} can win while barely moving. {target_name}, demonstrate the exact moment you cross the line.
-P08079 [truth_or_dare] Live sports commentary! {couple_1_player_1} & {couple_1_player_2} narrate {couple_2_player_1} & {couple_2_player_2} assembling flat-pack furniture with zero instructions — then switch roles for 15 seconds each!
+P08079 [truth_or_dare] Live sports commentary! {couple_1_player_1} & {couple_1_player_2} narrate {couple_2_player_1} & {couple_2_player_2} assembling flat-pack furniture with zero instructions; then switch roles for 15 seconds each!
 P08080 [truth_or_dare] Impersonate a backseat driver frantically coaching someone through a parallel park without letting them finish turning.
 P08081 [truth_or_dare] {couple_1_player_1} narrates a dramatic sports replay while {couple_1_player_2} poses beside them; then {couple_2_player_1} and {couple_2_player_2} top it together.
 P08082 [truth_or_dare] {player_name}, narrate the last person who took a sip or bite like a hyped sports commentator for ten seconds.
@@ -94,7 +94,7 @@ P08087 [truth_or_dare] Each couple takes fifteen seconds to silently mime coachi
 P08088 [truth_or_dare] Dare: demonstrate, with total confidence, the completely wrong way to use an imaginary gym machine. Take questions.
 P08089 [truth_or_dare] What easy task do you always describe in a way that makes it sound like an exhausting sporting event?
 P08090 [truth_or_dare] {player_name}, look {target_name} right in the eye and reveal which song lyric on your phone best matches the vibe they're radiating tonight.
-P08091 [truth_or_dare] Each couple gets ten silent seconds to lock in one reckless dream getaway. Reveal together—pairs who match exact words win bonus bragging rights.
+P08091 [truth_or_dare] Each couple gets ten silent seconds to lock in one reckless dream getaway. Reveal together, pairs who match exact words win bonus bragging rights.
 P08092 [truth_or_dare] What is the most ridiculous impulse buy from a grocery aisle that you proudly defended all the way home?
 P08093 [truth_or_dare] Which grocery-aisle territorial move have you pulled while pretending to read the nutrition label on cereal?
 P08094 [truth_or_dare] {player_name}, read your last grocery list aloud like you are announcing breaking news on election night.
@@ -108,10 +108,10 @@ P08101 [truth_or_dare] {player_name}, pitch your absolute smoothest bookstore-ai
 P08102 [truth_or_dare] Act out negotiating with a grocery cart whose one rebel wheel refuses to steer toward the cereal aisle.
 P08103 [truth_or_dare] Both couples ({couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}): act out navigating an overflowing grocery cart together in 15 seconds.
 P08104 [truth_or_dare] {player_name}, reenact {partner_name} describing a grocery trip as a simple errand. {partner_name}, supply the soundtrack for when the errand suddenly has a second location.
-P08105 [truth_or_dare] Optional — skip anytime: Train-station goodbye! {player_name} and {partner_name} improvise one dramatic farewell promise, then share a warm reunion hug if both want.
+P08105 [truth_or_dare] Optional, skip anytime: Train-station goodbye! {player_name} and {partner_name} improvise one dramatic farewell promise, then share a warm reunion hug if both want.
 P08106 [truth_or_dare] What eerie piece of advice from a total stranger on a train, flight, or cafe terrace actually came true later on?
 P08107 [truth_or_dare] Your night train can halt for one hour at any evening you've already lived. Where do you get off, and what are you checking?
-P08108 [truth_or_dare] {player_name}, which berth on the summer-vacation train did you always fight for—upper, middle, or side lower by the window—and why?
+P08108 [truth_or_dare] {player_name}, which berth on the summer-vacation train did you always fight for (upper, middle, or side lower by the window) and why?
 P08109 [truth_or_dare] {player_name}, what is the funniest misheard station announcement or vendor call you still quote from a past train trip?
 P08110 [truth_or_dare] {player_name}, what unexpectedly attractive trait makes you lose your train of thought faster than a pretty face ever could?
 P08111 [truth_or_dare] {player_name}, the last train is pulling in beside you and an imaginary charmer. Give your best speech for why you should both miss it.
@@ -139,219 +139,219 @@ P08132 [truth_or_dare] At a friend's wedding, which of you cries at the vows whi
 P08133 [truth_or_dare] Deliver a 15-second wedding toast for a toaster and a kettle that clearly disagree on countertop space.
 P08134 [truth_or_dare] What is the boldest lie you have told a wedding guest just to escape a twenty-minute small-talk trap?
 P08135 [two_truths_and_a_lie] {player_name}, Theme: Airport queue blunders. Share two true moments and one convincing bluff.
-P08136 [two_truths_and_a_lie] Theme: Unexpected places—airports, bookstores, laundromats—where you suddenly felt crystal clarity about your next step. Two real, one bluff.
+P08136 [two_truths_and_a_lie] Theme: Unexpected places (airports, bookstores, laundromats) where you suddenly felt crystal clarity about your next step. Two real, one bluff.
 P08137 [two_truths_and_a_lie] Theme: Embarrassing travel detours. {couple_1_player_1} and {couple_1_player_2} recount two honest airport stories and one decoy; {couple_2_player_1} and {couple_2_player_2} crack the fake.
 P08138 [two_truths_and_a_lie] Theme: drop two truths and one bluff about forgotten passports, giant suitcases, or frantic airport sprints!
 P08139 [two_truths_and_a_lie] Theme: Non-negotiable travel or airport habits you swear by. Share two truths and one bluff.
 P08140 [two_truths_and_a_lie] Theme: everyone, share two truths and one bluff about missed flights, overweight bags, or swapped suitcases!
-P08141 [two_truths_and_a_lie] Theme: holiday travel disasters — share two true luggage blunders and one outrageously fake story.
+P08141 [two_truths_and_a_lie] Theme: holiday travel disasters. Share two true luggage blunders and one outrageously fake story.
 P08142 [two_truths_and_a_lie] Theme: Harmless superstitious habits you actually follow before tests, flights, or games. Share two real ones and one bluff.
-P08143 [two_truths_and_a_lie] Theme: Terminal tales — share two real chaotic airport-boarding moments and one slick invention.
-P08144 [two_truths_and_a_lie] Theme: Quirky airport or hotel habits you secretly never skip—early gates, snack rituals, or lobby coffee routines. Two real, one bluff.
+P08143 [two_truths_and_a_lie] Theme: Terminal tales. Share two real chaotic airport-boarding moments and one slick invention.
+P08144 [two_truths_and_a_lie] Theme: Quirky airport or hotel habits you secretly never skip, early gates, snack rituals, or lobby coffee routines. Two real, one bluff.
 P08145 [two_truths_and_a_lie] {player_name}, share two truths and one lie about a summer camp memory, bike ride, or backyard invention from growing up.
-P08146 [two_truths_and_a_lie] Theme: Outdoor confidence — drop two real hilarious camping or hiking bloopers and one invented triumph.
-P08147 [two_truths_and_a_lie] Theme: parallel-parking epics — tell two true curb adventures and one outrageously fake miracle park.
+P08146 [two_truths_and_a_lie] Theme: Outdoor confidence. Drop two real hilarious camping or hiking bloopers and one invented triumph.
+P08147 [two_truths_and_a_lie] Theme: parallel-parking epics. Tell two true curb adventures and one outrageously fake miracle park.
 P08148 [two_truths_and_a_lie] Theme: your family's snack laws on long car journeys. {player_name}, offer two real rules and one lie.
-P08149 [two_truths_and_a_lie] Theme: chaotic first road trips — {couple_1_player_1} & {couple_1_player_2} share two truths and one bluff, then {couple_2_player_1} & {couple_2_player_2} return the challenge.
+P08149 [two_truths_and_a_lie] Theme: chaotic first road trips, {couple_1_player_1} & {couple_1_player_2} share two truths and one bluff, then {couple_2_player_1} & {couple_2_player_2} return the challenge.
 P08150 [two_truths_and_a_lie] Theme: {player_name} vs {target_name}, drop two truths and one bluff about disastrous road-trip detours or wrong-hotel check-ins!
 P08151 [two_truths_and_a_lie] Theme: Odd things different people said were saving a parking spot. Offer two real examples you've seen and one invented one. The table votes.
 P08152 [two_truths_and_a_lie] Theme: childhood adventures. {player_name}, share two real memories from growing up and one playful bluff about a toy, bicycle, or backyard mission.
 P08153 [two_truths_and_a_lie] Theme: Quirky childhood trophies. Tell two true award moments and one clever bluff.
-P08154 [two_truths_and_a_lie] Theme: Childhood misadventures — two real tiny rebellions you pulled off as a kid and one believable fake. Group guesses the lie!
+P08154 [two_truths_and_a_lie] Theme: Childhood misadventures, two real tiny rebellions you pulled off as a kid and one believable fake. Group guesses the lie!
 P08155 [two_truths_and_a_lie] Theme: Childhood rules your house or colony took way too seriously. {player_name}, share two real ones and one fake.
-P08156 [two_truths_and_a_lie] Theme: Secret sibling pacts from childhood — {player_name} shares two real peace treaties made at home and one bluff.
+P08156 [two_truths_and_a_lie] Theme: Secret sibling pacts from childhood, {player_name} shares two real peace treaties made at home and one bluff.
 P08157 [two_truths_and_a_lie] Theme: Childhood lunchbox trades. Share two real swaps and one invented sandwich mystery.
-P08158 [two_truths_and_a_lie] Theme: Safe childhood daredevil legends — share two true fearless kid feats and one exaggerated tall tale.
+P08158 [two_truths_and_a_lie] Theme: Safe childhood daredevil legends. Share two true fearless kid feats and one exaggerated tall tale.
 P08159 [two_truths_and_a_lie] Theme: Funny unspoken habits you and {partner_name} developed around chores or errands. Two real rules, one sneaky bluff.
-P08160 [two_truths_and_a_lie] Theme: Unforgettable roommate or flatmate stories—mystery dishes, bizarre house rules, or epic cleaning sprints. Two real memories, one bluff.
+P08160 [two_truths_and_a_lie] Theme: Unforgettable roommate or flatmate stories, mystery dishes, bizarre house rules, or epic cleaning sprints. Two real memories, one bluff.
 P08161 [two_truths_and_a_lie] Theme: Silly rules or chores from growing up. Share two real ones from your house and one you just invented, then let everyone guess the fake.
-P08162 [two_truths_and_a_lie] Theme: Laundry archaeology — pitch two real bizarre things found in clean pockets and one total invention.
+P08162 [two_truths_and_a_lie] Theme: Laundry archaeology. Pitch two real bizarre things found in clean pockets and one total invention.
 P08163 [two_truths_and_a_lie] Theme: Real adult fears you rarely admit out loud at a dinner table. {player_name}, share two true ones and one convincing lie.
-P08164 [two_truths_and_a_lie] Theme: Dinner-table bloopers — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} tell two true polite-panic moments with elders and one smooth invention. Spot the lie!
-P08165 [two_truths_and_a_lie] Theme: Loose-coin lunch rescues — share two real times you pooled pocket change with friends at the canteen and one fake bluff.
+P08164 [two_truths_and_a_lie] Theme: Dinner-table bloopers, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} tell two true polite-panic moments with elders and one smooth invention. Spot the lie!
+P08165 [two_truths_and_a_lie] Theme: Loose-coin lunch rescues. Share two real times you pooled pocket change with friends at the canteen and one fake bluff.
 P08166 [two_truths_and_a_lie] Theme: Odd things people traded at lunch. Tell us about two real deals and one fake deal. The room gets to guess which one never happened.
-P08167 [two_truths_and_a_lie] Theme: Places you ended up eating — share two real unlikely dinner spots and one invented one.
+P08167 [two_truths_and_a_lie] Theme: Places you ended up eating. Share two real unlikely dinner spots and one invented one.
 P08168 [two_truths_and_a_lie] Theme: Grandparents' old-time wisdom - share two true surprising facts from family elders' tales and one fake legend.
 P08169 [two_truths_and_a_lie] {player_name}, recite three unbreakable rules from an older relative's house. Two are real; vote out the fake.
-P08170 [two_truths_and_a_lie] Theme: arcade & fair legends — share two real wild wins or wipeouts and one convincing lie.
-P08171 [two_truths_and_a_lie] Theme: First brave moments — share two real times you conquered stage fear or nervousness and one fake bluff.
-P08172 [two_truths_and_a_lie] Theme: science fair memories — {player_name}, share two real project stories and one completely invented cardboard triumph.
+P08170 [two_truths_and_a_lie] Theme: arcade & fair legends. Share two real wild wins or wipeouts and one convincing lie.
+P08171 [two_truths_and_a_lie] Theme: First brave moments. Share two real times you conquered stage fear or nervousness and one fake bluff.
+P08172 [two_truths_and_a_lie] Theme: science fair memories, {player_name}, share two real project stories and one completely invented cardboard triumph.
 P08173 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about science-fair volcanoes, poster disasters, or last-minute charts!
-P08174 [two_truths_and_a_lie] Theme: Early performances — share two real moments from a concert, play or recital and one fake.
+P08174 [two_truths_and_a_lie] Theme: Early performances. Share two real moments from a concert, play or recital and one fake.
 P08175 [two_truths_and_a_lie] Theme: Festival light mishaps - share two true glowing decoration surprises from past seasons and one fake mystery.
-P08176 [two_truths_and_a_lie] Theme: Hidden non-stage hobbies — {player_name} shares two real quirky skills nobody guesses at first and one bluff.
+P08176 [two_truths_and_a_lie] Theme: Hidden non-stage hobbies, {player_name} shares two real quirky skills nobody guesses at first and one bluff.
 P08177 [two_truths_and_a_lie] Theme: new rules somebody made up after a game was already underway. Share two actual changes and one bluff. Save the outcome until after the guess.
-P08178 [two_truths_and_a_lie] Theme: Tabletop drama — share two real hilarious board-game moments and one smooth bluff for the table to catch.
+P08178 [two_truths_and_a_lie] Theme: Tabletop drama. Share two real hilarious board-game moments and one smooth bluff for the table to catch.
 P08179 [two_truths_and_a_lie] Theme: Handmade gift cards - tell two true cards or origami keepsakes you gifted and one fake craft triumph.
 P08180 [two_truths_and_a_lie] {player_name}, share two truths and one lie about a goofy neighborhood game or childhood hobby you loved.
 P08181 [two_truths_and_a_lie] Theme: Things you once drew for a game that nobody recognized. Name two real drawings and one bluff. Give the table one clue for each before they vote.
 P08182 [two_truths_and_a_lie] Theme: sounds or signs you misread as the finish of a game. Give two real experiences and one fake. The room guesses which you couldn't have heard.
 P08183 [two_truths_and_a_lie] Theme: Unexpected things that stopped an ordinary game. Tell two true interruptions and one fictional one. The table guesses which game did not really pause.
-P08184 [two_truths_and_a_lie] Theme: Waiting-room awkwardness — tell two real cringe lobby moments and one crafted bluff.
+P08184 [two_truths_and_a_lie] Theme: Waiting-room awkwardness. Tell two real cringe lobby moments and one crafted bluff.
 P08185 [two_truths_and_a_lie] Theme: chaotic apartment habits. Tell two real living disasters and one fake tale for the room to spot.
 P08186 [two_truths_and_a_lie] Theme: Real turning points from your first year living away from home. {player_name}, share two true ones and one believable bluff.
-P08187 [two_truths_and_a_lie] Theme: Goofy backyard or living-room contests you once invented. Give two real games and one invented bluff—best detective spots the fake.
+P08187 [two_truths_and_a_lie] Theme: Goofy backyard or living-room contests you once invented. Give two real games and one invented bluff, best detective spots the fake.
 P08188 [two_truths_and_a_lie] Theme: Posters, string lights, or weird souvenirs that used to hang on your bedroom wall. Two real items, one bluff.
-P08189 [two_truths_and_a_lie] Theme: sibling pranks or petty bedroom territory wars — pitch two truths and one smooth lie.
-P08190 [two_truths_and_a_lie] Theme: hidden past lives — share two real unusual jobs, gigs, or phases you lived through and one invented twist.
+P08189 [two_truths_and_a_lie] Theme: sibling pranks or petty bedroom territory wars. Pitch two truths and one smooth lie.
+P08190 [two_truths_and_a_lie] Theme: hidden past lives. Share two real unusual jobs, gigs, or phases you lived through and one invented twist.
 P08191 [two_truths_and_a_lie] Theme: Absurd kitchen appliances, chore charts, or noise rules from your roommate years. Share two real memories and one bluff.
-P08192 [two_truths_and_a_lie] Theme: Flatmate fridge treaties and passive-aggressive notes — share two real roommate dramas you lived through and one fake bluff.
-P08193 [two_truths_and_a_lie] Theme: your first-trip disaster, funniest kitchen failure, or wild anniversary mix-up—catch the rival bluff!
+P08192 [two_truths_and_a_lie] Theme: Flatmate fridge treaties and passive-aggressive notes. Share two real roommate dramas you lived through and one fake bluff.
+P08193 [two_truths_and_a_lie] Theme: your first-trip disaster, funniest kitchen failure, or wild anniversary mix-up, catch the rival bluff!
 P08194 [two_truths_and_a_lie] Two truths and a lie: meals you served to guests that went badly wrong. Listeners may request the recipe.
 P08195 [two_truths_and_a_lie] Theme: Funny cooking experiments or baking surprises. Share two true stories and one clever bluff.
 P08196 [two_truths_and_a_lie] Theme: Weekend baking disasters - {player_name} reveals two true flour, frosting, or timer mix-ups and one fake kitchen fail.
 P08197 [two_truths_and_a_lie] Theme: Bold kitchen improvisations where you swapped out an ingredient and hoped for the best. Two real meals, one bluff.
-P08198 [two_truths_and_a_lie] Theme: cooking disasters you blamed on the oven — share two real flops and one bold bluff.
+P08198 [two_truths_and_a_lie] Theme: cooking disasters you blamed on the oven. Share two real flops and one bold bluff.
 P08199 [two_truths_and_a_lie] Theme: Things that stayed up on your fridge or notice board. Share two real examples and one fake. Give the room one clue from the object itself.
-P08200 [two_truths_and_a_lie] Theme: one bold surprise, sneaky hotel upgrade, or wild cooking save—spot the rival bluff!
+P08200 [two_truths_and_a_lie] Theme: one bold surprise, sneaky hotel upgrade, or wild cooking save. Spot the rival bluff!
 P08201 [two_truths_and_a_lie] Theme: things you bought because you misread a recipe. Two real ingredients and one believable bluff. Let the group guess by proposing what each recipe could have been.
-P08202 [two_truths_and_a_lie] Theme: Kitchen plot twists — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} tell two true cooking improvisations and one pure fiction. Call the bluff!
-P08203 [two_truths_and_a_lie] Theme: kitchen disasters — {couple_1_player_1} & {couple_1_player_2} quiz {couple_2_player_1} & {couple_2_player_2} with two genuine flops and one invented catastrophe.
-P08204 [two_truths_and_a_lie] Theme: childhood kitchen experiments gone sideways — drop two true disasters and one smooth bluff.
-P08205 [two_truths_and_a_lie] Theme: kitchen legends — {player_name} tells two true meals cooked with {target_name} and one wildly fictional culinary triumph.
-P08206 [two_truths_and_a_lie] Theme: Kitchen mishaps — share two real cooking fails and one unbelievable bluff that still sounds like you.
+P08202 [two_truths_and_a_lie] Theme: Kitchen plot twists, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} tell two true cooking improvisations and one pure fiction. Call the bluff!
+P08203 [two_truths_and_a_lie] Theme: kitchen disasters, {couple_1_player_1} & {couple_1_player_2} quiz {couple_2_player_1} & {couple_2_player_2} with two genuine flops and one invented catastrophe.
+P08204 [two_truths_and_a_lie] Theme: childhood kitchen experiments gone sideways. Drop two true disasters and one smooth bluff.
+P08205 [two_truths_and_a_lie] Theme: kitchen legends, {player_name} tells two true meals cooked with {target_name} and one wildly fictional culinary triumph.
+P08206 [two_truths_and_a_lie] Theme: Kitchen mishaps. Share two real cooking fails and one unbelievable bluff that still sounds like you.
 P08207 [two_truths_and_a_lie] Theme: Kitchen habits or cooking rules passed down in your household. Give two true ones and one believable bluff.
 P08208 [two_truths_and_a_lie] Theme: DIY snack disasters. Share two real failed recipes and one totally invented kitchen legend.
 P08209 [two_truths_and_a_lie] Theme: What you have used in place of a kitchen tool. Give two true substitutions and one bluff. Keep the final results to one word each.
 P08210 [two_truths_and_a_lie] Share two true and one made-up story of an animal gatecrashing your picnic, campsite or kitchen.
-P08211 [two_truths_and_a_lie] Theme: Quirky collections you proudly displayed on your bookshelf—like smooth pebbles, stickers, or comic books. Two real, one bluff.
+P08211 [two_truths_and_a_lie] Theme: Quirky collections you proudly displayed on your bookshelf, like smooth pebbles, stickers, or comic books. Two real, one bluff.
 P08212 [two_truths_and_a_lie] Theme: Quiet library slip-ups - {player_name} gives two true whispered-laugh or late-book stories and one fake confession.
 P08213 [two_truths_and_a_lie] Theme: Small promises you tried hard to keep growing up, like returning a library book before fine day. {player_name}, give two true ones and one believable lie.
-P08214 [two_truths_and_a_lie] Theme: Silent-zone near-disasters — share two real quiet-library mishaps you somehow survived and one fake bluff.
+P08214 [two_truths_and_a_lie] Theme: Silent-zone near-disasters. Share two real quiet-library mishaps you somehow survived and one fake bluff.
 P08215 [two_truths_and_a_lie] {player_name}, Theme: Wild auto-ride bargaining moments. Share two real memories and one bluff.
-P08216 [two_truths_and_a_lie] Theme: Classic sibling bargains — share two real household trades you actually pulled off and one clever lie.
-P08217 [two_truths_and_a_lie] Theme: Mela prize victories — {player_name} shares two true prizes won at a fair stall and one completely fake trophy.
-P08218 [two_truths_and_a_lie] Theme: Adult-money regrets — share two ridiculous splurges you actually paid for and one sneaky lie.
+P08216 [two_truths_and_a_lie] Theme: Classic sibling bargains. Share two real household trades you actually pulled off and one clever lie.
+P08217 [two_truths_and_a_lie] Theme: Mela prize victories, {player_name} shares two true prizes won at a fair stall and one completely fake trophy.
+P08218 [two_truths_and_a_lie] Theme: Adult-money regrets. Share two ridiculous splurges you actually paid for and one sneaky lie.
 P08219 [two_truths_and_a_lie] Theme: Real lessons from your very first paycheck or apartment lease. Share two real memories and one bluff.
-P08220 [two_truths_and_a_lie] Theme: bold impulse purchases you defended way too hard — drop two real buys and one smooth bluff.
+P08220 [two_truths_and_a_lie] Theme: bold impulse purchases you defended way too hard. Drop two real buys and one smooth bluff.
 P08221 [two_truths_and_a_lie] Theme: Running a tab or embarrassing mix-ups at your local kirana shop when broke. {player_name}, share two true ones and one lie.
 P08222 [two_truths_and_a_lie] {player_name}, Theme: Dumbest impulse buys justified as "self-care". Give two real receipts, one fake.
-P08223 [two_truths_and_a_lie] Theme: Short-lived fitness obsessions — {player_name} reveals two real workout routines or gear buys that ended fast and one fake bluff.
-P08224 [two_truths_and_a_lie] Theme: Summer-holiday clubs — share two true pretend clubs or shops you started with cousins and one fake vacation memory.
+P08223 [two_truths_and_a_lie] Theme: Short-lived fitness obsessions, {player_name} reveals two real workout routines or gear buys that ended fast and one fake bluff.
+P08224 [two_truths_and_a_lie] Theme: Summer-holiday clubs. Share two true pretend clubs or shops you started with cousins and one fake vacation memory.
 P08225 [two_truths_and_a_lie] Theme: Running tiny errands for your house at the neighborhood shop. {player_name}, tell two true stories and one believable lie.
 P08227 [two_truths_and_a_lie] Theme: Home fixes or flat-pack furniture builds that went mildly rogue. Share two real tales and one bluff.
-P08228 [two_truths_and_a_lie] Theme: Unsolved at home — share two real things that moved, vanished or appeared with no explanation and one fake.
-P08229 [two_truths_and_a_lie] Theme: Unexpected detours—missed flights, rejected applications, sudden moves—that rescued you from a worse path. Share two true ones and one bluff.
-P08230 [two_truths_and_a_lie] Theme: Smooth moves that flopped — share two real attempts to look effortlessly charming that backfired and one believable bluff. Group votes!
+P08228 [two_truths_and_a_lie] Theme: Unsolved at home. Share two real things that moved, vanished or appeared with no explanation and one fake.
+P08229 [two_truths_and_a_lie] Theme: Unexpected detours (missed flights, rejected applications, sudden moves) that rescued you from a worse path. Share two true ones and one bluff.
+P08230 [two_truths_and_a_lie] Theme: Smooth moves that flopped. Share two real attempts to look effortlessly charming that backfired and one believable bluff. Group votes!
 P08231 [two_truths_and_a_lie] Moving day theme: things that turned up behind the furniture. {player_name}, give two real finds and one invented one, then face questions.
-P08232 [two_truths_and_a_lie] Theme: Undercover crush clues you dropped on purpose — {player_name} gives two real subtle moves they pulled and one fake bluff.
+P08232 [two_truths_and_a_lie] Theme: Undercover crush clues you dropped on purpose, {player_name} gives two real subtle moves they pulled and one fake bluff.
 P08233 [two_truths_and_a_lie] Theme: Secondhand furniture you remember because of one odd detail. Offer two real examples and one bluff. The group guesses which detail would be easiest to miss.
 P08234 [two_truths_and_a_lie] Theme: Moments {partner_name}'s patience moved you more than they realized. Share two real ones and one bluff.
 P08235 [two_truths_and_a_lie] Theme: Things you discovered while packing or unpacking. Tell two real discoveries and invent one. The group tries to guess which object was never in a box.
-P08236 [two_truths_and_a_lie] Theme: boldest impulse moves — share two real risks that turned legendary and one fabricated tale.
+P08236 [two_truths_and_a_lie] Theme: boldest impulse moves. Share two real risks that turned legendary and one fabricated tale.
 P08237 [two_truths_and_a_lie] Theme: Odd museum or zoo sightings - {selected_subgroup} each tell two real bizarre exhibits or animal antics and one fake claim.
 P08238 [two_truths_and_a_lie] Theme: Museum and zoo outing moments - {player_name} shares two true silly experiences and one completely fake visit tale.
 P08239 [two_truths_and_a_lie] Theme: dramatic playlist titles hiding in your music app. Share two real titles and one total bluff.
 P08240 [two_truths_and_a_lie] Theme: Dramatic fashion or music phases you fully committed to. Share two real memories and one bluff.
-P08241 [two_truths_and_a_lie] Theme: karaoke song regrets — give two true mic moments and one completely invented disaster.
-P08242 [two_truths_and_a_lie] Theme: Misheard song lyrics — confess two lines you sang wrong for years and invent one convincing lie.
+P08241 [two_truths_and_a_lie] Theme: karaoke song regrets. Give two true mic moments and one completely invented disaster.
+P08242 [two_truths_and_a_lie] Theme: Misheard song lyrics. Confess two lines you sang wrong for years and invent one convincing lie.
 P08243 [two_truths_and_a_lie] Theme: Embarrassingly dramatic usernames, gamer tags, or playlist titles you actually used. Share two real ones and one bluff.
 P08244 [two_truths_and_a_lie] Theme: Dramatic songs you replayed like you were starring in a rainy window music video at fourteen. Two real picks, one bluff.
-P08245 [two_truths_and_a_lie] Theme: Guilty playlists — share two real surprising songs on repeat in your library and one bluff.
-P08246 [two_truths_and_a_lie] Theme: Microphone bravery — tell two real funny karaoke or sing-along moments and one convincing tall tale.
-P08247 [two_truths_and_a_lie] Theme: most awkward apartment-neighbor encounters — drop two real ones and one smooth invention.
-P08248 [two_truths_and_a_lie] Theme: Apartment folklore — pitch two real wild neighbor or moving-day memories and one sneaky bluff.
-P08249 [two_truths_and_a_lie] Theme: Doorbell chronicles — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} pitch two real odd neighbor moments and one clever decoy. Room decides!
+P08245 [two_truths_and_a_lie] Theme: Guilty playlists. Share two real surprising songs on repeat in your library and one bluff.
+P08246 [two_truths_and_a_lie] Theme: Microphone bravery. Tell two real funny karaoke or sing-along moments and one convincing tall tale.
+P08247 [two_truths_and_a_lie] Theme: most awkward apartment-neighbor encounters. Drop two real ones and one smooth invention.
+P08248 [two_truths_and_a_lie] Theme: Apartment folklore. Pitch two real wild neighbor or moving-day memories and one sneaky bluff.
+P08249 [two_truths_and_a_lie] Theme: Doorbell chronicles, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} pitch two real odd neighbor moments and one clever decoy. Room decides!
 P08250 [two_truths_and_a_lie] Theme: tell two truths and one bluff about funny gifts, DIY fails, or surprise deliveries!
 P08251 [two_truths_and_a_lie] Theme: Items you ordered that looked much larger or smaller in person. Tell two real deliveries and one invented one.
 P08252 [two_truths_and_a_lie] Theme: kindness from neighbours. Tell two true moments and one invented, without naming anyone who'd mind. Listeners vote, then you pick one to tell properly.
 P08253 [two_truths_and_a_lie] Theme: Unforgettable neighbor legends. {couple_1_player_1} and {couple_1_player_2} offer two true stories and one bluff; {couple_2_player_1} and {couple_2_player_2} pick the fake.
 P08254 [two_truths_and_a_lie] Theme: Coats with suspiciously full pockets. Tell two true pocket finds and invent a third. Give each find the same disappointed delivery.
-P08255 [two_truths_and_a_lie] Theme: Parcel surprises — reveal two real odd deliveries you received and one that never happened.
-P08256 [two_truths_and_a_lie] Theme: Hallway diplomacy — tell two real funny neighbor or elevator encounters and one smooth fiction.
-P08257 [two_truths_and_a_lie] Theme: after-midnight detours — share two real unexpected late-night adventures and one slick bluff.
-P08258 [two_truths_and_a_lie] Theme: Midnight false alarms — two real weird sounds you bravely investigated at home only to laugh immediately, plus one made-up mystery. 20s to spot the fake!
+P08255 [two_truths_and_a_lie] Theme: Parcel surprises. Reveal two real odd deliveries you received and one that never happened.
+P08256 [two_truths_and_a_lie] Theme: Hallway diplomacy. Tell two real funny neighbor or elevator encounters and one smooth fiction.
+P08257 [two_truths_and_a_lie] Theme: after-midnight detours. Share two real unexpected late-night adventures and one slick bluff.
+P08258 [two_truths_and_a_lie] Theme: Midnight false alarms, two real weird sounds you bravely investigated at home only to laugh immediately, plus one made-up mystery. 20s to spot the fake!
 P08259 [two_truths_and_a_lie] Theme: Oddly specific items you almost impulse-ordered past midnight. Share two real temptations and one bluff.
-P08260 [two_truths_and_a_lie] Theme: Career, Wild Luck & Late Nights — hide one fiction among two facts.
-P08261 [two_truths_and_a_lie] Theme: Midnight hostel snack missions — {selected_subgroup} each pitch two real sneaky hallway antics and one fake bluff story.
+P08260 [two_truths_and_a_lie] Theme: Career, Wild Luck & Late Nights. Hide one fiction among two facts.
+P08261 [two_truths_and_a_lie] Theme: Midnight hostel snack missions, {selected_subgroup} each pitch two real sneaky hallway antics and one fake bluff story.
 P08262 [two_truths_and_a_lie] Theme: Chaotic broke-student or first-flat meals that somehow tasted like a royal feast at midnight. {player_name}, share two real dishes and one believable lie.
 P08263 [two_truths_and_a_lie] Theme: Nights that spiraled far off-script after midnight. Pitch two true escapes and one invented twist with zero blinking.
-P08264 [two_truths_and_a_lie] Theme: chaotic nights out — share two real evenings that spun totally off-script and one bold decoy.
-P08265 [two_truths_and_a_lie] Theme: Plans gone completely rogue — two true stories where a simple night spiraled hilariously, plus one bold invention. Room gets 20s to interrogate!
+P08264 [two_truths_and_a_lie] Theme: chaotic nights out. Share two real evenings that spun totally off-script and one bold decoy.
+P08265 [two_truths_and_a_lie] Theme: Plans gone completely rogue, two true stories where a simple night spiraled hilariously, plus one bold invention. Room gets 20s to interrogate!
 P08266 [two_truths_and_a_lie] Theme: legendary sleepover rules that got broken before midnight. Give two real ones and one decoy.
 P08267 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about mess-hall paneer hunts, burnt toast, or midnight noodles!
 P08268 [two_truths_and_a_lie] Theme: Late-night sleepover or camping trip mishaps. Share two true legends and one convincing bluff.
-P08269 [two_truths_and_a_lie] Theme: Unwritten hostel or sleepover laws written after midnight — share two real chaotic room rules and one fake bluff.
-P08270 [two_truths_and_a_lie] Theme: weird sleep-talking moments or chaotic nap locations — share two true tales and one invented lie.
+P08269 [two_truths_and_a_lie] Theme: Unwritten hostel or sleepover laws written after midnight. Share two real chaotic room rules and one fake bluff.
+P08270 [two_truths_and_a_lie] Theme: weird sleep-talking moments or chaotic nap locations. Share two true tales and one invented lie.
 P08271 [two_truths_and_a_lie] Theme: Classic date-night plot twists. {couple_1_player_1} and {couple_1_player_2} pitch two real moments plus one bluff while {couple_2_player_1} and {couple_2_player_2} hunt the lie.
 P08272 [two_truths_and_a_lie] Name three places you've been let into after closing time, two true and one invented. The table votes on the night you made up.
 P08273 [two_truths_and_a_lie] Theme: Completely odd rabbit holes you fell down at midnight online. Share two real ones and one bluff.
-P08274 [two_truths_and_a_lie] Theme: after-hours secrets — share two true unexpected late-night stories and one polished bluff nobody can crack.
-P08275 [two_truths_and_a_lie] Theme: Midnight quests — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} share two genuine strange late-night errands and one crafted bluff. Table votes!
-P08276 [two_truths_and_a_lie] Theme: midnight decisions nobody here knows about — share two truths and one lie before the table locks in its guess.
-P08277 [two_truths_and_a_lie] Theme: Overnight festival-prep hustle — drop two real late-night decorating memories you loved and one fake bluff.
-P08278 [two_truths_and_a_lie] Theme: Unhinged late-night plot twists that still sound fake today. Pitch two facts and one decoy—keep your poker face locked.
+P08274 [two_truths_and_a_lie] Theme: after-hours secrets. Share two true unexpected late-night stories and one polished bluff nobody can crack.
+P08275 [two_truths_and_a_lie] Theme: Midnight quests, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} share two genuine strange late-night errands and one crafted bluff. Table votes!
+P08276 [two_truths_and_a_lie] Theme: midnight decisions nobody here knows about. Share two truths and one lie before the table locks in its guess.
+P08277 [two_truths_and_a_lie] Theme: Overnight festival-prep hustle. Drop two real late-night decorating memories you loved and one fake bluff.
+P08278 [two_truths_and_a_lie] Theme: Unhinged late-night plot twists that still sound fake today. Pitch two facts and one decoy, keep your poker face locked.
 P08279 [two_truths_and_a_lie] Theme: spontaneous after-midnight food runs that turned legendary. Tell two real tales and one decoy.
 P08280 [two_truths_and_a_lie] Theme: Late-night hangouts that went hilariously off-script. Give two true tales and one decoy.
 P08281 [two_truths_and_a_lie] Theme: Ridiculous purchases you made late at night online and genuinely defend. Share two true ones and one bluff.
 P08282 [two_truths_and_a_lie] Describe three strange noises you've heard at night: two real, one invented. The table picks the noise that never happened.
 P08283 [two_truths_and_a_lie] Theme: wild late-night trip detours. Share two genuine stories and one smooth lie; let the table investigate.
-P08284 [two_truths_and_a_lie] Theme: Study-group expectations versus reality — reveal two real hilarious distractions from revision nights and one bluff.
-P08285 [two_truths_and_a_lie] Theme: Hostel kettle creations — share two true midnight snacks you actually built and one made-up recipe.
-P08286 [two_truths_and_a_lie] Theme: karaoke night legends — share two true stage moments and one totally fictional mic fail.
-P08287 [two_truths_and_a_lie] Theme: Office gossip you overheard by pure accident — {player_name} reveals two real backstage workplace secrets and one fake twist.
-P08288 [two_truths_and_a_lie] Theme: chaotic first-meeting saves, awkward parent introductions, or botched anniversary surprises—spot the rival bluff!
-P08289 [two_truths_and_a_lie] Theme: Meeting the family — confess two genuine awkward moments from early visits and one made-up lie.
-P08290 [two_truths_and_a_lie] Theme: Bizarre rituals from your earliest workplace — tell two real office quirks you witnessed and one fake bluff.
-P08291 [two_truths_and_a_lie] Theme: Unmuted legends — confess two real meeting bloopers from work and one fake disaster you invented.
-P08292 [two_truths_and_a_lie] Theme: Office disasters — share two real workplace emails or meetings that went sideways and one smooth lie.
+P08284 [two_truths_and_a_lie] Theme: Study-group expectations versus reality. Reveal two real hilarious distractions from revision nights and one bluff.
+P08285 [two_truths_and_a_lie] Theme: Hostel kettle creations. Share two true midnight snacks you actually built and one made-up recipe.
+P08286 [two_truths_and_a_lie] Theme: karaoke night legends. Share two true stage moments and one totally fictional mic fail.
+P08287 [two_truths_and_a_lie] Theme: Office gossip you overheard by pure accident, {player_name} reveals two real backstage workplace secrets and one fake twist.
+P08288 [two_truths_and_a_lie] Theme: chaotic first-meeting saves, awkward parent introductions, or botched anniversary surprises. Spot the rival bluff!
+P08289 [two_truths_and_a_lie] Theme: Meeting the family. Confess two genuine awkward moments from early visits and one made-up lie.
+P08290 [two_truths_and_a_lie] Theme: Bizarre rituals from your earliest workplace. Tell two real office quirks you witnessed and one fake bluff.
+P08291 [two_truths_and_a_lie] Theme: Unmuted legends. Confess two real meeting bloopers from work and one fake disaster you invented.
+P08292 [two_truths_and_a_lie] Theme: Office disasters. Share two real workplace emails or meetings that went sideways and one smooth lie.
 P08293 [two_truths_and_a_lie] Describe three meetings with strangers you never saw again, two real and one imagined. The table picks your invention.
 P08294 [two_truths_and_a_lie] Theme: Random hobbies you bought full gear for and abandoned within three weeks. Share two real quests and one bluff.
-P08295 [two_truths_and_a_lie] Theme: Random phases & abandoned hobbies — two things you actually got obsessed with once and one clever fake. Room guesses!
-P08296 [two_truths_and_a_lie] Theme: Ridiculous excuses that worked — two absurd alibis someone actually bought without questioning, plus one pure bluff. 20s to vote out the lie!
-P08297 [two_truths_and_a_lie] Theme: Chain-reaction disasters — two real stories where one tiny mistake spiraled out of control, and one absurd invention. Room gets 20s to cross-examine before voting.
-P08298 [two_truths_and_a_lie] Theme: 2 AM video rabbit holes — pitch two absurd tutorials you actually watched and one totally fake clip.
+P08295 [two_truths_and_a_lie] Theme: Random phases & abandoned hobbies, two things you actually got obsessed with once and one clever fake. Room guesses!
+P08296 [two_truths_and_a_lie] Theme: Ridiculous excuses that worked, two absurd alibis someone actually bought without questioning, plus one pure bluff. 20s to vote out the lie!
+P08297 [two_truths_and_a_lie] Theme: Chain-reaction disasters, two real stories where one tiny mistake spiraled out of control, and one absurd invention. Room gets 20s to cross-examine before voting.
+P08298 [two_truths_and_a_lie] Theme: 2 AM video rabbit holes. Pitch two absurd tutorials you actually watched and one totally fake clip.
 P08299 [two_truths_and_a_lie] Theme: Completely absurd things that happened at your earliest part-time jobs or internships. Share two true ones and one bluff.
-P08300 [two_truths_and_a_lie] Theme: Household treaties — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} state two real weird compromises they signed off on and one absurd fake rule. Grill and vote!
-P08301 [two_truths_and_a_lie] Theme: absurd travel mishaps as a couple — each pair pitches two real disasters and one convincing lie.
-P08302 [two_truths_and_a_lie] Theme: funniest domestic disagreements with {partner_name} — drop two real debates and one absurd bluff.
-P08303 [two_truths_and_a_lie] Theme: Detours gone sideways — two real stories where a simple errand took an absurd twist, plus one pure invention. Table gets 20s to grill you before voting.
-P08304 [two_truths_and_a_lie] Theme: Spontaneous dares you actually accepted on the spot. Give two true tales and one total bluff—the room gets one follow-up question total.
+P08300 [two_truths_and_a_lie] Theme: Household treaties, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} state two real weird compromises they signed off on and one absurd fake rule. Grill and vote!
+P08301 [two_truths_and_a_lie] Theme: absurd travel mishaps as a couple, each pair pitches two real disasters and one convincing lie.
+P08302 [two_truths_and_a_lie] Theme: funniest domestic disagreements with {partner_name}. Drop two real debates and one absurd bluff.
+P08303 [two_truths_and_a_lie] Theme: Detours gone sideways, two real stories where a simple errand took an absurd twist, plus one pure invention. Table gets 20s to grill you before voting.
+P08304 [two_truths_and_a_lie] Theme: Spontaneous dares you actually accepted on the spot. Give two true tales and one total bluff, the room gets one follow-up question total.
 P08305 [two_truths_and_a_lie] Theme: stuff you packed by accident. Share two real items and one lie. The group may ask what you meant to pack before choosing.
 P08306 [two_truths_and_a_lie] Theme: Strange skills you learned completely by accident. Deliver two facts and one slick lie.
-P08307 [two_truths_and_a_lie] Theme: most awkward accidental waves or greetings — share two true stories and one smooth lie.
-P08308 [two_truths_and_a_lie] Theme: accidental public spotlights you wanted to vanish from — two real stories and one fabricated flop.
+P08307 [two_truths_and_a_lie] Theme: most awkward accidental waves or greetings. Share two true stories and one smooth lie.
+P08308 [two_truths_and_a_lie] Theme: accidental public spotlights you wanted to vanish from, two real stories and one fabricated flop.
 P08309 [two_truths_and_a_lie] Theme: Things you have accidentally won. Share two true wins and a bluff so ordinary the table might believe it.
 P08310 [two_truths_and_a_lie] Theme: Chaotic early usernames, goofy email handles, or fan accounts you once ran. Share two truths and one bluff.
 P08311 [two_truths_and_a_lie] Theme: Life advice that sounded completely wrong at first and later proved painfully accurate. Share two real pieces and one bluff.
 P08312 [two_truths_and_a_lie] Theme: Playful bragging rights. Give two genuine odd achievements and one sneaky fake.
-P08313 [two_truths_and_a_lie] Theme: Unmarked places — two real cool hidden cafes or lanes you stumbled across by chance, plus one total bluff. 20s to spot the lie!
-P08314 [two_truths_and_a_lie] Theme: First ten minutes across the table — reveal two real unexpected quirks that charmed you fast and one fake bluff.
-P08315 [two_truths_and_a_lie] Theme: mysterious shortcuts — share two true unexpected places you stumbled across and one slick invented bluff.
-P08316 [two_truths_and_a_lie] Theme: smooth vanishing acts — share two real times you quietly slipped out unnoticed and one clever decoy.
-P08317 [two_truths_and_a_lie] Theme: Times you vanished unexpectedly. {player_name}, share two true disappearing acts and one lie — detectives pick which detail sounds too polished.
+P08313 [two_truths_and_a_lie] Theme: Unmarked places, two real cool hidden cafes or lanes you stumbled across by chance, plus one total bluff. 20s to spot the lie!
+P08314 [two_truths_and_a_lie] Theme: First ten minutes across the table. Reveal two real unexpected quirks that charmed you fast and one fake bluff.
+P08315 [two_truths_and_a_lie] Theme: mysterious shortcuts. Share two true unexpected places you stumbled across and one slick invented bluff.
+P08316 [two_truths_and_a_lie] Theme: smooth vanishing acts. Share two real times you quietly slipped out unnoticed and one clever decoy.
+P08317 [two_truths_and_a_lie] Theme: Times you vanished unexpectedly. {player_name}, share two true disappearing acts and one lie, detectives pick which detail sounds too polished.
 P08318 [two_truths_and_a_lie] Theme: Regular activities you've treated as if scores were being kept. Give two real examples and one bluff. Tell the group how you awarded the points.
 P08319 [two_truths_and_a_lie] Theme: Everyday habits, books, or weekend activities you used to overlook that now recharge your mood. Share two true shifts and one bluff.
 P08320 [two_truths_and_a_lie] Theme: Sounds that used to travel through your family home. Describe two real noises and one invented noise. {target_name}, add details only after the room votes.
 P08321 [two_truths_and_a_lie] Theme: harmless mysterious things you noticed through a window. Give two real ones and one invented one. Keep names and addresses out of it.
-P08322 [two_truths_and_a_lie] Theme: Tiny social loops your brain replays — admit two real harmless moments you overthought for days and one fake bluff worry.
-P08323 [two_truths_and_a_lie] Theme: Reckless last-second leaps that somehow ended in victory. Drop two real adrenaline wins and one sly fake—room grills you for 15 seconds.
-P08324 [two_truths_and_a_lie] Theme: Friendship rules you quietly invented as an adult — reveal two real boundaries you hold firm and one fake bluff.
+P08322 [two_truths_and_a_lie] Theme: Tiny social loops your brain replays, admit two real harmless moments you overthought for days and one fake bluff worry.
+P08323 [two_truths_and_a_lie] Theme: Reckless last-second leaps that somehow ended in victory. Drop two real adrenaline wins and one sly fake; room grills you for 15 seconds.
+P08324 [two_truths_and_a_lie] Theme: Friendship rules you quietly invented as an adult. Reveal two real boundaries you hold firm and one fake bluff.
 P08325 [two_truths_and_a_lie] Theme: Unusual hobbies, clubs, or weekend gigs you tried once as an adult. Share two real ones and one believable bluff.
-P08326 [two_truths_and_a_lie] Theme: Unexplained plot twists from your adult life that still sound fake. Deliver two real moments and one sharp bluff—cross-examination lasts 20 seconds.
+P08326 [two_truths_and_a_lie] Theme: Unexplained plot twists from your adult life that still sound fake. Deliver two real moments and one sharp bluff, cross-examination lasts 20 seconds.
 P08327 [two_truths_and_a_lie] Theme: Decisions you made terrified that turned out to be the smartest turn of your adult life. Share two true stories and one bluff.
 P08328 [two_truths_and_a_lie] Theme: Hidden adult talents. Drop two genuine skills and one totally invented flex.
-P08329 [two_truths_and_a_lie] Theme: hilariously expensive adult mistakes you swore taught you a lesson — two real regrets and one fake one.
-P08330 [two_truths_and_a_lie] Theme: Fake grown-up era — share two real times you totally winged adulthood and one invented disaster.
-P08331 [two_truths_and_a_lie] Theme: bold couple twists — {player_name} and {target_name}, share two real unpredictable adventures together and one clever bluff.
-P08332 [two_truths_and_a_lie] Theme: Unexpected plot twists from your couple adventures. Each pair presents two true moments and one slick bluff—other couples vote together.
+P08329 [two_truths_and_a_lie] Theme: hilariously expensive adult mistakes you swore taught you a lesson, two real regrets and one fake one.
+P08330 [two_truths_and_a_lie] Theme: Fake grown-up era. Share two real times you totally winged adulthood and one invented disaster.
+P08331 [two_truths_and_a_lie] Theme: bold couple twists, {player_name} and {target_name}, share two real unpredictable adventures together and one clever bluff.
+P08332 [two_truths_and_a_lie] Theme: Unexpected plot twists from your couple adventures. Each pair presents two true moments and one slick bluff, other couples vote together.
 P08333 [two_truths_and_a_lie] Theme: Unexpected travel detours or lost-item adventures. Tell two true tales and one fake twist.
 P08334 [two_truths_and_a_lie] Theme: Small pieces of good advice you initially ignored. Share two real examples and one invented one. The table guesses which advice you never got.
 P08335 [two_truths_and_a_lie] Theme: Totally chaotic surprises that flipped a normal afternoon upside down. Pitch two real stories and one wild bluff with zero giggles.
-P08336 [two_truths_and_a_lie] Theme: unhinged hangouts — share two real chaotic afternoons with friends and one invented plot twist.
+P08336 [two_truths_and_a_lie] Theme: unhinged hangouts. Share two real chaotic afternoons with friends and one invented plot twist.
 P08337 [two_truths_and_a_lie] Theme: Hard conversations you and {partner_name} dreaded beforehand that left you closer afterward. Share two real ones and one bluff.
 P08338 [two_truths_and_a_lie] Theme: Beliefs or opinions you stubbornly defended two years ago that you completely reversed later. Share two real shifts and one bluff.
 P08339 [two_truths_and_a_lie] Theme: shopping substitutions you agreed to without looking too closely. Offer two real compromises and one bluff. The group gives each a disappointed review before voting.
-P08340 [two_truths_and_a_lie] Theme: Secret solo studying — share two true times you studied ahead quietly and one convincing fake claim.
-P08341 [two_truths_and_a_lie] Theme: real alibis that sounded suspicious — tell two truths and one lie without giving away your poker face.
-P08342 [two_truths_and_a_lie] Theme: secret alibis — share two true sneaky excuses that actually worked and one convincing fake.
+P08340 [two_truths_and_a_lie] Theme: Secret solo studying. Share two true times you studied ahead quietly and one convincing fake claim.
+P08341 [two_truths_and_a_lie] Theme: real alibis that sounded suspicious. Tell two truths and one lie without giving away your poker face.
+P08342 [two_truths_and_a_lie] Theme: secret alibis. Share two true sneaky excuses that actually worked and one convincing fake.
 P08343 [two_truths_and_a_lie] Theme: Projects you almost tossed into the bin halfway through before finishing them and feeling weirdly proud. Share two true ones and one bluff.
-P08344 [two_truths_and_a_lie] Theme: Almost caught — two real moments you narrowly slipped past trouble and one slick fake. Group interrogates and votes!
-P08345 [two_truths_and_a_lie] Theme: Small timing twists that altered your path — share two real evening choices that sparked big ripple effects and one fake bluff.
-P08346 [two_truths_and_a_lie] Theme: Unexpected turns from your own history with {target_name}. Share two true surprises and one invented twist—let {target_name} guess which one you altered.
+P08344 [two_truths_and_a_lie] Theme: Almost caught, two real moments you narrowly slipped past trouble and one slick fake. Group interrogates and votes!
+P08345 [two_truths_and_a_lie] Theme: Small timing twists that altered your path. Share two real evening choices that sparked big ripple effects and one fake bluff.
+P08346 [two_truths_and_a_lie] Theme: Unexpected turns from your own history with {target_name}. Share two true surprises and one invented twist, let {target_name} guess which one you altered.
 P08347 [two_truths_and_a_lie] Theme: dating style. {player_name}, share two real things that always win you over on a date and one playful decoy.
 P08348 [two_truths_and_a_lie] Theme: Skills or ambitions on your five-year list. Share two real goals and one clever decoy.
-P08349 [two_truths_and_a_lie] Theme: anniversary plot twists — {couple_1_player_1} & {couple_1_player_2} test {couple_2_player_1} & {couple_2_player_2} with two real surprises and one clever lie.
+P08349 [two_truths_and_a_lie] Theme: anniversary plot twists, {couple_1_player_1} & {couple_1_player_2} test {couple_2_player_1} & {couple_2_player_2} with two real surprises and one clever lie.
 P08350 [two_truths_and_a_lie] Theme: Small things you used to roll your eyes at and now enjoy. Offer two real turnarounds and one bluff. The table guesses which you still find annoying.
 P08351 [two_truths_and_a_lie] Theme: Very unlikely things a classmate had in their bag. Describe two real finds and one invented one. Use descriptions that leave people anonymous.
 P08352 [two_truths_and_a_lie] Theme: suspiciously specific small objects you've returned to their owners. Give two truths and a lie without naming anybody. The group gets one question about the item.
@@ -361,293 +361,293 @@ P08355 [two_truths_and_a_lie] Theme: First-apartment disasters. Share two real h
 P08356 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about cycle races, flat tires, or muddy puddles!
 P08357 [two_truths_and_a_lie] Theme: Unforgettable roommate or flatshare plot twists from earlier apartments. Share two true ones and one bluff.
 P08358 [two_truths_and_a_lie] Theme: Unforgettable quirks from apartments or roommates you survived in your early twenties. Share two true stories and one bluff.
-P08360 [two_truths_and_a_lie] Theme: Appliance feuds — each couple shares two real battles with a household machine and one fake one.
+P08360 [two_truths_and_a_lie] Theme: Appliance feuds, each couple shares two real battles with a household machine and one fake one.
 P08361 [two_truths_and_a_lie] Theme: {player_name}, drop two truths and one bluff about mall-arcade glitches, claw-machine heartbreak, or food-court dares!
-P08362 [two_truths_and_a_lie] Theme: sneaky habits nobody catches — share two real quirks you hide around crowds and one clever decoy.
-P08363 [two_truths_and_a_lie] Theme: Cool random objects you actually found outdoors or around the house. Share two real finds and one sneaky fake—room guesses!
+P08362 [two_truths_and_a_lie] Theme: sneaky habits nobody catches. Share two real quirks you hide around crowds and one clever decoy.
+P08363 [two_truths_and_a_lie] Theme: Cool random objects you actually found outdoors or around the house. Share two real finds and one sneaky fake; room guesses!
 P08364 [two_truths_and_a_lie] Theme: Inventive ways you got around a word you forgot in public. Give two true workarounds and one bluff.
 P08365 [two_truths_and_a_lie] Theme: Small wins no one around you noticed. Give two real ones and one bluff. The table picks the only time you weren't quietly pleased.
-P08366 [two_truths_and_a_lie] Theme: Art-and-craft disasters — {player_name} reveals two true glitter, paint, or clay blunders and one made-up craft fail.
+P08366 [two_truths_and_a_lie] Theme: Art-and-craft disasters, {player_name} reveals two true glitter, paint, or clay blunders and one made-up craft fail.
 P08367 [two_truths_and_a_lie] Theme: ridiculous ways you protected a favorite snack. Make two true claims and one bluff. The table can ask if the snack survived.
 P08368 [two_truths_and_a_lie] Theme: Everyday things you asked about more gently once you understood them. Two true examples and one bluff. Use only details you want to explain.
 P08369 [two_truths_and_a_lie] Theme: things you've found in a pocket after forgetting about them. Share two real finds and one believable fake. The group can ask one question before guessing.
-P08370 [two_truths_and_a_lie] Theme: Smooth moments gone sideways — share two awkward attempts to impress a crush and one made-up lie.
-P08371 [two_truths_and_a_lie] Theme: early dating heroics — {player_name} shares two true clumsy attempts to impress {target_name} and one totally invented fail.
+P08370 [two_truths_and_a_lie] Theme: Smooth moments gone sideways. Share two awkward attempts to impress a crush and one made-up lie.
+P08371 [two_truths_and_a_lie] Theme: early dating heroics, {player_name} shares two true clumsy attempts to impress {target_name} and one totally invented fail.
 P08372 [two_truths_and_a_lie] Theme: {player_name}, pitch two true tales and one bluff about saving attendance, hall-pass escapes, or canteen races!
 P08373 [two_truths_and_a_lie] Theme: Weirdest mystery finds in a backyard or attic. Share two real discoveries and one bluff, then let the table cross-examine you for 15 seconds.
-P08374 [two_truths_and_a_lie] Theme: Club-audition confessions — {player_name}, share two real awkward tryout moments and one total bluff.
-P08375 [two_truths_and_a_lie] Theme: Talent-contest audition curveballs — share two real onstage quirks you tried or witnessed and one bluff.
-P08376 [two_truths_and_a_lie] Theme: Interview panics — tell two authentic awkward answers you gave under pressure and one invented lie.
+P08374 [two_truths_and_a_lie] Theme: Club-audition confessions, {player_name}, share two real awkward tryout moments and one total bluff.
+P08375 [two_truths_and_a_lie] Theme: Talent-contest audition curveballs. Share two real onstage quirks you tried or witnessed and one bluff.
+P08376 [two_truths_and_a_lie] Theme: Interview panics. Tell two authentic awkward answers you gave under pressure and one invented lie.
 P08377 [two_truths_and_a_lie] {player_name}, Theme: Disastrous autocorrect sends to the wrong contact. Two true horrors, one bluff.
-P08378 [two_truths_and_a_lie] Theme: wildest autocorrect typos you ever sent — give two real disasters and one convincing bluff.
+P08378 [two_truths_and_a_lie] Theme: wildest autocorrect typos you ever sent. Give two real disasters and one convincing bluff.
 P08379 [two_truths_and_a_lie] Theme: Objects you have awarded yourself for something nobody else would track. Give two true trophies and one fictional one.
-P08380 [two_truths_and_a_lie] Theme: Subtle first-date tells that gave everything away — {player_name} reveals two real clues they noticed early and one fake bluff.
+P08380 [two_truths_and_a_lie] Theme: Subtle first-date tells that gave everything away, {player_name} reveals two real clues they noticed early and one fake bluff.
 P08381 [two_truths_and_a_lie] Theme: Awkward misunderstandings you and {partner_name} handled way better this year than in year one. Share two true ones and one bluff.
 P08382 [two_truths_and_a_lie] Theme: Awkward or funny bloopers from your earliest months with {partner_name}. Share two real stories and one bluff.
-P08383 [two_truths_and_a_lie] Theme: clever covers — share two real times you talked your way out of an awkward moment and one invented bluff.
-P08384 [two_truths_and_a_lie] Theme: Early-date lore — each couple shares two true awkward early moments and one clever decoy.
-P08385 [two_truths_and_a_lie] Theme: Early-date fumbles — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pitch two real awkward outings and one fake twist. Rival pair guesses the bluff!
-P08386 [two_truths_and_a_lie] Theme: silent elevator moments — share two real awkward rides and one unbelievable bluff.
-P08387 [two_truths_and_a_lie] Theme: Quiet sibling loyalty moments — {player_name} shares two real times family had each other's back and one bluff.
-P08388 [two_truths_and_a_lie] Theme: secret house rules — {couple_1_player_1} & {couple_1_player_2} tell two real rules and one bluff, then {couple_2_player_1} & {couple_2_player_2} answer back.
+P08383 [two_truths_and_a_lie] Theme: clever covers. Share two real times you talked your way out of an awkward moment and one invented bluff.
+P08384 [two_truths_and_a_lie] Theme: Early-date lore, each couple shares two true awkward early moments and one clever decoy.
+P08385 [two_truths_and_a_lie] Theme: Early-date fumbles, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pitch two real awkward outings and one fake twist. Rival pair guesses the bluff!
+P08386 [two_truths_and_a_lie] Theme: silent elevator moments. Share two real awkward rides and one unbelievable bluff.
+P08387 [two_truths_and_a_lie] Theme: Quiet sibling loyalty moments, {player_name} shares two real times family had each other's back and one bluff.
+P08388 [two_truths_and_a_lie] Theme: secret house rules, {couple_1_player_1} & {couple_1_player_2} tell two real rules and one bluff, then {couple_2_player_1} & {couple_2_player_2} answer back.
 P08389 [two_truths_and_a_lie] Theme: Objects that made their way back to you unexpectedly. Tell two real returns and one bluff. Let the table guess the one you never saw again.
-P08390 [two_truths_and_a_lie] Theme: Signals you read completely backwards — share two real cringey misreads in dating or friendship and one fake bluff.
-P08391 [two_truths_and_a_lie] Theme: unexpected backyard finds — share two real odd things you spotted outdoors and one slick bluff.
+P08390 [two_truths_and_a_lie] Theme: Signals you read completely backwards. Share two real cringey misreads in dating or friendship and one fake bluff.
+P08391 [two_truths_and_a_lie] Theme: unexpected backyard finds. Share two real odd things you spotted outdoors and one slick bluff.
 P08392 [two_truths_and_a_lie] Two truths and a lie: things you broke and repaired badly. Invented claims are fine if the real ones are private.
-P08393 [two_truths_and_a_lie] Theme: Unsolved mini-mysteries — share two real baffling moments with zero explanation and one slick bluff. 15s to grill, then vote!
-P08394 [two_truths_and_a_lie] Theme: odd things that set off a bag check — give two real culprits and one wild invention.
-P08395 [two_truths_and_a_lie] Theme: Gully-cricket legends — share two real unbelievable catches or lost-ball moments and one fake highlight.
-P08396 [two_truths_and_a_lie] Theme: Homemade DIY inventions — {selected_subgroup} each share two real things repaired with tape or rubber bands and one fake hack.
-P08397 [two_truths_and_a_lie] Theme: unhinged situations you barely talked your way out of — share two real escapes and one smooth bluff.
-P08398 [two_truths_and_a_lie] Theme: Cold-war roommate standoffs over tiny comforts — reveal two real thermostat or shelf battles and one fake bluff.
+P08393 [two_truths_and_a_lie] Theme: Unsolved mini-mysteries. Share two real baffling moments with zero explanation and one slick bluff. 15s to grill, then vote!
+P08394 [two_truths_and_a_lie] Theme: odd things that set off a bag check. Give two real culprits and one wild invention.
+P08395 [two_truths_and_a_lie] Theme: Gully-cricket legends. Share two real unbelievable catches or lost-ball moments and one fake highlight.
+P08396 [two_truths_and_a_lie] Theme: Homemade DIY inventions, {selected_subgroup} each share two real things repaired with tape or rubber bands and one fake hack.
+P08397 [two_truths_and_a_lie] Theme: unhinged situations you barely talked your way out of. Share two real escapes and one smooth bluff.
+P08398 [two_truths_and_a_lie] Theme: Cold-war roommate standoffs over tiny comforts. Reveal two real thermostat or shelf battles and one fake bluff.
 P08399 [two_truths_and_a_lie] Theme: Silly things you collected in a shoebox under your bed as a kid. Share two real treasures and one believable bluff.
 P08400 [two_truths_and_a_lie] Theme: Things you found that belonged to someone else. Describe two real discoveries and one fake discovery. The room guesses which owner you made up.
-P08401 [two_truths_and_a_lie] Theme: puzzles or mysteries you solved unexpectedly — share two truths and one lie with your best detective face.
-P08402 [two_truths_and_a_lie] Theme: Public social bets you actually honored — each player in {selected_subgroup} shares two real daring wagers and one fake bluff.
+P08401 [two_truths_and_a_lie] Theme: puzzles or mysteries you solved unexpectedly. Share two truths and one lie with your best detective face.
+P08402 [two_truths_and_a_lie] Theme: Public social bets you actually honored, each player in {selected_subgroup} shares two real daring wagers and one fake bluff.
 P08403 [two_truths_and_a_lie] Theme: Rejections or missed plans that unexpectedly rerouted you somewhere better. Share two real detours and one bluff.
-P08404 [two_truths_and_a_lie] Theme: Eerie timing or jaw-dropping plot twists from your twenties or beyond. Two truths, one decoy—trust nobody here.
+P08404 [two_truths_and_a_lie] Theme: Eerie timing or jaw-dropping plot twists from your twenties or beyond. Two truths, one decoy, trust nobody here.
 P08405 [two_truths_and_a_lie] Theme: Big life pivots. Name two decisions that changed everything and one fake detour.
-P08406 [two_truths_and_a_lie] Theme: Canteen order blunders in public — tell two real embarrassing tray or bill moments and one fake bluff.
+P08406 [two_truths_and_a_lie] Theme: Canteen order blunders in public. Tell two real embarrassing tray or bill moments and one fake bluff.
 P08407 [two_truths_and_a_lie] {player_name}, Theme: Wild group-trip bill-splitting drama. Share two truths and one bold bluff.
 P08408 [two_truths_and_a_lie] Theme: Embarrassing usernames or profile bios from your early internet era. Give two real ones and one bluff.
-P08409 [two_truths_and_a_lie] Theme: Unsolved campus or colony rumors — {player_name} reveals two real bizarre legends everyone whispered and one bluff.
-P08410 [two_truths_and_a_lie] Theme: bizarre lost-and-found moments — share two real odd objects you found or misplaced and one clever bluff.
-P08411 [two_truths_and_a_lie] Theme: Unbelievable coincidences — share two bizarre true stories and one pure fever-dream bluff. Room votes the fake!
-P08412 [two_truths_and_a_lie] Theme: First-date comedy — share two real bizarre first-date moments and one smooth bluff the room has to spot.
-P08413 [two_truths_and_a_lie] Theme: Secondhand legends — pitch two real bizarre thrift-store finds and one completely invented treasure.
-P08414 [two_truths_and_a_lie] Theme: bizarre first-date disasters you still laugh about — share two real flops and one believable bluff.
-P08415 [two_truths_and_a_lie] Theme: bizarre first-date stories — drop two painful realities and one hilariously fake twist.
-P08416 [two_truths_and_a_lie] Theme: Bizarre stranger encounters that felt straight out of a sitcom thriller. Pitch two real ones and one fake—let the table interrogate you.
+P08409 [two_truths_and_a_lie] Theme: Unsolved campus or colony rumors, {player_name} reveals two real bizarre legends everyone whispered and one bluff.
+P08410 [two_truths_and_a_lie] Theme: bizarre lost-and-found moments. Share two real odd objects you found or misplaced and one clever bluff.
+P08411 [two_truths_and_a_lie] Theme: Unbelievable coincidences. Share two bizarre true stories and one pure fever-dream bluff. Room votes the fake!
+P08412 [two_truths_and_a_lie] Theme: First-date comedy. Share two real bizarre first-date moments and one smooth bluff the room has to spot.
+P08413 [two_truths_and_a_lie] Theme: Secondhand legends. Pitch two real bizarre thrift-store finds and one completely invented treasure.
+P08414 [two_truths_and_a_lie] Theme: bizarre first-date disasters you still laugh about. Share two real flops and one believable bluff.
+P08415 [two_truths_and_a_lie] Theme: bizarre first-date stories. Drop two painful realities and one hilariously fake twist.
+P08416 [two_truths_and_a_lie] Theme: Bizarre stranger encounters that felt straight out of a sitcom thriller. Pitch two real ones and one fake, let the table interrogate you.
 P08417 [two_truths_and_a_lie] Theme: bizarre job interviews or workplace mishaps. Share two real memories and one smooth bluff.
-P08418 [two_truths_and_a_lie] Theme: Name blankouts — confess two real times you forgot an obvious name and one invented bluff.
-P08419 [two_truths_and_a_lie] Theme: Bold risks you pulled off with zero safety net. Share two real gambles and one slick lie—the room votes blind.
-P08420 [two_truths_and_a_lie] Theme: Wildest spontaneous decisions you pulled off with zero planning. Pitch two real gambles and one clever lie—blind vote decides.
-P08421 [two_truths_and_a_lie] Theme: Spooky harmless coincidences that actually made you blink twice. Give two true tales and one bluff—the table gets 15 seconds to grill you.
+P08418 [two_truths_and_a_lie] Theme: Name blankouts. Confess two real times you forgot an obvious name and one invented bluff.
+P08419 [two_truths_and_a_lie] Theme: Bold risks you pulled off with zero safety net. Share two real gambles and one slick lie, the room votes blind.
+P08420 [two_truths_and_a_lie] Theme: Wildest spontaneous decisions you pulled off with zero planning. Pitch two real gambles and one clever lie, blind vote decides.
+P08421 [two_truths_and_a_lie] Theme: Spooky harmless coincidences that actually made you blink twice. Give two true tales and one bluff, the table gets 15 seconds to grill you.
 P08422 [two_truths_and_a_lie] Theme: Unexpected reasons a path or stairwell was blocked. Tell two real reasons you saw and one invented one, then let this table guess.
-P08423 [two_truths_and_a_lie] Theme: Double-date fiascos — each couple pitches two real travel bloopers and one smooth lie for the rivals to catch.
-P08424 [two_truths_and_a_lie] Theme: Bluffed my way through — give two moments you improvised like a total pro and one complete lie.
-P08425 [two_truths_and_a_lie] Theme: Hilariously confident early-twenties blunders — tell two real questionable choices you actually made and one fake story.
-P08426 [two_truths_and_a_lie] Theme: wildest travel-day blunders together — each couple drops two real stories and one smooth lie.
+P08423 [two_truths_and_a_lie] Theme: Double-date fiascos, each couple pitches two real travel bloopers and one smooth lie for the rivals to catch.
+P08424 [two_truths_and_a_lie] Theme: Bluffed my way through. Give two moments you improvised like a total pro and one complete lie.
+P08425 [two_truths_and_a_lie] Theme: Hilariously confident early-twenties blunders. Tell two real questionable choices you actually made and one fake story.
+P08426 [two_truths_and_a_lie] Theme: wildest travel-day blunders together, each couple drops two real stories and one smooth lie.
 P08427 [two_truths_and_a_lie] Theme: Bold life pivots, impulse bookings, or sudden career turns you made in your twenties. Share two real turns and one bluff.
-P08428 [two_truths_and_a_lie] Theme: Presentation chaos — pitch two real last-minute slideshow rescues and one bold fabrication.
-P08429 [two_truths_and_a_lie] Theme: Bold harmless secrets you kept hidden for over a year. Deliver two real confessions and one sharp bluff—cross-examination lasts 20 seconds.
-P08430 [two_truths_and_a_lie] Theme: Bold last-second detours you actually pulled off after dark. Share two real tales and one razor-sharp fake—table cross-examines you.
+P08428 [two_truths_and_a_lie] Theme: Presentation chaos. Pitch two real last-minute slideshow rescues and one bold fabrication.
+P08429 [two_truths_and_a_lie] Theme: Bold harmless secrets you kept hidden for over a year. Deliver two real confessions and one sharp bluff, cross-examination lasts 20 seconds.
+P08430 [two_truths_and_a_lie] Theme: Bold last-second detours you actually pulled off after dark. Share two real tales and one razor-sharp fake, table cross-examines you.
 P08431 [two_truths_and_a_lie] Theme: Bold romantic gestures. Offer two real dates or surprises and one tall tale.
-P08432 [two_truths_and_a_lie] Theme: Bold date wishes — {player_name} pitches two real romantic scenarios pictured with {partner_name} and one wild fake decoy. Spot the bluff!
+P08432 [two_truths_and_a_lie] Theme: Bold date wishes, {player_name} pitches two real romantic scenarios pictured with {partner_name} and one wild fake decoy. Spot the bluff!
 P08433 [two_truths_and_a_lie] Theme: Bold romantic gestures you have pulled off or secretly want to try. Share two true ones and one decoy for the table to guess.
-P08434 [two_truths_and_a_lie] Theme: Bold hairstyle or fashion phases you proudly defended — give two real looks you wore in public and one fake bluff.
-P08435 [two_truths_and_a_lie] Theme: Improvising past science judges — {player_name} reveals two real bold explanations they invented on the spot and one fake bluff.
-P08436 [two_truths_and_a_lie] Theme: Roommate folklore — share two hilarious real household mysteries and one bold bluff for the table.
-P08437 [two_truths_and_a_lie] Theme: terrible roommate habits you survived — share two real nightmares and one bold bluff.
-P08438 [two_truths_and_a_lie] Theme: Boldest spontaneous yeses that completely flipped your week. Drop two facts and one wild decoy—defend your poker face!
+P08434 [two_truths_and_a_lie] Theme: Bold hairstyle or fashion phases you proudly defended. Give two real looks you wore in public and one fake bluff.
+P08435 [two_truths_and_a_lie] Theme: Improvising past science judges, {player_name} reveals two real bold explanations they invented on the spot and one fake bluff.
+P08436 [two_truths_and_a_lie] Theme: Roommate folklore. Share two hilarious real household mysteries and one bold bluff for the table.
+P08437 [two_truths_and_a_lie] Theme: terrible roommate habits you survived. Share two real nightmares and one bold bluff.
+P08438 [two_truths_and_a_lie] Theme: Boldest spontaneous yeses that completely flipped your week. Drop two facts and one wild decoy, defend your poker face!
 P08440 [two_truths_and_a_lie] Theme: Foods, books, or routines you disliked as a youngster and genuinely enjoy today. Share two real shifts and one bluff.
 P08441 [two_truths_and_a_lie] Theme: Notes in things you bought or borrowed. Give two real discoveries and one bluff. The room guesses which note nobody left.
-P08442 [two_truths_and_a_lie] Theme: Unusual bosses — give two true quirks of people you worked for and one you made up.
+P08442 [two_truths_and_a_lie] Theme: Unusual bosses. Give two true quirks of people you worked for and one you made up.
 P08443 [two_truths_and_a_lie] Theme: Oddly specific household gadgets you bought enthusiastically and used twice. Two truths and one bluff.
-P08444 [two_truths_and_a_lie] Theme: hilariously misjudged gifts you bought or received — tell two real ones and one fake.
-P08445 [two_truths_and_a_lie] Theme: Break-time snack negotiations — tell two real clever canteen trades or combo swaps you pulled off and one fake bluff.
+P08444 [two_truths_and_a_lie] Theme: hilariously misjudged gifts you bought or received. Tell two real ones and one fake.
+P08445 [two_truths_and_a_lie] Theme: Break-time snack negotiations. Tell two real clever canteen trades or combo swaps you pulled off and one fake bluff.
 P08446 [two_truths_and_a_lie] Theme: Values or rules you promised yourself you would never break. {player_name}, tell two true ones and one believable lie.
-P08447 [two_truths_and_a_lie] Theme: Quiet deal-breakers nobody guesses about you — reveal two real traits that changed how you felt about someone and one bluff.
+P08447 [two_truths_and_a_lie] Theme: Quiet deal-breakers nobody guesses about you. Reveal two real traits that changed how you felt about someone and one bluff.
 P08448 [two_truths_and_a_lie] Theme: Things we broke together. {couple_1_player_1} and {couple_1_player_2} give two truths and one bluff for {couple_2_player_1} and {couple_2_player_2} to catch, then swap.
-P08449 [two_truths_and_a_lie] Theme: Signs you ignored — share two real posted rules you broke in a small way and one you only invented.
-P08450 [two_truths_and_a_lie] Theme: Budgeting vows broken by pure optimism — {player_name} reveals two real splurge moments and one fake bluff.
+P08449 [two_truths_and_a_lie] Theme: Signs you ignored. Share two real posted rules you broke in a small way and one you only invented.
+P08450 [two_truths_and_a_lie] Theme: Budgeting vows broken by pure optimism, {player_name} reveals two real splurge moments and one fake bluff.
 P08451 [two_truths_and_a_lie] Theme: Things you kept long after they stopped working. Tell two true stories and one bluff. The table picks the broken item you never owned.
-P08452 [two_truths_and_a_lie] Theme: unexpected encounters — share two real surprising brushes with wild characters or celebrities and one smooth bluff.
-P08453 [two_truths_and_a_lie] Theme: Fun dream experiences on your couple bucket list with {partner_name}—two you genuinely want soon, and one goofy bluff.
+P08452 [two_truths_and_a_lie] Theme: unexpected encounters. Share two real surprising brushes with wild characters or celebrities and one smooth bluff.
+P08453 [two_truths_and_a_lie] Theme: Fun dream experiences on your couple bucket list with {partner_name}, two you genuinely want soon, and one goofy bluff.
 P08454 [two_truths_and_a_lie] Theme: Odd things you have collected or tried to build. Share two true items and one believable bluff.
-P08455 [two_truths_and_a_lie] Theme: Unplanned cafeteria table disasters — {selected_subgroup} picks a speaker for two real canteen spill stories and one bluff.
+P08455 [two_truths_and_a_lie] Theme: Unplanned cafeteria table disasters, {selected_subgroup} picks a speaker for two real canteen spill stories and one bluff.
 P08456 [two_truths_and_a_lie] Theme: chaotic cafeteria legends. Share two true moments and one bluff; see who cracks your poker face.
-P08457 [two_truths_and_a_lie] Theme: Podium pressure confessions — {player_name} shares two real debate rounds that seriously tested their calm and one fake bluff.
-P08458 [two_truths_and_a_lie] Theme: times you walked out calmly from total chaos — pitch two truths and one lie like a master strategist.
+P08457 [two_truths_and_a_lie] Theme: Podium pressure confessions, {player_name} shares two real debate rounds that seriously tested their calm and one fake bluff.
+P08458 [two_truths_and_a_lie] Theme: times you walked out calmly from total chaos. Pitch two truths and one lie like a master strategist.
 P08459 [two_truths_and_a_lie] Theme: Small plans you were glad fell through. Share two real cancellations and one invented one. End each with what you got to do instead.
-P08460 [two_truths_and_a_lie] Theme: Unsolved detours — two real moments you stumbled onto something unexpected you still cannot explain, and one clever bluff. 20s of rapid grilling before the vote!
+P08460 [two_truths_and_a_lie] Theme: Unsolved detours, two real moments you stumbled onto something unexpected you still cannot explain, and one clever bluff. 20s of rapid grilling before the vote!
 P08461 [two_truths_and_a_lie] Theme: Eerie coincidences or creepy-funny moments you still cannot explain. Deliver two real tales and one believable fake.
 P08462 [two_truths_and_a_lie] Theme: Unexpected moments that changed your career, city, or outlook overnight. Two real turning points and one believable bluff.
 P08463 [two_truths_and_a_lie] Theme: unexpected career twists. Share two real job stories and one believable fabrication for table voting.
 P08464 [two_truths_and_a_lie] Theme: Times you solved a harmless everyday mystery by pure luck. Pitch two real cases and one wild lie with complete straight-face confidence.
 P08465 [two_truths_and_a_lie] Theme: Empty cases you once thought held something interesting. Give two true discoveries and one invented one. The table guesses what you never opened.
-P08466 [two_truths_and_a_lie] Theme: Unplanned gravity checks — tell two real funny stumbles and one convincing lie the table must catch.
-P08467 [two_truths_and_a_lie] Theme: Secret romantic habits — {player_name} gives two true sweet gestures done for {partner_name} and one clever bluff for the room to catch.
-P08468 [two_truths_and_a_lie] Theme: Secret after-hours rituals you hide from daytime friends — {player_name} gives two real guilty habits and one fake bluff for {target_name} to catch.
-P08469 [two_truths_and_a_lie] Theme: Unexplained locker or desk finds — {player_name} shares two real mysterious discoveries and one bluff for {target_name} to catch.
+P08466 [two_truths_and_a_lie] Theme: Unplanned gravity checks. Tell two real funny stumbles and one convincing lie the table must catch.
+P08467 [two_truths_and_a_lie] Theme: Secret romantic habits, {player_name} gives two true sweet gestures done for {partner_name} and one clever bluff for the room to catch.
+P08468 [two_truths_and_a_lie] Theme: Secret after-hours rituals you hide from daytime friends, {player_name} gives two real guilty habits and one fake bluff for {target_name} to catch.
+P08469 [two_truths_and_a_lie] Theme: Unexplained locker or desk finds, {player_name} shares two real mysterious discoveries and one bluff for {target_name} to catch.
 P08470 [two_truths_and_a_lie] Theme: Funny household habits {partner_name} caught you doing when you thought nobody watched. Share two truths and one bluff.
 P08471 [two_truths_and_a_lie] Theme: Moments that completely changed how you saw someone close to you. {player_name}, share two real stories and one believable lie for the table to spot.
 P08472 [two_truths_and_a_lie] Theme: Small random decisions that changed your whole year. Drop two real shifts and one convincing bluff.
 P08473 [two_truths_and_a_lie] Theme: Moments that genuinely changed how you see yourself. {player_name}, share two real shifts and one convincing lie.
-P08474 [two_truths_and_a_lie] Theme: Silent turning points — share two real moments that changed your path and one invented crossroads. Group guesses the fake!
+P08474 [two_truths_and_a_lie] Theme: Silent turning points. Share two real moments that changed your path and one invented crossroads. Group guesses the fake!
 P08475 [two_truths_and_a_lie] Theme: Turning points that changed how you spend your time. Give two honest truths and one smooth bluff.
-P08476 [two_truths_and_a_lie] Theme: Vacation chaos — each couple pitches two real travel comedy disasters and one smooth bluff.
+P08476 [two_truths_and_a_lie] Theme: Vacation chaos, each couple pitches two real travel comedy disasters and one smooth bluff.
 P08477 [two_truths_and_a_lie] Theme: chaotic vacation detours you survived together. Tell two real memories and one invented disaster.
-P08478 [two_truths_and_a_lie] Theme: Wild mid-twenties reinventions and chaotic detours — drop two real phases you actually tried and one fake bluff.
+P08478 [two_truths_and_a_lie] Theme: Wild mid-twenties reinventions and chaotic detours. Drop two real phases you actually tried and one fake bluff.
 P08479 [two_truths_and_a_lie] Theme: Wildly chaotic shifts or mishaps from your earliest jobs. Share two real memories and one bluff.
-P08480 [two_truths_and_a_lie] Theme: Double life clues — two wild real chapters this room never knew about you, and one sleek fake. Group interrogates you for 20s before voting!
-P08481 [two_truths_and_a_lie] Theme: Mysterious chapters of your life nobody in this room expects. Tell two truths and one master bluff—winner spots the lie first.
+P08480 [two_truths_and_a_lie] Theme: Double life clues, two wild real chapters this room never knew about you, and one sleek fake. Group interrogates you for 20s before voting!
+P08481 [two_truths_and_a_lie] Theme: Mysterious chapters of your life nobody in this room expects. Tell two truths and one master bluff; winner spots the lie first.
 P08482 [two_truths_and_a_lie] Theme: Fictional characters you secretly cheered for as a couple. Name two real favorites and one decoy, then see who guesses right.
-P08483 [two_truths_and_a_lie] Theme: Charming compliments that still echo years later — share two real unforgettable lines you heard and one fake bluff.
-P08484 [two_truths_and_a_lie] Theme: Secret hide-and-seek spots — reveal two true clever places nobody ever checked and one fake hiding legend.
+P08483 [two_truths_and_a_lie] Theme: Charming compliments that still echo years later. Share two real unforgettable lines you heard and one fake bluff.
+P08484 [two_truths_and_a_lie] Theme: Secret hide-and-seek spots. Reveal two true clever places nobody ever checked and one fake hiding legend.
 P08485 [two_truths_and_a_lie] Theme: Oddly specific habits the minute you check into a hotel room. Share two real ones and one bluff.
-P08486 [two_truths_and_a_lie] Theme: Obvious hints that flew straight over someone's head — share two real missed chemistry moments and one fake bluff.
+P08486 [two_truths_and_a_lie] Theme: Obvious hints that flew straight over someone's head. Share two real missed chemistry moments and one fake bluff.
 P08487 [two_truths_and_a_lie] {player_name}, theme: unofficial job titles you have held at home. Offer two real ones and one lie, such as Chief Spider Negotiator.
 P08488 [two_truths_and_a_lie] Theme: Times an unlikely teammate turned out to be a really good choice. Give two true picks and one bluff. Let the group guess after hearing the result.
 P08489 [two_truths_and_a_lie] Theme: Small choices that reshaped your friend group or hobbies in the past year. Share two real shifts and one bluff.
-P08490 [two_truths_and_a_lie] Theme: Cinematic exits from painfully slow first dates — share two real escape moments from dates and one fake bluff.
-P08491 [two_truths_and_a_lie] Theme: Unspoken loyalty codes inside a tight friend circle — share two real rules you refuse to cross and one fake bluff.
-P08492 [two_truths_and_a_lie] Theme: Old inside legends from your earliest circle — {player_name} reveals two real stories the gang swore to keep quiet and one fake bluff.
+P08490 [two_truths_and_a_lie] Theme: Cinematic exits from painfully slow first dates. Share two real escape moments from dates and one fake bluff.
+P08491 [two_truths_and_a_lie] Theme: Unspoken loyalty codes inside a tight friend circle. Share two real rules you refuse to cross and one fake bluff.
+P08492 [two_truths_and_a_lie] Theme: Old inside legends from your earliest circle, {player_name} reveals two real stories the gang swore to keep quiet and one fake bluff.
 P08493 [two_truths_and_a_lie] Theme: Real culture-shock moments that threw you off during your first month in a new city or PG. {player_name}, share two real stories and one believable lie.
 P08494 [two_truths_and_a_lie] Theme: strange places to sit when all the proper seats are taken. Each couple claims two they've used and invents a third. The rest choose the bluff.
 P08495 [two_truths_and_a_lie] Theme: Classic romantic gestures. Share two things you actually did and one smooth bluff.
 P08496 [two_truths_and_a_lie] {player_name}, Theme: Gully cricket disputes. Share two real memories and one clever lie.
-P08497 [two_truths_and_a_lie] Theme: unexpected finds — share two true curious objects you discovered outdoors and one clever invented bluff.
+P08497 [two_truths_and_a_lie] Theme: unexpected finds. Share two true curious objects you discovered outdoors and one clever invented bluff.
 P08498 [two_truths_and_a_lie] Theme: unexpected moments from your first three dates together. Share two truths and one clever bluff.
 P08499 [two_truths_and_a_lie] Theme: smooth ways you wrapped up a lukewarm date early. Drop two truths and one clever bluff.
-P08500 [two_truths_and_a_lie] Theme: wildest improvisations — share two real moments you talked your way into something epic and one clever decoy.
-P08501 [two_truths_and_a_lie] Theme: Presents that missed — each couple tells two true gift flops and one clever decoy.
-P08502 [two_truths_and_a_lie] Theme: Silent reads — reveal two real truths about how you quietly judge a room and one clever decoy. 20s interrogation, then vote!
-P08503 [two_truths_and_a_lie] Theme: mistaken identities — share two real moments you passed as someone else and one clever lie.
+P08500 [two_truths_and_a_lie] Theme: wildest improvisations. Share two real moments you talked your way into something epic and one clever decoy.
+P08501 [two_truths_and_a_lie] Theme: Presents that missed, each couple tells two true gift flops and one clever decoy.
+P08502 [two_truths_and_a_lie] Theme: Silent reads. Reveal two real truths about how you quietly judge a room and one clever decoy. 20s interrogation, then vote!
+P08503 [two_truths_and_a_lie] Theme: mistaken identities. Share two real moments you passed as someone else and one clever lie.
 P08504 [two_truths_and_a_lie] Theme: Funny names or rituals you give everyday household items. Share two real quirks and one clever bluff.
 P08505 [two_truths_and_a_lie] Theme: romantic soft spots. {player_name}, share two genuine things that sweep you off your feet and one clever bluff.
-P08506 [two_truths_and_a_lie] Theme: Unusual objects you found. {player_name}, share two true finds and one clever lie — everyone votes after one group question.
+P08506 [two_truths_and_a_lie] Theme: Unusual objects you found. {player_name}, share two true finds and one clever lie; everyone votes after one group question.
 P08507 [two_truths_and_a_lie] Theme: Oddest side gigs. Share two real jobs you worked and one clever fake.
-P08508 [two_truths_and_a_lie] Theme: Harmless prank lore — {player_name} tells {target_name} two real clever pranks pulled off safely and one bluff to spot.
+P08508 [two_truths_and_a_lie] Theme: Harmless prank lore, {player_name} tells {target_name} two real clever pranks pulled off safely and one bluff to spot.
 P08509 [two_truths_and_a_lie] Theme: Surprising skills or odd jobs nobody here knows about. Give two truths and one clever lie.
 P08510 [two_truths_and_a_lie] Theme: Realizations that clicked for you way later than everyone else. Share two true ones and one convincing bluff.
-P08511 [two_truths_and_a_lie] Theme: closed-door moments — share two real exclusive places you somehow got invited into and one smooth lie.
+P08511 [two_truths_and_a_lie] Theme: closed-door moments. Share two real exclusive places you somehow got invited into and one smooth lie.
 P08512 [two_truths_and_a_lie] Theme: Things you recognize with your eyes shut. Give two real examples and one bluff. Give clues without naming any of them until the vote.
-P08513 [two_truths_and_a_lie] Theme: Clubs you quit — name two real groups you left fast, with the reason, and one you never joined.
+P08513 [two_truths_and_a_lie] Theme: Clubs you quit. Name two real groups you left fast, with the reason, and one you never joined.
 P08514 [two_truths_and_a_lie] Theme: Times you guessed an answer because of the wrong clue. Give two real guesses and one bluff. Explain the clue before the table votes.
-P08515 [two_truths_and_a_lie] Theme: Secret nicknames and inside codes — {player_name} and {target_name} share two real coded signals they use in crowds and one fake bluff.
-P08516 [two_truths_and_a_lie] Theme: eerie coincidences — share two true strange coincidences from your life and one completely invented bluff.
-P08517 [two_truths_and_a_lie] Theme: Mysterious coincidences that still creep you out a little. Share two true stories and one fake—spot the impostor!
-P08518 [two_truths_and_a_lie] Theme: Unexplained moments or double-take coincidences you still think about. Drop two truths and one master decoy—hold that stare.
-P08519 [two_truths_and_a_lie] Theme: strange coincidences you experienced — drop two truths and one lie, and see who gets fooled.
+P08515 [two_truths_and_a_lie] Theme: Secret nicknames and inside codes, {player_name} and {target_name} share two real coded signals they use in crowds and one fake bluff.
+P08516 [two_truths_and_a_lie] Theme: eerie coincidences. Share two true strange coincidences from your life and one completely invented bluff.
+P08517 [two_truths_and_a_lie] Theme: Mysterious coincidences that still creep you out a little. Share two true stories and one fake. Spot the impostor!
+P08518 [two_truths_and_a_lie] Theme: Unexplained moments or double-take coincidences you still think about. Drop two truths and one master decoy. Hold that stare.
+P08519 [two_truths_and_a_lie] Theme: strange coincidences you experienced. Drop two truths and one lie, and see who gets fooled.
 P08520 [two_truths_and_a_lie] Theme: Unbelievable hallway coincidences or harmless pranks. Drop two truths and one believable bluff.
-P08521 [two_truths_and_a_lie] Theme: Harmless uncanny coincidences that made you freeze for a second. Share two true stories and one bluff—table gets 15 seconds to pick.
+P08521 [two_truths_and_a_lie] Theme: Harmless uncanny coincidences that made you freeze for a second. Share two true stories and one bluff, table gets 15 seconds to pick.
 P08522 [two_truths_and_a_lie] Theme: Small coincidences that introduced you to someone important. Share two true stories and one bluff.
 P08523 [two_truths_and_a_lie] Theme: Things you collected or obsessed over before turning twelve. Share two truths and one bluff.
 P08524 [two_truths_and_a_lie] Theme: Wild workplace or college mixer moments. Deliver two real memories and one invented curveball.
-P08525 [two_truths_and_a_lie] Theme: Colony and street folklore — tell two real wild legends from your old neighborhood and one fake bluff rumor you invented right now.
-P08526 [two_truths_and_a_lie] Theme: Gut-feeling pivots nobody saw coming — {player_name} shares two real life turns taken on instinct and one fake bluff.
+P08525 [two_truths_and_a_lie] Theme: Colony and street folklore. Tell two real wild legends from your old neighborhood and one fake bluff rumor you invented right now.
+P08526 [two_truths_and_a_lie] Theme: Gut-feeling pivots nobody saw coming, {player_name} shares two real life turns taken on instinct and one fake bluff.
 P08527 [two_truths_and_a_lie] Theme: Unusual snack combinations you actually enjoy eating. Share two real combos and one bluff.
 P08528 [two_truths_and_a_lie] Theme: Wild snack inventions. Share two real flavor combos you tried and one sneaky lie.
-P08529 [two_truths_and_a_lie] Theme: Tech-support comedies — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pitch two true gadget mix-ups and one invented glitch. Rival pair spots the fake!
+P08529 [two_truths_and_a_lie] Theme: Tech-support comedies, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} each pitch two true gadget mix-ups and one invented glitch. Rival pair spots the fake!
 P08530 [two_truths_and_a_lie] Theme: Harmless comfort habits at home. Share two real routines and one made-up one, and let {target_name} guess which habit is fake.
 P08531 [two_truths_and_a_lie] Theme: Comical travel hiccups from trips with {partner_name}. Share two real ones and one bluff.
-P08532 [two_truths_and_a_lie] Theme: weirdest plot twists — share two true rumors that turned out real and one completely fake decoy.
-P08533 [two_truths_and_a_lie] Theme: Hills you quietly switched sides on — share two real opinions you flipped completely and one fake bluff.
+P08532 [two_truths_and_a_lie] Theme: weirdest plot twists. Share two true rumors that turned out real and one completely fake decoy.
+P08533 [two_truths_and_a_lie] Theme: Hills you quietly switched sides on. Share two real opinions you flipped completely and one fake bluff.
 P08534 [two_truths_and_a_lie] Theme: Funny compromises you and {partner_name} negotiated after sharing a space. Share two real rules and one believable bluff.
 P08535 [two_truths_and_a_lie] Theme: wild things you did just to sit near a crush. Give two real confessions and one bluff.
 P08536 [two_truths_and_a_lie] Theme: Wildest last-minute plans you actually said yes to. Pitch two truths and one invented twist with total confidence.
-P08537 [two_truths_and_a_lie] Theme: Confident craft fails — drop two genuine DIY disasters and one unbelievable lie that sounds plausible.
-P08538 [two_truths_and_a_lie] Theme: Heart-racing rides, contests, or stunts you actually tried. Pitch two real moments and one sly bluff—room votes!
-P08539 [two_truths_and_a_lie] Theme: Random five-minute conversations that flipped your plans — tell two real turning-point moments and one fake story.
-P08540 [two_truths_and_a_lie] Theme: secret couple escapes — {player_name} and {target_name}, share two real unpredictable date stories and one convincing lie.
+P08537 [two_truths_and_a_lie] Theme: Confident craft fails. Drop two genuine DIY disasters and one unbelievable lie that sounds plausible.
+P08538 [two_truths_and_a_lie] Theme: Heart-racing rides, contests, or stunts you actually tried. Pitch two real moments and one sly bluff; room votes!
+P08539 [two_truths_and_a_lie] Theme: Random five-minute conversations that flipped your plans. Tell two real turning-point moments and one fake story.
+P08540 [two_truths_and_a_lie] Theme: secret couple escapes, {player_name} and {target_name}, share two real unpredictable date stories and one convincing lie.
 P08541 [two_truths_and_a_lie] Theme: Secret hobbies or homemade inventions from growing up. Give two real ones and one convincing lie.
 P08542 [two_truths_and_a_lie] Theme: Oddly sentimental keepsakes you still store in an old biscuit tin. {player_name}, share two true ones and one lie.
-P08543 [two_truths_and_a_lie] Theme: Costume disasters — describe two real outfits that nobody could identify and one invented one.
+P08543 [two_truths_and_a_lie] Theme: Costume disasters. Describe two real outfits that nobody could identify and one invented one.
 P08544 [two_truths_and_a_lie] Two truths and a lie: first-date mishaps. Invented ones count, and nobody has to name the other person.
-P08545 [two_truths_and_a_lie] Theme: Wildest near-misses or surprise twists on dates. Both couples pitch two truths and one bluff—first pair to crack the lie takes the crown.
+P08545 [two_truths_and_a_lie] Theme: Wildest near-misses or surprise twists on dates. Both couples pitch two truths and one bluff; first pair to crack the lie takes the crown.
 P08546 [two_truths_and_a_lie] Theme: sweet or funny wrong guesses you made about each other. Each couple shares two real first guesses and one harmless invention. Other couples vote for the bluff.
-P08547 [two_truths_and_a_lie] Theme: Cover-ups that actually worked. {player_name}, drop two real saved-by-the-bluff stories and one total lie — voters lock their guess simultaneously on three.
+P08547 [two_truths_and_a_lie] Theme: Cover-ups that actually worked. {player_name}, drop two real saved-by-the-bluff stories and one total lie, voters lock their guess simultaneously on three.
 P08548 [two_truths_and_a_lie] Theme: Secret skills or side quests nobody here knew you pulled off. Drop two truths and one slick bluff without cracking a smile.
 P08549 [two_truths_and_a_lie] Theme: Unforgettable detours from trips you took in your twenties. Give two real ones and one crafted bluff.
-P08550 [two_truths_and_a_lie] Theme: Public cringe — two real disasters you survived and one fake meltdown. Group votes which one never happened!
+P08550 [two_truths_and_a_lie] Theme: Public cringe, two real disasters you survived and one fake meltdown. Group votes which one never happened!
 P08551 [two_truths_and_a_lie] Theme: Cute crush habits. Tell two real things you have done when you liked someone and one fictional move, then let the group spot the bluff.
-P08552 [two_truths_and_a_lie] Theme: Unexpected food pairings you genuinely swear by—like fries dipped in milkshake or honey on pizza crust. Two real favorites, one bluff.
+P08552 [two_truths_and_a_lie] Theme: Unexpected food pairings you genuinely swear by, like fries dipped in milkshake or honey on pizza crust. Two real favorites, one bluff.
 P08553 [two_truths_and_a_lie] Theme: Dream jobs or hobbies you imagined at twelve versus what pulls your curiosity now. Share two real turns and one bluff.
 P08554 [two_truths_and_a_lie] Theme: Funny quirks you have during sleepovers or power cuts. {player_name}, share two true ones and one lie.
 P08555 [two_truths_and_a_lie] Theme: Non-negotiable personal standards you protect in daily life. Give two real ones and one believable bluff.
-P08557 [two_truths_and_a_lie] Theme: Dares that took an odd detour — {player_name} pitches two real harmless dares gone sideways and one bluff.
+P08557 [two_truths_and_a_lie] Theme: Dares that took an odd detour, {player_name} pitches two real harmless dares gone sideways and one bluff.
 P08558 [two_truths_and_a_lie] Theme: Harmless neighborhood legends or dares from your younger years. Give two true ones and one bluff.
-P08559 [two_truths_and_a_lie] Theme: Dares between us — {player_name}, give two real things {target_name} talked you into and one they never did.
-P08560 [two_truths_and_a_lie] Theme: Fearless thrill dates on your secret wish list with {target_name}. Share two real picks and one bluff—room guesses which is fake.
+P08559 [two_truths_and_a_lie] Theme: Dares between us, {player_name}, give two real things {target_name} talked you into and one they never did.
+P08560 [two_truths_and_a_lie] Theme: Fearless thrill dates on your secret wish list with {target_name}. Share two real picks and one bluff; room guesses which is fake.
 P08561 [two_truths_and_a_lie] Theme: Unexpected keepsakes from trips or dates with {partner_name} that still sit on a shelf at home. Two real items, one bluff.
 P08562 [two_truths_and_a_lie] Theme: dating mysteries you never solved. {player_name}, offer two real ones and one lie, with no names, and take theories.
 P08563 [two_truths_and_a_lie] Theme: Places you would love to visit on a sweet sunny date. Share two real picks and one invented spot, and let {target_name} guess the decoy.
 P08564 [two_truths_and_a_lie] Theme: unforgettable first-date plot twists. Tell two true disasters and one smooth bluff without smiling.
 P08565 [two_truths_and_a_lie] {player_name}, Theme: Lame excuses you gave to escape a dull date. Give two real and one lie.
-P08566 [two_truths_and_a_lie] Theme: First-date plot twists — share two real hilarious date mishaps and one believable bluff for the room to spot.
+P08566 [two_truths_and_a_lie] Theme: First-date plot twists. Share two real hilarious date mishaps and one believable bluff for the room to spot.
 P08567 [two_truths_and_a_lie] Theme: Souvenirs nobody pays for. Share two real things you kept after a day out and one fake. Let the room decide which is least like you.
 P08568 [two_truths_and_a_lie] Theme: your early days with {partner_name}. Tell two truths and one lie while they keep the straightest face they can.
 P08569 [two_truths_and_a_lie] {player_name}, Theme: Expensive hobbies you quit within ten days. Two real flops and one fake.
 P08570 [two_truths_and_a_lie] Theme: Decisions that forced you to rebuild your routine from scratch. Share two truths and one bluff.
-P08571 [two_truths_and_a_lie] Theme: Obvious hints you only decoded two years too late — {player_name} reveals two real missed flirt signals and one fake bluff.
-P08572 [two_truths_and_a_lie] Theme: Email diplomacy — tell two true hilarious workplace missteps and one sneaky decoy.
+P08571 [two_truths_and_a_lie] Theme: Obvious hints you only decoded two years too late, {player_name} reveals two real missed flirt signals and one fake bluff.
+P08572 [two_truths_and_a_lie] Theme: Email diplomacy. Tell two true hilarious workplace missteps and one sneaky decoy.
 P08573 [two_truths_and_a_lie] Theme: dreamy hangouts. {player_name}, share two places you genuinely want to visit with someone special and one silly decoy.
-P08574 [two_truths_and_a_lie] Theme: Tiny keepsakes — {player_name} shares two odd everyday items kept purely because of {partner_name} and one invented decoy.
-P08575 [two_truths_and_a_lie] Theme: odd secret hobbies — share two real surprising skills you taught yourself online and one slick decoy.
+P08574 [two_truths_and_a_lie] Theme: Tiny keepsakes, {player_name} shares two odd everyday items kept purely because of {partner_name} and one invented decoy.
+P08575 [two_truths_and_a_lie] Theme: odd secret hobbies. Share two real surprising skills you taught yourself online and one slick decoy.
 P08576 [two_truths_and_a_lie] Theme: Embarrassing fashion phases or room posters you defended with your whole soul. Share two truths and one bluff.
 P08577 [two_truths_and_a_lie] Theme: share two truths and one bluff about your first trip together, delays, or wild stays!
 P08578 [two_truths_and_a_lie] {player_name}, Theme: Fashion phases you wish stayed deleted. Two real regrets and one lie.
-P08579 [two_truths_and_a_lie] Theme: worst travel detour — deliver two real trip plot twists and one smooth fabrication while keeping a straight poker face.
-P08580 [two_truths_and_a_lie] Theme: Evidence in the morning — describe two real objects you woke up with and could not explain, plus one bluff.
+P08579 [two_truths_and_a_lie] Theme: worst travel detour, deliver two real trip plot twists and one smooth fabrication while keeping a straight poker face.
+P08580 [two_truths_and_a_lie] Theme: Evidence in the morning. Describe two real objects you woke up with and could not explain, plus one bluff.
 P08581 [two_truths_and_a_lie] Theme: Times someone's solution turned out to be louder than the original problem. Describe two real fixes and one you invented for the room.
 P08582 [two_truths_and_a_lie] Theme: Odd requests you've heard people make to hosts. Describe two real requests and one invented one without naming the host or guest.
 P08583 [two_truths_and_a_lie] Theme: share two truths and one bluff about wrong-turn detours, roadside dhabas, or mystery shortcuts!
 P08584 [two_truths_and_a_lie] Theme: Unexpected failures that ended up saving you months later. Share two real detours and one believable bluff.
 P08585 [two_truths_and_a_lie] Theme: Tiny detours that were worth taking. Give two real examples and one made-up one. The table guesses which detour you never took.
-P08586 [two_truths_and_a_lie] Theme: First-trip relics — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} reveal two real hilarious detours and one fictional souvenir legend. Room picks the bluff!
+P08586 [two_truths_and_a_lie] Theme: First-trip relics, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} reveal two real hilarious detours and one fictional souvenir legend. Room picks the bluff!
 P08587 [two_truths_and_a_lie] Theme: Unplanned detours or spontaneous trips you pulled off last minute. Tell two true tales and one bluff.
 P08588 [two_truths_and_a_lie] Theme: Small social habits you expected to miss and didn't. Share two genuine examples and one invented example. The room guesses the habit you never had.
 P08589 [two_truths_and_a_lie] Theme: Harmless directions fails, wrong-room walk-ins, or funny misheard lyrics. Share two real stories and one bluff.
-P08590 [two_truths_and_a_lie] Theme: Unexplained home mysteries — two real things that mysteriously disappeared and turned up in impossible spots, plus one fake. Group gets 20s to guess.
-P08591 [two_truths_and_a_lie] Theme: proud DIY fails — share two real handyman disasters and one wildly believable bluff.
+P08590 [two_truths_and_a_lie] Theme: Unexplained home mysteries, two real things that mysteriously disappeared and turned up in impossible spots, plus one fake. Group gets 20s to guess.
+P08591 [two_truths_and_a_lie] Theme: proud DIY fails. Share two real handyman disasters and one wildly believable bluff.
 P08592 [two_truths_and_a_lie] Theme: Ridiculous disasters from your very first paid job or internship. Share two real mishaps and one believable bluff.
 P08593 [two_truths_and_a_lie] Theme: Things you discovered you owned only after someone else pointed them out. Share two real discoveries and one lie.
 P08594 [two_truths_and_a_lie] Theme: Harmless quirks {partner_name} only discovered after spending real time with you. Share two truths and one bluff.
 P08595 [two_truths_and_a_lie] Theme: Unexpected values or priorities you and {partner_name} discovered you share only after real life tested you. Two real, one bluff.
-P08596 [two_truths_and_a_lie] Theme: Domestic legends — pitch two true hilarious couple memories and one totally invented story.
+P08596 [two_truths_and_a_lie] Theme: Domestic legends. Pitch two true hilarious couple memories and one totally invented story.
 P08597 [two_truths_and_a_lie] Theme: Doors you walked out of even though everyone expected you to stay. Share two real exits and one believable bluff.
-P08598 [two_truths_and_a_lie] Theme: harmless household squabbles — present two real truces and one dramatic fabrication with zero smiling.
-P08599 [two_truths_and_a_lie] Theme: Haircut gambles — share two real dramatic salon or home-trim memories and one fake glow-up story.
-P08600 [two_truths_and_a_lie] Theme: worst wrapping-paper hacks you actually tried — drop two real fails and one fake.
-P08601 [two_truths_and_a_lie] Theme: petty grudges you held way too long over trivial stuff — drop two true hills and one fake feud.
+P08598 [two_truths_and_a_lie] Theme: harmless household squabbles, present two real truces and one dramatic fabrication with zero smiling.
+P08599 [two_truths_and_a_lie] Theme: Haircut gambles. Share two real dramatic salon or home-trim memories and one fake glow-up story.
+P08600 [two_truths_and_a_lie] Theme: worst wrapping-paper hacks you actually tried. Drop two real fails and one fake.
+P08601 [two_truths_and_a_lie] Theme: petty grudges you held way too long over trivial stuff. Drop two true hills and one fake feud.
 P08602 [two_truths_and_a_lie] Theme: homemade snacks that went hilariously off-script. Drop two real stories and one fake invention.
-P08603 [two_truths_and_a_lie] Theme: Co-op duo legends — {player_name} and {target_name} recall two real teamwork wins or funny gaming fails and one fake bluff.
+P08603 [two_truths_and_a_lie] Theme: Co-op duo legends, {player_name} and {target_name} recall two real teamwork wins or funny gaming fails and one fake bluff.
 P08604 [two_truths_and_a_lie] Theme: Embarrassing rookie mistakes from your earliest jobs. Give two real ones and one bluff.
-P08605 [two_truths_and_a_lie] Theme: secret little skills nobody expects — share two truths and one lie without smiling too early.
-P08606 [two_truths_and_a_lie] Theme: Unfiltered early impressions — each pair shares two real funny thoughts from month one and one bluff.
-P08607 [two_truths_and_a_lie] Theme: surprising early gifts — each couple shares two true gift legends and one slick bluff for rivals to unmask.
+P08605 [two_truths_and_a_lie] Theme: secret little skills nobody expects. Share two truths and one lie without smiling too early.
+P08606 [two_truths_and_a_lie] Theme: Unfiltered early impressions, each pair shares two real funny thoughts from month one and one bluff.
+P08607 [two_truths_and_a_lie] Theme: surprising early gifts, each couple shares two true gift legends and one slick bluff for rivals to unmask.
 P08608 [two_truths_and_a_lie] Theme: Things that looked easier until you tried them. Share two harmless real examples and one believable bluff. The room gets one follow-up after voting.
-P08609 [two_truths_and_a_lie] Theme: wild last-minute saves — share two real narrow escapes from trouble and one totally invented legend.
+P08609 [two_truths_and_a_lie] Theme: wild last-minute saves. Share two real narrow escapes from trouble and one totally invented legend.
 P08610 [two_truths_and_a_lie] Theme: oddly specific useless talents. Tell two real skills and one bluff while keeping a straight face.
 P08611 [two_truths_and_a_lie] {player_name}, tell two truths and a lie about travelling with {partner_name}. {partner_name} must keep a straight face while the table votes.
 P08612 [two_truths_and_a_lie] {player_name}, Theme: Ridiculous things packed in a family suitcase. Share two real facts and one fake.
-P08613 [two_truths_and_a_lie] Theme: surprising facts about your favorite games — share two truths and one lie for the table to guess.
+P08613 [two_truths_and_a_lie] Theme: surprising facts about your favorite games. Share two truths and one lie for the table to guess.
 P08614 [two_truths_and_a_lie] Theme: Household manners or tiny traditions your family insisted you keep. {player_name}, share two true ones and one believable lie.
 P08615 [two_truths_and_a_lie] Theme: Real moments when you felt yourself grow up overnight. {player_name}, tell two true ones and one believable lie.
 P08616 [two_truths_and_a_lie] Theme: Funny mishaps from your first few months together with {partner_name}. Share two truths and one bluff.
 P08617 [two_truths_and_a_lie] Theme: interesting things seen under a picnic table. Give two true finds and one bluff. Everyone guesses before hearing whether you picked them up.
 P08618 [two_truths_and_a_lie] Two truths and a lie: foods you politely praised while looking for somewhere to put them.
-P08619 [two_truths_and_a_lie] Theme: Travel & Food — share two real stories and one believable bluff.
-P08620 [two_truths_and_a_lie] Theme: Wildly wrong first impressions you formed — {player_name} shares two real misreads and one fake bluff for {target_name} to spot.
+P08619 [two_truths_and_a_lie] Theme: Travel & Food. Share two real stories and one believable bluff.
+P08620 [two_truths_and_a_lie] Theme: Wildly wrong first impressions you formed, {player_name} shares two real misreads and one fake bluff for {target_name} to spot.
 P08621 [two_truths_and_a_lie] Theme: The strange places things turn up in your home. Give two places you've really found something missing and one believable lie.
-P08622 [two_truths_and_a_lie] Theme: Times you kept a massive secret right in front of the person it involved. Two truths, one bluff—trust nobody at the table.
-P08623 [two_truths_and_a_lie] Theme: funniest habits you noticed about {partner_name} in week one — share two true quirks and one bluff.
-P08624 [two_truths_and_a_lie] Theme: Weird hotel stays — share two real funny room surprises and one believable bluff.
+P08622 [two_truths_and_a_lie] Theme: Times you kept a massive secret right in front of the person it involved. Two truths, one bluff, trust nobody at the table.
+P08623 [two_truths_and_a_lie] Theme: funniest habits you noticed about {partner_name} in week one. Share two true quirks and one bluff.
+P08624 [two_truths_and_a_lie] Theme: Weird hotel stays. Share two real funny room surprises and one believable bluff.
 P08625 [two_truths_and_a_lie] Theme: Funny surprises from your first six months with {partner_name}. Share two true memories and one believable bluff.
 P08626 [two_truths_and_a_lie] Theme: games kids invented on the spot. Offer two real rules you played by and one you made up now.
 P08627 [two_truths_and_a_lie] Theme: A moment a total stranger gave you something you still think about. Tell two true stories and one believable bluff.
-P08628 [two_truths_and_a_lie] Theme: Weirdest gifts you politely smiled at — {player_name} reveals two real surprising presents received and one fake gift.
+P08628 [two_truths_and_a_lie] Theme: Weirdest gifts you politely smiled at, {player_name} reveals two real surprising presents received and one fake gift.
 P08629 [two_truths_and_a_lie] Theme: Ridiculous grown-up impulse purchases you justified as 'practical.' Give two real ones and one bluff.
 P08630 [two_truths_and_a_lie] Theme: Signs you made by hand that someone actually read. Share two real signs and one believable bluff. The room guesses which one never went up.
 P08631 [two_truths_and_a_lie] Theme: Personal rules you only wrote down after learning them the hard way. Share two true ones and one bluff.
 P08632 [two_truths_and_a_lie] Tell two true and one fake tale of saying yes before you heard the rest of the plan. The table hunts the fake.
 P08633 [two_truths_and_a_lie] Theme: Real lessons previous heartbreaks taught you about what lasts with {partner_name}. Share two truths and one bluff.
-P08634 [two_truths_and_a_lie] Theme: Odd keepsakes — name two random treasures you held onto way too long and one invented souvenir. Group spots the fake!
-P08635 [two_truths_and_a_lie] Theme: hilariously pointless things you packed for a trip — share two real regrets and one fake one.
+P08634 [two_truths_and_a_lie] Theme: Odd keepsakes. Name two random treasures you held onto way too long and one invented souvenir. Group spots the fake!
+P08635 [two_truths_and_a_lie] Theme: hilariously pointless things you packed for a trip. Share two real regrets and one fake one.
 P08636 [two_truths_and_a_lie] Theme: Unexpected niches or rabbit holes you know weirdly too much about. Share two real obsessions and one bluff.
 P08637 [two_truths_and_a_lie] Theme: Ridiculous small routines you and {partner_name} invented at home. Share two real quirks and one believable bluff.
 P08638 [two_truths_and_a_lie] Theme: Small white lies you told at home so nobody would stay up worrying about you. {player_name}, share two true moments and one believable lie.
 P08639 [two_truths_and_a_lie] Two truths and a lie: something that vanished at home and reappeared somewhere that made no sense.
 P08640 [two_truths_and_a_lie] Theme: Milestones you hope to share with {partner_name} within the next five years. Share two real hopes and one playful bluff.
-P08641 [two_truths_and_a_lie] Theme: Quiet vows — share two real promises you made to yourself and actually kept, plus one invented oath. Group spots the fake!
-P08642 [two_truths_and_a_lie] Theme: odd pocket keepsakes — share two real quirky trinkets you saved and one sneaky bluff.
-P08643 [two_truths_and_a_lie] Theme: Things you refuse to do the normal way — give two real methods and one bluff.
+P08641 [two_truths_and_a_lie] Theme: Quiet vows. Share two real promises you made to yourself and actually kept, plus one invented oath. Group spots the fake!
+P08642 [two_truths_and_a_lie] Theme: odd pocket keepsakes. Share two real quirky trinkets you saved and one sneaky bluff.
+P08643 [two_truths_and_a_lie] Theme: Things you refuse to do the normal way. Give two real methods and one bluff.
 P08644 [two_truths_and_a_lie] Theme: Totally useless micro-talents you can actually pull off. Two truths and one bluff.
-P08645 [two_truths_and_a_lie] Theme: Moments you were mistaken for staff — give two real ones and one made up.
+P08645 [two_truths_and_a_lie] Theme: Moments you were mistaken for staff. Give two real ones and one made up.
 P08646 [two_truths_and_a_lie] Theme: Unlikely things you have actually won or placed in. Share two true victories and one made-up bluff.
 P08647 [two_truths_and_a_lie] Theme: Real ways {partner_name} surprised you with unexpected strength this year. Share two truths and one bluff.
-P08648 [two_truths_and_a_lie] Theme: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}—two truths and one bluff from own partner trips!
+P08648 [two_truths_and_a_lie] Theme: {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}, two truths and one bluff from own partner trips!
 P08649 [two_truths_and_a_lie] Theme: wildest wins or comebacks in games with friends. Share two real legends and one tall tale.
 P08650 [two_truths_and_a_lie] Theme: Sounds you once thought were something completely different. Share two real mistakes and one made-up one. Let the table guess which mistake never happened.
 P08651 [two_truths_and_a_lie] Theme: bold last-minute adventures you pulled off as an adult. Pitch two facts and one tall tale.
@@ -659,108 +659,108 @@ P08656 [two_truths_and_a_lie] Theme: unexpected props brought into regular games
 P08657 [two_truths_and_a_lie] Theme: Things your family kept putting up for different celebrations. Share two real decorations or old signs and invent one. Let {target_name} guess who first suggested reusing them.
 P08658 [two_truths_and_a_lie] Theme: Small ways an old friend would notice you've changed. Give two real changes and invent one, keeping the details as light as you like.
 P08659 [two_truths_and_a_lie] Theme: Times you looked at a map and still got the destination wrong. Give two real examples and invent a third. Reveal the mistake only after the vote.
-P08660 [two_truths_and_a_lie] Theme: overpriced vacation regrets — pitch two true scams and one made-up legend.
+P08660 [two_truths_and_a_lie] Theme: overpriced vacation regrets. Pitch two true scams and one made-up legend.
 P08661 [two_truths_and_a_lie] Theme: Group activities that ended with everyone doing something else. Tell two true endings and one fictional ending. The room picks the only one you made up.
-P08662 [two_truths_and_a_lie] Theme: neighborhood adventures — {player_name}, share two true sidewalk discoveries and one playful fiction.
+P08662 [two_truths_and_a_lie] Theme: neighborhood adventures, {player_name}, share two true sidewalk discoveries and one playful fiction.
 P08663 [two_truths_and_a_lie] Theme: Little things that changed your opinion of somebody your age. Share two real moments and one made-up moment without naming anyone.
 P08664 [two_truths_and_a_lie] Theme: Early job bloopers. Reveal two real workplace fails and one sneaky fiction.
-P08665 [two_truths_and_a_lie] Theme: Travel packing flops — share two real goofy trip mistakes and one bold fictional twist.
+P08665 [two_truths_and_a_lie] Theme: Travel packing flops. Share two real goofy trip mistakes and one bold fictional twist.
 P08666 [two_truths_and_a_lie] Theme: Celebrity sightings. Tell two real brushes with fame and one tall tale.
-P08667 [two_truths_and_a_lie] Theme: live-event chaos — share two real onstage or crowd mishaps and one believable tall tale.
-P08668 [two_truths_and_a_lie] Theme: chaotic detours — share two true stories where you got hopelessly lost and one believable tall tale.
-P08669 [two_truths_and_a_lie] Theme: Sayings from home — share two real phrases only your household uses and one convincing invention.
+P08667 [two_truths_and_a_lie] Theme: live-event chaos. Share two real onstage or crowd mishaps and one believable tall tale.
+P08668 [two_truths_and_a_lie] Theme: chaotic detours. Share two true stories where you got hopelessly lost and one believable tall tale.
+P08669 [two_truths_and_a_lie] Theme: Sayings from home. Share two real phrases only your household uses and one convincing invention.
 P08670 [two_truths_and_a_lie] Theme: daydream moments. {player_name}, share two real things that make you feel shyly happy and one cute pretend scenario.
-P08671 [two_truths_and_a_lie] Theme: Times {partner_name} saved the day — tell two true rescues and one exaggerated fiction.
-P08672 [two_truths_and_a_lie] Theme: Weekend handyperson — tell two real funny home-fix disasters and one fictional triumph.
+P08671 [two_truths_and_a_lie] Theme: Times {partner_name} saved the day. Tell two true rescues and one exaggerated fiction.
+P08672 [two_truths_and_a_lie] Theme: Weekend handyperson. Tell two real funny home-fix disasters and one fictional triumph.
 P08673 [two_truths_and_a_lie] Theme: Strange things you have had to return to somebody. Share two true ones and one false one. Give each item an unnecessary reason for being late.
 P08674 [two_truths_and_a_lie] Theme: Sweet talk. Share two real freebies or upgrades you talked your way into and one that never happened.
-P08675 [two_truths_and_a_lie] Theme: unhinged travel twists — share two real trip plots that went sideways and one total invention.
-P08676 [two_truths_and_a_lie] Theme: Name mix-ups — share two real times someone got your name spectacularly wrong and one you made up.
+P08675 [two_truths_and_a_lie] Theme: unhinged travel twists. Share two real trip plots that went sideways and one total invention.
+P08676 [two_truths_and_a_lie] Theme: Name mix-ups. Share two real times someone got your name spectacularly wrong and one you made up.
 P08677 [two_truths_and_a_lie] Theme: Things that happened at childhood birthday parties at home. {player_name}, share two true memories and one believable lie.
 P08678 [two_truths_and_a_lie] Theme: {player_name}, drop two truths and one bluff about bold DMs, sneaky crushes, or terrace-party escapes!
 P08679 [two_truths_and_a_lie] Theme: {player_name}, tell two truths and one bluff about leaked surprise parties, wrong venues, or spilled cakes!
 P08680 [two_truths_and_a_lie] Theme: Hyper-specific party tricks nobody expects from you. Give two real ones and one convincing bluff.
 P08681 [two_truths_and_a_lie] Theme: Harmless party tricks or goofy skills nobody puts on a resume. Share two real talents and one made-up bluff.
-P08682 [two_truths_and_a_lie] Theme: Parties where you walked in knowing zero souls — {player_name} gives two real icebreaker saves and one fake bluff.
-P08683 [two_truths_and_a_lie] Theme: unhinged party recoveries — share two real nights saved from disaster and one fabricated cliffhanger.
-P08684 [two_truths_and_a_lie] Theme: ridiculous pet habits or neighborhood animal encounters — drop two real ones and one smooth bluff.
+P08682 [two_truths_and_a_lie] Theme: Parties where you walked in knowing zero souls, {player_name} gives two real icebreaker saves and one fake bluff.
+P08683 [two_truths_and_a_lie] Theme: unhinged party recoveries. Share two real nights saved from disaster and one fabricated cliffhanger.
+P08684 [two_truths_and_a_lie] Theme: ridiculous pet habits or neighborhood animal encounters. Drop two real ones and one smooth bluff.
 P08685 [two_truths_and_a_lie] {player_name}, share two truths and one lie about a neighborhood pet, backyard critter, or zoo visit.
 P08686 [two_truths_and_a_lie] Theme: Funny encounters with squirrels, dogs, or neighborhood birds. Share two real stories and one bluff.
 P08687 [two_truths_and_a_lie] Theme: Harmless everyday pet peeves about chairs, spoons, or socks. Share two real quirks and one sneaky bluff.
 P08688 [two_truths_and_a_lie] Theme: funny encounters with stubborn wildlife or pets. Tell two true stories and one fake tale.
 P08689 [two_truths_and_a_lie] Theme: Funny pet moments. Tell two true animal stories and one believable tall tale.
-P08690 [two_truths_and_a_lie] Theme: Cryptic message mix-ups — two real moments an accidental clue or voice note baffled your group, plus one pure fabrication. 20s to interrogate before voting!
-P08691 [two_truths_and_a_lie] Theme: Ridiculous accidental saves before something spilled or tumbled. Tell two real saves and one tall tale—let the room call the bluff.
-P08692 [two_truths_and_a_lie] Theme: Outrageous bluffs or accidental VIP moments you rode to the finish line. Tell two real stories and one lie—room calls the bluff.
+P08690 [two_truths_and_a_lie] Theme: Cryptic message mix-ups, two real moments an accidental clue or voice note baffled your group, plus one pure fabrication. 20s to interrogate before voting!
+P08691 [two_truths_and_a_lie] Theme: Ridiculous accidental saves before something spilled or tumbled. Tell two real saves and one tall tale, let the room call the bluff.
+P08692 [two_truths_and_a_lie] Theme: Outrageous bluffs or accidental VIP moments you rode to the finish line. Tell two real stories and one lie; room calls the bluff.
 P08693 [two_truths_and_a_lie] Theme: autocorrect fails you accidentally sent out loud. Drop two real mishaps and one invented text.
 P08694 [two_truths_and_a_lie] Theme: messages accidentally dropped into the wrong group chat. Sell two real moments and one fake disaster.
 P08695 [two_truths_and_a_lie] Theme: Texts accidentally sent to the wrong person. Share two real mishaps and one clever fabrication.
 P08696 [two_truths_and_a_lie] Theme: Odd details you noticed on a map. Offer two genuine details and one fictional addition. The room guesses what the map was for before calling the bluff.
-P08697 [two_truths_and_a_lie] Theme: close travel calls — share two real razor-thin airport or transit miracles and one clever lie.
-P08698 [two_truths_and_a_lie] Theme: odd alarms or reminders on your phone — share two truths and one lie and let the room debate.
+P08697 [two_truths_and_a_lie] Theme: close travel calls. Share two real razor-thin airport or transit miracles and one clever lie.
+P08698 [two_truths_and_a_lie] Theme: odd alarms or reminders on your phone. Share two truths and one lie and let the room debate.
 P08699 [two_truths_and_a_lie] Theme: Surprises you almost gave away. Tell two real close calls and one invented one. Stop each story exactly where you nearly slipped.
-P08700 [two_truths_and_a_lie] Theme: Chaotic messaging mishaps that almost caused chaos. Tell two true slip-ups and one bluff—cross-examination lasts 15 seconds.
-P08701 [two_truths_and_a_lie] Theme: Unexplained plot twists from dating-app chats — each player in {selected_subgroup} tells two real sudden twists and one fake bluff.
-P08702 [two_truths_and_a_lie] Theme: Autocorrect betrayals — share two messages autocorrect wrecked for you and one fake lie.
+P08700 [two_truths_and_a_lie] Theme: Chaotic messaging mishaps that almost caused chaos. Tell two true slip-ups and one bluff, cross-examination lasts 15 seconds.
+P08701 [two_truths_and_a_lie] Theme: Unexplained plot twists from dating-app chats, each player in {selected_subgroup} tells two real sudden twists and one fake bluff.
+P08702 [two_truths_and_a_lie] Theme: Autocorrect betrayals. Share two messages autocorrect wrecked for you and one fake lie.
 P08703 [two_truths_and_a_lie] Theme: autocorrect plot twists. Tell two real texting disasters and one believable fake for the table to catch.
-P08704 [two_truths_and_a_lie] Theme: Harmless close calls where you narrowly avoided getting busted. Share two real escapes and one slick bluff—the room votes blind.
-P08705 [two_truths_and_a_lie] Theme: awkward voicemails I left — give two genuine phone blunders and one invented classic.
-P08706 [two_truths_and_a_lie] Theme: Funny little details from your first month dating {partner_name}—awkward texts, wrong turns, or nervous jokes. Two real, one bluff.
+P08704 [two_truths_and_a_lie] Theme: Harmless close calls where you narrowly avoided getting busted. Share two real escapes and one slick bluff, the room votes blind.
+P08705 [two_truths_and_a_lie] Theme: awkward voicemails I left. Give two genuine phone blunders and one invented classic.
+P08706 [two_truths_and_a_lie] Theme: Funny little details from your first month dating {partner_name}, awkward texts, wrong turns, or nervous jokes. Two real, one bluff.
 P08707 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about backstage concert passes, lost phones, or crazy after-parties!
-P08708 [two_truths_and_a_lie] Theme: Split-second risks that actually paid off big time. Tell two real wins and one wild invention—crowd calls the bluff.
-P08709 [two_truths_and_a_lie] Theme: Pivotal chats — {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} state two real tiny talks that changed big plans and one convincing lie. Grill and guess!
+P08708 [two_truths_and_a_lie] Theme: Split-second risks that actually paid off big time. Tell two real wins and one wild invention; crowd calls the bluff.
+P08709 [two_truths_and_a_lie] Theme: Pivotal chats, {couple_1_player_1} & {couple_1_player_2} and {couple_2_player_1} & {couple_2_player_2} state two real tiny talks that changed big plans and one convincing lie. Grill and guess!
 P08710 [two_truths_and_a_lie] Theme: Close calls that nearly flipped an entire weekend upside down. Tell two real twists and one invented bluff without blinking.
-P08711 [two_truths_and_a_lie] Theme: Bold thoughts you quietly had early on about {target_name}. Pitch two real truths and one sly bluff—let your partner call the fake.
-P08712 [two_truths_and_a_lie] Theme: Wrong-chat mishaps — give two texts you actually sent to the wrong thread and one bold bluff.
-P08713 [two_truths_and_a_lie] Theme: texting fails while trying to look smooth — share two true typos and one bold lie.
-P08714 [two_truths_and_a_lie] Theme: Risky late-night texts you hovered over before tapping send — share two real bold messages you sent and one fake bluff.
+P08711 [two_truths_and_a_lie] Theme: Bold thoughts you quietly had early on about {target_name}. Pitch two real truths and one sly bluff, let your partner call the fake.
+P08712 [two_truths_and_a_lie] Theme: Wrong-chat mishaps. Give two texts you actually sent to the wrong thread and one bold bluff.
+P08713 [two_truths_and_a_lie] Theme: texting fails while trying to look smooth. Share two true typos and one bold lie.
+P08714 [two_truths_and_a_lie] Theme: Risky late-night texts you hovered over before tapping send. Share two real bold messages you sent and one fake bluff.
 P08715 [two_truths_and_a_lie] Theme: Slightly odd tabs or bookmarks currently resting on your phone or laptop. Share two real ones and one believable bluff.
-P08716 [two_truths_and_a_lie] Theme: Messaging disasters you narrowly dodged. Tell two real near-misses and one invented thriller—spotters earn bragging rights.
-P08717 [two_truths_and_a_lie] Theme: Daring bucket-list dates you secretly want with {target_name}. Pitch two genuine picks and one decoy—room calls the bluff.
+P08716 [two_truths_and_a_lie] Theme: Messaging disasters you narrowly dodged. Tell two real near-misses and one invented thriller, spotters earn bragging rights.
+P08717 [two_truths_and_a_lie] Theme: Daring bucket-list dates you secretly want with {target_name}. Pitch two genuine picks and one decoy; room calls the bluff.
 P08718 [two_truths_and_a_lie] Theme: Close-call moments nobody in this room caught you doing. Share two truths and one convincing bluff while everyone votes on the fake.
-P08719 [two_truths_and_a_lie] Theme: Rainy-day puzzles — two real odd things you spotted while waiting out a sudden downpour, plus one made-up clue. 20s to call the fake!
-P08720 [two_truths_and_a_lie] Theme: Office theater — share two real hilarious video-call or email mishaps and one convincing fabrication.
+P08719 [two_truths_and_a_lie] Theme: Rainy-day puzzles, two real odd things you spotted while waiting out a sudden downpour, plus one made-up clue. 20s to call the fake!
+P08720 [two_truths_and_a_lie] Theme: Office theater. Share two real hilarious video-call or email mishaps and one convincing fabrication.
 P08721 [two_truths_and_a_lie] Two truths and a lie: names strangers have called you, or people they've mistaken you for.
-P08722 [two_truths_and_a_lie] Theme: Hidden group-chat names — guess with {target_name} from two real contact tags and one fake code name.
-P08723 [two_truths_and_a_lie] Theme: texting fails sent to the exact wrong chat — share two real cringes and one fake panic.
-P08724 [two_truths_and_a_lie] Theme: excuses you gave for missing a group-chat plan — tell two real ones and one wild lie.
+P08722 [two_truths_and_a_lie] Theme: Hidden group-chat names. Guess with {target_name} from two real contact tags and one fake code name.
+P08723 [two_truths_and_a_lie] Theme: texting fails sent to the exact wrong chat. Share two real cringes and one fake panic.
+P08724 [two_truths_and_a_lie] Theme: excuses you gave for missing a group-chat plan. Tell two real ones and one wild lie.
 P08725 [two_truths_and_a_lie] Theme: Clothing that sent the wrong message. Share two true mix-ups and one believable bluff. Let the table guess which outfit you never wore.
-P08726 [two_truths_and_a_lie] Theme: Screen-time confessions — share two hilarious real stats from your phone usage and one wild lie.
-P08727 [two_truths_and_a_lie] Theme: Overly polite texts — share two real texts that sounded way too formal and one made-up gem.
+P08726 [two_truths_and_a_lie] Theme: Screen-time confessions. Share two hilarious real stats from your phone usage and one wild lie.
+P08727 [two_truths_and_a_lie] Theme: Overly polite texts. Share two real texts that sounded way too formal and one made-up gem.
 P08728 [two_truths_and_a_lie] Theme: Unexpected tiny brushes with local fame, news cameras, or crowds cheering. Share two true ones and one bluff.
-P08729 [two_truths_and_a_lie] Theme: funny family photo disasters — share two real camera fails and one outrageous bluff.
+P08729 [two_truths_and_a_lie] Theme: funny family photo disasters. Share two real camera fails and one outrageous bluff.
 P08730 [two_truths_and_a_lie] Theme: Strange things that appeared behind you in a photo. Describe two real backgrounds and invent one. Let the group ask you just one follow-up each.
 P08731 [two_truths_and_a_lie] Theme: Completely absurd things that happened on a school field trip. Tell two true stories and one believable bluff.
-P08732 [two_truths_and_a_lie] Theme: Accidental chaos you caused. {player_name}, drop two real chaotic moments and one fake lie — pick two detectives to cross-exam you for one question each.
+P08732 [two_truths_and_a_lie] Theme: Accidental chaos you caused. {player_name}, drop two real chaotic moments and one fake lie. Pick two detectives to cross-exam you for one question each.
 P08733 [two_truths_and_a_lie] Theme: Unexpected school achievements. {player_name}, share two real honors you earned and one invented medal nobody could verify.
-P08734 [two_truths_and_a_lie] Theme: School photo legends — drop two actual moments from picture day and one smooth lie for the table to spot.
+P08734 [two_truths_and_a_lie] Theme: School photo legends. Drop two actual moments from picture day and one smooth lie for the table to spot.
 P08735 [two_truths_and_a_lie] Theme: School library adventures, overdue books, or secret comic trades. {player_name}, share two true ones and one lie.
-P08736 [two_truths_and_a_lie] Theme: School-tiffin black-market trades — {player_name} shares two real lunchbox barter deals from childhood and one fake bluff.
-P08737 [two_truths_and_a_lie] Theme: Class presentation chaos — share two real onstage bloopers and one dramatic bluff that sounds believable.
-P08738 [two_truths_and_a_lie] Theme: Exam-day mix-ups — {player_name}, tell two real morning blunders on test days and one sneaky lie.
-P08739 [two_truths_and_a_lie] Theme: Bulletin-board and science-fair builds — tell two true classroom teamwork moments and one fake project twist.
-P08740 [two_truths_and_a_lie] Theme: legendary classroom excuses that somehow worked — drop two true tales and one bold bluff.
+P08736 [two_truths_and_a_lie] Theme: School-tiffin black-market trades, {player_name} shares two real lunchbox barter deals from childhood and one fake bluff.
+P08737 [two_truths_and_a_lie] Theme: Class presentation chaos. Share two real onstage bloopers and one dramatic bluff that sounds believable.
+P08738 [two_truths_and_a_lie] Theme: Exam-day mix-ups, {player_name}, tell two real morning blunders on test days and one sneaky lie.
+P08739 [two_truths_and_a_lie] Theme: Bulletin-board and science-fair builds. Tell two true classroom teamwork moments and one fake project twist.
+P08740 [two_truths_and_a_lie] Theme: legendary classroom excuses that somehow worked. Drop two true tales and one bold bluff.
 P08741 [two_truths_and_a_lie] Theme: Songs, teachers, or rainy-day books that changed how you think about confidence. Two genuine influences and one bluff.
 P08742 [two_truths_and_a_lie] Theme: Notices you genuinely saw posted at a club or school. Describe two you remember and invent one that sounds too boring to be fake.
 P08743 [two_truths_and_a_lie] Theme: Careers you seriously pictured yourself doing before high school. Share two real ones and one bluff.
-P08744 [two_truths_and_a_lie] Theme: Childhood & School Mishaps — slip one clever lie past the group.
-P08745 [two_truths_and_a_lie] Theme: school rumors — share two real outrageous rumors that circulated about your class and one total bluff.
+P08744 [two_truths_and_a_lie] Theme: Childhood & School Mishaps. Slip one clever lie past the group.
+P08745 [two_truths_and_a_lie] Theme: school rumors. Share two real outrageous rumors that circulated about your class and one total bluff.
 P08746 [two_truths_and_a_lie] Theme: Classic school-diary or exam-hall survival moves you actually pulled off. {player_name}, share two true stories and one believable lie.
 P08747 [two_truths_and_a_lie] Theme: overly intense fandom phases from middle school onward. Two true confessions and one clever lie.
 P08748 [two_truths_and_a_lie] Theme: Clever exam-week shortcuts or study rituals you actually tried. {player_name}, give two truths and one believable lie.
-P08749 [two_truths_and_a_lie] Theme: Unexplained coincidences. {player_name}, give two real odd moments and one invented bluff — the table gets 10 seconds to cross-exam one statement.
-P08750 [two_truths_and_a_lie] Theme: Secret side quests. {player_name}, tell two real under-the-radar moves and one smooth lie — each detective gets one rapid cross-exam question before voting.
+P08749 [two_truths_and_a_lie] Theme: Unexplained coincidences. {player_name}, give two real odd moments and one invented bluff, the table gets 10 seconds to cross-exam one statement.
+P08750 [two_truths_and_a_lie] Theme: Secret side quests. {player_name}, tell two real under-the-radar moves and one smooth lie, each detective gets one rapid cross-exam question before voting.
 P08751 [two_truths_and_a_lie] Theme: School-day excuses you actually tried on a teacher or parent. {player_name}, give two true ones and one lie.
 P08752 [two_truths_and_a_lie] Theme: Funny memories from school sports day or recess games. Give two real stories and one believable bluff.
 P08753 [two_truths_and_a_lie] Theme: Trends or outfits you defended with your whole heart in middle school. Share two real phases and one bluff.
-P08754 [two_truths_and_a_lie] Theme: Classroom superstitions you quietly followed — share two real lucky desk rituals before tests and one fake bluff myth.
+P08754 [two_truths_and_a_lie] Theme: Classroom superstitions you quietly followed. Share two real lucky desk rituals before tests and one fake bluff myth.
 P08755 [two_truths_and_a_lie] Theme: Unforgettable school trips. Drop two real memories and one sneaky fabricated plot twist.
 P08756 [two_truths_and_a_lie] Theme: Everyday habits you learned from family elders, teachers, or librarians. Give two real ones and one bluff.
 P08757 [two_truths_and_a_lie] {player_name}, Theme: Minor onstage glitches during school or family events. Two true, one lie.
-P08758 [two_truths_and_a_lie] Theme: Lucky exam-morning rituals — share two real habits you swear by before papers and one believable fake.
+P08758 [two_truths_and_a_lie] Theme: Lucky exam-morning rituals. Share two real habits you swear by before papers and one believable fake.
 P08759 [two_truths_and_a_lie] Theme: Fashion or hairstyle experiments from middle school you would never repeat. Two truths and one bluff.
 P08760 [two_truths_and_a_lie] Theme: Strange habits you swear help you focus during homework. Give two true habits and one bluff.
-P08761 [two_truths_and_a_lie] Theme: Stage-fright surprises — {player_name} shares two true silly moments from school performances and one fake onstage story.
+P08761 [two_truths_and_a_lie] Theme: Stage-fright surprises, {player_name} shares two true silly moments from school performances and one fake onstage story.
 P08762 [two_truths_and_a_lie] Theme: Unexpected places or people that taught you a real life lesson outside a classroom. Share two true ones and one believable bluff.
 P08763 [two_truths_and_a_lie] Theme: last-minute school project saves. Share two true rescues and one smooth bluff for the room to spot.
 P08764 [two_truths_and_a_lie] Theme: Class presentation plot twists. Pitch two true mishaps and one believable bluff while the table votes.
@@ -768,56 +768,56 @@ P08765 [two_truths_and_a_lie] Theme: Places at school where people acted like un
 P08766 [two_truths_and_a_lie] Theme: Things you acted too cool for in school that you genuinely loved at home. {player_name}, share two real truths and one made-up one.
 P08767 [two_truths_and_a_lie] Theme: school-day lunches. {player_name}, share two true stories about trading snacks or lunchbox surprises and one playful fib.
 P08768 [two_truths_and_a_lie] Theme: Funny moments from elementary school field trips. Tell two real memories and one made-up twist.
-P08769 [two_truths_and_a_lie] Theme: Brief adult hobby obsessions you bought full gear for—bread starters, pottery, tennis, or film cameras. Two real, one bluff.
+P08769 [two_truths_and_a_lie] Theme: Brief adult hobby obsessions you bought full gear for, bread starters, pottery, tennis, or film cameras. Two real, one bluff.
 P08770 [two_truths_and_a_lie] Theme: Harmless mini-talents like whistling a movie tune, balancing a spoon, or naming every dog breed on the block. Two real, one bluff.
-P08771 [two_truths_and_a_lie] Theme: Unexpected mini-victories—winning a carnival plushie, guessing a movie twist at minute ten, or beating a stubborn high score. Two real, one bluff.
+P08771 [two_truths_and_a_lie] Theme: Unexpected mini-victories, winning a carnival plushie, guessing a movie twist at minute ten, or beating a stubborn high score. Two real, one bluff.
 P08772 [two_truths_and_a_lie] Theme: Random songs or shows you secretly binge when nobody is watching. {player_name}, share two true ones and one lie.
-P08773 [two_truths_and_a_lie] Theme: Secretly cherished guilty-comfort playlists or shows — {player_name} names two real obsessions and one fake bluff.
+P08773 [two_truths_and_a_lie] Theme: Secretly cherished guilty-comfort playlists or shows, {player_name} names two real obsessions and one fake bluff.
 P08774 [two_truths_and_a_lie] Theme: rom-com preferences. {player_name}, share two true cozy-movie habits of yours and one playful bluff.
 P08775 [two_truths_and_a_lie] Theme: harmless reasons people showed up to the wrong gathering. Two firsthand memories and one invented reason. No identifying details needed.
-P08776 [two_truths_and_a_lie] Theme: Secret sibling or cousin alliances — share two real truce moments when rivals teamed up for a common goal and one fake bluff.
+P08776 [two_truths_and_a_lie] Theme: Secret sibling or cousin alliances. Share two real truce moments when rivals teamed up for a common goal and one fake bluff.
 P08777 [two_truths_and_a_lie] Theme: Hobbies, teams, or projects you almost quit on day one before sticking with them. Share two true ones and one bluff.
-P08778 [two_truths_and_a_lie] Theme: Dating-app catfish or bio surprises — pitch two real match-gone-sideways moments and one fake bluff.
+P08778 [two_truths_and_a_lie] Theme: Dating-app catfish or bio surprises. Pitch two real match-gone-sideways moments and one fake bluff.
 P08779 [two_truths_and_a_lie] Theme: mysterious locks or keys you've tried to match. Offer two real attempts and one invented one. The room guesses before you say what opened.
-P08780 [two_truths_and_a_lie] Theme: Running into a crush or match in the worst possible place — drop two real awkward sightings and one fake bluff.
-P08781 [two_truths_and_a_lie] Theme: Coaching-class backbench mischief — {selected_subgroup} picks one speaker to share two real chaotic distractions and one bluff.
+P08780 [two_truths_and_a_lie] Theme: Running into a crush or match in the worst possible place. Drop two real awkward sightings and one fake bluff.
+P08781 [two_truths_and_a_lie] Theme: Coaching-class backbench mischief, {selected_subgroup} picks one speaker to share two real chaotic distractions and one bluff.
 P08782 [two_truths_and_a_lie] Theme: School sports day bloopers - share two true funny race, baton, or medal moments and one completely fake win.
 P08783 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about gully-race crashes, daring shortcuts, or epic bicycle fails!
-P08784 [two_truths_and_a_lie] Theme: Colony-match glory for {selected_subgroup} — share two true lane-tournament moments and one fake trophy brag.
-P08785 [two_truths_and_a_lie] Theme: Classic coaching-break rituals — give two real tiny habits from between lectures and one fake bluff.
-P08786 [two_truths_and_a_lie] Theme: Gaming-cafe comebacks and wild excuses — drop two real frantic match moments you lived through and one fake bluff.
+P08784 [two_truths_and_a_lie] Theme: Colony-match glory for {selected_subgroup}. Share two true lane-tournament moments and one fake trophy brag.
+P08785 [two_truths_and_a_lie] Theme: Classic coaching-break rituals. Give two real tiny habits from between lectures and one fake bluff.
+P08786 [two_truths_and_a_lie] Theme: Gaming-cafe comebacks and wild excuses. Drop two real frantic match moments you lived through and one fake bluff.
 P08787 [two_truths_and_a_lie] Theme: clubs, teams, or hobbies you joined for one chaotic week. Two truths, one bluff.
 P08788 [two_truths_and_a_lie] Theme: Random school clubs, talent shows, or sports days you jumped into on a whim. Share two true moments and one bluff.
 P08789 [two_truths_and_a_lie] Theme: Small life lessons you picked up from unlikely teachers like coaches, neighbors, or grandparents. Share two truths and one bluff.
 P08790 [two_truths_and_a_lie] {player_name}, Theme: Gym-day-one fails. Share two genuine disasters and one believable lie.
-P08791 [two_truths_and_a_lie] Theme: Gully-match glory days — {player_name} shares two real dramatic sports moments with {target_name} guessing the lone bluff.
-P08792 [two_truths_and_a_lie] Theme: funniest grocery-aisle negotiations with {partner_name} — share two real standoffs and one absurd bluff.
-P08793 [two_truths_and_a_lie] Theme: Commute mayhem — tell two absurd real travel detours you lived through and one invented plot twist. Room votes!
-P08794 [two_truths_and_a_lie] Theme: Travel mishaps that accidentally became the best story of the trip—missed trains, wrong turn diners, or surprise festivals. Two real, one bluff.
+P08791 [two_truths_and_a_lie] Theme: Gully-match glory days, {player_name} shares two real dramatic sports moments with {target_name} guessing the lone bluff.
+P08792 [two_truths_and_a_lie] Theme: funniest grocery-aisle negotiations with {partner_name}. Share two real standoffs and one absurd bluff.
+P08793 [two_truths_and_a_lie] Theme: Commute mayhem. Tell two absurd real travel detours you lived through and one invented plot twist. Room votes!
+P08794 [two_truths_and_a_lie] Theme: Travel mishaps that accidentally became the best story of the trip, missed trains, wrong turn diners, or surprise festivals. Two real, one bluff.
 P08795 [two_truths_and_a_lie] Theme: First bicycle adventures - {player_name} tells two true training-wheel, bell, or flat-tire moments and one fake race story.
 P08796 [two_truths_and_a_lie] Theme: Oddly memorable mini-adventures inside an auto, metro, or local train. {player_name}, share two real stories and one believable lie.
-P08797 [two_truths_and_a_lie] Theme: Train-platform and luggage near-misses — tell two real chaotic travel moments you survived and one fake adventure.
+P08797 [two_truths_and_a_lie] Theme: Train-platform and luggage near-misses. Tell two real chaotic travel moments you survived and one fake adventure.
 P08798 [two_truths_and_a_lie] Theme: things overheard on a train that you still wonder about. {player_name}, offer two real ones and one lie, without naming anybody.
 P08799 [two_truths_and_a_lie] Theme: Chaotic field trips. Share two real bus-ride memories and one clever fake.
 P08800 [two_truths_and_a_lie] Theme: Funny lunchbox trades or school bus moments from elementary years. Share two real memories and one clever bluff.
 P08801 [two_truths_and_a_lie] Theme: Wild commute moments. Tell two true bus or train stories and sneak in one believable bluff.
 P08802 [two_truths_and_a_lie] Theme: Moments when a single song stopped the whole room or bus ride for you. {player_name}, give two truths and one convincing lie.
-P08803 [two_truths_and_a_lie] Theme: School-bus earworm eras — {player_name} drops two real old songs they memorized word for word and one fake bluff track.
+P08803 [two_truths_and_a_lie] Theme: School-bus earworm eras, {player_name} drops two real old songs they memorized word for word and one fake bluff track.
 P08804 [two_truths_and_a_lie] Theme: Quirks of the first car, scooter, or rickety commuter train you depended on daily. Two truths and one bluff.
 P08805 [two_truths_and_a_lie] Theme: Small habits you have while traveling or commuting. Give two real ones and one playful bluff.
 P08806 [two_truths_and_a_lie] Theme: Funny mishaps that happened during family train journeys. {player_name}, give two true stories and one believable lie.
 P08807 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about locked keys, missed trains, or wild karaoke!
-P08808 [two_truths_and_a_lie] Theme: Rain-delayed lane games — share two true monsoon-match adventures and one totally made-up comeback lie.
+P08808 [two_truths_and_a_lie] Theme: Rain-delayed lane games. Share two true monsoon-match adventures and one totally made-up comeback lie.
 P08809 [two_truths_and_a_lie] Theme: Rainy veranda tea snacks - share two true monsoon snack combos you really ate and one fake pairing.
 P08810 [two_truths_and_a_lie] Theme: Thoughts or habits you save exclusively for long bus or auto rides in the rain. {player_name}, share two true ones and one lie.
-P08811 [two_truths_and_a_lie] Theme: wild weather days — share two true chaotic storm stories and one totally believable bluff.
+P08811 [two_truths_and_a_lie] Theme: wild weather days. Share two true chaotic storm stories and one totally believable bluff.
 P08812 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about destination-wedding chaos, vanished room keys, or wild afterparties!
-P08813 [two_truths_and_a_lie] Theme: awkward wedding or family party moments — share two true tales and one invented blunder.
+P08813 [two_truths_and_a_lie] Theme: awkward wedding or family party moments. Share two true tales and one invented blunder.
 P08814 [two_truths_and_a_lie] {player_name}, Theme: Awkward wedding dance-floor moments. Share two real flops and one fake.
 P08815 [two_truths_and_a_lie] {player_name}, Theme: Wedding buffet feats. Share two true stories and one smooth bluff.
-P08816 [two_truths_and_a_lie] Theme: wedding reception chaos you witnessed — drop two true disasters and one convincing lie.
+P08816 [two_truths_and_a_lie] Theme: wedding reception chaos you witnessed. Drop two true disasters and one convincing lie.
 P08817 [two_truths_and_a_lie] Theme: {player_name}, pitch two truths and one bluff about crashing stranger weddings or legendary late-night food saves!
-P08818 [two_truths_and_a_lie] Theme: weirdest wedding-guest moments together — each couple shares two real ones and one smooth lie.
+P08818 [two_truths_and_a_lie] Theme: weirdest wedding-guest moments together, each couple shares two real ones and one smooth lie.
 P08819 [two_truths_and_a_lie] Theme: {selected_subgroup}, pitch two truths and one bluff about wedding-rehearsal mishaps, outfit tears, or stolen sweets!
 P08820 [would_you_rather] Would you rather be able to visit any place in the world or have unlimited free flights for a year? (Be able to visit any place in the world; Have unlimited free flights for a year)
 P08821 [would_you_rather] Would you rather host a backyard paper-airplane olympics with homemade medals or a blindfolded pancake-flipping tournament? (Paper-airplane olympics; Blindfolded pancake contest)

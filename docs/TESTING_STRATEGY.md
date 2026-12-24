@@ -1,4 +1,4 @@
-# After Hours — Testing Strategy
+# After Hours: Testing Strategy
 
 ## 1. Backend Verification (`pytest`)
 - **Relationship & Multi-Couple Targeting:** 1 couple in mixed group, 2 couples in 4-player group, 2 couples + 2 friends in 6-player group, 3+ couples, siblings + couples + friends simultaneously, unconfirmed pairs, lip-kissing challenge isolation.

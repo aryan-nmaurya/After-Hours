@@ -648,7 +648,7 @@ export function DraftReviewStudio() {
         </div>
       )}
 
-      {/* Template Cards — English cards */}
+      {/* Template Cards: English cards */}
       {isFetching && templates.length === 0 ? (
         <p className="text-sm text-[var(--text-secondary)]">Loading review queue...</p>
       ) : (
@@ -790,7 +790,7 @@ export function DraftReviewStudio() {
                         <div key={r.id} className="flex flex-wrap justify-between gap-2">
                           <span>
                             <strong className="uppercase">{r.decision}</strong> by {r.reviewer}
-                            {r.notes ? ` — ${r.notes}` : ""}
+                            {r.notes ? `: ${r.notes}` : ""}
                           </span>
                           <span className="text-[var(--text-secondary)]">
                             {new Date(r.created_at).toLocaleString()}

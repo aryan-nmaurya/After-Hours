@@ -15,7 +15,7 @@ P00654 [finish_the_sentence] Finish this honestly, {player_name}: A perfect even
 P03649 [never_have_i_ever] Never have I ever been in a paragliding tandem flight.
 P00936 [finish_the_sentence] {player_name}, movie-hall tension peaks when both strangers reach for ___ at once.
 P03150 [most_likely_to] Who is most likely to dance too enthusiastically during musical chairs and forget the music paused?
-P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper—yet you would happily replay tonight.
+P02430 [hot_seat] Tell us the one chaotic late-night detour that sounded terrible on paper, yet you would happily replay tonight.
 P02842 [hot_seat] {player_name}, recall the wildest shared risk you took alongside {target_name} that left both of you laughing hard afterward.
 P02633 [hot_seat] Real talk, {player_name}: when schedules get noisy, what single small promise helps you and {partner_name} protect calm time together?
 P06217 [truth_or_dare] Have you ever peed in a pool?
@@ -35,7 +35,7 @@ P06638 [truth_or_dare] Each player thank someone for one small moment that made 
 P04766 [rapid_fire] 15 seconds: list breakfast foods that would be hilarious to serve at a fancy banquet.
 P01802 [five_second_rule] {couple_1_player_1} & {couple_1_player_2} vs {couple_2_player_1} & {couple_2_player_2}: 5s each, name 3 monsoon snacks. Trio=1pt; tie: bonus snack!
 P04590 [rapid_fire] 15s: midnight road trip or concert barricade, dare first or truth first, bluff big or confess fast?
-P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns — give two genuine furniture catastrophes and one wildly invented build.
+P08226 [two_truths_and_a_lie] Theme: flat-pack meltdowns. Give two genuine furniture catastrophes and one wildly invented build.
 P00295 [finish_the_sentence] The best tradition shared when {couple_1_player_1} & {couple_1_player_2} travel alongside {couple_2_player_1} & {couple_2_player_2} is always ___.
 P08556 [two_truths_and_a_lie] Theme: {player_name}, share two truths and one bluff about tiffin trades, spilled dal, or hidden Maggi!
 P09039 [would_you_rather] Would you rather have a photographic memory or the ability to learn any skill instantly? (Have a photographic memory; The ability to learn any skill instantly)
@@ -593,14 +593,14 @@ P09591 [wrong_answers_only] Wrong answers only: why does the snack bowl always e
 P09592 [wrong_answers_only] Wrong answers only: why does a USB cable always take three tries to fit into a two-sided port?
 P09593 [wrong_answers_only] Wrong answers only: why do shopping carts always have one wheel that drifts dramatically to the left?
 P09594 [wrong_answers_only] Wrong answers only: Why does a ceiling fan always make one weird clicking sound ONLY when guests stay overnight?
-P09595 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2} — why do partners always claim they have nothing to wear?
+P09595 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}, why do partners always claim they have nothing to wear?
 P09596 [wrong_answers_only] Wrong answers only: {selected_subgroup}, why do networking mixers always serve tiny impossible-to-hold crackers?
 P09597 [wrong_answers_only] Wrong answers only: Why does the very first pancake on the pan always turn out shaped like a crumpled map of nowhere?
 P09598 [wrong_answers_only] Wrong answers only: You're interviewing a cushion that always ends up on the floor. What does it say the other cushions did to deserve this?
 P09599 [wrong_answers_only] Wrong answers only: why does the elevator mirror always seem to judge everyone who steps inside after 9 PM?
 P09600 [wrong_answers_only] Wrong answers only: why does the friend who swore 'one quiet hour' always end up holding the microphone at 1 AM?
 P09601 [wrong_answers_only] Wrong answers only: Why do 'quick five-minute syncs' always mysteriously last forty-five minutes?
-P09602 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2} — why does leaving the house 'in five minutes' always take thirty?
+P09602 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}, why does leaving the house 'in five minutes' always take thirty?
 P09603 [wrong_answers_only] Wrong answers only: what ancient curse stops a partner from refilling an ice tray that has one sad cube left?
 P09604 [wrong_answers_only] Wrong answers only: what ancient curse turns every 'quick weekend shelf project' into four panicked hardware-store trips?
 P09605 [wrong_answers_only] Wrong answers only: {selected_subgroup}, how do you dodge the canteen anna when your udhaar tab hits triple digits?
@@ -644,7 +644,7 @@ P09642 [wrong_answers_only] Wrong answers only: why does the friend who says 'I'
 P09643 [wrong_answers_only] Wrong answers only: Why does slapping the TV remote twice magically fix weak batteries?
 P09644 [wrong_answers_only] Wrong answers only: Why did the Bluetooth speaker disconnect strictly at the exact best beat drop?
 P09645 [wrong_answers_only] Wrong answers only: why do siblings suddenly become best friends the exact second a houseplant breaks?
-P09646 [wrong_answers_only] Wrong answers only: How did {player_name} and {target_name} actually become close — skip the boring real story.
+P09646 [wrong_answers_only] Wrong answers only: How did {player_name} and {target_name} actually become close, skip the boring real story.
 P09647 [wrong_answers_only] Wrong answers only: Why did wearing neon socks with flip-flops suddenly become a campus trend overnight?
 P09648 [wrong_answers_only] Wrong answers only: why does 90 percent of the blanket migrate to one side of the bed by 2 AM?
 P09649 [wrong_answers_only] Wrong answers only: what urgent engineering problem requires nine decorative pillows on one bed every morning?
@@ -709,8 +709,8 @@ P09707 [wrong_answers_only] Wrong answers only: what special powers does a confe
 P09708 [wrong_answers_only] Wrong answers only: {player_name}, what secret contract forced {partner_name} to keep laughing at your worst repeat puns every week?
 P09709 [wrong_answers_only] Wrong answers only: what wild Sunday plot explains a mysterious 3 AM convenience-store receipt?
 P09710 [wrong_answers_only] Wrong answers only: what covert plot are two couples whispering about right after both say they are 'grabbing water'?
-P09711 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}—why do couples suddenly dress like twins after one year?
-P09712 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}—why do couples finish each other's takeout orders instantly?
+P09711 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}, why do couples suddenly dress like twins after one year?
+P09712 [wrong_answers_only] Wrong answers only: {couple_1_player_1} and {couple_1_player_2} vs {couple_2_player_1} and {couple_2_player_2}, why do couples finish each other's takeout orders instantly?
 P09713 [wrong_answers_only] Wrong answers only: what is inside the crate at the estate sale that three strangers keep outbidding each other for?
 P09714 [wrong_answers_only] Wrong answers only: what critical mission occupies the group-project teammate who reappears ten minutes before presenting?
 P09715 [wrong_answers_only] Wrong answers only: why did the host move the cushions the moment you sat down?
@@ -746,7 +746,7 @@ P09744 [wrong_answers_only] Wrong answers only: why does one locker have five mi
 P09745 [wrong_answers_only] Wrong answers only: How did {selected_subgroup} turn one simple fairy-light roll into a glowing sculpture shaped like a giant noodle?
 P09746 [wrong_answers_only] Wrong answers only: {selected_subgroup}, what is the official rule for winning the front seat on family trips?
 P09747 [wrong_answers_only] Wrong answers only: what does 'I'm fine, pick wherever' actually translate to in couple language?
-P09748 [wrong_answers_only] Wrong answers only: the snack-run Uber suddenly flashes a secret mission notification—where are we actually going?
+P09748 [wrong_answers_only] Wrong answers only: the snack-run Uber suddenly flashes a secret mission notification, where are we actually going?
 P09749 [wrong_answers_only] Wrong answers only: the worst possible line to flirt with your own partner while they're sorting the recycling.
 P09750 [wrong_answers_only] Wrong answers only: what does someone actually mean when their profile says 'fluent in sarcasm'?
 P09751 [wrong_answers_only] Wrong answers only: what does 'I am just focusing on myself right now' actually translate to?
@@ -887,7 +887,7 @@ P09886 [wrong_answers_only] Wrong answers only: Why is a serious exam-prep white
 P09887 [wrong_answers_only] Wrong answers only: Why do exam invigilators pace past your desk right when you pause to stare at the ceiling?
 P09888 [wrong_answers_only] Wrong answers only: How did the friend claiming 'I studied zero pages' somehow top the entire class?
 P09889 [wrong_answers_only] Wrong answers only: What feat must somebody complete before the last ten seconds on a classroom clock will move?
-P09890 [wrong_answers_only] Wrong answers only: the school speaker crackles to life at 2 PM playing dramatic boss music—what just happened?
+P09890 [wrong_answers_only] Wrong answers only: the school speaker crackles to life at 2 PM playing dramatic boss music: what just happened?
 P09891 [wrong_answers_only] Wrong answers only: why did the classroom suddenly go dead silent the second you spoke up?
 P09892 [wrong_answers_only] Wrong answers only: why does every desk at this school have exactly the same faded sticker stuck underneath it?
 P09893 [wrong_answers_only] Wrong answers only: Why does the Wi-Fi router stop working the exact second homework is due?

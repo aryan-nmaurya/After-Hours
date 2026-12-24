@@ -26,7 +26,7 @@ def _base_record(**overrides):
         "intensity": 5,
         "concept_family": "test_kiss",
         "localizations": {
-            "en": "Optional — skip anytime: {player_name} and {target_name}, if both want, share a bold lip kiss."
+            "en": "Optional, skip anytime: {player_name} and {target_name}, if both want, share a bold lip kiss."
         },
         "options": {"en": []},
     }
@@ -51,7 +51,7 @@ def test_stage5_import_enforces_lip_kiss_intensity_and_no_countdown():
 
     bad_cd = _base_record(
         localizations={
-            "en": "Optional — skip anytime: on the count of three, {player_name} and {target_name} share a lip kiss if both want."
+            "en": "Optional, skip anytime: on the count of three, {player_name} and {target_name} share a lip kiss if both want."
         }
     )
     errs_cd = _validate_record_deterministically(bad_cd)

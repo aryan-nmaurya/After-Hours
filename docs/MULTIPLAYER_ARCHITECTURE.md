@@ -1,4 +1,4 @@
-# After Hours — Multiplayer, PWA & Offline Architecture
+# After Hours: Multiplayer, PWA & Offline Architecture
 
 ## 1. Pass-the-Phone (MVP Default)
 - Single device acts as host & card surface.

@@ -1,4 +1,4 @@
-# After Hours — Cross-Platform API Contract (`/api/v1`)
+# After Hours: Cross-Platform API Contract (`/api/v1`)
 
 **OpenAPI 3.0.3 Schema:** `docs/openapi.yaml` (generated via `drf-spectacular`).
 
@@ -10,14 +10,14 @@
 | Joined Room Device | `X-Room-Participant-Token: <token>` | No (scoped room views) |
 
 ## 2. Mobile & Sync Endpoints
-- `POST /api/v1/auth/token/` — Issue `{access_token, refresh_token, expires_in, user}` (supports `{"email", "password"}` or `{"guest": true}`).
-- `POST /api/v1/auth/token/refresh/` — Rotate `refresh_token`; old token immediately revoked (`401` on replay).
-- `POST /api/v1/auth/token/revoke/` — Revoke `refresh_token` on sign-out.
-- `POST /api/v1/sessions/sync-offline/` — Idempotent offline classic session & exposure sync (`client_session_id`).
-- `POST /api/v1/sessions/{id}/decline/` — Discreet physical-contact challenge decline without penalty.
-- `POST /api/v1/sessions/{id}/moods/` — Adjust `mood_mode` (`single|mix|surprise`) and `selected_moods` mid-session without resetting `QuestionExposure`.
-- `POST /api/v1/sessions/{id}/add-player/` — Dynamic mid-session player join with automatic minor safety downgrade.
-- `POST /api/v1/rooms/{code}/actions/` — Participant-scoped room gameplay action (`actor_id` enforced server-side).
+- `POST /api/v1/auth/token/`: Issue `{access_token, refresh_token, expires_in, user}` (supports `{"email", "password"}` or `{"guest": true}`).
+- `POST /api/v1/auth/token/refresh/`: Rotate `refresh_token`; old token immediately revoked (`401` on replay).
+- `POST /api/v1/auth/token/revoke/`: Revoke `refresh_token` on sign-out.
+- `POST /api/v1/sessions/sync-offline/`: Idempotent offline classic session & exposure sync (`client_session_id`).
+- `POST /api/v1/sessions/{id}/decline/`: Discreet physical-contact challenge decline without penalty.
+- `POST /api/v1/sessions/{id}/moods/`: Adjust `mood_mode` (`single|mix|surprise`) and `selected_moods` mid-session without resetting `QuestionExposure`.
+- `POST /api/v1/sessions/{id}/add-player/`: Dynamic mid-session player join with automatic minor safety downgrade.
+- `POST /api/v1/rooms/{code}/actions/`: Participant-scoped room gameplay action (`actor_id` enforced server-side).
 
 ## 4. WebSocket & Display Authorization Contract
 - WebSocket URL `/ws/rooms/{code}/` **rejects** URL query tokens (`?token=` / `?display_token=` closes with `4400`) to prevent credential leaks in URLs/logs.

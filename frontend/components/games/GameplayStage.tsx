@@ -140,7 +140,7 @@ function Round({
               <h2 className="text-4xl font-extrabold">Pass the phone to {active?.display_name || "the player"}</h2>
               <p className="font-semibold">Everyone else, eyes away.</p>
               <Button variant="paper" size="lg" className="w-full" onClick={() => setUnlockedRound(round.id)}>
-                I&apos;m {active?.display_name} — show me
+                I&apos;m {active?.display_name}, show me
               </Button>
             </div>
           ) : (

@@ -1,4 +1,4 @@
-# After Hours — Question Bank Specification (15,000 English Templates, revised 2026-12-22)
+# After Hours: Question Bank Specification (15,000 English Templates, revised 2026-12-22)
 
 ## 1. Exact Release Quota Matrix
 

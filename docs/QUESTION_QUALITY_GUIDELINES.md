@@ -1,4 +1,4 @@
-# After Hours — Question Quality & Safety Guidelines
+# After Hours: Question Quality & Safety Guidelines
 
 > Historical evidence from the prior multilingual workflow. The current English-only scope and release status are in [Implementation Status](../IMPLEMENTATION_STATUS.md). Use the [specialist briefs](BULK_AUTHORING_ORCHESTRATION.md) and [editorial rubric](QUESTION_QUALITY_SCORING_RUBRIC.md) for new work.
 

@@ -1,4 +1,4 @@
-# After Hours — Mobile Application Architecture (Flutter iOS & Android Ready)
+# After Hours: Mobile Application Architecture (Flutter iOS & Android Ready)
 
 ## 1. Unified Single-Backend Architecture
 After Hours uses **one shared Django + DRF + Channels backend** for both the Next.js Web/PWA client and future Flutter Android/iOS apps. No duplicate mobile backend or separate game engine is required.

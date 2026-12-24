@@ -1,4 +1,4 @@
-# After Hours — Content Approval Workflow
+# After Hours: Content Approval Workflow
 
 ## 1. Explicit Lifecycle States (`LifecycleState` on `QuestionTemplate`)
 `generated` → `schema_validated` → `safety_validated` → `deduplicated` → `quality_eval_pending` → `revision_required` → `quality_validated` → `localization_validated` → `human_review_pending` → `approved` → `published` | `rejected` | `retired`.

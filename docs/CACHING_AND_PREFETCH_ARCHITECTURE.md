@@ -1,7 +1,7 @@
-# After Hours — Caching and Prefetch Architecture
+# After Hours: Caching and Prefetch Architecture
 
 ## 1. Redis Candidate Pools
-- **Candidate Pool Key:** `ah:pool:{session_id}:{game_slug}` — stores compact JSON of eligible `template_id` values + lightweight ranking metadata (`intensity`, `targeting_type`, `min_pairs`, `mood_tags`, `cluster_id`), never duplicating full localization strings.
+- **Candidate Pool Key:** `ah:pool:{session_id}:{game_slug}`, stores compact JSON of eligible `template_id` values + lightweight ranking metadata (`intensity`, `targeting_type`, `min_pairs`, `mood_tags`, `cluster_id`), never duplicating full localization strings.
 - **Shared Config Pools:** Equivalent safety/eligibility fingerprints (`ah:cfgpool:{fingerprint}`) may be reused safely across sessions before session-specific exposure subtraction.
 - **Exposure & Declined Sets:** `ah:exp_tpl:{session_id}`, `ah:exp_cls:{session_id}`, `ah:declined:{session_id}` for O(1) membership checks.
 

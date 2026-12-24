@@ -1,4 +1,4 @@
-# After Hours — Responsive Layout Specification
+# After Hours: Responsive Layout Specification
 
 Supports `320px` through `1920px+` CSS width, portrait and landscape, `dvh` viewport units, `env(safe-area-inset-*)`, zero horizontal overflow, and zero hidden primary CTAs.
 

@@ -1,4 +1,4 @@
-# After Hours — Question Deduplication Strategy
+# After Hours: Question Deduplication Strategy
 
 ## 1. Cross-Library Uniqueness (15,000 English Templates)
 Semantic uniqueness is enforced globally across the **entire 15,000-template library** (the 12,000 original bank + the 3,000 advanced adult relationship expansion), not merely within individual categories or packs.

@@ -1,4 +1,4 @@
-# After Hours — Game Catalogue (12 MVP Games + Roadmap)
+# After Hours: Game Catalogue (12 MVP Games + Roadmap)
 
 ## MVP Core Games (12)
 

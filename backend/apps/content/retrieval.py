@@ -38,7 +38,7 @@ from apps.relationships.services import (
 )
 
 OPTIONAL_CONTACT_NOTICE = (
-    "Optional — participation is voluntary and all affected players must be willing. Decline anytime without penalty."
+    "Optional: participation is voluntary and all affected players must be willing. Decline anytime without penalty."
 )
 
 METRICS_CACHE_KEY = "ah:retrieval:metrics"

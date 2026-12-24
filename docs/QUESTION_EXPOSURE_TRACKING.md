@@ -1,4 +1,4 @@
-# After Hours — Question Exposure Tracking
+# After Hours: Question Exposure Tracking
 
 ## 1. Authoritative Persistence
 - Every presented template is recorded atomically in `QuestionExposure(session_id, player_id, template_id, cluster_id, exposed_at)` alongside `GameRound.template_id`.
@@ -13,4 +13,4 @@ When starting a new session across saved profiles or groups, `QuestionRetrievalE
 4. **Tier 4:** **Oldest** last exposure timestamp (`exposed_at`).
 
 ## 3. Privacy Guarantees
-Exposure records store only `session_id`, `player_id`, `template_id`, `cluster_id`, and timestamp — never intimate answers, declined prompt reasons, or private physical-contact completion details. Deletion cascades remove all participant exposure history.
+Exposure records store only `session_id`, `player_id`, `template_id`, `cluster_id`, and timestamp, never intimate answers, declined prompt reasons, or private physical-contact completion details. Deletion cascades remove all participant exposure history.

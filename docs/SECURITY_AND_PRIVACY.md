@@ -1,4 +1,4 @@
-# After Hours — Security & Privacy
+# After Hours: Security & Privacy
 
 ## 1. Application Security
 - **Cookies & CSRF:** Session cookie `HttpOnly`, `SameSite=Lax`, `Secure` in HTTPS production; Django CSRF enforcement on state-changing browser endpoints.

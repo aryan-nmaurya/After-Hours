@@ -1,4 +1,4 @@
-# After Hours — Mood Orchestration Engine
+# After Hours: Mood Orchestration Engine
 
 ## 1. Overview
 The `MoodOrchestrationEngine` (`backend/apps/content/mood_engine.py`) dynamically selects moods and non-linear intensity targets per round while remaining 100% deterministic when seeded (`GameSession.random_seed`) and executing with **no external model calls**.

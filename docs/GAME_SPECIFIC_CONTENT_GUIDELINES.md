@@ -1,4 +1,4 @@
-# After Hours — Game-Specific Content Guidelines
+# After Hours: Game-Specific Content Guidelines
 
 Aligned with `GAME_MECHANIC_BRIEFS` & `MOOD_GAME_COMPATIBILITY` (`backend/apps/intelligence/taxonomy.py`):
 

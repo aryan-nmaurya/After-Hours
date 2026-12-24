@@ -1,4 +1,4 @@
-# After Hours — Production Deployment Guide (Single-VPS 4 GB & 8 GB)
+# After Hours: Production Deployment Guide (Single-VPS 4 GB & 8 GB)
 
 ## 1. Architecture
 `Cloudflare (TLS/CDN/DDoS) -> Nginx (:80, gzip, rate limit, security headers) -> Next.js Standalone (:3000) + Django Daphne ASGI (:8000) <-> PostgreSQL 16 + Redis 7`.

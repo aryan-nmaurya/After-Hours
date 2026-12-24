@@ -1,4 +1,4 @@
-# After Hours — API Contract (`/api/v1`)
+# After Hours: API Contract (`/api/v1`)
 
 Session and player responses include `locale` and `preferred_locale`, which are always `en`.
 
@@ -20,7 +20,7 @@ Auth: HttpOnly session cookie (`ah_session`) + CSRF header (`X-CSRFToken`) for b
 ## Endpoints
 
 ### Workspace & Auth (`/api/v1/auth/`)
-- `GET /me/` — Current account (auto-provisions guest workspace if absent) & CSRF bootstrap.
+- `GET /me/`: Current account (auto-provisions guest workspace if absent) & CSRF bootstrap.
 - `POST /register/`, `POST /login/`, `POST /logout/`, `GET /export/`, `DELETE /account/`.
 
 ### Players & Relationships (`/api/v1/players/`, `/api/v1/relationships/`)
@@ -29,26 +29,26 @@ Auth: HttpOnly session cookie (`ah_session`) + CSRF header (`X-CSRFToken`) for b
 
 ### Groups & Games (`/api/v1/groups/`, `/api/v1/games/`)
 - `GET/POST /groups/`, `GET/PATCH/DELETE /groups/{id}/`
-- `GET /games/` — Returns all 12+ game definitions, min players, device modes, and live approved prompt pool counts.
+- `GET /games/`: Returns all 12+ game definitions, min players, device modes, and live approved prompt pool counts.
 
 ### Sessions & Gameplay (`/api/v1/sessions/`)
 - `GET/POST /sessions/` (creates `DRAFT` with autosave; `PATCH /sessions/{id}/` updates setup steps with `state_revision`)
-- `POST /sessions/{id}/validate-eligibility/` — Computes eligible games & disabled reasons for current players/mode.
-- `POST /sessions/{id}/start/` — Locks safety snapshot, validates rules, transitions `DRAFT/READY -> ACTIVE`, creates round 1.
-- `GET /sessions/{id}/` — Authoritative public-safe session + current round snapshot.
-- `POST /sessions/{id}/actions/` — Submit game action (`{action_type, actor_id, payload, expected_revision, idempotency_key}`).
-- `POST /sessions/{id}/skip/` — Penalty-free skip & advance.
+- `POST /sessions/{id}/validate-eligibility/`: Computes eligible games & disabled reasons for current players/mode.
+- `POST /sessions/{id}/start/`: Locks safety snapshot, validates rules, transitions `DRAFT/READY -> ACTIVE`, creates round 1.
+- `GET /sessions/{id}/`: Authoritative public-safe session + current round snapshot.
+- `POST /sessions/{id}/actions/`: Submit game action (`{action_type, actor_id, payload, expected_revision, idempotency_key}`).
+- `POST /sessions/{id}/skip/`: Penalty-free skip & advance.
 - `POST /sessions/{id}/pause/`, `POST /sessions/{id}/resume/`, `POST /sessions/{id}/finish/`, `POST /sessions/{id}/replay/`.
-- `GET /history/` — Completed/paused/active sessions (never exposes private confessions).
+- `GET /history/`: Completed/paused/active sessions (never exposes private confessions).
 
 ### Multiplayer Rooms (`/api/v1/rooms/`)
 - `POST /rooms/` (attach expiring room code to session), `POST /rooms/join/`, `GET /rooms/{code}/`, `POST /rooms/{code}/ready/`.
-- WebSocket: `ws/rooms/{code}/` — Events: `snapshot`, `participant_joined`, `participant_left`, `round_presented`, `vote_progress`, `round_revealed`, `timer_updated`, `session_paused`, `session_completed`.
+- WebSocket: `ws/rooms/{code}/`, Events: `snapshot`, `participant_joined`, `participant_left`, `round_presented`, `vote_progress`, `round_revealed`, `timer_updated`, `session_paused`, `session_completed`.
 
 ### Admin, Content & Moderation (`/api/v1/admin/`, `/api/v1/reports/`)
-- `POST /reports/` — Player flags unsafe/broken prompt during gameplay.
-- `GET /admin/coverage-matrix/` — Quota matrix (`game × maturity` approved vs target).
+- `POST /reports/`: Player flags unsafe/broken prompt during gameplay.
+- `GET /admin/coverage-matrix/`: Quota matrix (`game × maturity` approved vs target).
 - `GET /admin/quality-overview/`, `GET /admin/retrieval-metrics/`, `POST /admin/clusters/resolve/`.
 - `GET /admin/templates/`, `GET /admin/templates/playtest/`, `GET /admin/templates/{id}/history/`, `POST /admin/templates/{id}/review/` (`approved|rejected|retired|rewrite`), `POST /admin/templates/batch-review/`.
 - `GET /admin/reports/`, `POST /admin/reports/{id}/resolve/`.
-- `GET /api/schema/` — OpenAPI 3.0 schema.
+- `GET /api/schema/`: OpenAPI 3.0 schema.

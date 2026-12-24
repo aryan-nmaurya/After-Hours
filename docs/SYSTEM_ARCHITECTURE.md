@@ -1,4 +1,4 @@
-# After Hours — System Architecture
+# After Hours: System Architecture
 
 ## 1. Architectural Style
 Modular monolith split into a **Next.js (App Router, TypeScript)** frontend/PWA and a **Django 5 / Django REST Framework** backend with PostgreSQL, Redis, and Django Channels.
