@@ -2,15 +2,17 @@
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { QRCodeSVG } from "qrcode.react";
-import { useParams, useRouter } from "next/navigation";
-import { useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useState } from "react";
 import { GameplayStage } from "@/components/games/GameplayStage";
 import { Button, ButtonLink, Sheet, Skeleton } from "@/components/ui";
 import { apiFetch } from "@/lib/api";
+import { NATIVE } from "@/lib/platform";
 import { GameSessionSnapshot, MoodMode } from "@/lib/types";
 
-export default function PlaySessionPage() {
-  const { sessionId } = useParams<{ sessionId: string }>();
+function PlaySession() {
+  // A query parameter, not a path segment: the Android build can only serve pages known at build time.
+  const sessionId = useSearchParams().get("id") ?? "";
   const router = useRouter();
   const qc = useQueryClient();
   const [room, setRoom] = useState<{ code: string; display_token: string } | null>(null);
@@ -114,7 +116,7 @@ export default function PlaySessionPage() {
         method: "POST",
       });
     },
-    onSuccess: (started) => router.push(`/play/${started.id}`),
+    onSuccess: (started) => router.push(`/play?id=${started.id}`),
   });
 
   const openRoomMutation = useMutation({
@@ -214,13 +216,13 @@ export default function PlaySessionPage() {
         onResume={() => resumeMutation.mutate()}
         onFinish={() => finishMutation.mutate()}
         onReplay={() => replayMutation.mutate()}
-        onReport={(reason) => reportMutation.mutate(reason)}
-        onOpenRoom={() => (room ? setRoomShown(true) : openRoomMutation.mutate())}
+        onReport={NATIVE ? undefined : (reason) => reportMutation.mutate(reason)}
+        onOpenRoom={NATIVE ? undefined : () => (room ? setRoomShown(true) : openRoomMutation.mutate())}
         errorMessage={problem}
         onUpdateMoods={(moodMode, selectedMoods) =>
           moodMutation.mutate({ moodMode, selectedMoods })
         }
-        onPlaytestRate={(liked) => playtestMutation.mutate(liked)}
+        onPlaytestRate={NATIVE ? undefined : (liked) => playtestMutation.mutate(liked)}
         isBusy={
           actionMutation.isPending ||
           skipMutation.isPending ||
@@ -229,5 +231,13 @@ export default function PlaySessionPage() {
         }
       />
     </>
+  );
+}
+
+export default function PlayPage() {
+  return (
+    <Suspense fallback={<Skeleton className="m-4 h-96" />}>
+      <PlaySession />
+    </Suspense>
   );
 }

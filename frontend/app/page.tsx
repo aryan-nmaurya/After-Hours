@@ -1,5 +1,13 @@
-import { redirect } from "next/navigation";
+"use client";
 
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
+
+// Client-side, so that the static Android build has a start page.
 export default function RootPage() {
-  redirect("/home");
+  const router = useRouter();
+  useEffect(() => {
+    router.replace("/home");
+  }, [router]);
+  return null;
 }

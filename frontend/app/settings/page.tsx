@@ -7,6 +7,7 @@ import { AppShell } from "@/components/layout/AppShell";
 import { Button, ButtonLink, Card, Chip, Notice, PageTitle, Sheet, fieldClass } from "@/components/ui";
 import { apiFetch, resetWorkspace } from "@/lib/api";
 import { feedback } from "@/lib/feedback";
+import { NATIVE } from "@/lib/platform";
 import { clearOfflineStorage } from "@/lib/offline-db";
 import { UserAccount } from "@/lib/types";
 import { useAppStore } from "@/stores/useAppStore";
@@ -108,6 +109,12 @@ export default function SettingsPage() {
           </div>
         </Card>
 
+        {NATIVE ? (
+          <Card>
+            <h2 className="text-xl font-bold">Offline app</h2>
+            <p className="text-soft">Everything stays on this phone. Playing from several phones or on a TV needs the web version.</p>
+          </Card>
+        ) : (
         <Card className="space-y-3">
           {account && !account.is_guest_account ? (
             <>
@@ -145,19 +152,24 @@ export default function SettingsPage() {
             </form>
           )}
         </Card>
+        )}
 
         <Card className="grid gap-2">
-          <ButtonLink href="/offline" variant="secondary">
+          {!NATIVE && (
+<ButtonLink href="/offline" variant="secondary">
             Offline game
           </ButtonLink>
+)}
           {account?.is_reviewer && (
             <ButtonLink href="/admin" variant="secondary">
               <ShieldCheck className="h-4 w-4" aria-hidden /> Content Studio
             </ButtonLink>
           )}
-          <Button variant="secondary" onClick={exportData}>
+          {!NATIVE && (
+<Button variant="secondary" onClick={exportData}>
             <Download className="h-4 w-4" aria-hidden /> Export my data
           </Button>
+)}
           <Button variant="ghost" className="!text-danger" onClick={() => setConfirming(true)}>
             <Trash2 className="h-4 w-4" aria-hidden /> Delete everything
           </Button>

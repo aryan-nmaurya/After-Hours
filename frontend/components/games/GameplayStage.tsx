@@ -9,7 +9,9 @@ import type { Act } from "@/components/games/stage/shared";
 import { Avatar, Button, ButtonLink, Chip, IconButton, Sheet, cx } from "@/components/ui";
 import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
+import { Engine } from "@/lib/engine";
 import { feedback } from "@/lib/feedback";
+import { NATIVE } from "@/lib/platform";
 import type { GameSessionSnapshot, MoodMode, SessionPlayer } from "@/lib/types";
 
 interface GameplayStageProps {
@@ -81,6 +83,15 @@ function Round({
   const [sheet, setSheet] = useState<"menu" | "mood" | "end" | "report" | null>(null);
   const [ratedRound, setRatedRound] = useState<string | null>(null);
   const completion = useRef("");
+
+  // Full screen while a card is up; the system bars return on every other screen.
+  useEffect(() => {
+    if (!NATIVE) return;
+    void Engine.immersive({ on: true });
+    return () => {
+      void Engine.immersive({ on: false });
+    };
+  }, []);
 
   useEffect(() => {
     completion.current = "";

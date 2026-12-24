@@ -11,6 +11,7 @@ import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
 import { gameTheme } from "@/features/games/theme";
 import { apiFetch } from "@/lib/api";
+import { NATIVE } from "@/lib/platform";
 import { loadLocalDraft, saveLocalDraft } from "@/lib/offline-db";
 import {
   DeviceMode,
@@ -303,7 +304,7 @@ function SetupWizardInner() {
       return started;
     },
     onSuccess: (started) => {
-      router.push(`/play/${started.id}`);
+      router.push(`/play?id=${started.id}`);
     },
     onError: (err: Error) => {
       setLaunchError(err.message || "Could not launch session.");
@@ -598,7 +599,8 @@ function SetupWizardInner() {
                     </div>
                   </div>
                 )}
-                <div>
+                {!NATIVE && (
+<div>
                   <p className="mb-2 font-bold">Screens</p>
                   <div className="flex flex-wrap gap-2">
                     {([["pass_the_phone", "One phone"], ["multi_device", "Everyone's phones"], ["tv_display", "With a TV"]] as [DeviceMode, string][]).map(([id, text]) => (
@@ -608,6 +610,7 @@ function SetupWizardInner() {
                     ))}
                   </div>
                 </div>
+)}
                 {selectedPlayerIds.length >= 2 && (
                   <label className="block font-bold">
                     Save this group as

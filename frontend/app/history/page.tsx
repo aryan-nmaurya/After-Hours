@@ -30,7 +30,7 @@ export default function HistoryPage() {
       const copy = await apiFetch<GameSessionSnapshot>(`/sessions/${id}/replay/`, { method: "POST" });
       return apiFetch<GameSessionSnapshot>(`/sessions/${copy.id}/start/`, { method: "POST" });
     },
-    onSuccess: (session) => router.push(`/play/${session.id}`),
+    onSuccess: (session) => router.push(`/play?id=${session.id}`),
   });
 
   return (
@@ -76,7 +76,7 @@ export default function HistoryPage() {
                   </ul>
                   <div className="flex gap-2">
                     {open && (
-                      <ButtonLink href={`/play/${item.id}`} className="flex-1">
+                      <ButtonLink href={`/play?id=${item.id}`} className="flex-1">
                         <Play className="h-4 w-4 fill-current" aria-hidden /> Resume
                       </ButtonLink>
                     )}

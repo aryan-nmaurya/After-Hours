@@ -2,6 +2,7 @@ from django.contrib import admin
 from django.urls import include, path
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
+from afterhours import openapi  # noqa: F401  (registers the auth scheme for the API docs)
 from afterhours.health import health_view
 from apps.intelligence.views import PlaytestFeedbackView
 

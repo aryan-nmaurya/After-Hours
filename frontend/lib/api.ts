@@ -1,3 +1,6 @@
+import { Engine } from "@/lib/engine";
+import { NATIVE } from "@/lib/platform";
+
 export function getApiBaseUrl(): string {
   if (process.env.NEXT_PUBLIC_API_URL) {
     return process.env.NEXT_PUBLIC_API_URL;
@@ -38,7 +41,7 @@ export function resetWorkspace(): void {
 }
 
 export async function ensureWorkspaceReady(): Promise<void> {
-  if (typeof window === "undefined" || bootstrapped) return;
+  if (NATIVE || typeof window === "undefined" || bootstrapped) return;
   // A CSRF cookie means this browser has a workspace already, so do not hold requests back for a
   // round trip. If the login has expired, apiFetch notices the 401/403, resets and retries.
   if (getCookie("csrftoken")) return;
@@ -81,9 +84,13 @@ export async function apiFetch<T>(
     }
   }
 
-  const send = () => fetch(`${getApiBaseUrl()}${path}`, { ...options, headers, credentials: "include" });
+  const send = async (): Promise<Response> => {
+    if (!NATIVE) return fetch(`${getApiBaseUrl()}${path}`, { ...options, headers, credentials: "include" });
+    const reply = await Engine.request({ method, path: `/api/v1${path}`, body: typeof options.body === "string" ? options.body : "" });
+    return new Response(reply.status === 204 ? null : reply.body, { status: reply.status });
+  };
   let res = await send();
-  if ((res.status === 401 || res.status === 403) && !isBootstrap && !options.roomToken) {
+  if (!NATIVE && (res.status === 401 || res.status === 403) && !isBootstrap && !options.roomToken) {
     // Sign in again and try once more.
     await fetch(`${getApiBaseUrl()}/auth/me/`, { credentials: "include" }).catch(() => undefined);
     const csrf = getCookie("csrftoken");

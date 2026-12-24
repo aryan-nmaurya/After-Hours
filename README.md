@@ -2,6 +2,14 @@
 
 **An English-language social party game: 12 games for friends, couples, families and mixed groups.**
 
+<img src="frontend/public/icons/icon-192.png" alt="After Hours icon" width="120">
+
+## Get the Android app
+
+Offline pass-the-phone play with all 12 games and 15,000 cards:
+**[download the latest release](https://github.com/aryan-nmaurya/After-Hours/releases/latest)**.
+Install steps and how it is built: [docs/ANDROID.md](docs/ANDROID.md).
+
 ## Stack
 - **Frontend:** Next.js (App Router, TypeScript), Tailwind CSS v4, Motion, Zustand, TanStack Query, Vitest, Playwright
 - **Backend:** Django, Django REST Framework, Channels, Pydantic, Pytest. SQLite locally; PostgreSQL and Redis in production

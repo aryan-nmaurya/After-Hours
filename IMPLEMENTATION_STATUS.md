@@ -2,6 +2,15 @@
 
 Updated 2026-12-24. English-only party game, 12 games.
 
+## Final transformation (2026-12-24)
+- Redesigned web app: one design system, a colour world and its own interaction for each of the 12 games, three-step
+  setup, light and dark. The defects in [docs/UI_AUDIT.md](docs/UI_AUDIT.md) section 0 are fixed.
+- Speed: before and after in [docs/PERFORMANCE_REPORT.md](docs/PERFORMANCE_REPORT.md).
+- Android app 1.0.0, fully offline: [docs/ANDROID.md](docs/ANDROID.md) lists what was verified and what was not.
+- The APK carries the 15,000 cards, approved in the playtest copy only. **The owner has not run the approval on the
+  real database.**
+- Plan and owner decisions: [docs/RELEASE_PLAN.md](docs/RELEASE_PLAN.md).
+
 ## Question library: complete, waiting for your approval
 | Category | Cards |
 |---|---:|
@@ -20,8 +29,9 @@ Updated 2026-12-24. English-only party game, 12 games.
 - Excel: `content/exports/after_hours_library.xlsx` (local, not in git).
 
 ## Verification (2026-12-24)
-- Backend: ruff clean, 167 tests pass. Frontend: lint, type check, 7 unit tests, production build and 11 browser
+- Backend: ruff clean, 176 tests pass. Frontend: lint, type check, 7 unit tests, production build and 12 browser
   tests pass (the reviewer test needs its own fixture; it passed on 2026-12-23).
+- Android: 20 of 20 automated flows on an emulator in airplane mode.
 - Gameplay simulation on a copy of the playtest database: six kinds of group, each game, single, mixed and
   surprise moods; 3,923 rounds with no card outside the chosen moods. Next card: median 36 ms, 95th percentile
   73 ms (SQLite).

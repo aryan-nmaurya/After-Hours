@@ -72,7 +72,7 @@ test("end-to-end online setup, gameplay, pause/resume, and finish flow", async (
   await page.getByRole("button", { name: /Start Session/i }).click();
 
   // 3. Active Gameplay Stage
-  await page.waitForURL(/\/play\/.+/);
+  await page.waitForURL(/\/play\?id=.+/);
   await expect(page.getByText(/Round 1/i)).toBeVisible();
 
   // Choose Truth in Truth or Dare
@@ -139,7 +139,7 @@ test("setup mood mixing and mid-session vibe adjustment work seamlessly", async 
   await page.getByRole("button", { name: /Reckless/i }).click();
   await page.getByRole("button", { name: /Start Session/i }).click();
 
-  await page.waitForURL(/\/play\/.+/);
+  await page.waitForURL(/\/play\?id=.+/);
   await expect(page.getByText(/Round 1/i)).toBeVisible();
 
   // Mid-session Vibe drawer opens and switches to Surprise without losing round progress
@@ -193,7 +193,7 @@ test("setup prunes ineligible preselected game and strips spicy when safety cap 
   await expect(page.getByRole("button", { name: /Spicy \(18\+\)/i })).toBeDisabled();
   await expect(page.getByTestId("setup-summary")).toContainText(/normal · Funny · Never Have I Ever/i);
   await page.getByRole("button", { name: /Start Session/i }).click();
-  await page.waitForURL(/\/play\/.+/);
+  await page.waitForURL(/\/play\?id=.+/);
   await expect(page.getByText(/Round 1/i)).toBeVisible();
 });
 

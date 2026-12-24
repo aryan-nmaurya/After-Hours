@@ -7,7 +7,6 @@ from datetime import timedelta
 import jwt
 from django.conf import settings
 from django.utils import timezone
-from drf_spectacular.extensions import OpenApiAuthenticationExtension
 from rest_framework import authentication, exceptions
 
 from apps.accounts.models import RefreshTokenRecord, UserAccount
@@ -109,15 +108,3 @@ class JWTBearerAuthentication(authentication.BaseAuthentication):
         if not user:
             raise exceptions.AuthenticationFailed("User not found or inactive.")
         return (user, raw_token)
-
-
-class JWTBearerAuthenticationScheme(OpenApiAuthenticationExtension):
-    target_class = "apps.accounts.auth.JWTBearerAuthentication"
-    name = "BearerJWT"
-
-    def get_security_definition(self, auto_schema):
-        return {
-            "type": "http",
-            "scheme": "bearer",
-            "bearerFormat": "JWT",
-        }

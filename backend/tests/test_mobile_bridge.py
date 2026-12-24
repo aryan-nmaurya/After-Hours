@@ -10,6 +10,9 @@ BACKEND = Path(__file__).resolve().parent.parent
 # Runs in its own process, as on the phone: mobile.start() picks its own settings and database.
 SCRIPT = r"""
 import json, sys
+# Not installed on the phone. Importing any of them must fail here as it would there.
+for absent in ("drf_spectacular", "daphne", "pydantic", "redis", "channels_redis", "psycopg", "yaml"):
+    sys.modules[absent] = None
 from afterhours import mobile
 
 mobile.start(sys.argv[1], sys.argv[2])

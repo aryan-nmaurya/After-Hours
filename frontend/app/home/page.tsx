@@ -10,6 +10,7 @@ import { Avatar, Button, ButtonLink, Notice, cx, fieldClass } from "@/components
 import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
 import { apiFetch } from "@/lib/api";
+import { NATIVE } from "@/lib/platform";
 import { GameDefinition, GameSessionSnapshot, SavedGroup } from "@/lib/types";
 
 interface HistorySummary {
@@ -40,7 +41,7 @@ export default function HomePage() {
       const copy = await apiFetch<GameSessionSnapshot>(`/sessions/${id}/replay/`, { method: "POST" });
       return apiFetch<GameSessionSnapshot>(`/sessions/${copy.id}/start/`, { method: "POST" });
     },
-    onSuccess: (session) => router.push(`/play/${session.id}`),
+    onSuccess: (session) => router.push(`/play?id=${session.id}`),
   });
 
   const names = (s: HistorySummary) => s.players.map((p) => p.display_name).join(", ");
@@ -62,7 +63,7 @@ export default function HomePage() {
         {(active || last) && (
           <section className="grid gap-3 sm:grid-cols-2">
             {active && (
-              <Link href={`/play/${active.id}`} className="lip flex items-center gap-3 rounded-3xl bg-raised p-4">
+              <Link href={`/play?id=${active.id}`} className="lip flex items-center gap-3 rounded-3xl bg-raised p-4">
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-ok text-bg">
                   <Play className="h-6 w-6 fill-current" aria-hidden />
                 </span>
@@ -124,7 +125,8 @@ export default function HomePage() {
         </section>
 
         <section className="grid gap-3 sm:grid-cols-2">
-          <form
+          {!NATIVE && (
+<form
             className="rounded-3xl bg-surface p-4"
             onSubmit={(e) => {
               e.preventDefault();
@@ -141,13 +143,16 @@ export default function HomePage() {
               </Button>
             </div>
           </form>
-          <Link href="/offline" className="lip flex items-center gap-3 rounded-3xl bg-surface p-4">
+)}
+          {!NATIVE && (
+<Link href="/offline" className="lip flex items-center gap-3 rounded-3xl bg-surface p-4">
             <WifiOff className="h-7 w-7 text-ok" aria-hidden />
             <span>
               <span className="block font-extrabold">No internet?</span>
               <span className="text-sm text-soft">Play pass-the-phone offline</span>
             </span>
           </Link>
+)}
           {groups.length === 0 && (
             <Link href="/groups" className="lip flex items-center gap-3 rounded-3xl bg-surface p-4">
               <UsersRound className="h-7 w-7 text-brand" aria-hidden />

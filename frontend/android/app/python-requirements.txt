@@ -1,0 +1,8 @@
+# The backend's runtime dependencies that the on-device engine needs. All pure Python.
+Django==5.2.*
+djangorestframework>=3.15,<4.0
+django-cors-headers>=4.6,<5.0
+channels>=4.2,<5.0
+dj-database-url>=2.3,<3.0
+PyJWT>=2.10,<3.0
+tzdata

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The app's dark canvas (app/globals.css, the bg colour). -->
+    <color name="night">#140D22</color>
+    <color name="colorPrimary">#140D22</color>
+    <color name="colorPrimaryDark">#140D22</color>
+    <color name="colorAccent">#FF6B95</color>
+</resources>

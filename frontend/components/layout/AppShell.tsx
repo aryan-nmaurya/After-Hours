@@ -1,9 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Gamepad2, History, Home, Moon, Settings, ShieldCheck, Sun, Users, UsersRound } from "lucide-react";
 import { IconButton, cx } from "@/components/ui";
+import { NATIVE } from "@/lib/platform";
 import { useAppStore } from "@/stores/useAppStore";
 
 const NAV = [
@@ -24,9 +26,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <header className="safe-t sticky top-0 z-30 bg-bg/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 pb-2 sm:px-6">
           <Link href="/home" className="flex min-h-11 items-center gap-2 text-xl font-extrabold tracking-tight [font-family:var(--font-display)]">
-            <span aria-hidden className="inline-flex h-8 w-8 rotate-[-8deg] items-center justify-center rounded-xl bg-brand text-onbrand">
-              <Moon className="h-4 w-4" />
-            </span>
+            <Image src="/icons/icon-192.png" alt="" width={36} height={36} unoptimized className="h-9 w-9" />
             After Hours
           </Link>
 
@@ -53,9 +53,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link href="/settings" aria-label="Settings" className="tap flex h-11 w-11 items-center justify-center rounded-full text-soft hover:bg-raised">
               <Settings className="h-5 w-5" />
             </Link>
-            <Link href="/admin" aria-label="Content Studio" className="tap hidden h-11 w-11 items-center justify-center rounded-full text-soft hover:bg-raised md:flex">
+            {!NATIVE && (
+<Link href="/admin" aria-label="Content Studio" className="tap hidden h-11 w-11 items-center justify-center rounded-full text-soft hover:bg-raised md:flex">
               <ShieldCheck className="h-5 w-5" />
             </Link>
+)}
           </div>
         </div>
       </header>

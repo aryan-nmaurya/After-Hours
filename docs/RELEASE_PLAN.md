@@ -76,5 +76,7 @@ support the advertised play.
 - DONE: JDK 21 in `C:\Users\aryan\Android\jdk21`, Android SDK 35 + emulator + x86_64 image in
   `C:\Users\aryan\Android\Sdk` (about 5.7 GB). `JAVA_HOME`/`ANDROID_HOME` are not set system-wide: set per command.
   Gradle comes from the project wrapper once the Android project exists.
-- NEXT: design system, then screens (start by fixing the audit's section 0 defects with tests), performance fixes,
-  Android, release, QA.
+- DONE: design system and all screens; speed fixes (PERFORMANCE_REPORT.md); no em dashes anywhere (owner's rule);
+  owner's app icon (`frontend/assets/app-icon.webp`); Android app, signed release, emulator tests (ANDROID.md).
+  Signing key: `C:\Users\aryan\Android\signing` (back it up).
+- Release: GitHub Release `v1.0.0`.
