@@ -216,6 +216,10 @@ def session_profiles(session) -> list[PlayerProfile]:
     return profiles
 
 
+# Cards scored per draw: a random sample of everything left in the mood. The choice is among the best ten of them.
+DRAW_BATCH = 60
+
+
 class QuestionRetrievalEngine:
     """Centralized, deterministic, cache-backed question retrieval and anti-repetition engine."""
 
@@ -593,9 +597,11 @@ class QuestionRetrievalEngine:
             )
             mood = mood_plan.mood if mood_plan.mood in counts else rng.choice(sorted(counts))
             queue = rng.sample(unused[mood], len(unused[mood]))
-            for start in range(0, len(queue), 200):
+            for start in range(0, len(queue), DRAW_BATCH):
                 templates = list(
-                    QuestionTemplate.objects.filter(id__in=queue[start:start + 200])
+                    # Re-checked here: a card rejected or retired since the pool was cached must not be dealt.
+                    QuestionTemplate.objects.filter(id__in=queue[start:start + DRAW_BATCH],
+                                                    review_status=ReviewStatus.APPROVED)
                     .order_by("id")
                     .prefetch_related("localizations")
                 )

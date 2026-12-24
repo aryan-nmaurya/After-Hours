@@ -23,8 +23,8 @@ Updated 2026-12-24. English-only party game, 12 games.
 - Backend: ruff clean, 167 tests pass. Frontend: lint, type check, 7 unit tests, production build and 11 browser
   tests pass (the reviewer test needs its own fixture; it passed on 2026-12-23).
 - Gameplay simulation on a copy of the playtest database: six kinds of group, each game, single, mixed and
-  surprise moods; 3,923 rounds with no card outside the chosen moods. Next card: median 40 ms, 95th percentile
-  91 ms (SQLite).
+  surprise moods; 3,923 rounds with no card outside the chosen moods. Next card: median 36 ms, 95th percentile
+  73 ms (SQLite).
 - Bulk approval and revoke tested on a copy.
 - Security (2026-12-23): no known vulnerabilities from OSV or `npm audit`; production refuses a default secret key.
 
