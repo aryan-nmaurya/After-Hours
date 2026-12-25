@@ -38,6 +38,7 @@ credentials*
 content/exports/
 content/authored/registry/
 content/staging/library/
+content/staging/final_audit/
 *.tsbuildinfo
 .ruff_cache/
 
