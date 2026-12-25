@@ -460,7 +460,7 @@ def apply_round_action(
 
     if idempotency_key:
         existing = RoundAction.objects.filter(
-            round=current_round, idempotency_key=idempotency_key
+            round__session=session, idempotency_key=idempotency_key
         ).first()
         if existing:
             return session

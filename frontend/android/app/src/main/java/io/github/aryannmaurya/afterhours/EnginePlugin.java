@@ -50,15 +50,32 @@ public class EnginePlugin extends Plugin {
         }
         File home = new File(getContext().getFilesDir(), "engine");
         File cards = new File(getContext().getCacheDir(), "content.sqlite3");
-        boolean firstRun = !new File(home, "afterhours.sqlite3").exists();
-        if (firstRun) {
+        File versionFile = new File(home, "content.version");
+        String pkgVersion = "1";
+        try {
+            android.content.pm.PackageInfo pInfo = getContext().getPackageManager().getPackageInfo(getContext().getPackageName(), 0);
+            long vc = android.os.Build.VERSION.SDK_INT >= 28 ? pInfo.getLongVersionCode() : pInfo.versionCode;
+            pkgVersion = String.valueOf(vc);
+        } catch (Exception ignored) {
+            // Keep default version stamp.
+        }
+        String installedVersion = "";
+        if (versionFile.exists()) {
+            try {
+                installedVersion = new String(Files.readAllBytes(versionFile.toPath()), java.nio.charset.StandardCharsets.UTF_8).trim();
+            } catch (Exception ignored) {
+                installedVersion = "";
+            }
+        }
+        boolean needsCards = !new File(home, "afterhours.sqlite3").exists() || !pkgVersion.equals(installedVersion);
+        if (needsCards) {
             try (InputStream packaged = getContext().getAssets().open("content.sqlite3")) {
                 Files.copy(packaged, cards.toPath(), StandardCopyOption.REPLACE_EXISTING);
             }
         }
         PyObject module = Python.getInstance().getModule("afterhours.mobile");
-        module.callAttr("start", home.getAbsolutePath(), cards.getAbsolutePath());
-        if (firstRun) {
+        module.callAttr("start", home.getAbsolutePath(), cards.getAbsolutePath(), pkgVersion);
+        if (needsCards) {
             cards.delete();
         }
         engine = module;
