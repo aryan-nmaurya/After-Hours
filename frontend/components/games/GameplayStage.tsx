@@ -1,13 +1,14 @@
 "use client";
 
-import { motion } from "motion/react";
-import { Eye, Flag, MoreHorizontal, Pause, Play, QrCode, RotateCcw, SkipForward, SlidersHorizontal, ThumbsUp, X } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
+import { Eye, Flag, MoreHorizontal, Pause, Play, QrCode, RotateCcw, SkipForward, SlidersHorizontal, ThumbsUp, Wifi, WifiOff, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { GameEmblem } from "@/components/games/GameArtwork";
 import { MoodArt, MoodGrid } from "@/components/MoodArt";
 import { GAME_VIEWS } from "@/components/games/stage/games";
 import type { Act } from "@/components/games/stage/shared";
-import { Avatar, Button, ButtonLink, Chip, IconButton, Sheet, cx } from "@/components/ui";
+import { HighlightBlankText, TurnBanner, TurnSplash, computeTurnInfo } from "@/components/games/stage/turn";
+import { Avatar, Button, ButtonLink, Chip, IconButton, Sheet, cx, playerColor } from "@/components/ui";
 import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { MOOD_CATALOGUE } from "@/features/games/pilotPack";
 import { Engine } from "@/lib/engine";
@@ -33,10 +34,14 @@ interface GameplayStageProps {
   isBusy?: boolean;
   isOffline?: boolean;
   selfPlayerId?: string | null;
+  /** True on the host phone or single-phone play. False on joining phones. */
+  isHost?: boolean;
+  /** Optional connection banner for multi-phone play. */
+  connectionState?: "connected" | "reconnecting" | "host_paused";
   errorMessage?: string | null;
 }
 
-const REPORT_REASONS = ["Awkward phrasing", "Inappropriate for group", "Unclear wording"];
+const REPORT_REASONS = ["Hard to understand", "Not funny", "Wrong for this group", "Too long"];
 
 const label = (value: string) => value.replaceAll("_", " ").replace(/^\w/, (c) => c.toUpperCase());
 
@@ -62,6 +67,8 @@ function Round({
   isBusy = false,
   isOffline = false,
   selfPlayerId,
+  isHost = true,
+  connectionState,
   errorMessage,
 }: GameplayStageProps) {
   const round = session.current_round!;
@@ -78,13 +85,23 @@ function Round({
     | undefined;
   const exhausted = Boolean(payload.pool_exhausted);
   const active = players.find((p) => p.id === round.active_player_id);
-  const target = players.find((p) => p.id === round.target_player_id);
   const choosing = round.game_slug === "truth_or_dare" && round.status === "SELECTING";
+  const turnInfo = useMemo(() => computeTurnInfo(round, players, selfPlayerId), [round, players, selfPlayerId]);
+  const isHotSeat = round.game_slug === "hot_seat" && active;
 
   const [unlockedRound, setUnlockedRound] = useState<string | null>(null);
+  const [seenSplashRound, setSeenSplashRound] = useState<string | null>(null);
   const [sheet, setSheet] = useState<"menu" | "mood" | "end" | "report" | null>(null);
   const [ratedRound, setRatedRound] = useState<string | null>(null);
+  const [quickToast, setQuickToast] = useState<string | null>(null);
   const completion = useRef("");
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const showQuickFeedback = (msg: string) => {
+    setQuickToast(msg);
+    if (toastTimer.current) clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setQuickToast(null), 1600);
+  };
 
   // Full screen while a card is up; the system bars return on every other screen.
   useEffect(() => {
@@ -100,11 +117,29 @@ function Round({
     if (payload.is_surprise_round) feedback("reveal");
   }, [round.id, payload.is_surprise_round]);
 
+  useEffect(() => () => {
+    if (toastTimer.current) clearTimeout(toastTimer.current);
+  }, []);
+
   const handoff = Boolean(round.public_state?.handoff_required) && round.status === "SELECTING" && !selfPlayerId && unlockedRound !== round.id;
-  const canComplete = round.allowed_actions.includes("complete") && !exhausted && !handoff;
+  // Show a crisp, skippable turn splash when a new round starts (skip if a privacy handover screen is already up).
+  const showSplash = !handoff && !exhausted && seenSplashRound !== round.id && round.round_number >= 1;
+  const canComplete = round.allowed_actions.includes("complete") && !exhausted && !handoff && (!selfPlayerId || isHost);
+  const canSkip = (!selfPlayerId || isHost) && !isBusy;
 
   return (
     <div className="field flex min-h-dvh flex-col" style={fieldStyle(round.game_slug)}>
+      <AnimatePresence>
+        {showSplash && (
+          <TurnSplash
+            info={turnInfo}
+            roundNumber={round.round_number}
+            gameName={theme.name}
+            onDone={() => setSeenSplashRound(round.id)}
+          />
+        )}
+      </AnimatePresence>
+
       <div className="safe-t mx-auto flex w-full max-w-2xl flex-1 flex-col px-4">
         <header className="flex items-center gap-2">
           {onFinish ? (
@@ -114,10 +149,12 @@ function Round({
           ) : null}
           <div className="min-w-0 flex-1 text-center">
             <h1 className="truncate text-lg font-extrabold leading-tight">{theme.name}</h1>
-            <p className="text-xs font-bold opacity-85">
+            <p className="inline-flex items-center justify-center gap-1.5 text-xs font-bold opacity-85">
               Round {round.round_number}
               {session.round_limit ? ` of ${session.round_limit}` : ""}
-              {isOffline ? " · Offline Classic" : ""}
+              {isOffline ? " · Offline" : ""}
+              {connectionState === "connected" && <Wifi className="h-3.5 w-3.5 text-ok" aria-label="Connected" />}
+              {connectionState === "reconnecting" && <WifiOff className="h-3.5 w-3.5 text-sun" aria-label="Reconnecting" />}
             </p>
           </div>
           {onUpdateMoods && (
@@ -137,32 +174,76 @@ function Round({
           )}
         </header>
 
-        <PlayerStrip players={players} activeId={round.active_player_id} />
+        {connectionState === "reconnecting" && (
+          <p role="status" className="paper mt-2 rounded-2xl px-4 py-2 text-center text-xs font-extrabold">
+            Connection lost — trying to reconnect…
+          </p>
+        )}
+        {connectionState === "host_paused" && (
+          <p role="status" className="paper mt-2 rounded-2xl px-4 py-2 text-center text-xs font-extrabold">
+            Host disconnected — waiting for them to come back…
+          </p>
+        )}
+
+        <PlayerStrip players={players} activeId={round.active_player_id} selfId={selfPlayerId} />
+
+        <AnimatePresence>
+          {quickToast && (
+            <motion.p
+              initial={{ opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              role="status"
+              className="paper mx-auto mt-2 w-fit rounded-full px-4 py-1 text-xs font-extrabold shadow-lg"
+            >
+              {quickToast}
+            </motion.p>
+          )}
+        </AnimatePresence>
 
         <motion.main
           key={`${round.id}-${round.status === "SELECTING" ? "pick" : "play"}`}
-          initial={{ opacity: 0, y: 18, scale: 0.98 }}
+          initial={{ opacity: 0, y: 16, scale: 0.985 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 0.18 }}
+          transition={{ duration: 0.16 }}
           className="flex flex-1 flex-col justify-center gap-4 py-2"
           aria-live="polite"
         >
           {handoff ? (
-            <div className="space-y-5 text-center">
-              <Eye className="mx-auto h-14 w-14" aria-hidden />
-              <h2 className="text-4xl font-extrabold">Pass the phone to {active?.display_name || "the player"}</h2>
-              <p className="font-semibold">Everyone else, eyes away.</p>
+            <div
+              className="glass mx-auto flex w-full max-w-md flex-col items-center space-y-5 rounded-[2rem] p-7 text-center"
+              style={{ borderTop: `6px solid ${active ? playerColor(active.display_name) : "#ffc15e"}` }}
+            >
+              {active ? (
+                <Avatar name={active.display_name} size={96} ringColor={playerColor(active.display_name)} />
+              ) : (
+                <Eye className="h-14 w-14" aria-hidden />
+              )}
+              <div className="space-y-1.5">
+                <p className="text-xs font-black uppercase tracking-[0.14em] opacity-85">Private turn</p>
+                <h2 className="text-4xl font-extrabold leading-tight">
+                  Pass the phone to {active?.display_name || "the player"}
+                </h2>
+                <p className="text-sm font-semibold opacity-90">Everyone else, look away for a second!</p>
+              </div>
               <Button variant="paper" size="lg" className="w-full" onClick={() => setUnlockedRound(round.id)}>
-                I&apos;m {active ? shortNames(players)[active.id] : "ready"}, show me
+                <Eye className="h-5 w-5" aria-hidden /> I&apos;m {active ? shortNames(players)[active.id] : "ready"}, show me
               </Button>
             </div>
           ) : (
             <>
+              <TurnBanner info={turnInfo} players={players} compact={Boolean(isHotSeat)} />
+
               <div className="space-y-3 text-center">
-                <p className="text-sm font-extrabold">
-                  {active ? `${active.display_name}'s turn` : "Everyone plays"}
-                  {target ? ` · with ${target.display_name}` : ""}
-                </p>
+                {isHotSeat && (
+                  <div className="flex flex-col items-center gap-1">
+                    <Avatar name={active.display_name} size={76} ringColor={playerColor(active.display_name)} />
+                    <span className="paper rounded-full px-3 py-0.5 text-[10px] font-black uppercase tracking-widest">
+                      In the Hot Seat
+                    </span>
+                  </div>
+                )}
+
                 <div className="flex flex-wrap justify-center gap-1.5 text-xs font-bold">
                   {round.public_state?.chosen_kind ? <Tag strong>{label(String(round.public_state.chosen_kind))}</Tag> : null}
                   {payload.mood_label && (
@@ -188,7 +269,7 @@ function Round({
 
                 {exhausted ? (
                   <>
-                    <h2 className="text-3xl font-extrabold">That deck is empty</h2>
+                    <h2 className="text-3xl font-extrabold">No more cards in this mood</h2>
                     <p className="font-semibold">{promptText}</p>
                     {onUpdateMoods && (
                       <Button variant="paper" onClick={() => setSheet("mood")}>
@@ -198,65 +279,99 @@ function Round({
                   </>
                 ) : (
                   !choosing && (
-                    <h2 className={cx("mx-auto max-w-xl font-extrabold leading-[1.15]", promptText.length > 70 ? "text-[length:clamp(1.25rem,5.8vw,2.25rem)]" : "text-[length:clamp(1.6rem,7.5vw,3rem)]")}>
-                      {cvc?.instructions || promptText}
+                    <h2
+                      className={cx(
+                        "mx-auto max-w-xl font-extrabold leading-[1.18]",
+                        promptText.length > 80
+                          ? "text-[length:clamp(1.2rem,5.3vw,2rem)]"
+                          : "text-[length:clamp(1.55rem,7vw,2.75rem)]"
+                      )}
+                    >
+                      {round.game_slug === "finish_the_sentence" ? (
+                        <HighlightBlankText text={cvc?.instructions || promptText} />
+                      ) : (
+                        cvc?.instructions || promptText
+                      )}
                     </h2>
                   )
                 )}
-                {choosing && <h2 className="text-4xl font-extrabold">Choose your path</h2>}
+                {choosing && (
+                  <h2 className="text-3xl font-extrabold sm:text-4xl">
+                    {turnInfo.isYourTurn ? "Pick Truth or Dare!" : `${active?.display_name || "Player"}, pick one!`}
+                  </h2>
+                )}
                 {payload.secondary_text && !exhausted && <p className="font-semibold opacity-90">{payload.secondary_text}</p>}
                 {(cvc?.scoring_rule || cvc?.tie_breaker) && (
                   <p className="glass mx-auto w-fit rounded-2xl px-4 py-2 text-sm font-semibold">
-                    {[cvc.scoring_rule && `Scoring: ${cvc.scoring_rule}`, cvc.tie_breaker && `Tie-breaker: ${cvc.tie_breaker}`].filter(Boolean).join(" · ")}
+                    {[cvc.scoring_rule && `Scoring: ${cvc.scoring_rule}`, cvc.tie_breaker && `Tie: ${cvc.tie_breaker}`].filter(Boolean).join(" · ")}
                   </p>
                 )}
-                {payload.optional_contact_notice && <p className="glass mx-auto w-fit rounded-2xl px-4 py-2 text-sm font-semibold">{payload.optional_contact_notice}</p>}
+                {payload.optional_contact_notice && (
+                  <p className="glass mx-auto w-fit rounded-2xl px-4 py-2 text-xs font-semibold">
+                    {payload.optional_contact_notice}
+                  </p>
+                )}
               </div>
 
-              {!exhausted && View && <View key={round.id} round={round} players={players} options={options} act={onAction} busy={isBusy} selfId={selfPlayerId} completion={completion} />}
+              {!exhausted && View && (
+                <View
+                  key={round.id}
+                  round={round}
+                  players={players}
+                  options={options}
+                  act={onAction}
+                  busy={isBusy}
+                  selfId={selfPlayerId}
+                  isHost={isHost}
+                  onQuickFeedback={showQuickFeedback}
+                  completion={completion}
+                />
+              )}
             </>
           )}
         </motion.main>
 
         <div className="action-bar bottom-0 -mx-4 !pb-0 px-4 !pt-4 ![background:linear-gradient(transparent,var(--g2)_45%)]">
-        {errorMessage && (
-          <p role="alert" className="paper mb-2 rounded-2xl px-4 py-3 text-center text-sm font-bold">
-            {errorMessage}
-          </p>
-        )}
+          {errorMessage && (
+            <p role="alert" className="paper mb-2 rounded-2xl px-4 py-3 text-center text-sm font-bold">
+              {errorMessage}
+            </p>
+          )}
 
-        <footer className="safe-b flex items-center gap-2">
-          <Button variant="glass" disabled={isBusy} onClick={onSkip} className={cx(!canComplete && "flex-1")}>
-            <SkipForward className="h-4 w-4" aria-hidden /> Skip
-          </Button>
-          {onDecline && payload.optional_contact_notice && (
-            <Button variant="glass" disabled={isBusy} onClick={onDecline}>
-              Decline Challenge
-            </Button>
-          )}
-          {canComplete && (
-            <Button
-              variant="paper"
-              size="lg"
-              className="flex-1"
-              disabled={isBusy}
-              onClick={() => {
-                const text = completion.current.trim();
-                onAction("complete", round.game_slug === "finish_the_sentence" && text ? { text } : {});
-              }}
-            >
-              Next Round
-            </Button>
-          )}
-        </footer>
+          <footer className="safe-b flex items-center gap-2">
+            {(!selfPlayerId || isHost) && (
+              <Button variant="glass" disabled={!canSkip} onClick={onSkip} className={cx(!canComplete && "flex-1")}>
+                <SkipForward className="h-4 w-4" aria-hidden /> Skip
+              </Button>
+            )}
+            {onDecline && payload.optional_contact_notice && (
+              <Button variant="glass" disabled={isBusy} onClick={onDecline}>
+                Decline
+              </Button>
+            )}
+            {canComplete && (
+              <Button
+                variant="paper"
+                size="lg"
+                className="flex-1"
+                disabled={isBusy}
+                onClick={() => {
+                  const text = completion.current.trim();
+                  onAction("complete", round.game_slug === "finish_the_sentence" && text ? { text } : {});
+                }}
+              >
+                Next Round
+              </Button>
+            )}
+          </footer>
         </div>
       </div>
 
-      <Sheet open={sheet === "end"} onClose={() => setSheet(null)} title="End the session?">
-        <p className="mb-4 text-soft">Scores are saved to history.</p>
+      <Sheet open={sheet === "end"} onClose={() => setSheet(null)} title="End the game?">
+        <p className="mb-4 text-soft">Scores will be saved to history.</p>
         <div className="grid gap-2">
           <Button variant="danger" size="lg" onClick={() => { setSheet(null); onFinish?.(); }}>
-            Yes, show the results
+            Yes, show the winners
           </Button>
           <Button variant="secondary" onClick={() => setSheet(null)}>
             Keep playing
@@ -273,12 +388,12 @@ function Round({
           )}
           {onPlaytestRate && payload.template_id != null && (
             <Button variant="secondary" disabled={ratedRound === round.id} onClick={() => { setRatedRound(round.id); onPlaytestRate(true); }}>
-              <ThumbsUp className="h-5 w-5" aria-hidden /> {ratedRound === round.id ? "Thanks!" : "Great card"}
+              <ThumbsUp className="h-5 w-5" aria-hidden /> {ratedRound === round.id ? "Thanks!" : "Great question!"}
             </Button>
           )}
           {onReport && (
             <Button variant="secondary" onClick={() => setSheet("report")}>
-              <Flag className="h-5 w-5" aria-hidden /> Report this card
+              <Flag className="h-5 w-5" aria-hidden /> Report this question
             </Button>
           )}
         </div>
@@ -303,19 +418,41 @@ function Tag({ children, strong }: { children: React.ReactNode; strong?: boolean
   return <span className={cx("rounded-full px-3 py-1", strong ? "paper" : "glass")}>{children}</span>;
 }
 
-function PlayerStrip({ players, activeId }: { players: SessionPlayer[]; activeId: string | null }) {
+function PlayerStrip({
+  players,
+  activeId,
+  selfId,
+}: {
+  players: SessionPlayer[];
+  activeId: string | null;
+  selfId?: string | null;
+}) {
   const short = shortNames(players);
   return (
-    <ul aria-label="Scores" className="mx-auto mt-2 flex w-full max-w-md justify-center gap-1 overflow-x-auto py-1 [scrollbar-width:none]">
-      {players.map((p) => (
-        <li key={p.id} className={cx("flex min-w-12 max-w-24 flex-1 basis-0 flex-col items-center gap-0.5 transition-transform", p.id === activeId ? "scale-110" : activeId && "opacity-70")}>
-          <span className={cx("rounded-full p-0.5", p.id === activeId && "paper")}>
-            <Avatar name={p.display_name} size={36} />
-          </span>
-          <span className="w-full truncate text-center text-[10px] font-bold">{short[p.id]}</span>
-          <span className="text-xs font-extrabold tabular-nums">{p.score}</span>
-        </li>
-      ))}
+    <ul aria-label="Scores" className="mx-auto mt-2 flex w-full max-w-lg justify-center gap-1.5 overflow-x-auto py-1 [scrollbar-width:none]">
+      {players.map((p) => {
+        const isActive = p.id === activeId;
+        const isSelf = p.id === selfId;
+        return (
+          <li
+            key={p.id}
+            className={cx(
+              "flex w-16 shrink-0 flex-col items-center gap-0.5 rounded-2xl px-1.5 py-1.5 transition-all",
+              isActive ? "paper scale-105 shadow-md" : activeId ? "opacity-75" : ""
+            )}
+          >
+            <Avatar
+              name={p.display_name}
+              size={34}
+              ringColor={isActive ? playerColor(p.display_name) : isSelf ? "rgba(255,255,255,0.65)" : undefined}
+            />
+            <span className="w-full truncate px-1 text-center text-[10px] font-extrabold">
+              {isSelf ? "You" : short[p.id]}
+            </span>
+            <span className="text-[11px] font-black leading-none tabular-nums">{p.score}</span>
+          </li>
+        );
+      })}
     </ul>
   );
 }
@@ -389,7 +526,6 @@ function Paused({ session, onResume, onFinish }: GameplayStageProps) {
 
 function Results({ session, onReplay }: GameplayStageProps) {
   const ranked = [...(session.players || [])].sort((a, b) => b.score - a.score || a.seat_order - b.seat_order);
-  // Second, first, third: the winner stands in the middle.
   const podium = [ranked[1], ranked[0], ranked[2]].filter(Boolean);
   const short = shortNames(session.players || []);
 

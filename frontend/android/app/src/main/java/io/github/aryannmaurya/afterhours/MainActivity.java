@@ -17,6 +17,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(EnginePlugin.class);
+        registerPlugin(LanMultiplayerPlugin.class);
         super.onCreate(savedInstanceState);
         // Light status and navigation icons on the app's own dark backdrop, whatever the phone's theme.
         EdgeToEdge.enable(this, SystemBarStyle.dark(Color.TRANSPARENT), SystemBarStyle.dark(Color.TRANSPARENT));

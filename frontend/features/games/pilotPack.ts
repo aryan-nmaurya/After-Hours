@@ -9,19 +9,19 @@ export interface MoodDefinition {
 }
 
 export const MOOD_CATALOGUE: MoodDefinition[] = [
-  { id: "funny", label: "Funny", tagline: "Comedy & playful embarrassment", adultOnly: false, accent: "amber" },
-  { id: "reckless", label: "Reckless", tagline: "Socially bold & unexpected dares", adultOnly: false, accent: "rose" },
-  { id: "savage", label: "Savage", tagline: "Witty roasts & awkward truths", adultOnly: false, accent: "orange" },
-  { id: "romantic", label: "Romantic", tagline: "Chemistry & couple sparks", adultOnly: false, accent: "pink" },
-  { id: "spicy", label: "Spicy (18+)", tagline: "Mature intimate & daring prompts", adultOnly: true, accent: "red" },
-  { id: "awkward", label: "Awkward", tagline: "Cringey confessions & stories", adultOnly: false, accent: "yellow" },
-  { id: "deep", label: "Deep", tagline: "Meaningful & heartfelt moments", adultOnly: false, accent: "indigo" },
-  { id: "chaotic", label: "Chaotic", tagline: "Absurd wild-card energy", adultOnly: false, accent: "fuchsia" },
-  { id: "competitive", label: "Competitive", tagline: "Rivalries & fast showdowns", adultOnly: false, accent: "cyan" },
-  { id: "wholesome", label: "Wholesome", tagline: "Warm appreciation & kindness", adultOnly: false, accent: "emerald" },
-  { id: "nostalgic", label: "Nostalgic", tagline: "Throwbacks & shared memories", adultOnly: false, accent: "violet" },
-  { id: "icebreaker", label: "Icebreaker", tagline: "Easy & welcoming starters", adultOnly: false, accent: "teal" },
-  { id: "mysterious", label: "Mysterious", tagline: "Secrets & unexpected twists", adultOnly: false, accent: "purple" },
+  { id: "funny", label: "Funny", tagline: "Silly jokes & big laughs", adultOnly: false, accent: "amber" },
+  { id: "reckless", label: "Reckless", tagline: "Bold moves & crazy dares", adultOnly: false, accent: "rose" },
+  { id: "savage", label: "Savage", tagline: "Playful roasts & honest calls", adultOnly: false, accent: "orange" },
+  { id: "romantic", label: "Romantic", tagline: "Sweet vibes & couple sparks", adultOnly: false, accent: "pink" },
+  { id: "spicy", label: "Spicy (18+)", tagline: "Flirty & bold adult questions", adultOnly: true, accent: "red" },
+  { id: "awkward", label: "Awkward", tagline: "Embarrassing moments & stories", adultOnly: false, accent: "yellow" },
+  { id: "deep", label: "Deep", tagline: "Real talk & honest feelings", adultOnly: false, accent: "indigo" },
+  { id: "chaotic", label: "Chaotic", tagline: "Total madness & weird twists", adultOnly: false, accent: "fuchsia" },
+  { id: "competitive", label: "Competitive", tagline: "Quick battles & bragging rights", adultOnly: false, accent: "cyan" },
+  { id: "wholesome", label: "Wholesome", tagline: "Kind words & feel-good vibes", adultOnly: false, accent: "emerald" },
+  { id: "nostalgic", label: "Nostalgic", tagline: "Old stories & childhood memories", adultOnly: false, accent: "violet" },
+  { id: "icebreaker", label: "Icebreaker", tagline: "Easy & fun warm-up questions", adultOnly: false, accent: "teal" },
+  { id: "mysterious", label: "Mysterious", tagline: "Hidden secrets & surprises", adultOnly: false, accent: "purple" },
 ];
 
 export interface OfflinePromptItem {

@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { Play, RotateCcw, UsersRound, WifiOff } from "lucide-react";
+import { Play, RotateCcw, Smartphone, UsersRound, Wifi, WifiOff } from "lucide-react";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
-import { Avatar, Button, ButtonLink, Notice, cx, fieldClass } from "@/components/ui";
+import { Avatar, Button, Notice, cx, fieldClass } from "@/components/ui";
 import { fieldStyle, gameTheme } from "@/features/games/theme";
 import { listOfflineGameDefinitions } from "@/features/games/registry";
 import { apiFetch } from "@/lib/api";
@@ -54,10 +54,40 @@ export default function HomePage() {
             After Hours
             <span className="block text-brand">starts now.</span>
           </h1>
-          <p className="max-w-md text-lg text-soft">One phone, your people, twelve ways to make the night memorable.</p>
-          <ButtonLink href="/setup" size="lg" className="w-full sm:w-auto">
-            <Play className="h-5 w-5 fill-current" aria-hidden /> Start a game
-          </ButtonLink>
+          <p className="max-w-md text-lg text-soft">
+            Pick how you want to play: pass one phone around, or let everyone join on their own phone.
+          </p>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <Link
+              href="/setup"
+              className="lip flex items-center gap-3.5 rounded-3xl bg-brand p-4 text-onbrand"
+            >
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-black/15">
+                <Smartphone className="h-6 w-6" aria-hidden />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xl font-extrabold leading-tight [font-family:var(--font-display)]">
+                  Single Phone
+                </span>
+                <span className="block text-xs font-bold opacity-90">Pass &amp; play · Works offline</span>
+              </span>
+              <Play className="h-5 w-5 shrink-0 fill-current" aria-hidden />
+            </Link>
+            <Link
+              href="/multiplayer"
+              className="lip flex items-center gap-3.5 rounded-3xl bg-raised p-4 text-ink"
+            >
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-ok text-bg">
+                <Wifi className="h-6 w-6" aria-hidden />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xl font-extrabold leading-tight [font-family:var(--font-display)]">
+                  Multi Phone
+                </span>
+                <span className="block text-xs font-bold text-soft">Same Wi-Fi or hotspot · No internet</span>
+              </span>
+            </Link>
+          </div>
         </section>
 
         {(active || last) && (

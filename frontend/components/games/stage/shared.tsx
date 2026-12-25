@@ -1,8 +1,8 @@
 "use client";
 
-import { Check } from "lucide-react";
+import { Check, Clock } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { Avatar, cx } from "@/components/ui";
+import { Avatar, cx, playerColor } from "@/components/ui";
 import { feedback } from "@/lib/feedback";
 import { shortNames } from "@/lib/names";
 import type { GameRoundPublic, SessionPlayer } from "@/lib/types";
@@ -17,6 +17,10 @@ export interface GameViewProps {
   busy: boolean;
   /** Set on a room member's own phone: they can only act as themselves. */
   selfId?: string | null;
+  /** True when the current device is the host (controls reveals/advances in multi-phone). */
+  isHost?: boolean;
+  /** Brief instant feedback banner (e.g. This or That pick confirmation). */
+  onQuickFeedback?: (msg: string) => void;
   /** Finish the Sentence keeps its typed ending here so "Next Round" can send it. */
   completion: React.RefObject<string>;
 }
@@ -25,8 +29,7 @@ export const playerName = (players: SessionPlayer[], id: string | null | undefin
   players.find((p) => p.id === id)?.display_name ?? "Player";
 
 /**
- * One phone, many private votes: tracks who is holding it and moves on after each vote.
- * On a member's own phone the voter is fixed.
+ * Tracks private votes on one phone (rotating through voters) or locks to selfId on multi-phone.
  */
 export function useVoters(players: SessionPlayer[], selfId: string | null | undefined, excludeId?: string | null) {
   const short = shortNames(players);
@@ -51,40 +54,125 @@ export function useVoters(players: SessionPlayer[], selfId: string | null | unde
   };
 }
 
-export function VoterStrip({ voters, selfId, label }: { voters: ReturnType<typeof useVoters>; selfId?: string | null; label: string }) {
+/** Shows clear vote progress, who is voting next, and whether local player has locked in. */
+export function VoterStrip({
+  voters,
+  selfId,
+  label,
+  serverVoteCount,
+}: {
+  voters: ReturnType<typeof useVoters>;
+  selfId?: string | null;
+  label: string;
+  serverVoteCount?: number;
+}) {
+  const total = voters.eligible.length;
+  const count = typeof serverVoteCount === "number" ? Math.max(serverVoteCount, voters.done.length) : voters.done.length;
+  const pct = total > 0 ? Math.min(100, Math.round((count / total) * 100)) : 0;
+
   if (selfId) {
-    return <p className="text-center text-sm font-bold opacity-90">{voters.finished ? "Your vote is in" : "Your vote is private"}</p>;
-  }
-  if (voters.finished) return <p role="status" className="text-center text-lg font-extrabold">Everyone&apos;s in</p>;
-  return (
-    <div className="space-y-2">
-      <p role="status" className="text-center text-sm font-bold">
-        {label}: <span className="text-lg font-extrabold">{voters.eligible.find((p) => p.id === voters.voterId)?.display_name}</span>
-      </p>
-      <div className="flex flex-wrap justify-center gap-2">
-        {voters.eligible.map((p) => (
-          <button
-            key={p.id}
-            type="button"
-            aria-pressed={p.id === voters.voterId}
-            aria-label={voters.done.includes(p.id) ? `${p.display_name}, voted` : p.display_name}
-            onClick={() => voters.select(p.id)}
-            className={cx("tap relative rounded-full p-1", p.id === voters.voterId ? "paper" : "opacity-75")}
-          >
-            <Avatar name={p.display_name} size={36} />
-            {voters.done.includes(p.id) && (
-              <span className="paper absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full">
-                <Check aria-hidden className="h-3.5 w-3.5" />
-              </span>
+    return (
+      <div className="glass mx-auto w-full max-w-sm space-y-2 rounded-2xl px-4 py-3 text-center">
+        <div className="flex items-center justify-between gap-2 text-xs font-extrabold">
+          <span className="inline-flex items-center gap-1.5">
+            {voters.finished ? (
+              <>
+                <Check className="h-4 w-4" aria-hidden /> Your vote is locked!
+              </>
+            ) : (
+              "Your vote is private"
             )}
-          </button>
-        ))}
+          </span>
+          <span className="tabular-nums opacity-90">
+            {count} of {total} voted
+          </span>
+        </div>
+        <div className="h-2 w-full overflow-hidden rounded-full bg-white/15">
+          <div className="h-full rounded-full bg-current transition-all duration-300" style={{ width: `${pct}%` }} />
+        </div>
+        {voters.finished && count < total && (
+          <p className="inline-flex items-center gap-1 text-xs font-semibold opacity-85">
+            <Clock className="h-3.5 w-3.5" aria-hidden /> Waiting for {total - count} more {total - count === 1 ? "player" : "players"}…
+          </p>
+        )}
+      </div>
+    );
+  }
+
+  if (voters.finished) {
+    return (
+      <p role="status" className="paper mx-auto w-fit rounded-full px-5 py-1.5 text-center text-sm font-extrabold">
+        Everyone&apos;s in! ({total}/{total})
+      </p>
+    );
+  }
+
+  const current = voters.eligible.find((p) => p.id === voters.voterId);
+  return (
+    <div className="space-y-2.5">
+      <div className="mx-auto flex max-w-sm items-center justify-between gap-2 text-xs font-bold opacity-90">
+        <span>
+          {label}: <strong className="text-sm font-extrabold">{current?.display_name}</strong>
+        </span>
+        <span className="tabular-nums">
+          {count}/{total} done
+        </span>
+      </div>
+      <div className="mx-auto h-1.5 max-w-sm overflow-hidden rounded-full bg-white/15">
+        <div className="h-full rounded-full bg-current transition-all duration-300" style={{ width: `${pct}%` }} />
+      </div>
+      <div className="flex flex-wrap justify-center gap-2">
+        {voters.eligible.map((p) => {
+          const isCurrent = p.id === voters.voterId;
+          const isDone = voters.done.includes(p.id);
+          return (
+            <button
+              key={p.id}
+              type="button"
+              aria-pressed={isCurrent}
+              aria-label={isDone ? `${p.display_name}, voted` : p.display_name}
+              onClick={() => voters.select(p.id)}
+              className={cx(
+                "tap relative flex flex-col items-center gap-0.5 rounded-2xl p-1.5 transition-all",
+                isCurrent ? "paper scale-105" : isDone ? "opacity-65" : "glass opacity-85"
+              )}
+            >
+              <Avatar name={p.display_name} size={36} ringColor={isCurrent ? playerColor(p.display_name) : undefined} />
+              <span className="max-w-14 truncate text-[10px] font-bold">{p.display_name}</span>
+              {isDone && (
+                <span className="paper absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full shadow">
+                  <Check aria-hidden className="h-3.5 w-3.5" />
+                </span>
+              )}
+            </button>
+          );
+        })}
       </div>
     </div>
   );
 }
 
-/** Seconds left, anchored to the server deadline so a reload does not restart the clock. */
+/** Clear step indicator for multi-phase games (Two Truths, Friendship Test). */
+export function StepPills({ steps, current }: { steps: string[]; current: number }) {
+  return (
+    <ol className="mx-auto flex w-fit items-center gap-1.5" aria-label="Round steps">
+      {steps.map((step, i) => (
+        <li
+          key={step}
+          aria-current={i === current ? "step" : undefined}
+          className={cx(
+            "rounded-full px-3 py-1 text-[11px] font-extrabold transition-all",
+            i === current ? "paper scale-105" : i < current ? "glass-on" : "glass opacity-65"
+          )}
+        >
+          {i + 1}. {step}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** Seconds left, anchored to the server deadline so a reload or phone lock does not restart the clock. */
 export function useCountdown(round: GameRoundPublic, running: boolean): number | null {
   const total = Number(round.public_state.timer_seconds || 0);
   const [left, setLeft] = useState<number | null>(null);
@@ -111,7 +199,7 @@ export function useCountdown(round: GameRoundPublic, running: boolean): number |
       }
     };
     tick();
-    const interval = setInterval(tick, 200);
+    const interval = setInterval(tick, 150);
     return () => clearInterval(interval);
   }, [running, total, round.deadline_at]);
 
@@ -121,26 +209,35 @@ export function useCountdown(round: GameRoundPublic, running: boolean): number |
 export function TimerRing({ total, left }: { total: number; left: number | null }) {
   const shown = left ?? total;
   const fraction = total ? shown / total : 0;
+  const urgent = left !== null && left <= 3 && left > 0;
+  const ended = left === 0;
   return (
-    <div className="relative mx-auto size-[min(11rem,19vh)]" role="timer" aria-label={`${shown} seconds`}>
+    <div
+      className={cx("relative mx-auto size-[min(11.5rem,20vh)] transition-transform", urgent && "scale-105")}
+      role="timer"
+      aria-label={`${shown} seconds`}
+    >
       <svg viewBox="0 0 100 100" className="h-full w-full -rotate-90">
-        <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" strokeOpacity="0.2" strokeWidth="9" />
+        <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" strokeOpacity="0.2" strokeWidth="10" />
         <circle
           cx="50"
           cy="50"
           r="44"
           fill="none"
-          stroke="currentColor"
-          strokeWidth="9"
+          stroke={ended ? "#ff5d73" : urgent ? "#ffc15e" : "currentColor"}
+          strokeWidth="10"
           strokeLinecap="round"
           strokeDasharray={276.5}
           strokeDashoffset={276.5 * (1 - fraction)}
-          className="transition-[stroke-dashoffset] duration-1000 ease-linear"
+          className="transition-[stroke-dashoffset] duration-300 ease-linear"
         />
       </svg>
-      <span className="absolute inset-0 flex items-center justify-center text-[length:min(4.5rem,8vh)] font-extrabold tabular-nums [font-family:var(--font-display)]">
-        {shown === 0 ? "0!" : shown}
-      </span>
+      <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <span className="text-[length:min(4.2rem,8vh)] font-extrabold leading-none tabular-nums [font-family:var(--font-display)]">
+          {ended ? "0!" : shown}
+        </span>
+        {ended && <span className="mt-1 text-[10px] font-black uppercase tracking-widest">Time&apos;s up</span>}
+      </div>
     </div>
   );
 }

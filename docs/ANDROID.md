@@ -18,15 +18,28 @@ Get-FileHash .\after-hours-1.0.2.apk -Algorithm SHA256
 
 ## What works offline, and what does not
 
-| Works in the app, with no network | Needs the web version and a hosted backend (not deployed) |
+| Works in the app, with no internet | Needs the web version (optional) |
 |---|---|
-| All 12 games, 13 moods, intensity and age rules | Playing from several phones (rooms) |
-| Players, relationships, saved groups | TV screen |
-| History, pause, resume | Accounts, data export |
-| Sound, vibration, light and dark | Content studio (review and approval) |
+| Single Phone: all 12 games, 13 moods, intensity and age rules | TV display screen |
+| Multi Phone: same Wi-Fi or mobile hotspot (host + joiners) | Online accounts & data export |
+| Room discovery (mDNS/NSD), QR code join, manual IP fallback | Content studio (review and approval) |
+| Players, relationships, saved groups, history, pause, resume | |
+| Sound, vibration, light and dark | |
 
-The app asks for one permission, vibration. It has no internet permission, so nothing can leave the phone. Cloud
-backup is off; uninstalling removes players and history.
+Permissions are strictly for local Wi-Fi/hotspot multiplayer, optional QR scanning, and vibration (`INTERNET`,
+`ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`, `CHANGE_WIFI_MULTICAST_STATE`, optional `CAMERA`, `VIBRATE`). There is
+no cloud backend, no analytics server, and no account required. Cloud backup is off; uninstalling removes players and history.
+
+## 1.1.0 (2026-12-25)
+
+Major gameplay, UI/UX, content, and local multiplayer overhaul:
+- Prominent player turn banner, dedicated skippable turn transitions, and redesigned interactions for all 12 games.
+- Plain-English simplification across the 15,000-card library (713 cards improved, zero duplicates, quotas preserved).
+- Full **Multi Phone** local multiplayer mode over the same Wi-Fi network or mobile hotspot — host phone runs an embedded
+  RFC 6455 WebSocket + HTTP server with mDNS room discovery, QR code invites, per-player secret/vote privacy filtering,
+  reconnection tokens, and automatic age/maturity capping. No internet required.
+- Note: Physical-device testing across multiple Android phones and human playtesting remain pending before promoting from
+  prerelease to stable public release.
 
 ## How it is built
 

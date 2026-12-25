@@ -151,7 +151,8 @@ export function MoodGrid({
             className={cx("tap flex flex-col items-center gap-1.5 rounded-3xl px-1 py-3 disabled:opacity-35", on ? "bg-raised ring-4 ring-brand" : idle)}
           >
             <MoodArt mood={m.id} />
-            <span className="text-center text-xs font-bold leading-tight">{m.label}</span>
+            <span className="text-center text-xs font-extrabold leading-tight">{m.label}</span>
+            <span className="line-clamp-2 px-0.5 text-center text-[10px] font-medium leading-tight text-soft">{m.tagline}</span>
           </button>
         );
       })}

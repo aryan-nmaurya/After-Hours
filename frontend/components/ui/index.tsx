@@ -98,15 +98,37 @@ export const fieldClass =
 
 const AVATAR_COLORS = ["#ff6b95", "#ffc15e", "#4be0a0", "#6fc8ff", "#b794ff", "#ff9466", "#5ee7e0", "#f28bd8"];
 
-/** A player's face: initial on a colour that stays the same everywhere for that name. */
-export function Avatar({ name, size = 40, className }: { name: string; size?: number; className?: string }) {
+/** Consistent accent colour for a player name or id (never used alone to show turn). */
+export function playerColor(name: string): string {
   let hash = 0;
   for (const ch of name) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+  return AVATAR_COLORS[hash % AVATAR_COLORS.length];
+}
+
+/** A player's face: initial on a colour that stays the same everywhere for that name. */
+export function Avatar({
+  name,
+  size = 40,
+  className,
+  ringColor,
+}: {
+  name: string;
+  size?: number;
+  className?: string;
+  ringColor?: string;
+}) {
+  const bg = playerColor(name);
   return (
     <span
       aria-hidden
       className={cx("inline-flex shrink-0 items-center justify-center rounded-full font-extrabold text-[#1b0d2b]", className)}
-      style={{ width: size, height: size, fontSize: size * 0.45, background: AVATAR_COLORS[hash % AVATAR_COLORS.length] }}
+      style={{
+        width: size,
+        height: size,
+        fontSize: size * 0.44,
+        background: bg,
+        boxShadow: ringColor ? `0 0 0 3px ${ringColor}` : undefined,
+      }}
     >
       {name.trim().charAt(0).toUpperCase() || "?"}
     </span>

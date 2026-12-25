@@ -81,6 +81,24 @@ public class EnginePlugin extends Plugin {
     }
 
     @PluginMethod
+    public void lanSanitize(PluginCall call) {
+        String snapshot = call.getString("snapshot", "{}");
+        String viewerId = call.getString("viewerPlayerId", "");
+        boolean isHost = Boolean.TRUE.equals(call.getBoolean("isHost", false));
+        worker.execute(() -> {
+            try {
+                String clean = engine().callAttr("lan_sanitize", snapshot, viewerId, isHost).toString();
+                JSObject ret = new JSObject();
+                ret.put("snapshot", clean);
+                call.resolve(ret);
+            } catch (Exception error) {
+                android.util.Log.e("AfterHours", "lanSanitize failed", error);
+                call.reject("Could not sanitize game state.", error);
+            }
+        });
+    }
+
+    @PluginMethod
     public void immersive(PluginCall call) {
         boolean on = Boolean.TRUE.equals(call.getBoolean("on", false));
         getActivity().runOnUiThread(() -> {

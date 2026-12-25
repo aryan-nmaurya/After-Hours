@@ -74,3 +74,12 @@ def request(method: str, target: str, body: str = "") -> str:
     finally:
         response.close()
     return json.dumps({"status": status[0], "body": content.decode("utf-8")})
+
+
+def lan_sanitize(snapshot_json: str, viewer_player_id: str = "", is_host: bool = False) -> str:
+    """Strip unrevealed private answers/votes before broadcasting a snapshot to a phone."""
+    from apps.multiplayer.lan_filter import sanitize_snapshot_for_viewer
+
+    data = json.loads(snapshot_json)
+    safe = sanitize_snapshot_for_viewer(data, viewer_player_id or None, is_host=bool(is_host))
+    return json.dumps(safe)

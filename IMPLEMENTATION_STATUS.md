@@ -1,6 +1,13 @@
 # After Hours - implementation status
 
-Updated 2026-12-24. English-only party game, 12 games.
+Updated 2026-12-25. English-only party game, 12 games.
+
+## Major overhaul (1.1.0, 2026-12-25)
+- **UI/UX & Turn Clarity**: Dedicated `TurnBanner` (large avatar, accent color + name, `YOUR TURN` / `[NAME]'S TURN` / pair / group / voting / couple-vs-couple badges) and skippable `TurnSplash` transitions between rounds. Every one of the 12 games has upgraded interaction cues, step progress pills (`Write -> Guess -> Reveal`), vote progress bars, urgent countdown rings, and instant pick feedback.
+- **Simplified 15,000-Question Library**: Audited all 15,000 approved cards and updated 713 cards (40 hand-rewritten, 673 phrase/word simplified) to plain everyday English suitable for Grade 5-7 and second-language readers. Zero exact normalized duplicates; exact quotas preserved (2,400 normal / 4,800 teen / 4,800 adult / 3,000 couples). Report: [docs/CONTENT_SIMPLIFICATION_REPORT.md](docs/CONTENT_SIMPLIFICATION_REPORT.md). Updated Excel export written to `content/exports/after_hours_library.xlsx`.
+- **Local Wi-Fi / Hotspot Multi Phone Multiplayer**: Added native Android host-authoritative embedded RFC 6455 WebSocket + HTTP server (`LanServer.java`, `LanClient.java`, `LanDiscovery.java`, `LanMultiplayerPlugin.java`), NSD/mDNS room discovery, QR code invites (`afterhours://join?...`), manual IP fallback, reconnect tokens, per-viewer secret/vote sanitization (`lan_filter.py`), and automatic maturity capping when younger/unverified players join. Zero cloud or internet required.
+- **Setup & Home**: Prominent **Single Phone** vs **Multi Phone** mode selection on Home and Setup, plus one-tap **Quick Play** with safe defaults and plain-English mood taglines.
+- **Measured Performance (SQLite, 15k simplified library)**: Next round median **24.0 ms**, p95 **53.3 ms** (210 rounds across normal/teen/adult, 0 errors); LAN privacy sanitizer median **0.53 ms**.
 
 ## Final transformation (2026-12-24)
 - Redesigned web app: one design system, a colour world and its own interaction for each of the 12 games, three-step

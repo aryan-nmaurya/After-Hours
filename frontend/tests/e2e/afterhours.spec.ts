@@ -74,7 +74,7 @@ test("end-to-end online setup, gameplay, pause/resume, and finish flow", async (
 
   // 3. Active Gameplay Stage
   await page.waitForURL(/\/play\?id=.+/);
-  await expect(page.getByText(/Round 1/i)).toBeVisible();
+  await expect(page.getByText(/Round 1/i).first()).toBeVisible();
 
   // Choose Truth in Truth or Dare
   const truthBtn = page.getByRole("button", { name: /^TRUTH$/i });
@@ -89,18 +89,18 @@ test("end-to-end online setup, gameplay, pause/resume, and finish flow", async (
 
   // Skip round without penalty
   await page.getByRole("button", { name: /Skip/i }).click();
-  await expect(page.getByText(/Round 2/i)).toBeVisible();
+  await expect(page.getByText(/Round 2/i).first()).toBeVisible();
 
   // Pause and resume
   await page.getByRole("button", { name: /Pause session/i }).click();
   await expect(page.getByRole("heading", { name: /Session Paused/i })).toBeVisible();
   await page.getByRole("button", { name: /Resume/i }).click();
   await expect(page.getByRole("button", { name: /Pause session/i })).toBeVisible();
-  await expect(page.getByText(/Round 2/i)).toBeVisible();
+  await expect(page.getByText(/Round 2/i).first()).toBeVisible();
 
   // End session & verify leaderboard
   await page.getByRole("button", { name: /End session/i }).click();
-  await page.getByRole("button", { name: /Yes, show the results/i }).click();
+  await page.getByRole("button", { name: /Yes, show the winners/i }).click();
   await expect(page.getByRole("heading", { name: /Session Complete/i })).toBeVisible();
 });
 
@@ -108,10 +108,10 @@ test("offline classic mode runs locally without server", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/offline");
   await page.getByRole("button", { name: /Start Offline Game/i }).click();
-  await expect(page.getByText(/Offline Classic/i)).toBeVisible();
+  await expect(page.getByText(/Offline/i)).toBeVisible();
   await page.getByRole("button", { name: /^TRUTH$/i }).click();
-  await page.getByRole("button", { name: /Next Round/i }).click();
-  await expect(page.getByText(/Round 2/i)).toBeVisible();
+  await page.getByRole("button", { name: /^Next Round$/i }).click();
+  await expect(page.getByText(/Round 2/i).first()).toBeVisible();
 });
 
 test("setup mood mixing and mid-session vibe adjustment work seamlessly", async ({ page }) => {
@@ -141,14 +141,14 @@ test("setup mood mixing and mid-session vibe adjustment work seamlessly", async 
   await page.getByRole("button", { name: /Start Session/i }).click();
 
   await page.waitForURL(/\/play\?id=.+/);
-  await expect(page.getByText(/Round 1/i)).toBeVisible();
+  await expect(page.getByText(/Round 1/i).first()).toBeVisible();
 
   // Mid-session Vibe drawer opens and switches to Surprise without losing round progress
   await page.getByRole("button", { name: /Adjust session moods/i }).click();
   await page.getByRole("button", { name: /^surprise$/i }).click();
   await page.getByRole("button", { name: /Apply Vibes/i }).click();
   await page.getByRole("button", { name: /Skip/i }).click();
-  await expect(page.getByText(/Round 2/i)).toBeVisible();
+  await expect(page.getByText(/Round 2/i).first()).toBeVisible();
 });
 
 test("setup prunes ineligible preselected game and strips spicy when safety cap drops", async ({
@@ -194,7 +194,7 @@ test("setup prunes ineligible preselected game and strips spicy when safety cap 
   await expect(page.getByTestId("setup-summary")).toContainText(/normal · Funny · Never Have I Ever/i);
   await page.getByRole("button", { name: /Start Session/i }).click();
   await page.waitForURL(/\/play\?id=.+/);
-  await expect(page.getByText(/Round 1/i)).toBeVisible();
+  await expect(page.getByText(/Round 1/i).first()).toBeVisible();
 });
 
 test("pass-the-phone votes are collected from every player and can be revealed", async ({ page }) => {
@@ -202,11 +202,11 @@ test("pass-the-phone votes are collected from every player and can be revealed",
   await page.goto("/offline");
   await page.getByRole("button", { name: /Never Have I Ever/i }).click();
   await page.getByRole("button", { name: /Start Offline Game/i }).click();
-  for (const choice of ["have", "never", "have"]) {
+  for (const choice of ["Have", "Never", "Have"]) {
     await page.getByRole("button", { name: choice, exact: true }).click();
   }
   await page.getByRole("button", { name: "Reveal Totals (3)" }).click();
-  await expect(page.getByText("Have", { exact: true })).toBeVisible();
+  await expect(page.getByText("I Have", { exact: true })).toBeVisible();
 
   await page.goto("/offline");
   await page.getByRole("button", { name: /Would You Rather/i }).click();

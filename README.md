@@ -6,7 +6,7 @@
 
 ## Get the Android app
 
-Offline pass-the-phone play with all 12 games and 15,000 cards:
+Pass-the-phone **and** local Wi-Fi / hotspot Multi Phone play with all 12 games and 15,000 simplified plain-English cards — no internet or cloud server needed:
 **[download the latest release](https://github.com/aryan-nmaurya/After-Hours/releases/latest)**.
 Install steps and how it is built: [docs/ANDROID.md](docs/ANDROID.md).
 

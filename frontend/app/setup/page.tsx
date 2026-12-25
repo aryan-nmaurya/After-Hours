@@ -1,7 +1,8 @@
 "use client";
 
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, Check, Play, Plus, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Play, Plus, Smartphone, Wifi, X, Zap } from "lucide-react";
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
@@ -373,6 +374,40 @@ function SetupWizardInner() {
 
         {step === 0 && (
           <div className="space-y-6">
+            <div className="grid grid-cols-2 gap-2" role="group" aria-label="Play mode">
+              <div className="flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-ink px-3 py-2 text-sm font-extrabold text-bg">
+                <Smartphone className="h-4 w-4 shrink-0" aria-hidden /> Single Phone
+              </div>
+              <Link
+                href="/multiplayer"
+                className="tap flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-raised px-3 py-2 text-sm font-extrabold text-ink"
+              >
+                <Wifi className="h-4 w-4 shrink-0 text-ok" aria-hidden /> Multi Phone
+              </Link>
+            </div>
+
+            {readyPlayers && (
+              <button
+                type="button"
+                disabled={startSessionMutation.isPending}
+                onClick={() => startSessionMutation.mutate()}
+                className="lip flex w-full items-center justify-between gap-3 rounded-3xl bg-raised px-4 py-3.5 text-left disabled:opacity-50"
+              >
+                <span className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-sun text-bg">
+                    <Zap className="h-5 w-5 fill-current" aria-hidden />
+                  </span>
+                  <span>
+                    <span className="block font-extrabold leading-tight">Quick Play</span>
+                    <span className="block text-xs font-semibold text-soft">
+                      Jump in now · <span className="capitalize">{maturityMode}</span> · {moodSummary}
+                    </span>
+                  </span>
+                </span>
+                <ArrowRight className="h-5 w-5 shrink-0 text-soft" aria-hidden />
+              </button>
+            )}
+
             {!playersLoaded && <Skeleton className="h-24" />}
             {players.length > 0 && (
               <div className="flex flex-wrap gap-3">
