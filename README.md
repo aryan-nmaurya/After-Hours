@@ -71,7 +71,7 @@ Everyone plays on their own phone — **no internet, no cloud server, no account
 
 ## Version History
 
-- **1.2.0-rc.1 (prerelease)** — Automatic card-library refresh on app upgrades (keeps players & history!), session-wide idempotency retry fix for flaky Wi-Fi, 531-round stress test, release screenshots, and playtest/device verification kit.
+- **1.2.0** — Latest public Android release: automatic card-library refresh on upgrades (keeps players & history), session-wide idempotency retry fix for flaky Wi-Fi, 531-round stress verification, release screenshots, and playtest/device kits. (Physical multi-phone & 3+ group human playtests remain open.)
 - **1.1.0** — Turn clarity overhaul across all 12 games, plain-English 15,000-question audit, and native Android local Wi-Fi / hotspot Multi Phone mode.
 - **1.0.2** — Layout fixes, keyboard handling, player/group editing, Back closing sheets, moods before games.
 - **1.0.0** — Initial offline Android pass-the-phone release.
